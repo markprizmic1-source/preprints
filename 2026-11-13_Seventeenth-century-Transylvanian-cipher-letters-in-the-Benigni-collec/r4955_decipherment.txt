@@ -1,0 +1,48 @@
+# R4955: mechanical decipherment of the 44 cipher runs (P1a-k on P1, P2a-gg on P2)
+# Key: keys.md, section 3 (R4956/R4955 family). [nn] = number whose value is unresolved or a word sign
+# ([15] = "is"). 24 is ambiguous between ü and y; 4 also renders gy ("vidaztatasban" = vigyáztatásban).
+# The normalised reading, translation and grade of every run are in the article, section 5.5.
+P1a	mi[15]ediglenoda[15]
+P1b	nemeteknek
+P1c	[12]e
+P1d	szallayatnezi
+P1e	nemtehetünk
+P1f	rolla
+P1g	noha
+P1h	bizony
+P1i	kivalt[2]as
+P1j	tellani
+P1k	varunk
+P2a	nak
+P2b	töviben
+P2c	magunk
+P2d	udvarunkban
+P2e	keszallasanem
+P2f	kedvynk
+P2g	esset
+P2h	azert
+P2i	hozzab
+P2j	tartozo
+P2k	szorobkötellassege
+P2l	szorgalmatos
+P2m	szereny
+P2n	vidaztatasban
+P2o	leden
+P2p	mag[15]vidazzon
+P2q	szemmi
+P2r	szines
+P2s	mesterseggel
+P2t	varunk
+P2u	[15]ele
+P2v	annal[15]inkabbelo
+P2w	bocsatani
+P2x	szenkit
+P2y	neengeddeb
+P2z	köz
+P2aa	közzülök
+P2bb	varuk
+P2cc	nak
+P2dd	veszedelmegond
+P2ee	viseletlenseg
+P2ff	miatt
+P2gg	nekövetkezzek

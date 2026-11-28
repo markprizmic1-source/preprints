@@ -1,0 +1,32 @@
+Wilhelm von Fürstenberg to Jobst Edmund von Brabeck, Vienna, 10 July 1659
+Landesarchiv NRW, Abteilung Westfalen, W 004 (Manuskripte VI) Nr. 52 (online images 85-86)
+Letter-by-letter transcription of the six cipher passages, with direct decipherment (key BI, 24-letter alphabet abcdefghiklmnopqrstuwxyz, key restarted at each passage).
+Version 2: transcribed from 400 dpi scans supplied by the Landesarchiv NRW (2026). Letters are given exactly as written. [d] = letter struck through by the writer, with d written above it (counted as d).
+Prepared by Mark Vladimir Prizmic, 22 November 2026. Licence: CC BY 4.0.
+
+Page 1
+I    bysifbkmfwundxnrunenpcuropfwwnsbuiomfw
+     -> apraesidentecomitedeottingenuerstanden
+     reading: a praesidente comite de Ottingen verstanden
+
+II   tnkwxxsctxdifbbawxoosiollopauiwbkwtlsrqckbhnhncnoqbtunoeptmn
+     -> seinwortsocaesaruonfranckfortausinscriptisgegebenhaltenwolle
+     reading: sein wort, so Caesar von Franckfort aus in scriptis gegeben, halten wolle
+
+III  qakwdnqbbdsbcnspk[d]tzwxcysrolfytbkciicrudsdtbfwunockinysxtntronwtmilxomkckxon
+     -> princepsaursbergiusquobprincepssithabiturussententiamprosesineullakonditione
+     reading: princeps Aursbergius, quod princeps sit habiturus sententiam pro se sine ulla conditione  (cipher has quob: writer's slip, c for e; konditione: writer's spelling)
+
+IV   exdcpakbciuh
+     -> doctorisbatz
+     reading: Doctoris Batz
+
+
+Page 2
+V    ennafofafwunodpwmromfwtywawnsbqapliwfbkncnoqwwenscsnklibeimnsbwkfaxnynmno
+     -> demreferentenuonlindenspuruersprochnesiebenhundertreichsdalersuberwexelen
+     reading: dem Referenten von Lindenspür versprochne siebenhundert Reichsdalers überwexelen
+
+VI   btmntrtcinwckwdxobktkxtndafcproobdpafuqakwdrqrtwwtmibmkndcblpwerurpwflpwdtwmkafcxxsmfw
+     -> allesistheutinconsiliosecretoinfauoremprincipisnullaadiectaconditioneconcludiretworden
+     reading: alles ist heut in consilio secreto in favorem principis nulla adiecta conditione concludiret worden

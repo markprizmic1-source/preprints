@@ -1,0 +1,26 @@
+# Sign-by-sign decryption with Meister key 65 applied unchanged ([word] = code letter, symbol or nomenclator; <x> = sign not parsed; · = signed null; nulls 7 8 9 0 dropped; «» = clear text). Nomenclator values from sega1591b: 123 Re di Spagna, 144 Francia.
+
+## p. 1
+L1 [la]asistenzaloroalhereticd<2> «Imperoche trattandosi»
+L2  «di questo» rimedio «con participatione» [del][Re di Spagna] «condurvi che» [Umena]cicondes
+L3 cendera «facilmente, et che li popoli l'accettano piu che volentieri» etio[lo]an
+L4 dareip·raticando «solamente tra questo tempo delli dui o tre»
+L5  «mesi» [che][la]guarnigione[del]soccorso[che]aspetiam
+L6 ociasicurasedala[per]citaz<2>·iropu
+L7 <5>a<6> «et ordini, che questo sia per riuscire piu efficace et piu ispediente rimedio in»
+L8  «progresso di tempo alla quiete del Regno» di[quello]<2>[ho]e «chi vivera a tempo piu maturo»
+L9  «che sia maturo, ne forse processi di gran dispendio» alasuaspased
+L10 e «poiche ... stare» [che][la]citratenes·equa
+L11 tromilafantietcinquecentoa<1>d<1>ica
+L12 uali<5>[per]espurgarla «et animarla mente che» [Re di Spagna] «seguitano di Sta=»
+L13 apotentementearmatod<1>e[questi]altri «contam» [<inf>]
+L14 [Francia] «et particolarmente a contenere a» oficio[lo]inim·ico
+
+## p. 2
+L2 acid
+L3 ente[che][ha]acresciutoconfusione[in][Parigi][perche][la]n
+L4 strasoldatesca<2>[ha][per]socdicredito[questi]po
+L5 litic·i[con][la]morte[del]caualiered·itimo
+L6 reet[il]nemico[ha]p·resoardire[con]desider
+L7 iodiuend·etaetcolsuoritor·noasan
+L8 dionigicicontiene[in]oficione[ha] «voluto»

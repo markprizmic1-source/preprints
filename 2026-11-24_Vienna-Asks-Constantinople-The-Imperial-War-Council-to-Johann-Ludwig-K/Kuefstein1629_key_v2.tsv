@@ -1,0 +1,33 @@
+# Kuefstein cipher (ELTE G. 4, Fol., Tom. V), key reconstructed from the examples in Donath, Magyar Konyvszemle 80 (1964), pp. 60-62, and checked sign by sign against a 300 dpi colour photograph of p. 1461.
+# Mark Vladimir Prizmic, preprint v2, 24 Nov 2026 (all versions: DOI 10.5281/zenodo.24116867). Licence CC BY 4.0. Unicode characters approximate the hand-drawn signs.
+# Changes from v1: m is a d-shaped sign with a rising stroke (v1: plain q); null sign added; y, the dotted-circle variant of k, the gdst abbreviation and the numeric codes added.
+plain	signs	description
+a	5 | m̲	five; underlined m
+b	ƀ | +	barred b; also a plus-like variant
+c	ω	omega-like
+d	ϙ	q with a crossed descender
+e	3 | π	three; two-legged pi
+f	o-o	two circles joined
+g	Λ	lambda-like
+h	v	v (close to ʏ in the hand)
+i	8 | ↄ	eight; reversed c, 7-like
+k	o | ⊙	circle; circle with a dot
+l	2	two
+m	d	d-shaped sign with a rising stroke
+n	o-	circle with a tail
+o	⊣ | б	tack; б-like
+p	+o	plus and circle
+q	Δ	delta-like
+r	ⲡⲡⲡ	three-legged pi
+s	4	four
+t	x	x
+u/v	ʏ | 7 | ш	small-capital y; seven; ш-like
+w	*	asterisk
+y	ꝫ	z-shaped sign with a tail (used for ÿ in dreÿ)
+z	ꝏ	eight over o
+[null]	ꝗ̲ | ꝑ̲	q- or p-like sign with a large D-shaped loop below; 16 on p. 1461, 11 between doubled letters
+[gdst]	Λϙ4x	g-d-s-t, chancery abbreviation of gnädigst, enciphered letter by letter
+[code 15]	15	numeral code, value unknown (opening group)
+[code 20]	20	numeral code, value unknown (opening group; before Herrn, line 5)
+[code]	⊞	barred square, value unknown (opening group)
+[Sultan]	✗	cross with two loops (nomenclator; Donath, not on p. 1461)

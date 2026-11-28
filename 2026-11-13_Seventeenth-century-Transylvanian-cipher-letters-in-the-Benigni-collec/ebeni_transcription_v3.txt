@@ -1,0 +1,70 @@
+# Ebeni group: transcription v3 (cipher labels as in keys.md, section 1)
+# Format: record<TAB>page<TAB>line<TAB>cipher  ||  decoded (diplomatic)
+# Labels: 8 = plain 8 (= f); 8 elsewhere in decodes = crossed ꝫ (= e). Where it matters, a plain 8 is shown as "8f".
+#   H = barred h (= gy); ∫ = open-loop m-allograph; ? = unread glyph; [..] = unread stretch; {..} = plain-text interpolation.
+# Line numbers: R4947 P1 has 26 cipher lines. R4945 P2 counts every written line (1 = plain salutation line).
+# Lines marked * were transcribed fresh in v3 from 2.2-4x crops.
+# Superseded where ebeni_transcription_v4.txt gives a line; the published edition supersedes both.
+
+R4947	P1	01-23	(see ebeni_transcription_v4.txt)
+R4947	P1	24*	aDy8c 8f8FpF h7Fƀ NMg9 ƀTD N7TN | MZ4 g8Z 8Z48TN8Nd[..]	||	hírek felől való tudósítást úgy meg egyes?t?t[..]
+R4947	P1	25*	8fƀF4Nd7c 8Z4 d4ƀg θ7d θ7d 8d My7g8c gƀTN DN dDd	||	folytnak(?) egy nyomban. bán en(?) uramék most it nin-
+R4947	P1	26*	J38d8c amT3NO7d F8hp 8Z48Ng7T7c8yN g8dN8?d8c .	||	-czenek; Husztban levő egyetmásakért mente[?]nek.
+R4947	P2	01*	gƀTN7d c8N cMyDyMdc {blot} 8T 8Z4 cph8NMdc h7d p 8fF8T8Z8a83 7∃7c	||	mostan két kurírunk [.] és egy követünk van ő felségéhez; azak-
+R4947	P2	02*	d7c g8Z8y c838T8c θpF 7Fc7Fg7TDdN cD N7dMF a7N4Mc gDN 7c7y	||	-nak megérkezésekből alkalmasint ki tanul hatyuk, mit akar-
+R4947	P2	03*	d7d7c gDdT gDa83 7Fc7Fg7T3N7TTMc g7ZMdc7N DTN8d	||	-nának, min[d?]s mihez alkalmasztassuk magunkat. Isten
+R4947	P2	04*	c8Z48Fg8998F ∫89Z48T . amT3ƀd a8N89D∃ ∫7D 838y a7NT373	||	Kegyelmeddel. Medgyes(?). huszon hetedi[k] Mai[i](?) ezer hatszáz
+R4947	P2	05*	a7Nh7d c8NNp c8Z48Fg89 dF7c7y θ?D7 c8g8d4 TDgƀd 8θ8dD	||	hatvan kettő. Kegyelmed [j?]akar[ó](?) [f?]ia(?) Kemény Simon. Ebeni
+R4947	P2	06*	DTNh7d My7gd7c 797TT8c .	||	István uramnak adassék.
+R4947	P3	addr	{plain: Nemzetes Ebeni István uramnak adassék} {docket: Ld. Simonis Kemény}
+
+R4945	P2	01	{plain: Kegyelmednek mint jó akaró ... uramnak szolgálok.}
+R4945	P2	02	{plain: 7 Junii költ Kgd írását vöttem,} J T M 9 7 F e ƀ 3 ƀ g 73 Dƀ y8g8d My7gƀd {plain: mi illik az ...}	||	csudálkozom az jó remen(?) uramon
+R4945	P2	03	{plain: :erimhoz(?)} 73 J38F8e8NN8 , {plain: itt is hallo[m]} 73 8NDd7 My7NDd7 aDy8F[..] | 7x78DN 73 d8g8N8e	||	az cselekette, ... az [..] uratia(?) hír[é]vel(?) Apafit az németek
+R4945	P2	04	hph7yƒ[..] {struck} 8f8F8h8FθpF Fy7ƀ9 g8FF8d θD3ƀd pypFpe 7e7ydg a7 T3ƀF8Nd8	||	[..] [..]ből(?) [..] mellén(?) bizony örülök, akarnám, ha szólétne(?)
+R4945	P2	05	d8e gƀTN hƀFd7 d8g8d8 {struck} a7 Npd8d8e g8yN a7 838N 73 {struck} F9pN 8F h83Nd8pe	||	nek most volna nemen(?) ha tönenek(?) mert ha ezt az [föld?] el vesztenők
+R4945	P2	06	d8g Nm9ƀg gDeƀy N7F7FdMe g8Z Txy7N 7e7yƀg aƀH g8Z My7NN7e 8ggD7dN	||	nem tudom, mikor találnuk meg spr..t(?); akarom, hogy meg urattak(?) ..
+R4945	P2	07	Mt eeFF8N hƀFd7 73 F8e8F 8ƀ7gƀTƀe87d 8eFF8d8 88F e7yƀ3N7Nd8 a7 c83θ8d	||	ust(?) kellett volna az lekel(?) .. kellene(?) el károztatni(?) ha kézben
+R4945	P2	08	7e7yd7d7e θ8dd8e {struck: xMTxpe} My7g {struck} dphNNFeh8F d8g aDT38g Tθe7N hDN8d	||	akarnának bennek; [püspök] uram [..] nem hiszem, sokat vitten(?)
+R4945	P2	09	h8Zθ8d h7FZg8998d7 {plain: Csáky(?)} 8F[..] 73 gDdN a7FFθg 8F8h7FθNN7d7e	||	végben valam[..]; Csáky(?) .. az mint hallom elválottanak
+R4945	P2	10	h8FF8 c8yc89h8d aθH aθ337dθe {plain: Jonak(?)} 8p cph8NNd8 DpN 8T c8h7	||	vele kérkedvén, hogy hozzánok .. ő követ[..] iőt(?) és kev[és]
+R4945	P2	11	{:} d7y dθ 7c y7N dθ87N p 8fF8T8Z8 , 73 c8N θFN θy3ZZy7dN g7y c8yc89h8	||	[..] ő felsége, az két [..] ország[..] már kérkedve(?)
+R4945	P2	12	DyN7c g8Z 73 gDdN d8c8g 73 N7θByθF Dy D7 8T Dƀ 73 [..]	||	írták meg az mint nekem az táborból írta, és jó(?) az ..
+R4945	P2	13	gDdg8dN NMgD7e g8dD 8yphF F8h8d {plain: Csíki(?) uramnak} [..] d7x aθ3Nθd7[..]	||	[..] tudiák(?) [..] erővel levén ... nap ho[..]
+R4945	P2	14	N37e θ7dD7yθF 8T am3Nyθ F , pe 73 N7θθyθd 73 7FF7x7NDdN Dθθ7d	||	[..] Bániáról és Husztról ők az táboron az állapatiát iobban
+R4945	P2	15	NMg7d7e gD d7FFMdcd7F F8h8d 8Z3N θyθe θ7dd7d , 8d7 8g8NdN cDNdy	||	tudanak, mi nállunknál levén, egyszer(?) [..] bánnán(?), [..] németnek(?) [..]
+R4945	P2	16	(see ebeni_transcription_v4.txt)
+R4945	P2	17	{:} g8Z aDNN8F d8g Tθc7N c8y8TN8g cpdd p h7F73N DyN7g d8c8c dθa7	||	meg hittel(?) nem sokat kerestem; könnyő választ írtam nekik, noha
+R4945	P2	18	Tθc c8Zd8Fg8TT8Z8N d4yN8c 83 MN7d7dDdT a7 F8a8N θ8dd8g d8 c8N8Fc8Dd8c	||	sok kegyelmességet nyertek; ez utánanis, ha lehet, bennem ne kételkedienek
+R4945	P2	19	J8c g8yN g7Tθ7d d8g N7F7F , dθa7 θD3θdd Tθc 7d7F73 7Nθc7N 8T dDdMyd7c7N	||	[..] mert másban nem talál, noha bizony sok [an]alazatokat(?) és [..]urnakat(?)
+R4945	P2	20	c7yθcc7F 8Z4pN c8F 8F T38dh99d8g , 73 d8g8N8cNpF gDd9 DN s gDd9 cθFθT	||	károkkal együtt kell el szenvednem az németektől mind itt, s mind Kolos-
+R4945	P2	21	h7y7N ,	||	várat.
+R4945	P2	22	8F8Tpdc 8998T cθg7g My7g g8Z DTN8dd8c a7F7 7Fc7Fg7TDdN	||	élésönk, édes komám uram, meg Istennek hála alkalmasint
+R4945	P2	23	yθg aθFd7x7d7N g8Z 8ydpc h8FF8 , g8 θDyMdc θD3θdd c8T8N , g8yN {10r?}	||	[há]rom(?) holnap[..] meg érnők vele, me[g] bírunk; bizony késet(?), mert [..]
+R4945	P2	24	(see ebeni_transcription_v4.txt)
+R4945	P2	25	hθFN aθH 73N θD3θdd Dθ F g8Z DN7c hθFN g8Z 7ccθy , g8 gD a73θdg8T8N	||	volt, hogy azt bizony iól meg itták(?) volt meg akkor; me[g] mi haszon[..]
+R4945	P2	26	cθg7g 73 DN h7Fθ 8F8Tθ8d , g8yN a7 cθFθTh7y7N d8g N7yNa7Nd7c , 8d d8g	||	komám, az itt való élésben, mert ha Kolosvárat nem tarthatnak, én nem
+R4945	P2	27	aD38g 838cdN DN g8Z g7y79d7d7c M7dN θy7Nθg h7Fθd c8T3pFd8c , d8g NpF	||	hiszem, ezeket itt meg maradnának [..] barátom(?) [..] készülnek(?), nem töl[..]
+R4945	P2	28	NDc 73 F9pN aθ7θ7d , d8g Nmgθg 8998T cθg7g My7g 73 cθFθTh7yd J θgg8d97[..]	||	[..] az föld[e]t hogyan(?); nem tudom, édes komám uram, az Kolosvárn commenda[ns]
+R4945	P2	29	{:} DN gDdN Dy θZ7 cD , 98 73 gDdN d8c8g 73 T3θF7Zg cθFθTh7yyθF DyD7 h7Fθθ7d	||	[..] mint ír[..] [..], de az mint nekem az szolgám Kolosvárról írja, valóban
+R4945	P2	30	c8T3pFd8c , 838F d7x7F J3DdD7FFd7c 73 T38c8y8c8N , DTN8dd8c 7D7d	||	készülnek, ezel(?) nappal czinállnak az szekereket(?) [..]; Istennek aián-
+R4945	P2	31	(see ebeni_transcription_v4.txt)
+R4945	P2	32	c8NNpθ8d θ8θdD DTNh7d c8[..] cθgD7 T3θF7ZD7	||	kettőben. Ebeni István, Kegyelmed(?) komia(?) szolgája.
+R4945	P1	01	73 θ8NF8dD My7c7N 8998T cθg7g 8fF87 8 θD3N7Nθg , 98 F7Nθg {plain: Szentp(?) Jánossal}	||	az Betleni(?) urakat(?) édes komám fel[..](?) biztatom, de látom ... Szentp[áli?] Jánossal
+R4945	P1	02	Ny4Ndc , T3θ78dD Nθyg7 d7dθN 8fF8NN8 θ8Nd87 {struck} gDd9 8fF8T8Z8NpF	||	t[..], sz[..] [..] [..] felette [..] mind felségétől
+R4945	P1	03	MH aD38g a7 73 g8ZZ7θd dθc {struck} d8g g8dN8c hθFd7 θ8NF8dθ8d 899DZ h7cθN	||	úgy hiszem, ha az [..] nem mentek volna Betlenben, eddig [..]
+R4945	P1	04-07	(see ebeni_transcription_v4.txt)
+
+R4946	P1	addr	{plain: Kemény Simon uramnak mint jóakaró uramnak adassék} {archivist: Ebeni István írsa}
+R4946	P1	01-05	(see ebeni_transcription_v4.txt)
+R4946	P2	00	{plain heading: not read}
+R4946	P2	01	{plain: Kegyelmed} F8h8F8N pypg8F θFh7TN7g 73 d8g8N8c cph8N8d 7a(?) xpd8[..]	||	levelét örömmel olvastam; az németek követén(?) .. [..]
+R4946	P2	02	d8c pypFd8g {struck} gθd9θN hθFd7 73 xpx aθ337 , g8yN {blot}	||	-nek örülnem; mondott(?) volna az püsp[ök](?) hozzá, mert [..]
+R4946	P2	03	8FF8c dD 8NN 7[..] T37FD37xpc Tθ8yd7 8F8 d8g dp	||	[..] [..] [..] [..] nem [..]
+R4946	P2	04	73 xpTxpc cph8N8Fd8c , d8g y8g8FF8g Tθc a73dD7Nθc7yθ	||	az püspök követelnek(?), nem remélem; sok hasznát akarom(?)
+R4946	P2	05	Fθ7d8d My7gd7c θph8θθ8d DyN7g , 8a83 My7g N?θ d8g c8F	||	[..] uramnak bővebben írtam; ehhez uram [..] nem kell
+R4946	P2	06	F8dN a7 d8g J37c T8y8dD8Z 73 a7D9Mc x8Fg7D7 T38y8dN	||	[..] ha nem csak [szerencse?] az haidúk [..] szerint
+R4946	P2	07	gθaθd Dθ 73 T7F7N7 {plain: Sapientibus satis}	||	[..] [..] az [..]. Sapientibus satis.
+R4946	P2	08	838dd8N c8yθg c8Z48Fg8N8N gDdN Dθ 7c7yθ My7g7N gDdh8F	||	ezennel(?) kérem Kegyelmeteket, mint jóakaró uramat, mind[..]
+R4946	P2	09	c8g8d4 x8dN8y {plain: uramnak ... írása szerint ... mondá hogy ... szolgála}	||	Kemény Péter(?) uramnak ...
+R4946	P2	10-20	(see ebeni_transcription_v4.txt; the leaf has 20 lines below the heading)

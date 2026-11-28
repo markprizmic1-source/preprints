@@ -1,0 +1,13 @@
+Díaz → Reyes, October 1909: cipher groups as read from the CEHM images (10 Nov 2026, 16:50 PT)
+"Ncs" = null (N centavos). Clear words in lower case as written.
+
+DLI.40.7810 (1 sheet; sheet 2 blank)
+Enterado de su mensaje de hoy. 373 213 3600 195 442 305 1806 162 320 3437 3482 4030 3cs á 308 217 3978 5370 2913 27cs 4325 85cs aún en el caso de que usted se 6155 49cs 4073 85cs á 6268, pues con 5551 4557 372, 308 217 4800 41cs 2801. Porfirio Díaz
+Machine pass: si en [3600] de-za-m [1806] an-o [3437] [3482] [4030] · á Mi-er nada se ha · [4325] · aún en el caso de que usted se [6155] · [4073] · á [6268] pues con [5551] [4557] se, Mi-er quedar · [2801]
+Note: 6155 lies just below 6160 verbalmente (firm), so "ver"/"venir"/"vea" are possible; "vaya" is excluded by the order.
+
+DLI.40.7812 (2 written sheets; sheet 3 blank)
+Sheet 1: Enterado de su mensaje de ayer. 3377 27cs 308 214 5592 4794 5743 213 211 3860 4624 294 4353 30cs 3377 628 de 191 167 365 320 187 312 189 1998 9cs 435 1300 6056 3572 1860 3cs 5480 4794 5370 5312 43cs a 4794 3377
+Sheet 2: 4349 12cs 243 211 286 2941 diez y ocho 1400 1551 4480 308 214 5680 3cs 540 3862 4794 3347 3cs 1349 308 240 308 211 5333 24cs 195 666 211 diez 438 317 201 415. P. Díaz
+Machine pass: ir · mi-[214] [5592] que tener en el ministerio? [4624] le permitir · ir [628] de [191][167]-ro-o-ci-n-co [1998] · y como usted lo [1860] · [5480] que se sé · á que ir / [4349] · [243] el [286] [2941] diez y ocho [1400] [1551] porque mi-[214] [5680] · al ministro que [3347] · con mi [240] mi el [5333] · de [666] el diez [438] nu-e [415]
+Notes: 308 214 occurs twice (mi + 214), so it is probably not a slip for Mier (308 217). 3377 (×3) is an i-word just above 3370 invertir?: perhaps "ir".

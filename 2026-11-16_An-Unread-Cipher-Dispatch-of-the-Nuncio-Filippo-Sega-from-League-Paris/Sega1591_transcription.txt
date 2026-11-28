@@ -1,0 +1,28 @@
+# AAV, Segreteria di Stato, Francia 32 (DECODE R5614, 4 pp.): Filippo Sega, Paris, 9 January 1591; enciphered parts of pp. 1-2 (pp. 3-4 are clear).
+# Transcribed from the DECODE images (IMG_R5614_I30724_P1-P2) at 1.6-4x with contrast; images not included (DECODE terms: research use only). Made with the key in mind (declared bias). Hash in transcription.sha256.
+# Notation as targets/sega1591b: digit pairs; sign after a digit: ':' a, '^' e, '-' i, '+' o, 's' u (6 with small 2; also the delta); '.' after 3 digits = dotted nomenclator; code letters in lower case (n la, m lo, u del, b che, c per, p quello, q ha [written like a 9], r ho); CON, Q (triangle = questi), W (omega = in), S (crooked long s = il), INF (figure-of-eight sign, unread); "..." = clear text.
+
+## p. 1 (line centres, native px: 735 853 965 1081 1200 1324 1438 1561 1674 1770 1905 2004 2132 2251)
+L1: n 42 36 28 36 37 24 31 62 42 29 32 35 5+ 42 29 27 24 35 3^ 37 28 22 2 32 "Imperoche trattandosi"
+L2: "di questo" 35 28 52 3^ 23 28 32 "con participatione" u 123. "condurvi che" 128. 22 4- 22 5+ 31 23 7 24 36
+L3: 22 3^ 31 23 3^ 35 2: "facilmente, et che li popoli l'accettano piu che volentieri" 41 28 32 m 42 31
+L4: 23 42 35 24 28 33 0+ 35 2: 37 4- 22 42 31 23 32 "solamente tra questo tempo delli dui o tre"
+L5: "mesi" b n 26 38 8 42 35 31 28 26 4- 32 31 24 u 36 32 22 22 5+ 35 36 32 b 42 36 33 24 37 28 42 52
+L6: 32 22 4- 42 36 28 22 6s 35 42 36 24 23 42 29 42 c 22 7 4- 37 2: 6 2 2 9: 2 8 3 5 3 2 3 3 3 8
+L7: 5 4 2 9 6 "et ordini, che questo sia per riuscire piu efficace et piu ispediente rimedio in"
+L8: "progresso di tempo alla quiete del Regno" 23 28 p 2 0 r 24 "chi vivera a tempo piu maturo"
+L9: "che sia maturo, ne forse processi di gran dispendio" 42 29 2: 36 6s 42 36 33 42 36 3^ 23
+L10: 24 "poiche ... stare" b n 22 0 28 37 35 42 37 3^ 31 24 36 9: 24 34 2:
+L11: 37 35 32 52 28 29 2: 25 42 31 37 4- 41 22 4- 31 34 24 22 3^ 31 37 32 2: 1 7 23 1 28 22 42
+L12: 6s 42 29 28 5 c 24 36 33 6s 35 26 42 35 29 2: "et animarla mente che" 8 123. "seguitano di Sta="
+L13: 2: 33 5+ 37 24 31 37 3^ 52 24 31 37 24 42 35 52 2: 37 32 23 1 24 Q 42 29 37 35 28 "contam" INF
+L14: 144. "et particolarmente a contenere a" 32 25 28 22 4- 5+ m 28 31 4- 52 8^ 28 22 32
+
+## p. 2 (block after "...senza far piu testa o resistenza."; line centres 835 944 1058 1166 1285 1402 1503)
+L2: 2: 22 4- 23
+L3: 24 31 37 24 b q 42 22 35 24 36 22 4- 38 37 5+ 22 32 31 25 38 36 28 32 31 24 W 241. a n 31
+L4: 36 37 35 42 36 32 29 23 2: 37 24 36 22 42 2 q c 36 32 22 23 4- 22 35 24 23 28 37 32 Q 33 5+
+L5: 29 28 37 4- 22 8^ 28 CON n 52 32 35 37 3^ u 22 42 6s 2: 29 28 24 35 3^ 23 9: 28 37 4- 52 32
+L6: 35 24 41 S 31 24 52 28 22 5+ q 33 7^ 35 24 36 32 42 35 23 28 35 3^ CON 23 3^ 36 28 23 24 35
+L7: 28 5+ 23 4- 6s 7 24 31 23 0+ 24 37 2: 41 22 5+ 29 36 38 5+ 35 28 37 32 35 9: 31 32 2: 36 42 31
+L8: 23 28 32 31 28 26 4- 22 28 22 5+ 31 37 28 3^ 31 24 W 32 25 28 8 22 4- 32 31 24 q "voluto"

@@ -1,0 +1,149 @@
+# Dresden1514_cipher_transcription_v3.txt
+# Duke George of Saxony to the Statthalter and councillors in Leipzig, autumn 1514.
+# Source: Saechsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10024 Geheimer Rat (Geheimes Archiv), Loc. 08183/02
+#   ("Friesländische Sachen", 1510-1514), online digitisation (microfilm), images 0313, 0317, 0318, 0320.
+# Transcribed by Mark Vladimir Prizmic, November 2026, from 3x-enlarged crops of the online images.
+# Version 3 (23 Nov 2026): glyphs unchanged from v2. "444" groups = code group for a sum (16,000 gulden), not a numeral; word division not kept in every letter.
+#
+# One ASCII code per cipher glyph; cipher words separated by spaces as in the manuscript; '|' marks
+# intervening clear text (omitted). Dots and colons written between glyphs are omitted (probably nulls).
+# Line labels: L = fol. 203 (image 0313); a = fol. 205v (image 0317 left); b = fol. 206 (image 0317 right);
+#              c = fol. 206v (image 0318 left); d = fol. 208 (image 0320 right).
+#
+# Code  Glyph (approximate)                      Value (see paper; ? = not assigned)
+# A     A                                        d
+# Q q g ꝗ / q-forms                              a
+# o     o                                        a
+# L     ꞁ hook                                   a
+# h     h-like                                   a
+# c     ɛ                                        a
+# d     round ꝺ                                  a inside words; alone = "und"
+# ^     Δ                                        k
+# +     +                                        b
+# i     short stroke (written "ii")              b
+# C     small x with dots (·x·)                  c
+# n     (fol. 203 only)                          c
+# 8 w D J v  8 / ω / □ / ʕ-like / v              e
+# G     θ                                        e or v (two similar glyphs not yet separated)
+# x     large ×                                  g
+# I     Ⅱ                                        g
+# 3 y   3 (no tail) / ẏ                          h (y often for "ch")
+# 7     7                                        i
+# P R   ϕ / ꝛ                                    l
+# O     ⊙                                        m
+# s j T σ / ʕ / ħ                                n
+# p     ꝑ (from fol. 205v on)                    n
+# S U   ſ / plain capital V                      o
+# H X   ‡ / ẋ                                    r
+# V % k ꝟ / % / κ                                s
+# * z N * / ʒ / N                                t
+# t Z   t / (fol. 203)                           u
+# m     m with long descender (ɲ)                d   [fol. 203, 205v, 206: m and M not separated -> d or u]
+# M     plain three-humped m                     u/v/w
+# W     ꟽ                                        w
+# 2     2                                        y
+# 4     4 (in groups 444, 4444)                  part of a code group for a sum ("σot 444" = 16,000 gulden; see paper)
+# others (# @ $ & B K E Y F b ~ - < 1 ? > !)     not assigned
+
+## fol. 203 (image 0313): letter of 23 Nov 1514 (Tresoar 1134), part 1; contemporary decipherment of the whole letter on fol. 204-205v
+L03: 4F AQV 7H +8mon3* %w2z
+L04: N3SOqV IXhIcS A2D sst 444 ImPyjwp AcXtet
+L05: 77X AHyn
+L06: 4tL bw7884j g3z-cs7 VC37X%N fT UA8X
+L07: AmH cR2#3 mgXpq y s7< GHzX7C3N8j + tTV8X
+L08: +px8H fX ~ SPRGz tzx8% -cYO+z qj8 oRp8% gSX
+L09: -X7w3Dw d mLV D7PGjm%z xwOGPNpe 33SOqV
+L10: IHgIoS d 7Szqps TVXw jL8Rz Az8 tySX Vap y
+L11: IVPAz iitXx WJXm8s xw#p oW3SXL %X3X
+L12: G7+Bw d gTx-wtI8 AqV DX h j ZT%wH VzoN
+L13: 7T8s m78 +8kz7O+*8s V wC3XD38T zotV8N
+L14: ImBA8w 4JL V87zG qC yNDw vmBX#j 8q8X
+L15: Ho Oyvjrz7xwT EC87z ^mX -v-p7C3 mqXjo y
+L16: X8hDV +8s gB8w rOapB83 | tT A8O
+L17: H7C3N GtX oR2y8z | mq% V uPC3% 87j
+L18: IX u%V8 LtXAwHmTx zy+j VqP HH qjA8Hs 8mww
+L19: VSt2P wzwH WC3 O83X IwPAwV omL-t+X#xgT
+L20: VSPCz8 sst 444
+
+## fol. 205v (image 0317, left page): same letter, part 2 (decoded without using the decipherment)
+a02: oy Vwoz SX& x8kC37^z V7y $ @+8L P8j V%7x8
+a03: x8RAz qDVs7<*zy *wT
+a04: AQV -77X +8S mj8j LT ^8Xp HSxy 7H8O &q3SX ^82y
+a05: x8PAz wHRojxwT eSx8 7*Hcx8T -o- zX VSXIw
+a06: #o87R A78 X7m tX VCy X87+mx qRP82y
+a07: q@& m#8 LS ^8X d zXG ADGTwX xwk3GpN %D7
+a08: AoV k8XP7C3 +82 djm8Xp Hqt LP8m38p o7 @
+a09: Vjz SXL 87p2Cy x8RAz h<L VSPCy8 tSX k3X87itx
+a10: OSx8 qtL+XdC3N roPX m8j
+a11: V#C3 xP87y 7SP -t@
+a12: +w&R8BV%7xGm St wXoT VTAwHj 8 A8p V-p38
+a13: -2 4444 R oz ff xtR mjGH qmL-t+X2TIBT
+a14: OSC3N | H7@ DxXV CyH82+mx
+a15: A8X TvO8T yoR+w VSPR8p GvXhpA8XN d ctL
+a16: djmwHo HqtSPqmz x8V V*wRz -o-BXm8p AQV
+a18: Ywp38X IwB%zqRN
+a19: VxRCyD $78w iiX#8L tSX cyDXmDX* dO3L 78y
+a20: V28 kp8T I8IQ33 TwHADs
+a21: #yj SC oT2tV mx k3qX kC38
+a22: bwR yDX
+a23: IwVzqR* VSP38 $7t @SX VC3X87jmx VSPR8p
+a24: t8Xv AwHz 7wXADs AQV QX qRVAoy mqXSt V87
+a25: d 3XwtT tP87V LmH78TAws -o- SPR83 mo% VSP28
+
+## fol. 206 (image 0317, right page): same letter, part 3 (decoded without using the decipherment)
+b00: iiX28L tLV &mHAwX P2C3V * x8L8X37xN
+b01: Vzqx k38mDR dy8 VPRw% <SX $783DT
+b02: hDmBXtG+ ~ mIDVCy7 d* 78Hmwj mcI2N
+b03: DX mvV I8PAz qm3 A8Vzw38X dm%H73*8T
+b04: AvI7z IwSXx tX YfmcQy d y8z C s7
+b05: TXS+Vzk 8Xii8j VSm7R #OtPR2x8X mcH$t V82y
+b06: -o- QV 2XI2z #y8p
+b07: yv m8RwsT YwXADz AQV k78%z3 mQX2 m8
+b08: Icz72RPfx DH$8Q IwwVSPpDj
+b09: Vt8 7wXmoDT AD% T2y* iiwV -o- GHmjx yA+8T
+b10: dcR8
+b11: IwpDI8zw2* tyV8H HX2*28xVkq3DT mSX $Iws7
+b12: d mHXozV @vXcQX^z AQ% tyV8H T<*3mHLz 8H &SXA8X2
+b13: O8zX IwRmwk Tt3Q+8s
+b14: iiSV8T * X K VN x8IwiiDw | AdC32 xt
+b15: +8S iiwHR2+VC3wT Qm8c+Sz Ds7 Av% 7X +R8#V%
+b16: 7SRz mT% f Qm8H s-2 4444 ImRA8s ^mXC$P23
+b17: cm@tVCy7 dDs +8IDXT 77X #X YSPR8X
+b18: V82p Av% mtV kXPy I8Rz tLX
+b19: V8XBz DV S O8X cKxP23 $tx8L8X32x* 7wHAw
+b20: T2C3zVA8kc2TmDX LSXmVX qt&7 8Iw
+b21: d YG2Vw h@8 #X HSTz X8mwjCd-c73 wSV Iwzx
+b22: I8PAwk VSm7R S I8X cSxR7C3
+b23: d tyV AQVk8R+2x 7O% 2X Aw% mSXV cIwRz tyI8
+b24: Vwtc+z Qm#z @LV oRP8X &tXmDHR7C3V* $Cm
+b25: k37CH8N AQj 77X QT I8RAz T&8 oPVK IHSVk8T
+b26: Iw+XDC3 xDzd+z QPV 2C$tTAz d 7SY77X mOI2z
+b27: j2Cy* taXk8yDw T8HAwT TqX #jt mSXj23
+b28: P2&8s7 V3qAwT HSO8T AoT 7#X #owHADs
+
+## fol. 206v (image 0318, left page): same letter, part 4, dated Weerdenbras, Thursday Clementis (23 Nov) 1514
+c00: I8AXtyxwT QPR8V tk8X ^X28x%tSPCH d
+c01: cRp8DXTVwH cQ3* TSC3 +8S w7pQjAwH s7t
+c02: +8ydRmGs QMV @XkvC38s AQV cyV *wIR7y
+c03: -o- yXTMjx $MdSIz hz8 AwH tSy I8RowHy
+c04: %2C3 c#z VPR8H OhC3* cM XSV d LMG8k t&V
+c05: yuC3kN VzwHC^Dj d b7RP8TV k87p%SPp8 Az8
+c06: Vzq* IXtyz4x8T Iz* cQ3N XtGyyV8C38p d
+c07: QMVXw@V8T | tyV vtV MTk8XwI R8xwH
+c08: vtLX@KRq384 | DT7QXpOsx V7 Ty8
+c09: dI#z MwV8XDO ^X28xV tSPC^ I8VC37Hz kwty
+c10: OMV%8T tyV IwcDPzV QRk7#X $M xuz tSX
+c11: ySL&8s Q@LC cMyoRAwp | AQV
+c12: HX28xV 4SR^ VMpA8X IwPmz T2z* tA8HzqRAws
+c13: ^Tyx8T d 77X w3*R7C38s HyX8yNwV +wH82N
+c14: s7p8y d AXD2 VSPm78 kC3tRA2x V87T # TS378w
+c15: MyX tV8X +8xwH #X hoPR8z T7C3* yC3pQVk8
+c16: ty% Iz3 Ow3X I8RAwV $MtSXV<XI8T AQIt*
+c17: 72X T7yND VC3#OTL d k3oAwj I8&t**
+c18: bwHADy
+
+## fol. 208 (image 0320, right page): a different letter; decipherment not yet checked
+d01: I8Pz tL k&%HAwX R23VN
+d02: 1 OMtCo k#y?*aX&c7 xB%#3@^z
+d03: T2y3 I-c%V bON
+d04: O8H IwP3 Q> R-c2y pT

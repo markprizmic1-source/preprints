@@ -1,0 +1,40 @@
+# Charles V chancery numeric syllabary 1548-49 — code list as used in Estense Campori K IV cc.131-132 (v3, 10 Nov 2026)
+# code	value	status	basis
+vana	embaxador	confirmed	c.40r/41r alignment
+gis	Francia	confirmed	c.40r/41r
+consu	franceses	confirmed	c.40r/41r
+filo	Niza	confirmed	c.40r/41r
+infle	Genoua	confirmed	c.40r/41r
+mul	Alemania	confirmed	c.40r/41r
+pos	correo	confirmed	c.40r/41r
+tit	luego	confirmed	c.40r/41r
+sir	en	confirmed	c.40r/41r
+dan	tra	confirmed	c.40r/41r
+don	tro	confirmed	c.40r/41r
+fon	pre	confirmed	c.40r/41r
+fen	pro	confirmed	c.40r/41r
+in	cri	confirmed	c.40r/41r
+ben	ffre	confirmed	c.40r/41r
+4:37	dicho/dicha (vowel mark on 7)	confirmed	c.40r/41r
+den	tre	context	sesenta y tres; entregarlo; trezientos
+&	rr	context	Navarra; Navarro; correo (pass-1 'Q')
+40	du	context	conduzir; dubdado
+fin	prac	context	practica
+bit	Saboya	context	Saboyanos; bastardo de Saboya
+apud	V. Mag.d	context	4 occurrences
+oria|ocia	Rey [de Francia]	context	no en nombre del dicho Rey sino ... conde de Tenda
+16o	su	context	suplicando; suma
+mi	pli	context	suplicando
+lab	galeras	probable	doze lab y trezientos soldados
+allo	escudos	probable	cierta suma de allo
+hic	Duque [de Saboya]	probable	contrarolle[r] del hic; el hic le haze agravio
+F	secretario	probable	131r l.7; 131v l.1; Weiss III no. XCIV
+bas	gra	probable	a-bas-vio = agravio
+e^9	a	context	
+X	se	probable	promesa, necesaria
+XP	ña	probable	señor, señalado
+rac	consejo	probable	por el ning y su rac; hase concluydo en el rac
+19 (standalone)	u	context	a mi uno; Chaumue
+3^8	null	probable	beside lab/allo; 131r l.15
+ning|amo|ei|I	?	unresolved	
+# Nulls: any sign with superscript 13 (also superscript 12 in some places).

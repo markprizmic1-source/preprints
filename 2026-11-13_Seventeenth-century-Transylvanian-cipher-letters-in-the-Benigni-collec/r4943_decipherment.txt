@@ -1,0 +1,56 @@
+# R4943: line-by-line decipherment (DECODE images DEC_IMG_R4943_I28666_P3, then P1)
+# Line ids: P3L01-P3L36, P1L01-P1L07. P3 was deskewed by -6.9 degrees before reading.
+# Convention (this file encodes the transcription and the decipherment together):
+#   UPPER CASE   = letters written as cipher numbers, deciphered with the key in keys.md, section 2
+#                  (vowels = hundreds: 100 i, 200 e, 300 u, 400 o, 500 a; consonants 1-29)
+#   lower case   = letters written in clear inside the cipher by the encipherer
+#   [nn]         = nomenclator code number, not expanded (32 = "az" is expanded as AZ)
+#   .            = dot written in the manuscript
+#   [del]        = scribal deletion
+# Corrections made after this rendering (see the article, section 5.4, and keys.md):
+#   11 = j (not t): P3L17 "coniungálja", P3L22 "induljon", P3L32 "disponálja", P1L06 "Sorostej".
+#   P3L05 "UtGA" is read "útba" (the sign is equally a b); P3L09 "llBBaK" is plain "llzzak".
+#   29 = i/j: "betJk", "nelkJl" stand where ü is expected (slip or i-for-ü spelling).
+P3L01 AZBETJKMINDJELENTENEK
+P3L02 [96]AZIO.TinekROskTYRANnuSa
+P3L03 AZÖDOlKAT.GYÜleSUtANRA
+P3L04 hAlASZTANiNEM.IO.[38]NEmV
+P3L05 AGycCS.ENADOnvAgyAZUtGAVAGy
+P3L06 [38]ElszALaDIsAZ[201]TÖlIskEZGE
+P3L07 kELlK.ErnI.[34][97]MIndgYArtME
+P3L08 nyNYENTGRALAZARCS.IkGA[30]BtTK
+P3L09 CSINAllBBaKVAgyCSIpiEk[39][48]PETky[30]CSt
+P3L10 [57][87][88]PANITGA.[101]ESKErKELYDHZUNOn
+P3L11 [93]ghEResEN[98].[30]DnlEgyENE.K.MOstAZKET
+P3L12 H.ETeN[50][54][55]AZ[201]nElMIKOLa[93][48]VIgy
+P3L13 AzzaNAKAZ[96]IndULAsaRAEAis[33]EK
+P3L14 TUdOsItCSaK[87][101]s[38][96]CS.ENADraIÖ[60][59][38]
+P3L15 NEmIs[30]ÖK.HATSZAZLOVA.LINDUL
+P3L16 HASSANAKKI.KK.EL[48][93].ESMASVAL
+P3L17 AKILE.HETC.ONIUN.G.ALTA,[107],TDMA
+P3L18 GATKUVALT[38]AZUT.B.AK.ELLRAME
+P3L19 NNI.MERTURAKNELKÜLNEMSOK.TE
+P3L20 LIK,[58],[62],AZDOLO.G.BAAZON.B.AVAGY
+P3L21 LESZEN[96]VAGYNEMDE[97]AZ[102]GELCS.AK
+P3L22 INDULTONESLAZARISNOVEM.B
+P3L23 RISDECIMAQUARTADIE.[34][30][38]
+P3L24 [96]T[48]EKUTSUPRAELSZALASZTAN
+P3L25 AK.ISA.K.ARH.OVALEGYENELE
+P3L26 G,EMBERAZTALPAN[38]PENI.G[96]T[87]
+P3L27 EK[39]KAPHATJAKÖNNYÜAZ[102]ET[97]NAK
+P3L28 VISZSZABOCSATTANIVAG.YAZGYÜ
+P3L29 LESRE[96]ÖRZESERERENDELNI
+P3L30 [37]AZÖDOLG.AT[del]HALASZT
+P3L31 ANINEMIOSÖTPERICULUM.[62]
+P3L32 [97]DISPONALTA[73]T.[30][79][80]NEJÖJJ
+P3L33 [78]NBE[50]AZPECSETESLEVELET[97][98]
+P3L34 [93]HIRENELKÜLKINEMAKARJAAD
+P3L35 NIAZNELKJLMJSEMMIKVAGYUNK
+P3L36 AZ[102]JOTNEM.F.O.G.A.D.[68]RAVINNI
+P1L01 [50]NEKAZTNEMIO.[33]SZERENTTU
+P1L02 DOSITTASSANAKAZKIKARRE
+P1L03 VALOK.[50]TES[101]ETISTUDOS
+P1L04 ICSA[97][88]MINDENEKRÖL.SAS
+P1L05 DOSIT[87]MELLEDISPONA
+P1L06 LNIKELL.[58][62]TD.[41]SOROSTET.
+P1L07 TERTIANOVEMBRIS.[50].[101].[60][59].

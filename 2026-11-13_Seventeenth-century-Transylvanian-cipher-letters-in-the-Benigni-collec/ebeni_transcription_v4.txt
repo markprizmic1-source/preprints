@@ -1,0 +1,78 @@
+# Ebeni group: transcription v4 (labels as in keys.md, section 1)
+# Format: record<TAB>page<TAB>line<TAB>cipher  ||  decoded (diplomatic)
+# Notation: 8 = crossed ꝫ (e); "8f" or a leading plain 8 = f; ƀ = o; θ = b; H/ħ = gy; ∫ = open-loop m;
+#   ? = unread glyph; [..] = unread stretch; {..} = plain text; {struck} = scribal deletion.
+# New in v4 (all from fresh 2.0-4x crops of the DECODE photographs):
+#   R4947 P1 L1-23 re-transcribed.
+#   R4946 P1 (the small cipher leaf on the address side) transcribed in full.
+#   R4946 P2 L10-20 transcribed. The leaf has 20 written lines below the plain heading.
+#   R4945 P1 (verso) L4-7 transcribed. The verso has 7 lines.
+#   R4945 P2 L16 (names), L24, L31 (day) re-read.
+#   R4947 P2 L4 (place, month) re-read at 3x.
+# Where v4 differs from v3 the v3 reading is superseded. The published edition supersedes both
+# (e.g. R4947 P1 L15 "Kolosvár[o]n", not "Kolosvárt").
+
+## R4947 P1
+R4947	P1	01	8g8T 8θ8dd My7g hpNN8g c8Z48Fg89 F8h8F8N gDN DyDƀd g8Z	||	édes Ebeni uram, vöttem Kegyelmed levelét, mit írjon, meg-
+R4947	P1	02	8yN8NN8g 73 T8ZDNT8Z aƀZ4 899DZ d8g 8yc838N 77Z ƀFd8g	||	-értettem; az segítség hogy eddig nem érkezet, [..] [..]
+R4947	P1	03	N8a8N8c 98 73 9ƀFƀ7d4c h7Fƀ T7Z7 g8Z . hƀFN d4MZ7g Z48c	||	tehetek; de az [dolg..](?) valóság[g]a(?) meg. volt [..] [..]
+R4947	P1	04	g8Z c8Z48Fg8N8c θD3ƀd4 a7 T37dN7F7dMF d8g NpFN4pc 73	||	meg Kegyelmetek bizony, ha [hasz?]talanul(?) nem töltyük az
+R4947	P1	05	8f9pN a7d8g 8q8F d7xx7F 8Zy79 Md^c ƀ87 gDc8xx8d 7FDN-	||	[..] hanem éjjel nappal [..] [..] [..] miképpen állít-
+R4947	P1	06	a7TTMc Dƀc7y θ7d T38Z8dD a73θ7dc7N 73 ƀdƀ7d T37θ79DNa7N-	||	-hassuk jókarban; szegény hazánkat az [..] szabadíthat-
+R4947	P1	07	dƀc c8Z48Fg8N8c8N DT c?d8c Dƀ 7yFgpF 338N g8ZDN .	||	-nók. Kegyelmeteket is [..] jó [..] [..] megint(?).
+R4947	P1	08	8ƀZD7 c8Z48Fg8N8c yphD9 d7x 8y38dD . 73 gD 73 T37g?T	||	fogja Kegyelmetek rövid nap érzeni(?). az mi az [..]
+R4947	P1	09	{struck M} h7yd 8DT38N8N T3ƀFZ7c 8T Z47Fƀc 9ƀFZ7N DFF8NdN Tp?	||	[..] fizetet[t](?) szolgák és gyal[o]gok(?) dolgát(?) [..] [..]
+R4947	P1	10	T8Z8TDZ8d N77yN7Tƀc a7 d8g 8Z48θ8yN J37c 738yN DT aƀZ4	||	seg[ít]ség[é]n(?) [..] ha nem egyebert, csak azért is, hogy
+R4947	P1	11	Ddc7θ d8 θDya7TTƀd 73 d8g8N c8Z48Fg8N8cc8F T . Dƀ T3p-	||	inkább ne bírhasson(?) az német Kegyelmetekkel; s jó szö-
+R4947	P1	12	h8F c?Fg8d8d8dT8 aƀ x8dT3N d8cDc J37c F8a8Nd8 gƀ9	||	-vel [..] hó pénzt nekik csak lehetne mód
+R4947	P1	13	θ8dd8 79Z4ƀd 738yN c8Z48Fg89 73 g7Z78θF 83 8Z4 MNN7F	||	benne adgyon. azért Kegyelmed az [..] ez egy úttal
+R4947	P1	14	7TT83 My7Fƀg c8Z48Fg898N Jƀd N8dN7Fƀg d8g Nm9ƀg 898T	||	[..] [..] Kegyelmedet contentálom(?); nem tudom, édes
+R4947	P1	15	8θ8dd My7g . gDN J3Dd7Fd7c 7c737c 73 cƀFƀTh7yN 4Tƀ7	||	Ebeni uram, mit csinálnak [..] az Kolosvár[o]n [..]
+R4947	P1	16	gƀT M9h7yd d8g8N NDT3N8c g8yN gDd9 8FF8dc83pN Dyd7c	||	most udvarn[ál](?) [..] német tisztek, mert mind ellenkezőt írnak.
+R4947	P1	17	c8Z48Fg89 Dy7T7h7F 8T θDT37Nd7c g7Zƀc7N . Npθθ Dcp3pN	||	Kegyelmed írásával és bisztatnak(?) magokat; többi között
+R4947	P1	18	73 cƀFƀTh7yD cƀgg8d97dT 7T3N DyD7 c8N MNN7F DT	||	az kolosvári commendans azt írja két úttal is,
+R4947	P1	19	aƀZ4 g7y 73 Npypc d8g FpN8N TpN 8F7c7y g8dD 7F[..]	||	hogy már az török nem lőtet(?), sőt el akar menni a[..]
+R4947	P1	20	83 DFF48dd8Z gDd9 8Fyƀd ƀdNd7c M9h7yd7F 73 gDdD?8ƀy	||	ez illyennek(?) mind elron[..](?) [..] udvarnál az [..]
+R4947	P1	21	97Ndƀdc7N 8T c8TF8FN8NDc 73 T8ZDNT8Z8N 7T3N	||	[..] és késleltetik az segítséget azt
+R4947	P1	22	h8Fh8d ƀ97 8fF dDdJ3 ƀF4 T3ƀyƀT7d 73 9ƀFƀZ gDdd	||	vélvén, oda fel nincs, oly szorosan az dolog [..]
+R4947	P1	23	gD dd8ƀ7Z7F4gc DZ48c833 738yN c8Z48Fg8N8c 73	||	[..] [..] azért Kegyelmetek az
+R4947	P1	24-26	(see ebeni_transcription_v3.txt)
+R4947	P2	01-06	(see ebeni_transcription_v3.txt, except L4 below)
+R4947	P2	04	c8Z48Fg8998F ∫89Z48T . amT3ƀd a8N89·D J∫7D 838y a7NT373	||	Kegyelmeddel. Medgyes. huszon heted[i]k(?) Maii ezer hatszáz
+#   L4 notes: "Medgyes" = ∫ 8 9 Z 4 8 T, each letter firm except the ∫ m-allograph; "heted·i" is written with a dot and
+#   superscript D; J = probably final k. The month cannot be Iunii (D M d D).
+
+## R4946 P1 (small cipher leaf on the address side; Ebeni's hand)
+R4946	P1	01	8fF8NN8 c8y8g {plain: Kgdet(?)} 8Z8N(?) c8g8d4 TDgƀd My7g {plain: külgyön}	||	felette kérem Kegyelmedet [..] Kemény Simon uram küldjön
+R4946	P1	02	J?hdNN p c87F?g8d8c T Dyd ƀddNN d8c8d d8 d8a83N8FFd8-	||	[..] ő kegyelmeknek és [..] [..] nekem(?) ne nehezteln[é]-
+R4946	P1	03	-d8e y87g , g8yN d8a83 73 p c87Z8Fg8e d8a83N8FF8T8 {plain: Simultas(?)}	||	-nek reám, mert nehéz az ő kegyelmek neheztelése. Simultas(?)
+R4946	P1	04	{plain: [..]n az húgom(?) [..] mint ha lehetne soha bizony nem [..]}
+R4946	P1	05	{plain: buzgó(?)[..] mint hogy [..] is akarnád(?).}
+R4946	P1	marg	(margins show line-ends of the sheet lying underneath: the first words of R4945 P1 lines 1-7. Not part of R4946.)
+
+## R4946 P2 L10-20
+R4946	P2	10	{plain: -tiát} 7D7dFD7 8d 7FN7F7g , 73 8d aMZƀg {struck: 8T} 73 ?9 7d4D7	||	[szolgála]tját ajánlja én általam, az én húgom [..] az [..] anyja
+R4946	P2	11	8fF8pFF8g TFFD7N gƀd9ƀN , aθH 8d DyN7g {plain: Kgdnek(?) hogy} 73 p	||	felőllem [..] mondot, hogy én írtam [plain: Kegyelmednek, hogy] az ő
+R4946	P2	12	My7d7e Tƀa7 F8h8T8N d8 DyDƀd g8yN 73 T3ƀ g8Z d8g	||	urának soha lev[el]et(?) ne írjon, mert az szó meg nem
+R4946	P2	13	[7?]F c8g8d4 x8N8y p3T8g8θ8d , g8FFD8N {plain: nem, hogy ő Kgmének d[..]}	||	[..] Kemény Péter ő szemében(?), mell[ett?] [plain: nem, hogy ő Kegyelmének d..]
+R4946	P2	14	{plain: bizony} cDTT8θ 8988yy8F T8g J38F8c899 8g Tƀa7 gDh8F	||	[plain: bizony] kissebb [..] sem cselekednem(?) soha, mivel
+R4946	P2	15	{plain: S[..] Sz[..]n járását {struck} míg élek(?) soha,} 738yN c8Z48Fg898N {plain: kérem}	||	[..] azért Kegyelmedet kérem
+R4946	P2	16	{plain: [..] vele(?)} d8 d8a83N8FF8d8c 8d y87g 738yN aθH {plain: Kgd} {struck}	||	ne neheztelnének én reám; azért hogy Kegyelmed
+R4946	P2	17	{plain: ..ő Kegyelmének már [..] bizony Kegyelmednek is igyekezem szolgálni [..]}
+R4946	P2	18	{plain: Szaba[d..] ki az fel[..] [..] alól, mellett(?) örökké [..] kerülni akarom.} 8338F	||	... ezzel
+R4946	P2	19	DTN8dd8c 7D7dFƀg {Kgd} MDh7y 14 DMdD 838y a7N 373N a7-	||	Istennek ajánlom Kegyelmedet. Ujvár, 14 Iunii ezer hatszáz ha-
+R4946	P2	20	h7d c8NNp {plain: Kgd szolgája} gDZ 8F θ8θdD DTNh7d	||	-tvan kettő. Kegyelmed szolgája, míg él, Ebeni István.
+
+## R4945 P1 (verso), L4-7
+R4945	P1	04	h8NƀN hƀFd7 73 cƀ93c7 , g8yN θ7dNN 8fF8NN8 Tƀc {plain: iniuriát t[..]k} 73 d8g8N8e	||	[..] volna az [..], mert [..] felette sok iniuriát [..] az németek
+R4945	P1	05	{struck} {plain: árva Simonit nem ha[j]tanak(?)} aθH yƀg7D J3737y apT8Z8θ8d g8Z g7y7NN7e	||	árva Simonit nem [..], hogy római császár hűségében meg maradtak
+R4945	P1	06	Mh c7yƀT DNd7c gDdN 73 8FF8dT8Z8N , {struck} {plain: most(?) [..] mit az(?) [..] b[..]} 98 83	||	[..] károsítnak, mint az ellenséget; [..] de ez
+R4945	P1	07	d8g 8fFh8d {struck} 8fFpyp8 DyD7(?) {plain: s azt [..] mit akarnak,}	||	nem felvén(?) [..] [..] ír[j]a(?), s azt [..] mit akarnak,
+
+## R4945 P2 re-reads
+R4945	P2	16	:N8N 7x78D My7g . y897D F73Fƀ 8T c8y83N8D 8fy8dJ3 7FN7F , 98 gDdN aθH	||	-tet Apafi uram. Rédai László és Kerezte[s]i(?) Ferencz által; de mint hogy
+R4945	P2	24	T37θ79 xy8θ8d97y7 d8Z 8F8N8θ8d 83 p338F 7ddD θƀy DhƀN y8d98FN	||	szabad prebendára(?) [..] életében ez ősszel annyi bor ivot(?), rendelt
+R4945	P2	31	Fƀg c8Z48Fg898N {struck} MDh7y N[D3]8d d8H89Dc DMdD 838y a7N 373 a7Nh7d	||	-lom Kegyelmedet. Ujvár, [ti]zen negyedik Iunii ezer hatszáz hatvan
+#   L31 notes: d 8 H 8 9 D c = ne-gy-e-d-i-k (H = gy in this hand), firm except the H; the first word is damaged by a fold:
+#   N + [2 glyphs lost] + 8 d -> "tizen" is the only Hungarian day-numeral that fits. A day before the 7th is excluded
+#   by the plain opening (the letter answers one of 7 June). -> 14 June 1662 (P).
