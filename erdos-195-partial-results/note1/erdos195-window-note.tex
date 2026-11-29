@@ -1,0 +1,591 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[hyphens]{url}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\renewcommand{\thetheorem}{\Alph{theorem}}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{corollary}[lemma]{Corollary}
+\newtheorem{proposition}[lemma]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[lemma]{Definition}
+\newtheorem{remark}[lemma]{Remark}
+\theoremstyle{plain}
+\newtheorem*{theoremDp}{Theorem~D, precise form}
+
+\setlength{\emergencystretch}{1.5em}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\SW}{\mathrm{SW}}
+\newcommand{\bef}{\prec}
+\newcommand{\topx}{\operatorname{top}}
+\newcommand{\stage}{\operatorname{stage}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\band}{\operatorname{band}}
+\newcommand{\Zbot}{Z_{\mathrm{bot}}}
+
+\title[Certified window obstructions for band layouts]{Certified window obstructions for band layouts\\ in Erd\H{o}s Problem \#195}
+\author{Mark Vladimir Prizmic}
+\email{markvprizmic@alumni.ucla.edu}
+\date{27 November 2026}
+\subjclass[2020]{05A05, 11B25, 68V15}
+\keywords{monotone arithmetic progressions, permutations of the integers, Erd\H{o}s problems, SAT certificates, DRAT, Lean}
+
+\begin{document}
+
+\begin{abstract}
+Erd\H{o}s Problem \#195 asks whether the integers can be listed with no monotone 4-term arithmetic
+progression. Lopez recently listed the integers in \emph{valuation bands} so that every monotone 4-term
+progression crosses a seam between bands, and used SAT certificates for a finite \emph{window problem} to show
+that no choice of orders inside the same bands removes all of them when the base $a$ of the layout lies in
+$(1+\sqrt2,\,28/9)$ or $(3.75,\,16.55)$. We prove an exact form of his rescaling lemma. The layouts contain
+clean windows whose offset is exactly $a$. Once the moduli reach $4$, as in his Theorem~H layout, their ratio exceeds
+$250$, and the lemma then shows that a single unsolvable window instance rules out an open interval of bases. With six new certified
+instances and Lopez's certified instances (all but two of which we re-certified), this rules out every base in
+$(249/74,\,50/3)\approx(3.365,\,16.667)$.
+A seventh instance rules out the layout with constant modulus 2 (Geneson's block layout without truncation)
+for every base in $[150^{1/4},\,60/17)$, an interval that contains $7/2$. Each instance is refuted by a DRAT
+proof that we checked with an independent checker, against a formula that agrees clause for clause with a
+second, separately written encoding. We also prove in Lean~4 that Lopez's two reinsertion obstructions at the
+first seam hold at base $7/2$. None of this decides Problem \#195.
+\end{abstract}
+
+\maketitle
+
+%======================================================================
+\section{Introduction}
+
+\subsection{The problem}
+A \emph{list} (or \emph{enumeration}) of $\Z$ is a bijection $f\colon \N\to\Z$; we write $x\bef y$ (or
+$x \bef_f y$) when $x$ is listed before $y$. A progression $x, x+d, \dots, x+(k-1)d$ with $d\ne0$ is
+\emph{monotone} in $f$ if $x\bef x+d\bef\cdots\bef x+(k-1)d$ or the reverse. Problem \#195 of Erd\H{o}s and
+Graham~\cite{EP195} asks for the largest $k$ such that every list of $\Z$ contains a monotone $k$-term progression.
+Every list of $\Z$ contains one with 3 terms, since already every list of the positive integers does
+\cite{DEGS}. Geneson gave a list of $\Z$ with no monotone 6-term progression \cite{Gen19}, and Adenwalla one
+with no monotone 5-term progression \cite{Ade}. So the answer is 3 or 4: it is 3 exactly when some list of
+$\Z$ has no monotone 4-term progression. For the positive integers the corresponding question (Problem \#196)
+was recently settled by Ho, who constructed a list of $\N$ with no monotone 4-term progression \cite{Ho}.
+
+\subsection{Band layouts and windows}
+Lopez~\cite{Lop} lists $\Z$ in \emph{bands}: a band holds the integers of one sign whose absolute value lies between
+two consecutive thresholds, the thresholds are powers of a base $a$, and the exponent depends on the residue
+of the integer modulo a power of two (Section~\ref{sec:layout}). List $0$, then the bands in a fixed order, and
+inside each band use the 2-adic order. At base 3 with a constant modulus $2^t$ this is Geneson's block layout
+\cite[\S5]{Gen26} without its truncation, and the resulting list has no monotone 4-term progression whose
+difference is not divisible by $2^t$ (Lopez's Theorem~G, a corollary of~\cite{Gen26}). With moduli $2^{s+1}$ that grow with the
+stage $s$, Lopez's Theorem~H shows that for each $v$ only finitely many monotone 4-term progressions have
+difference of 2-adic valuation $v$. Every such progression crosses a \emph{seam} between consecutive bands.
+
+To show that the layout itself is the obstacle, Lopez introduced a \emph{window problem}. Suppose a list
+has listed exactly the integers in $(-A,u)$ and next lists all of $[u,w)$. The problem $\SW(u,w,A)$ asks
+whether it can order $[u,w)$ so that no progression ``decided'' by the window is monotone
+(Definition~\ref{def:sw}). He
+certified that several instances have no solution and deduced, via a rescaling lemma and further hand
+arguments, that no orders inside the bands of either layout give a list without monotone 4-term
+progressions when the base lies in $(1+\sqrt2,28/9)$ or in $(3.75,16.55)$ \cite[\S4]{Lop}. Bases between
+about $3.11$ and $3.70$, and above $16.55$, were not excluded.
+
+\subsection{Results}
+A \emph{band layout} is fixed by a base $a>1$ and a schedule $t\colon\N\to\N$ (the modulus at stage $k$ is
+$2^{t(k)}$); a list \emph{follows} the layout if it lists $0$ and then the bands in the prescribed order, each
+band in an arbitrary order (Definition~\ref{def:follow}). Lopez's Theorem~H uses $t(k)=k+1$, and Theorem~G uses a
+constant $t$.
+
+\begin{theorem}[certified]\label{thm:A}
+The window problems $\SW(1,200,55)$, $\SW(1,200,56)$, $\SW(1,250,71)$, $\SW(1,250,72)$, $\SW(1,250,73)$,
+$\SW(1,250,74)$ and $\SW(2,300,86)$ have no solution. So do $\SW(1,200,54)$ and $\SW(1,150,A)$ for
+$10\le A\le 40$. Lopez certified these~\cite{Lop}; we re-certified all of them except $\SW(1,150,11)$ and
+$\SW(1,150,10)$.
+\end{theorem}
+
+\begin{theorem}\label{thm:B}
+Let $t\colon\N\to\N$ be non-decreasing with $t(k)\ge2$ for some $k$, for example $t(k)=k+1$. If
+$249/74<a<50/3$, then every list of $\Z$ that follows the band layout with base $a$ and schedule $t$ contains a
+monotone 4-term arithmetic progression.
+\end{theorem}
+
+\begin{theorem}\label{thm:C}
+Let $t\equiv1$. If $150^{1/4}\le a<60/17$ (so $3.4996\le a<3.5295$, and $a=7/2$ is allowed), then every list
+of $\Z$ that follows the band layout with base $a$ and schedule $t$ contains a monotone 4-term arithmetic progression.
+\end{theorem}
+
+Theorem~\ref{thm:B} extends the range excluded by Lopez for Theorem~H type layouts from $(3.75,16.55)$ to
+$(249/74,\,50/3)\approx(3.3649,\,16.6667)$. Theorem~\ref{thm:C} excludes, for Geneson's layout, a range inside
+the gap that \cite{Lop} left open. The new ingredient is an exact form of the rescaling lemma
+(Lemma~\ref{lem:rescale}). The bands of these layouts contain clean windows whose offset is exactly $a$ and whose
+ratio, for Theorem~H, is unbounded (Lemma~\ref{lem:clean}). The lemma then shows that one unsolvable instance
+$\SW(1,W_0,A_0)$ excludes the whole interval of bases $\bigl((W_0-1)/A_0,\,W_0/(A_0-1)\bigr)$
+(Corollary~\ref{cor:interval}). Table~\ref{tab:cover} shows how the instances of Theorem~\ref{thm:A} tile
+$(249/74,50/3)$.
+
+We also show that changing the base to $7/2$ does not remove Lopez's two obstructions to putting the deleted
+bottom zone back into the Theorem~H list (his Propositions~Z3 and~Z3$'$):
+
+\begin{theorem}[Lean]\label{thm:D}
+For the Theorem~H list at base $7/2$, the bottom zone cannot be reinserted into the list of the remaining
+integers, and it cannot be reinserted when the three bands around the first seam are reordered by arbitrary
+binary orders. The precise statement is in Section~\ref{sec:lean}.
+\end{theorem}
+
+Theorems~\ref{thm:B} and~\ref{thm:C} say nothing about lists that do not follow a band layout, and nothing in
+this note bears on whether the answer to Problem \#195 is 3 or 4.
+
+\subsection{What is checked how}
+Theorem~\ref{thm:A} rests on SAT certificates (Section~\ref{sec:cert}). Each instance was encoded by two
+independently written programs whose clause sets agree exactly. The solver's DRAT proof was checked by a
+separate forward checker. Theorem~\ref{thm:D} is checked by the Lean~4 kernel and uses only the standard axioms
+(Section~\ref{sec:lean}). The deductions of Theorems~\ref{thm:B} and~\ref{thm:C} from Theorem~\ref{thm:A}
+(Sections~\ref{sec:windows}--\ref{sec:proofs}) are short hand proofs. We tested them numerically: in 30 test
+cases, an explicit window built from the layout matches the claimed instance exactly (Remark~\ref{rem:numeric}).
+The hand proofs have not been refereed.
+
+%======================================================================
+\section{Windows and exact rescaling}\label{sec:windows}
+
+\begin{definition}[window problem {\cite{Lop}}]\label{def:sw}
+Let $u<w$ and $A\ge1$ be integers, and put $B=\{x\in\Z: -A<x<u\}$, $W=\{x\in\Z: u\le x<w\}$ and
+$F=\Z\setminus(B\cup W)$. Given a total order $\lhd$ of $W$, let $\pi(x)$ be the position of $x$ in $\lhd$ for
+$x\in W$, and put $\pi(x)=-\infty$ for $x\in B$ and $\pi(x)=+\infty$ for $x\in F$. A 4-term progression
+$x_0,x_1,x_2,x_3$ is \emph{decided} if at least two of its terms lie in $W$, at most one lies in $B$, and at most
+one lies in $F$. It is \emph{monotone under $\lhd$} if $\pi(x_0)<\pi(x_1)<\pi(x_2)<\pi(x_3)$ or
+$\pi(x_0)>\pi(x_1)>\pi(x_2)>\pi(x_3)$. A \emph{solution} of $\SW(u,w,A)$ is an order of $W$ under which no
+decided progression is monotone.
+\end{definition}
+
+\begin{lemma}[{\cite{Lop}}]\label{lem:window}
+Let $f$ be a list of $\Z$ without monotone 4-term progressions. Suppose that every element of $B$ is listed
+before every element of $W\cup F$, and every element of $W$ before every element of $F$. Then the order in which
+$f$ lists $W$ is a solution of $\SW(u,w,A)$.
+\end{lemma}
+
+\begin{proof}
+Let $P$ be a decided progression. Two of its terms in $W$ compare under $f$ as under $\pi$. A term in $B$ comes
+before, and a term in $F$ after, all other terms of $P$, under $f$ as well as under $\pi$, and $P$ has at most one
+of each. So $P$ is monotone under the induced order if and only if it is monotone in $f$, which it is not.
+\end{proof}
+
+\begin{definition}\label{def:clean}
+Let $N\ge1$ be an integer and $u<w$, $A>0$ real numbers. A list $f$ of $\Z$ has the \emph{clean window
+$(u,w,A)$ on $N\Z$} if, for all $x,y\in N\Z$,
+\begin{enumerate}[label=(\roman*)]
+\item $x\in(-A,u)$ and $y\notin(-A,u)$ imply $x\bef y$, and
+\item $x\in[u,w)$ and $y\notin(-A,w)$ imply $x\bef y$.
+\end{enumerate}
+Its \emph{ratio} is $w/u$ and its \emph{offset} is $w/A$.
+\end{definition}
+
+\begin{lemma}[exact rescaling]\label{lem:rescale}
+Let $f$ be a list of $\Z$ without monotone 4-term progressions that has the clean window $(u,w,A)$ on $N\Z$.
+Let $M\ge1$ be an integer and put $u'=\lceil u/NM\rceil$, $w'=\lceil w/NM\rceil$, $A'=\lceil A/NM\rceil$. If
+$u'<w'$, then $\SW(u',w',A')$ has a solution.
+\end{lemma}
+
+\begin{proof}
+List $y\in\Z$ in the order in which $f$ lists $NMy$. This is a list $g$ of $\Z$. A monotone progression
+$y, y+e, y+2e, y+3e$ of $g$ would give the monotone progression $NMy, NMy+NMe, \dots$ of $f$, so $g$ has none.
+For an integer $y$ and a real $r$ we have $y<r \iff y<\lceil r\rceil$ and $y>-r\iff y>-\lceil r\rceil$. Hence
+$NMy\in(-A,u)\iff y\in(-A',u')$, $NMy\in[u,w)\iff y\in[u',w')$ and $NMy\in(-A,w)\iff y\in(-A',w')$. By
+Definition~\ref{def:clean}, $g$ satisfies the hypotheses of Lemma~\ref{lem:window} for $\SW(u',w',A')$, since
+$A'\ge1$.
+\end{proof}
+
+\begin{corollary}\label{cor:M}
+Let $u_0<W_0$ and $A_0\ge2$ be positive integers such that $\SW(u_0,W_0,A_0)$ has no solution, and let $f$ have
+the clean window $(u,w,A)$ on $N\Z$. If an integer $M\ge1$ satisfies
+\begin{equation}\label{eq:M}
+(u_0-1)NM<u\le u_0NM,\quad (W_0-1)NM<w\le W_0NM,\quad (A_0-1)NM<A\le A_0NM,
+\end{equation}
+then $f$ contains a monotone 4-term arithmetic progression.
+\end{corollary}
+
+\begin{proof}
+Condition \eqref{eq:M} says that $\lceil u/NM\rceil=u_0$, $\lceil w/NM\rceil=W_0$ and
+$\lceil A/NM\rceil=A_0$. Apply Lemma~\ref{lem:rescale}.
+\end{proof}
+
+\begin{lemma}\label{lem:existsM}
+In the situation of Corollary~\ref{cor:M}, let $\rho=w/A$ and $R=w/u$, and suppose
+$(W_0-1)/A_0<\rho<W_0/(A_0-1)$. Then
+\[
+\delta=\min\Bigl(\frac{\rho}{W_0-1},\frac1{A_0-1}\Bigr)-\max\Bigl(\frac{\rho}{W_0},\frac1{A_0}\Bigr)>0.
+\]
+If $A\ge N/\delta$, and either \textup{(i)} $u_0=1$ and $R\ge W_0$, or \textup{(ii)} $u_0=2$ and
+$W_0/2\le R\le W_0-1$, then some integer $M\ge1$ satisfies \eqref{eq:M}.
+\end{lemma}
+
+\begin{proof}
+The two inequalities $\rho/W_0<1/(A_0-1)$ and $1/A_0<\rho/(W_0-1)$ are the hypothesis on $\rho$, and the other
+two comparisons inside $\delta$ are clear; so $\delta>0$. The interval
+\[
+\Bigl[\max\Bigl(\frac{\rho}{W_0},\frac1{A_0}\Bigr)\frac AN,\ \min\Bigl(\frac{\rho}{W_0-1},\frac1{A_0-1}\Bigr)\frac AN\Bigr)
+\]
+has length $\delta A/N\ge1$, so it contains an integer $M$, and $M\ge1$ because the left end is positive. Since $w=\rho A$, the choice of $M$ gives
+$(W_0-1)NM<w\le W_0NM$ and $(A_0-1)NM<A\le A_0NM$. In case (i), $0<u=w/R\le w/W_0\le NM$. In case (ii),
+$u=w/R\le 2w/W_0\le 2NM$ and $u\ge w/(W_0-1)>NM$.
+\end{proof}
+
+\begin{corollary}\label{cor:interval}
+Suppose $\SW(1,W_0,A_0)$ has no solution. Let $f$ be a list of $\Z$ with clean windows $(u_j,w_j,A_j)$ on
+$N_j\Z$ for $j=1,2,\dots$, all of offset $\rho\in\bigl((W_0-1)/A_0,\,W_0/(A_0-1)\bigr)$ and ratio at least
+$W_0$, with $A_j/N_j\to\infty$. Then $f$ contains a monotone 4-term arithmetic progression.
+\end{corollary}
+
+\begin{proof}
+Choose $j$ with $A_j\ge N_j/\delta$ and apply Lemma~\ref{lem:existsM}(i) and Corollary~\ref{cor:M}.
+\end{proof}
+
+%======================================================================
+\section{Band layouts and their clean windows}\label{sec:layout}
+
+We follow Lopez's Lean formalization \cite{LopLean}, with the base 3 replaced by a real base $a>1$. For
+$x\in\Z$ and $i\ge0$ let $d_i(x)=\lfloor x/2^i\rfloor\bmod 2$ be the $i$-th binary digit of $x$ (two's
+complement for negative $x$), and let
+\[ \rho_n(x)=\sum_{i=0}^{n-1}d_i(x)\,2^{n-1-i} \]
+be the bit reversal of $x\bmod 2^n$. Note that $\rho_n(x)=0$ if and only if $2^n\mid x$.
+
+Fix a schedule $t\colon\N\to\N$ and put $m_k=2^{t(k)}$, $L(0)=0$ and $L(k+1)=L(k)+2m_{k+1}$. The \emph{top
+exponent} of $x$ at stage $k$ is
+\[
+\topx_k(x)=\begin{cases} L(k)+m_{k+1}-\rho_{t(k+1)}(x), & x<0,\\ L(k)+m_{k+1}+1+\rho_{t(k+1)}(x), & x\ge0.\end{cases}
+\]
+Since $0\le\rho_{t(k+1)}(x)<m_{k+1}$, we have $L(k)<\topx_k(x)\le L(k+1)$ \cite[\texttt{top\_bounds}]{LopLean},
+so $\topx_k(x)$ increases strictly with $k$. The \emph{stage} of $x$ is the least $k$ with
+$|x|<a^{\topx_k(x)}$. Therefore
+\begin{equation}\label{eq:stage}
+\stage(x)\le s \iff |x|<a^{\topx_s(x)}.
+\end{equation}
+Let $B_k^-=\{x<0:\stage(x)=k\}$ and $B_k^+=\{x>0:\stage(x)=k\}$; these \emph{bands} are finite.
+
+\begin{definition}\label{def:follow}
+A list of $\Z$ \emph{follows the band layout} $(a,t)$ if it lists $0$ first and lists the bands in the order
+$B_0^-,B_0^+,B_1^-,B_1^+,\dots$, that is, $x\bef y$ whenever the band of $x$ comes before the band of $y$. The
+order inside each band is arbitrary.
+\end{definition}
+
+Lopez's lists are of this form, with the 2-adic order inside negative bands and the reversed 2-adic order inside
+positive bands. Theorem~H is the case $a=3$, $t(k)=k+1$, and Theorem~G the case $a=3$, $t$ constant
+\cite{Lop,LopLean}.
+
+\begin{lemma}[clean windows]\label{lem:clean}
+Let $t$ be non-decreasing, $s\ge1$ and $N=m_{s+1}$, and put
+\[
+u=a^{L(s-1)+m_s+1},\qquad A=a^{L(s)+m_{s+1}},\qquad w=a^{L(s)+m_{s+1}+1}.
+\]
+Every list that follows the band layout $(a,t)$ has the clean window $(u,w,A)$ on $N\Z$. Its offset is $w/A=a$ and
+its ratio is $w/u=a^{m_s+m_{s+1}}$.
+\end{lemma}
+
+\begin{proof}
+Let $x\in N\Z$. For $k\le s$ we have $2^{t(k+1)}\mid N\mid x$, because $t$ is non-decreasing, so
+$\rho_{t(k+1)}(x)=0$. Hence $\topx_k(x)=L(k)+m_{k+1}$ if $x<0$, and $L(k)+m_{k+1}+1$ if $x\ge0$. By
+\eqref{eq:stage}: a negative $x\in N\Z$ has stage at most $s$ if and only if $|x|<A$; a positive $x\in N\Z$ has
+stage at most $s-1$ if and only if $x<u$, and stage at most $s$ if and only if $x<w$. So among the multiples
+of $N$, the integers in $\{0\}$, $B_k^\pm$ $(k<s)$ and $B_s^-$, which are the bands listed before $B_s^+$, are
+exactly those in $(-A,u)$. The multiples of $N$ in $B_s^+$ are exactly those in $[u,w)$, and all other
+multiples of $N$ (those $\le -A$ or $\ge w$) have stage greater than $s$, so their bands come after $B_s^+$.
+Conditions (i) and (ii) of Definition~\ref{def:clean} follow.
+\end{proof}
+
+\begin{remark}\label{rem:numeric}
+We tested Lemma~\ref{lem:clean} and Lemma~\ref{lem:existsM} numerically, with exact rational arithmetic and an
+implementation of the stage function written separately from the encoders.
+\begin{itemize}
+\item For $t(k)=k+1$, stage $s=1$ and $N=8$: three rational bases in each interval of Table~\ref{tab:cover}
+(21 bases from the first seven rows).
+\item For $t\equiv1$: six bases in $[150^{1/4},60/17)$, and $a=7/2$ at stages 2, 3, 4.
+\end{itemize}
+In each case we took the first admissible $M$ and computed the band of $NMy$ directly for every $y$ in a range
+around the window. The result was exactly $\SW(1,W_0,A_0)$, respectively $\SW(2,300,86)$, in all 30 cases
+(script \texttt{window\_check.py} in the ancillary files). For example, at $a=7/2$, $t\equiv1$, stage 2 and $M=1610$,
+we get $u/2M\approx1.998$, $w/2M\approx299.84$ and $A/2M\approx85.67$.
+\end{remark}
+
+%======================================================================
+\section{Proofs of Theorems \ref{thm:B} and \ref{thm:C}}\label{sec:proofs}
+
+\begin{proof}[Proof of Theorem~\ref{thm:B}]
+For an instance $\SW(1,W_0,A_0)$ let $I(W_0,A_0)=\bigl((W_0-1)/A_0,\,W_0/(A_0-1)\bigr)$. The intervals
+$I(W_0,A_0)$ of the instances in Theorem~\ref{thm:A} with $u_0=1$ are listed in Table~\ref{tab:cover}. Each
+overlaps the next, so their union is $(249/74,\,50/3)$. (For the instances $\SW(1,150,A)$ the overlap is
+$149/A<150/A$.)
+
+Let $249/74<a<50/3$ and choose an instance with $a\in I(W_0,A_0)$; note $W_0\le250$. Let $f$ follow the band
+layout $(a,t)$. Pick $k_0$ with $t(k_0)\ge2$. For every $s\ge\max(k_0,1)$ we have $m_{s+1}\ge4$, and Lemma~\ref{lem:clean} gives a clean window of
+$f$ on $N_s\Z$, $N_s=m_{s+1}$, with offset $a$, ratio
+$a^{m_s+m_{s+1}}\ge a^{1+4}>3.36^5>250\ge W_0$, and $A_s=a^{L(s)+m_{s+1}}$. Since $a^{m}\ge m$ for $a\ge2$, we
+have $A_s/N_s\ge a^{L(s)}\ge a^{2s}\to\infty$. By Corollary~\ref{cor:interval} and Theorem~\ref{thm:A}, $f$
+contains a monotone 4-term progression.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:C}]
+Here $m_k=2$ and $L(k)=4k$. For $s\ge1$, Lemma~\ref{lem:clean} gives a clean window on $2\Z$ with
+$u=a^{4s-1}$, $A=a^{4s+2}$ and $w=a^{4s+3}$, so offset $\rho=a$ and ratio $R=a^4$. Take
+$(u_0,W_0,A_0)=(2,300,86)$. Then
+$(W_0-1)/A_0=299/86<150^{1/4}\le a<60/17=W_0/(A_0-1)$, and $W_0/2=150\le a^4<(60/17)^4<156<299=W_0-1$. Since $A\to\infty$ as
+$s\to\infty$, Lemma~\ref{lem:existsM}(ii) gives $M$ for some $s$, and Corollary~\ref{cor:M} with
+Theorem~\ref{thm:A} gives a monotone 4-term progression. (For $a=7/2$ one can take $s=2$ and any
+$M\in\{1610,\dots,1614\}$.)
+\end{proof}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lll l@{}}
+\toprule
+instance & $I(W_0,A_0)$ & $\approx$ & source \\
+\midrule
+$\SW(1,250,74)$ & $(249/74,\ 250/73)$ & $(3.3649,\ 3.4246)$ & new \\
+$\SW(1,250,73)$ & $(249/73,\ 125/36)$ & $(3.4110,\ 3.4722)$ & new \\
+$\SW(1,250,72)$ & $(83/24,\ 250/71)$ & $(3.4584,\ 3.5211)$ & new \\
+$\SW(1,250,71)$ & $(249/71,\ 25/7)$ & $(3.5071,\ 3.5714)$ & new \\
+$\SW(1,200,56)$ & $(199/56,\ 40/11)$ & $(3.5536,\ 3.6363)$ & new \\
+$\SW(1,200,55)$ & $(199/55,\ 100/27)$ & $(3.6182,\ 3.7037)$ & new \\
+$\SW(1,200,54)$ & $(199/54,\ 200/53)$ & $(3.6852,\ 3.7735)$ & \cite{Lop}, re-certified \\
+$\SW(1,150,A)$, $A=40,39,\dots,12$ & $(149/A,\ 150/(A-1))$ & from $(3.7250,\ 3.8461)$ & \cite{Lop}, re-certified \\
+ & & to $(12.4167,\ 13.6363)$ & \\
+$\SW(1,150,11)$ & $(149/11,\ 15)$ & $(13.5455,\ 15.0000)$ & \cite{Lop} \\
+$\SW(1,150,10)$ & $(149/10,\ 50/3)$ & $(14.9000,\ 16.6666)$ & \cite{Lop} \\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{The intervals of bases excluded by single instances; decimals are rounded inward. Consecutive intervals
+overlap, and the union is $(249/74,\,50/3)$.}\label{tab:cover}
+\end{table}
+
+\begin{remark}
+The upper end $50/3$ comes from $\SW(1,150,10)$, the smallest $A$ certified in \cite{Lop}. Lopez's dead band,
+which applies to arbitrary clean windows of ratio at least $200$ (with $w\ge39800$), stops at $16.55$. The windows of
+Lemma~\ref{lem:clean} have offset exactly $a$ and ratio at least $W_0$ at every stage, so Lemma~\ref{lem:existsM}
+gives the whole interval $I(150,10)$. For $t\equiv1$ the ratio is only $a^4<250$ in the relevant range, so
+Theorem~\ref{thm:B} does not apply; Theorem~\ref{thm:C} uses an instance with $u_0=2$ instead.
+\end{remark}
+
+%======================================================================
+\section{The certificates}\label{sec:cert}
+
+\subsection{Encoding}
+For $\SW(u,w,A)$ we use one Boolean variable $p_{xy}$ for each pair $x<y$ of $W$ (``$x$ is listed before
+$y$''); write $p_{yx}=\neg p_{xy}$. Transitivity is encoded by the $2\binom{|W|}{3}$ clauses
+$\neg p_{xy}\vee\neg p_{yz}\vee p_{xz}$ and $p_{xy}\vee p_{yz}\vee\neg p_{xz}$ for $x<y<z$. For every
+decided progression, and for each of its two directions in which it could be monotone (a term in $B$ can only
+come first and a term in $F$ only last), let $w_1,\dots,w_r$ $(r\ge2)$ be its terms in $W$, in that direction.
+The clause $\neg p_{w_1w_2}\vee\dots\vee\neg p_{w_{r-1}w_r}$ forbids the progression from being monotone in
+that direction. Solutions of $\SW(u,w,A)$ correspond exactly to satisfying assignments.
+
+Two programs produce this formula. The first, \texttt{sw.py}, enumerates pairs of window terms and their
+positions in the progression. The second, \texttt{sw\_enc2.py}, was written separately from the definition and
+enumerates the difference $d$ and the first term directly. The clauses of the first are written to the DIMACS
+file that the proof refers to, together with the map from variables to pairs. A third program, \texttt{compare\_lite.py}, reads
+that file through the map, sorts both clause sets in a canonical form, and compares them. They are identical for
+every instance of Theorem~\ref{thm:A}. Since the map is a bijection between variables and pairs, the file is
+the second encoding with its variables renamed.
+
+\subsection{Proofs and checking}
+We used CaDiCaL~1.5.3 \cite{cadical} through PySAT~1.9 \cite{pysat}, which writes proofs in binary DRAT
+\cite{drat}. The solver is deterministic here: rerunning an instance reproduces the proof byte for byte, so the
+hashes in Table~\ref{tab:cert} identify the proofs.
+
+The proofs were checked by \texttt{rupcheck}, a forward checker in about 330 lines of C, written separately from
+the solver. It reads the formula and then the proof, and requires each added lemma $C$ to be RUP: unit
+propagation on the current clauses together with $\neg C$ must reach a conflict. It reports success only when the
+empty clause is derived. Deletions are applied lazily, and deleted binary clauses stay active. This is sound:
+by induction every clause the checker holds is implied by the input formula, so propagating with extra clauses
+cannot accept a lemma that is not implied. Version~2 of the checker adds blocking literals and a periodic purge
+of deleted clauses. Both versions verify the proofs of $\SW(1,78,14)$ and $\SW(1,200,55)$. $\SW(1,200,56)$ was
+checked with version~1 and all other instances with version~2.
+
+We tested the checker on altered inputs. It rejects a proof of $\SW(1,78,14)$ with any one of three literals
+flipped, a truncated proof, and the same proof against the solvable formula $\SW(1,78,15)$ in the same
+numbering. In each case it reports the same failing lemma in both versions.
+
+The two largest proofs were checked in byte ranges by parallel processes. A run for a later range first adds
+all earlier lemmas without checking them, then checks its own range. Every range was checked by some run. The
+run for the first range is the full check from byte 0. It was stopped, while still running, after its read
+position passed the end of its range by twice the read buffer. Since the checker exits at the first lemma that
+fails, every lemma before that point had passed. Details and logs are in the ancillary files.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lrrrrrl@{}}
+\toprule
+instance & $|W|$ & decided APs & clauses & proof (MB) & lemmas & SHA-256 of proof (prefix) \\
+\midrule
+$\SW(1,200,55)$ & 199 & 19\,137 & 2\,608\,038 & 24.9 & 793\,806 & \texttt{179e76973b3499a8} \\
+$\SW(1,200,56)$ & 199 & 19\,224 & 2\,608\,060 & 133.0 & 2\,313\,023 & \texttt{42ecff358fe0eb01} \\
+$\SW(1,250,71)$ & 249 & 30\,228 & 5\,116\,682 & 121.1 & 2\,524\,681 & \texttt{c595924b2457c715} \\
+$\SW(1,250,72)$ & 249 & 30\,335 & 5\,116\,710 & 231.2 & 5\,392\,886 & \texttt{7bd0ea775ed0ade4} \\
+$\SW(1,250,73)$ & 249 & 30\,440 & 5\,116\,736 & 571.7 & 8\,912\,795 & \texttt{25bd573f71ea9db0} \\
+$\SW(1,250,74)$ & 249 & 30\,545 & 5\,116\,763 & 922.2 & 11\,479\,319 & \texttt{ac6505cb7b2ce990} \\
+$\SW(2,300,86)$ & 298 & 43\,583 & 8\,779\,172 & 280.1 & 6\,835\,890 & \texttt{8c51a40d1b6ca7db} \\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{The new instances of Theorem~\ref{thm:A}. ``Clauses'' counts distinct clauses; the number of variables
+is $\binom{|W|}{2}$. Solving took about 6 hours and checking about 11 hours of process time on a 2-core virtual
+machine. The proofs of $\SW(1,250,73)$ and $\SW(1,250,74)$ were checked in three and two byte ranges.}\label{tab:cert}
+\end{table}
+
+\subsection{Lopez's instances}
+Above about $3.70$, the proof of Theorem~\ref{thm:B} uses Lopez's instances $\SW(1,200,54)$ and
+$\SW(1,150,A)$ with $10\le A\le40$. Lopez certified these \cite{Lop} with his own pair of encoders and an LRAT checker. We re-certified them with the
+pipeline above: two encoders in exact agreement, a DRAT proof, and a successful forward check.
+This worked for the 30 instances $\SW(1,200,54)$ and $\SW(1,150,A)$, $12\le A\le40$. Their proofs have between
+232\,138 and 1\,497\,747 lemmas (5.6 to 158.0\,MB) and were verified with version~2. In every case the two
+encodings agree. Thinner windows are harder for our solver: $A=14$, $13$ and $12$ took about 12, 13 and 31 minutes to
+solve, and the runs for $A=11$ and $A=10$ were still unsolved after 13 and 17 minutes when we stopped them. So for
+bases $a\ge150/11\approx13.64$, Theorem~\ref{thm:B} relies on Lopez's certificates for these two instances.
+
+\subsection{What is not done}
+We did not check the proofs with \texttt{drat-trim} \cite{drat} or with a formally verified checker such as
+\texttt{cake\_lpr} \cite{cakelpr}. Doing so would remove our own checker from the trusted base. The connection
+between the formula and the theorems (Sections~\ref{sec:windows}--\ref{sec:proofs}) is a hand proof and has not
+been formalized.
+
+%======================================================================
+\section{The first seam at base 7/2}\label{sec:lean}
+
+Lopez deletes from the Theorem~H list the \emph{bottom zone}, the elements close to the lower end of their band,
+and obtains a set of density one with a list that has no monotone 4-term progression (his Corollary~Z1). His
+Propositions~Z3 and~Z3$'$ show that at base 3 the bottom zone cannot be put back in two natural ways. We prove the
+same at base $7/2$.
+
+Let $a=7/2$ and $t(k)=k+1$, with $\stage$ and $\topx$ as in Section~\ref{sec:layout}. Define:
+\begin{itemize}
+\item the \emph{bottom zone} $\Zbot$: the $x\ne0$ with $\stage(x)\ge1$ and
+$|x|<(2+\tfrac1a)\,a^{\topx_{\stage(x)-1}(x)}$, where $2+\tfrac1a=\tfrac{16}{7}$;
+\item $S=\Z\setminus\Zbot$;
+\item $\rank(0)=0$, and for $x\ne0$ of stage $k$, with $K=2^{n}$ and $n=2L(k+1)$: $\rank(x)=2K+\rho_n(x)$ if
+$x<0$, and $\rank(x)=4K-1-\rho_n(x)$ if $x>0$;
+\item $\band(0)=0$, and $\band(x)=2\stage(x)+1$ for $x<0$, $\band(x)=2\stage(x)+2$ for $x>0$.
+\end{itemize}
+These are Lopez's definitions \cite{LopLean} with base 3 replaced by $7/2$ and his factor $7/3=2+\frac13$ replaced
+by $2+\frac1a$. A list $g$ lists a set $B$ in a \emph{binary order} if there is $p\colon\N\times\Z\to\{0,1\}$
+with the following property. For all $j\ge0$, $x$ and odd $e$ with $x,\,x+2^je\in B$, $x$ is listed before
+$x+2^je$ if and only if $d_j(x)=1$ is equivalent to $p(j,\,x\bmod 2^j)=1$.
+
+\begin{theoremDp}[Lean]
+Let $g$ be a list of $\Z$.
+\begin{enumerate}[label=(\roman*)]
+\item If $x\bef_g y$ whenever $x,y\in S$ and $\rank(x)<\rank(y)$, then $g$ contains a monotone 4-term progression.
+Indeed $-296\in\Zbot$, and wherever $g$ lists $-296$, one of
+\[(-296,512,1320,2128),\quad (0,-148,-296,-444),\]
+\[(-2088,-296,1496,3288),\quad (214,44,-126,-296)\]
+is monotone.
+\item Suppose $x\bef_g y$ whenever $x,y\in S$ and $\band(x)<\band(y)$, and $g$ lists each of the sets
+$\{x\in S:\band(x)=j\}$, $j=2,3,4$, in a binary order. Then one of $532,536,540,544$, all in $\Zbot$, is a term
+of a monotone 4-term progression of $g$.
+\end{enumerate}
+\end{theoremDp}
+
+The proofs follow Lopez's proofs of Z3 and Z3$'$ at base 3 \cite{LopLean}, with new witnesses. They are the Lean
+theorems \texttt{no\_reinsertion\_72} and \texttt{no\_reinsertion\_binary\_zone\_72} (with the existence form
+\texttt{no\_reinsertion\_binary\_72}) in the namespace \texttt{Erdos195Bands.Base72}. The files
+\texttt{Base72.lean} (266 lines) and \texttt{Base72Binary.lean} (237 lines) build on Lopez's repository
+\cite{LopLean} at commit \texttt{a2da7af}, with Lean v4.35.0 and Mathlib v4.35.0 \cite{lean4,mathlib}. For all
+three theorems, \texttt{\#print axioms} reports only \texttt{propext}, \texttt{Classical.choice} and
+\texttt{Quot.sound}; no \texttt{sorry} and no \texttt{native\_decide} are used.
+
+Part (i) is stated with $\rank$ rather than with an enumeration built from it. That $\rank$ is injective at
+base $7/2$ follows as in \cite[\texttt{rank\_injective}]{LopLean}, which only needs $a\le4$; we did not formalize
+this step, and the statement does not need it.
+
+Theorem~\ref{thm:D} and Theorem~\ref{thm:B} are not comparable. Theorem~\ref{thm:B} lets the order inside each
+band be arbitrary but keeps every integer in its band. Theorem~\ref{thm:D} lets the bottom zone go anywhere
+but keeps the rest in Lopez's band order.
+
+%======================================================================
+\section{Remarks}
+
+\begin{enumerate}[label=\arabic*.]
+\item \emph{Open ranges.} With \cite{Lop}, the Theorem~H layout ($t(k)=k+1$) is excluded for bases in
+$(1+\sqrt2,28/9)$ and $(249/74,50/3)$. The windows used here do not reach $[28/9,\,249/74]$. Some instances at the edge of this range
+have solutions: $\SW(1,250,A)$ for $A=77,\dots,80$, which correspond to offsets between about $3.11$ and $3.29$.
+The instances $\SW(1,250,75)$ and $\SW(1,250,76)$ were not run to completion. Larger windows would be needed, and instances
+with $W_0=300$ in this range ran for hours without a verdict.
+Above $50/3$ the windows are thin; Lopez reports that thin windows are solvable in all cases his solver
+finished \cite{Lop}.
+\item \emph{Geneson's layout} ($t\equiv1$). Here the ratio is only $a^4$, so each window instance with $u_0\ge2$
+covers a narrow range of bases. Near $a=3.2$ and $3.3$ the analogous instances $\SW(2,210,66)$ and $\SW(2,238,72)$
+have solutions. We checked each solution independently by testing every decided progression.
+\item \emph{Scale matters.} At $a=7/2$ the scale-1 windows $\SW(1,150,43)$ and $\SW(2,151,43)$ of the
+$t\equiv1$ layout are solvable, but the scale-2 window $\SW(2,300,86)$ is not. A base survives only if every
+instance its clean windows contain is solvable. Testing a single scale can therefore be misleading, as Lopez
+also noted.
+\end{enumerate}
+
+\section*{Acknowledgments and use of AI}
+This note builds directly on Alex Lopez's paper and Lean repositories \cite{Lop,LopLean}. They define the
+layouts, the window problem and the bottom-zone obstructions studied here, and they are themselves the product of
+AI-assisted work, as \cite{Lop} explains. The computations, the encoders, the proof checker, the Lean proofs
+and a first draft of this note were produced with substantial assistance from Claude (Anthropic), an AI model,
+working under the author's direction. The author takes responsibility for the content. The computer-checked
+parts were verified as described in Sections~\ref{sec:cert} and~\ref{sec:lean}; the hand proofs have not been
+refereed.
+
+\section*{Code and data}
+The ancillary files contain everything needed to reproduce the results:
+\begin{itemize}
+\item the encoders \texttt{sw.py} and \texttt{sw\_enc2.py};
+\item \texttt{mkproof.py}, which writes the formula, the variable map and the proof;
+\item the checkers \texttt{rupcheck.c} (version~1), \texttt{rupcheck2.c} (version~2) and \texttt{rupcheck\_range.c} (ranges);
+\item \texttt{compare\_lite.py} and \texttt{window\_check.py};
+\item the Lean files \texttt{Base72.lean} and \texttt{Base72Binary.lean};
+\item the logs of all runs, and a README with the exact commands and hashes.
+\end{itemize}
+The proofs themselves (up to 922\,MB each) are not included; they can be regenerated deterministically.
+
+\begin{thebibliography}{99}
+
+\bibitem{Ade} S.~Adenwalla, \emph{Avoiding monotone arithmetic progressions in permutations of integers},
+Discrete Math.\ \textbf{347} (2024), no.~11, 114183; arXiv:2211.04451.
+
+\bibitem{cadical} A.~Biere, K.~Fazekas, M.~Fleury and M.~Heisinger, \emph{CaDiCaL, Kissat, Paracooba, Plingeling
+and Treengeling entering the SAT Competition 2020}, in: Proc.\ SAT Competition 2020, Univ.\ Helsinki, Dept.\ of
+Computer Science Report Series B, B-2020-1, 2020, 51--53.
+
+\bibitem{EP195} T.~F.~Bloom, \emph{Erd\H{o}s Problem \#195}, \url{https://www.erdosproblems.com/195}.
+
+\bibitem{DEGS} J.~A.~Davis, R.~C.~Entringer, R.~L.~Graham and G.~J.~Simmons, \emph{On permutations containing no
+long arithmetic progressions}, Acta Arith.\ \textbf{34} (1977), 81--90.
+
+\bibitem{lean4} L.~de~Moura and S.~Ullrich, \emph{The Lean~4 theorem prover and programming language}, in:
+Automated Deduction -- CADE~28, Lecture Notes in Comput.\ Sci.\ \textbf{12699}, Springer, 2021, 625--635.
+
+\bibitem{Gen19} J.~Geneson, \emph{Forbidden arithmetic progressions in permutations of subsets of the integers},
+Discrete Math.\ \textbf{342} (2019), 1489--1491.
+
+\bibitem{Gen26} J.~Geneson, \emph{Density bounds for permutations avoiding monotone arithmetic progressions},
+arXiv:2608.12604, 2026.
+
+\bibitem{Ho} B.~S.~Ho, \emph{A 4AP-free permutation of the positive integers}, arXiv:2609.12780, 2026.
+
+\bibitem{pysat} A.~Ignatiev, A.~Morgado and J.~Marques-Silva, \emph{PySAT: A Python toolkit for prototyping with
+SAT oracles}, in: Theory and Applications of Satisfiability Testing -- SAT 2018, Lecture Notes in Comput.\ Sci.\
+\textbf{10929}, Springer, 2018, 428--437.
+
+\bibitem{Lop} A.~Lopez (with Claude), \emph{Monotone arithmetic progressions in lists of the integers: partial
+results on Erd\H{o}s problems \#195 and \#197}, draft of 12 November 2026 with addenda of 16 November 2026,
+\url{https://github.com/Alex-lop/erdos-195-197-paper}.
+
+\bibitem{LopLean} A.~Lopez, \emph{erdos-195-valuation-bands} (Lean~4 formalization of Theorems~G, H, Z1, Z3,
+Z3$'$), \url{https://github.com/Alex-lop/erdos-195-valuation-bands}, commit \texttt{a2da7af}.
+
+\bibitem{mathlib} The mathlib Community, \emph{The Lean mathematical library}, in: Proc.\ 9th ACM SIGPLAN Int.\
+Conf.\ on Certified Programs and Proofs (CPP 2020), ACM, 2020, 367--381.
+
+\bibitem{cakelpr} Y.~K.~Tan, M.~J.~H.~Heule and M.~O.~Myreen, \emph{cake\_lpr: Verified propagation redundancy
+checking in CakeML}, in: Tools and Algorithms for the Construction and Analysis of Systems -- TACAS 2021, Lecture
+Notes in Comput.\ Sci.\ \textbf{12652}, Springer, 2021, 223--241.
+
+\bibitem{drat} N.~Wetzler, M.~J.~H.~Heule and W.~A.~Hunt~Jr., \emph{DRAT-trim: Efficient checking and trimming
+using expressive clausal proofs}, in: Theory and Applications of Satisfiability Testing -- SAT 2014, Lecture
+Notes in Comput.\ Sci.\ \textbf{8561}, Springer, 2014, 422--429.
+
+\end{thebibliography}
+\end{document}

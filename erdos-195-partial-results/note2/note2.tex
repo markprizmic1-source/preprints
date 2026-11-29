@@ -1,0 +1,533 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[hyphens]{url}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\renewcommand{\thetheorem}{\Alph{theorem}}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{corollary}[lemma]{Corollary}
+\newtheorem{proposition}[lemma]{Proposition}
+\newtheorem{question}[lemma]{Question}
+\theoremstyle{definition}
+\newtheorem{definition}[lemma]{Definition}
+\newtheorem{remark}[lemma]{Remark}
+\theoremstyle{plain}
+
+\setlength{\emergencystretch}{1.5em}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\SW}{\mathrm{SW}}
+\newcommand{\SV}{\mathrm{SEAMV}}
+\newcommand{\bef}{\prec}
+\newcommand{\topx}{\operatorname{top}}
+\newcommand{\stage}{\operatorname{stage}}
+
+\title[Seams, layouts and the single-negative condition]{Seam obstructions, Geneson's layout,\\ and the single-negative condition in Erd\H{o}s Problem \#195}
+\author{Mark Vladimir Prizmic}
+\email{markvprizmic@alumni.ucla.edu}
+\date{DRAFT, 28 November 2026}
+\subjclass[2020]{05A05, 11B25, 68V15}
+\keywords{monotone arithmetic progressions, permutations of the integers, Erd\H{o}s problems, SAT certificates, DRAT}
+
+\begin{document}
+
+\begin{abstract}
+Erd\H{o}s Problem \#195 asks whether the integers can be listed with no monotone 4-term arithmetic progression.
+This note continues our earlier note on Lopez's band layouts. We introduce a \emph{seam problem}, which keeps the
+progressions with two terms in already-listed blocks that Lopez's window problem discards, and certify the
+smallest unsolvable instance: no list without monotone 4-term progressions lists $[-7,0]$ before $[1,7]$ before
+$[8,35]$, nor any affine image of this pattern. Combining seam and window certificates with an embedding of windows
+at scale two, we show that no orders inside the blocks complete Geneson's block layout (constant modulus~2) for any
+base in $(1+\sqrt2,\,16.55)$. We determine which seam instances an alternating block layout must solve in terms of
+its consecutive block ratios. On the infinitary side we prove a \emph{single-negative condition}: in any list of
+$\Z$ without monotone 4-term progressions, for each $u\ge1$ only finitely many $y\ge0$ have $y,2y+u,3y+2u$ listed in
+increasing order, and all of them precede every $y$ with these listed in decreasing order. We also record a
+compactness reformulation, a restriction lemma, and a two-stage 2-adic order with no monotone 4-term
+progression. Computational evidence on thin windows is reported separately and clearly marked. Nothing here
+decides Problem \#195.
+\end{abstract}
+
+\maketitle
+
+%======================================================================
+\section{Introduction}
+
+A \emph{list} of $\Z$ is a bijection $f\colon\N\to\Z$; we write $x\bef y$ when $x$ is listed before $y$. A
+progression $x,x+d,\dots,x+(k-1)d$ ($d\ne0$) is \emph{monotone} if it is listed in increasing or in decreasing
+order of its index. A list is \emph{good} if it has no monotone 4-term progression. Problem \#195~\cite{EP195}
+asks whether a good list of $\Z$ exists; the answer to the original question (the largest $k$ that every list
+must contain monotonically) is $3$ if so and $4$ otherwise \cite{DEGS,Ade}. For the positive integers a good list
+exists \cite{Ho}.
+
+Lopez \cite{Lop} lists $\Z$ in \emph{band layouts} and introduced the \emph{window problem} $\SW(u,w,A)$. In
+\cite{Pri1} we proved an exact rescaling lemma and used certified window instances to rule out Lopez's Theorem~H
+layout for bases in $(249/74,\,50/3)$, and Geneson's layout \cite{Gen26} (constant modulus 2, Lopez's Theorem~G)
+for bases in $[150^{1/4},\,60/17)$. We use the notation and the results of \cite{Pri1} freely; in particular
+Definition~2.1 ($\SW$), Lemma~2.2, Lemma~2.4 (exact rescaling), Corollary~2.5, Lemma~2.6 and Lemma~3.2 (clean
+windows) there, and equation~(2) there for stages.
+
+\subsection{Results}
+Labels: \emph{certified} means a DRAT proof checked by an independent checker against a formula produced
+identically by two separately written encoders, as in \cite[\S5]{Pri1}; \emph{proved} means a hand proof given
+here; \emph{evidence} means solver output or search results that are not certified.
+
+\begin{theorem}[certified]\label{thm:seam}
+There is no order of $[8,35]$ that has no monotone 4-term progression and lists $3p+2q$ before $2p+q$ for all
+integers $p\in[1,7]$, $q\in[0,7]$ with $2p+q\ge8$ and $3p+2q\le35$. Consequently, for every $c\in\Z$ and
+$M\ge1$, no good list of $\Z$ lists every element of $c+M\cdot[-7,0]$ before every element of $c+M\cdot[1,7]$,
+and every element of $c+M\cdot[-7,7]$ before every element of $c+M\cdot[8,35]$. The same holds for every $M\ne0$.
+\end{theorem}
+
+\begin{theorem}\label{thm:G}
+Let $a\in(1+\sqrt2,\,16.55)$. Every list of $\Z$ that follows the band layout with base $a$ and constant schedule
+$t\equiv1$ (Geneson's layout without truncation) contains a monotone 4-term progression.
+\end{theorem}
+
+Theorem~\ref{thm:G} closes the range $[28/9,\,200^{1/4}]$ (with $200^{1/4}\approx3.7606$) that \cite{Lop} leaves open for this layout, apart from what
+\cite{Pri1} covered. It rests on certificates of ours and of Lopez, and on the hand proofs below.
+
+Section~\ref{sec:reading} determines exactly which seam instances a layout that alternates negative and positive
+blocks must solve (Proposition~\ref{prop:reading}). This explains why layouts with one small and one huge
+consecutive ratio, such as Theorem~H, are much more constrained than \emph{balanced} ones, and it leads to a
+question (Question~\ref{conj:n0}) whose positive answer, in a suitable finite form, would rule out Theorem~H at
+every base.
+
+\begin{theorem}[proved]\label{thm:NC}
+Let $f$ be a good list of $\Z$ and $u\ge1$. Put
+$I_u=\{y\ge0:\ y\bef 2y+u\bef 3y+2u\}$ and $J_u=\{y\ge0:\ 3y+2u\bef 2y+u\bef y\}$. Then $I_u$ is finite, and
+every element of $I_u$ is listed before $-u$, which is listed before every element of $J_u$. The same holds for
+the list $x\mapsto -x$ of $\Z$.
+\end{theorem}
+
+Sections~\ref{sec:infinite} and~\ref{sec:twostage} contain the compactness lemma, the restriction lemma and the
+two-stage lemma. Section~\ref{sec:evidence} reports computations on thin windows, clearly marked as evidence.
+
+%======================================================================
+\section{The seam problem}\label{sec:seam}
+
+\begin{definition}\label{def:seamv}
+Let $1\le NK\le X$ and $1\le PK\le Y$ be integers. Put $S_0=\{0\}$, $W_1=\{-y: 1\le y<NK\}$, $W_2=\{y:1\le y<PK\}$,
+$W_3=\{-y:NK\le y<X\}$, $W_4=\{y: PK\le y<Y\}$ and $S=S_0\cup W_1\cup\dots\cup W_4$. A \emph{solution} of
+$\SV(NK,PK,X,Y)$ is a total order of $S$ in which $S_0,W_1,W_2,W_3,W_4$ appear in this order (every element of an
+earlier set precedes every element of a later one) and no 4-term progression with all four terms in $S$ is
+monotone.
+\end{definition}
+
+Progressions with a term outside $S$ are ignored, so $\SV$ is a relaxation; unlike $\SW$ it keeps the
+progressions with two or three terms in earlier blocks.
+
+\begin{lemma}\label{lem:seamrelax}
+Let $f$ be a good list of $\Z$, $N\ge1$, and let $\sigma_0=\{0\}$, $\sigma_1,\dots,\sigma_4$ be the sets $N\cdot S_0$,
+$N\cdot W_1,\dots,N\cdot W_4$ of Definition~\ref{def:seamv}. If every element of $\sigma_i$ precedes every element of
+$\sigma_j$ for $i<j$, then $\SV(NK,PK,X,Y)$ has a solution. If $(NK,PK,X',Y')$ has $NK\le X'\le X$ and $PK\le Y'\le Y$,
+a solution of $\SV(NK,PK,X,Y)$ restricts to one of $\SV(NK,PK,X',Y')$.
+\end{lemma}
+
+\begin{proof}
+Order $S$ by $y\mapsto Ny$ under $f$. Since $y\mapsto Ny$ maps progressions to progressions, a monotone progression in
+$S$ would give one in $f$. The second claim holds because deleting elements only deletes constraints.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:seam}]
+The first statement is a certified unsatisfiable formula (Section~\ref{sec:cert}). For the second, suppose $f$ is
+good and lists the sets as stated; write $x_j=c+Mj$. For $p\in[1,7]$, $q\in[0,7]$ the terms $x_{-q},x_p,x_{2p+q},
+x_{3p+2q}$ form a progression (the indices have common difference $p+q$). If $2p+q\ge8$ and $3p+2q\le35$ then
+$x_{-q}\bef x_p\bef x_{2p+q}$ by hypothesis, so $x_{2p+q}\bef x_{3p+2q}$ would make the progression monotone.
+Hence $x_{3p+2q}\bef x_{2p+q}$. The order induced on the indices $[8,35]$ has no monotone progression (it comes from
+$f$) and satisfies all the listed precedences, contradicting the first statement. Nothing here uses the sign of $M$.
+\end{proof}
+
+\begin{remark}
+The first statement is equivalent to the unsolvability of a 28-element ordering problem; it implies
+that $\SV(8,8,8,36)$ has no solution, which we had certified earlier. It contains no negative numbers once $c$ is
+large, so every good list of $\N$, such as Ho's \cite{Ho}, obeys it as well. On its own it can therefore
+not decide Problem \#195 (see also Lemma~\ref{lem:R}).
+\end{remark}
+
+\begin{proposition}[seam-moment lemma; proved]\label{prop:moment}
+Let $f$ be a good list of $\Z$, $M\ge1$, $c_0\in\Z$ and $t_1\le t_2$ positions. Let $E$ be the set of integers
+that are
+\begin{itemize}
+\item in $(c_0-8M,\,c_0]$ and listed after position $t_1$, or
+\item in $(c_0,\,c_0+7M]$ and listed at or before $t_1$ or after $t_2$, or
+\item in $(c_0+7M,\,c_0+35M]$ and listed at or before $t_2$.
+\end{itemize}
+Then $|E|\ge M$.
+\end{proposition}
+
+\begin{proof}
+For each of the $M$ residues $c\in(c_0-M,\,c_0]$ put $x_j=c+Mj$. Then $x_{-7},\dots,x_0\in(c_0-8M,c_0]$,
+$x_1,\dots,x_7\in(c_0,c_0+7M]$ and $x_8,\dots,x_{35}\in(c_0+7M,c_0+35M]$. These $M$ progressions are disjoint. If
+$|E|<M$, one of them contains no element of $E$; for it, every $x_j$ with $j\le0$ is listed by $t_1$, every $x_j$
+with $1\le j\le7$ in $(t_1,t_2]$, and every $x_j$ with $j\ge8$ after $t_2$, contradicting Theorem~\ref{thm:seam}.
+\end{proof}
+
+So at every position and every scale, a positive proportion (at least $1/43$ of the $43M$ integers involved) of
+any good list must be listed out of ``block order''.
+
+%======================================================================
+\section{Which seams a layout must solve}\label{sec:reading}
+
+\begin{definition}
+Let $N\ge1$. A list $f$ has \emph{alternating blocks on $N\Z$ with tops} $0<\nu_0<\nu_1<\cdots$ and
+$0<\pi_0<\pi_1<\cdots$ if, with $\nu_{-1}=\pi_{-1}=0$,
+\[N_k=N\Z\cap(-\nu_k,\,-\nu_{k-1}],\qquad P_k=N\Z\cap[\pi_{k-1},\,\pi_k)\setminus\{0\},\]
+$f$ lists $0$ before every other element of $N\Z$, and lists $N_0,P_0,N_1,P_1,\dots$ in this order. The
+\emph{consecutive ratios} at stage $k$ are $r_1=\pi_k/\nu_k$ and $r_2=\nu_{k+1}/\pi_k$.
+\end{definition}
+
+\begin{proposition}[proved]\label{prop:reading}
+Let $\SV(n,P,n,Y)$ have no solution, where $n\ge2$. Let $f$ have alternating blocks on $N\Z$ with tops
+$(\nu_k),(\pi_k)$, and suppose that for infinitely many $k$:
+\begin{enumerate}[label=(\alph*)]
+\item $\pi_k/\nu_k=r$ for a fixed $r\in\bigl((P-1)/n,\ P/(n-1)\bigr)$;
+\item $\nu_k>n\cdot\max(\nu_{k-1},\pi_{k-1})$;
+\item $(n-1)\,\pi_{k+1}\ge Y\nu_k$;
+\end{enumerate}
+and that $\nu_k/N\to\infty$ along these $k$. Then $f$ is not good. The same holds with the roles of negatives and
+positives exchanged (apply the result to $x\mapsto-x$).
+\end{proposition}
+
+\begin{proof}
+Put $\delta=\min\bigl(\tfrac1{n-1},\tfrac r{P-1}\bigr)-\max\bigl(\tfrac1n,\tfrac rP\bigr)$, which is positive by (a) and $P\ge2$,
+exactly as in \cite[Lemma~2.6]{Pri1}. Choose such a $k$ with $\delta\nu_k\ge N$. The half-open interval
+$\bigl[\max(\tfrac1n,\tfrac rP)\nu_k,\ \min(\tfrac1{n-1},\tfrac r{P-1})\nu_k\bigr)$ has length $\delta\nu_k\ge N$,
+so it contains a multiple $M$ of $N$. Then $n-1<\nu_k/M\le n$ and, since $\pi_k=r\nu_k$, $P-1<\pi_k/M\le P$; so
+$\lceil\nu_k/M\rceil=n$ and $\lceil\pi_k/M\rceil=P$. By (b), $M\ge\nu_k/n>\max(\nu_{k-1},\pi_{k-1})$, so no nonzero
+multiple of $M$ lies in $N_j$ or $P_j$ for $j<k$. Hence, for $y\ge1$: $-My\in N_k$ iff $My<\nu_k$ iff $y<n$;
+$My\in P_k$ iff $y<P$; and $My\in P_{k+1}$ whenever $P\le y<Y$, because $My\ge\pi_k$ and
+$My<YM\le Y\nu_k/(n-1)\le\pi_{k+1}$ by (c). So the multiples $M\cdot S_0$, $M\cdot W_1$, $M\cdot W_2$, $M\cdot W_4$ of
+$\SV(n,P,n,Y)$ (here $W_3=\emptyset$) lie in $\{0\}$, $N_k$, $P_k$, $P_{k+1}$, which $f$ lists in this order. By
+Lemma~\ref{lem:seamrelax} (with $N$ replaced by $M$), $\SV(n,P,n,Y)$ would have a solution.
+\end{proof}
+
+In words: at a seam with consecutive ratios $(r_1,r_2)$, the layout must solve $\SV(n,r_1n,\cdot,\cdot)$ for every
+$n$ up to about $\nu_k/\max(\nu_{k-1},\pi_{k-1})$, which is the ratio of the previous seam.
+
+\begin{lemma}[blocks of the band layouts]\label{lem:tops}
+Let $a>1$.
+\begin{enumerate}[label=(\roman*)]
+\item For $t\equiv1$ and $N=2$, every list that follows the band layout $(a,t)$ has alternating blocks on $2\Z$ with
+$\nu_k=a^{4k+2}$ and $\pi_k=a^{4k+3}$.
+\item For a non-decreasing schedule $t$, $s\ge1$ and $N=m_{s+1}=2^{t(s+1)}$, the multiples of $N$ that are $0$ or lie in
+the bands of stages $\le s$ form alternating blocks with $\nu_k=a^{L(k)+m_{k+1}}$, $\pi_k=a^{L(k)+m_{k+1}+1}$
+$(k\le s)$, listed in this order, and every positive multiple of $N$ in $[\pi_s,\ a^{L(s+1)+m_{s+2}+1})$ lies in the
+band $B^+_{s+1}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+This is the computation in the proof of \cite[Lemma~3.2]{Pri1}. For $x\in N\Z$ and $k\le s$ (in (i): all $k$) we have
+$\rho_{t(k+1)}(x)=0$, so $\topx_k(x)=L(k)+m_{k+1}$ for $x<0$ and $L(k)+m_{k+1}+1$ for $x>0$; by
+\cite[(2)]{Pri1} a negative $x$ has stage $k$ iff $\nu_{k-1}\le|x|<\nu_k$ and a positive $x$ iff
+$\pi_{k-1}\le x<\pi_k$. The bands are listed $B_0^-,B_0^+,B_1^-,\dots$. In (i), $L(k)=4k$ and $m=2$. For the last claim
+of (ii): a positive $x\in N\Z$ with $x\ge\pi_s=a^{\topx_s(x)}$ has stage $>s$, and $\topx_{s+1}(x)\ge
+L(s+1)+m_{s+2}+1$, so $x<a^{L(s+1)+m_{s+2}+1}$ gives stage $s+1$.
+\end{proof}
+
+\begin{corollary}[proved]\label{cor:layouts}
+Suppose $\SV(n,P,n,Y)$ has no solution, $n\ge2$, and $a\in\bigl((P-1)/n,\,P/(n-1)\bigr)$.
+\begin{enumerate}[label=(\roman*)]
+\item If $n<a^3$ and $Y\le(n-1)a^5$, no list following the layout $(a,t\equiv1)$ is good.
+\item If $t$ is non-decreasing and unbounded (for example Theorem~H, $t(k)=k+1$), no list following $(a,t)$ is good.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(i) By Lemma~\ref{lem:tops}(i), $r=\pi_k/\nu_k=a$, $\nu_k/\max(\nu_{k-1},\pi_{k-1})=a^{4k+2}/a^{4k-1}=a^3>n$,
+$\pi_{k+1}/\nu_k=a^5$, and $\nu_k/2\to\infty$; apply Proposition~\ref{prop:reading}. (ii) Use stage $s$ and
+$N=m_{s+1}$ in Lemma~\ref{lem:tops}(ii): $\pi_s/\nu_s=a$, $\nu_s/\pi_{s-1}=a^{m_s+m_{s+1}-1}$, and
+$a^{L(s+1)+m_{s+2}+1}/\nu_s=a^{m_{s+1}+m_{s+2}+1}$, which replaces $\pi_{k+1}$ in (c); since $m_s\to\infty$, the bounds on $n$ and $Y$ hold for all large $s$.
+Finally $\nu_s/m_{s+1}=a^{L(s)}\cdot a^{m_{s+1}}/m_{s+1}\ge a^{2s}\,e\ln a\to\infty$. The proof of
+Proposition~\ref{prop:reading} uses only the blocks at stages $\le s$ and the stated part of $B^+_{s+1}$.
+\end{proof}
+
+\begin{remark}[balanced layouts]
+If a layout has consecutive ratios $r_1\approx r_2\approx a$ (for instance one residue class with
+$N_k=-[a^{2k-2},a^{2k})$ and $P_k=[a^{2k-1},a^{2k+1})$), Proposition~\ref{prop:reading} only asks for $n<a$. For
+Theorem~H it asks for all $n$, and for Geneson's layout for $n<a^3$.
+\end{remark}
+
+Let $n_0(a)$ be the least $n$ such that $\SV(n,\lceil an\rfloor,n,3\lceil an\rfloor+2n)$ has no solution
+($\lceil\cdot\rfloor$ = nearest integer). Solver data for six values of $a$ (Table~\ref{tab:n0}, evidence only)
+raise the following question.
+
+\begin{question}\label{conj:n0}
+Is $n_0(a)$ finite for every $a>1$? Is it of order $a$?
+\end{question}
+
+The data are thin. Solvability is not monotone in $n$: at $a=2$ the instances with $n=10$ and $n=12$ have no
+solution (solver verdicts) while $n=11$ has one. At $a=4$ we only know $n_0(4)>22$. In the range we could test,
+$n_0(a)/a$ lies between about $5$ and $8$, but we do not regard this as strong evidence for a linear law.
+
+By Corollary~\ref{cor:layouts}(ii) (with interval and rounding details as in Proposition~\ref{prop:reading}), a
+positive answer to a suitable finite form of Question~\ref{conj:n0} at a base $a$ would rule out the Theorem~H layout at that base,
+including bases above $50/3$, which windows have not reached.
+
+\begin{table}[t]\centering\small
+\begin{tabular}{@{}lll@{}}\toprule
+$a$ & solver verdicts for $n$ ($S$ = solution found and checked, $U$ = solver says none) & $n_0(a)$ \\ \midrule
+1 & $6,7$: S; $8$: U & 8 \\
+1.5 & $6$--$10$: S; $11,12$: U & 11\\
+2 & $6$--$9$: S; $10$: U; $11$: S; $12$: U & 10\\
+2.5 & $8$--$12$: S; $13,14,16$: U & 13\\
+3 & $10$--$17$: S; $18,20$: U & 18\\
+4 & $10,14,18,22$: S; $26$: no verdict & $>22$\\ \bottomrule
+\end{tabular}
+\medskip
+\caption{Data for Question~\ref{conj:n0} (CaDiCaL verdicts, not certified; solutions checked by brute
+force).}\label{tab:n0}
+\end{table}
+
+%======================================================================
+\section{Proof of Theorem \ref{thm:G}}\label{sec:G}
+
+\begin{lemma}[translation]\label{lem:trans}
+For integers $u<w$ and $A\ge1$, $\SW(u,w,A)$ and $\SW(u-1,w-1,A+1)$ are isomorphic via $x\mapsto x-1$. In
+particular $\SW(2,W,A)$ has a solution iff $\SW(1,W-1,A+1)$ does.
+\end{lemma}
+
+\begin{proof}
+The translation maps $(-A,u)$ onto $(-A-1,u-1)$, $[u,w)$ onto $[u-1,w-1)$, and the complement onto the complement;
+it maps progressions to progressions. Being decided and being monotone depend only on these memberships and on the
+order of the window, so solutions correspond.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:G}]
+Let $f$ follow $(a,t\equiv1)$. We cover $(1+\sqrt2,16.55)$ by four overlapping ranges, numbered (1), (2), (3), (5).
+
+\emph{(1) $a\in(1+\sqrt2,\,28/9)$:} Lopez \cite[\S4]{Lop}.
+
+\emph{(5) $a\in(200^{1/4},\,16.55)$, where $200^{1/4}\approx3.7606$:} Lopez's dead band \cite[\S4]{Lop}. It applies to a
+clean window only when its ratio is at least $200$ (and its top is large, which holds for large $s$), and the
+window offset lies in $[3.704,16.55]$. Here the ratio is $a^4$ and the offset is $a$, so it gives exactly
+$a^4\ge200$, $a\le16.55$. (Lopez states the excluded range as $(3.75,16.55)$; for this layout his hypothesis
+$a^4\ge200$ starts only at $3.7606$, so we do not use $(3.75,3.7606)$ from \cite{Lop}.)
+
+\emph{(2) $a\in(3.100,\,3.579)$:} We apply Corollary~\ref{cor:layouts}(i) to the three certified unsolvable instances
+$\SV(20,P,20,Y)$ with $(P,Y)=(63,229)$, $(64,233)$ and $(68,245)$ (Table~\ref{tab:seams}). Their intervals
+$((P-1)/20,\,P/19)$ are $(3.1,\,3.3157)$, $(3.15,\,3.3684)$ and $(3.35,\,3.5789)$, with union
+$(3.1,\,3.5789)$. The conditions hold: $20<a^3$ because $a>3.1>20^{1/3}$, and $Y\le245<19\cdot3.1^5$.
+
+\emph{(3) $a\in(3.4247,\,3.7606]$:} By \cite[Lemma~3.2]{Pri1} the layout has, for every $s\ge1$, the clean window
+$(u,w,A)=(a^{4s-1},a^{4s+3},a^{4s+2})$ on $2\Z$, with offset $a$ and ratio $R=a^4$. By Lemma~\ref{lem:trans} and the
+certified unsolvable instances of \cite[Theorem~A]{Pri1}, the instances $\SW(2,W_0,A_0)$ in Table~\ref{tab:G} have no
+solution. For each, $a\in\bigl((W_0-1)/A_0,\,W_0/(A_0-1)\bigr)$ and $W_0/2\le a^4\le W_0-1$ hold on the stated
+interval, so \cite[Lemma~2.6(ii) and Corollary~2.5]{Pri1} give (Lemma~2.6(ii) there is stated for $u_0=2$, with
+exactly the condition $W_0/2\le R\le W_0-1$, and Corollary~2.5 for general $u_0$) a monotone 4-term progression (since $A=a^{4s+2}\to\infty$).
+The intervals overlap consecutively and cover $(3.4247,\,3.7606]$.
+
+\emph{Overlaps.} Range (2) meets (3) ($3.4247<3.5789$). Range (3) is closed at $200^{1/4}$ and (5) is open there, so
+together they cover $(3.4247,16.55)$ with no gap; the endpoint $a=200^{1/4}$ itself lies in the last row of
+Table~\ref{tab:G}, whose offset interval $(3.7037,3.7925)$ contains it and whose condition $a^4\le200$ holds with
+equality allowed. Finally (1) meets (2) since $28/9>3.1$.
+\end{proof}
+
+\begin{table}[t]\centering\footnotesize
+\begin{tabular}{@{}llll@{}}\toprule
+certified \cite{Pri1} & used as & $a$-range from the offset & extra condition\\ \midrule
+$\SW(1,250,74)$ & $\SW(2,251,73)$ & $(250/73,\ 251/72)\approx(3.4247,3.4861)$ & --- \\
+$\SW(1,250,73)$ & $\SW(2,251,72)$ & $(250/72,\ 251/71)\approx(3.4722,3.5352)$ & --- \\
+$\SW(1,250,72)$ & $\SW(2,251,71)$ & $(250/71,\ 251/70)\approx(3.5211,3.5857)$ & --- \\
+$\SW(1,250,71)$ & $\SW(2,251,70)$ & $(250/70,\ 251/69)\approx(3.5714,3.6377)$ & --- \\
+$\SW(1,200,56)$ & $\SW(2,201,55)$ & $(200/55,\ 201/54)\approx(3.6364,3.7222)$ & --- \\
+$\SW(1,200,55)$ & $\SW(2,201,54)$ & $(200/54,\ 201/53)\approx(3.7037,3.7925)$ & $a\le200^{1/4}\approx3.7606$\\
+\bottomrule\end{tabular}
+\medskip
+\caption{Windows at scale $u_0=2$ for Geneson's layout. For $W_0=251$ the condition on $a^4$ is
+$a\in[3.347,3.976]$; for $W_0=201$ it is $a\in[3.166,3.7606]$. (Also $\SW(2,300,86)$ \cite[Thm.~C]{Pri1}
+covers $[3.4996,3.5294)$.)}\label{tab:G}
+\end{table}
+
+\begin{remark}
+In \cite{Pri1} we wrote that the windows with $W_0=200,250$ do not apply to Geneson's layout; that is true at scale
+$u_0=1$ only. At scale $u_0=2$ they apply through Lemma~\ref{lem:trans}. We checked the embedding numerically with
+exact rational arithmetic at $a=18/5$ ($k=2$, $M=2622$), $a=73/20,11/3,37/10$ ($k=2$) and $a=15/4$ ($k=1$, $M=26$):
+the multiples $2My$ fall into the predicted bands with no mismatch.
+\end{remark}
+
+%======================================================================
+\section{The single-negative condition and two infinitary lemmas}\label{sec:infinite}
+
+\begin{proof}[Proof of Theorem~\ref{thm:NC}]
+For $y\ge0$ and $u\ge1$ the integers $-u,\ y,\ 2y+u,\ 3y+2u$ form a progression with difference $y+u$. If
+$y\in I_u$ and $-u\bef y$, it is listed in increasing order; so $y\bef -u$. If $y\in J_u$ and $y\bef-u$, it is
+listed in decreasing order; so $-u\bef y$. Thus every element of $I_u$ precedes $-u$, which precedes every element
+of $J_u$. Since $f$ is a list (every element has finitely many predecessors), $I_u$ is finite. For the mirrored
+statement apply the same argument to the list $i\mapsto -f(i)$, which is again good.
+\end{proof}
+
+\begin{remark}
+A 4-term progression with exactly one negative term has the negative term at an end; ordering it by value it is
+$-u,y,2y+u,3y+2u$ with $y\ge0$. So Theorem~\ref{thm:NC} uses all such progressions. If no good list of $\N_0$
+satisfies the conclusion for all $u$, the answer to Problem \#195 is $4$; we do not know whether such lists exist.
+The conclusion alone is easy to satisfy by lists that are not good (e.g.\ $0$ followed by the blocks
+$[4^k,4^{k+1})$ in decreasing order), so any use of it must combine it with goodness.
+\end{remark}
+
+\begin{lemma}[compactness; proved]\label{lem:C}
+For $F,G\colon\N\to\N$ let $\Omega(F,G)$ be the set of good lists $f$ of $\Z$ with $|f(i)|\le F(i)$ for all $i$ and
+$f^{-1}(m)\le G(|m|)$ for all $m$. Then $\Omega(F,G)=\emptyset$ if and only if for some $n$ there is no injective
+sequence $x_0,\dots,x_{n-1}$ in $\Z$ without monotone 4-term progressions such that $|x_i|\le F(i)$ for $i<n$ and
+every $m$ with $G(|m|)<n$ occurs among $x_0,\dots,x_{G(|m|)}$. Every good list lies in some $\Omega(F,G)$.
+\end{lemma}
+
+\begin{proof}
+The finite sequences satisfying the conditions form a tree under extension, finitely branching because
+$|x_i|\le F(i)$. If it has elements at every level, K\"onig's lemma gives an infinite branch $(x_i)$. It is
+injective and has no monotone 4-term progression (each such progression is finite), and every $m$ occurs by position
+$G(|m|)$, so $i\mapsto x_i$ is a list in $\Omega(F,G)$. Conversely the initial segments of a list in $\Omega(F,G)$
+satisfy the conditions. For the last claim take $F(i)=\max_{j\le i}|f(j)|$ and
+$G(k)=\max(f^{-1}(k),f^{-1}(-k))$.
+\end{proof}
+
+So ``the answer is $4$'' is equivalent to a statement over all pairs $(F,G)$; certificates of the kind used in
+\cite{Lop,Pri1} and here (windows, seams, lag bounds) each exclude an open set of sequences, and a proof of $4$ must
+also show that every list realises one of the excluded patterns.
+
+\begin{lemma}[restriction; proved]\label{lem:R}
+If $f$ is a good list of $\Z$, $c\in\Z$ and $M\ge1$, then listing $y\in\Z$ in the order in which $f$ lists $c+My$
+is a good list of $\Z$.
+\end{lemma}
+
+\begin{proof}
+The induced order on $c+M\Z$ is a well-order of type $\omega$ (a subset of a list), and $y\mapsto c+My$ is a
+bijection onto $c+M\Z$ mapping progressions to progressions.
+\end{proof}
+
+Consequently passing to a subprogression never produces a ``tamer'' good list to which a finite certificate could
+then be applied; every obstruction used so far is invariant under such maps.
+
+%======================================================================
+\section{Two-stage 2-adic orders}\label{sec:twostage}
+
+For $x\in\Z$ let $d_j(x)$ be its $j$-th binary digit (two's complement). A \emph{preference} is a map
+$e$ from nodes $(j,r)$, $j\ge0$, $r\in\Z/2^j\Z$, to $\{0,1\}$. For $x\ne y$ let $j=\nu_2(y-x)$; then $x\equiv y
+\pmod{2^j}$ and $d_j(x)\ne d_j(y)$, and we put $x\bef_e y$ iff $d_j(x)=e(j,\,x\bmod 2^j)$. This is a linear order
+of $\Z$ (lexicographic on digit sequences with the preferred digit first at every node).
+
+\begin{lemma}\label{lem:alt}
+Let $x_i=x_0+id$ with $d=2^jo$, $o$ odd. All consecutive pairs $(x_i,x_{i+1})$ are compared at the same node
+$(j,x_0\bmod 2^j)$, and $d_j(x_i)$ alternates with $i$. In particular no order $\bef_e$ lists three consecutive
+terms $x_i,x_{i+1},x_{i+2}$ in increasing or in decreasing order.
+\end{lemma}
+
+\begin{proof}
+$x_{i+1}-x_i=2^jo$ has valuation $j$, all $x_i$ are congruent modulo $2^j$, and adding $2^jo$ flips bit $j$. So
+$x_i\bef_e x_{i+1}$ iff $d_j(x_i)=e(\eta)$ for the common node $\eta$, and since the digits alternate, the comparisons
+of consecutive pairs alternate in direction.
+\end{proof}
+
+\begin{theorem}[two-stage lemma; proved]\label{thm:twostage}
+Let $A\subseteq\Z$ and let $e$ be a preference. Order $\Z$ by listing $A$ in $\bef_e$ and then $\Z\setminus A$
+in $\bef_{1-e}$. This linear order has no monotone 4-term progression.
+\end{theorem}
+
+\begin{proof}
+Reversing a progression keeps it a progression, so it suffices to exclude $x_0\lhd x_1\lhd x_2\lhd x_3$ for a
+progression $x_i=x_0+id$, where $\lhd$ is the two-stage order. Since $A$ precedes its complement, the terms in $A$
+form an initial segment of $(x_0,x_1,x_2,x_3)$. If three consecutive terms lie in $A$ (patterns $AAAA$, $AAAC$) or in
+the complement ($ACCC$, $CCCC$), Lemma~\ref{lem:alt} is contradicted. In the remaining pattern $AACC$ we have
+$x_0\bef_e x_1$, so $d_j(x_0)=e(\eta)$, and $x_2\bef_{1-e}x_3$, so $d_j(x_2)=1-e(\eta)$, with the same node $\eta$.
+But $d_j(x_2)=d_j(x_0)$ by Lemma~\ref{lem:alt}, a contradiction.
+\end{proof}
+
+The case $A=\Z$ is the single 2-adic order; $A=$ the negative integers gives a ``two-tail'' order. These orders are
+not lists of type $\omega$, but a finite prefix followed by such an order is, and they are the natural tails for
+Kohlmeyer--Kruer-type constructions \cite{KK} on $\Z$: the theorem frees exactly the cross-sign pairs that obstruct a
+single 2-adic tail. We have not found a prefix process that keeps extending (Section~\ref{sec:evidence}).
+
+%======================================================================
+\section{Certificates}\label{sec:cert}
+
+We use the pipeline of \cite[\S5]{Pri1}: two independently written encoders, exact comparison of the clause sets
+through the variable map, CaDiCaL~1.5.3 \cite{cadical} with binary DRAT output, and our forward checker
+\texttt{rupcheck2}. Table~\ref{tab:seams} lists the seam certificates. The minimal formula of
+Theorem~\ref{thm:seam} has one variable per pair of $[8,35]$, both transitivity clauses per triple, two clauses per
+4-term progression inside $[8,35]$, and 44 unit clauses for the precedences; without the unit clauses it is
+satisfiable (a 2-adic order of $[8,35]$ has no monotone 3-term progression).
+
+\begin{table}[t]\centering\small
+\begin{tabular}{@{}lrrl@{}}\toprule
+instance & distinct clauses & lemmas & SHA-256 of proof (prefix)\\ \midrule
+minimal form (Thm.~\ref{thm:seam}) & 6\,830 & 107 & \texttt{30f181941f6b858f}\\
+$\SV(8,8,8,36)$ & 7\,094 & 1\,250 & \texttt{4c4b08e86440f426}\\
+$\SV(10,10,10,44)$ & 12\,923 & 2\,271 & \texttt{229e2f38726b0e1c}\\
+$\SV(10,20,10,80)$ & 72\,424 & 9\,255 & \texttt{bbd902cbcd74c6b8}\\
+$\SV(20,10,20,60)$ & 42\,727 & 6\,932 & \texttt{f92365d090aa7d45}\\
+$\SV(10,10,30,60)$ & 43\,159 & 4\,989 & \texttt{c500ab85189ffe85}\\
+$\SV(20,63,20,229)$ & 1\,590\,048 & 207\,053 & \texttt{65f64bd808040dc5}\\
+$\SV(20,64,20,233)$ & 1\,677\,513 & 221\,625 & \texttt{f4d5c7795042087a}\\
+$\SV(20,68,20,245)$ & 1\,932\,175 & 485\,537 & \texttt{dbe8e9d7bf6c2ecf}\\ \bottomrule
+\end{tabular}
+\medskip
+\caption{Seam certificates, all checked by \texttt{rupcheck2}. For the $\SV$ instances two encoders give identical
+clause sets. The minimal form was encoded by two independently written programs as well; their clause sets agree exactly
+(6\,830 distinct clauses) and equal the certified formula read through its variable map.}\label{tab:seams}
+\end{table}
+
+%======================================================================
+\section{Computational evidence on thin windows (not certified)}\label{sec:evidence}
+
+Everything in this section is evidence only. ``Solvable'' means a solution was found and checked by testing every
+decided progression; ``no solution'' means a solver verdict without a checked certificate.
+
+What is proved about layouts is limited. Theorem~\ref{thm:G} and \cite{Pri1} exclude Geneson's layout on
+$(1+\sqrt2,16.55)$ and the Theorem~H layout on $(249/74,50/3)$ (with \cite{Lop} below). Proposition~\ref{prop:reading}
+reduces an alternating layout to seam instances only under its condition (b), that is, for unbalanced consecutive
+ratios; it says nothing about balanced layouts. Lopez's certified lag bound excludes lists of lag ratio at most
+$9/2$ \cite{Lop}; we also have an uncertified solver verdict at $19/4$. Beyond this, the following is evidence only. A fixed window offset $\rho$ survives only if
+$\SW(1,\rho A,A)$ is solvable for every $A$, by \cite[Lemma~2.4]{Pri1}.
+
+\begin{enumerate}[label=(E\arabic*)]
+\item \emph{Thin windows up to $w=210$.} Solvable: $\SW(1,120,6)$, $\SW(1,140,7)$, $\SW(1,117,7)$, $\SW(1,150,5)$,
+$\SW(1,180,6)$, $\SW(1,160,4)$, $\SW(1,200,5)$, $\SW(1,100,2)$, $\SW(1,160,2)$ and $\SW(1,210,5)$ (offsets $\approx 17$--$80$).
+Unresolved: $\SW(1,134,8)$, $\SW(1,150,9)$, $\SW(1,160,8)$, $\SW(1,210,7)$, $\SW(1,240,8)$ (local search reaches
+1--9 violated constraints; solvers ran for hours without a verdict).
+\item \emph{Two- and three-element bottoms.} $\SW(1,n,2)$ is solvable for every $6\le n\le240$, and $\SW(1,n,3)$ for
+every $50\le n\le239$ except $n=235$ (unresolved).
+\item \emph{A profile break near $w\approx210$.} Split $[1,w)$ into 12 equal bands. Every solution found with
+$100\le w\le210$ and $A\ge4$, except two at $w=100$, lists bands $0$--$2$ and $9$--$11$ before bands $4$--$7$. With this profile imposed,
+$\SW(1,180,6)$, $\SW(1,200,5)$ and $\SW(1,210,5)$ are solvable, but the solver reports no solution for $\SW(1,210,7)$,
+$\SW(1,215,5)$, $\SW(1,210,6)$, $\SW(1,220,5)$, $\SW(1,240,5/6/8)$ and $\SW(1,300,7/10)$; for $\SW(1,210,7)$ and
+$\SW(1,220,5)$ even each half of the profile is infeasible. This concerns only the restricted problems.
+\item \emph{Thin seams.} $\SV(n,P,X,Y)$ with $P/n$ between 17 and 20 is solvable for $n\le10$ (e.g.\
+$\SV(10,170,10,530)$, and the layout-faithful $\SV(5,85,85,265)$).
+\item \emph{Structured orders fail.} Within windows, 2-adic, $p$-adic and banded tree orders, ``potential'' orders,
+and orders made of a bounded number of stages each in a 2-adic order all fail at small sizes; the number of
+stages needed grows with $w$.
+\end{enumerate}
+
+\section*{Acknowledgments and use of AI}
+This note builds on Alex Lopez's work \cite{Lop}, which defines the layouts and the window problem. The
+computations, encoders, checker and a first draft were produced with substantial assistance from Claude
+(Anthropic), an AI model, working under the author's direction. The author takes responsibility for the content.
+The hand proofs have not been refereed.
+
+\begin{thebibliography}{99}
+\bibitem{Ade} S.~Adenwalla, \emph{Avoiding monotone arithmetic progressions in permutations of integers},
+Discrete Math.\ \textbf{347} (2024), 114183; arXiv:2211.04451.
+\bibitem{cadical} A.~Biere, K.~Fazekas, M.~Fleury and M.~Heisinger, \emph{CaDiCaL, Kissat, Paracooba, Plingeling and
+Treengeling entering the SAT Competition 2020}, Proc.\ SAT Competition 2020, 51--53.
+\bibitem{EP195} T.~F.~Bloom, \emph{Erd\H{o}s Problem \#195}, \url{https://www.erdosproblems.com/195}.
+\bibitem{DEGS} J.~A.~Davis, R.~C.~Entringer, R.~L.~Graham and G.~J.~Simmons, \emph{On permutations containing no long
+arithmetic progressions}, Acta Arith.\ \textbf{34} (1977), 81--90.
+\bibitem{Gen26} J.~Geneson, \emph{Density bounds for permutations avoiding monotone arithmetic progressions},
+arXiv:2608.12604, 2026.
+\bibitem{Ho} B.~S.~Ho, \emph{A 4AP-free permutation of the positive integers}, arXiv:2609.12780, 2026.
+\bibitem{KK} Kohlmeyer and Kruer, manuscript (September 2026) and supplement,
+\url{https://github.com/alejandrozu/erdos196-counterexample}.
+\bibitem{Lop} A.~Lopez (with Claude), \emph{Monotone arithmetic progressions in lists of the integers: partial results on
+Erd\H{o}s problems \#195 and \#197}, draft of 12 November 2026 with addenda of 16 November 2026,
+\url{https://github.com/Alex-lop/erdos-195-197-paper}.
+\bibitem{Pri1} M.~V.~Prizmic, \emph{Certified window obstructions for band layouts in Erd\H{o}s Problem \#195}, preprint,
+2026.
+\end{thebibliography}
+\end{document}
