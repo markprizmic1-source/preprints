@@ -1,0 +1,79 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{url}
+\emergencystretch=3em
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\title{A numerical search for an AME(8,4) state:\\ a 34-of-35 near miss and stabilizer-type obstructions}
+\author{Mark Vladimir Prizmic\\ \small\texttt{markvprizmic@alumni.ucla.edu}}
+\date{30 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Whether an absolutely maximally entangled state of eight ququarts, AME(8,4), exists is the first open case of the AME existence table (Open Quantum Problems, Problem 35). Stabilizer states over $\mathbb F_4$, over $\mathbb Z_4$, and qubit-pair ($\mathbb F_2$-additive) stabilizer states are already excluded, so any AME(8,4) state must be non-stabilizer. We report a negative but systematic numerical search. Our main method combines a partial stabilizer group with a numerically optimized logical state. It reliably finds and verifies AME(6,4) states, where plain random-start optimization fails in 80 of 80 runs. For eight ququarts, every method we tried stalls at an integer floor. The best state found is maximally entangled across 34 of the 35 balanced bipartitions, with total defect exactly $3$. When the failing cut is penalized, the defect moves to another cut instead of disappearing. Annealing over all qubit-pair stabilizer states (in graph form) reaches only defect $6$, and over $\mathbb Z_4$ graph states only $13$. We also give a short argument that \emph{hybrid} graph states, mixing $\mathbb Z_4$ and $\mathbb Z_2^2$ local groups, can never be AME(8,4). States invariant under $\mathrm{PSL}(2,7)$ or $\mathrm{AGL}(1,8)$ do worse. None of this decides existence; the data and code are provided for others.
+\end{abstract}
+
+\section{Setting}
+A pure state $|\psi\rangle\in(\mathbb C^4)^{\otimes8}$ is AME(8,4) if every 4-party reduction is maximally mixed. Equivalently, for each of the 35 balanced cuts $S|S^c$ (with $0\in S$), the $256\times256$ reshaping $M_S$ of $\psi$ is proportional to a unitary. We measure the failure by the \emph{defect}
+\[
+E(\psi)=\sum_{S}\big(256\,\mathrm{Tr}\,\rho_S^2-1\big)\ \ge0,
+\]
+which vanishes exactly for AME states. For a stabilizer state, each cut contributes $|G_S|-1$, where $G_S$ is the subgroup of stabilizer elements supported on $S$; so the defect is an integer.
+
+Known exclusions: no stabilizer AME(8,4) exists over $\mathbb F_4$, over $\mathbb Z_4$, or as an $\mathbb F_2$-additive (qubit-pair) code, by Ball, Moreno and Simoens and the independent reproductions cited in the repository. Shadow and linear-programming bounds do not exclude $[[8,0,5]]_4$.
+
+\section{Methods}
+\begin{enumerate}
+\item \textbf{Partial-stabilizer search.} View each ququart as a qubit pair. Choose an abelian group $S$ of 16-qubit Paulis whose non-identity elements touch at least 5 pairs. On the code space of $S$ ($k=16-\mathrm{rank}\,S$ logical qubits), a state is AME if and only if $\langle L\rangle=0$ for every logical Pauli class $L$ that has a representative touching at most 4 pairs. We minimize $\sum_L|\langle L\rangle|^2$ over logical states with L-BFGS, then rebuild and verify the full state. \emph{Validation:} this finds and fully verifies AME(6,4) states (residual $<10^{-20}$).
+\item \textbf{Full-space optimization} of $E$ (65,536 complex amplitudes), with L-BFGS from: random starts; partial-stabilizer near misses; superpositions of near misses, including copies with permuted parties or relabelled local bases; and adaptive cut weights.
+\item \textbf{Ans\"atze:} uniform-modulus phase states with free phases; real polynomial phases of degree $\le3$; cyclically symmetric states; states invariant under $\mathrm{PSL}(2,7)$ (order 168) or $\mathrm{AGL}(1,8)$ (order 56) acting on the parties.
+\item \textbf{Stabilizer annealing:} 16-qubit graph states (qubit-pair stabilizer states up to local operations on ququarts), with exact defect $\sum_S(2^{8-\mathrm{rank}_{\mathbb F_2}\Gamma_{S,S^c}}-1)$; and $\mathbb Z_4$ graph states, with the defect computed from the image size of $\Gamma_{S,S^c}$ over $\mathbb Z_4$.
+\end{enumerate}
+
+\section{Results}
+
+\begin{table}[h]
+\centering
+\small\begin{tabular}{lcc}
+\toprule
+Method & runs & defects reached (count)\\
+\midrule
+Random starts (full, phase, cyclic) & 7 & $\approx18.5$--$21$ (plateau)\\
+Near-miss starts, L-BFGS & 64 & 3 (2), 5 (5), 6 (16), 7 (22), 8 (16), 9 (3)\\
+Superpositions of the defect-3 state & 80 & 3 (80)\\
+Weight continuation / defect walk & 30+ & 3 (moves between cuts), then 9\\
+$\mathrm{PSL}(2,7)$-symmetric & 9 & 13.76 -- 16.91 (non-integer)\\
+$\mathrm{AGL}(1,8)$-symmetric & 3 & $\approx18.6$\\
+Qubit-pair stabilizer annealing & 530 restarts & best 6\\
+$\mathbb Z_4$ graph-state annealing & $\sim$80 restarts & best 13\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{The 34-of-35 state.} The best state found has $E=3$ exactly. All 2- and 3-party marginals are maximally mixed, and so are 34 of the 35 balanced cuts. On the remaining cut $\{0,1,4,5\}|\{2,3,6,7\}$, $\rho_S$ is $1/64$ times a rank-64 projector. Its operator $256\rho_S-I$ has operator Schmidt rank exactly $3$ across every party, and its partial-transpose spectra are $\{0,1/64\}$. All of this is consistent with a stabilizer state written in a rotated local basis, but we could not identify one: stabilizer annealing found nothing below $6$. The state is provided as \texttt{ame84\_best\_34of35.npz}.
+
+\paragraph{Defect conservation.} Penalizing the failing cut (weight $\ge3$) repairs it, but a different cut then fails with the same defect $3$. Over 20 penalization steps the defect visited 8 distinct cuts and never vanished; it eventually split into nine cuts of defect $1$ (total 9). Every local minimum found without symmetry constraints was an integer, which points to stabilizer-type minima throughout.
+
+\section{Hybrid graph states cannot be AME(8,4)}
+Let party $p$ carry a local group $A_p\in\{\mathbb Z_4,\mathbb Z_2^2\}$, and let $|\psi\rangle\propto\sum_x\prod_{p<q}\chi_{pq}(x_p,x_q)|x\rangle$, where the $\chi_{pq}$ are bicharacters (the graph-state form of a stabilizer state with mixed local Weyl groups).
+
+\begin{lemma}
+If the number $z$ of $\mathbb Z_4$ parties satisfies $0<z<8$, no such state is AME(8,4).
+\end{lemma}
+\begin{proof}
+For a cut $S$, the Schmidt rank across $S|S^c$ equals the size of the image of the homomorphism $A_{S^c}\to\widehat{A_S}$, $y\mapsto\prod_{p\in S,q\in S^c}\chi_{pq}(\cdot,y_q)$. (We checked this formula against explicit states.) The cut is maximal only if the map is bijective, which requires $A_{S^c}\cong\widehat{A_S}\cong A_S$; this means $S$ and $S^c$ contain equally many $\mathbb Z_4$ parties. If $z$ is odd, this fails for every $S$. If $z\in\{2,4,6\}$, take $S$ to contain $\min(z,4)$ of the $\mathbb Z_4$ parties; then $S$ has more of them than $S^c$.
+\end{proof}
+
+\section{Assessment}
+If an AME(8,4) state exists, our data suggest it is genuinely non-stabilizer and isolated in a landscape dominated by stabilizer-type minima. That is the same phenomenon that made AME(4,6) hard to find. A decisive next step would be either an exact classification of the minimum stabilizer defect (is it $3$?), or a targeted non-stabilizer ansatz, for example a coupling construction in the spirit of the recent twice-odd-dimension families.
+
+\paragraph{Code and data.} All scripts (\texttt{pstab.py}, \texttt{search.py}, \texttt{logical.py}, \texttt{build.py}, \texttt{grad.py}, \texttt{bh.py}, \texttt{chains.py}, \texttt{graphsa.c}, \texttt{z4sa.c}, \texttt{hybsa.c}, \texttt{symgrp.py}) and the best state are in the repository folder \texttt{ame-8-4-search/}.
+
+\end{document}

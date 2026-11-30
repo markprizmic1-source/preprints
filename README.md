@@ -79,3 +79,6 @@ Mathematics papers with code are in separate repositories:
 ## License
 
 All files are released under CC BY 4.0, as on Zenodo.
+
+## AME(8,4) numerical search (30 Nov 2026)
+See [`ame-8-4-search/`](ame-8-4-search/). It is a negative result with a 34-of-35-cut near-miss state, a defect-conservation observation, stabilizer annealing baselines, and a lemma that hybrid graph states cannot be AME(8,4).
