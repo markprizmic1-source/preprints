@@ -1,0 +1,320 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{url}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Wmin}{W_{\min}}
+\newcommand{\oct}{\operatorname{oct}}
+\newcommand{\ioct}{\operatorname{ioct}}
+
+\title{Minimum Wiener index orientations of cubic graphs of girth at least five}
+\author{Mark Vladimir Prizmic\\
+\small Independent Researcher, Anaheim, CA, USA\\
+\small \texttt{markvprizmic@alumni.ucla.edu}}
+\date{November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For an orientation $D$ of a graph $G$, let $W(D)$ be the sum of $d_D(u,v)$ over all ordered pairs of distinct vertices, where $d_D(u,v)=0$ if there is no directed $u$--$v$ path. Knor, \v{S}krekovski and Tepeh conjectured that the minimum $\Wmin(G)$ of $W(D)$ over all orientations is always attained by an acyclic orientation. Previously this was known for bipartite graphs, graphs with at most one cycle, and prisms.
+
+We prove the conjecture for every cubic graph of girth at least five and determine the value exactly: $\Wmin(G)=\tfrac{3n}{2}+4\oct(G)$, where $\oct(G)$ is the odd cycle transversal number. In fact every minimum orientation of such a graph is acyclic. For instance, the Petersen graph has $\Wmin=27$ and the dodecahedron has $\Wmin=54$. The same conclusion holds for subcubic graphs of girth at least five whose vertices of degree three are pairwise at distance at least three.
+
+The proof combines three ingredients: a lower bound $W(D)\ge |E(G)|+2c(D)$ valid at girth at least five, where $c(D)$ is the number of directed $2$-paths; the observation that orientations minimizing $c(D)$ are always acyclic; and a theorem of Akbari, Beikmohammadi, Klav\v{z}ar and Movarraei on independent odd cycle transversals. We also show that the natural extension to all graphs of girth at least five fails: there are girth-five graphs on $15$ vertices with maximum degree $4$ for which $\Wmin(G)>|E(G)|+2\min_D c(D)$. Finally, we report an exhaustive computer verification of the conjecture for all graphs on at most $10$ vertices and all graphs of girth at least five on at most $15$ vertices.
+\end{abstract}
+
+\noindent\textbf{Keywords:} Wiener index; orientation; digraph; odd cycle transversal; cubic graph.\\
+\textbf{MSC 2020:} 05C09, 05C12, 05C20, 05C35.
+
+\section{Introduction}
+
+The Wiener index of a connected graph is the sum of distances over all unordered pairs of vertices~\cite{Wiener1947}. Knor, \v{S}krekovski and Tepeh~\cite{KST2016AMC} extended it to arbitrary digraphs $D$ by setting
+\[
+W(D)=\sum_{(u,v)\in V(D)^2,\ u\neq v} d_D(u,v),
+\qquad d_D(u,v)=\begin{cases}\text{length of a shortest directed $u$--$v$ path},&\text{if one exists},\\ 0,&\text{otherwise.}\end{cases}
+\]
+For a graph $G$, let $\Wmin(G)$ and $W_{\max}(G)$ denote the minimum and maximum of $W(D)$ over all orientations $D$ of $G$. Both problems have since been studied extensively~\cite{KST2016AMC,Dankelmann2023,KSTsurvey2016,KSTsurvey2023}. For the minimum, Knor, \v{S}krekovski and Tepeh proposed the following conjecture, which is Conjecture~16 of the 2023 survey~\cite{KSTsurvey2023}.
+
+\begin{conjecture}[\cite{KST2016AMC}]\label{conj:main}
+For every graph $G$, the value $\Wmin(G)$ is attained by some acyclic orientation of $G$.
+\end{conjecture}
+
+Since every arc contributes $1$, we have $W(D)\ge |E(G)|$. If $G$ is bipartite, orienting all edges from one side to the other attains this bound, so the conjecture holds for bipartite graphs. More generally, $W(D)=|E(G)|$ if and only if $D$ is transitive, so $\Wmin(G)=|E(G)|$ exactly for comparability graphs, and deciding whether $\Wmin(G)=|E(G)|$ is polynomial~\cite{Dankelmann2023}.
+
+Knor, \v{S}krekovski and Tepeh proved the conjecture for graphs with at most one cycle and for prisms, and checked it for the Petersen graph by computer~\cite{KST2016AMC}. They also asked whether $\Wmin(G)$ is always attained by an orientation induced by a proper $\chi(G)$-colouring, with every edge directed from the larger colour to the smaller. This stronger statement was refuted by Fang and Gao~\cite{FangGao2017}. To our knowledge, no further classes have been settled.
+
+\paragraph{Results.} For an orientation $D$ let $c(D)=\sum_{v} d^-_D(v)\,d^+_D(v)$ be the number of directed paths of length two. Let $\ell(G)=\min_D c(D)$. This quantity was recently studied by Bal~\cite{Bal2026} as the frustration index of the \emph{antisymmetric line graph} of $G$; he proved in particular that $\ell(G)=2\oct(G)$ for cubic $G$. Our main result is the following.
+
+\begin{theorem}\label{thm:cubic}
+Let $G$ be a cubic graph of girth at least $5$ on $n$ vertices. Then
+\[
+\Wmin(G)=\frac{3n}{2}+4\,\oct(G),
+\]
+and every orientation $D$ of $G$ with $W(D)=\Wmin(G)$ is acyclic. In particular, Conjecture~\ref{conj:main} holds for all cubic graphs of girth at least $5$.
+\end{theorem}
+
+For example, the Petersen graph has $\oct=3$ and $\Wmin=27$, and the dodecahedron has $\oct=6$ and $\Wmin=54$. We also prove the analogous statement (Theorem~\ref{thm:twin}) for subcubic graphs of girth at least $5$ whose degree-$3$ vertices are pairwise at distance at least $3$, with $\oct$ replaced by a weighted version. The key general ingredients are the following.
+\begin{itemize}
+\item In \emph{every} graph, every orientation minimizing $c(D)$ is acyclic (Lemma~\ref{lem:reversal}).
+\item If $G$ has girth at least $5$, then $W(D)\ge |E(G)|+2c(D)$ for every orientation $D$ (Lemma~\ref{lem:girth5}). Consequently, if $\Wmin(G)=|E(G)|+2\ell(G)$, then every minimum orientation is acyclic (Theorem~\ref{thm:general}).
+\end{itemize}
+In Section~\ref{sec:counter} we show that the equality $\Wmin(G)=|E(G)|+2\ell(G)$ can fail for girth-$5$ graphs of maximum degree $4$. The smallest examples have $15$ vertices. Conjecture~\ref{conj:main} nevertheless holds for these graphs. Section~\ref{sec:computation} describes an exhaustive verification of Conjecture~\ref{conj:main} for all graphs on at most $10$ vertices and for all graphs of girth at least $5$ on at most $15$ vertices. Section~\ref{sec:open} states an open problem whose solution would extend Theorem~\ref{thm:cubic} to all subcubic graphs of girth at least $5$.
+
+\section{Preliminaries}
+
+All graphs are finite and simple, and $m=|E(G)|$. For an orientation $D$ of $G$ and a vertex $v$, write $d^-(v)$ and $d^+(v)$ for its in- and out-degree, and set $b(v)=d^-(v)-d^+(v)$. A vertex is a \emph{source} if $d^-(v)=0$, a \emph{sink} if $d^+(v)=0$, and \emph{mixed} otherwise. Let $M(D)$ denote the set of mixed vertices. A set $S\subseteq V(G)$ is an \emph{odd cycle transversal} (OCT) if $G-S$ is bipartite; $\oct(G)$ is the minimum size of an OCT. An orientation is \emph{$c$-optimal} if $c(D)=\ell(G)$.
+
+\begin{lemma}\label{lem:reversal}
+Let $D$ be an orientation of a graph $G$ containing the arc $u\to v$, and let $D'$ be obtained by reversing it. Then $c(D')-c(D)=b(v)-b(u)-2$. Consequently, in every $c$-optimal orientation we have $b(v)\ge b(u)+2$ for each arc $u\to v$. In particular, every $c$-optimal orientation is acyclic.
+\end{lemma}
+
+\begin{proof}
+Write $(i_x,o_x)=(d^-(x),d^+(x))$. Reversal changes $(i_u,o_u)$ to $(i_u+1,o_u-1)$ and $(i_v,o_v)$ to $(i_v-1,o_v+1)$. So
+\[
+c(D')-c(D)=\big[(i_u+1)(o_u-1)-i_uo_u\big]+\big[(i_v-1)(o_v+1)-i_vo_v\big]=(o_u-i_u-1)+(i_v-o_v-1)=b(v)-b(u)-2.
+\]
+If $D$ is $c$-optimal, then $c(D')\ge c(D)$, which gives $b(v)\ge b(u)+2$. Along a directed cycle $b$ would strictly increase all the way round and return to its starting value, which is impossible.
+\end{proof}
+
+\begin{lemma}\label{lem:mixed}
+For every orientation $D$ of $G$, every directed cycle of $D$ lies in $G[M(D)]$, and $M(D)$ is an odd cycle transversal of $G$.
+\end{lemma}
+
+\begin{proof}
+A source or a sink cannot lie on a directed cycle. An edge with both ends outside $M(D)$ joins a source to a sink, since two sources (or two sinks) cannot be adjacent. So $G-M(D)$ is bipartite, with the sources and the sinks as its two classes.
+\end{proof}
+
+\section{A lower bound at girth five}
+
+\begin{lemma}\label{lem:girth5}
+Let $G$ have girth at least $5$ and let $D$ be an orientation of $G$. Then $W(D)\ge m+2c(D)$. Equality holds if and only if every ordered pair $(u,v)$ such that $v$ is reachable from $u$ is either an arc of $D$ or the pair of end-vertices of a directed $2$-path.
+\end{lemma}
+
+\begin{proof}
+Let $R_1$ be the set of $m$ ordered pairs $(u,v)$ with $u\to v$ an arc; each has $d_D(u,v)=1$. Let $R_2$ be the set of ordered pairs $(u,w)$ such that $u\to x\to w$ is a directed path for some $x$. For such a pair, $u\neq w$, and $u,w$ are non-adjacent because $G$ has no triangle. Hence $d_D(u,w)=2$ and $R_1\cap R_2=\emptyset$. Two distinct directed $2$-paths $u\to x\to w$ and $u\to x'\to w$ would create the $4$-cycle $uxwx'$, so the map from directed $2$-paths to $R_2$ is a bijection and $|R_2|=c(D)$. Every other ordered pair contributes a nonnegative amount to $W(D)$, and a positive amount (at least $3$) exactly when it is reachable. This proves both claims.
+\end{proof}
+
+\begin{lemma}\label{lem:indep}
+If $M(D)$ is an independent set, then every directed path in $D$ has length at most $2$, $D$ is acyclic, and equality holds in Lemma~\ref{lem:girth5} whenever $G$ has girth at least $5$.
+\end{lemma}
+
+\begin{proof}
+All internal vertices of a directed path are mixed, and consecutive ones are adjacent. So a directed path of length at least $3$ would contain two adjacent mixed vertices. Acyclicity follows from Lemma~\ref{lem:mixed}. Equality in Lemma~\ref{lem:girth5} then holds because every reachable pair is joined by a directed path of length $1$ or $2$.
+\end{proof}
+
+\begin{theorem}\label{thm:general}
+Let $G$ have girth at least $5$. Then $\Wmin(G)\ge m+2\ell(G)$. If $\Wmin(G)=m+2\ell(G)$, then every orientation attaining $\Wmin(G)$ is $c$-optimal and hence acyclic. In particular, Conjecture~\ref{conj:main} holds for $G$.
+\end{theorem}
+
+\begin{proof}
+The inequality is Lemma~\ref{lem:girth5}. If $W(D^*)=\Wmin(G)=m+2\ell(G)$, then $m+2\ell(G)=W(D^*)\ge m+2c(D^*)\ge m+2\ell(G)$. So $c(D^*)=\ell(G)$, and $D^*$ is acyclic by Lemma~\ref{lem:reversal}.
+\end{proof}
+
+\section{Subcubic graphs}
+
+For a subcubic graph $G$, define the weight $w(v)=\deg(v)-1$ and write $w(S)=\sum_{v\in S}w(v)$. Let $\tau_w(G)$ be the minimum weight of an OCT of $G$. For cubic graphs, $\tau_w(G)=2\oct(G)$.
+
+\begin{lemma}\label{lem:subcubic-c}
+Let $G$ be subcubic and $D$ an orientation of $G$. Then $c(D)=w(M(D))\ge\tau_w(G)$.
+\end{lemma}
+
+\begin{proof}
+A mixed vertex $v$ has $d^-(v),d^+(v)\ge1$ and $d^-(v)+d^+(v)=\deg(v)\le3$, so $d^-(v)d^+(v)=\deg(v)-1$. Non-mixed vertices contribute $0$. The inequality follows from Lemma~\ref{lem:mixed}.
+\end{proof}
+
+\begin{lemma}\label{lem:construct}
+Let $G$ be subcubic and let $S$ be an independent OCT of $G$. Then there is an orientation $D$ with $M(D)\subseteq S$ and $c(D)\le w(S)$.
+\end{lemma}
+
+\begin{proof}
+Let $(A,B)$ be a bipartition of $G-S$. Orient every edge between $A$ and $B$ from $A$ to $B$. For $s\in S$, orient edges between $s$ and $A$ towards $s$, and edges between $s$ and $B$ away from $s$. Since $S$ is independent, every edge is oriented. Vertices of $A$ are sources and vertices of $B$ are sinks, so $M(D)\subseteq S$, and $c(D)=w(M(D))\le w(S)$ by Lemma~\ref{lem:subcubic-c}.
+\end{proof}
+
+\begin{theorem}\label{thm:subcubic}
+Let $G$ be a subcubic graph of girth at least $5$. Suppose $G$ has an independent OCT $S$ with $w(S)=\tau_w(G)$. Then $\ell(G)=\tau_w(G)$ and $\Wmin(G)=m+2\tau_w(G)$, and every orientation attaining $\Wmin(G)$ is acyclic.
+\end{theorem}
+
+\begin{proof}
+By Lemmas~\ref{lem:girth5} and~\ref{lem:subcubic-c}, $W(D)\ge m+2c(D)\ge m+2\tau_w(G)$ for every $D$. Take the orientation $D$ from Lemma~\ref{lem:construct}. Its mixed set is independent, so Lemma~\ref{lem:indep} gives $W(D)=m+2c(D)\le m+2\tau_w(G)$. Hence $\Wmin(G)=m+2\tau_w(G)$ and $\ell(G)=\tau_w(G)$, and Theorem~\ref{thm:general} applies.
+\end{proof}
+
+To apply Theorem~\ref{thm:subcubic} we need independent OCTs of minimum weight. For cubic graphs this follows from a result on chromatic vertex stability. For a graph $G$ with at least one edge, let $\mathrm{vs}_\chi(G)$ be the minimum number of vertices whose deletion yields a graph $H$ with $\chi(H)=\chi(G)-1$, and let $\mathrm{ivs}_\chi(G)$ be the same minimum taken over independent sets.
+
+\begin{theorem}[Akbari, Beikmohammadi, Klav\v{z}ar, Movarraei~\cite{ABKM2022}]\label{thm:ABKM}
+If $\chi(G)\in\{\Delta(G),\Delta(G)+1\}$, then $\mathrm{vs}_\chi(G)=\mathrm{ivs}_\chi(G)$.
+\end{theorem}
+
+\begin{lemma}\label{lem:vs-oct}
+If $\chi(G)=3$, then $\mathrm{vs}_\chi(G)=\oct(G)$, and $\mathrm{ivs}_\chi(G)$ is the minimum size of an independent OCT.
+\end{lemma}
+
+\begin{proof}
+A set $S$ with $\chi(G-S)=2$ is an OCT. Conversely, let $S$ be a minimum OCT. Then $S\neq\emptyset$. If $G-S$ had no edges, then for any $t\in S$ the graph $G-(S\setminus\{t\})$ would be a star plus isolated vertices, hence bipartite, contradicting minimality. So $\chi(G-S)=2$. The same argument applies to minimum independent OCTs.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:cubic}]
+If $G$ is bipartite, orient all edges from one class to the other; this gives $W=m=3n/2$ and every orientation with $W=m$ is transitive, hence acyclic. Otherwise $G$ has a non-bipartite component. Since $G$ has girth at least $5$, no component is $K_4$, so $\chi(G)=3=\Delta(G)$ by Brooks' theorem. By Theorem~\ref{thm:ABKM} and Lemma~\ref{lem:vs-oct}, $G$ has an independent OCT $S$ with $|S|=\oct(G)$, and $w(S)=2\oct(G)=\tau_w(G)$. Theorem~\ref{thm:subcubic} gives $\Wmin(G)=3n/2+4\oct(G)$ and the acyclicity of all minimizers.
+\end{proof}
+
+\subsection{A twin reduction}
+
+\begin{theorem}\label{thm:twin}
+Let $G$ be a subcubic graph of girth at least $5$ and minimum degree at least $2$, in which any two vertices of degree $3$ are at distance at least $3$. Then $G$ has an independent OCT of weight $\tau_w(G)$. Consequently, $\Wmin(G)=m+2\tau_w(G)$ and every minimum orientation is acyclic.
+\end{theorem}
+
+\begin{proof}
+We may assume that $G$ is not bipartite and has a vertex of degree $3$; otherwise every component is a path, an even cycle or an odd cycle, and the claim is immediate. Form $H$ by replacing each vertex $v$ of degree $3$ by two non-adjacent \emph{twins} $v',v''$, each adjacent to all of $N_G(v)$.
+
+Each neighbour $x$ of a degree-$3$ vertex has degree $2$ in $G$ and exactly one degree-$3$ neighbour, so $\deg_H(x)=3$. Twins have degree $3$. Hence $\Delta(H)=3$. The graph $H$ is triangle-free: a triangle in $H$ would project to a triangle in $G$. It contains an odd cycle (lift one from $G$ by replacing each degree-$3$ vertex $v$ by $v'$). So $\chi(H)=3$ by Brooks' theorem.
+
+\smallskip\noindent\emph{Claim 1. Every inclusion-minimal OCT $T$ of $H$ contains both twins of a pair or neither.}
+Suppose $v'\in T$ and $v''\notin T$. By minimality, $H-(T\setminus\{v'\})$ contains an odd cycle $C$ through $v'$.
+\begin{itemize}
+\item If $v''\notin V(C)$, replacing $v'$ by $v''$ in $C$ gives an odd cycle of $H-T$, a contradiction.
+\item If $v''\in V(C)$, then $C$ is the union of two internally disjoint $v'$--$v''$ paths $P_1,P_2$ with $|P_1|+|P_2|$ odd, so one of them, say $P_1$, has odd length. Replace its first vertex $v'$ by $v''$; this is legitimate because $v'$ and $v''$ have the same neighbours. The result is a closed walk of odd length in $H-T$, which contains an odd cycle of $H-T$, again a contradiction.
+\end{itemize}
+
+\smallskip\noindent\emph{Claim 2. $\oct(H)=\tau_w(G)$.}
+Let $S$ be an OCT of $G$, and let $\hat S\subseteq V(H)$ consist of $S\cap\{\deg_G=2\}$ together with both twins of every degree-$3$ vertex of $S$. Then $|\hat S|=w(S)$. Any closed walk in $H-\hat S$ projects to a closed walk of the same length in $G-S$, so $\hat S$ is an OCT of $H$; hence $\oct(H)\le\tau_w(G)$. Conversely, let $T$ be a minimum OCT of $H$. It is inclusion-minimal, so by Claim~1 it is of the form $\hat S$ for some $S\subseteq V(G)$ with $w(S)=|T|$. Every odd cycle of $G-S$ lifts to an odd cycle of $H-T$, so $S$ is an OCT of $G$, and $\tau_w(G)\le\oct(H)$.
+
+\smallskip
+By Theorem~\ref{thm:ABKM} and Lemma~\ref{lem:vs-oct} applied to $H$, there is an independent OCT $T$ of $H$ with $|T|=\oct(H)$. It is a minimum OCT, so as in Claim~2 it equals $\hat S$ for an OCT $S$ of $G$ with $w(S)=\tau_w(G)$. Finally, $S$ is independent:
+\begin{itemize}
+\item two adjacent vertices of degree $2$ in $S$ would be adjacent in $H$;
+\item a degree-$2$ vertex of $S$ adjacent to a degree-$3$ vertex $v\in S$ would be adjacent in $H$ to $v'\in T$;
+\item two degree-$3$ vertices are never adjacent, by hypothesis.
+\end{itemize}
+The rest follows from Theorem~\ref{thm:subcubic}.
+\end{proof}
+
+\begin{proposition}\label{prop:small}
+Let $G$ be subcubic. In an inclusion-minimal OCT $S$, every vertex of $S$ has at most one neighbour in $S$, and a vertex of $S$ of degree $2$ has none. In particular, if $\tau_w(G)\le3$ and $G$ has girth at least $5$, then the conclusion of Theorem~\ref{thm:subcubic} holds.
+\end{proposition}
+
+\begin{proof}
+If $s\in S$ has at most one neighbour outside $S$, then $s$ lies on no cycle of $G-(S\setminus\{s\})$, so $S\setminus\{s\}$ is an OCT, contradicting minimality. Hence $s$ has at least two neighbours outside $S$, which forces at most one neighbour in $S$, and none if $\deg(s)=2$. Now let $S$ be a minimum-weight OCT. If $S$ is minimal and contains an edge, both ends have degree $3$, so $w(S)\ge4$.
+\end{proof}
+
+\section{Girth five is not enough beyond degree three}\label{sec:counter}
+
+It is natural to ask whether $\Wmin(G)=m+2\ell(G)$ for all graphs of girth at least $5$. That would prove Conjecture~\ref{conj:main} for this class via Theorem~\ref{thm:general}. A sufficient condition would be that some $c$-optimal orientation is induced by a proper $3$-colouring, as in Lemma~\ref{lem:construct}.
+
+We checked both properties exhaustively for all connected graphs of girth at least $5$ on at most $15$ vertices (Section~\ref{sec:computation}). They hold for all such graphs on at most $14$ vertices, and also for $2{,}300$ random girth-$5$ graphs with $16$--$28$ vertices and maximum degree at least $4$. They fail on $15$ vertices.
+
+\begin{proposition}\label{prop:counter}
+There are exactly $17$ connected graphs of girth at least $5$ on $15$ vertices for which no $c$-optimal orientation is induced by a proper $3$-colouring. All of them have maximum degree $4$ or $5$. For three of them,
+\[
+\Wmin(G)>m+2\ell(G).
+\]
+These three are, in \texttt{graph6} format:
+\begin{center}
+\begin{tabular}{lcccc}
+\toprule
+graph6 & $m$ & $\ell(G)$ & $\min$ over $3$-colourings & $\Wmin(G)$\\
+\midrule
+\verb|N???C@_EC`AopCi_@K_| & 23 & 6 & 7 & 37\\
+\verb|N??CAA_EE_E_Wc@[PG_| & 24 & 8 & 9 & 42\\
+\verb|N??CAA_EE_E_WcRGPG_| & 24 & 8 & 9 & 42\\
+\bottomrule
+\end{tabular}
+\end{center}
+In each of the three, $\Wmin(G)$ is attained by a $3$-colouring-induced, hence acyclic, orientation. In all $17$ graphs $\Wmin(G)$ is attained by an acyclic orientation, so they are not counterexamples to Conjecture~\ref{conj:main}.
+\end{proposition}
+
+All values in Proposition~\ref{prop:counter} were confirmed by plain exhaustive enumeration of all $2^{m-1}$ orientations, independently of the branch-and-bound programs. The full list of $17$ graphs is included in the accompanying repository. Without the girth condition the $3$-colouring property fails much earlier: from $7$ vertices in general (graphs with triangles), and from $10$ vertices for triangle-free graphs.
+
+\section{Computations}\label{sec:computation}
+
+Graphs were generated with \texttt{geng} from \texttt{nauty}~\cite{nauty}. $\Wmin$ was computed by a branch-and-bound over edge orientations. It first finds the minimum over acyclic orientations, and then searches for any orientation that does better. The bound used is $W\ge m+2N$, where $N$ is the number of ordered pairs that are already reachable through oriented arcs and cannot become arcs. The program was checked against plain enumeration on all $853$ connected graphs with $7$ vertices.
+
+\begin{proposition}\label{prop:computation}
+Conjecture~\ref{conj:main} holds for:
+\begin{itemize}
+\item all connected graphs on at most $10$ vertices ($11{,}716{,}571$ graphs on $10$ vertices);
+\item all connected graphs of girth at least $5$ on at most $15$ vertices ($2{,}045{,}279$ graphs on $15$ vertices);
+\item all connected subcubic graphs on at most $14$ vertices;
+\item all connected triangle-free graphs on at most $11$ vertices.
+\end{itemize}
+Moreover, the formula of Theorem~\ref{thm:cubic} agrees with the exact value of $\Wmin$ for all cubic graphs of girth at least $5$ on at most $20$ vertices. The formula $\Wmin=m+2\tau_w$ agrees with the exact value for all subcubic graphs of girth at least $5$ on at most $15$ vertices.
+\end{proposition}
+
+The source code (C) and data are available at \url{https://github.com/markprizmic1-source/preprints/tree/main/wiener-orientations}.
+
+\section{An open problem}\label{sec:open}
+
+By Theorem~\ref{thm:subcubic}, Conjecture~\ref{conj:main} would follow for all subcubic graphs of girth at least $5$, together with the formula $\Wmin(G)=m+2\tau_w(G)$, from the following statement.
+
+\begin{conjecture}\label{conj:A}
+Every subcubic graph of girth at least $5$ has an independent odd cycle transversal of minimum weight, where a vertex $v$ has weight $\deg(v)-1$.
+\end{conjecture}
+
+Theorem~\ref{thm:cubic} (via~\cite{ABKM2022}) settles the cubic case, Theorem~\ref{thm:twin} the case where degree-$3$ vertices are far apart, and Proposition~\ref{prop:small} the case $\tau_w\le3$. We verified Conjecture~\ref{conj:A} by computer for all connected subcubic graphs of girth at least $5$ on at most $18$ vertices ($5{,}889{,}783$ graphs on $18$ vertices), for all generalized Petersen graphs $GP(n,k)$ with $n\le16$, and for $4{,}000$ random cubic graphs on $22$--$32$ vertices. The difficulty lies in the remaining configurations: adjacent degree-$3$ vertices, or a degree-$2$ vertex between two degree-$3$ vertices. Here the twin reduction would raise the maximum degree above $3$.
+
+By Proposition~\ref{prop:counter}, any proof of Conjecture~\ref{conj:main} for all graphs of girth at least $5$ must go beyond the bound of Lemma~\ref{lem:girth5}.
+
+\section*{Acknowledgements}
+This work was carried out with substantial assistance from an AI system (Claude, Anthropic), which was used for literature search, writing and running the computer programs, and drafting the manuscript.
+
+\begin{thebibliography}{99}
+
+\bibitem{ABKM2022}
+S.~Akbari, A.~Beikmohammadi, S.~Klav\v{z}ar, N.~Movarraei,
+On the chromatic vertex stability number of graphs,
+\emph{European J. Combin.} (2022), Article 103504, doi:10.1016/j.ejc.2021.103504.
+
+\bibitem{Bal2026}
+H.~S.~Bal, The antisymmetric line graph, arXiv:2603.03087 (2026).
+
+\bibitem{Brooks1941}
+R.~L.~Brooks, On colouring the nodes of a network,
+\emph{Proc. Cambridge Philos. Soc.} 37 (1941) 194--197.
+
+\bibitem{CNR1989}
+H.-A.~Choi, K.~Nakajima, C.~S.~Rim,
+Graph bipartization and via minimization,
+\emph{SIAM J. Discrete Math.} 2 (1989) 38--47.
+
+\bibitem{Dankelmann2023}
+P.~Dankelmann, On the Wiener index of orientations of graphs,
+\emph{Discrete Appl. Math.} 336 (2023) 125--131.
+
+\bibitem{FangGao2017}
+Fang, Gao, Counterexamples to the conjecture on orientations of graphs with minimum Wiener index,
+\emph{Discrete Appl. Math.} (2017), doi:10.1016/j.dam.2017.07.007.
+
+\bibitem{KST2016AMC}
+M.~Knor, R.~\v{S}krekovski, A.~Tepeh,
+Some remarks on Wiener index of oriented graphs,
+\emph{Appl. Math. Comput.} 273 (2016).
+
+\bibitem{KSTsurvey2016}
+M.~Knor, R.~\v{S}krekovski, A.~Tepeh,
+Mathematical aspects of Wiener index,
+\emph{Ars Math. Contemp.} 11 (2016) 327--352.
+
+\bibitem{KSTsurvey2023}
+M.~Knor, R.~\v{S}krekovski, A.~Tepeh,
+Selected topics on Wiener index, arXiv:2303.11405 (2023).
+
+\bibitem{nauty}
+B.~D.~McKay, A.~Piperno, Practical graph isomorphism, II,
+\emph{J. Symbolic Comput.} 60 (2014) 94--112.
+
+\bibitem{Wiener1947}
+H.~Wiener, Structural determination of paraffin boiling points,
+\emph{J. Amer. Chem. Soc.} 69 (1947) 17--20.
+
+\end{thebibliography}
+\end{document}

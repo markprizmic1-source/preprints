@@ -7,6 +7,7 @@ Mathematics papers with code are in separate repositories:
 - [isthmus-free-toroidal-maps](https://github.com/markprizmic1-source/isthmus-free-toroidal-maps) — proof of the conjectured g.f. for A343093
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums)
+- [wiener-orientations](wiener-orientations) — minimum Wiener index orientations: the Knor–Škrekovski–Tepeh acyclicity conjecture holds for cubic graphs of girth ≥ 5, with W_min = 3n/2 + 4·oct(G) (paper, code, data)
 - [erdos-195-partial-results](erdos-195-partial-results) — partial results on Erdős Problem #195 (two notes, SAT certificates, Lean files, code)
 
 ## Historical cryptography (47)
