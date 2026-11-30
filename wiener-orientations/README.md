@@ -46,6 +46,3 @@ Set `DBG=1` to print the per-graph minimum over acyclic orientations, which equa
 
 ## Data
 `data/conjB_counterexamples_n15.txt`: the 17 girth-5 graphs on 15 vertices (graph6). Columns: W_min, m, ℓ(G), min over 3-colourings.
-
-## AI assistance
-This work was carried out with substantial assistance from an AI system (Claude, Anthropic): literature search, programs, computations and drafting.
