@@ -10,6 +10,8 @@ W_min(G) = 3n/2 + 4·oct(G), where oct is the odd cycle transversal number. Ever
 
 Examples: the Petersen graph has W_min = 27; the dodecahedron has W_min = 54.
 
+**Fullerenes.** Every fullerene graph F on n atoms satisfies W_min(F) = 3n/2 + 4φ(F), where φ is the bipartite edge frustration (a known stability indicator for fullerenes). So 3n/2 + 24 ≤ W_min(F) ≤ 3n/2 + O(√n), and W_min(F) ≥ 3n/2 + 48 for isolated-pentagon fullerenes.
+
 Also in the paper:
 - For girth ≥ 5, every orientation D satisfies W(D) ≥ |E| + 2c(D), where c(D) is the number of directed 2-paths.
 - In every graph, every orientation minimizing c(D) is acyclic.

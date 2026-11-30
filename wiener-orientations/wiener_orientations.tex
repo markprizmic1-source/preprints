@@ -30,17 +30,17 @@
 \begin{abstract}
 For an orientation $D$ of a graph $G$, let $W(D)$ be the sum of $d_D(u,v)$ over all ordered pairs of distinct vertices, where $d_D(u,v)=0$ if there is no directed $u$--$v$ path. Knor, \v{S}krekovski and Tepeh conjectured that the minimum $\Wmin(G)$ of $W(D)$ over all orientations is always attained by an acyclic orientation. Previously this was known for bipartite graphs, graphs with at most one cycle, and prisms.
 
-We prove the conjecture for every cubic graph of girth at least five and determine the value exactly: $\Wmin(G)=\tfrac{3n}{2}+4\oct(G)$, where $\oct(G)$ is the odd cycle transversal number. In fact every minimum orientation of such a graph is acyclic. For instance, the Petersen graph has $\Wmin=27$ and the dodecahedron has $\Wmin=54$. The same conclusion holds for subcubic graphs of girth at least five whose vertices of degree three are pairwise at distance at least three.
+We prove the conjecture for every cubic graph of girth at least five and determine the value exactly: $\Wmin(G)=\tfrac{3n}{2}+4\oct(G)$, where $\oct(G)$ is the odd cycle transversal number. In fact every minimum orientation of such a graph is acyclic. For instance, the Petersen graph has $\Wmin=27$ and the dodecahedron has $\Wmin=54$. Since fullerene graphs are cubic of girth five, every fullerene $F$ on $n$ atoms satisfies $\Wmin(F)=\tfrac{3n}{2}+4\varphi(F)$, where $\varphi$ is the bipartite edge frustration, a known measure of fullerene stability. The same conclusion holds for subcubic graphs of girth at least five whose vertices of degree three are pairwise at distance at least three.
 
 The proof combines three ingredients: a lower bound $W(D)\ge |E(G)|+2c(D)$ valid at girth at least five, where $c(D)$ is the number of directed $2$-paths; the observation that orientations minimizing $c(D)$ are always acyclic; and a theorem of Akbari, Beikmohammadi, Klav\v{z}ar and Movarraei on independent odd cycle transversals. We also show that the natural extension to all graphs of girth at least five fails: there are girth-five graphs on $15$ vertices with maximum degree $4$ for which $\Wmin(G)>|E(G)|+2\min_D c(D)$. Finally, we report an exhaustive computer verification of the conjecture for all graphs on at most $10$ vertices and all graphs of girth at least five on at most $15$ vertices.
 \end{abstract}
 
-\noindent\textbf{Keywords:} Wiener index; orientation; digraph; odd cycle transversal; cubic graph.\\
-\textbf{MSC 2020:} 05C09, 05C12, 05C20, 05C35.
+\noindent\textbf{Keywords:} Wiener index; orientation; digraph; odd cycle transversal; cubic graph; fullerene; bipartite edge frustration.\\
+\textbf{MSC 2020:} 05C09, 05C12, 05C20, 05C35, 92E10.
 
 \section{Introduction}
 
-The Wiener index of a connected graph is the sum of distances over all unordered pairs of vertices~\cite{Wiener1947}. Knor, \v{S}krekovski and Tepeh~\cite{KST2016AMC} extended it to arbitrary digraphs $D$ by setting
+The Wiener index of a connected graph is the sum of distances over all unordered pairs of vertices. It was introduced by Wiener to model boiling points of paraffins~\cite{Wiener1947} and remains one of the most studied molecular descriptors. Its directed version measures the total reachability distance of a directed network, for example a reaction network or a molecular graph with oriented bonds. Knor, \v{S}krekovski and Tepeh~\cite{KST2016AMC} extended it to arbitrary digraphs $D$ by setting
 \[
 W(D)=\sum_{(u,v)\in V(D)^2,\ u\neq v} d_D(u,v),
 \qquad d_D(u,v)=\begin{cases}\text{length of a shortest directed $u$--$v$ path},&\text{if one exists},\\ 0,&\text{otherwise.}\end{cases}
@@ -53,9 +53,9 @@ For every graph $G$, the value $\Wmin(G)$ is attained by some acyclic orientatio
 
 Since every arc contributes $1$, we have $W(D)\ge |E(G)|$. If $G$ is bipartite, orienting all edges from one side to the other attains this bound, so the conjecture holds for bipartite graphs. More generally, $W(D)=|E(G)|$ if and only if $D$ is transitive, so $\Wmin(G)=|E(G)|$ exactly for comparability graphs, and deciding whether $\Wmin(G)=|E(G)|$ is polynomial~\cite{Dankelmann2023}.
 
-Knor, \v{S}krekovski and Tepeh proved the conjecture for graphs with at most one cycle and for prisms, and checked it for the Petersen graph by computer~\cite{KST2016AMC}. They also asked whether $\Wmin(G)$ is always attained by an orientation induced by a proper $\chi(G)$-colouring, with every edge directed from the larger colour to the smaller. This stronger statement was refuted by Fang and Gao~\cite{FangGao2017}. To our knowledge, no further classes have been settled.
+Knor, \v{S}krekovski and Tepeh proved the conjecture for complete graphs, graphs with at most one cycle and prisms, and verified it for the Petersen graph~\cite{KST2016AMC}. They also asked whether $\Wmin(G)$ is always attained by an orientation induced by a proper $\chi(G)$-colouring, with every edge directed from the larger colour to the smaller. This stronger statement was refuted by Fang and Gao~\cite{FangGao2017}. To our knowledge, no further classes have been settled.
 
-\paragraph{Results.} For an orientation $D$ let $c(D)=\sum_{v} d^-_D(v)\,d^+_D(v)$ be the number of directed paths of length two. Let $\ell(G)=\min_D c(D)$. This quantity was recently studied by Bal~\cite{Bal2026} as the frustration index of the \emph{antisymmetric line graph} of $G$; he proved in particular that $\ell(G)=2\oct(G)$ for cubic $G$. Our main result is the following.
+\paragraph{Results.} For an orientation $D$ let $c(D)=\sum_{v} d^-_D(v)\,d^+_D(v)$ be the number of directed paths of length two. Let $\ell(G)=\min_D c(D)$. Since $\sum_v d^-(v)d^+(v)=\tfrac14\sum_v\big(\deg(v)^2-b(v)^2\big)$ with $b(v)=d^-(v)-d^+(v)$, Bal's identity for the frustration index of the \emph{antisymmetric line graph} $\mathcal A(G)$~\cite{Bal2026} shows that $\ell(G)$ equals that frustration index. Bal proved in particular that it equals $2\oct(G)$ for cubic $G$. Our main result is the following.
 
 \begin{theorem}\label{thm:cubic}
 Let $G$ be a cubic graph of girth at least $5$ on $n$ vertices. Then
@@ -168,6 +168,20 @@ A set $S$ with $\chi(G-S)=2$ is an OCT. Conversely, let $S$ be a minimum OCT. Th
 If $G$ is bipartite, orient all edges from one class to the other; this gives $W=m=3n/2$ and every orientation with $W=m$ is transitive, hence acyclic. Otherwise $G$ has a non-bipartite component. Since $G$ has girth at least $5$, no component is $K_4$, so $\chi(G)=3=\Delta(G)$ by Brooks' theorem. By Theorem~\ref{thm:ABKM} and Lemma~\ref{lem:vs-oct}, $G$ has an independent OCT $S$ with $|S|=\oct(G)$, and $w(S)=2\oct(G)=\tau_w(G)$. Theorem~\ref{thm:subcubic} gives $\Wmin(G)=3n/2+4\oct(G)$ and the acyclicity of all minimizers.
 \end{proof}
 
+\begin{corollary}\label{cor:fullerene}
+Let $F$ be a fullerene graph (a cubic planar graph whose faces are $12$ pentagons and otherwise hexagons) on $n$ vertices, and let $\varphi(F)$ be its bipartite edge frustration, the minimum number of edges whose deletion leaves a bipartite graph~\cite{DV2007}. Then
+\[
+\Wmin(F)=\frac{3n}{2}+4\varphi(F),
+\]
+and every minimum orientation of $F$ is acyclic. Consequently $\tfrac{3n}{2}+24\le\Wmin(F)\le\tfrac{3n}{2}+O(\sqrt n)$, and $\Wmin(F)\ge\tfrac{3n}{2}+48$ for fullerenes satisfying the isolated pentagon rule.
+\end{corollary}
+
+\begin{proof}
+Fullerene graphs are cubic and have girth $5$. For graphs of maximum degree at most $3$, the minimum number of vertices and the minimum number of edges whose deletion leaves a bipartite graph coincide~\cite{CNR1989}, so $\oct(F)=\varphi(F)$, and Theorem~\ref{thm:cubic} applies. For the bounds: each of the $12$ pentagonal faces must contain a deleted edge, and an edge lies on at most two faces, so $\varphi(F)\ge6$; under the isolated pentagon rule the pentagons are pairwise edge-disjoint, so $\varphi(F)\ge12$ (see also~\cite{DV2007}). Finally, $\varphi(F)=O(\sqrt n)$ by~\cite{DLS2012}.
+\end{proof}
+
+For instance, the dodecahedron is the fullerene $C_{20}$, with $\varphi=6$ and $\Wmin=54$. Since Do\v{s}li\'c and Vuki\v{c}evi\'c proposed $\varphi$ as a stability indicator for fullerene isomers~\cite{DV2007}, Corollary~\ref{cor:fullerene} says that among fullerene isomers with the same number of atoms, ranking by $\Wmin$ is the same as ranking by $\varphi$.
+
 \subsection{A twin reduction}
 
 \begin{theorem}\label{thm:twin}
@@ -175,7 +189,7 @@ Let $G$ be a subcubic graph of girth at least $5$ and minimum degree at least $2
 \end{theorem}
 
 \begin{proof}
-We may assume that $G$ is not bipartite and has a vertex of degree $3$; otherwise every component is a path, an even cycle or an odd cycle, and the claim is immediate. Form $H$ by replacing each vertex $v$ of degree $3$ by two non-adjacent \emph{twins} $v',v''$, each adjacent to all of $N_G(v)$.
+We may assume that $G$ is not bipartite and has a vertex of degree $3$; otherwise every component is a cycle, and a single vertex of each odd cycle forms an independent OCT of minimum weight. Form $H$ by replacing each vertex $v$ of degree $3$ by two non-adjacent \emph{twins} $v',v''$, each adjacent to all of $N_G(v)$.
 
 Each neighbour $x$ of a degree-$3$ vertex has degree $2$ in $G$ and exactly one degree-$3$ neighbour, so $\deg_H(x)=3$. Twins have degree $3$. Hence $\Delta(H)=3$. The graph $H$ is triangle-free: a triangle in $H$ would project to a triangle in $G$. It contains an odd cycle (lift one from $G$ by replacing each degree-$3$ vertex $v$ by $v'$). So $\chi(H)=3$ by Brooks' theorem.
 
@@ -204,7 +218,7 @@ Let $G$ be subcubic. In an inclusion-minimal OCT $S$, every vertex of $S$ has at
 \end{proposition}
 
 \begin{proof}
-If $s\in S$ has at most one neighbour outside $S$, then $s$ lies on no cycle of $G-(S\setminus\{s\})$, so $S\setminus\{s\}$ is an OCT, contradicting minimality. Hence $s$ has at least two neighbours outside $S$, which forces at most one neighbour in $S$, and none if $\deg(s)=2$. Now let $S$ be a minimum-weight OCT. If $S$ is minimal and contains an edge, both ends have degree $3$, so $w(S)\ge4$.
+If $s\in S$ has at most one neighbour outside $S$, then $s$ lies on no cycle of $G-(S\setminus\{s\})$, so $S\setminus\{s\}$ is an OCT, contradicting minimality. Hence $s$ has at least two neighbours outside $S$, which forces at most one neighbour in $S$, and none if $\deg(s)=2$. Now let $\tau_w(G)\le3$ and let $S$ be a minimum-weight OCT. Deleting from $S$ all vertices of weight $0$ (degree at most $1$, which lie on no cycle) and then any further vertex whose removal keeps $S$ an OCT does not increase the weight, so we may assume $S$ is inclusion-minimal. If $S$ contained an edge, both of its ends would have degree $3$ by the first part, giving $w(S)\ge4>\tau_w(G)$. Hence $S$ is independent, and Theorem~\ref{thm:subcubic} applies.
 \end{proof}
 
 \section{Girth five is not enough beyond degree three}\label{sec:counter}
@@ -290,14 +304,22 @@ Graph bipartization and via minimization,
 P.~Dankelmann, On the Wiener index of orientations of graphs,
 \emph{Discrete Appl. Math.} 336 (2023) 125--131.
 
+\bibitem{DV2007}
+T.~Do\v{s}li\'c, D.~Vuki\v{c}evi\'c, Computing the bipartite edge frustration of fullerene graphs,
+\emph{Discrete Appl. Math.} 155 (2007) 1294--1301.
+
+\bibitem{DLS2012}
+Z.~Dvo\v{r}\'ak, B.~Lidick\'y, R.~\v{S}krekovski, Bipartizing fullerenes,
+\emph{European J. Combin.} 33 (2012) 1286--1293.
+
 \bibitem{FangGao2017}
-Fang, Gao, Counterexamples to the conjecture on orientations of graphs with minimum Wiener index,
-\emph{Discrete Appl. Math.} (2017), doi:10.1016/j.dam.2017.07.007.
+Y.~Fang, Y.~Gao, Counterexamples to the conjecture on orientations of graphs with minimum Wiener index,
+\emph{Discrete Appl. Math.} 232 (2017) 213--220.
 
 \bibitem{KST2016AMC}
 M.~Knor, R.~\v{S}krekovski, A.~Tepeh,
 Some remarks on Wiener index of oriented graphs,
-\emph{Appl. Math. Comput.} 273 (2016).
+\emph{Appl. Math. Comput.} 273 (2016) 631--636.
 
 \bibitem{KSTsurvey2016}
 M.~Knor, R.~\v{S}krekovski, A.~Tepeh,
