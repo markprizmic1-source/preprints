@@ -134,6 +134,7 @@
 \newcommand{\oct}{\operatorname{oct}}
 \theoremstyle{plain}
 \newtheorem{cor}[theorem]{Corollary}
+\newtheorem{rem}[theorem]{Remark}
 % \usepackage[options]{package}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -158,7 +159,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-\title{Minimum Wiener Index Orientations of Cubic Graphs of Girth at Least Five}
+\title{Minimum Wiener Index Orientations of Subcubic Graphs of Girth at Least Five}
 \author{Mark Vladimir Prizmic}
 \address{Independent Researcher, Anaheim, California, USA}
 \email{markvprizmic@alumni.ucla.edu}
@@ -173,9 +174,15 @@
 \begin{abstract}
 For an orientation $D$ of a graph $G$, let $W(D)$ be the sum of $d_D(u,v)$ over all ordered pairs of distinct vertices, where $d_D(u,v)=0$ if there is no directed $u$--$v$ path. Knor, \v{S}krekovski and Tepeh conjectured that the minimum $\Wmin(G)$ of $W(D)$ over all orientations is always attained by an acyclic orientation. Previously this was known for bipartite graphs, complete graphs, graphs with at most one cycle, prisms and the Petersen graph.
 
-We prove the conjecture for every cubic graph of girth at least five and determine the value exactly: $\Wmin(G)=\tfrac{3n}{2}+4\oct(G)$, where $\oct(G)$ is the odd cycle transversal number. In fact every minimum orientation of such a graph is acyclic. For instance, the Petersen graph has $\Wmin=27$ and the dodecahedron has $\Wmin=54$. Since fullerene graphs are cubic of girth five, every fullerene $F$ on $n$ atoms satisfies $\Wmin(F)=\tfrac{3n}{2}+4\varphi(F)$, where $\varphi$ is the bipartite edge frustration, a known measure of fullerene stability. The same conclusion holds for subcubic graphs of girth at least five whose vertices of degree three are pairwise at distance at least three.
+We prove the conjecture for every graph of maximum degree at most three and girth at least five, and determine the value exactly: $\Wmin(G)=|E(G)|+2\tau_w(G)$, where $\tau_w(G)$ is the minimum weight of an odd cycle transversal when a vertex $v$ has weight $\deg(v)-1$. In fact every minimum orientation of such a graph is acyclic. For cubic graphs this reads $\Wmin(G)=\tfrac{3n}{2}+4\oct(G)$. For instance, the Petersen graph has $\Wmin=27$ and the dodecahedron has $\Wmin=54$. Since fullerene graphs are cubic of girth five, every fullerene $F$ on $n$ atoms satisfies $\Wmin(F)=\tfrac{3n}{2}+4\varphi(F)$, where $\varphi$ is the bipartite edge frustration, a known measure of fullerene stability.
 
-The proof combines three ingredients: a lower bound $W(D)\ge |E(G)|+2c(D)$ valid at girth at least five, where $c(D)$ is the number of directed $2$-paths; the observation that orientations minimizing $c(D)$ are always acyclic; and a theorem of Akbari, Beikmohammadi, Klav\v{z}ar and Movarraei on independent odd cycle transversals. We also show that the natural extension to all graphs of girth at least five fails: there are girth-five graphs on $15$ vertices with maximum degree $4$ for which $\Wmin(G)>|E(G)|+2\min_D c(D)$. Finally, we report an exhaustive computer verification of the conjecture for all graphs on at most $10$ vertices and all graphs of girth at least five on at most $15$ vertices.
+The proof combines three ingredients:
+\begin{itemize}
+\item a lower bound $W(D)\ge |E(G)|+2c(D)$ valid at girth at least five, where $c(D)$ is the number of directed $2$-paths;
+\item the observation that orientations minimizing $c(D)$ are always acyclic;
+\item a weighted extension of a theorem of Akbari, Beikmohammadi, Klav\v{z}ar and Movarraei: every triangle-free subcubic graph has an independent odd cycle transversal of minimum weight.
+\end{itemize}
+We also show that the natural extension to all graphs of girth at least five fails: there are girth-five graphs on $15$ vertices with maximum degree $4$ for which $\Wmin(G)>|E(G)|+2\min_D c(D)$. Finally, we report an exhaustive computer verification of the conjecture for all graphs on at most $10$ vertices and all graphs of girth at least five on at most $15$ vertices.
 \end{abstract}
 
 \onehalfspacing
@@ -201,7 +208,7 @@ Knor, \v{S}krekovski and Tepeh proved the conjecture for complete graphs, graphs
 \[
 \sum_v d^-(v)d^+(v)=\tfrac14\sum_v\big(\deg(v)^2-b(v)^2\big),\qquad b(v)=d^-(v)-d^+(v),
 \]
-Bal's identity for the frustration index of the \emph{antisymmetric line graph} $\mathcal A(G)$~\cite{Bal2026} shows that $\ell(G)$ equals that frustration index. Bal proved in particular that it equals $2\oct(G)$ for cubic $G$. Our main result is the following.
+Bal's identity for the frustration index of the \emph{antisymmetric line graph} $\mathcal A(G)$~\cite{Bal2026} shows that $\ell(G)$ equals that frustration index. Bal proved in particular that it equals $2\oct(G)$ for cubic $G$. Our main result (Theorem~\ref{thm:main}) is that every graph $G$ of maximum degree at most $3$ and girth at least $5$ satisfies $\Wmin(G)=|E(G)|+2\tau_w(G)$, where $\tau_w(G)$ is the minimum weight of an odd cycle transversal when a vertex $v$ has weight $\deg(v)-1$, and that all minimum orientations of such graphs are acyclic. For cubic graphs it reads as follows.
 
 \begin{theorem}\label{thm:cubic}
 Let $G$ be a cubic graph of girth at least $5$ on $n$ vertices. Then
@@ -211,12 +218,13 @@ Let $G$ be a cubic graph of girth at least $5$ on $n$ vertices. Then
 and every orientation $D$ of $G$ with $W(D)=\Wmin(G)$ is acyclic. In particular, Conjecture~\ref{conj:main} holds for all cubic graphs of girth at least $5$.
 \end{theorem}
 
-For example, the Petersen graph has $\oct=3$ and $\Wmin=27$, and the dodecahedron has $\oct=6$ and $\Wmin=54$. We also prove the analogous statement (Theorem~\ref{thm:twin}) for subcubic graphs of girth at least $5$ whose degree-$3$ vertices are pairwise at distance at least $3$, with $\oct$ replaced by a weighted version. The key general ingredients are the following.
+For example, the Petersen graph has $\oct=3$ and $\Wmin=27$, and the dodecahedron has $\oct=6$ and $\Wmin=54$. The key ingredients are the following.
 \begin{itemize}
 \item In \emph{every} graph, every orientation minimizing $c(D)$ is acyclic (Lemma~\ref{lem:reversal}).
 \item If $G$ has girth at least $5$, then $W(D)\ge |E(G)|+2c(D)$ for every orientation $D$ (Lemma~\ref{lem:girth5}). Consequently, if $\Wmin(G)=|E(G)|+2\ell(G)$, then every minimum orientation is acyclic (Theorem~\ref{thm:general}).
+\item Every triangle-free subcubic graph has an \emph{independent} odd cycle transversal of minimum weight, for the weights $\deg(v)-1$ (Theorem~\ref{thm:weightedOCT}). This extends, in the triangle-free case, a theorem of Akbari, Beikmohammadi, Klav\v{z}ar and Movarraei~\cite{ABKM2022} from unit weights to these weights.
 \end{itemize}
-In Section~\ref{sec:counter} we show that the equality $\Wmin(G)=|E(G)|+2\ell(G)$ can fail for girth-$5$ graphs of maximum degree $4$. The smallest examples have $15$ vertices. Conjecture~\ref{conj:main} nevertheless holds for these graphs. Section~\ref{sec:computation} describes an exhaustive verification of Conjecture~\ref{conj:main} for all graphs on at most $10$ vertices and for all graphs of girth at least $5$ on at most $15$ vertices. Section~\ref{sec:open} states an open problem whose solution would extend Theorem~\ref{thm:cubic} to all subcubic graphs of girth at least $5$.
+In Section~\ref{sec:counter} we show that the equality $\Wmin(G)=|E(G)|+2\ell(G)$ can fail for girth-$5$ graphs of maximum degree $4$. The smallest examples have $15$ vertices. Conjecture~\ref{conj:main} nevertheless holds for these graphs. Section~\ref{sec:computation} describes an exhaustive verification of Conjecture~\ref{conj:main} for all graphs on at most $10$ vertices and for all graphs of girth at least $5$ on at most $15$ vertices. Section~\ref{sec:open} discusses open problems.
 
 \section{Preliminaries}
 
@@ -297,23 +305,123 @@ Let $G$ be a subcubic graph of girth at least $5$. Suppose $G$ has an independen
 By Lemmas~\ref{lem:girth5} and~\ref{lem:subcubic-c}, $W(D)\ge m+2c(D)\ge m+2\tau_w(G)$ for every $D$. Take the orientation $D$ from Lemma~\ref{lem:construct}. Its mixed set is independent, so Lemma~\ref{lem:indep} gives $W(D)=m+2c(D)\le m+2\tau_w(G)$. Hence $\Wmin(G)=m+2\tau_w(G)$ and $\ell(G)=\tau_w(G)$, and Theorem~\ref{thm:general} applies.
 \end{proof}
 
-To apply Theorem~\ref{thm:subcubic} we need independent OCTs of minimum weight. For cubic graphs this follows from a result on chromatic vertex stability. For a graph $G$ with at least one edge, let $\mathrm{vs}_\chi(G)$ be the minimum number of vertices whose deletion yields a graph $H$ with $\chi(H)=\chi(G)-1$, and let $\mathrm{ivs}_\chi(G)$ be the same minimum taken over independent sets.
+\subsection{Independent odd cycle transversals of minimum weight}
 
-\begin{theorem}[Akbari, Beikmohammadi, Klav\v{z}ar, Movarraei~\cite{ABKM2022}]\label{thm:ABKM}
-If $\chi(G)\in\{\Delta(G),\Delta(G)+1\}$, then $\mathrm{vs}_\chi(G)=\mathrm{ivs}_\chi(G)$.
-\end{theorem}
+To apply Theorem~\ref{thm:subcubic} we need independent OCTs of minimum weight. For unweighted vertices and graphs with $\chi(G)=\Delta(G)$, the existence of a minimum OCT that is independent was proved by Akbari, Beikmohammadi, Klav\v{z}ar and Movarraei~\cite{ABKM2022}. We adapt their argument to the weights $w(v)=\deg(v)-1$. We use the following lemma from~\cite{ABKM2022} (Lemma~2.2 there), which we restate in the language of odd cycle transversals and prove for completeness.
 
-\begin{lemma}\label{lem:vs-oct}
-If $\chi(G)=3$, then $\mathrm{vs}_\chi(G)=\oct(G)$, and $\mathrm{ivs}_\chi(G)$ is the minimum size of an independent OCT.
+\begin{lemma}[\cite{ABKM2022}]\label{lem:ABKM}
+Let $H$ be a connected non-bipartite graph with $\Delta(H)=3$ that has a vertex $u$ such that $H-u$ is bipartite. Then $H$ has a vertex $x$ with $\deg_H(x)=3$ such that $H-x$ is bipartite.
 \end{lemma}
 
 \begin{proof}
-A set $S$ with $\chi(G-S)=2$ is an OCT. Conversely, let $S$ be a minimum OCT. Then $S\neq\emptyset$. If $G-S$ had no edges, then for any $t\in S$ the graph $G-(S\setminus\{t\})$ would be a star plus isolated vertices, hence bipartite, contradicting minimality. So $\chi(G-S)=2$. The same argument applies to minimum independent OCTs.
+Let $X=\{y: H-y\text{ is bipartite}\}$; it contains $u$. If $X=V(H)$, any vertex of degree $3$ works. Otherwise, by connectivity there is an edge $xy$ with $x\in X$ and $y\notin X$. Let $c$ be a proper $2$-colouring of $H-x$. If $x$ had no neighbour of some colour, giving $x$ that colour would $2$-colour $H$, which is impossible. So $x$ has neighbours of both colours, and $\deg_H(x)\ge2$. If $\deg_H(x)=2$, then $x$ has exactly one neighbour of each colour, one of which is $y$. Removing $y$ and giving $x$ the colour $c(y)$ yields a proper $2$-colouring of $H-y$, so $y\in X$, a contradiction. Hence $\deg_H(x)=3$.
+\end{proof}
+
+\begin{theorem}\label{thm:weightedOCT}
+Let $G$ be a triangle-free graph with $\Delta(G)\le 3$, and let $w(v)=\deg(v)-1$. Then $G$ has an independent odd cycle transversal $S$ with $w(S)=\tau_w(G)$.
+\end{theorem}
+
+\begin{proof}
+For a set $S$ write $e(S)=|E(G[S])|$. Among all OCTs of $G$, choose $S$ minimizing $w(S)$, then $e(S)$, then $|S|$. Suppose, for a contradiction, that $e(S)\ge1$. Put $G'=G-S$.
+
+\smallskip\noindent\emph{(a) Local structure of $S$.} Every $s\in S$ has at least two neighbours outside $S$. Otherwise $s$ lies on no cycle of $G-(S\setminus\{s\})$, so $S\setminus\{s\}$ is an OCT that is at least as good in all three criteria and strictly smaller. Hence every vertex of $S$ has degree at least $2$ (so weight at least $1$) and at most one neighbour in $S$. The edges of $G[S]$ form a matching whose vertices have degree $3$ and exactly two neighbours outside $S$. We call these vertices \emph{matched}.
+
+\smallskip\noindent\emph{(b) Both colours are seen.} Let $c$ be any proper $2$-colouring of $G'$, with colour classes $C_1,C_2$. Every $s\in S$ has neighbours in both classes. Otherwise giving $s$ the missing colour shows that $S\setminus\{s\}$ is an OCT of smaller weight. In particular a matched vertex has exactly one neighbour in each class.
+
+\smallskip\noindent\emph{(c) A good colouring.} The proper $2$-colourings of $G'$ are obtained by swapping the colours on any set of components of $G'$. From now on, let $c$ be one that minimizes $|C_1|$. Then every $x\in C_1$ has a neighbour in $C_2$: otherwise $x$ is an isolated vertex of $G'$, and moving it to $C_2$ decreases $|C_1|$. Hence $x\in C_1$ has at most two neighbours in $S$, and if it has two then $\deg(x)=3$.
+
+Let $Q=G[S\cup C_1]$. We claim $\Delta(Q)\le2$.
+\begin{itemize}
+\item A matched vertex has one neighbour in $C_1$ and one in $S$.
+\item An unmatched $s\in S$ of degree $3$ has at most two neighbours in $C_1$, by (b).
+\item An unmatched $s\in S$ of degree $2$ has one neighbour in $C_1$.
+\item A vertex of $C_1$ has at most two neighbours in $S$ and none in $C_1$.
+\end{itemize}
+So every component of $Q$ is a path or a cycle.
+
+Moreover, every vertex of degree $2$ in $Q$ has degree $3$ in $G$, and hence weight $2$. For $S$-vertices this follows from the list above; for $C_1$-vertices it follows from (c). Every vertex of $Q$ has weight between $1$ and $2$.
+
+\smallskip\noindent\emph{(d) Exchange along a component.} Let $P$ be a component of $Q$ containing a matched vertex, and let $R\subseteq V(P)$ be such that $K=V(P)\setminus R$ is independent. Put
+\[
+S'=(S\setminus V(P))\cup R .
+\]
+Colour $K$ with colour $1$ and keep $c$ elsewhere on $G-S'$. This colouring is proper:
+\begin{itemize}
+\item $K$ is independent.
+\item A vertex of $K\cap S$ has all its neighbours in $S\cup C_1$ inside $P$, since all edges of $G$ between $S$ and $S\cup C_1$ belong to $Q$. Hence all such neighbours lie in $R$.
+\item Vertices of $K\cap C_1$ keep their colour.
+\end{itemize}
+So $S'$ is an OCT. For the same reason, no edge joins $R$ to $S\setminus V(P)$, so $e(S')=e(S)-e(S\cap V(P))+e(R)$.
+
+Since $C_1$ is independent and the only edges inside $S$ are matching edges, $V(P)$ splits into maximal runs of consecutive $S$-vertices, each of one or two vertices. Consecutive runs are separated by single vertices of $C_1$. Let $k$ be the number of runs and $p\ge1$ the number of runs of size two, that is, of matching edges in $P$. Then $|S\cap V(P)|=k+p$.
+
+\emph{$P$ is a path.} Let $\varepsilon\in\{0,1,2\}$ be the number of ends of $P$ in $C_1$. Then $|C_1\cap V(P)|=k-1+\varepsilon$. Internal vertices have weight $2$, and an end in $S$ has weight at least $1$. Hence
+\[
+w(C_1\cap V(P))\le 2(k-1+\varepsilon)\le 2k+\varepsilon\le 2(k+p)-(2-\varepsilon)\le w(S\cap V(P)).
+\]
+Let $R$ be the lighter of the two colour classes of the path $P$. Then
+\[
+w(R)\le \tfrac12 w(V(P))\le w(S\cap V(P)),
+\]
+so $w(S')\le w(S)$. Also $e(R)=0$, so $e(S')\le e(S)-p<e(S)$. This contradicts the choice of $S$.
+
+\emph{$P$ is an even cycle.} All vertices have weight $2$ and $|C_1\cap V(P)|=k$. Each colour class of $P$ has weight $\tfrac12 w(V(P))=2k+p\le 2(k+p)=w(S\cap V(P))$, and the same contradiction arises.
+
+\emph{$P$ is an odd cycle with $p\ge2$.} Here $|V(P)|=2k+p$. Choose $R$ to consist of $(|V(P)|+1)/2$ vertices of $P$ with $K=V(P)\setminus R$ independent. Then
+\[
+w(S')=w(S)-2(k+p)+(2k+p+1)=w(S)-p+1<w(S),
+\]
+a contradiction.
+
+\smallskip\noindent\emph{(e) The remaining case.} Fix a matching edge $uv$ of $G[S]$. By (d), for every colouring $c$ as in (c), the component of $Q$ containing $u$ is an odd cycle containing exactly one matching edge, namely $uv$.
+
+Let $H$ be the component of $G[V(G')\cup\{u\}]$ containing $u$. By (a), $S\setminus\{u\}$ is not an OCT, so $H$ is not bipartite, while $H-u\subseteq G'$ is bipartite. Also $\deg_H(u)=2$, because $v\notin V(H)$.
+
+If $\Delta(H)=3$, Lemma~\ref{lem:ABKM} gives $x\in V(H)$ with $\deg_H(x)=3$ and $H-x$ bipartite. Then $x\ne u$, and $S''=(S\setminus\{u\})\cup\{x\}$ is an OCT: the component of $u$ in $G-S''$ lies in $H-x$. Moreover $w(x)=2=w(u)$. All neighbours of $x$ lie in $V(H)\subseteq V(G')\cup\{u\}$, so $x$ has no neighbour in $S''$, and $e(S'')=e(S)-1$. This is a contradiction.
+
+So $\Delta(H)\le2$, and $H$ is an odd cycle through $u$. Then $K_u=H-u$ is a path joining the two neighbours of $u$ outside $S$, and it is a whole component of $G'$.
+
+Among the colourings of (c), choose $c$ so that the component $P$ of $Q$ containing $u$ is as large as possible. Let $y\in C_1$ and $t\in C_2$ be the two neighbours of $u$ outside $S$, as in (b); they are the ends of $K_u$. Since the ends of $K_u$ have different colours, $|V(K_u)|$ is even. Swapping the colours on $K_u$ therefore gives another colouring $c''$ with $|C_1''|=|C_1|$, which is again a colouring as in (c). Write
+\[
+P=u\,v\,y_1\,s_1\,y_2\,s_2\cdots s_{k-1}\,y_k\,u ,
+\]
+with $y_i\in C_1$ and the $s_i$ unmatched vertices of $S$. Here $y_k=y$, and $k\ge2$ because $G$ is triangle-free. All vertices of $P$ have degree $3$.
+
+We have $V(P)\cap V(H)=\{u,y\}$. Indeed, any other common vertex $z$ would lie in $C_1$ and be an internal vertex of the path $K_u$. It would then have two neighbours in $K_u$ and two neighbours in $S$ on $P$, so degree $4$.
+
+Consequently, under $c''$ the path $t\,u\,v\,y_1\,s_1\cdots s_{k-1}$ lies in a single component $P''$ of $G[S\cup C_1'']$, with $t\in C_1''$. By the first paragraph of (e) applied to $c''$, $P''$ is a cycle. By the maximality of $|V(P)|$, $|V(P'')|\le|V(P)|$, so $P''$ consists of exactly this path and the edge $t s_{k-1}$. Since $\deg(s_{k-1})=3$, we get
+\[
+N(s_{k-1})=\{y_{k-1},y,t\}\qquad\text{and}\qquad N(u)=\{v,y,t\}.
+\]
+
+Finally let $S'''=(S\setminus\{u,s_{k-1}\})\cup\{y\}$. Take $c''$ on $G'-y$, and give colour $2$ to $u$ and to $s_{k-1}$. This is a proper colouring of $G-S'''$:
+\begin{itemize}
+\item $u$ and $s_{k-1}$ are non-adjacent.
+\item The neighbours of $u$ outside $S'''$ are $t$, which has colour $1$ under $c''$.
+\item The neighbours of $s_{k-1}$ outside $S'''$ are $y_{k-1}\notin V(K_u)$, which keeps colour $1$, and $t$, which has colour $1$.
+\end{itemize}
+Thus $S'''$ is an OCT with $w(S''')=w(S)-2-2+2<w(S)$, a final contradiction. Hence $e(S)=0$.
+\end{proof}
+
+\begin{theorem}\label{thm:main}
+Let $G$ be a graph of maximum degree at most $3$ and girth at least $5$, with $m$ edges. Then
+\[
+\Wmin(G)=m+2\tau_w(G),
+\]
+where $\tau_w(G)$ is the minimum of $\sum_{v\in S}(\deg(v)-1)$ over all odd cycle transversals $S$. Every orientation attaining $\Wmin(G)$ is acyclic. In particular, Conjecture~\ref{conj:main} holds for all subcubic graphs of girth at least $5$.
+\end{theorem}
+
+\begin{proof}
+Combine Theorems~\ref{thm:weightedOCT} and~\ref{thm:subcubic}.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:cubic}]
-If $G$ is bipartite, orient all edges from one class to the other; this gives $W=m=3n/2$ and every orientation with $W=m$ is transitive, hence acyclic. Otherwise $G$ has a non-bipartite component. Since $G$ has girth at least $5$, no component is $K_4$, so $\chi(G)=3=\Delta(G)$ by Brooks' theorem~\cite{Brooks1941}. By Theorem~\ref{thm:ABKM} and Lemma~\ref{lem:vs-oct}, $G$ has an independent OCT $S$ with $|S|=\oct(G)$, and $w(S)=2\oct(G)=\tau_w(G)$. Theorem~\ref{thm:subcubic} gives $\Wmin(G)=3n/2+4\oct(G)$ and the acyclicity of all minimizers.
+For cubic $G$ we have $w\equiv2$, so $\tau_w(G)=2\oct(G)$ and $m=3n/2$. Apply Theorem~\ref{thm:main}.
 \end{proof}
+
+\begin{rem}
+For cubic graphs, Theorem~\ref{thm:weightedOCT} is the triangle-free case of the theorem of Akbari et al.~\cite{ABKM2022} for $\chi=\Delta=3$. By computer, the conclusion of Theorem~\ref{thm:weightedOCT} also holds for all subcubic graphs on at most $12$ vertices, including those with triangles, apart from $K_4$. We expect the triangle-free hypothesis can be dropped, but we do not need this.
+\end{rem}
 
 \begin{cor}\label{cor:fullerene}
 Let $F$ be a fullerene graph (a cubic planar graph whose faces are $12$ pentagons and otherwise hexagons) on $n$ vertices, and let $\varphi(F)$ be its bipartite edge frustration, the minimum number of edges whose deletion leaves a bipartite graph~\cite{DV2007}. Then
@@ -324,49 +432,12 @@ and every minimum orientation of $F$ is acyclic. Consequently $\tfrac{3n}{2}+24\
 \end{cor}
 
 \begin{proof}
-Fullerene graphs are cubic and have girth $5$. For graphs of maximum degree at most $3$, the minimum number of vertices and the minimum number of edges whose deletion leaves a bipartite graph coincide~\cite{CNR1989}, so $\oct(F)=\varphi(F)$, and Theorem~\ref{thm:cubic} applies. For the bounds: each of the $12$ pentagonal faces must contain a deleted edge, and an edge lies on at most two faces, so $\varphi(F)\ge6$; under the isolated pentagon rule the pentagons are pairwise edge-disjoint, so $\varphi(F)\ge12$ (see also~\cite{DV2007}). Finally, $\varphi(F)=O(\sqrt n)$ by~\cite{DLS2012}.
+Fullerene graphs are cubic and have girth $5$. For graphs of maximum degree at most $3$, the minimum number of vertices and the minimum number of edges whose deletion leaves a bipartite graph coincide~\cite{CNR1989}, so $\oct(F)=\varphi(F)$, and Theorem~\ref{thm:cubic} applies.
+
+For the bounds, each of the $12$ pentagonal faces must contain a deleted edge, and an edge lies on at most two faces, so $\varphi(F)\ge6$. Under the isolated pentagon rule the pentagons are pairwise edge-disjoint, so $\varphi(F)\ge12$ (see also~\cite{DV2007}). Finally, $\varphi(F)=O(\sqrt n)$ by~\cite{DLS2012}.
 \end{proof}
 
-For instance, the dodecahedron is the fullerene $C_{20}$, with $\varphi=6$ and $\Wmin=54$. Since Do\v{s}li\'c and Vuki\v{c}evi\'c proposed $\varphi$ as a stability indicator for fullerene isomers~\cite{DV2007}, Corollary~\ref{cor:fullerene} says that among fullerene isomers with the same number of atoms, ranking by $\Wmin$ is the same as ranking by $\varphi$.
-
-\subsection{A twin reduction}
-
-\begin{theorem}\label{thm:twin}
-Let $G$ be a subcubic graph of girth at least $5$ and minimum degree at least $2$, in which any two vertices of degree $3$ are at distance at least $3$. Then $G$ has an independent OCT of weight $\tau_w(G)$. Consequently, $\Wmin(G)=m+2\tau_w(G)$ and every minimum orientation is acyclic.
-\end{theorem}
-
-\begin{proof}
-We may assume that $G$ is not bipartite and has a vertex of degree $3$; otherwise every component is a cycle, and a single vertex of each odd cycle forms an independent OCT of minimum weight. Form $H$ by replacing each vertex $v$ of degree $3$ by two non-adjacent \emph{twins} $v',v''$, each adjacent to all of $N_G(v)$.
-
-Each neighbour $x$ of a degree-$3$ vertex has degree $2$ in $G$ and exactly one degree-$3$ neighbour, so $\deg_H(x)=3$. Twins have degree $3$. Hence $\Delta(H)=3$. The graph $H$ is triangle-free: a triangle in $H$ would project to a triangle in $G$. It contains an odd cycle (lift one from $G$ by replacing each degree-$3$ vertex $v$ by $v'$). So $\chi(H)=3$ by Brooks' theorem.
-
-\smallskip\noindent\emph{Claim 1. Every inclusion-minimal OCT $T$ of $H$ contains both twins of a pair or neither.}
-Suppose $v'\in T$ and $v''\notin T$. By minimality, $H-(T\setminus\{v'\})$ contains an odd cycle $C$ through $v'$.
-\begin{itemize}
-\item If $v''\notin V(C)$, replacing $v'$ by $v''$ in $C$ gives an odd cycle of $H-T$, a contradiction.
-\item If $v''\in V(C)$, then $C$ is the union of two internally disjoint $v'$--$v''$ paths $P_1,P_2$ with $|P_1|+|P_2|$ odd, so one of them, say $P_1$, has odd length. Replace its first vertex $v'$ by $v''$; this is legitimate because $v'$ and $v''$ have the same neighbours. The result is a closed walk of odd length in $H-T$, which contains an odd cycle of $H-T$, again a contradiction.
-\end{itemize}
-
-\smallskip\noindent\emph{Claim 2. $\oct(H)=\tau_w(G)$.}
-Let $S$ be an OCT of $G$, and let $\hat S\subseteq V(H)$ consist of $S\cap\{\deg_G=2\}$ together with both twins of every degree-$3$ vertex of $S$. Then $|\hat S|=w(S)$. Any closed walk in $H-\hat S$ projects to a closed walk of the same length in $G-S$, so $\hat S$ is an OCT of $H$; hence $\oct(H)\le\tau_w(G)$. Conversely, let $T$ be a minimum OCT of $H$. It is inclusion-minimal, so by Claim~1 it is of the form $\hat S$ for some $S\subseteq V(G)$ with $w(S)=|T|$. Every odd cycle of $G-S$ lifts to an odd cycle of $H-T$, so $S$ is an OCT of $G$, and $\tau_w(G)\le\oct(H)$.
-
-\smallskip
-By Theorem~\ref{thm:ABKM} and Lemma~\ref{lem:vs-oct} applied to $H$, there is an independent OCT $T$ of $H$ with $|T|=\oct(H)$. It is a minimum OCT, so as in Claim~2 it equals $\hat S$ for an OCT $S$ of $G$ with $w(S)=\tau_w(G)$. Finally, $S$ is independent:
-\begin{itemize}
-\item two adjacent vertices of degree $2$ in $S$ would be adjacent in $H$;
-\item a degree-$2$ vertex of $S$ adjacent to a degree-$3$ vertex $v\in S$ would be adjacent in $H$ to $v'\in T$;
-\item two degree-$3$ vertices are never adjacent, by hypothesis.
-\end{itemize}
-The rest follows from Theorem~\ref{thm:subcubic}.
-\end{proof}
-
-\begin{proposition}\label{prop:small}
-Let $G$ be subcubic. In an inclusion-minimal OCT $S$, every vertex of $S$ has at most one neighbour in $S$, and a vertex of $S$ of degree $2$ has none. In particular, if $\tau_w(G)\le3$ and $G$ has girth at least $5$, then the conclusion of Theorem~\ref{thm:subcubic} holds.
-\end{proposition}
-
-\begin{proof}
-If $s\in S$ has at most one neighbour outside $S$, then $s$ lies on no cycle of $G-(S\setminus\{s\})$, so $S\setminus\{s\}$ is an OCT, contradicting minimality. Hence $s$ has at least two neighbours outside $S$, which forces at most one neighbour in $S$, and none if $\deg(s)=2$. Now let $\tau_w(G)\le3$ and let $S$ be a minimum-weight OCT. Deleting from $S$ all vertices of weight $0$ (degree at most $1$, which lie on no cycle) and then any further vertex whose removal keeps $S$ an OCT does not increase the weight, so we may assume $S$ is inclusion-minimal. If $S$ contained an edge, both of its ends would have degree $3$ by the first part, giving $w(S)\ge4>\tau_w(G)$. Hence $S$ is independent, and Theorem~\ref{thm:subcubic} applies.
-\end{proof}
+For instance, the dodecahedron is the fullerene $C_{20}$, with $\varphi=6$ and $\Wmin=54$. Do\v{s}li\'c and Vuki\v{c}evi\'c proposed $\varphi$ as a stability indicator for fullerene isomers~\cite{DV2007}. Corollary~\ref{cor:fullerene} shows that, among fullerene isomers with the same number of atoms, ranking by $\Wmin$ is the same as ranking by $\varphi$.
 
 \section{Girth five is not enough beyond degree three}\label{sec:counter}
 
@@ -408,22 +479,18 @@ Conjecture~\ref{conj:main} holds for:
 \item all connected subcubic graphs on at most $14$ vertices;
 \item all connected triangle-free graphs on at most $11$ vertices.
 \end{itemize}
-Moreover, the formula of Theorem~\ref{thm:cubic} agrees with the exact value of $\Wmin$ for all cubic graphs of girth at least $5$ on at most $20$ vertices. The formula $\Wmin=m+2\tau_w$ agrees with the exact value for all subcubic graphs of girth at least $5$ on at most $15$ vertices.
+Moreover, the formula of Theorem~\ref{thm:cubic} agrees with the exact value of $\Wmin$ for all cubic graphs of girth at least $5$ on at most $20$ vertices. The formula $\Wmin=m+2\tau_w$ of Theorem~\ref{thm:main} agrees with the exact value for all connected subcubic graphs of girth at least $5$ on at most $16$ vertices ($343{,}179$ graphs on $16$ vertices). The conclusion of Theorem~\ref{thm:weightedOCT} was also confirmed directly for all connected triangle-free subcubic graphs on at most $17$ vertices. Separately, every step of its proof was replayed mechanically on every minimum-weight transversal containing an edge, in all connected subcubic graphs of girth at least $5$ on at most $15$ vertices and all connected triangle-free subcubic graphs on at most $14$ vertices.
 \end{proposition}
 
 The source code (C) and data are available at \url{https://github.com/markprizmic1-source/preprints/tree/main/wiener-orientations}.
 
-\section{An open problem}\label{sec:open}
+\section{Open problems}\label{sec:open}
 
-By Theorem~\ref{thm:subcubic}, Conjecture~\ref{conj:main} would follow for all subcubic graphs of girth at least $5$, together with the formula $\Wmin(G)=m+2\tau_w(G)$, from the following statement.
+Theorem~\ref{thm:main} settles Conjecture~\ref{conj:main} for subcubic graphs of girth at least $5$. Two natural directions remain.
 
-\begin{conjecture}\label{conj:A}
-Every subcubic graph of girth at least $5$ has an independent odd cycle transversal of minimum weight, where a vertex $v$ has weight $\deg(v)-1$.
-\end{conjecture}
+\emph{Subcubic graphs with short cycles.} Conjecture~\ref{conj:main} holds for all subcubic graphs on at most $14$ vertices (Proposition~\ref{prop:computation}). However, Lemma~\ref{lem:girth5} fails in the presence of triangles or $4$-cycles, so a different lower bound is needed there.
 
-Theorem~\ref{thm:cubic} (via~\cite{ABKM2022}) settles the cubic case, Theorem~\ref{thm:twin} the case where degree-$3$ vertices are far apart, and Proposition~\ref{prop:small} the case $\tau_w\le3$. We verified Conjecture~\ref{conj:A} by computer for all connected subcubic graphs of girth at least $5$ on at most $18$ vertices ($5{,}889{,}783$ graphs on $18$ vertices), for all generalized Petersen graphs $GP(n,k)$ with $n\le16$, and for $4{,}000$ random cubic graphs on $22$--$32$ vertices. The difficulty lies in the remaining configurations: adjacent degree-$3$ vertices, or a degree-$2$ vertex between two degree-$3$ vertices. Here the twin reduction would raise the maximum degree above $3$.
-
-By Proposition~\ref{prop:counter}, any proof of Conjecture~\ref{conj:main} for all graphs of girth at least $5$ must go beyond the bound of Lemma~\ref{lem:girth5}.
+\emph{Larger maximum degree.} By Proposition~\ref{prop:counter}, any proof of Conjecture~\ref{conj:main} for all graphs of girth at least $5$ must go beyond the bound of Lemma~\ref{lem:girth5}. All $17$ graphs of Proposition~\ref{prop:counter} have minimum orientations induced by proper $3$-colourings. This suggests that, at girth at least $5$, some minimum orientation might always be induced by a proper colouring with $\chi(G)$ colours, which would be a girth-restricted version of the conjecture refuted by Fang and Gao~\cite{FangGao2017}.
 
 \singlespacing
 \begin{thebibliography}{00}

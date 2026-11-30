@@ -1,23 +1,22 @@
-# Minimum Wiener index orientations of cubic graphs of girth at least five
+# Minimum Wiener index orientations of subcubic graphs of girth at least five
 
 Mark Vladimir Prizmic, preprint, November 2026 — [PDF](wiener_orientations.pdf) · [LaTeX source](wiener_orientations.tex)
 
 ## Result
 Knor, Škrekovski and Tepeh conjectured that for every graph G, the minimum Wiener index W_min(G) over all orientations is attained by an acyclic orientation. This is Conjecture 16 in their 2023 survey. Distances to unreachable vertices count as 0.
 
-**Theorem.** For every cubic graph G of girth at least 5 on n vertices,
-W_min(G) = 3n/2 + 4·oct(G), where oct is the odd cycle transversal number. Every minimum orientation is acyclic. So the conjecture holds for all cubic graphs of girth ≥ 5.
+**Main theorem.** For every graph G of maximum degree ≤ 3 and girth ≥ 5,
+W_min(G) = |E(G)| + 2·τ_w(G), where τ_w is the minimum weight of an odd cycle transversal with vertex weights deg(v) − 1. Every minimum orientation is acyclic. So the conjecture holds for all subcubic graphs of girth ≥ 5.
 
-Examples: the Petersen graph has W_min = 27; the dodecahedron has W_min = 54.
+- **Cubic graphs of girth ≥ 5:** W_min = 3n/2 + 4·oct(G). The Petersen graph has W_min = 27; the dodecahedron has W_min = 54.
+- **Fullerenes:** every fullerene F on n atoms has W_min(F) = 3n/2 + 4φ(F), where φ is the bipartite edge frustration (a known fullerene stability indicator).
 
-**Fullerenes.** Every fullerene graph F on n atoms satisfies W_min(F) = 3n/2 + 4φ(F), where φ is the bipartite edge frustration (a known stability indicator for fullerenes). So 3n/2 + 24 ≤ W_min(F) ≤ 3n/2 + O(√n), and W_min(F) ≥ 3n/2 + 48 for isolated-pentagon fullerenes.
+**Key new ingredient.** Every triangle-free graph of maximum degree ≤ 3 has an *independent* odd cycle transversal of minimum weight, with weights deg(v) − 1. This is a weighted extension of a theorem of Akbari, Beikmohammadi, Klavžar and Movarraei (Eur. J. Comb. 2022).
 
 Also in the paper:
-- For girth ≥ 5, every orientation D satisfies W(D) ≥ |E| + 2c(D), where c(D) is the number of directed 2-paths.
+- For girth ≥ 5, W(D) ≥ |E| + 2c(D), where c(D) is the number of directed 2-paths.
 - In every graph, every orientation minimizing c(D) is acyclic.
-- The same conclusion as the theorem holds for subcubic girth-5 graphs whose degree-3 vertices are pairwise at distance ≥ 3, via a twin reduction.
-- The girth-5 approach fails at maximum degree 4. There are 17 graphs on 15 vertices where no 3-colouring orientation minimizes c, and for 3 of them W_min > |E| + 2·min c. The conjecture still holds for all 17.
-- An open problem: an independent minimum-weight odd cycle transversal in subcubic girth-5 graphs (verified up to 18 vertices).
+- The girth-5 method fails at maximum degree 4. There are 17 graphs on 15 vertices with no 3-colouring orientation minimizing c; for 3 of them W_min > |E| + 2·min c. The conjecture still holds for all 17.
 
 ## Computational verification of the conjecture (no counterexamples)
 - All connected graphs on ≤ 10 vertices (11,716,571 graphs on 10 vertices).
@@ -34,6 +33,7 @@ Also in the paper:
 | `brutec.c` | Brute-force ℓ(G), used for independent confirmation. |
 | `col3.c` | Minimum of c over 3-colouring-induced orientations. |
 | `oct2.c` | Minimum-weight odd cycle transversal (weight deg−1), and whether an independent one exists. |
+| `proofcheck.py` | Replays every step of the proof of the weighted independent-OCT theorem on all non-independent minimum-weight transversals of a graph (networkx). |
 
 Example:
 ```
