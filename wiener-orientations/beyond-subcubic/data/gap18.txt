@@ -1,0 +1,1 @@
+g6D4 n=18 total 9972371 gap 0 maxgap 0 non3col 0

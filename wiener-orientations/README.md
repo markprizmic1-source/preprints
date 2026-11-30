@@ -46,3 +46,6 @@ Set `DBG=1` to print the per-graph minimum over acyclic orientations, which equa
 
 ## Data
 `data/conjB_counterexamples_n15.txt`: the 17 girth-5 graphs on 15 vertices (graph6). Columns: W_min, m, ℓ(G), min over 3-colourings.
+
+## Follow-up note: beyond subcubic graphs (29 Nov 2026)
+See [`beyond-subcubic/`](beyond-subcubic/): W_min = m + 2ℓ iff s = ℓ (girth ≥ 5); at girth ≥ 6 the formula forces 3-colourability, so it fails for every 4-chromatic graph of girth ≥ 6; the Brinkmann graph satisfies it with W_min = 90.

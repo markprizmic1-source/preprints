@@ -1,0 +1,13 @@
+g6D4 n=5 total 3 gap 0 maxgap 0 non3col 0
+g6D4 n=6 total 6 gap 0 maxgap 0 non3col 0
+g6D4 n=7 total 11 gap 0 maxgap 0 non3col 0
+g6D4 n=8 total 26 gap 0 maxgap 0 non3col 0
+g6D4 n=9 total 58 gap 0 maxgap 0 non3col 0
+g6D4 n=10 total 160 gap 0 maxgap 0 non3col 0
+g6D4 n=11 total 443 gap 0 maxgap 0 non3col 0
+g6D4 n=12 total 1424 gap 0 maxgap 0 non3col 0
+g6D4 n=13 total 4851 gap 0 maxgap 0 non3col 0
+g6D4 n=14 total 18564 gap 0 maxgap 0 non3col 0
+g6D4 n=15 total 77306 gap 0 maxgap 0 non3col 0
+g6D4 n=16 total 356436 gap 0 maxgap 0 non3col 0
+g6D4 n=17 total 1799669 gap 0 maxgap 0 non3col 0

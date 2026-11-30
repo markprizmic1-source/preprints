@@ -1,0 +1,163 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{url}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Wmin}{W_{\min}}
+\newcommand{\colt}{\kappa}
+
+\title{Minimum Wiener index orientations beyond subcubic graphs:\\ girth six, four-chromatic graphs and the Brinkmann graph}
+\author{Mark Vladimir Prizmic\\ \small\texttt{markvprizmic@alumni.ucla.edu}}
+\date{November 2026}
+
+\emergencystretch=3em
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For a graph $G$ of girth at least five with $m$ edges, every orientation $D$ satisfies $W(D)\ge m+2c(D)$, where $c(D)$ counts directed paths of length two. In earlier work we showed that $\Wmin(G)=m+2\ell(G)$, with $\ell(G)=\min_D c(D)$, for every subcubic graph of girth at least five, and that this formula can fail for graphs of maximum degree four. Here we locate exactly where it fails. For girth at least five we prove $m+2\ell\le\Wmin\le m+2s\le m+2\colt$, where $s$ is the least value of $c$ over orientations in which every reachable vertex is at distance at most two, and $\colt$ is the least value over orientations induced by proper $3$-colourings. Equality $\Wmin=m+2\ell$ holds exactly when $s=\ell$, and then every minimum orientation is acyclic. For girth at least six we prove $s=\colt$. Consequently every $4$-chromatic graph of girth at least six violates the formula, so for every $g$ there are graphs of girth at least $g$ with $\Wmin>m+2\ell$. In particular, the formula for all graphs of maximum degree four and girth at least six would imply that all such graphs are $3$-colourable, which is open (it is related to Gr\"unbaum's problem on $4$-regular $4$-chromatic graphs of large girth). At girth five the picture is different: the $4$-regular, $4$-chromatic Brinkmann graph still satisfies $\Wmin=m+2\ell=90$. Exhaustive computations support $\ell=\colt$ for all graphs of girth at least six on up to $17$ vertices, and for those of maximum degree four on up to $18$ vertices.
+\end{abstract}
+
+\section{Setting}
+
+All graphs are finite, simple and connected with at least two vertices. For an orientation $D$ of $G$, $d_D(u,v)$ is the length of a shortest directed $u$--$v$ path, or $0$ if there is none, and $W(D)=\sum_{u\ne v}d_D(u,v)$. Let $\Wmin(G)=\min_D W(D)$. For a vertex $v$, write $d^-(v)$ and $d^+(v)$ for its in- and out-degree, and let
+\[
+c(D)=\sum_{v}d^-(v)\,d^+(v),\qquad \ell(G)=\min_D c(D).
+\]
+A vertex is a \emph{source}, a \emph{sink} or \emph{mixed}; $M(D)$ denotes the set of mixed vertices. The following facts are from our earlier paper~\cite{P2026}: reversing an arc $u\to v$ changes $c$ by $b(v)-b(u)-2$, where $b=d^--d^+$, so every orientation minimizing $c$ is acyclic; and if $G$ has girth at least five then $W(D)\ge m+2c(D)$.
+
+We introduce two further parameters.
+\begin{itemize}
+\item An orientation $D$ is \emph{short} if $d_D(u,v)\le 2$ whenever $v$ is reachable from $u$. Let $s(G)$ be the minimum of $c(D)$ over short orientations ($s(G)=\infty$ if there is none).
+\item For a proper $3$-colouring $V=A\cup S\cup B$, orient every edge from $A$ to $S\cup B$ and from $S$ to $B$; such orientations are called \emph{colouring orientations}. Let
+\[
+\colt(G)=\min_{A,S,B}\;\sum_{v\in S}|N(v)\cap A|\cdot|N(v)\cap B|,
+\]
+the minimum of $c$ over colouring orientations ($\colt(G)=\infty$ if $\chi(G)>3$).
+\end{itemize}
+
+\begin{lemma}\label{lem:exact}
+If $G$ has girth at least five, then for every orientation $D$
+\[
+W(D)=m+2c(D)+\sum_{(u,v):\,d_D(u,v)\ge3}d_D(u,v).
+\]
+\end{lemma}
+
+\begin{proof}
+The ordered pairs at directed distance $1$ are the $m$ arcs. If $u\to w\to v$ is a directed $2$-path, then $u\ne v$ and $uv\notin E$ because $G$ has no triangle, so $d_D(u,v)=2$. Two distinct directed $2$-paths from $u$ to $v$ would form a $4$-cycle. Hence directed $2$-paths and pairs at distance $2$ are in bijection, and there are $c(D)$ of them.
+\end{proof}
+
+\begin{lemma}\label{lem:colour}
+An orientation of a connected graph has an independent mixed set if and only if it is a colouring orientation. Every such orientation is short and acyclic. Consequently $s(G)\le\colt(G)$.
+\end{lemma}
+
+\begin{proof}
+Two sources cannot be adjacent, and neither can two sinks. So if $M(D)$ is independent, then (sources, mixed vertices, sinks) is a proper $3$-colouring and every arc goes from a source to a mixed vertex or a sink, or from a mixed vertex to a sink. Conversely, in a colouring orientation every vertex of $A$ is a source and every vertex of $B$ is a sink, so $M(D)\subseteq S$ is independent. In both cases $c(D)=\sum_{v\in S}|N(v)\cap A|\,|N(v)\cap B|$.
+
+A directed path $x_0\to x_1\to x_2\to x_3$ would make $x_1$ and $x_2$ adjacent mixed vertices. So there is no directed path of length three. Every reachable pair is then at distance at most two, and there is no directed cycle.
+\end{proof}
+
+\section{Girth at least five}
+
+\begin{theorem}\label{thm:sandwich}
+Let $G$ have girth at least five. Then
+\[
+m+2\ell(G)\;\le\;\Wmin(G)\;\le\;m+2s(G)\;\le\;m+2\colt(G).
+\]
+Moreover, $\Wmin(G)=m+2\ell(G)$ if and only if $s(G)=\ell(G)$. In that case every minimum orientation is short and minimizes $c$, and is therefore acyclic.
+\end{theorem}
+
+\begin{proof}
+By Lemma~\ref{lem:exact}, $W(D)\ge m+2c(D)\ge m+2\ell$, with equality throughout if and only if $D$ is short and $c(D)=\ell$. A short orientation $D$ has $W(D)=m+2c(D)$, which gives $\Wmin\le m+2s$. Lemma~\ref{lem:colour} gives $s\le\colt$. If $\Wmin=m+2\ell$, a minimum orientation is short with $c=\ell$, so $s=\ell$. Conversely, $s=\ell$ gives $\Wmin\le m+2\ell$. Orientations minimizing $c$ are acyclic~\cite{P2026}.
+\end{proof}
+
+\begin{corollary}\label{cor:gap1}
+Let $G$ have girth at least five. If $\colt(G)\le\ell(G)+1$, then $\Wmin(G)$ is attained by an acyclic orientation. That is, Conjecture~16 of~\cite{KST2023} holds for $G$.
+\end{corollary}
+
+\begin{proof}
+If $s=\ell$, apply Theorem~\ref{thm:sandwich}. Otherwise every orientation with $c(D)=\ell$ is not short, so by Lemma~\ref{lem:exact} it has $W(D)\ge m+2\ell+3$. Every other orientation has $W(D)\ge m+2(\ell+1)$. Hence $\Wmin\ge m+2\ell+2\ge m+2\colt\ge\Wmin$, and the minimum is attained by an optimal colouring orientation, which is acyclic by Lemma~\ref{lem:colour}.
+\end{proof}
+
+For subcubic graphs of girth at least five, our main theorem in~\cite{P2026} amounts to $\ell=\colt$. For maximum degree four this fails already at $15$ vertices, and the following computations show that the middle parameter $s$ is the right one at girth five.
+
+\begin{proposition}\label{prop:g5data}
+Among all $2{,}045{,}279$ connected graphs of girth at least five on $15$ vertices, exactly $17$ have $\ell<\colt$; all of them have $\colt=\ell+1$, and $16$ of them have maximum degree four. For all $17$, $\Wmin=m+2s$, and $s=\ell$ for $14$ of them. For all graphs of girth at least five on at most $14$ vertices, $\ell=\colt$.
+\end{proposition}
+
+Here $\Wmin$ was computed by an exact branch-and-bound search over all orientations (validated against brute force on all graphs with $7$ vertices), and $s$ by an exact constraint-programming model. The three graphs with $s>\ell$ are the counterexamples to $\Wmin=m+2\ell$ listed in~\cite{P2026}.
+
+\section{Girth at least six}
+
+\begin{theorem}\label{thm:girth6}
+Let $G$ have girth at least six. Then an orientation of $G$ is short if and only if its mixed set is independent. Hence $s(G)=\colt(G)$, and
+\[
+\Wmin(G)=m+2\ell(G)\iff \ell(G)=\colt(G).
+\]
+In particular, if $\chi(G)\ge4$ then $\Wmin(G)>m+2\ell(G)$.
+\end{theorem}
+
+\begin{proof}
+One direction is Lemma~\ref{lem:colour}. Conversely, suppose $v\to w$ is an arc with both ends mixed. Choose $u$ with $u\to v$ and $x$ with $w\to x$. Then $u\ne w$, and $u\ne x$ since otherwise $uvw$ is a triangle. Also $ux\notin E$, since otherwise $uvwx$ is a $4$-cycle. If $u$ and $x$ had a common neighbour $z$, then $z\notin\{v,w\}$ (because $vx\in E$ or $uw\in E$ would give a triangle), and $uvwxz$ would be a $5$-cycle. Hence $d_G(u,x)=3$. But $x$ is reachable from $u$ along $u\to v\to w\to x$, so $d_D(u,x)\ge3$ and $D$ is not short. This proves the first claim. Then $s=\colt$ by Lemma~\ref{lem:colour}, and the equivalence follows from Theorem~\ref{thm:sandwich}. If $\chi(G)\ge4$ then $\colt=\infty$ while $\ell$ is finite.
+\end{proof}
+
+\begin{corollary}\label{cor:girth}
+For every $g$ there are graphs of girth at least $g$ with $\Wmin>m+2\ell$.
+\end{corollary}
+
+\begin{proof}
+By Erd\H{o}s' theorem~\cite{Erdos1959} there are $4$-chromatic graphs of girth at least $\max(g,6)$. Apply Theorem~\ref{thm:girth6}.
+\end{proof}
+
+\begin{remark}
+The subcubic hypothesis in~\cite{P2026} therefore cannot simply be traded for large girth. For maximum degree exactly four, Theorem~\ref{thm:girth6} shows that $\Wmin=m+2\ell$ for all graphs of maximum degree four and girth at least six would imply that every such graph is $3$-colourable. Whether $4$-regular $4$-chromatic graphs of arbitrarily large girth exist is a well-known open case of Gr\"unbaum's problem~\cite{OPG}. The only known $4$-regular $4$-chromatic graphs of girth at least four are the Chv\'atal, Brinkmann and Gr\"unbaum graphs, of girths $4$, $5$ and $5$. We do not know whether a $4$-chromatic graph of maximum degree four and girth at least six exists.
+\end{remark}
+
+\begin{proposition}\label{prop:g6data}
+Every connected graph with no cycle of length $3$, $4$ or $5$ satisfies $\ell=\colt$, and hence $\Wmin=m+2\ell$ with all minimum orientations acyclic, if it has at most $17$ vertices, or if it has maximum degree at most four and at most $18$ vertices. This covers $3{,}128{,}519$ graphs in the first class and $12{,}231{,}332$ graphs in the second, up to isomorphism (for instance $2{,}507{,}031$ graphs on $17$ vertices and $9{,}972{,}371$ graphs of maximum degree four on $18$ vertices).
+\end{proposition}
+
+\section{Girth five: the Brinkmann graph}
+
+Theorem~\ref{thm:girth6} fails at girth five, because a directed $3$-path can be ``shortcut'' through a $5$-cycle. The smallest $4$-regular $4$-chromatic graph of girth five shows this.
+
+\begin{proposition}\label{prop:brinkmann}
+The Brinkmann graph $B$ ($21$ vertices, $42$ edges, $4$-regular, girth $5$, $\chi=4$) has $\ell(B)=s(B)=24$ and $\colt(B)=\infty$. Hence $\Wmin(B)=42+2\cdot24=90$, and every minimum orientation of $B$ is short and acyclic.
+\end{proposition}
+
+\begin{proof}[Verification]
+Non-$3$-colourability was checked by an exhaustive colouring search and independently by a constraint solver. The value $\ell(B)=24$ was computed by exact branch and bound. An explicit orientation with $c=24$ in which every reachable pair is at distance at most $2$ is given in the accompanying data file. For it a direct breadth-first computation gives $W=90$, and the orientation is acyclic. The lower bound $\Wmin\ge m+2\ell=90$ is Lemma~\ref{lem:exact}, and the rest follows from Theorem~\ref{thm:sandwich}.
+\end{proof}
+
+So at girth five even $4$-chromatic graphs can satisfy the formula.
+
+\section{Questions}
+
+\begin{question}
+Does every $3$-colourable graph of girth at least six satisfy $\ell=\colt$, and hence $\Wmin=m+2\ell$? What about maximum degree four? (For subcubic graphs this is our earlier theorem.)
+\end{question}
+
+\begin{question}
+For graphs of girth exactly five, is $\Wmin=m+2s$ whenever $s<\infty$?
+\end{question}
+
+\begin{question}
+Is there a graph of maximum degree four and girth at least six with $\Wmin>m+2\ell$? By Theorem~\ref{thm:girth6}, any $4$-chromatic such graph is one.
+\end{question}
+
+\paragraph{Data and code.} The programs (\texttt{minc}, \texttt{col3t}, \texttt{shortcp.py}) and the Brinkmann orientation are in the repository \url{https://github.com/markprizmic1-source/preprints}, folder \texttt{wiener-orientations/}.
+
+\begin{thebibliography}{9}
+\bibitem{Erdos1959} P.~Erd\H{o}s, Graph theory and probability, \emph{Canad. J. Math.} 11 (1959) 34--38.
+\bibitem{KST2023} M.~Knor, R.~\v{S}krekovski, A.~Tepeh, Selected topics on Wiener index, arXiv:2303.11405 (2023).
+\bibitem{OPG} M.~DeVos, $4$-regular $4$-chromatic graphs of high girth, Open Problem Garden, \url{http://www.openproblemgarden.org}.
+\bibitem{P2026} M.~V.~Prizmic, Minimum Wiener index orientations of subcubic graphs of girth at least five, preprint (2026), \url{https://github.com/markprizmic1-source/preprints/tree/main/wiener-orientations}.
+\end{thebibliography}
+\end{document}
