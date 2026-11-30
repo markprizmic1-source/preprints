@@ -28,7 +28,7 @@
 \maketitle
 
 \begin{abstract}
-For an orientation $D$ of a graph $G$, let $W(D)$ be the sum of $d_D(u,v)$ over all ordered pairs of distinct vertices, where $d_D(u,v)=0$ if there is no directed $u$--$v$ path. Knor, \v{S}krekovski and Tepeh conjectured that the minimum $\Wmin(G)$ of $W(D)$ over all orientations is always attained by an acyclic orientation. Previously this was known for bipartite graphs, graphs with at most one cycle, and prisms.
+For an orientation $D$ of a graph $G$, let $W(D)$ be the sum of $d_D(u,v)$ over all ordered pairs of distinct vertices, where $d_D(u,v)=0$ if there is no directed $u$--$v$ path. Knor, \v{S}krekovski and Tepeh conjectured that the minimum $\Wmin(G)$ of $W(D)$ over all orientations is always attained by an acyclic orientation. Previously this was known for bipartite graphs, complete graphs, graphs with at most one cycle, prisms and the Petersen graph.
 
 We prove the conjecture for every cubic graph of girth at least five and determine the value exactly: $\Wmin(G)=\tfrac{3n}{2}+4\oct(G)$, where $\oct(G)$ is the odd cycle transversal number. In fact every minimum orientation of such a graph is acyclic. For instance, the Petersen graph has $\Wmin=27$ and the dodecahedron has $\Wmin=54$. Since fullerene graphs are cubic of girth five, every fullerene $F$ on $n$ atoms satisfies $\Wmin(F)=\tfrac{3n}{2}+4\varphi(F)$, where $\varphi$ is the bipartite edge frustration, a known measure of fullerene stability. The same conclusion holds for subcubic graphs of girth at least five whose vertices of degree three are pairwise at distance at least three.
 
@@ -165,7 +165,7 @@ A set $S$ with $\chi(G-S)=2$ is an OCT. Conversely, let $S$ be a minimum OCT. Th
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:cubic}]
-If $G$ is bipartite, orient all edges from one class to the other; this gives $W=m=3n/2$ and every orientation with $W=m$ is transitive, hence acyclic. Otherwise $G$ has a non-bipartite component. Since $G$ has girth at least $5$, no component is $K_4$, so $\chi(G)=3=\Delta(G)$ by Brooks' theorem. By Theorem~\ref{thm:ABKM} and Lemma~\ref{lem:vs-oct}, $G$ has an independent OCT $S$ with $|S|=\oct(G)$, and $w(S)=2\oct(G)=\tau_w(G)$. Theorem~\ref{thm:subcubic} gives $\Wmin(G)=3n/2+4\oct(G)$ and the acyclicity of all minimizers.
+If $G$ is bipartite, orient all edges from one class to the other; this gives $W=m=3n/2$ and every orientation with $W=m$ is transitive, hence acyclic. Otherwise $G$ has a non-bipartite component. Since $G$ has girth at least $5$, no component is $K_4$, so $\chi(G)=3=\Delta(G)$ by Brooks' theorem~\cite{Brooks1941}. By Theorem~\ref{thm:ABKM} and Lemma~\ref{lem:vs-oct}, $G$ has an independent OCT $S$ with $|S|=\oct(G)$, and $w(S)=2\oct(G)=\tau_w(G)$. Theorem~\ref{thm:subcubic} gives $\Wmin(G)=3n/2+4\oct(G)$ and the acyclicity of all minimizers.
 \end{proof}
 
 \begin{corollary}\label{cor:fullerene}
@@ -234,7 +234,7 @@ There are exactly $17$ connected graphs of girth at least $5$ on $15$ vertices f
 \]
 These three are, in \texttt{graph6} format:
 \begin{center}
-\begin{tabular}{lcccc}
+\normalfont\begin{tabular}{lcccc}
 \toprule
 graph6 & $m$ & $\ell(G)$ & $\min$ over $3$-colourings & $\Wmin(G)$\\
 \midrule
