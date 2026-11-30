@@ -30,7 +30,7 @@
 \begin{abstract}
 For an orientation $D$ of a graph $G$, let $W(D)$ be the sum of $d_D(u,v)$ over all ordered pairs of distinct vertices, where $d_D(u,v)=0$ if there is no directed $u$--$v$ path. Knor, \v{S}krekovski and Tepeh conjectured that the minimum $\Wmin(G)$ of $W(D)$ over all orientations is always attained by an acyclic orientation. Previously this was known for bipartite graphs, complete graphs, graphs with at most one cycle, prisms and the Petersen graph.
 
-We prove the conjecture for every graph of maximum degree at most three and girth at least five, and determine the value exactly: $\Wmin(G)=|E(G)|+2\tau_w(G)$, where $\tau_w(G)$ is the minimum weight of an odd cycle transversal when a vertex $v$ has weight $\deg(v)-1$. In fact every minimum orientation of such a graph is acyclic. For cubic graphs this reads $\Wmin(G)=\tfrac{3n}{2}+4\oct(G)$. For instance, the Petersen graph has $\Wmin=27$ and the dodecahedron has $\Wmin=54$. Since fullerene graphs are cubic of girth five, every fullerene $F$ on $n$ atoms satisfies $\Wmin(F)=\tfrac{3n}{2}+4\varphi(F)$, where $\varphi$ is the bipartite edge frustration, a known measure of fullerene stability.
+We prove the conjecture for every graph of maximum degree at most three and girth at least five, and determine the value exactly: $\Wmin(G)=|E(G)|+2\tau_w(G)$, where $\tau_w(G)$ is the minimum weight of an odd cycle transversal when a vertex $v$ has weight $\deg(v)-1$. In fact every minimum orientation of such a graph is acyclic. For cubic graphs this reads $\Wmin(G)=\tfrac{3n}{2}+4\oct(G)$. For instance, the Petersen graph has $\Wmin=27$ and the dodecahedron has $\Wmin=54$. Since fullerene graphs are cubic of girth five, every fullerene $F$ on $n$ atoms satisfies $\Wmin(F)=\tfrac{3n}{2}+4\varphi(F)$, where $\varphi$ is the bipartite edge frustration, a known measure of fullerene stability. Hence $\Wmin(F)\le\tfrac{3n}{2}+4\sqrt{12n/5}$, with equality exactly for the icosahedral fullerenes on $60k^2$ atoms; in particular $\Wmin(C_{60})=138$.
 
 The proof combines three ingredients:
 \begin{itemize}
@@ -280,16 +280,20 @@ Let $F$ be a fullerene graph (a cubic planar graph whose faces are $12$ pentagon
 \[
 \Wmin(F)=\frac{3n}{2}+4\varphi(F),
 \]
-and every minimum orientation of $F$ is acyclic. Consequently $\tfrac{3n}{2}+24\le\Wmin(F)\le\tfrac{3n}{2}+O(\sqrt n)$, and $\Wmin(F)\ge\tfrac{3n}{2}+48$ for fullerenes satisfying the isolated pentagon rule.
+and every minimum orientation of $F$ is acyclic. Consequently
+\[
+\frac{3n}{2}+24\;\le\;\Wmin(F)\;\le\;\frac{3n}{2}+4\sqrt{\frac{12n}{5}},
+\]
+with equality in the upper bound if and only if $n=60k^2$ for some $k\in\mathbb N$ and $\mathrm{Aut}(F)$ is the full icosahedral group $I_h$. Moreover, $\Wmin(F)\ge\tfrac{3n}{2}+48$ for fullerenes satisfying the isolated pentagon rule.
 \end{corollary}
 
 \begin{proof}
 Fullerene graphs are cubic and have girth $5$. For graphs of maximum degree at most $3$, the minimum number of vertices and the minimum number of edges whose deletion leaves a bipartite graph coincide~\cite{CNR1989}, so $\oct(F)=\varphi(F)$, and Theorem~\ref{thm:cubic} applies.
 
-For the bounds, each of the $12$ pentagonal faces must contain a deleted edge, and an edge lies on at most two faces, so $\varphi(F)\ge6$. Under the isolated pentagon rule the pentagons are pairwise edge-disjoint, so $\varphi(F)\ge12$ (see also~\cite{DV2007}). Finally, $\varphi(F)=O(\sqrt n)$ by~\cite{DLS2012}.
+For the lower bounds, each of the $12$ pentagonal faces must contain a deleted edge, and an edge lies on at most two faces, so $\varphi(F)\ge6$. Under the isolated pentagon rule the pentagons are pairwise edge-disjoint, so $\varphi(F)\ge12$ (see also~\cite{DV2007}). The upper bound and its equality case are the theorem of Faria, Klein and Stehl\'ik~\cite{FKS2012}, which states that $\varphi(F)\le\sqrt{12n/5}$ with equality exactly in the stated case. This was conjectured by Do\v{s}li\'c and Vuki\v{c}evi\'c~\cite{DV2007}, and proved asymptotically in~\cite{DLS2012}.
 \end{proof}
 
-For instance, the dodecahedron is the fullerene $C_{20}$, with $\varphi=6$ and $\Wmin=54$. Do\v{s}li\'c and Vuki\v{c}evi\'c proposed $\varphi$ as a stability indicator for fullerene isomers~\cite{DV2007}. Corollary~\ref{cor:fullerene} shows that, among fullerene isomers with the same number of atoms, ranking by $\Wmin$ is the same as ranking by $\varphi$.
+For instance, the dodecahedron is the fullerene $C_{20}$, with $\varphi=6$ and $\Wmin=54$. Buckminsterfullerene $C_{60}$ is the case $k=1$ of the equality case, so $\varphi(C_{60})=12$ and $\Wmin(C_{60})=90+48=138$, the largest value among all fullerenes on $60$ vertices. Do\v{s}li\'c and Vuki\v{c}evi\'c proposed $\varphi$ as a stability indicator for fullerene isomers~\cite{DV2007}. Corollary~\ref{cor:fullerene} shows that, among fullerene isomers with the same number of atoms, ranking by $\Wmin$ is the same as ranking by $\varphi$.
 
 \section{Girth five is not enough beyond degree three}\label{sec:counter}
 
@@ -374,6 +378,10 @@ T.~Do\v{s}li\'c, D.~Vuki\v{c}evi\'c, Computing the bipartite edge frustration of
 \bibitem{DLS2012}
 Z.~Dvo\v{r}\'ak, B.~Lidick\'y, R.~\v{S}krekovski, Bipartizing fullerenes,
 \emph{European J. Combin.} 33 (2012) 1286--1293.
+
+\bibitem{FKS2012}
+L.~Faria, S.~Klein, M.~Stehl\'ik, Odd cycle transversals and independent sets in fullerene graphs,
+\emph{SIAM J. Discrete Math.} 26 (2012) 1458--1469.
 
 \bibitem{FangGao2017}
 Y.~Fang, Y.~Gao, Counterexamples to the conjecture on orientations of graphs with minimum Wiener index,

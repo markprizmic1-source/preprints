@@ -9,7 +9,7 @@ Knor, Škrekovski and Tepeh conjectured that for every graph G, the minimum Wien
 W_min(G) = |E(G)| + 2·τ_w(G), where τ_w is the minimum weight of an odd cycle transversal with vertex weights deg(v) − 1. Every minimum orientation is acyclic. So the conjecture holds for all subcubic graphs of girth ≥ 5.
 
 - **Cubic graphs of girth ≥ 5:** W_min = 3n/2 + 4·oct(G). The Petersen graph has W_min = 27; the dodecahedron has W_min = 54.
-- **Fullerenes:** every fullerene F on n atoms has W_min(F) = 3n/2 + 4φ(F), where φ is the bipartite edge frustration (a known fullerene stability indicator).
+- **Fullerenes:** every fullerene F on n atoms has W_min(F) = 3n/2 + 4φ(F), where φ is the bipartite edge frustration (a known fullerene stability indicator). Combined with Faria–Klein–Stehlík (SIAM J. Discrete Math. 2012), this gives the sharp bound W_min(F) ≤ 3n/2 + 4√(12n/5), with equality iff n = 60k² and Aut(F) = I_h; e.g. W_min(C60) = 138.
 
 **Key new ingredient.** Every triangle-free graph of maximum degree ≤ 3 has an *independent* odd cycle transversal of minimum weight, with weights deg(v) − 1. This is a weighted extension of a theorem of Akbari, Beikmohammadi, Klavžar and Movarraei (Eur. J. Comb. 2022).
 
