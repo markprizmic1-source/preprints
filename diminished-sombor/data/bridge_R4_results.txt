@@ -1,0 +1,52 @@
+== (n,m)=(12,25)
+graphical nonregular 3754 kept 1
+5 5 5 5 5 5 5 3 3 3 3 3 pairs [(3, 5)] candidate vectors (cost<=T) 1
+  SAT cost/T=1.000000 (1,)
+  done in 0.0s; connected realizations with cost<=T: 1
+== (n,m)=(13,27)
+graphical nonregular 7847 kept 1
+5 5 5 5 5 5 5 4 3 3 3 3 3 pairs [(3, 4), (3, 5), (4, 5)] candidate vectors (cost<=T) 13
+  SAT cost/T=0.929747 (1, 0, 3)
+  done in 0.0s; connected realizations with cost<=T: 1
+== (n,m)=(14,30)
+graphical nonregular 18941 kept 2
+5 5 5 5 5 5 5 4 4 4 4 3 3 3 pairs [(3, 4), (3, 5), (4, 5)] candidate vectors (cost<=T) 13
+  done in 0.0s; connected realizations with cost<=T: 0
+5 5 5 5 5 5 5 5 5 3 3 3 3 3 pairs [(3, 5)] candidate vectors (cost<=T) 1
+  SAT cost/T=1.000000 (1,)
+  done in 0.0s; connected realizations with cost<=T: 1
+== (n,m)=(16,31)
+graphical nonregular 34733 kept 2
+5 5 5 5 5 5 5 3 3 3 3 3 3 3 3 3 pairs [(3, 5)] candidate vectors (cost<=T) 1
+  SAT cost/T=1.000000 (1,)
+  done in 0.0s; connected realizations with cost<=T: 1
+4 4 4 4 4 4 4 4 4 4 4 4 4 4 3 3 pairs [(3, 4)] candidate vectors (cost<=T) 3
+  done in 0.0s; connected realizations with cost<=T: 0
+== (n,m)=(16,33)
+graphical nonregular 54753 kept 2
+5 5 5 5 5 5 5 4 4 4 4 3 3 3 3 3 pairs [(3, 4), (3, 5), (4, 5)] candidate vectors (cost<=T) 13
+  SAT cost/T=0.929747 (1, 0, 3)
+  done in 0.1s; connected realizations with cost<=T: 1
+5 5 5 5 5 5 5 5 5 3 3 3 3 3 3 3 pairs [(3, 5)] candidate vectors (cost<=T) 1
+  SAT cost/T=1.000000 (1,)
+  done in 0.0s; connected realizations with cost<=T: 1
+== (n,m)=(18,38)
+graphical nonregular 213131 kept 3
+5 5 5 5 5 5 5 4 4 4 4 4 4 4 4 3 3 3 pairs [(3, 4), (3, 5), (4, 5)] candidate vectors (cost<=T) 13
+  done in 0.1s; connected realizations with cost<=T: 0
+5 5 5 5 5 5 5 5 5 4 4 4 4 3 3 3 3 3 pairs [(3, 4), (3, 5), (4, 5)] candidate vectors (cost<=T) 13
+  SAT cost/T=0.929747 (1, 0, 3)
+  done in 0.1s; connected realizations with cost<=T: 1
+5 5 5 5 5 5 5 5 5 5 5 3 3 3 3 3 3 3 pairs [(3, 5)] candidate vectors (cost<=T) 1
+  SAT cost/T=1.000000 (1,)
+  done in 0.0s; connected realizations with cost<=T: 1
+== (n,m)=(20,39)
+graphical nonregular 303750 kept 3
+5 5 5 5 5 5 5 4 4 4 4 3 3 3 3 3 3 3 3 3 pairs [(3, 4), (3, 5), (4, 5)] candidate vectors (cost<=T) 13
+  SAT cost/T=0.929747 (1, 0, 3)
+  done in 3.4s; connected realizations with cost<=T: 1
+5 5 5 5 5 5 5 5 5 3 3 3 3 3 3 3 3 3 3 3 pairs [(3, 5)] candidate vectors (cost<=T) 1
+  SAT cost/T=1.000000 (1,)
+  done in 0.0s; connected realizations with cost<=T: 1
+4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 3 3 pairs [(3, 4)] candidate vectors (cost<=T) 3
+  done in 0.0s; connected realizations with cost<=T: 0
