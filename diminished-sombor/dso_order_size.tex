@@ -34,7 +34,7 @@ We also determine the minimum, and all minimizing graphs, in the following cases
 \end{itemize}
 In every case the minimizers have a rigid block structure: two or three nearly regular blocks joined by two edges.
 
-The two boundary families left over ($r$ odd with $1\le s\le r+1$, and $r$ even with $s\ge n-r$) behave differently. With $\rho$ the even member of $\{r-1,r\}$, we show that $DSO(G)-m/\sqrt2\ge 2g(\rho,\rho+1)+g(\rho+1,\rho+2)+g(\rho+2,\rho+3)$ in both families, apart from two small exceptions at $r=3$. This bound is sharp as soon as $n$ is moderately large, and the extremal graphs are four nearly regular blocks of degrees $\rho,\rho+1,\rho+2,\rho+3$ joined by $2$, $1$ and $1$ edges. Together these results determine $DSO_{\min}(m,n)$ and all extremal graphs whenever $n\ge 7r+24$, that is, for every $m\le n(n-24)/14$. The proofs are short cut-and-parity arguments, plus a local superadditivity property of $g$. We also give exhaustive computer data for $n\le 11$.
+The two boundary families left over ($r$ odd with $1\le s\le r+1$, and $r$ even with $s\ge n-r$) behave differently. With $\rho$ the even member of $\{r-1,r\}$, we show that $DSO(G)-m/\sqrt2\ge 2g(\rho,\rho+1)+g(\rho+1,\rho+2)+g(\rho+2,\rho+3)$ in both families, apart from two small exceptions at $r=3$. This bound is sharp as soon as $n$ is moderately large, and the extremal graphs consist of nearly regular degree classes $\rho,\rho+1,\rho+2,\rho+3$ joined by $2$, $1$ and $1$ edges (the class of degree $\rho+1$ may split into two blocks). Together these results determine $DSO_{\min}(m,n)$ and all extremal graphs whenever $n\ge 7r+24$; in particular, for every $m\le n(n-24)/14$. The proofs are short cut-and-parity arguments, plus a local superadditivity property of $g$. We also give exhaustive computer data for $n\le 11$.
 \end{abstract}
 
 \section{Introduction}
@@ -42,7 +42,7 @@ For a graph $G$ with vertex degrees $d_v$, the \emph{diminished Sombor index} is
 \[
 DSO(G)=\sum_{uv\in E(G)} f(d_u,d_v),\qquad f(x,y)=\frac{\sqrt{x^2+y^2}}{x+y}.
 \]
-It was introduced by Rajathagiri and named and studied by Movahedi, Gutman, Red\v{z}epovi\'c and Furtula~\cite{MGRF}. Since $f(x,y)\ge1/\sqrt2$ with equality iff $x=y$, every graph with $m$ edges satisfies $DSO(G)\ge m/\sqrt2$, with equality iff every component is regular. Let $\mathcal G_{m,n}$ be the set of connected graphs with $n$ vertices and $m$ edges, and let $DSO_{\min}(m,n)$ be the minimum of $DSO$ over $\mathcal G_{m,n}$.
+It was first considered by Rajathagiri in 2021 (see~\cite{MGRF}), and named and studied by Movahedi, Gutman, Red\v{z}epovi\'c and Furtula~\cite{MGRF}; see also~\cite{AAHA} for molecular graphs. Since $f(x,y)\ge1/\sqrt2$ with equality iff $x=y$, every graph with $m$ edges satisfies $DSO(G)\ge m/\sqrt2$, with equality iff every component is regular. Let $\mathcal G_{m,n}$ be the set of connected graphs with $n$ vertices and $m$ edges, and let $DSO_{\min}(m,n)$ be the minimum of $DSO$ over $\mathcal G_{m,n}$.
 
 Akbari et al.~\cite{AAFMR} determined $DSO_{\min}(m,n)$ for $m\in\{n-1,n,n+1\}$ and for $3n\ge 2m\ge 2(n+2)$. They posed the problem for
 \[
@@ -116,13 +116,13 @@ Let $G\in\mathcal G_{m,n}$ with $2m=(\rho+1)n+\sigma$, where $\rho\ge2$ is even 
 \end{enumerate}
 \end{theorem}
 
-In the original parameters, the existence condition of (f) reads $n\ge 6r+18-s$ for odd $r\ge5$, $n\ge 32-s$ for $r=3$, and $s\ge 6r+24$ for even $r$. The two families thus have the same extremal value and the same extremal graphs. In both, the bulk of the graph has the odd degree $\rho+1$. For example, $P(2)\approx0.039537$ and $P(4)\approx0.013708$, while $4g(3,4)\approx0.028716$ and $6g(3,4)\approx0.043074$.
+In the original parameters, the existence condition of (f) reads $n\ge 6r+18-s$ for odd $r\ge5$, $n\ge 32-s$ for $r=3$, and $s\ge 6r+24$ for even $r$. The two families thus have the same extremal value and the same extremal graphs. In a $\rho$-ladder the classes of degrees $\rho$, $\rho+2$ and $\rho+3$ each induce one block, while the class of degree $\rho+1$ is either one block or two blocks $C_1,C_2$ arranged as $C_1-X_\rho-C_2-X_{\rho+2}-X_{\rho+3}$; parity and connectivity rule out every other arrangement. For example, $P(2)\approx0.039537$ and $P(4)\approx0.013708$, while $4g(3,4)\approx0.028716$ and $6g(3,4)\approx0.043074$.
 
 \begin{corollary}\label{cor:complete}
 Fix $r\ge3$ and let $n\ge 7r+24$. For every $m$ with $rn/2\le m<(r+1)n/2$, Theorems~\ref{thm:main} and~\ref{thm:boundary} determine $DSO_{\min}(m,n)$ and all extremal graphs. In particular, the problem of~\cite{AAFMR} is completely solved for all $m\le n(n-24)/14$.
 \end{corollary}
 \begin{proof}
-If $s=0$ the minimizers are the connected $r$-regular graphs. Let $r$ be even. The ranges $2\le s\le r$, $r+2\le s\le n-r-1$ and $n-r\le s\le n-1$ are covered by Theorem~\ref{thm:main}(d) (since $n\ge 3r+3+s$), by Theorem~\ref{thm:main}(a), and by Theorem~\ref{thm:boundary}(f) (since $s\ge n-r\ge 6r+24$), respectively. Now let $r$ be odd. The ranges $1\le s\le r+1$, $r+2\le s\le 3r+9$ and $3r+10\le s\le n-1$ are covered by Theorem~\ref{thm:boundary} (since $n\ge 6r+18-s$), by Theorem~\ref{thm:main}(c) (since $n-r-1\ge 3r+9$), and by Theorem~\ref{thm:main}(b), respectively. Finally, $m\le n(n-24)/14$ gives $r\le 2m/n\le (n-24)/7$.
+If $s=0$ the minimizers are the connected $r$-regular graphs. Let $r$ be even. The ranges $2\le s\le r$, $r+2\le s\le n-r-1$ and $n-r\le s\le n-1$ are covered by Theorem~\ref{thm:main}(d) (since $n\ge 3r+3+s$), by Theorem~\ref{thm:main}(a), and by Theorem~\ref{thm:boundary}(f) (since $s\ge n-r\ge 6r+24$), respectively. Now let $r$ be odd. The ranges $1\le s\le r+1$, $r+2\le s\le 3r+9$ and $3r+10\le s\le n-1$ are covered by Theorem~\ref{thm:boundary} (since $n\ge 6r+18-s$), by Theorem~\ref{thm:main}(c) (since $n-r-1\ge 3r+9$), and by Theorem~\ref{thm:main}(b), respectively. Finally, $m\le n(n-24)/14$ gives $r\le 2m/n\le (n-24)/7$. (For odd $r$ the argument only uses $n\ge 6r+17$.)
 \end{proof}
 
 \begin{remark}
@@ -130,21 +130,21 @@ Theorem~\ref{thm:main}(a)--(c) show that the near-regular intuition of~\cite{AAF
 \end{remark}
 
 \section{The function $g$}
-Put $\delta(a,b)=|a-b|/(a+b)$ and $\varphi(t)=\sqrt{1+t}-1$. Since $f(a,b)^2=\frac{(a+b)^2+(a-b)^2}{2(a+b)^2}=\frac{1+\delta(a,b)^2}{2}$,
+Put $\kappa(a,b)=|a-b|/(a+b)$ and $\varphi(t)=\sqrt{1+t}-1$. Since $f(a,b)^2=\frac{(a+b)^2+(a-b)^2}{2(a+b)^2}=\frac{1+\kappa(a,b)^2}{2}$,
 \begin{equation}\label{eq:g}
-g(a,b)=\frac{1}{\sqrt2}\,\varphi\bigl(\delta(a,b)^2\bigr).
+g(a,b)=\frac{1}{\sqrt2}\,\varphi\bigl(\kappa(a,b)^2\bigr).
 \end{equation}
 The function $\varphi$ is increasing and concave on $[0,\infty)$ with $\varphi(0)=0$. Hence it is subadditive, and
 \begin{equation}\label{eq:phibounds}
 \tfrac t2-\tfrac{t^2}8\le\varphi(t)\le\tfrac t2\qquad(t\ge0).
 \end{equation}
-For consecutive integers, $\delta(t-1,t)^2=1/(2t-1)^2$. Also $\delta(r,r+2)^2=1/(r+1)^2$, $\delta(r-1,r+1)^2=1/r^2$ and $\delta(r+1,r+3)^2=1/(r+2)^2$.
+For consecutive integers, $\kappa(t-1,t)^2=1/(2t-1)^2$. Also $\kappa(r,r+2)^2=1/(r+1)^2$, $\kappa(r-1,r+1)^2=1/r^2$ and $\kappa(r+1,r+3)^2=1/(r+2)^2$.
 
 \begin{lemma}[monotonicity]\label{lem:mono}
 If $1\le a\le a'<b'\le b$, then $g(a,b)\ge g(a',b')$, with equality iff $(a,b)=(a',b')$. In particular $g(t-1,t)$ is strictly decreasing in $t$.
 \end{lemma}
 \begin{proof}
-$\delta(a,b)=(q-1)/(q+1)$ with $q=b/a$ is strictly increasing in $q$, and $b/a\ge b'/a'$ with equality only if $a=a'$ and $b=b'$.
+$\kappa(a,b)=(q-1)/(q+1)$ with $q=b/a$ is strictly increasing in $q$, and $b/a\ge b'/a'$ with equality only if $a=a'$ and $b=b'$.
 \end{proof}
 
 \begin{lemma}\label{lem:ineq}
@@ -198,7 +198,7 @@ By connectivity, $e_{r+1}\ge1$, and each edge of $\partial_{r+1}$ costs at least
 If $G$ is connected with all degrees in $\{r,r+1\}$ and exactly two mixed edges, then the class $B$ of degree-$(r+1)$ vertices has $|B|=s$. Also $s\ge r+2$ and $n-s\ge r+1$.
 \end{lemma}
 \begin{proof}
-$|B|=2m-rn=s$. Let $X\in\{A,B\}$ be either class, with common degree $d_X\ge r\ge3$. At most two vertices of $X$ meet a mixed edge. If $|X|\ge3$, some vertex of $X$ has all its $d_X$ neighbours in $X$, so $|X|\ge d_X+1$. If $|X|\le2$, then $\sum_{v\in X}d_v\le |X|(|X|-1)+2\le4<|X|\,d_X$ for $|X|=2$, and $\le2<d_X$ for $|X|=1$, which is impossible. Hence $s=|B|\ge r+2$ and $n-s=|A|\ge r+1$.
+Let $A$ be the class of degree-$r$ vertices. Then $|B|=2m-rn=s$. Let $X\in\{A,B\}$ be either class, with common degree $d_X\ge r\ge3$. At most two vertices of $X$ meet a mixed edge. If $|X|\ge3$, some vertex of $X$ has all its $d_X$ neighbours in $X$, so $|X|\ge d_X+1$. If $|X|\le2$, then $\sum_{v\in X}d_v\le |X|(|X|-1)+2\le4<|X|\,d_X$ for $|X|=2$, and $\le2<d_X$ for $|X|=1$, which is impossible. Hence $s=|B|\ge r+2$ and $n-s=|A|\ge r+1$.
 \end{proof}
 
 \begin{lemma}\label{lem:chain}
@@ -271,7 +271,7 @@ Conversely, if $n\ge3r+3+s$, take $p=r+1$, $t=r+1+s$ (odd, at least $r+3$) and $
 If $1\le x<y<z$ are integers with $z\le 3x$, then $g(x,z)>g(x,y)+g(y,z)$. Consequently $g(x,z)\ge\sum_{t=x+1}^{z}g(t-1,t)$ whenever $x<z\le 3x$, with equality iff $z=x+1$.
 \end{lemma}
 \begin{proof}
-For $a<b$ put $u=\tfrac12\ln(b/a)$. Then $\delta(a,b)=\tanh u$, so $g(a,b)=H(u)$ with $H(u)=(\sqrt{1+\tanh^2u}-1)/\sqrt2$. Writing $T=\tanh u$, a direct computation gives
+For $a<b$ put $u=\tfrac12\ln(b/a)$. Then $\kappa(a,b)=\tanh u$, so $g(a,b)=H(u)$ with $H(u)=(\sqrt{1+\tanh^2u}-1)/\sqrt2$. Writing $T=\tanh u$, a direct computation gives
 \[
 H''(u)=\frac{(1-T^2)(1-3T^2-2T^4)}{\sqrt2\,(1+T^2)^{3/2}} .
 \]
@@ -325,7 +325,7 @@ We use~\eqref{eq:g} and~\eqref{eq:phibounds} throughout.
 \varepsilon(G)\ge s(r+2-s)\,g(r,r+1),
 \]
 with equality iff $B$ induces $K_s$. For $r\ge5$, the right side is at least $(r+1)g(r,r+1)>P(\rho)$ by Lemma~\ref{lem:ineq2}(iii). For $r=3$ it equals $4g(3,4)$ if $s\in\{1,4\}$ and $6g(3,4)>P(2)$ if $s\in\{2,3\}$, by Lemma~\ref{lem:ineq2}(iv).
-\item \emph{$\delta(G)=r$ and $\Delta(G)\ge r+2$.} All vertices outside $H=H_{r+1}$ have degree $r$, and $\sum_{v\in H}(d_v-r)=s$. Let $w$ have degree at least $r+2$. Then $|H|\le s-1$, so $w$ has at least $r+2-(s-2)\ge3$ neighbours of degree $r$, each joined by an edge of cost at least $g(r,r+2)=g(\rho+1,\rho+3)$. By Lemma~\ref{lem:ineq2}(i), $\varepsilon(G)>P(\rho)$.
+\item \emph{$\delta(G)=r$ and $\Delta(G)\ge r+2$.} All vertices outside $H=H_{r+1}$ have degree $r$, and $\sum_{v\in H}(d_v-r)=s$. A vertex $w$ of degree at least $r+2$ contributes at least $2$ to this sum, so this case is empty when $s=1$. Otherwise $|H|\le s-1$, so $w$ has at least $r+2-(s-2)\ge3$ neighbours of degree $r$, each joined by an edge of cost at least $g(r,r+2)=g(\rho+1,\rho+3)$. By Lemma~\ref{lem:ineq2}(i), $\varepsilon(G)>P(\rho)$.
 \item \emph{$\delta(G)\le r-1$.} Apply Lemma~\ref{lem:thr} with $(\lambda,\mu)=(r-2,r+2)$. This is admissible because $(r+2)/(r-2)\le7/3$ for $r\ge5$, and it is the window $(1,5)$ for $r=3$. This gives $\varepsilon(G)\ge\sum_{t=r-1}^{r+2}e_tg(t-1,t)$.
   \begin{itemize}
   \item \emph{Low thresholds.} If $\delta(G)=r-1$, every vertex of degree $<r$ has the even degree $r-1$, so $e_r$ is even by~\eqref{eq:parity} and nonzero by connectivity. Hence $e_r\ge2$. If $\delta(G)\le r-2$, then $e_{r-1},e_r\ge1$, and $g(r-2,r-1)>g(r-1,r)$. In both cases the thresholds $t\le r$ contribute at least $2g(r-1,r)$, with equality only if $\delta(G)=r-1$ and $e_r=2$.
@@ -355,7 +355,7 @@ Let $d\ge3$ and $k\ge d+2$ with $kd$ odd. Then there is a connected graph on $k$
 In the graph from (R2), delete one of the added chords $\{i,i+\frac{k-1}2\}$. It is not an edge of the Hamiltonian cycle $C_k(1)$, so the graph stays connected, and its two ends drop to degree $d-1$.
 \end{proof}
 
-\emph{Hubs.} For $s=1$ (so $n$ is odd), any connected graph with degree sequence $4^1\,3^{n-1}$ is a $1$-hub. Such graphs exist for every odd $n\ge5$, which is exactly the admissible range ($m=(3n+1)/2\ge n+3$). For $s=4$ (so $n$ is even), use $K_4$ and give each of its vertices one further neighbour.
+\emph{Hubs.} For $s=1$ (so $n$ is odd), any connected graph with degree sequence $4^1\,3^{n-1}$ is a $1$-hub. Such graphs exist for every odd $n\ge5$, which is exactly the admissible range ($m=(3n+1)/2\ge n+3$): take a connected cubic graph on $n-1$ vertices ($K_4$ if $n=5$), delete two disjoint edges $ab$ and $cd$, and add a new vertex adjacent to $a,b,c,d$. For $s=4$ (so $n$ is even), use $K_4$ and give each of its vertices one further neighbour.
 \begin{itemize}
 \item For $n=6$, the two remaining vertices are adjacent, and each is joined to two vertices of the $K_4$.
 \item For $n\ge8$, attach the four $K_4$ vertices to four distinct vertices of a connected graph with degree sequence $3^{n-8}2^4$ on $n-4$ vertices. For $n=8$ this graph is $C_4$; for $n\ge10$, delete two non-cycle edges from the cubic Harary graph.
@@ -363,7 +363,7 @@ In the graph from (R2), delete one of the added chords $\{i,i+\frac{k-1}2\}$. It
 
 \emph{Ladders: necessity.} Let $X_0,X_1,X_2,X_3$ be the classes of degrees $\rho,\rho+1,\rho+2,\rho+3$, with sizes $x_0,\dots,x_3$. Exactly $2,3,2,1$ mixed edges leave them, respectively.
 \begin{itemize}
-\item \emph{Parity.} By~\eqref{eq:parity}, $(\rho+1)x_1-3$ and $(\rho+3)x_3-1$ are even, so $x_1$ and $x_3$ are odd.
+\item \emph{Parity.} For every vertex set $X$, $\sum_{v\in X}d_v=2e(X)+(\text{number of edges leaving }X)$. Hence $(\rho+1)x_1-3$ and $(\rho+3)x_3-1$ are even, so $x_1$ and $x_3$ are odd.
 \item \emph{Sizes.} A class of size $x$ and degree $d$ with $k$ mixed edges leaving it needs $dx\le x(x-1)+k$. If $x>k$, some vertex has all its neighbours inside the class, so $x\ge d+1$. For $X_2$ and $X_3$ the small sizes $x\le k$ violate the first inequality. This gives $x_2\ge\rho+3$, and $x_3\ge\rho+4$, hence $x_3\ge\rho+5$ by parity. For $X_1$ ($k=3$) the first inequality excludes $x_1\le3$ when $\rho\ge4$, so then $x_1\ge\rho+2$, hence $x_1\ge\rho+3$ by parity. For $\rho=2$ it allows $x_1\in\{1,3\}$, so in general $x_1\ge1$.
 \item \emph{Degree sum.} The degree sum gives $\sigma=x_2+2x_3-x_0$.
 \end{itemize}
@@ -384,12 +384,12 @@ Realize the blocks as follows:
 Join the two deficient vertices of $X_0$ to two deficient vertices of $X_1$, the third deficient vertex of $X_1$ to one of $X_2$, and the other deficient vertex of $X_2$ to the deficient vertex of $X_3$. The degree sum is $(\rho+1)n-x_0+x_2+2x_3=(\rho+1)n+\sigma=2m$. This proves Theorem~\ref{thm:boundary}. \qed
 
 \section{Computations}
-We computed $DSO_{\min}(m,n)$ exhaustively over all connected graphs with $n\le 11$ vertices, generated by \texttt{geng} from nauty. This covers more than $10^9$ graphs on $11$ vertices. In the range of the open problem there are 131 pairs $(n,m)$. Theorem~\ref{thm:main} applies to 30 of them and agrees with the exhaustive minimum in every case. Separately, we built the extremal graphs of Theorem~\ref{thm:main} for every admissible $(n,m)$ with $n\le60$ and checked their $DSO$ values exactly. A randomized local search on 382 random instances ($10\le n\le 24$) found no graph below the bound of Theorem~\ref{thm:lb}.
+We computed $DSO_{\min}(m,n)$ exhaustively over all connected graphs with $n\le 11$ vertices, generated by \texttt{geng} from nauty~\cite{nauty}. This covers more than $10^9$ graphs on $11$ vertices. In the range of the open problem there are 131 pairs $(n,m)$. Of these, 25 are regular ($s=0$). Theorem~\ref{thm:main} decides 5 of the others and Theorem~\ref{thm:boundary} decides 7 more (the hubs); in every case the prediction agrees with the exhaustive minimum. Separately, we built the extremal graphs of Theorem~\ref{thm:main} for every admissible $(n,m)$ with $n\le60$ and checked their $DSO$ values numerically (to within $10^{-9}$). A randomized local search on 382 random instances ($10\le n\le 24$) found no graph below the bound of Theorem~\ref{thm:lb}.
 
 For Theorem~\ref{thm:boundary} (script \texttt{extended.py}) we did four things.
 \begin{itemize}
 \item We checked the inequalities of Lemmas~\ref{lem:superadd} and~\ref{lem:ineq2} on the windows used in the proof for all $r\le 2\cdot10^4$. We used the cancellation-free form $g=\varphi(\delta^2)/\sqrt2$ with $\varphi(t)=t/(\sqrt{1+t}+1)$.
-\item We compared the new lower bounds with the exhaustive minima for all 78 pairs $(n,m)$ with $n\le11$ that lie in the two boundary families. The bound is never exceeded, and it is attained exactly where Theorem~\ref{thm:boundary} predicts (the hubs).
+\item We compared the new lower bounds with the exhaustive minima for all 78 pairs $(n,m)$ with $n\le11$ that lie in the two boundary families. The bound is never violated, and it is attained exactly where Theorem~\ref{thm:boundary} predicts (the hubs).
 \item We built a hub or $\rho$-ladder for every admissible $(n,m)$ with $n\le120$ covered by Theorem~\ref{thm:boundary} (2582 graphs) and verified its excess.
 \item We ran a local search on 300 random instances of the two families with $n\le34$. It found no graph below the bound.
 \end{itemize}
@@ -397,7 +397,7 @@ For Theorem~\ref{thm:boundary} (script \texttt{extended.py}) we did four things.
 By Corollary~\ref{cor:complete}, the pairs not covered all have $n<7r+24$, that is, $2m/n$ larger than about $n/7$. For small $n$ the exhaustive data show that the minimizers there have a different shape. Examples:
 \begin{itemize}
 \item a single vertex of degree $r$ acting as a hub between a block of degree $r-1$ and a block of degree $r+1$ (e.g.\ $n=11$, $m=23$: degrees $3^4\,4^1\,5^6$);
-\item a few vertices of degree $r+1$ each joined to many vertices of degree $r$ (e.g.\ $n=11$, $m=17$: $3^{10}4^1$ with four mixed edges);
+\item a small class of degree $r$ joined by many edges to vertices of degree $r+1$ (e.g.\ $n=10$, $m=19$: $3^24^8$ with four mixed edges);
 \item for dense graphs, the forced structure $K_n$ minus a few edges.
 \end{itemize}
 Table~\ref{tab} lists the minima for $n=10,11$ in the open range.
@@ -409,7 +409,7 @@ Table~\ref{tab} lists the minima for $n=10,11$ in the open range.
 $n$ & $m$ & $(r,s)$ & $\varepsilon_{\min}$ & minimizer (degrees; mixed edges)\\
 \midrule
 10&16&(3,2)&0.042365& $2^3 3^2 4^5$; $2\times(2,3)$, $2\times(3,4)$\\
-10&17&(3,4)&0.028716& $3^6 4^4$; $4\times(3,4)$\\
+10&17&(3,4)&0.028716& $3^6 4^4$; $4\times(3,4)$ \quad [Thm \ref{thm:boundary}(e)]\\
 10&18&(3,6)&0.014358& $3^4 4^6$; $2\times(3,4)$ \quad [Thm \ref{thm:main}(c)]\\
 10&19&(3,8)&0.028716& $3^2 4^8$; $4\times(3,4)$\\
 10&23&(4,6)&0.017406& $4^4 5^6$; $4\times(4,5)$\\

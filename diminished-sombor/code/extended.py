@@ -1,4 +1,4 @@
-"""Checks for the extension (Theorem 4): the two remaining families for large n.
+"""Checks for the extension (Theorem 5 in the paper): the two boundary families.
 
   (E2) r odd, 1 <= s <= r+1:  eps_min = min{ s(r+2-s) g(r,r+1),  S8(r) },
        S8(r) = 2g(r-1,r) + g(r,r+1) + g(r+1,r+2)   (chain C(r-1) =2= A(r) -1- B(r+1) -1- D(r+2))
