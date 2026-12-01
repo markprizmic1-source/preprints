@@ -49,3 +49,6 @@ Set `DBG=1` to print the per-graph minimum over acyclic orientations, which equa
 
 ## Follow-up note: beyond subcubic graphs (29 Nov 2026)
 See [`beyond-subcubic/`](beyond-subcubic/): W_min = m + 2ℓ iff s = ℓ (girth ≥ 5); at girth ≥ 6 the formula forces 3-colourability, so it fails for every 4-chromatic graph of girth ≥ 6; the Brinkmann graph satisfies it with W_min = 90.
+
+## Follow-up: reachability note (Dec 2026)
+[reachability/](reachability/): KST Conjecture 16 holds, in the strong form that every minimum orientation is acyclic, for all graphs on at most 10 vertices, all subcubic graphs on at most 15 and all chemical graphs on 11. Method: W ≥ 2R − m, and R-minimal orientations are acyclic.

@@ -8,6 +8,7 @@
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
 \theoremstyle{definition}
 \newtheorem{definition}[theorem]{Definition}
 \theoremstyle{remark}
@@ -34,7 +35,7 @@ We also determine the minimum, and all minimizing graphs, in the following cases
 \end{itemize}
 In every case the minimizers have a rigid block structure: two or three nearly regular blocks joined by two edges.
 
-The two boundary families left over ($r$ odd with $1\le s\le r+1$, and $r$ even with $s\ge n-r$) behave differently. With $\rho$ the even member of $\{r-1,r\}$, we show that $DSO(G)-m/\sqrt2\ge 2g(\rho,\rho+1)+g(\rho+1,\rho+2)+g(\rho+2,\rho+3)$ in both families, apart from two small exceptions at $r=3$. This bound is sharp as soon as $n$ is moderately large, and the extremal graphs consist of nearly regular degree classes $\rho,\rho+1,\rho+2,\rho+3$ joined by $2$, $1$ and $1$ edges (the class of degree $\rho+1$ may split into two blocks). Together these results determine $DSO_{\min}(m,n)$ and all extremal graphs whenever $n\ge 7r+24$; in particular, for every $m\le n(n-24)/14$. The proofs are short cut-and-parity arguments, plus a local superadditivity property of $g$. We also give exhaustive computer data for $n\le 11$.
+The two boundary families left over ($r$ odd with $1\le s\le r+1$, and $r$ even with $s\ge n-r$) behave differently. With $\rho$ the even member of $\{r-1,r\}$, we show that $DSO(G)-m/\sqrt2\ge 2g(\rho,\rho+1)+g(\rho+1,\rho+2)+g(\rho+2,\rho+3)$ in both families, apart from two small exceptions at $r=3$. This bound is sharp as soon as $n$ is moderately large, and the extremal graphs consist of nearly regular degree classes $\rho,\rho+1,\rho+2,\rho+3$ joined by $2$, $1$ and $1$ edges (the class of degree $\rho+1$ may split into two blocks). Together these results determine $DSO_{\min}(m,n)$ and all extremal graphs whenever $n\ge 7r+24$; in particular, for every $m\le n(n-24)/14$. At the dense end we settle the whole layer $r=n-2$: for $m=\binom n2-k$ with $k<n/2$ the unique minimizer is $K_n$ minus a matching, with excess $2k(n-2k)g(n-2,n-1)$; and we conjecture, with support from all exhaustive data, a two-class formula for $2r\ge n-1$. The proofs are short cut-and-parity arguments, plus a local superadditivity property of $g$. We also give exhaustive computer data for $n\le 11$.
 \end{abstract}
 
 \section{Introduction}
@@ -383,6 +384,52 @@ Realize the blocks as follows:
 \end{itemize}
 Join the two deficient vertices of $X_0$ to two deficient vertices of $X_1$, the third deficient vertex of $X_1$ to one of $X_2$, and the other deficient vertex of $X_2$ to the deficient vertex of $X_3$. The degree sum is $(\rho+1)n-x_0+x_2+2x_3=(\rho+1)n+\sigma=2m$. This proves Theorem~\ref{thm:boundary}. \qed
 
+\section{The dense end: $r=n-2$}\label{sec:dense}
+At the dense end of the range the picture changes completely. Mixed edges can no longer be confined to two or three bridges, because a vertex of degree close to $n-1$ is adjacent to almost every other vertex. In this regime it is natural to work with the complement $H=\overline G$, which has $k=\binom n2-m$ edges, and with the complementary degrees $h_v=n-1-d_v$.
+
+\begin{lemma}\label{lem:cosq}
+Let $n\ge4$. Then $g(n-1-h,\,n-1)>h^2\,g(n-2,\,n-1)$ for every integer $2\le h\le n-2$.
+\end{lemma}
+\begin{proof}
+Put $\delta_h=\delta(n-1-h,n-1)=h/(2n-2-h)$, so that $\delta_1=1/(2n-3)$ and $\delta_h/\delta_1=h\,(2n-3)/(2n-2-h)$. By \eqref{eq:g} and $\varphi(t)=t/(1+\sqrt{1+t})$,
+\[
+\frac{g(n-1-h,n-1)}{g(n-2,n-1)}=h^2\Bigl(\frac{2n-3}{2n-2-h}\Bigr)^{2}\cdot\frac{1+\sqrt{1+\delta_1^2}}{1+\sqrt{1+\delta_h^2}} .
+\]
+The last factor is at least $2/(1+\sqrt{1+\delta_h^2})\ge 1/(1+\delta_h^2/4)$, and the middle factor is at least $1+2(h-1)/(2n-2-h)$. So it suffices that $2(h-1)/(2n-2-h)>\delta_h^2/4=h^2/\bigl(4(2n-2-h)^2\bigr)$, that is, $8(h-1)(2n-2-h)>h^2$. Since $h\le n-2$ we have $2n-2-h\ge n\ge h+2$, so the left side is at least $8(h-1)(h+2)>h^2$.
+\end{proof}
+
+\begin{theorem}\label{thm:dense}
+Let $n\ge5$ and $1\le k<n/2$, and let $m=\binom n2-k$ (so $r=n-2$ and $s=n-2k$). Then
+\[
+DSO_{\min}(m,n)=\frac{m}{\sqrt2}+2k(n-2k)\,g(n-2,n-1),
+\]
+and the unique minimizer is $K_n-kK_2$, the complete graph minus a matching of size $k$.
+\end{theorem}
+\begin{proof}
+$K_n-kK_2$ is connected. Its $2k$ matched vertices have degree $n-2$, the other $n-2k$ have degree $n-1$, and every one of the $2k(n-2k)$ pairs between the two classes is an edge, so its excess is $2k(n-2k)g(n-2,n-1)$.
+
+Conversely, let $G\in\mathcal G_{m,n}$, let $H=\overline G$, and let $T$ be the set of non-isolated vertices of $H$, with $t=|T|\le 2k<n$. A vertex outside $T$ has degree $n-1$ in $G$ and is adjacent to everything. Hence each $v\in T$, which has degree $n-1-h_v\le n-2$, is joined in $G$ to all $n-t$ vertices outside $T$ by mixed edges. Using only these edges, Lemma~\ref{lem:cosq} (and equality for $h_v=1$) gives
+\[
+\varepsilon(G)\ \ge\ (n-t)\sum_{v\in T}g(n-1-h_v,n-1)\ \ge\ (n-t)\,g(n-2,n-1)\sum_{v\in T}h_v^2\ \ge\ (n-2k)\,g(n-2,n-1)\cdot 2k ,
+\]
+since $\sum h_v^2\ge\sum h_v=2k$ and $t\le 2k$. If equality holds, the second inequality forces $h_v=1$ for all $v\in T$, so $H$ is a matching of size $k$ and $G=K_n-kK_2$.
+\end{proof}
+
+Theorem~\ref{thm:dense} settles the whole top layer $r=n-2$; the layer $r=n-1$ consists of $K_n$ alone. It also shows that in the dense regime the excess grows linearly in $n$ instead of staying bounded, so the extremal structure is genuinely different from that of Theorems~\ref{thm:main} and~\ref{thm:boundary}.
+
+\paragraph{A conjecture for the dense regime.}
+Suppose all degrees lie in $\{r,r+1\}$, let $U$ be the $s$ vertices of degree $r+1$ and $L$ the other $n-s$. Counting degrees inside $U$ and inside $L$ gives
+\[
+e(L,U)\ \ge\ M_2(n,r,s):=\max\bigl\{\,s(r+2-s),\ (n-s)(r+1-n+s)\,\bigr\},
+\]
+so such a graph has $\varepsilon\ge M_2\,g(r,r+1)$. For $r=n-2$ this is the value in Theorem~\ref{thm:dense}. The exhaustive data suggest that, in the dense regime, using more than two degrees never helps.
+
+\begin{conjecture}\label{conj:dense}
+If $2r\ge n-1$ and $M_2(n,r,s)>0$, then $DSO_{\min}(m,n)=m/\sqrt2+M_2(n,r,s)\,g(r,r+1)$.
+\end{conjecture}
+
+For $n\le11$ there are 101 pairs $(n,m)$ in the open range with $M_2>0$. The formula $M_2\,g(r,r+1)$ equals the exhaustive minimum in 96 of them, including every pair with $2r\ge n-1$ (script \texttt{dense.py}). For $n=12,13,14$ we also enumerated all complements $H$ with $k\le17$, $15$, $14$ edges respectively (program \texttt{dense\_comp.c}; this covers the layers $r\ge n-4$, $r\ge n-3$, $r\ge n-3$). All 40 non-regular cases agree with Conjecture~\ref{conj:dense}, and the 17 cases with $r=n-2$ have a unique minimizer, as Theorem~\ref{thm:dense} requires (\texttt{data/dense\_complement\_n12\_14.txt}). The five exceptions, $(n,m)\in\{(9,15),(10,16),(11,18),(11,23),(11,24)\}$, all have $r\le4<(n-1)/2$; there chains and hubs of three degrees do better, much as in the sparser cases of Theorems~\ref{thm:main} and~\ref{thm:boundary}.
+
 \section{Computations}
 We computed $DSO_{\min}(m,n)$ exhaustively over all connected graphs with $n\le 11$ vertices, generated by \texttt{geng} from nauty~\cite{nauty}. This covers more than $10^9$ graphs on $11$ vertices. In the range of the open problem there are 131 pairs $(n,m)$. Of these, 25 are regular ($s=0$). Theorem~\ref{thm:main} decides 5 of the others and Theorem~\ref{thm:boundary} decides 7 more (the hubs); in every case the prediction agrees with the exhaustive minimum. Separately, we built the extremal graphs of Theorem~\ref{thm:main} for every admissible $(n,m)$ with $n\le60$ and checked their $DSO$ values numerically (to within $10^{-9}$). A randomized local search on 382 random instances ($10\le n\le 24$) found no graph below the bound of Theorem~\ref{thm:lb}.
 
@@ -434,7 +481,7 @@ Since $60/14\notin\mathbb Z$, every connected $(14,30)$-graph is non-regular. No
 \end{proof}
 In this case the extremal mixed edges are of type $(r-1,r+1)$, not $(r,r+1)$. This is consistent with the observation of~\cite{AAFMR} that the extremal degrees need not differ by one.
 
-\paragraph{What remains open.} The dense regime $n<7r+24$ remains open. Our thresholds are not optimized, but this is where Theorems~\ref{thm:main} and~\ref{thm:boundary} stop applying. There the blocks of a ladder or chain no longer fit, and the exhaustive data show minimizers with hub vertices and with several classes of mixed edges. The lower bounds of Theorems~\ref{thm:lb} and~\ref{thm:boundary} remain valid for every $n$, but they are not attained there in general.
+\paragraph{What remains open.} The regime $n<7r+24$ remains open apart from its top layer $r=n-2$ (Theorem~\ref{thm:dense}); Conjecture~\ref{conj:dense} proposes the answer for $2r\ge n-1$. Our thresholds are not optimized, but this is where Theorems~\ref{thm:main} and~\ref{thm:boundary} stop applying. There the blocks of a ladder or chain no longer fit, and the exhaustive data show minimizers with hub vertices and with several classes of mixed edges. The lower bounds of Theorems~\ref{thm:lb} and~\ref{thm:boundary} remain valid for every $n$, but they are not attained there in general.
 
 \section*{Data and code}
 All scripts (exhaustive search, constructions, numerical checks) are available at \url{https://github.com/markprizmic1-source/preprints}, folder \texttt{diminished-sombor/}.

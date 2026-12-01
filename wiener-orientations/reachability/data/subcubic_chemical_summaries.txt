@@ -1,0 +1,6 @@
+sub11 graphs=5524 noshort=0 maxnodes=551
+sub12 graphs=19430 noshort=0 maxnodes=1600
+sub13 graphs=69322 noshort=0 maxnodes=1799
+sub14 graphs=262044 noshort=0 maxnodes=5570
+sub15 graphs=1016740 noshort=0 maxnodes=5950
+chem11 graphs=739335 noshort=0 maxnodes=3462

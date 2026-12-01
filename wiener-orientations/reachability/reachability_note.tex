@@ -27,7 +27,7 @@ Let $R(D)$ be the number of ordered pairs $(u,v)$, $u\ne v$, such that $v$ is re
 \item $W(D)\ge 2R(D)-|E|$, with equality iff every reachable pair is at distance at most $2$;
 \item consequently, if $W_{\min}(G)=2R_{\min}(G)-|E|$, then \emph{every} orientation attaining $W_{\min}(G)$ is acyclic.
 \end{itemize}
-By computer, the identity $W_{\min}=2R_{\min}-|E|$ holds for every connected graph on at most $9$ vertices, for the first $6\cdot10^6$ of the $1.17\cdot10^7$ connected graphs on $10$ vertices, and for every connected subcubic graph on at most $14$ vertices. So the strong form of the conjecture holds for all these graphs. The identity fails for every graph of chromatic number at least $4$ and girth at least $6$; such graphs are the natural place to look for counterexamples.
+By computer, the identity $W_{\min}=2R_{\min}-|E|$ holds for every connected graph on at most $9$ vertices, for every one of the $11{,}716{,}571$ connected graphs on $10$ vertices, for every connected subcubic graph on at most $15$ vertices, and for every connected graph of maximum degree at most $4$ (chemical graph) on $11$ vertices. So the strong form of the conjecture holds for all these graphs. The identity fails for every graph of chromatic number at least $4$ and girth at least $6$; such graphs are the natural place to look for counterexamples.
 \end{abstract}
 
 \section{Definitions}
@@ -82,13 +82,14 @@ If $\chi(G)\ge4$ and $G$ has girth at least $6$, then no orientation of $G$ is s
 By the Gallai--Roy theorem, every orientation $D$ contains a directed path $v_1\to v_2\to v_3\to v_4$. If $d_D(v_1,v_4)\le 2$, then either $v_1v_4\in E$, giving a cycle of length $4$, or $v_1\to w\to v_4$ for some $w$. If $w\notin\{v_2,v_3\}$, this gives a closed walk of length $5$ and hence a cycle of length at most $5$. If $w=v_2$ or $w=v_3$, it gives a triangle. Each case contradicts girth at least $6$, so $d_D(v_1,v_4)=3$.
 \end{proof}
 
-So any counterexample to the identity must have $\chi\ge4$ or girth at most $5$. In particular, Proposition~\ref{prop:obstr} does not apply to subcubic graphs other than $K_4$, since they are $3$-colourable by Brooks' theorem.
+Every $4$-chromatic graph of girth at least $6$ has at least $29$ vertices~\cite{n64}, so Proposition~\ref{prop:obstr} is consistent with the computations below. So any counterexample to the identity must have $\chi\ge4$ or girth at most $5$. In particular, Proposition~\ref{prop:obstr} does not apply to subcubic graphs other than $K_4$, since they are $3$-colourable by Brooks' theorem.
 
 \section{Computations}
 We used two branch-and-bound programs, both reading graph6 from \texttt{geng}~\cite{nauty}. One computes $W_{\min}$ over all orientations, using the bound $W\ge m+2\cdot\#\{\text{reachable non-arc pairs}\}$ for partial orientations. The other computes $R_{\min}$ over acyclic orientations, which suffices by Lemma~\ref{lem:acyclic}.
 \begin{enumerate}
-\item $W_{\min}(G)=2R_{\min}(G)-m$ for every connected graph on at most $9$ vertices ($261{,}080$ graphs on $9$ vertices) and for every connected subcubic graph on at most $14$ vertices ($262{,}044$ on $14$ vertices). A run over all $1.17\cdot10^7$ connected graphs on $10$ vertices has found no exception in the first $6\cdot10^6$; it is still running.
+\item $W_{\min}(G)=2R_{\min}(G)-m$ for every connected graph on at most $9$ vertices ($261{,}080$ graphs on $9$ vertices) and for every connected subcubic graph on at most $14$ vertices ($262{,}044$ on $14$ vertices). The run over all $11{,}716{,}571$ connected graphs on $10$ vertices is complete, with no exception. The identity also holds for every connected subcubic graph on $15$ vertices ($1{,}016{,}740$ graphs) and every connected graph with maximum degree at most $4$ on $11$ vertices ($739{,}335$ graphs). These runs used \texttt{rmin\_bb.c}, a third program: a branch-and-bound over acyclic orientations with transitive-closure bitsets. Its lower bound adds the current $R$ to the number of unoriented edges whose ends are still incomparable. It stops once it finds a short $R$-minimal orientation.
 \item No connected graph on at most $9$ vertices, and no connected subcubic graph on at most $12$ vertices, has a cyclic orientation attaining $W_{\min}$. This was checked independently by a search that looks for a cyclic orientation with $W=W_{\min}$.
+\item An independent brute-force program (\texttt{brute.c}) enumerates all $2^m$ orientations, cyclic ones included, and computes $R$ and $W$ by breadth-first search. For every connected graph with $n\le7$, and every connected graph with $n=8$ and $m\le18$, it confirms $W_{\min}=2R_{\min}-m$ and finds no cyclic $W$-minimizer. For $n\le7$ it also reproduces the values of $R_{\min}$ from \texttt{rmin\_bb.c}.
 \item For every connected subcubic graph on at most $10$ vertices, \emph{every} orientation attaining $R_{\min}$ is short.
 \item The identity also holds for the $17$ graphs of girth $5$ on $15$ vertices for which the girth-$5$ formula of~\cite{P} fails.
 \end{enumerate}
@@ -105,6 +106,7 @@ A natural proof strategy is local exchange: if an acyclic orientation has a pair
 \bibitem{KST} M.~Knor, R.~\v{S}krekovski, A.~Tepeh, Selected topics on Wiener index, \emph{Ars Math.\ Contemp.} (2024); arXiv:2303.11405.
 \bibitem{KST16} M.~Knor, R.~\v{S}krekovski, A.~Tepeh, Some remarks on Wiener index of oriented graphs, \emph{Appl.\ Math.\ Comput.} \textbf{273} (2016) 631--636.
 \bibitem{P} M.~V.~Prizmic, Minimum Wiener index orientations of subcubic graphs of girth at least five, preprint (2026).
+\bibitem{n64} Improved bounds for the smallest 4-chromatic graph of girth six, arXiv:2608.23652 (2026).
 \bibitem{nauty} B.~D.~McKay, A.~Piperno, Practical graph isomorphism, II, \emph{J.\ Symbolic Comput.} \textbf{60} (2014) 94--112.
 \end{thebibliography}
 \end{document}
