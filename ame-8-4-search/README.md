@@ -11,3 +11,6 @@ Note: [`ame84_note.pdf`](ame84_note.pdf) (3 pp.). Open Quantum Problems #35. AME
 - **Symmetric subspaces.** PSL(2,7)-symmetric states reach at best 13.76; AGL(1,8)-symmetric states sit at about 18.6.
 
 None of this decides existence.
+
+## Round 3 (1 Dec 2026): anti-stabilizer penalty (negative)
+`code/antistab.py` repeatedly detects exact product stabilizers ⟨⊗u_p⟩ = 1 and adds each as a penalty λ⟨g⟩². This does not escape: the optimizer moves along local-unitary orbits to equivalent stabilizer states, which are fixed by *other* product operators. After 7 rounds and 35 penalized operators, exact product stabilizers are still present and the defect stays 3 (or rises to 7). Logs are in `data/anti*.log`. A real escape would need a local-unitary-invariant penalty. The cheap candidates are partial-transpose moments, but they cannot separate stabilizer states from AME(8,4) itself, because all marginals of an AME(8,4) state are flat too.

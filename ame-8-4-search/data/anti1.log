@@ -1,0 +1,8 @@
+[81s] round 1: max<g> before 1.000, tabu 5, penalized-run defect 3.000, relaxed defect 3.0000, relaxed max<g>(w6) 1.000
+[149s] round 2: max<g> before 1.000, tabu 10, penalized-run defect 3.000, relaxed defect 3.0000, relaxed max<g>(w6) 1.000
+[229s] round 3: max<g> before 1.000, tabu 14, penalized-run defect 3.000, relaxed defect 3.0000, relaxed max<g>(w6) 1.000
+[323s] round 4: max<g> before 1.000, tabu 19, penalized-run defect 3.000, relaxed defect 3.0000, relaxed max<g>(w6) 1.000
+[399s] round 5: max<g> before 1.000, tabu 23, penalized-run defect 3.000, relaxed defect 3.0000, relaxed max<g>(w6) 1.000
+[478s] round 6: max<g> before 1.000, tabu 28, penalized-run defect 3.000, relaxed defect 3.0000, relaxed max<g>(w6) 1.000
+[560s] round 7: max<g> before 1.000, tabu 34, penalized-run defect 3.000, relaxed defect 3.0000, relaxed max<g>(w6) 1.000
+best relaxed defect 2.9999999999999147
