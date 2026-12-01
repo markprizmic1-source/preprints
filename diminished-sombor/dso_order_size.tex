@@ -617,6 +617,17 @@ Hence $Q(\overline G)\ge M_2+6|N_1|+(6n-6)|N_0|$, and
 \]
 \end{proof}
 
+\paragraph{The sigma index.} The quantity $Q(\overline G)=\sum_{uv\in E(G)}(d_u-d_v)^2$ is the \emph{sigma index} $\sigma(G)$ of Gutman, Togan, Yurttas, \c{C}evik and Cang\"ul~\cite{GTYCC}. Lemmas~\ref{lem:quadQ} and~\ref{lem:qgen}, and the slack bounds in the proof of Theorem~\ref{thm:layer4}, are therefore statements about the minimum sigma index. The proofs for $q\le3$ never use Lemma~\ref{lem:ratio}, so they give the following.
+
+\begin{corollary}\label{cor:sigma}
+Let $G$ be a connected graph with $n$ vertices and $m$ edges, $2m=rn+s$, $1\le s\le n-1$. If $r=n-2$, or $r=n-3$, or $r=n-4$ and $n\ge8$, then
+\[
+\sigma(G)\ \ge\ M_2(n,r,s)=\max\{s(r+2-s),\,(n-s)(r+1-n+s)\},
+\]
+and equality is attained.
+\end{corollary}
+For $r=n-2$ (that is, $q=1$) the identity with $t=1$ has no negative products, because the vertices with $h=0$ are isolated in $H$. With $t=0$ it gives $Q\ge(n-s)(s-1)$ directly. We computed $\sigma_{\min}(m,n)$ exhaustively for all connected graphs with $n\le11$ and $2r\ge n-1$, $s\ge1$, and found $\sigma_{\min}=M_2$ in all 83 cases (\texttt{code/layer/sigmin.c}, \texttt{data/sigma\_min\_dense\_n5\_11.txt}). We conjecture that $\sigma_{\min}(m,n)=M_2$ whenever $2r\ge n-1$. Together with Lemma~\ref{lem:wgen}, this would reduce Conjecture~\ref{conj:dense} to controlling the weight losses at low vertices.
+
 Together with Theorems~\ref{thm:dense}, \ref{thm:layer3} and~\ref{thm:layer4}, this proves Conjecture~\ref{conj:dense} in the layers $r=n-2$, $n-3$ and $n-4$ for all $n$, and in the layer $r=n-1-q$ for all $n\ge16q^2$. The constant $16$ is not optimized. The cases left open are $4\le n-1-r\le(n-1)/2$ with $n<16(n-1-r)^2$. The combinatorial inequality $Q(\overline G)\ge M_2$, which is the heart of the argument, held in every case we tested: exhaustively for $r=n-4$ ($7\le n\le10$) and $r=n-5$ ($9\le n\le10$), and by simulated annealing on selected cases with $2\le q\le7$ and $15\le n\le70$ (\texttt{code/layer/}).
 
 For $n\le11$ there are 101 pairs $(n,m)$ in the open range with $M_2>0$. The formula $M_2\,g(r,r+1)$ equals the exhaustive minimum in 96 of them, including every pair with $2r\ge n-1$ (script \texttt{dense.py}). For $n=12,13,14$ we also enumerated all complements $H$ with $k\le17$, $15$, $14$ edges respectively (program \texttt{dense\_comp.c}; this covers the layers $r\ge n-4$, $r\ge n-3$, $r\ge n-3$). All 40 non-regular cases agree with Conjecture~\ref{conj:dense}, and the 17 cases with $r=n-2$ have a unique minimizer, as Theorem~\ref{thm:dense} requires (\texttt{data/dense\_complement\_n12\_14.txt}). The five exceptions, $(n,m)\in\{(9,15),(10,16),(11,18),(11,23),(11,24)\}$, all have $r\le4<(n-1)/2$; there chains and hubs of three degrees do better, much as in the sparser cases of Theorems~\ref{thm:main} and~\ref{thm:boundary}.
@@ -682,5 +693,6 @@ All scripts (exhaustive search, constructions, numerical checks) are available a
 \bibitem{MGRF} F.~Movahedi, I.~Gutman, I.~Red\v{z}epovi\'c, B.~Furtula, Diminished Sombor index, \emph{MATCH Commun.\ Math.\ Comput.\ Chem.} \textbf{95} (2026) 141--162.
 \bibitem{AAHA} A.~M.~Alotaibi, A.~M.~Alanazi, T.~S.~Hassan, A.~Ali, On the diminished Sombor index of fixed-order molecular graphs with cyclomatic number at least 3, \emph{MATCH Commun.\ Math.\ Comput.\ Chem.} \textbf{95} (2026) 813--828.
 \bibitem{nauty} B.~D.~McKay, A.~Piperno, Practical graph isomorphism, II, \emph{J.\ Symbolic Comput.} \textbf{60} (2014) 94--112.
+\bibitem{GTYCC} I.~Gutman, M.~Togan, A.~Yurttas, A.~S.~\c{C}evik and I.~N.~Cang\"ul, Inverse problem for sigma index, \emph{MATCH Commun.\ Math.\ Comput.\ Chem.} 79 (2018) 491--508.
 \end{thebibliography}
 \end{document}

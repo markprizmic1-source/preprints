@@ -33,6 +33,7 @@ Write 2m = rn + s with 0 ≤ s < n (so r ≥ 3), and let g(a,b) = √(a²+b²)/(
   - the layer r = n−2, by the earlier Theorem 18.
 
   The method compares each mixed edge's true cost with the squared difference of complementary degrees. It then proves the combinatorial inequality Q(H) = Σ_{uv∉H}(h_u−h_v)² ≥ M₂ plus slack, via two "centred" identities. Hubs are excluded by a ratio-2 argument. Checks are in `code/layer/`: the weight lemmas were verified numerically over 1.58·10⁹ (n, q, a, b) cases, the identities on random graphs, plus exhaustive small cases and annealing.
+- **Minimum sigma index (Corollary 29).** The combinatorial core is a statement about the sigma index σ(G) = Σ_{uv∈E}(d_u−d_v)². Every connected graph with r ∈ {n−2, n−3, n−4} has σ(G) ≥ M₂ = max{s(r+2−s), (n−s)(r+1−n+s)}, and this is sharp (n ≥ 8 for r = n−4). Exhaustively, σ_min = M₂ in all 83 dense cases (2r ≥ n−1) with n ≤ 11. We conjecture this holds throughout the dense regime.
 - The proofs use cut-and-parity arguments, elementary inequalities for g, and a local superadditivity lemma for g (via convexity of √(1+tanh²u)).
 
 - **New in v3 (Theorem 18): the dense end r = n−2.** For m = C(n,2) − k with 1 ≤ k < n/2, the minimum of DSO − m/√2 is 2k(n−2k)·g(n−2, n−1). The unique minimizer is K_n minus a matching of size k. The proof works in the complement and uses the inequality g(n−1−h, n−1) > h²·g(n−2, n−1) for h ≥ 2.
