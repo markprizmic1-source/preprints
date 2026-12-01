@@ -35,7 +35,7 @@ We also determine the minimum, and all minimizing graphs, in the following cases
 \end{itemize}
 In every case the minimizers have a rigid block structure: two or three nearly regular blocks joined by two edges.
 
-The two boundary families left over ($r$ odd with $1\le s\le r+1$, and $r$ even with $s\ge n-r$) behave differently. With $\rho$ the even member of $\{r-1,r\}$, we show that $DSO(G)-m/\sqrt2\ge 2g(\rho,\rho+1)+g(\rho+1,\rho+2)+g(\rho+2,\rho+3)$ in both families, apart from two small exceptions at $r=3$. This bound is sharp as soon as $n$ is moderately large, and the extremal graphs consist of nearly regular degree classes $\rho,\rho+1,\rho+2,\rho+3$ joined by $2$, $1$ and $1$ edges (the class of degree $\rho+1$ may split into two blocks). Together these results determine $DSO_{\min}(m,n)$ and all extremal graphs whenever $n\ge 7r+24$; in particular, for every $m\le n(n-24)/14$. At the dense end we settle the whole layer $r=n-2$: for $m=\binom n2-k$ with $k<n/2$ the unique minimizer is $K_n$ minus a matching, with excess $2k(n-2k)g(n-2,n-1)$; and we conjecture a two-class formula for $2r\ge n-1$, supported by all exhaustive data. We prove this conjecture for $r=n-3$ and $r=n-4$, and for all $r\ge n-1-n/32$. The proofs are short cut-and-parity arguments, plus a local superadditivity property of $g$. We also give exhaustive computer data for $n\le 11$.
+The two boundary families left over ($r$ odd with $1\le s\le r+1$, and $r$ even with $s\ge n-r$) behave differently. With $\rho$ the even member of $\{r-1,r\}$, we show that $DSO(G)-m/\sqrt2\ge 2g(\rho,\rho+1)+g(\rho+1,\rho+2)+g(\rho+2,\rho+3)$ in both families, apart from two small exceptions at $r=3$. This bound is sharp as soon as $n$ is moderately large, and the extremal graphs consist of nearly regular degree classes $\rho,\rho+1,\rho+2,\rho+3$ joined by $2$, $1$ and $1$ edges (the class of degree $\rho+1$ may split into two blocks). Below that range the next value $2g(\rho,\rho+1)+2g(\rho+1,\rho+2)$ is the minimum, attained exactly by three nearly regular classes $\rho,\rho+1,\rho+2$ joined by $2$ and $2$ edges. Together these results determine $DSO_{\min}(m,n)$ and all extremal graphs whenever $n\ge 4r+10$; in particular, for every $m\le n(n-10)/8$. At the dense end we settle the whole layer $r=n-2$: for $m=\binom n2-k$ with $k<n/2$ the unique minimizer is $K_n$ minus a matching, with excess $2k(n-2k)g(n-2,n-1)$; and we conjecture a two-class formula for $2r\ge n-1$, supported by all exhaustive data. We prove this conjecture for $r=n-3$ and $r=n-4$, and for all $r\ge n-1-n/32$. The proofs are short cut-and-parity arguments, plus a local superadditivity property of $g$. We also give exhaustive computer data for $n\le 11$.
 \end{abstract}
 
 \section{Introduction}
@@ -98,13 +98,15 @@ Both families are described by a single parameter. Let $\rho$ be the even member
 \]
 If $r$ is odd, then $\rho=r-1$ and $\sigma=s\in\{1,\dots,\rho+2\}$. If $r$ is even, then $\rho=r$ and $\sigma=s-n\in\{-\rho,\dots,-1\}$. Put
 \[
-P(\rho)=2g(\rho,\rho+1)+g(\rho+1,\rho+2)+g(\rho+2,\rho+3).
+P(\rho)=2g(\rho,\rho+1)+g(\rho+1,\rho+2)+g(\rho+2,\rho+3),\qquad Q(\rho)=2g(\rho,\rho+1)+2g(\rho+1,\rho+2).
 \]
+Since $g(t-1,t)$ decreases in $t$, $P(\rho)<Q(\rho)$.
 
 \begin{definition}\label{def:struct2}
 Let $\rho\ge2$ be even.
 \begin{itemize}
 \item A \emph{$\rho$-ladder} is a graph whose degrees lie in $\{\rho,\rho+1,\rho+2,\rho+3\}$ and whose mixed edges are exactly two edges of type $(\rho,\rho+1)$, one edge of type $(\rho+1,\rho+2)$ and one edge of type $(\rho+2,\rho+3)$.
+\item A \emph{$\rho$-double chain} is a graph whose degrees lie in $\{\rho,\rho+1,\rho+2\}$ and whose mixed edges are exactly two edges of type $(\rho,\rho+1)$ and two edges of type $(\rho+1,\rho+2)$.
 \item For $r=3$ and $s\in\{1,4\}$, an \emph{$s$-hub} is a graph with all degrees in $\{3,4\}$ in which the $s$ vertices of degree $4$ induce a complete graph $K_s$.
 \end{itemize}
 \end{definition}
@@ -114,19 +116,26 @@ Let $G\in\mathcal G_{m,n}$ with $2m=(\rho+1)n+\sigma$, where $\rho\ge2$ is even 
 \begin{enumerate}
 \item[(e)] If $\rho=2$ and $\sigma\in\{1,4\}$ (that is, $r=3$ and $s\in\{1,4\}$), then $\varepsilon(G)\ge4g(3,4)$, with equality iff $G$ is an $s$-hub. Hubs exist for every admissible $n$, so $DSO_{\min}(m,n)=m/\sqrt2+4g(3,4)$.
 \item[(f)] In all other cases, $\varepsilon(G)\ge P(\rho)$, with equality iff $G$ is a $\rho$-ladder. A $\rho$-ladder of order $n$ exists iff $n\ge 6\rho+24-\sigma$ (for $\rho\ge4$) or $n\ge 32-\sigma$ (for $\rho=2$). For those $n$, $DSO_{\min}(m,n)=m/\sqrt2+P(\rho)$.
+\item[(g)] In the cases of (f), every $G$ that is not a $\rho$-ladder satisfies $\varepsilon(G)\ge Q(\rho)$, with equality iff $G$ is a $\rho$-double chain. A $\rho$-double chain of order $n$ exists iff $n\ge T_2(\rho,\sigma)$, where
+\[
+T_2(\rho,\sigma)=\begin{cases}3\rho+4+\sigma,&\sigma\ge2,\\ 3\rho+7,&\sigma=1,\\ 3\rho+8-\sigma,&\sigma\le-1,\end{cases}\qquad\text{for }\rho\ge4,
+\]
+and $T_2(2,2)=10$, $T_2(2,3)=9$. Hence, if $T_2(\rho,\sigma)\le n$ and no $\rho$-ladder of order $n$ exists, then $DSO_{\min}(m,n)=m/\sqrt2+Q(\rho)$.
 \end{enumerate}
 \end{theorem}
 
-In the original parameters, the existence condition of (f) reads $n\ge 6r+18-s$ for odd $r\ge5$, $n\ge 32-s$ for $r=3$, and $s\ge 6r+24$ for even $r$. The two families thus have the same extremal value and the same extremal graphs. In a $\rho$-ladder the classes of degrees $\rho$, $\rho+2$ and $\rho+3$ each induce one block, while the class of degree $\rho+1$ is either one block or two blocks $C_1,C_2$ arranged as $C_1-X_\rho-C_2-X_{\rho+2}-X_{\rho+3}$; parity and connectivity rule out every other arrangement. For example, $P(2)\approx0.039537$ and $P(4)\approx0.013708$, while $4g(3,4)\approx0.028716$ and $6g(3,4)\approx0.043074$.
+In the original parameters, the existence condition of (f) reads $n\ge 6r+18-s$ for odd $r\ge5$, $n\ge 32-s$ for $r=3$, and $s\ge 6r+24$ for even $r$. The two families thus have the same extremal value and the same extremal graphs. In a $\rho$-ladder the classes of degrees $\rho$, $\rho+2$ and $\rho+3$ each induce one block, while the class of degree $\rho+1$ is either one block or two blocks $C_1,C_2$ arranged as $C_1-X_\rho-C_2-X_{\rho+2}-X_{\rho+3}$; parity and connectivity rule out every other arrangement. For example, $P(2)\approx0.039537$, $Q(2)\approx0.042365$, $P(4)\approx0.013708$ and $Q(4)\approx0.014535$, while $4g(3,4)\approx0.028716$ and $6g(3,4)\approx0.043074$.
+
+In the original parameters, (g) says that double chains exist iff $n\ge 3r+1+s$ (odd $r\ge5$, $s\ge2$), $n\ge 3r+4$ (odd $r\ge5$, $s=1$), or $s\ge 3r+8$ (even $r\ge4$). For instance, for $r=3$ and $s=2$ the minimum is $m/\sqrt2+Q(2)$ for even $n$ with $10\le n\le28$ and $m/\sqrt2+P(2)$ for $n\ge30$. An exhaustive search over all connected graphs with $(n,m)\in\{(9,15),(10,16),(11,18),(12,19)\}$ confirms the value $Q(2)$ and finds only double chains as minimizers ($2$, $2$, $10$ and $10$ graphs, respectively). For $(n,m)=(7,12)$ and $(8,13)$, below $T_2$, the minimum is $6g(3,4)$.
 
 \begin{corollary}\label{cor:complete}
-Fix $r\ge3$ and let $n\ge 7r+24$. For every $m$ with $rn/2\le m<(r+1)n/2$, Theorems~\ref{thm:main} and~\ref{thm:boundary} determine $DSO_{\min}(m,n)$ and all extremal graphs. In particular, the problem of~\cite{AAFMR} is completely solved for all $m\le n(n-24)/14$.
+Fix $r\ge3$ and let $n\ge 4r+10$. For every $m$ with $rn/2\le m<(r+1)n/2$, Theorems~\ref{thm:main} and~\ref{thm:boundary} determine $DSO_{\min}(m,n)$ and all extremal graphs. In particular, the problem of~\cite{AAFMR} is completely solved for all $m\le n(n-10)/8$.
 \end{corollary}
 \begin{proof}
-If $s=0$ the minimizers are the connected $r$-regular graphs. Let $r$ be even. The ranges $2\le s\le r$, $r+2\le s\le n-r-1$ and $n-r\le s\le n-1$ are covered by Theorem~\ref{thm:main}(d) (since $n\ge 3r+3+s$), by Theorem~\ref{thm:main}(a), and by Theorem~\ref{thm:boundary}(f) (since $s\ge n-r\ge 6r+24$), respectively. Now let $r$ be odd. The ranges $1\le s\le r+1$, $r+2\le s\le 3r+9$ and $3r+10\le s\le n-1$ are covered by Theorem~\ref{thm:boundary} (since $n\ge 6r+18-s$), by Theorem~\ref{thm:main}(c) (since $n-r-1\ge 3r+9$), and by Theorem~\ref{thm:main}(b), respectively. Finally, $m\le n(n-24)/14$ gives $r\le 2m/n\le (n-24)/7$. (For odd $r$ the argument only uses $n\ge 6r+17$.)
+If $s=0$ the minimizers are the connected $r$-regular graphs. Let $r$ be even. The ranges $2\le s\le r$, $r+2\le s\le n-r-1$ and $n-r\le s\le n-1$ are covered by Theorem~\ref{thm:main}(d) (since $n\ge 3r+3+s$), by Theorem~\ref{thm:main}(a), and by Theorem~\ref{thm:boundary}(f),(g) (since $s\ge n-r\ge 3r+10$, a $\rho$-ladder or a $\rho$-double chain exists), respectively. Now let $r$ be odd. The ranges $1\le s\le r+1$, $r+2\le s\le 3r+9$ and $3r+10\le s\le n-1$ are covered by Theorem~\ref{thm:boundary} (since $n\ge 4r+10\ge 3r+1+s$, and $n\ge 10$ when $r=3$), by Theorem~\ref{thm:main}(c) (since $n-r-1\ge 3r+9$), and by Theorem~\ref{thm:main}(b), respectively. Finally, $m\le n(n-10)/8$ gives $r\le 2m/n\le (n-10)/4$.
 \end{proof}
 
-\paragraph{The dense end.} At the other extreme, Section~\ref{sec:dense} treats $2r\ge n-1$. Write $q=n-1-r$ for the complementary degree, and put $M_2=\max\{s(r+2-s),(n-s)(r+1-n+s)\}$. This is the number of mixed edges forced by degree counting when all degrees lie in $\{r,r+1\}$. We conjecture that $DSO_{\min}(m,n)=m/\sqrt2+M_2\,g(r,r+1)$ throughout this regime (Conjecture~\ref{conj:dense}). We prove it for $q\le3$ (all $n$; Theorems~\ref{thm:dense}, \ref{thm:layer3}, \ref{thm:layer4}) and for every $q$ with $n\ge32q$ (Theorem~\ref{thm:linear}), that is, for all $r\ge n-1-n/32$. The key step is a lower bound on the sigma index $\sigma(G)=\sum_{uv\in E}(d_u-d_v)^2$ (Corollary~\ref{cor:sigma}). Together with Corollary~\ref{cor:complete}, this leaves open the middle range $(n-24)/7<r<n-1-n/32$.
+\paragraph{The dense end.} At the other extreme, Section~\ref{sec:dense} treats $2r\ge n-1$. Write $q=n-1-r$ for the complementary degree, and put $M_2=\max\{s(r+2-s),(n-s)(r+1-n+s)\}$. This is the number of mixed edges forced by degree counting when all degrees lie in $\{r,r+1\}$. We conjecture that $DSO_{\min}(m,n)=m/\sqrt2+M_2\,g(r,r+1)$ throughout this regime (Conjecture~\ref{conj:dense}). We prove it for $q\le3$ (all $n$; Theorems~\ref{thm:dense}, \ref{thm:layer3}, \ref{thm:layer4}) and for every $q$ with $n\ge32q$ (Theorem~\ref{thm:linear}), that is, for all $r\ge n-1-n/32$. The key step is a lower bound on the sigma index $\sigma(G)=\sum_{uv\in E}(d_u-d_v)^2$ (Corollary~\ref{cor:sigma}). Together with Corollary~\ref{cor:complete}, this leaves open the middle range $(n-10)/4<r<n-1-n/32$.
 
 \begin{remark}
 Theorem~\ref{thm:main}(a)--(c) show that the near-regular intuition of~\cite{AAFMR} is correct in the generic range. A block of vertices of degree $r$ and a block of degree $r+1$ are joined by exactly two edges, or, when $r$ is odd and $s$ is large, a three-block chain is strictly better. Parity is the reason a single edge never suffices. If only degrees $r$ and $r+1$ occur and exactly one edge joins them, then the degree-$(r+1)$ block has degree sum $s(r+1)-1$ inside it, and the degree-$r$ block has $(n-s)r-1$. Both must be even. That forces $r$ even and $s$ odd, which contradicts $2m=rn+s$.
@@ -302,53 +311,65 @@ Summing over all mixed edges gives the inequality and the equality case.
 \begin{lemma}\label{lem:ineq2}
 Let $\rho\ge2$ be even.
 \begin{enumerate}
-\item[(i)] $3g(\rho+1,\rho+3)>P(\rho)$.
-\item[(ii)] $g(\rho-1,\rho+1)>4g(\rho,\rho+1)>P(\rho)$.
-\item[(iii)] If $\rho\ge4$, then $P(\rho)<(\rho+2)\,g(\rho+1,\rho+2)$.
-\item[(iv)] $4g(3,4)<P(2)<6g(3,4)$.
+\item[(i)] $3g(\rho+1,\rho+3)>Q(\rho)$.
+\item[(ii)] $g(t-1,t+1)>4g(t,t+1)$ for every integer $t\ge1$. In particular $g(\rho-1,\rho+1)>4g(\rho,\rho+1)>Q(\rho)>P(\rho)$.
+\item[(iii)] If $\rho\ge4$, then $Q(\rho)<(\rho+2)\,g(\rho+1,\rho+2)$.
+\item[(iv)] $4g(3,4)<P(2)<Q(2)<6g(3,4)$.
+\item[(v)] The sequence $h(t)=g(t,t+1)$ is strictly convex: $h(t-1)-h(t)>h(t)-h(t+1)$ for $t\ge2$.
 \end{enumerate}
 \end{lemma}
 \begin{proof}
 We use~\eqref{eq:g} and~\eqref{eq:phibounds} throughout.
 
-(ii) The second inequality holds because $g(\rho+1,\rho+2)$ and $g(\rho+2,\rho+3)$ are smaller than $g(\rho,\rho+1)$. For the first, $\sqrt2\,g(\rho-1,\rho+1)=\varphi(1/\rho^2)\ge\frac1{2\rho^2}-\frac1{8\rho^4}$ and $\sqrt2\cdot4g(\rho,\rho+1)\le\frac{2}{(2\rho+1)^2}$. So it suffices that $(2\rho+1)^2(4\rho^2-1)>16\rho^4$. The left side equals $16\rho^4+16\rho^3-4\rho-1$.
+(ii) We have $\sqrt2\,g(t-1,t+1)=\varphi(1/t^2)\ge\frac1{2t^2}-\frac1{8t^4}$ and $\sqrt2\cdot4g(t,t+1)\le\frac{2}{(2t+1)^2}$. So it suffices that $(2t+1)^2(4t^2-1)>16t^4$. The left side equals $16t^4+16t^3-4t-1$. The inequality $4g(\rho,\rho+1)>Q(\rho)$ holds because $g(\rho+1,\rho+2)<g(\rho,\rho+1)$.
 
-(i) By (ii), $\sqrt2\,P(\rho)<\sqrt2\cdot4g(\rho,\rho+1)\le 2/(2\rho+1)^2$. Also $\sqrt2\cdot 3g(\rho+1,\rho+3)=3\varphi(1/(\rho+2)^2)\ge\frac{3}{2(\rho+2)^2}\bigl(1-\frac{1}{4(\rho+2)^2}\bigr)\ge\frac{3}{2(\rho+2)^2}\cdot\frac{63}{64}$. Since $\frac{189}{128}(2\rho+1)^2>2(\rho+2)^2$ for $\rho\ge2$, the claim follows.
+(i) By (ii), $\sqrt2\,Q(\rho)<\sqrt2\cdot4g(\rho,\rho+1)\le 2/(2\rho+1)^2$. Also $\sqrt2\cdot 3g(\rho+1,\rho+3)=3\varphi(1/(\rho+2)^2)\ge\frac{3}{2(\rho+2)^2}\bigl(1-\frac{1}{4(\rho+2)^2}\bigr)\ge\frac{3}{2(\rho+2)^2}\cdot\frac{63}{64}$. Since $\frac{189}{128}(2\rho+1)^2>2(\rho+2)^2$ for $\rho\ge2$, the claim follows.
 
-(iii) We have $P(\rho)<2g(\rho,\rho+1)+2g(\rho+1,\rho+2)$, so it suffices that $2g(\rho,\rho+1)<\rho\,g(\rho+1,\rho+2)$. By~\eqref{eq:phibounds}, $g(\rho,\rho+1)/g(\rho+1,\rho+2)\le\bigl(\frac{2\rho+3}{2\rho+1}\bigr)^2\big/\bigl(1-\frac{1}{4(2\rho+3)^2}\bigr)$. This ratio is less than $1.5$ for $\rho\ge4$, and $2\cdot1.5<4\le\rho$.
+(iii) It suffices that $2g(\rho,\rho+1)<\rho\,g(\rho+1,\rho+2)$. By~\eqref{eq:phibounds}, $g(\rho,\rho+1)/g(\rho+1,\rho+2)\le\bigl(\frac{2\rho+3}{2\rho+1}\bigr)^2\big/\bigl(1-\frac{1}{4(2\rho+3)^2}\bigr)$. This ratio is less than $1.5$ for $\rho\ge4$, and $2\cdot1.5<4\le\rho$.
 
-(iv) Numerically, $4g(3,4)=0.0287\ldots$, $P(2)=0.0395\ldots$ and $6g(3,4)=0.0430\ldots$.
+(iv) Numerically, $4g(3,4)=0.0287\ldots$, $P(2)=0.0395\ldots$, $Q(2)=0.0423\ldots$ and $6g(3,4)=0.0430\ldots$.
+
+(v) Since $t^2+(t+1)^2=\frac{(2t+1)^2+1}{2}$, we have $\sqrt2\,h(t)=k(2t+1)$ with $k(y)=\sqrt{1+y^{-2}}-1$. Here $-k'(y)=y^{-2}(1+y^2)^{-1/2}$ is strictly decreasing, so $k$ is strictly convex on $(0,\infty)$.
 \end{proof}
 
 \subsection*{The lower bounds}
+Since $P(\rho)<Q(\rho)$ and every $\rho$-ladder has $\varepsilon=P(\rho)$, the lower bounds in (f) and (g) follow from the claim that every $G$ that is not a $\rho$-ladder has $\varepsilon(G)\ge Q(\rho)$, with equality iff $G$ is a $\rho$-double chain. In case (e), we show instead that every $G$ has $\varepsilon(G)\ge 4g(3,4)$, with equality iff $G$ is an $s$-hub.
+
+Two facts from Lemma~\ref{lem:ineq} are used repeatedly: $g(t,t+1)<2g(t+1,t+2)$ for $t\ge2$, and $g(t,t+1)<g(t+1,t+2)+g(t+2,t+3)$ for $t\ge3$.
+
 \emph{Case $\sigma\ge1$.} Here $r=\rho+1$ is odd and $s=\sigma\le r+1$. Since $s\ge1$, $\delta(G)\le r<r+1\le\Delta(G)$.
 \begin{itemize}
 \item \emph{$\delta(G)=r$ and $\Delta(G)=r+1$.} The set $B$ of vertices of degree $r+1$ has $|B|=s$. Each $v\in B$ has at most $s-1$ neighbours in $B$, so at least $r+2-s\ge1$ neighbours of degree $r$. Hence there are at least $s(r+2-s)$ mixed edges, all of type $(r,r+1)$, and
 \[
 \varepsilon(G)\ge s(r+2-s)\,g(r,r+1),
 \]
-with equality iff $B$ induces $K_s$. For $r\ge5$, the right side is at least $(r+1)g(r,r+1)>P(\rho)$ by Lemma~\ref{lem:ineq2}(iii). For $r=3$ it equals $4g(3,4)$ if $s\in\{1,4\}$ and $6g(3,4)>P(2)$ if $s\in\{2,3\}$, by Lemma~\ref{lem:ineq2}(iv).
-\item \emph{$\delta(G)=r$ and $\Delta(G)\ge r+2$.} All vertices outside $H=H_{r+1}$ have degree $r$, and $\sum_{v\in H}(d_v-r)=s$. A vertex $w$ of degree at least $r+2$ contributes at least $2$ to this sum, so this case is empty when $s=1$. Otherwise $|H|\le s-1$, so $w$ has at least $r+2-(s-2)\ge3$ neighbours of degree $r$, each joined by an edge of cost at least $g(r,r+2)=g(\rho+1,\rho+3)$. By Lemma~\ref{lem:ineq2}(i), $\varepsilon(G)>P(\rho)$.
-\item \emph{$\delta(G)\le r-1$.} Apply Lemma~\ref{lem:thr} with $(\lambda,\mu)=(r-2,r+2)$. This is admissible because $(r+2)/(r-2)\le7/3$ for $r\ge5$, and it is the window $(1,5)$ for $r=3$. This gives $\varepsilon(G)\ge\sum_{t=r-1}^{r+2}e_tg(t-1,t)$.
+with equality iff $B$ induces $K_s$. For $r\ge5$, the right side is at least $(r+1)g(r,r+1)>Q(\rho)$ by Lemma~\ref{lem:ineq2}(iii). For $r=3$ it equals $4g(3,4)$ if $s\in\{1,4\}$, and $6g(3,4)>Q(2)$ if $s\in\{2,3\}$, by Lemma~\ref{lem:ineq2}(iv).
+\item \emph{$\delta(G)=r$ and $\Delta(G)\ge r+2$.} All vertices outside $H=H_{r+1}$ have degree $r$, and $\sum_{v\in H}(d_v-r)=s$. A vertex $w$ of degree at least $r+2$ contributes at least $2$ to this sum, so this case is empty when $s=1$. Otherwise $|H|\le s-1$, so $w$ has at least $r+2-(s-2)\ge3$ neighbours of degree $r$, each joined by an edge of cost at least $g(r,r+2)=g(\rho+1,\rho+3)$. By Lemma~\ref{lem:ineq2}(i), $\varepsilon(G)>Q(\rho)$.
+\item \emph{$r=3$ and $\delta(G)=1$.} Let $w$ have degree $1$, with neighbour $y$. If $d_y\ge3$, then $\varepsilon\ge g(1,3)\approx0.0835>Q(2)$. If $d_y=2$, then $wy\notin\partial_3$, and $\partial_3\ne\emptyset$ because $\Delta(G)\ge4$. So $\varepsilon\ge g(1,2)+g(2,3)\approx0.0523>Q(2)$.
+\item \emph{$\delta(G)\le r-1$, and $\delta(G)\ge2$ if $r=3$.} Apply Lemma~\ref{lem:thr} with $(\lambda,\mu)=(r-2,r+3)$ if $r\ge5$, and $(\lambda,\mu)=(2,6)$ if $r=3$. Both are admissible because $\mu\le3\lambda$. Write $a=g(r-1,r)$, $b=g(r,r+1)$, $c=g(r+1,r+2)$, $d=g(r+2,r+3)$, and split the bound as $\varepsilon(G)\ge\Lambda+\Upsilon$, where $\Lambda$ collects the thresholds $t\le r$ and $\Upsilon$ the thresholds $r+1\le t\le r+3$.
   \begin{itemize}
-  \item \emph{Low thresholds.} If $\delta(G)=r-1$, every vertex of degree $<r$ has the even degree $r-1$, so $e_r$ is even by~\eqref{eq:parity} and nonzero by connectivity. Hence $e_r\ge2$. If $\delta(G)\le r-2$, then $e_{r-1},e_r\ge1$, and $g(r-2,r-1)>g(r-1,r)$. In both cases the thresholds $t\le r$ contribute at least $2g(r-1,r)$, with equality only if $\delta(G)=r-1$ and $e_r=2$.
-  \item \emph{High thresholds.} If $\Delta(G)=r+1$, then every vertex of $H_{r+1}$ has the even degree $r+1$, so $e_{r+1}\ge2$ and the thresholds $t\ge r+1$ contribute at least $2g(r,r+1)>g(r,r+1)+g(r+1,r+2)$. If $\Delta(G)\ge r+2$, then $e_{r+1},e_{r+2}\ge1$, so these thresholds contribute at least $g(r,r+1)+g(r+1,r+2)$. Equality requires $e_{r+1}=e_{r+2}=1$, and $\Delta(G)=r+2$, since otherwise $e_{r+3}\ge1$ adds a positive term outside the window.
+  \item \emph{Low thresholds.} If $\delta(G)=r-1$, every vertex of degree $<r$ has the even degree $r-1$, so $e_r$ is even by~\eqref{eq:parity} and nonzero by connectivity. Then $\Lambda=e_ra$ is $2a$ or at least $4a$. If $\delta(G)\le r-2$ (so $r\ge5$), then $e_{r-1},e_r\ge1$ and $\Lambda\ge g(r-2,r-1)+a$. So always $\Lambda\ge2a$, and if $\Lambda\ne2a$ then $\Lambda-2a>b-c$. Indeed $2a>b-c$, and $g(r-2,r-1)-a>b-c$ by Lemma~\ref{lem:ineq2}(v).
+  \item \emph{High thresholds.} If $\Delta(G)=r+1$, then $e_{r+1}$ is even and nonzero, so $\Upsilon=e_{r+1}b\ge2b$, with equality iff $e_{r+1}=2$. If $\Delta(G)=r+2$, then $\Upsilon=e_{r+1}b+e_{r+2}c$ with $e_{r+1},e_{r+2}\ge1$. If $\Delta(G)\ge r+3$, then $\Upsilon\ge b+c+d$. So always $\Upsilon\ge b+c$. Moreover $\Upsilon>2b$ unless $\Delta(G)=r+1$, or $\Delta(G)=r+2$ and $e_{r+1}=e_{r+2}=1$, because $b+2c>2b$ and $b+c+d>2b$.
   \end{itemize}
-  So $\varepsilon(G)\ge2g(r-1,r)+g(r,r+1)+g(r+1,r+2)=P(\rho)$. By the equality case of Lemma~\ref{lem:thr}, equality holds iff all degrees lie in $\{\rho,\dots,\rho+3\}$ and the mixed edges are two of type $(\rho,\rho+1)$, one of type $(\rho+1,\rho+2)$ and one of type $(\rho+2,\rho+3)$. That is, $G$ is a $\rho$-ladder.
+  Say that $G$ has the \emph{ladder profile} if $\delta(G)=r-1$, $\Delta(G)=r+2$, $e_r=2$ and $e_{r+1}=e_{r+2}=1$, that is, $\Lambda=2a$ and $\Upsilon=b+c$.
+
+  If $G$ does not have the ladder profile, then either $\Lambda=2a$ and $\Upsilon\ge2b$, or $\Lambda>2a+b-c$ and $\Upsilon\ge b+c$. In both cases $\varepsilon(G)\ge\Lambda+\Upsilon\ge2a+2b=Q(\rho)$. Equality forces $\delta(G)=r-1$, $e_r=2$, $\Delta(G)=r+1$ and $e_{r+1}=2$, together with equality in Lemma~\ref{lem:thr}. So the degrees lie in $\{\rho,\rho+1,\rho+2\}$, and the mixed edges are two of type $(\rho,\rho+1)$ and two of type $(\rho+1,\rho+2)$. That is, $G$ is a $\rho$-double chain. Conversely every double chain has $\varepsilon=Q(\rho)$.
+
+  If $G$ has the ladder profile, all degrees lie in $\{r-1,\dots,r+2\}$, and a mixed edge of type $(x,y)$ lies in $\partial_t$ exactly for $x<t\le y$. If every mixed edge has type $(t-1,t)$, then $G$ is a $\rho$-ladder. Otherwise some mixed edge has type $(r-1,r+1)$, $(r-1,r+2)$ or $(r,r+2)$. In the first two cases it is one of the two edges of $\partial_r$, the other one costs at least $a$, and $\varepsilon\ge g(r-1,r+1)+a>4b+a>2a+2b$ by Lemma~\ref{lem:ineq2}(ii) and $a<2b$. In the third case it lies outside $\partial_r$, so $\varepsilon\ge g(r,r+2)+2a>4c+2a>2a+2b$ by Lemma~\ref{lem:ineq2}(ii) and $b<2c$.
 \end{itemize}
 
 \emph{Case $\sigma\le-1$.} Here $r=\rho\ge4$ is even and $a:=n-s=-\sigma\in\{1,\dots,r\}$. The average degree lies in $(r,r+1)$, so $\delta(G)\le r$ and $\Delta(G)\ge r+1$. Let $L$ be the set of vertices of degree at most $r$. Then $\sum_{v\in L}(r+1-d_v)=a+\sum_{v\notin L}(d_v-r-1)$.
 \begin{itemize}
-\item \emph{$\Delta(G)=r+1$ and $\delta(G)=r$.} Then $|L|=a$. Each $v\in L$ has at least $r+1-a$ neighbours of degree $r+1$, so $\varepsilon(G)\ge a(r+1-a)g(r,r+1)\ge r\,g(r,r+1)\ge 4g(r,r+1)>P(\rho)$ by Lemma~\ref{lem:ineq2}(ii).
-\item \emph{$\Delta(G)=r+1$ and $\delta(G)\le r-1$.} Now $\sum_{v\in L}(r+1-d_v)=a\le r$, and every $v\in L$ contributes at least $1$. Suppose that no vertex of degree at most $r-1$ had a neighbour of degree $r+1$. Take $w$ with $d_w\le r-1$. All neighbours of $w$ lie in $L$, so $d_w\le|L|-1$, and therefore $a\ge(r+2-|L|)+(|L|-1)=r+1$, a contradiction. So some edge joins a vertex of degree at most $r-1$ to a vertex of degree $r+1$. Its cost is at least $g(r-1,r+1)>P(\rho)$ by Lemma~\ref{lem:ineq2}(ii).
-\item \emph{$\Delta(G)\ge r+2$.} Apply Lemma~\ref{lem:thr} with $(\lambda,\mu)=(r-1,r+3)$, which is admissible because $(r+3)/(r-1)\le7/3$.
+\item \emph{$\Delta(G)=r+1$ and $\delta(G)=r$.} Then $|L|=a$. Each $v\in L$ has at least $r+1-a$ neighbours of degree $r+1$, so $\varepsilon(G)\ge a(r+1-a)g(r,r+1)\ge r\,g(r,r+1)\ge 4g(r,r+1)>Q(\rho)$ by Lemma~\ref{lem:ineq2}(ii).
+\item \emph{$\Delta(G)=r+1$ and $\delta(G)\le r-1$.} Now $\sum_{v\in L}(r+1-d_v)=a\le r$, and every $v\in L$ contributes at least $1$. Suppose that no vertex of degree at most $r-1$ had a neighbour of degree $r+1$. Take $w$ with $d_w\le r-1$. All neighbours of $w$ lie in $L$, so $d_w\le|L|-1$, and therefore $a\ge(r+2-|L|)+(|L|-1)=r+1$, a contradiction. So some edge joins a vertex of degree at most $r-1$ to a vertex of degree $r+1$. Its cost is at least $g(r-1,r+1)>Q(\rho)$ by Lemma~\ref{lem:ineq2}(ii).
+\item \emph{$\Delta(G)\ge r+2$.} Apply Lemma~\ref{lem:thr} with $(\lambda,\mu)=(r-1,r+4)$, which is admissible because $(r+4)/(r-1)\le8/3$. Write $x=g(r-1,r)$, $b=g(r,r+1)$, $c=g(r+1,r+2)$, $d=g(r+2,r+3)$ and $f=g(r+3,r+4)$, and split $\varepsilon(G)\ge\Lambda+\Upsilon$ into the thresholds $t\le r+1$ and $t\ge r+2$.
   \begin{itemize}
-  \item \emph{Low thresholds.} If $\delta(G)=r$, all vertices below $r+1$ have the even degree $r$, so $e_{r+1}\ge2$. If $\delta(G)\le r-1$, then $e_r,e_{r+1}\ge1$ and $g(r-1,r)>g(r,r+1)$. Either way the low part is at least $2g(r,r+1)$, with equality only if $\delta(G)=r$ and $e_{r+1}=2$.
-  \item \emph{High thresholds.} If $\Delta(G)=r+2$, the degrees $\ge r+2$ are all equal to the even number $r+2$, so $e_{r+2}\ge2$, giving at least $2g(r+1,r+2)>g(r+1,r+2)+g(r+2,r+3)$. If $\Delta(G)\ge r+3$, then $e_{r+2},e_{r+3}\ge1$, giving at least $g(r+1,r+2)+g(r+2,r+3)$, with equality only if $\Delta(G)=r+3$.
+  \item \emph{Low thresholds.} If $\delta(G)=r$, all vertices below $r+1$ have the even degree $r$, so $e_{r+1}$ is even and nonzero, and $\Lambda=e_{r+1}b$ is $2b$ or at least $4b$. If $\delta(G)\le r-1$, then $\Lambda\ge x+b$. So $\Lambda\ge2b$, and if $\Lambda\ne2b$ then $\Lambda-2b>c-d$, by Lemma~\ref{lem:ineq2}(v) and $b>c$.
+  \item \emph{High thresholds.} If $\Delta(G)=r+2$, the vertices of degree $\ge r+2$ have the even degree $r+2$, so $\Upsilon=e_{r+2}c$ is $2c$ or at least $4c$. If $\Delta(G)=r+3$, then $\Upsilon=e_{r+2}c+e_{r+3}d$ with both counts positive. If $\Delta(G)\ge r+4$, then $\Upsilon\ge c+d+f$. So $\Upsilon\ge c+d$, and $\Upsilon\ge2c$ unless $\Delta(G)=r+3$ and $e_{r+2}=e_{r+3}=1$, because $c+2d>2c$ and $c+d+f>2c$.
   \end{itemize}
-  So $\varepsilon(G)\ge P(\rho)$, with equality iff $G$ is a $\rho$-ladder, exactly as before.
+  The ladder profile is now $\delta(G)=r$, $\Delta(G)=r+3$, $e_{r+1}=2$, $e_{r+2}=e_{r+3}=1$. Without it, $\varepsilon(G)\ge2b+2c=Q(\rho)$ exactly as before, with equality iff $G$ is a $\rho$-double chain. With it, $G$ is a $\rho$-ladder unless some mixed edge has type $(r,r+2)$, $(r,r+3)$ or $(r+1,r+3)$. In the first two cases that edge lies in $\partial_{r+1}$, and $\varepsilon\ge g(r,r+2)+b>4c+b>2b+2c$, since $b<2c$. In the third case it lies outside $\partial_{r+1}$, and $\varepsilon\ge2b+g(r+1,r+3)>2b+4d>2b+2c$, since $c<2d$.
 \end{itemize}
-This proves both lower bounds and their equality cases.
+In case (e), the first bullet gives $\varepsilon\ge4g(3,4)$ with equality iff $G$ is an $s$-hub, and every other $G$ has $\varepsilon\ge P(2)>4g(3,4)$ by the remaining bullets. This proves all the lower bounds and their equality cases.
 
 \subsection*{Existence}
 \begin{lemma}[realization (R3)]\label{lem:R3}
@@ -384,7 +405,24 @@ Realize the blocks as follows:
 \item $X_2$ by (R1) with sequence $(\rho+2)^{x_2-2}(\rho+1)^2$.
 \item $X_3$ by (R2) with sequence $(\rho+3)^{x_3-1}(\rho+2)$.
 \end{itemize}
-Join the two deficient vertices of $X_0$ to two deficient vertices of $X_1$, the third deficient vertex of $X_1$ to one of $X_2$, and the other deficient vertex of $X_2$ to the deficient vertex of $X_3$. The degree sum is $(\rho+1)n-x_0+x_2+2x_3=(\rho+1)n+\sigma=2m$. This proves Theorem~\ref{thm:boundary}. \qed
+Join the two deficient vertices of $X_0$ to two deficient vertices of $X_1$, the third deficient vertex of $X_1$ to one of $X_2$, and the other deficient vertex of $X_2$ to the deficient vertex of $X_3$. The degree sum is $(\rho+1)n-x_0+x_2+2x_3=(\rho+1)n+\sigma=2m$.
+
+\begin{lemma}[realization (R4)]\label{lem:R4}
+Let $d\ge3$ and $k\ge\max\{d+1,6\}$ with $kd$ even. Then there is a connected graph on $k$ vertices with degree sequence $d^{\,k-4}(d-1)^4$.
+\end{lemma}
+\begin{proof}
+Take the Harary graph of (R1), which contains the Hamiltonian cycle $C_k(1)$, and delete two disjoint edges not on that cycle: $\{0,2\}$ and $\{3,5\}$ if $d\ge4$, and the diameters $\{0,k/2\}$ and $\{1,1+k/2\}$ if $d=3$.
+\end{proof}
+
+\emph{Double chains: necessity.} Let $Y_0,Y_1,Y_2$ be the classes of degrees $\rho,\rho+1,\rho+2$, with sizes $y_0,y_1,y_2$. Exactly $2,4,2$ mixed edges leave them. The degree sum gives $y_2-y_0=\sigma$. As for ladders, $(\rho+1)y_1-4$ is even, so $y_1$ is even. A class of size $x$ and degree $d$ with $k$ edges leaving it needs $dx-k=2e(X)\le x(x-1)$, and $x\ge d+1$ whenever $x>k$.
+\begin{itemize}
+\item $Y_2$: sizes $1,2$ violate $(\rho+2)x-2\le x(x-1)$, so $y_2\ge\rho+3$.
+\item $Y_0$: if $\rho\ge4$, sizes $1,2$ violate $\rho x-2\le x(x-1)$, so $y_0\ge\rho+1$. If $\rho=2$, only $y_0\ge1$.
+\item $Y_1$: if $\rho\ge4$, the even sizes $2,4$ violate $(\rho+1)x-4\le x(x-1)$, so $y_1\ge\rho+2$. If $\rho=2$, only $y_1\ge2$.
+\end{itemize}
+Hence $n=2y_0+\sigma+y_1$ with $y_0\ge\max\{\rho+1,\rho+3-\sigma\}$ and $y_1\ge\rho+2$ when $\rho\ge4$, and with $y_0\ge\max\{1,5-\sigma\}$ and $y_1\ge2$ when $\rho=2$. This gives $n\ge T_2(\rho,\sigma)$.
+
+\emph{Double chains: sufficiency.} Let $n\ge T_2(\rho,\sigma)$. Take $y_0$ equal to the lower bound just stated, $y_2=y_0+\sigma$ and $y_1=n-y_0-y_2$. Then $y_1$ is at least its lower bound, and $y_1$ is even because $n\equiv\sigma\pmod 2$. Realize $Y_2$ by (R1) with sequence $(\rho+2)^{y_2-2}(\rho+1)^2$. If $\rho\ge4$, realize $Y_0$ by (R1) with sequence $\rho^{y_0-2}(\rho-1)^2$, and $Y_1$ by Lemma~\ref{lem:R4} with sequence $(\rho+1)^{y_1-4}\rho^4$. If $\rho=2$, let $Y_0$ be a path on $y_0$ vertices (whose two deficient ends coincide if $y_0=1$); let $Y_1$ be an edge if $y_1=2$, a $4$-cycle if $y_1=4$, and the graph of Lemma~\ref{lem:R4} if $y_1\ge6$. Count deficient ends with multiplicity: an end vertex needs as many further edges as its deficiency. Join the two deficient ends of $Y_0$ to two distinct vertices of $Y_1$, and the remaining two deficient ends of $Y_1$ to the two deficient vertices of $Y_2$. The degree sum is $\rho y_0+(\rho+1)y_1+(\rho+2)y_2=(\rho+1)n+\sigma=2m$, and the graph is connected. This proves Theorem~\ref{thm:boundary}. \qed
 
 \section{The dense end: $r=n-2$}\label{sec:dense}
 At the dense end of the range the picture changes completely. Mixed edges can no longer be confined to two or three bridges, because a vertex of degree close to $n-1$ is adjacent to almost every other vertex. In this regime it is natural to work with the complement $H=\overline G$, which has $k=\binom n2-m$ edges, and with the complementary degrees $h_v=n-1-d_v$.
@@ -672,9 +710,11 @@ For Theorem~\ref{thm:boundary} (script \texttt{extended.py}) we did four things.
 \item We compared the new lower bounds with the exhaustive minima for all 78 pairs $(n,m)$ with $n\le11$ that lie in the two boundary families. The bound is never violated, and it is attained exactly where Theorem~\ref{thm:boundary} predicts (the hubs).
 \item We built a hub or $\rho$-ladder for every admissible $(n,m)$ with $n\le120$ covered by Theorem~\ref{thm:boundary} (2582 graphs) and verified its excess.
 \item We ran a local search on 300 random instances of the two families with $n\le34$. It found no graph below the bound.
+\item We built a $\rho$-double chain for every $\rho\in\{2,4,6,8,10\}$, every admissible $\sigma$ and six values of $n\ge T_2(\rho,\sigma)$ (396 graphs), and verified its excess (\texttt{code/chain2build.py}). The inequalities used in the proof of Theorem~\ref{thm:boundary}(g) were also evaluated with 40-digit arithmetic for $r\le4000$ (\texttt{code/chain2ineq.py}).
+\item For $r=3$, an exhaustive \texttt{geng} search over all connected graphs with $(n,m)\in\{(9,15),(10,16),(11,18),(12,19)\}$ (up to $3.7\cdot10^7$ graphs) confirms Theorem~\ref{thm:boundary}(g) (\texttt{code/epsmin.c}, \texttt{code/epsle.c}, \texttt{code/ischain2.py}).
 \end{itemize}
 
-By Corollary~\ref{cor:complete}, the pairs not covered all have $n<7r+24$, that is, $2m/n$ larger than about $n/7$. For small $n$ the exhaustive data show that the minimizers there have a different shape. Examples:
+By Corollary~\ref{cor:complete}, the pairs not covered all have $n<4r+10$, that is, $2m/n$ larger than about $n/4$. For small $n$ the exhaustive data show that the minimizers there have a different shape. Examples:
 \begin{itemize}
 \item a single vertex of degree $r$ acting as a hub between a block of degree $r-1$ and a block of degree $r+1$ (e.g.\ $n=11$, $m=23$: degrees $3^4\,4^1\,5^6$);
 \item a small class of degree $r$ joined by many edges to vertices of degree $r+1$ (e.g.\ $n=10$, $m=19$: $3^24^8$ with four mixed edges);
@@ -688,7 +728,7 @@ Table~\ref{tab} lists the minima for $n=10,11$ in the open range.
 \toprule
 $n$ & $m$ & $(r,s)$ & $\varepsilon_{\min}$ & minimizer (degrees; mixed edges)\\
 \midrule
-10&16&(3,2)&0.042365& $2^3 3^2 4^5$; $2\times(2,3)$, $2\times(3,4)$\\
+10&16&(3,2)&0.042365& $2^3 3^2 4^5$; $2\times(2,3)$, $2\times(3,4)$ \quad [Thm \ref{thm:boundary}(g)]\\
 10&17&(3,4)&0.028716& $3^6 4^4$; $4\times(3,4)$ \quad [Thm \ref{thm:boundary}(e)]\\
 10&18&(3,6)&0.014358& $3^4 4^6$; $2\times(3,4)$ \quad [Thm \ref{thm:main}(c)]\\
 10&19&(3,8)&0.028716& $3^2 4^8$; $4\times(3,4)$\\
@@ -714,7 +754,7 @@ Since $60/14\notin\mathbb Z$, every connected $(14,30)$-graph is non-regular. No
 \end{proof}
 In this case the extremal mixed edges are of type $(r-1,r+1)$, not $(r,r+1)$. This is consistent with the observation of~\cite{AAFMR} that the extremal degrees need not differ by one.
 
-\paragraph{What remains open.} The regime $n<7r+24$ remains open apart from its top layer $r=n-2$ (Theorem~\ref{thm:dense}); Conjecture~\ref{conj:dense} proposes the answer for $2r\ge n-1$. Our thresholds are not optimized, but this is where Theorems~\ref{thm:main} and~\ref{thm:boundary} stop applying. There the blocks of a ladder or chain no longer fit, and the exhaustive data show minimizers with hub vertices and with several classes of mixed edges. The lower bounds of Theorems~\ref{thm:lb} and~\ref{thm:boundary} remain valid for every $n$, but they are not attained there in general.
+\paragraph{What remains open.} The regime $n<4r+10$ remains open apart from its top layer $r=n-2$ (Theorem~\ref{thm:dense}); Conjecture~\ref{conj:dense} proposes the answer for $2r\ge n-1$. Our thresholds are not optimized, but this is where Theorems~\ref{thm:main} and~\ref{thm:boundary} stop applying. There the blocks of a pair, chain or double chain no longer fit, and the exhaustive data show minimizers with hub vertices and with several classes of mixed edges. The lower bounds of Theorems~\ref{thm:lb} and~\ref{thm:boundary} remain valid for every $n$, but they are not attained there in general.
 
 \section*{Data and code}
 All scripts (exhaustive search, constructions, numerical checks) are available at \url{https://github.com/markprizmic1-source/preprints}, folder \texttt{diminished-sombor/}. The checks for the dense regime (Section~\ref{sec:dense}) are in \texttt{code/layer/}:
