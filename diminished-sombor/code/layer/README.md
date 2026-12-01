@@ -6,3 +6,4 @@ Usage: geng -q n k:k | python3 exhaustive_Q.py n q s   (with k = (qn - s)/2)
 - lincheck.py, lincheckw.c: the scalar inequalities and per-pair weight-loss bounds for Theorem 29 (n >= 128q). 0 failures over 3.3e7 pairs.
 - dsoann.c: simulated annealing on the true DSO excess. For q = 2, 3 (n up to 40) it reaches exactly M2 and never goes below. For open cases (q = 4..15, n <= 40) it never goes below M2 either.
 - sigmin.c: exhaustive minimum sigma index from geng output.
+- lin32check.py, lin32w.c: the n >= 32q version of Theorem 29. Scalar inequalities for q <= 80, and per-pair losses over 6.5e7 pairs. No failures.

@@ -35,7 +35,7 @@ We also determine the minimum, and all minimizing graphs, in the following cases
 \end{itemize}
 In every case the minimizers have a rigid block structure: two or three nearly regular blocks joined by two edges.
 
-The two boundary families left over ($r$ odd with $1\le s\le r+1$, and $r$ even with $s\ge n-r$) behave differently. With $\rho$ the even member of $\{r-1,r\}$, we show that $DSO(G)-m/\sqrt2\ge 2g(\rho,\rho+1)+g(\rho+1,\rho+2)+g(\rho+2,\rho+3)$ in both families, apart from two small exceptions at $r=3$. This bound is sharp as soon as $n$ is moderately large, and the extremal graphs consist of nearly regular degree classes $\rho,\rho+1,\rho+2,\rho+3$ joined by $2$, $1$ and $1$ edges (the class of degree $\rho+1$ may split into two blocks). Together these results determine $DSO_{\min}(m,n)$ and all extremal graphs whenever $n\ge 7r+24$; in particular, for every $m\le n(n-24)/14$. At the dense end we settle the whole layer $r=n-2$: for $m=\binom n2-k$ with $k<n/2$ the unique minimizer is $K_n$ minus a matching, with excess $2k(n-2k)g(n-2,n-1)$; and we conjecture a two-class formula for $2r\ge n-1$, supported by all exhaustive data. We prove this conjecture for $r=n-3$ and $r=n-4$, and for $r=n-1-q$ whenever $n\ge\min\{16q^2,128q\}$, in particular for all $r\ge n-1-n/128$. The proofs are short cut-and-parity arguments, plus a local superadditivity property of $g$. We also give exhaustive computer data for $n\le 11$.
+The two boundary families left over ($r$ odd with $1\le s\le r+1$, and $r$ even with $s\ge n-r$) behave differently. With $\rho$ the even member of $\{r-1,r\}$, we show that $DSO(G)-m/\sqrt2\ge 2g(\rho,\rho+1)+g(\rho+1,\rho+2)+g(\rho+2,\rho+3)$ in both families, apart from two small exceptions at $r=3$. This bound is sharp as soon as $n$ is moderately large, and the extremal graphs consist of nearly regular degree classes $\rho,\rho+1,\rho+2,\rho+3$ joined by $2$, $1$ and $1$ edges (the class of degree $\rho+1$ may split into two blocks). Together these results determine $DSO_{\min}(m,n)$ and all extremal graphs whenever $n\ge 7r+24$; in particular, for every $m\le n(n-24)/14$. At the dense end we settle the whole layer $r=n-2$: for $m=\binom n2-k$ with $k<n/2$ the unique minimizer is $K_n$ minus a matching, with excess $2k(n-2k)g(n-2,n-1)$; and we conjecture a two-class formula for $2r\ge n-1$, supported by all exhaustive data. We prove this conjecture for $r=n-3$ and $r=n-4$, and for all $r\ge n-1-n/32$. The proofs are short cut-and-parity arguments, plus a local superadditivity property of $g$. We also give exhaustive computer data for $n\le 11$.
 \end{abstract}
 
 \section{Introduction}
@@ -510,12 +510,15 @@ Let $n-q\ge6$ and $G\in\mathcal G_{m,n}$ with $2m=(n-1-q)n+s$.
 \begin{enumerate}
 \item[(i)] If some edge $uv$ of $G$ has $d_v\ge2d_u$, then $\varepsilon(G)>M_2\,c$.
 \item[(ii)] If no edge has $d_v\ge 2d_u$ and $n\ge32(q-1)$, then $\delta(G)>n/8$, that is, $h_v<\tfrac78n-1$ for every $v$.
+\item[(iii)] If no edge has $d_v\ge 2d_u$ and $n\ge16q$, then $\delta(G)>n/4$, that is, $h_v<\tfrac34n-1$ for every $v$.
 \end{enumerate}
 \end{lemma}
 \begin{proof}
 (i) Since $g$ depends only on the ratio of its arguments and increases with it, $\varepsilon(G)\ge g(1,2)=\sqrt5/3-1/\sqrt2>0.0382$. On the other hand $M_2\le(n+1-q)^2/4$ and $c\le\kappa^2/(2\sqrt2)$ with $\kappa=1/(2(n-q)-1)$, so with $t=n-q\ge6$ we get $M_2c\le(t+1)^2/\bigl(8\sqrt2(2t-1)^2\bigr)\le 49/(8\sqrt2\cdot121)<0.0358$.
 
 (ii) Let $K=\{v:d_v\le n/4\}$. Each $v\in K$ has $h_v\ge\frac34n-1$, and $\sum h_v<qn$, so $|K|<qn/(\frac34n-1)\le2q$. If $d_v\le n/8$, all neighbours of $v$ have degree $<n/4$, so they lie in $K$ and $d_v\le|K|-1\le2q-2$. Let $J=\{v:d_v\le 2q-2\}$. A neighbour of a vertex of $J$ has degree $<4q-4\le n/8$, so by the previous sentence it also lies in $J$. So $J$ is a union of components of $G$. Since $|J|\le|K|<n$ and $G$ is connected, $J=\emptyset$, and therefore no vertex has degree $\le n/8$.
+
+(iii) The same argument with $K'=\{v:d_v\le n/2\}$ works. Here $|K'|<qn/(\frac n2-1)$, so $|K'|\le2q$ when $n>4q+2$. A vertex with $d_v\le n/4$ has all its neighbours in $K'$, so $d_v\le2q-1$. The set $J'=\{v:d_v\le2q-1\}$ is closed under taking neighbours, because $2(2q-1)\le n/4$. Hence $J'=\emptyset$.
 \end{proof}
 
 \begin{lemma}\label{lem:wgen}
@@ -618,26 +621,29 @@ Hence $Q(\overline G)\ge M_2+6|N_1|+(6n-6)|N_0|$, and
 \end{proof}
 
 \subsection*{A linear range}
-The quadratic condition $n\ge16q^2$ in Theorem~\ref{thm:farlayers} comes from crude charging. Spending only half of each low vertex's budget, and letting the other endpoint pay the rest, gives a linear range.
+The quadratic condition $n\ge16q^2$ in Theorem~\ref{thm:farlayers} comes from crude charging. Spending only half of each low vertex's budget, letting the other endpoint pay the rest, and using Lemma~\ref{lem:ratio}(iii), gives a linear range that contains the range of Theorem~\ref{thm:farlayers}.
 
 \begin{theorem}\label{thm:linear}
-The conclusion of Theorem~\ref{thm:farlayers} holds for every $q\ge2$ and $n\ge128q$. Consequently Conjecture~\ref{conj:dense} holds whenever $n\ge\min\{16q^2,128q\}$ with $q=n-1-r$; in particular, for every $r\ge n-1-n/128$.
+The conclusion of Theorem~\ref{thm:farlayers} holds for every $q\ge2$ and $n\ge32q$. Consequently Conjecture~\ref{conj:dense} holds whenever $n\ge32q$ with $q=n-1-r$; that is, for every $r\ge n-1-n/32$.
 \end{theorem}
 \begin{proof}
-The upper bound is Lemma~\ref{lem:constr}. As in the proof of Theorem~\ref{thm:farlayers}, Lemma~\ref{lem:ratio} lets us assume $d_v>n/8$, that is $h_v<\frac78n-1$, for every $v$. Then every pair with low lower end $a$ has $M\ge\frac98n-q-1\ge n$. Throughout, a low vertex has $B=2\beta'+1\le3\beta'$, and $\beta'<q\le n/128$.
+The upper bound is Lemma~\ref{lem:constr}. By Lemma~\ref{lem:ratio}(i) and~(iii), we may assume $d_v>n/4$, that is $h_v<\frac34n-1$, for every $v$. Note that $n\ge64$. Every pair with low lower end $a$ then has $M\ge\frac54n-q-1\ge1.2n$. Throughout, a low vertex has $B=2\beta'+1$ with $3\le B<2q\le n/16$.
 
 \emph{Losses.} Let $a$ be low and $b>a$, and write $D=x+B$.
 \begin{itemize}
-\item If $x\le0$, (W3) bounds the loss $D^2-W$ by $D^2(2|x|/M+D^2/(4M^2))$, as before.
-\item If $x\ge1$, then $W\ge D^2(1+2x/M)(1-D^2/(4M^2))$ and $x\le M$. So the loss is at most $D^2\bigl[3D^2/(4M^2)-2x/M\bigr]^+$, which is positive only if $3D^2>8xM$. Since $3(x+B)^2\le6x^2+6B^2$ and $8xM\ge6x^2+2xn$, this forces $x<3B^2/n\le B$. Then $D<2B$, and the loss is at most $12B^4/n^2$.
+\item If $x\le0$, then (W3) bounds the loss $D^2-W$ by $D^2(2|x|/M+D^2/(4M^2))$, with $|x|=B-D$.
+\item If $x\ge1$, then $W\ge D^2(1+2x/M)(1-D^2/(4M^2))$ and $x\le\frac34n\le M$. So the loss is at most $D^2\bigl[3D^2/(4M^2)-2x/M\bigr]^+$, which is positive only if $3D^2>8xM$. Since $3(x+B)^2\le6x^2+6B^2$, $6x^2\le\frac92xn$ and $8xM\ge9.6\,xn$, this forces $x<1.18B^2/n<B$. Then $D<2B$, and the loss is less than $3(2B)^4/(4\cdot1.44n^2)<8.34B^4/n^2$.
 \end{itemize}
-As in Theorem~\ref{thm:farlayers}, the total loss at a low vertex is at most $\frac{8B^3}{27}+\frac{B^4}{4n}+\frac{12B^4}{n}\le8\beta'^3+993\beta'^4/n$.
+A low vertex has at most $n-1$ neighbours, so its total loss is at most
+\[
+\frac{1}{1.2}\Bigl(\frac{8B^3}{27}+\frac{B^4}{4.8n}\Bigr)+\frac{8.34B^4}{n}\ \le\ 0.247B^3+8.52\,\frac{B^4}{n}.
+\]
 
-\emph{Slack, bound by $B_1$.} Each $u\in P$ pays $2\alpha_u$ on each of its at most $q+\alpha_u$ edges into $A$. Since $n-3q+1\ge0$ and $n-q-2-\alpha_u\ge n/8-1$, it keeps at least $\alpha_u^2(n/8-1)$ of its budget. A deep vertex $w$ (one with $\beta_w\ge2$) pays the rest, $2\alpha_u(\beta_w-1)$, on each of its edges with $\alpha_u\le\beta_w(n-q)/(4(q-\beta_w))$. This costs $w$ at most $\beta_w(\beta_w-1)(n-q)/2$, half of its budget. On the remaining edges $\beta_w<4q\alpha_u/(n-q)$, so $u$ pays less than $8q\alpha_u^2/(n-q)$ per edge. In total $u$ pays at most $8q\alpha_u^2(q+\alpha_u)/(n-q)\le\alpha_u^2(n/8-1)$, because $(n/8-1)(n-q)\ge8q(q+\frac78n)$ for $n\ge128q$. Hence $Q-B_1\ge\sum_{\rm low}\beta'(\beta'+1)(n-q)/2$.
+\emph{Slack, bound by $B_1$.} Each $u\in P$ pays $2\alpha_u$ on each of its at most $q+\alpha_u$ edges into $A$. Since $n-3q+1\ge0$ and $n-q-2-\alpha_u>n/4-1$, it keeps at least $\alpha_u^2(n/4-1)$ of its budget. A deep vertex $w$ (one with $\beta_w\ge2$) pays the rest, $2\alpha_u(\beta_w-1)$, on each of its edges with $\alpha_u\le\beta_w(n-q)/(4(q-\beta_w))$. This costs $w$ at most $\beta_w(\beta_w-1)(n-q)/2$, half of its budget. On the remaining edges $\beta_w<4q\alpha_u/(n-q)$, so $u$ pays less than $8q\alpha_u^2/(n-q)$ per edge. Since $q+\alpha_u=h_u<\frac34n$, $u$ pays at most $6qn\,\alpha_u^2/(n-q)\le\alpha_u^2(n/4-1)$ in total. The last step holds because $(n-q)(n/4-1)\ge\frac{31}{32}\cdot\frac{15}{64}n^2>0.227n^2>6qn$. Hence $Q-B_1\ge\sum_{\rm low}\beta'(\beta'+1)(n-q)/2$.
 
-\emph{Slack, bound by $B_2$.} A low vertex $w$ pays $2y_u\beta'_w$ on each of its edges with $y_u\le(n-q)(1+\beta'_w)/(4(q-1-\beta'_w))$. This is at most $\beta'(1+\beta')(n-q)/2$, half of its budget, and it covers every edge with $y_u=1$. On the remaining edges $\beta'_w<4qy_u/(n-q)$ and $y_u\ge2$, so $u$ pays less than $8qy_u^2/(n-q)$ per edge. In total $u$ pays at most $8qy_u^2(q-1+y_u)/(n-q)\le y_u^2n/16\le D(y_u)$, using $n-q-y_u=d_u>n/8$ and $n(n-q)\ge128q(q+\frac78n)$. Hence $Q-B_2\ge\sum_{\rm low}\beta'(1+\beta')(n-q)/2$.
+\emph{Slack, bound by $B_2$.} A low vertex $w$ pays $2y_u\beta'_w$ on each of its edges with $y_u\le(n-q)(1+\beta'_w)/(4(q-1-\beta'_w))$. This is at most $\beta'(1+\beta')(n-q)/2$, half of its budget, and it covers every edge with $y_u\le(n-q)/(2q)$. On the remaining edges $y_u>(n-q)/(2q)>15$ and $\beta'_w<4qy_u/(n-q)$, so $u$ pays less than $8qy_u^2/(n-q)$ per edge. In total $u$ pays at most $6qn\,y_u^2/(n-q)$, using $q-1+y_u=h_u<\frac34n$. This is at most $\frac{15}{64}y_u^2n\le y_u(y_u-1)\frac n4<D(y_u)$, because $n-q-y_u=d_u>n/4$ and $384q\le15(n-q)$. Hence $Q-B_2\ge\sum_{\rm low}\beta'(1+\beta')(n-q)/2$.
 
-\emph{Conclusion.} For every low vertex, $8\beta'^3+993\beta'^4/n<15.8\,\beta'^3<0.124\,\beta'^2n<\beta'(\beta'+1)(n-q)/2$. So $\varepsilon(G)/c\ge Q(\overline G)-\text{(losses)}\ge M_2$.
+\emph{Conclusion.} For a low vertex, $\beta'(\beta'+1)(n-q)/2=(B^2-1)(n-q)/8\ge B^2(n-q)/9$. Also $0.247B+8.52B^2/n<0.247\frac n{16}+8.52\frac n{256}<0.049\,n<\frac{31n}{32\cdot9}\le\frac{n-q}9$. So every low vertex's slack exceeds its loss, and $\varepsilon(G)/c\ge Q(\overline G)-\text{(losses)}\ge M_2$.
 \end{proof}
 
 \paragraph{The sigma index.} The quantity $Q(\overline G)=\sum_{uv\in E(G)}(d_u-d_v)^2$ is the \emph{sigma index} $\sigma(G)$ of Gutman, Togan, Yurttas, \c{C}evik and Cang\"ul~\cite{GTYCC}. Lemmas~\ref{lem:quadQ} and~\ref{lem:qgen}, and the slack bounds in the proof of Theorem~\ref{thm:layer4}, are therefore statements about the minimum sigma index. The proofs for $q\le3$ never use Lemma~\ref{lem:ratio}, so they give the following.
@@ -651,7 +657,7 @@ and equality is attained.
 \end{corollary}
 For $r=n-2$ (that is, $q=1$) the identity with $t=1$ has no negative products, because the vertices with $h=0$ are isolated in $H$. With $t=0$ it gives $Q\ge(n-s)(s-1)$ directly. We computed $\sigma_{\min}(m,n)$ exhaustively for all connected graphs with $n\le11$ and $2r\ge n-1$, $s\ge1$, and found $\sigma_{\min}=M_2$ in all 83 cases (\texttt{code/layer/sigmin.c}, \texttt{data/sigma\_min\_dense\_n5\_11.txt}). We conjecture that $\sigma_{\min}(m,n)=M_2$ whenever $2r\ge n-1$. Together with Lemma~\ref{lem:wgen}, this would reduce Conjecture~\ref{conj:dense} to controlling the weight losses at low vertices.
 
-Together with Theorems~\ref{thm:dense}, \ref{thm:layer3} and~\ref{thm:layer4}, this proves Conjecture~\ref{conj:dense} in the layers $r=n-2$, $n-3$ and $n-4$ for all $n$, and in the layer $r=n-1-q$ for all $n\ge\min\{16q^2,128q\}$. The constants are not optimized. The cases left open are $4\le q\le(n-1)/2$ with $n<\min\{16q^2,128q\}$, where $q=n-1-r$. The combinatorial inequality $Q(\overline G)\ge M_2$, which is the heart of the argument, held in every case we tested: exhaustively for $r=n-4$ ($7\le n\le10$) and $r=n-5$ ($9\le n\le10$), and by simulated annealing on selected cases with $2\le q\le7$ and $15\le n\le70$ (\texttt{code/layer/}).
+Together with Theorems~\ref{thm:dense}, \ref{thm:layer3} and~\ref{thm:layer4}, this proves Conjecture~\ref{conj:dense} in the layers $r=n-2$, $n-3$ and $n-4$ for all $n$, and in the layer $r=n-1-q$ for all $n\ge32q$. The constants are not optimized. The cases left open are $4\le q\le(n-1)/2$ with $n<32q$, where $q=n-1-r$, that is, $\frac{n-1}2\le r<n-1-\frac n{32}$ (apart from the layers $r\ge n-4$). The combinatorial inequality $Q(\overline G)\ge M_2$, which is the heart of the argument, held in every case we tested: exhaustively for $r=n-4$ ($7\le n\le10$) and $r=n-5$ ($9\le n\le10$), and by simulated annealing on selected cases with $2\le q\le7$ and $15\le n\le70$ (\texttt{code/layer/}).
 
 For $n\le11$ there are 101 pairs $(n,m)$ in the open range with $M_2>0$. The formula $M_2\,g(r,r+1)$ equals the exhaustive minimum in 96 of them, including every pair with $2r\ge n-1$ (script \texttt{dense.py}). For $n=12,13,14$ we also enumerated all complements $H$ with $k\le17$, $15$, $14$ edges respectively (program \texttt{dense\_comp.c}; this covers the layers $r\ge n-4$, $r\ge n-3$, $r\ge n-3$). All 40 non-regular cases agree with Conjecture~\ref{conj:dense}, and the 17 cases with $r=n-2$ have a unique minimizer, as Theorem~\ref{thm:dense} requires (\texttt{data/dense\_complement\_n12\_14.txt}). The five exceptions, $(n,m)\in\{(9,15),(10,16),(11,18),(11,23),(11,24)\}$, all have $r\le4<(n-1)/2$; there chains and hubs of three degrees do better, much as in the sparser cases of Theorems~\ref{thm:main} and~\ref{thm:boundary}.
 
