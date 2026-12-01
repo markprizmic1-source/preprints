@@ -1,6 +1,6 @@
 import sys, time, pickle, itertools, os, threading
 import numpy as np
-from pysat.solvers import Cadical153
+from pysat.solvers import Cadical195
 import phasesat2 as P
 codes=pickle.load(open('codes835.pkl','rb'))
 lines=[]; seen=set()
@@ -55,6 +55,6 @@ def mk(i, keep=True, conj=True, C=None, n=8):
 if __name__=='__main__':
     keep=sys.argv[1]=='k'; TL=float(sys.argv[2])
     for i in map(int,sys.argv[3:]):
-        cl,C,B0,B1=mk(i,keep); t=time.time(); s=Cadical153(bootstrap_with=cl)
+        cl,C,B0,B1=mk(i,keep); t=time.time(); s=Cadical195(bootstrap_with=cl)
         tm=threading.Timer(TL,lambda: s.interrupt()); tm.start(); r=s.solve_limited(expect_interrupt=True); tm.cancel()
         print('keep' if keep else 'core',i,{True:'SAT',False:'UNSAT',None:'TIMEOUT'}[r],f'{time.time()-t:.1f}s',len(cl),flush=True)
