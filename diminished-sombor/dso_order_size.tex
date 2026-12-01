@@ -35,7 +35,7 @@ We also determine the minimum, and all minimizing graphs, in the following cases
 \end{itemize}
 In every case the minimizers have a rigid block structure: two or three nearly regular blocks joined by two edges.
 
-The two boundary families left over ($r$ odd with $1\le s\le r+1$, and $r$ even with $s\ge n-r$) behave differently. With $\rho$ the even member of $\{r-1,r\}$, we show that $DSO(G)-m/\sqrt2\ge 2g(\rho,\rho+1)+g(\rho+1,\rho+2)+g(\rho+2,\rho+3)$ in both families, apart from two small exceptions at $r=3$. This bound is sharp as soon as $n$ is moderately large, and the extremal graphs consist of nearly regular degree classes $\rho,\rho+1,\rho+2,\rho+3$ joined by $2$, $1$ and $1$ edges (the class of degree $\rho+1$ may split into two blocks). Below that range the next value $2g(\rho,\rho+1)+2g(\rho+1,\rho+2)$ is the minimum, attained exactly by three nearly regular classes $\rho,\rho+1,\rho+2$ joined by $2$ and $2$ edges. Together these results determine $DSO_{\min}(m,n)$ and all extremal graphs whenever $n\ge 4r+10$; in particular, for every $m\le n(n-10)/8$. At the dense end we settle the whole layer $r=n-2$: for $m=\binom n2-k$ with $k<n/2$ the unique minimizer is $K_n$ minus a matching, with excess $2k(n-2k)g(n-2,n-1)$; and we conjecture a two-class formula for $2r\ge n-1$, supported by all exhaustive data. We prove this conjecture for $r=n-3$ and $r=n-4$, and for all $r\ge n-1-n/32$. The proofs are short cut-and-parity arguments, plus a local superadditivity property of $g$. We also give exhaustive computer data for $n\le 11$.
+The two boundary families left over ($r$ odd with $1\le s\le r+1$, and $r$ even with $s\ge n-r$) behave differently. With $\rho$ the even member of $\{r-1,r\}$, we show that $DSO(G)-m/\sqrt2\ge 2g(\rho,\rho+1)+g(\rho+1,\rho+2)+g(\rho+2,\rho+3)$ in both families, apart from two small exceptions at $r=3$. This bound is sharp as soon as $n$ is moderately large, and the extremal graphs consist of nearly regular degree classes $\rho,\rho+1,\rho+2,\rho+3$ joined by $2$, $1$ and $1$ edges (the class of degree $\rho+1$ may split into two blocks). Below that range the next value $2g(\rho,\rho+1)+2g(\rho+1,\rho+2)$ is the minimum, attained exactly by three nearly regular classes $\rho,\rho+1,\rho+2$ joined by $2$ and $2$ edges. Together these results determine $DSO_{\min}(m,n)$ and all extremal graphs whenever $n\ge 4r+10$; in particular, for every $m\le n(n-10)/8$. Below the chain thresholds a new extremal shape appears: for even $r\ge8$, $2\le s\le r$ and $2r+2+s\le n\le3r+2+s$ with $n\equiv s+2\pmod 4$ (and symmetrically for odd $r\ge7$), the minimum is $g(r-1,r+1)$ (resp.\ $g(r,r+2)$), attained exactly by two nearly regular blocks joined by a single edge. This generalizes the optimal $(14,30)$ graph found below. At the dense end we settle the whole layer $r=n-2$: for $m=\binom n2-k$ with $k<n/2$ the unique minimizer is $K_n$ minus a matching, with excess $2k(n-2k)g(n-2,n-1)$; and we conjecture a two-class formula for $2r\ge n-1$, supported by all exhaustive data. We prove this conjecture for $r=n-3$ and $r=n-4$, and for all $r\ge n-1-n/32$. The proofs are short cut-and-parity arguments, plus a local superadditivity property of $g$. We also give exhaustive computer data for $n\le 11$.
 \end{abstract}
 
 \section{Introduction}
@@ -126,7 +126,7 @@ and $T_2(2,2)=10$, $T_2(2,3)=9$. Hence, if $T_2(\rho,\sigma)\le n$ and no $\rho$
 
 In the original parameters, the existence condition of (f) reads $n\ge 6r+18-s$ for odd $r\ge5$, $n\ge 32-s$ for $r=3$, and $s\ge 6r+24$ for even $r$. The two families thus have the same extremal value and the same extremal graphs. In a $\rho$-ladder the classes of degrees $\rho$, $\rho+2$ and $\rho+3$ each induce one block, while the class of degree $\rho+1$ is either one block or two blocks $C_1,C_2$ arranged as $C_1-X_\rho-C_2-X_{\rho+2}-X_{\rho+3}$; parity and connectivity rule out every other arrangement. For example, $P(2)\approx0.039537$, $Q(2)\approx0.042365$, $P(4)\approx0.013708$ and $Q(4)\approx0.014535$, while $4g(3,4)\approx0.028716$ and $6g(3,4)\approx0.043074$.
 
-In the original parameters, (g) says that double chains exist iff $n\ge 3r+1+s$ (odd $r\ge5$, $s\ge2$), $n\ge 3r+4$ (odd $r\ge5$, $s=1$), or $s\ge 3r+8$ (even $r\ge4$). For instance, for $r=3$ and $s=2$ the minimum is $m/\sqrt2+Q(2)$ for even $n$ with $10\le n\le28$ and $m/\sqrt2+P(2)$ for $n\ge30$. An exhaustive search over all connected graphs with $(n,m)\in\{(9,15),(10,16),(11,18),(12,19)\}$ confirms the value $Q(2)$ and finds only double chains as minimizers ($2$, $2$, $10$ and $10$ graphs, respectively). For $(n,m)=(7,12)$ and $(8,13)$, below $T_2$, the minimum is $6g(3,4)$.
+In the original parameters, (g) says that double chains exist iff $n\ge 3r+1+s$ (odd $r\ge5$, $s\ge2$), $n\ge 3r+4$ (odd $r\ge5$, $s=1$), or $s\ge 3r+8$ (even $r\ge4$). For instance, for $r=3$ and $s=2$ the minimum is $m/\sqrt2+Q(2)$ for even $n$ with $10\le n\le28$ and $m/\sqrt2+P(2)$ for $n\ge30$. An exhaustive search over all connected graphs with $(n,m)\in\{(9,15),(10,16),(11,18),(12,19),(13,21)\}$ confirms the value $Q(2)$ and finds only double chains as minimizers ($2$, $2$, $10$, $10$ and $60$ graphs, respectively). For $(n,m)=(7,12)$ and $(8,13)$, below $T_2$, the minimum is $6g(3,4)$.
 
 \begin{corollary}\label{cor:complete}
 Fix $r\ge3$ and let $n\ge 4r+10$. For every $m$ with $rn/2\le m<(r+1)n/2$, Theorems~\ref{thm:main} and~\ref{thm:boundary} determine $DSO_{\min}(m,n)$ and all extremal graphs. In particular, the problem of~\cite{AAFMR} is completely solved for all $m\le n(n-10)/8$.
@@ -134,6 +134,18 @@ Fix $r\ge3$ and let $n\ge 4r+10$. For every $m$ with $rn/2\le m<(r+1)n/2$, Theor
 \begin{proof}
 If $s=0$ the minimizers are the connected $r$-regular graphs. Let $r$ be even. The ranges $2\le s\le r$, $r+2\le s\le n-r-1$ and $n-r\le s\le n-1$ are covered by Theorem~\ref{thm:main}(d) (since $n\ge 3r+3+s$), by Theorem~\ref{thm:main}(a), and by Theorem~\ref{thm:boundary}(f),(g) (since $s\ge n-r\ge 3r+10$, a $\rho$-ladder or a $\rho$-double chain exists), respectively. Now let $r$ be odd. The ranges $1\le s\le r+1$, $r+2\le s\le 3r+9$ and $3r+10\le s\le n-1$ are covered by Theorem~\ref{thm:boundary} (since $n\ge 4r+10\ge 3r+1+s$, and $n\ge 10$ when $r=3$), by Theorem~\ref{thm:main}(c) (since $n-r-1\ge 3r+9$), and by Theorem~\ref{thm:main}(b), respectively. Finally, $m\le n(n-10)/8$ gives $r\le 2m/n\le (n-10)/4$.
 \end{proof}
+
+\paragraph{Below the chain thresholds: bridges.} For $x<y$, call a connected graph an \emph{$(x,y)$-bridge} if all its degrees lie in $\{x,y\}$ and it has exactly one mixed edge. The two degree classes then induce connected graphs joined by a single edge.
+
+\begin{theorem}\label{thm:bridge}
+\begin{enumerate}
+\item[(a)] Let $r\ge8$ be even, $2\le s\le r$ and $n\le 3r+2+s$. Every $G\in\mathcal G_{m,n}$ satisfies $\varepsilon(G)\ge g(r-1,r+1)$, with equality iff $G$ is an $(r-1,r+1)$-bridge. Such a bridge exists iff $n\ge 2r+2+s$ and $n\equiv s+2\pmod 4$.
+\item[(b)] Let $r\ge7$ be odd and $n-r+1\le s\le 3r+9$. Every $G\in\mathcal G_{m,n}$ satisfies $\varepsilon(G)\ge g(r,r+2)$, with equality iff $G$ is an $(r,r+2)$-bridge. Such a bridge exists iff $s\ge 2r+8$ and $s\equiv2\pmod 4$.
+\end{enumerate}
+In particular $DSO_{\min}(m,n)=m/\sqrt2+g(r-1,r+1)$ in case (a) when $2r+2+s\le n\le 3r+2+s$ and $n\equiv s+2\pmod 4$, and $DSO_{\min}(m,n)=m/\sqrt2+g(r,r+2)$ in case (b) when $2r+8\le s\le 3r+9$ and $s\equiv 2\pmod 4$.
+\end{theorem}
+
+Part (a) continues Theorem~\ref{thm:main}(d) below its threshold $n\ge 3r+3+s$, where the cheaper $(r-1,r,r+1)$-chain stops existing. Part (b) applies to every odd-$r$ pair $(n,s)$ with $s\ge r+2$ that Theorem~\ref{thm:main} leaves open: there the $(r,r+1)$-pair needs $n-s\ge r+1$ and the chain needs $s\ge 3r+10$. Note that $g(r-1,r+1)$ exceeds the value $g(r-1,r)+g(r,r+1)$ of the chain but is below $2g(r-1,r)+2g(r,r+1)$, so a single "long" mixed edge beats two short ones on each side. The extremal graph of Proposition~\ref{prop:1430} below, with degrees $3^55^9$, is the $(3,5)$-bridge for $(r,s)=(4,4)$. For $r=4$ the bound of (a) can fail: at $(n,m)=(13,27)$ a graph with degrees $3^54^15^7$, in which the single vertex of degree $4$ has one neighbour of degree $3$ and three of degree $5$, has $\varepsilon=g(3,4)+3g(4,5)<g(3,5)$. On the other hand, an exhaustive search over all $2.3\cdot10^9$ connected graphs with $(n,m)=(12,25)$ shows that the conclusion of (a) still holds there: the $(3,5)$-bridge $3^55^7$ is the unique minimizer.
 
 \paragraph{The dense end.} At the other extreme, Section~\ref{sec:dense} treats $2r\ge n-1$. Write $q=n-1-r$ for the complementary degree, and put $M_2=\max\{s(r+2-s),(n-s)(r+1-n+s)\}$. This is the number of mixed edges forced by degree counting when all degrees lie in $\{r,r+1\}$. We conjecture that $DSO_{\min}(m,n)=m/\sqrt2+M_2\,g(r,r+1)$ throughout this regime (Conjecture~\ref{conj:dense}). We prove it for $q\le3$ (all $n$; Theorems~\ref{thm:dense}, \ref{thm:layer3}, \ref{thm:layer4}) and for every $q$ with $n\ge32q$ (Theorem~\ref{thm:linear}), that is, for all $r\ge n-1-n/32$. The key step is a lower bound on the sigma index $\sigma(G)=\sum_{uv\in E}(d_u-d_v)^2$ (Corollary~\ref{cor:sigma}). Together with Corollary~\ref{cor:complete}, this leaves open the middle range $(n-10)/4<r<n-1-n/32$.
 
@@ -424,6 +436,83 @@ Hence $n=2y_0+\sigma+y_1$ with $y_0\ge\max\{\rho+1,\rho+3-\sigma\}$ and $y_1\ge\
 
 \emph{Double chains: sufficiency.} Let $n\ge T_2(\rho,\sigma)$. Take $y_0$ equal to the lower bound just stated, $y_2=y_0+\sigma$ and $y_1=n-y_0-y_2$. Then $y_1$ is at least its lower bound, and $y_1$ is even because $n\equiv\sigma\pmod 2$. Realize $Y_2$ by (R1) with sequence $(\rho+2)^{y_2-2}(\rho+1)^2$. If $\rho\ge4$, realize $Y_0$ by (R1) with sequence $\rho^{y_0-2}(\rho-1)^2$, and $Y_1$ by Lemma~\ref{lem:R4} with sequence $(\rho+1)^{y_1-4}\rho^4$. If $\rho=2$, let $Y_0$ be a path on $y_0$ vertices (whose two deficient ends coincide if $y_0=1$); let $Y_1$ be an edge if $y_1=2$, a $4$-cycle if $y_1=4$, and the graph of Lemma~\ref{lem:R4} if $y_1\ge6$. Count deficient ends with multiplicity: an end vertex needs as many further edges as its deficiency. Join the two deficient ends of $Y_0$ to two distinct vertices of $Y_1$, and the remaining two deficient ends of $Y_1$ to the two deficient vertices of $Y_2$. The degree sum is $\rho y_0+(\rho+1)y_1+(\rho+2)y_2=(\rho+1)n+\sigma=2m$, and the graph is connected. This proves Theorem~\ref{thm:boundary}. \qed
 
+\section{Bridges: proof of Theorem~\ref{thm:bridge}}\label{sec:bridge}
+Both parts are statements about graphs whose average degree is close to an even integer $R$. In (a) put $R=r$ and $\sigma=s\in\{2,\dots,R\}$. In (b) put $R=r+1$ and $\sigma=s-n=-a$. Here $a=n-s$ is even, because $s\equiv n\pmod2$, and $2\le a\le R-2$ by the hypothesis $s\ge n-r+1$. In both cases $R\ge8$ is even and
+\[
+2m=Rn+\sigma,\qquad \sum_v(d_v-R)=\sigma .
+\]
+The hypothesis on $n$ reads $n\le N_\sigma$, where $N_\sigma=3R+2+\sigma$ if $\sigma>0$ and $N_\sigma=3R+6+a$ if $\sigma=-a<0$ (for (b), $s\le 3r+9$ means $n\le 3R+6+a$). In both cases $n\le 4R+4$. Write
+\[
+B=g(R-1,R+1),\qquad \alpha=g(R-1,R),\qquad \beta=g(R,R+1),
+\]
+and let $D_R$ be the largest integer $D$ with $\sum_{t=R+1}^{D}g(t-1,t)\le B$.
+
+\begin{lemma}\label{lem:bridgeineq}
+For every even $R\ge8$:
+\begin{enumerate}
+\item[(i)] $\alpha+\beta<B<2\alpha+2\beta<3\alpha+\beta$;
+\item[(ii)] $2g(R,R+2)>B$;
+\item[(iii)] $\sum_{t=R-3}^{R}g(t-1,t)>B$ and $\sum_{t=R-2}^{R+1}g(t-1,t)>B$;
+\item[(iv)] $D_R\le R+7$, and $d\,g(d,d+1)>B$ for every $1\le d\le D_R$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+We use $\sqrt2\,g(x,y)=\varphi(\kappa(x,y)^2)$, the bounds~\eqref{eq:phibounds} in the form $\frac t2(1-\frac t4)\le\varphi(t)\le\frac t2$, and $\sqrt2\,B\le 1/(2R^2)$.
+
+(i) The first inequality is Lemma~\ref{lem:superadd}, and the last holds because $\alpha>\beta$. For the middle one, $\sqrt2(2\alpha+2\beta)\ge\bigl(\frac1{(2R-1)^2}+\frac1{(2R+1)^2}\bigr)(1-\epsilon)$ with $\epsilon=\frac1{4(2R-1)^2}$. So it suffices that $2R^2(8R^2+2)(1-\epsilon)>(4R^2-1)^2$. Since $(2R-1)^2\ge2R^2$, we have $(16R^4+4R^2)\epsilon\le 2R^2+\frac12$, so the left side is at least $16R^4+2R^2-\frac12>16R^4-8R^2+1$.
+
+(ii) $\sqrt2\cdot2g(R,R+2)\ge\frac1{(R+1)^2}\bigl(1-\frac1{4(R+1)^2}\bigr)$, and $2R^2\bigl(1-\frac1{4(R+1)^2}\bigr)>(R+1)^2$ for $R\ge3$.
+
+(iii) For the first sum, $\kappa(t-1,t)^2=1/(2t-1)^2$, and by convexity of $x\mapsto x^{-2}$ the four values $1/(2t-1)^2$ add up to at least $4/(2R-4)^2=1/(R-2)^2$. Each is at most $1/81$, so the sum of the $\sqrt2\,g$ is at least $\frac{1}{2(R-2)^2}\cdot\frac{323}{324}>\frac1{2R^2}$. The second sum is handled in the same way, with $1/(R-1)^2$ in place of $1/(R-2)^2$.
+
+(iv) First, $d\,g(d,d+1)$ is decreasing in $d$. Indeed, with $y=2d+1$ we have $\sqrt2\,d\,g(d,d+1)=f(y)=\frac{y-1}{2y(y+\sqrt{y^2+1})}$, and $(\ln f)'(y)=\frac1{y(y-1)}-\frac1{\sqrt{y^2+1}}<0$ for $y\ge3$. So it suffices to show $D_Rg(D_R,D_R+1)>B$.
+
+Let $R\ge12$. The seven values $1/(2t-1)^2$, $R+1\le t\le R+7$, add up to at least $7/(2R+7)^2$. Since $7R^2(1-\frac1{4(2R+1)^2})>(2R+7)^2$ for $R\ge12$, we get $\sum_{t=R+1}^{R+7}g(t-1,t)>B$, so $D_R\le R+6$. Then $\sqrt2(R+6)g(R+6,R+7)\ge\frac{R+6}{2(2R+13)^2}\bigl(1-\frac1{4(2R+13)^2}\bigr)$, and this exceeds $\frac1{2R^2}$ because $R^2(R+6)\cdot\frac{2499}{2500}>(2R+13)^2$.
+
+For $R=8$ and $R=10$, direct evaluation gives $D_8=15$, $D_{10}=16$, $15\,g(15,16)\approx1.0026\,g(7,9)$ and $16\,g(16,17)\approx1.473\,g(9,11)$.
+\end{proof}
+
+All inequalities of Lemma~\ref{lem:bridgeineq} were also evaluated directly, with 40-digit arithmetic, for every even $R\le 2000$ (\texttt{code/bridgeineq.py}). The script also gives $D_R-R\in\{4,5,6,7\}$ throughout.
+
+\begin{proof}[Proof of Theorem~\ref{thm:bridge}]
+Let $G\in\mathcal G_{m,n}$ with $\varepsilon(G)\le B$. We show that $G$ is an $(R-1,R+1)$-bridge, which has $\varepsilon=B$. Recall that a \emph{block} is a connected component of the graph formed by the non-mixed edges; all vertices of a block have the same degree, and two adjacent blocks have different degrees.
+
+\emph{Step 1: degree range.} If $\sigma>0$ then $\delta(G)\le R<R+1\le\Delta(G)$, and if $\sigma<0$ then $\delta(G)\le R-1<R\le\Delta(G)$. In both cases $e_t\ge1$ for $\delta(G)<t\le\Delta(G)$. If $\Delta(G)>D_R$, Lemma~\ref{lem:thr} with $(\lambda,\mu)=(R,D_R+1)$ (admissible, as $D_R+1\le R+8\le3R$) gives $\varepsilon(G)\ge\sum_{t=R+1}^{D_R+1}g(t-1,t)>B$. If $\delta(G)\le R-4$, Lemma~\ref{lem:thr} with $(\lambda,\mu)=(R-4,R)$ and Lemma~\ref{lem:bridgeineq}(iii) give $\varepsilon(G)>B$. So $R-3\le\delta(G)$ and $\Delta(G)\le D_R$.
+
+We will also use that an edge joining degrees $x<y$ with $y/x\ge(R+1)/(R-1)$ costs at least $B$, with equality iff $y/x=(R+1)/(R-1)$, because $g$ depends only on the ratio and increases with it. Since $\varepsilon(G)\le B$, an edge with $y/x>(R+1)/(R-1)$ cannot occur.
+
+\emph{Step 2: no small blocks.} Let $X$ be a block of degree $d$ and size $y\le d$. Each vertex of $X$ has at least $d-y+1$ neighbours outside $X$, and these neighbours have degree $\ne d$. So at least $y(d-y+1)\ge d$ mixed edges meet $X$. Each costs at least $\min\{g(d-1,d),g(d,d+1)\}=g(d,d+1)$, so $\varepsilon(G)\ge d\,g(d,d+1)>B$ by Lemma~\ref{lem:bridgeineq}(iv), since $d\le D_R$. Hence every block of degree $d$ has at least $d+1$ vertices.
+
+\emph{Step 3: three kinds of blocks.} Call a block \emph{low}, \emph{middle} or \emph{high} if its degree is $<R$, $=R$ or $>R$. A high block has at least $R+2$ vertices, and a low block of degree $d\ge R-3$ has at least $d+1$ vertices, so it contributes at least $(R-d)(d+1)\ge R$ to $\sum_v(R-d_v)$. If $\sigma>0$, there is a high block, and since $\sum_{\text{high}}(d-R)y\ge R+2>\sigma$, there is also a low block. If $\sigma=-a<0$, there is a low block, and since its contribution is at least $R>a$, there is also a high block. So in both cases $\Delta(G)\ge R+1$, and the second sum in Lemma~\ref{lem:bridgeineq}(iii) now gives $\delta(G)\ge R-2$. Every block therefore has at least $R-1$ vertices. A low block adjacent to a middle one has degree $R-1$, because $R/(R-2)>(R+1)/(R-1)$. A high block adjacent to a middle one has degree $R+1$ or $R+2$, because $(R+3)/R>(R+1)/(R-1)$.
+
+\emph{Step 4: low--high edges.} Every edge between a low and a high block joins degrees $x\le R-1$ and $y\ge R+1$, so it costs at least $B$, with equality iff it has type $(R-1,R+1)$. So if such an edge exists, $\varepsilon(G)\ge B$, and equality forces it to be the only mixed edge. Then $G$ consists of two blocks of degrees $R-1$ and $R+1$ joined by one edge, i.e.\ $G$ is an $(R-1,R+1)$-bridge.
+
+From now on assume there is no low--high edge; we derive a contradiction. Two middle blocks are never adjacent, so a shortest path in the block graph from a low block to a high block has the form $L_1\sim M\sim U$ with $L_1$ low, $M$ middle and $U$ high. Then $L_1$ has degree $R-1$ and $|L_1|\ge R$, $|M|\ge R+1$, and $|U|\ge R+2$. Any further block has at least $R-1$ vertices. With five or more blocks, $n\ge(R)+(R+1)+(R+2)+2(R-1)=5R+1>4R+4$, which is impossible. So $G$ has three or four blocks.
+
+\emph{Step 5: three blocks.} The blocks are $L_1,M,U$, and the mixed edges are $k_L\ge1$ edges between $L_1$ and $M$ and $k_U\ge1$ edges between $M$ and $U$. Counting degrees inside each block gives the parities $|L_1|\equiv k_L$ (as $R-1$ is odd) and $k_L+k_U\equiv0$ (as $R$ is even).
+\begin{itemize}
+\item If $U$ has degree $R+2$, then $(R+2)|U|-k_U$ is even, so $k_U\ge2$, and $\varepsilon\ge2g(R,R+2)>B$ by Lemma~\ref{lem:bridgeineq}(ii).
+\item Let $U$ have degree $R+1$, so $|U|\equiv k_U$. If $k_L$ and $k_U$ are even, then $\varepsilon\ge2\alpha+2\beta>B$. If they are odd, then $|L_1|$ is odd, so $|L_1|\ge R+1$, and $|U|$ is odd, so $|U|\ge R+3$. The mass identity reads $|U|-|L_1|=\sigma$. If $\sigma>0$, then $n=2|L_1|+\sigma+|M|\ge 3R+3+\sigma>N_\sigma$. If $\sigma=-a$, then $n=2|U|+a+|M|\ge3R+7+a>N_\sigma$.
+\end{itemize}
+
+\emph{Step 6: four blocks.} Let $X$ be the fourth block.
+
+Case $\sigma>0$. Then $n\ge R+(R+1)+(R+2)+(R-1)=4R+2\ge N_\sigma\ge n$. So all these bounds are equalities: $\sigma=R$, $X$ has degree $R-2$ and $R-1$ vertices, $|L_1|=R$, and $U$ has degree $R+1$ and $R+2$ vertices. But then $\sum_v(d_v-R)=(R+2)-R-2(R-1)<0$, a contradiction.
+
+Case $\sigma=-a<0$. Here $n\le N_\sigma=3R+6+a$.
+\begin{itemize}
+\item If $X$ is middle, the only low block is $L_1$, so $|L_1|=a+\sum_{\text{high}}(d-R)y\ge a+R+2$, and $n\ge(a+R+2)+2(R+1)+(R+2)>N_\sigma$.
+\item If $X$ is high, then similarly $|L_1|\ge a+2(R+2)$ and $n>N_\sigma$.
+\item If $X$ is low of degree $R-2$, it can only be adjacent to $L_1$. The high block $U$ is adjacent only to $M$. The mass identity gives $(d_U-R)|U|=|L_1|+2|X|-a\ge R+2(R-1)-(R-2)=2R$. If $d_U=R+1$, then $|U|\ge2R$ and $n\ge R+(R+1)+2R+(R-1)=5R>N_\sigma$. If $d_U=R+2$, all mixed edges at $U$ go to $M$, so their number is even and $\varepsilon\ge2g(R,R+2)>B$.
+\item If $X$ is low of degree $R-1$, it is adjacent only to $M$, and so is $U$. If $d_U=R+2$, then $\varepsilon\ge2g(R,R+2)>B$ as before. If $d_U=R+1$, the mixed edges at $M$ are $k_1,k_2\ge1$ edges of type $(R-1,R)$ and $k_U\ge1$ edges of type $(R,R+1)$, and $k_1+k_2+k_U$ is even. So $\varepsilon\ge\min\{2\alpha+2\beta,\,3\alpha+\beta\}>B$ by Lemma~\ref{lem:bridgeineq}(i).
+\end{itemize}
+This completes the proof of the lower bound and of the equality case.
+
+\emph{Existence.} Let $Y_0,Y_2$ be the classes of an $(R-1,R+1)$-bridge. Both degrees are odd and each class has one mixed edge, so $|Y_0|$ and $|Y_2|$ are odd. They are larger than $1$, so as in Lemma~\ref{lem:pair} $|Y_0|\ge R$ and $|Y_2|\ge R+2$; by parity $|Y_0|\ge R+1$ and $|Y_2|\ge R+3$. The mass identity gives $|Y_2|-|Y_0|=\sigma$. If $\sigma=s>0$, this means $n=2|Y_0|+s$ with $|Y_0|$ odd and at least $R+1$, i.e.\ $n\ge 2r+2+s$ and $n\equiv s+2\pmod 4$. If $\sigma=-a$, it means $s=n-a=2|Y_2|$ with $|Y_2|$ odd and at least $R+3$, i.e.\ $s\ge 2r+8$ and $s\equiv2\pmod4$; then $|Y_0|=|Y_2|+a$ is odd and large enough. Conversely, for such sizes realize $Y_0$ and $Y_2$ by (R2) with sequences $(R-1)^{|Y_0|-1}(R-2)$ and $(R+1)^{|Y_2|-1}R$, and join the two deficient vertices. \qed
+\end{proof}
+
+As an independent check of Steps 3--6, we enumerated all block structures with at most five blocks (degrees in $[R-3,D_R]$, any multiplicities of mixed edges between blocks, total cost at most $B$). For each block we imposed only the necessary conditions $d\,y-k$ even and $0\le d\,y-k\le y(y-1)$, and $y\ge d+1$ if $y>k$, where $k$ is the number of mixed edges at the block; small blocks were allowed. We then solved the mass identity with $n\le N_\sigma$. For $R=8,10,12,14,16$, and also for $R=6$ with at most five blocks, the bridge is the only surviving structure (\texttt{code/blockenum.py}).
+
 \section{The dense end: $r=n-2$}\label{sec:dense}
 At the dense end of the range the picture changes completely. Mixed edges can no longer be confined to two or three bridges, because a vertex of degree close to $n-1$ is adjacent to almost every other vertex. In this regime it is natural to work with the complement $H=\overline G$, which has $k=\binom n2-m$ edges, and with the complementary degrees $h_v=n-1-d_v$.
 
@@ -711,7 +800,8 @@ For Theorem~\ref{thm:boundary} (script \texttt{extended.py}) we did four things.
 \item We built a hub or $\rho$-ladder for every admissible $(n,m)$ with $n\le120$ covered by Theorem~\ref{thm:boundary} (2582 graphs) and verified its excess.
 \item We ran a local search on 300 random instances of the two families with $n\le34$. It found no graph below the bound.
 \item We built a $\rho$-double chain for every $\rho\in\{2,4,6,8,10\}$, every admissible $\sigma$ and six values of $n\ge T_2(\rho,\sigma)$ (396 graphs), and verified its excess (\texttt{code/chain2build.py}). The inequalities used in the proof of Theorem~\ref{thm:boundary}(g) were also evaluated with 40-digit arithmetic for $r\le4000$ (\texttt{code/chain2ineq.py}).
-\item For $r=3$, an exhaustive \texttt{geng} search over all connected graphs with $(n,m)\in\{(9,15),(10,16),(11,18),(12,19)\}$ (up to $3.7\cdot10^7$ graphs) confirms Theorem~\ref{thm:boundary}(g) (\texttt{code/epsmin.c}, \texttt{code/epsle.c}, \texttt{code/ischain2.py}).
+\item Theorem~\ref{thm:bridge}: Lemma~\ref{lem:bridgeineq} evaluated for even $R\le2000$ (\texttt{code/bridgeineq.py}); the block-structure enumeration described after the proof (\texttt{code/blockenum.py}); the exhaustive search over all $2{,}324{,}370{,}686$ connected graphs with $(n,m)=(12,25)$; and the $r=4$ hub at $(13,27)$ (\texttt{code/hub13.py}).
+\item For $r=3$, an exhaustive \texttt{geng} search over all connected graphs with $(n,m)\in\{(9,15),(10,16),(11,18),(12,19),(13,21)\}$ (up to $8.6\cdot10^8$ graphs) confirms Theorem~\ref{thm:boundary}(g) (\texttt{code/epsmin.c}, \texttt{code/epsle.c}, \texttt{code/ischain2.py}).
 \end{itemize}
 
 By Corollary~\ref{cor:complete}, the pairs not covered all have $n<4r+10$, that is, $2m/n$ larger than about $n/4$. For small $n$ the exhaustive data show that the minimizers there have a different shape. Examples:
@@ -750,11 +840,11 @@ For the example $n=14$, $m=30$ of~\cite{AAFMR}, we have $(r,s)=(4,4)$. Theorem~\
 $DSO_{\min}(30,14)=30/\sqrt2+g(3,5)$. So the candidate of~\cite{AAFMR} is optimal.
 \end{proposition}
 \begin{proof}[Proof (computer-assisted)]
-Since $60/14\notin\mathbb Z$, every connected $(14,30)$-graph is non-regular. Note that $g(a,b)$ is increasing in $b/a$ for $a\le b$. Let $d$ be the degree sequence and let $u<w$ be consecutive distinct values in $d$. Let $H$ be the set of vertices of degree $\ge w$ and $h=|H|$. At least $e_H=\max\{1,\sum_{x\in H}(d_x-h+1)^+\}$ edges leave $H$, and $e_H$ can be raised by one when $\sum_{x\in H}d_x-e_H$ is odd. Each such edge costs at least $g(u,w)$. Among the $18{,}941$ graphical sequences with $n=14$ and sum $60$, only seven have this cut bound below $g(3,5)$: $3^34^45^7$, $3^24^65^6$, $3^44^25^8$, $3^34^55^56$, $3^44^35^66$, $3^54\,5^76$ and $3\,4^85^5$. For each of them, we list every vector of mixed-edge counts (one count per pair of distinct degrees) with total cost in $(0,g(3,5))$. There are 12 or 50 such vectors per sequence. For each vector, a SAT instance asks for a graph with that degree sequence and exactly those mixed-edge counts, and connectivity is added lazily through cut clauses. All instances are unsatisfiable. The script is \texttt{code/n14m30\_exact.py}.
+The candidate is the $(3,5)$-bridge for $(r,s)=(4,4)$; Theorem~\ref{thm:bridge}(a) would give the result directly if it covered $r=4$, but it does not (see the remark after Theorem~\ref{thm:bridge}). Since $60/14\notin\mathbb Z$, every connected $(14,30)$-graph is non-regular. Note that $g(a,b)$ is increasing in $b/a$ for $a\le b$. Let $d$ be the degree sequence and let $u<w$ be consecutive distinct values in $d$. Let $H$ be the set of vertices of degree $\ge w$ and $h=|H|$. At least $e_H=\max\{1,\sum_{x\in H}(d_x-h+1)^+\}$ edges leave $H$, and $e_H$ can be raised by one when $\sum_{x\in H}d_x-e_H$ is odd. Each such edge costs at least $g(u,w)$. Among the $18{,}941$ graphical sequences with $n=14$ and sum $60$, only seven have this cut bound below $g(3,5)$: $3^34^45^7$, $3^24^65^6$, $3^44^25^8$, $3^34^55^56$, $3^44^35^66$, $3^54\,5^76$ and $3\,4^85^5$. For each of them, we list every vector of mixed-edge counts (one count per pair of distinct degrees) with total cost in $(0,g(3,5))$. There are 12 or 50 such vectors per sequence. For each vector, a SAT instance asks for a graph with that degree sequence and exactly those mixed-edge counts, and connectivity is added lazily through cut clauses. All instances are unsatisfiable. The script is \texttt{code/n14m30\_exact.py}.
 \end{proof}
 In this case the extremal mixed edges are of type $(r-1,r+1)$, not $(r,r+1)$. This is consistent with the observation of~\cite{AAFMR} that the extremal degrees need not differ by one.
 
-\paragraph{What remains open.} The regime $n<4r+10$ remains open apart from its top layer $r=n-2$ (Theorem~\ref{thm:dense}); Conjecture~\ref{conj:dense} proposes the answer for $2r\ge n-1$. Our thresholds are not optimized, but this is where Theorems~\ref{thm:main} and~\ref{thm:boundary} stop applying. There the blocks of a pair, chain or double chain no longer fit, and the exhaustive data show minimizers with hub vertices and with several classes of mixed edges. The lower bounds of Theorems~\ref{thm:lb} and~\ref{thm:boundary} remain valid for every $n$, but they are not attained there in general.
+\paragraph{What remains open.} The regime $n<4r+10$ remains open apart from the bridge ranges of Theorem~\ref{thm:bridge} and the dense layers (Theorems~\ref{thm:dense}, \ref{thm:layer3}, \ref{thm:layer4}, \ref{thm:linear}); Conjecture~\ref{conj:dense} proposes the answer for $2r\ge n-1$. Our thresholds are not optimized, but this is where Theorems~\ref{thm:main} and~\ref{thm:boundary} stop applying. There the blocks of a pair, chain or double chain no longer fit, and the exhaustive data show minimizers with hub vertices and with several classes of mixed edges. The lower bounds of Theorems~\ref{thm:lb} and~\ref{thm:boundary} remain valid for every $n$, but they are not attained there in general.
 
 \section*{Data and code}
 All scripts (exhaustive search, constructions, numerical checks) are available at \url{https://github.com/markprizmic1-source/preprints}, folder \texttt{diminished-sombor/}. The checks for the dense regime (Section~\ref{sec:dense}) are in \texttt{code/layer/}:
