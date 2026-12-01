@@ -1,7 +1,8 @@
-# Cubic graphs on 36 vertices: minimum Wiener index is not attained at the minimum diameter
+# A cubic counterexample to the minimum-diameter conjecture for the Wiener index of regular graphs
 
-Mark Vladimir Prizmic, preprint, December 2026. [PDF](cubic36_counterexample.pdf) · [LaTeX source](cubic36_counterexample.tex)
+Mark Vladimir Prizmic, preprint, December 2026 (11 pp., full write-up). [PDF](cubic36_counterexample.pdf) · [LaTeX source](cubic36_counterexample.tex)
 
+**Summary.** The minimum Wiener index of cubic graphs on 36 vertices is **1928**. It is attained only at diameter ≥ 5, although cubic graphs on 36 vertices of diameter 4 exist. Every diameter-4 one has W ≥ 1929. This disproves Knor–Škrekovski–Tepeh, Conjecture 4.5 (2016) = Conjecture 9 of their 2024 survey. Along the way, cubic graphs of girth ≥ 7 and diameter 4 exist on exactly 24, 26, 28, 30, 32, 34 and 38 vertices; 36 is the only gap.
 ## Main result
 Knor, Škrekovski and Tepeh conjectured that among all r-regular graphs on n vertices, the minimum Wiener index is attained by a graph of minimum possible diameter. This is Conjecture 4.5 in *Ars Math. Contemp.* 11 (2016) and Conjecture 9 in their 2023 survey. **It fails for r = 3, n = 36.**
 
