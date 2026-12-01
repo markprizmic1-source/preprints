@@ -1,0 +1,282 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{The minimum diminished Sombor index of connected graphs\\ with given order and size}
+\author{Mark Vladimir Prizmic\\ \small\texttt{markvprizmic@alumni.ucla.edu}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The diminished Sombor index of a graph $G$ is $DSO(G)=\sum_{uv\in E(G)}\sqrt{d_u^2+d_v^2}/(d_u+d_v)$. Akbari, Ali, Furtula, Movahedi and Rahmani Moghadam [MATCH Commun.\ Math.\ Comput.\ Chem.\ 96 (2026) 611--624] determined the minimum of $DSO$ over the class $\mathcal G_{m,n}$ of connected graphs of order $n$ and size $m$ for $3n\ge 2m\ge 2(n+2)$. They asked for the minimum when $m\ge\max\{n+3,\lceil 3n/2\rceil\}$.
+
+Write $2m=rn+s$ with $0\le s<n$, so that $r\ge3$ in this range. We prove a sharp lower bound for every non-regular connected graph: $DSO(G)-m/\sqrt2\ge 2g(r,r+1)$ if $r$ is even, and $DSO(G)-m/\sqrt2\ge g(r,r+1)+g(r+1,r+2)$ if $r$ is odd, where $g(a,b)=\sqrt{a^2+b^2}/(a+b)-1/\sqrt2$.
+
+We also determine the minimum, and all minimizing graphs, in the following cases:
+\begin{itemize}
+\item $r$ even and $r+2\le s\le n-r-1$;
+\item $r$ odd and $s\ge 3r+10$;
+\item $r$ odd and $r+2\le s\le\min\{3r+9,\,n-r-1\}$;
+\item $r$ even, $2\le s\le r$ and $n\ge 3r+3+s$.
+\end{itemize}
+In every case the minimizers have a rigid block structure: two or three nearly regular blocks joined by two edges. For fixed $r$ and large $n$, this settles the problem for all but $O(r)$ of the roughly $n/2$ values of $m$ in each interval $rn/2\le m<(r+1)n/2$. The proofs are short cut-and-parity arguments. We also give exhaustive computer data for $n\le 11$ and note that the remaining cases have a genuinely different structure.
+\end{abstract}
+
+\section{Introduction}
+For a graph $G$ with vertex degrees $d_v$, the \emph{diminished Sombor index} is
+\[
+DSO(G)=\sum_{uv\in E(G)} f(d_u,d_v),\qquad f(x,y)=\frac{\sqrt{x^2+y^2}}{x+y}.
+\]
+It was introduced by Rajathagiri and named and studied by Movahedi, Gutman, Red\v{z}epovi\'c and Furtula~\cite{MGRF}. Since $f(x,y)\ge1/\sqrt2$ with equality iff $x=y$, every graph with $m$ edges satisfies $DSO(G)\ge m/\sqrt2$, with equality iff every component is regular. Let $\mathcal G_{m,n}$ be the set of connected graphs with $n$ vertices and $m$ edges, and let $DSO_{\min}(m,n)$ be the minimum of $DSO$ over $\mathcal G_{m,n}$.
+
+Akbari et al.~\cite{AAFMR} determined $DSO_{\min}(m,n)$ for $m\in\{n-1,n,n+1\}$ and for $3n\ge 2m\ge 2(n+2)$. They posed the problem for
+\[
+m\ge\max\{n+3,\lceil 3n/2\rceil\}.
+\]
+They observed that a natural guess fails: the extremal degrees need not differ by at most one. Their example uses $n=14$, $m=30$ and degrees $3$ and $5$.
+
+Throughout, write
+\[
+2m=rn+s,\qquad 0\le s<n,
+\]
+so that $r=\lfloor 2m/n\rfloor$ and $s$ is the number of vertices of degree $r+1$ in a graph all of whose degrees lie in $\{r,r+1\}$. The range of the open problem is exactly $r\ge3$ (and $m\ge n+3$). If $s=0$, then $DSO_{\min}(m,n)=m/\sqrt2$, attained exactly by the connected $r$-regular graphs, which exist for $r\le n-1$. So assume $s\ge1$. Define the \emph{excess}
+\[
+\varepsilon(G)=DSO(G)-\frac{m}{\sqrt2}=\sum_{uv\in E(G)}g(d_u,d_v),\qquad g(a,b)=f(a,b)-\frac1{\sqrt2}.
+\]
+An edge is \emph{mixed} if its ends have different degrees. Only mixed edges contribute to $\varepsilon$.
+
+\subsection*{Main results}
+
+\begin{theorem}[universal lower bound]\label{thm:lb}
+Let $G$ be connected with $n$ vertices and $m$ edges, where $2m=rn+s$, $1\le s<n$ and $r\ge3$. Then
+\[
+\varepsilon(G)\ \ge\ L(r):=\begin{cases}2\,g(r,r+1)& r \text{ even},\\ g(r,r+1)+g(r+1,r+2)& r\text{ odd}.\end{cases}
+\]
+\end{theorem}
+
+\begin{definition}\label{def:struct}
+Let $G$ be as above.
+\begin{itemize}
+\item $G$ is an \emph{$(r,r+1)$-pair} if every degree is $r$ or $r+1$ and exactly two edges join a vertex of degree $r$ to a vertex of degree $r+1$.
+\item $G$ is an \emph{$(a,a+1,a+2)$-chain} if every degree lies in $\{a,a+1,a+2\}$, exactly one edge joins degree $a$ to degree $a+1$, exactly one edge joins degree $a+1$ to degree $a+2$, and no edge joins degree $a$ to degree $a+2$.
+\end{itemize}
+\end{definition}
+
+\begin{theorem}\label{thm:main}
+Let $n,m,r,s$ be as in Theorem~\ref{thm:lb}.
+\begin{enumerate}
+\item[(a)] ($r$ even.) $\varepsilon(G)=2g(r,r+1)$ iff $G$ is an $(r,r+1)$-pair. Such a graph exists iff $r+2\le s\le n-r-1$. In that range $DSO_{\min}(m,n)=m/\sqrt2+2g(r,r+1)$.
+\item[(b)] ($r$ odd.) $\varepsilon(G)=g(r,r+1)+g(r+1,r+2)$ iff $G$ is an $(r,r+1,r+2)$-chain. Such a graph exists iff $s\ge 3r+10$. In that range $DSO_{\min}(m,n)=m/\sqrt2+g(r,r+1)+g(r+1,r+2)$.
+\item[(c)] ($r$ odd, $s\le 3r+9$.) Every $G\in\mathcal G_{m,n}$ has $\varepsilon(G)\ge 2g(r,r+1)$, with equality iff $G$ is an $(r,r+1)$-pair. Such a graph exists iff $r+2\le s\le n-r-1$. In that range $DSO_{\min}(m,n)=m/\sqrt2+2g(r,r+1)$.
+\item[(d)] ($r$ even, $2\le s\le r$.) Every $G\in\mathcal G_{m,n}$ has $\varepsilon(G)\ge g(r-1,r)+g(r,r+1)$, with equality iff $G$ is an $(r-1,r,r+1)$-chain. Such a graph exists iff $n\ge 3r+3+s$. In that range $DSO_{\min}(m,n)=m/\sqrt2+g(r-1,r)+g(r,r+1)$.
+\end{enumerate}
+\end{theorem}
+
+For even $r$, $s$ is automatically even, because $rn$ and $2m$ are even. For odd $r$, $s\equiv n\pmod 2$.
+
+\begin{corollary}
+Fix $r\ge3$. For all $n\ge 4r+10$ and all $m$ with $rn/2\le m<(r+1)n/2$, Theorem~\ref{thm:main} determines $DSO_{\min}(m,n)$ and all extremal graphs, except when
+\begin{itemize}
+\item $r$ is even and $s\ge n-r$, or
+\item $r$ is odd and $1\le s\le r+1$.
+\end{itemize}
+Each exception covers at most $\lceil (r+1)/2\rceil$ values of $m$.
+\end{corollary}
+
+\begin{remark}
+Theorem~\ref{thm:main}(a)--(c) show that the near-regular intuition of~\cite{AAFMR} is correct in the generic range. A block of vertices of degree $r$ and a block of degree $r+1$ are joined by exactly two edges, or, when $r$ is odd and $s$ is large, a three-block chain is strictly better. Parity is the reason a single edge never suffices. If only degrees $r$ and $r+1$ occur and exactly one edge joins them, then the degree-$(r+1)$ block has degree sum $s(r+1)-1$ inside it, and the degree-$r$ block has $(n-s)r-1$. Both must be even. That forces $r$ even and $s$ odd, which contradicts $2m=rn+s$.
+\end{remark}
+
+\section{The function $g$}
+Put $\delta(a,b)=|a-b|/(a+b)$ and $\varphi(t)=\sqrt{1+t}-1$. Since $f(a,b)^2=\frac{(a+b)^2+(a-b)^2}{2(a+b)^2}=\frac{1+\delta(a,b)^2}{2}$,
+\begin{equation}\label{eq:g}
+g(a,b)=\frac{1}{\sqrt2}\,\varphi\bigl(\delta(a,b)^2\bigr).
+\end{equation}
+The function $\varphi$ is increasing and concave on $[0,\infty)$ with $\varphi(0)=0$. Hence it is subadditive, and
+\begin{equation}\label{eq:phibounds}
+\tfrac t2-\tfrac{t^2}8\le\varphi(t)\le\tfrac t2\qquad(t\ge0).
+\end{equation}
+For consecutive integers, $\delta(t-1,t)^2=1/(2t-1)^2$. Also $\delta(r,r+2)^2=1/(r+1)^2$, $\delta(r-1,r+1)^2=1/r^2$ and $\delta(r+1,r+3)^2=1/(r+2)^2$.
+
+\begin{lemma}[monotonicity]\label{lem:mono}
+If $1\le a\le a'<b'\le b$, then $g(a,b)\ge g(a',b')$, with equality iff $(a,b)=(a',b')$. In particular $g(t-1,t)$ is strictly decreasing in $t$.
+\end{lemma}
+\begin{proof}
+$\delta(a,b)=(q-1)/(q+1)$ with $q=b/a$ is strictly increasing in $q$, and $b/a\ge b'/a'$ with equality only if $a=a'$ and $b=b'$.
+\end{proof}
+
+\begin{lemma}\label{lem:ineq}
+The following strict inequalities hold.
+\begin{enumerate}
+\item[(i)] $2g(r+1,r+2)>g(r,r+1)$ for $r\ge2$.
+\item[(ii)] $g(r+1,r+2)+g(r+2,r+3)>g(r,r+1)$ for $r\ge3$.
+\item[(iii)] $g(r,r+2)>2g(r,r+1)$, $g(r-1,r+1)>2g(r,r+1)$ and $g(r-1,r+1)>g(r-1,r)+g(r,r+1)$ for $r\ge2$.
+\item[(iv)] $g(r+1,r+3)>g(r,r+1)$ for $r\ge2$, and $g(r,r+2)>g(r-1,r)$ for $r\ge3$.
+\item[(v)] $2g(r,r+1)>g(r-1,r)$ for $r\ge3$.
+\item[(vi)] $g(r,r+1)+g(r+1,r+2)>g(r-1,r)$ for $r\ge4$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+We use~\eqref{eq:g}. For a sum on the larger side, subadditivity gives $\varphi(x)+\varphi(y)\ge\varphi(x+y)$, so it suffices that $x+y>z$. For a single term on the larger side, \eqref{eq:phibounds} reduces $\varphi(z)>\varphi(x)+\varphi(y)$ to $z-z^2/4>x+y$.
+
+(i) We need $2/(2r+3)^2>1/(2r+1)^2$, i.e.\ $4r^2-4r-7>0$, which holds for $r\ge2$.
+
+(ii) With $t=2r+1\ge7$ we need $h(t)=t^2/(t+2)^2+t^2/(t+4)^2>1$. Now $h$ is increasing and $h(7)=\tfrac{49}{81}+\tfrac{49}{121}>1.0099$.
+
+(iii) For the first inequality we need $\frac1{(r+1)^2}\bigl(1-\frac1{4(r+1)^2}\bigr)>\frac2{(2r+1)^2}$. Since $(2r+1)^2/(4(r+1)^2)<1$, it suffices that $(2r+1)^2-1\ge2(r+1)^2$, i.e.\ $2r^2\ge2$. For the second we need $(2r+1)^2(1-\frac1{4r^2})>2r^2$. The left side is at least $(2r+1)^2-\frac94$, which exceeds $2r^2$. For the third we need $\frac1{r^2}-\frac1{4r^4}>\frac1{(2r-1)^2}+\frac1{(2r+1)^2}$. The right side is less than $2/(2r-1)^2$. Multiplying by $r^2$, the inequality $1-\frac1{4r^2}\ge\frac{2r^2}{(2r-1)^2}$ holds for $r\ge2$: the left side increases, the right side decreases, and at $r=2$ the two sides are $0.9375$ and $0.889$.
+
+(iv) Both inequalities follow from Lemma~\ref{lem:mono}. We have $\frac{r+3}{r+1}>\frac{r+1}{r}$ iff $r>1$, and $\frac{r+2}{r}>\frac{r}{r-1}$ iff $r>2$.
+
+(v) We need $2(2r-1)^2>(2r+1)^2$, i.e.\ $4r^2-12r+1>0$, which holds for $r\ge3$.
+
+(vi) This is (ii) with $r$ replaced by $r-1$, so it holds for $r-1\ge3$.
+\end{proof}
+All inequalities in Lemma~\ref{lem:ineq} were also confirmed numerically for $r\le 2\cdot10^4$ (script \texttt{lemmas.py}). Inequality (ii) fails at $r=2$, and (vi) fails at $r=3$.
+
+\section{Cuts and parity}
+For an integer $t$ let $H_t=\{v:d_v\ge t\}$, and let $\partial_t$ be the set of edges between $V\setminus H_t$ and $H_t$. A mixed edge $uv$ with $d_u<d_v$ lies in $\partial_t$ exactly for $d_u<t\le d_v$. By Lemma~\ref{lem:mono}, every edge of $\partial_t$ has
+\begin{equation}\label{eq:cutcost}
+g(e)\ge g(t-1,t).
+\end{equation}
+If $G$ is connected and $\emptyset\ne H_t\ne V$, then $\partial_t\neq\emptyset$. Counting degrees inside $H_t$ gives the parity relation
+\begin{equation}\label{eq:parity}
+|\partial_t|\equiv\sum_{v\in H_t}d_v\equiv\sum_{v\notin H_t}d_v\pmod 2.
+\end{equation}
+Let $\delta(G)$ and $\Delta(G)$ denote the minimum and maximum degree. If $s\ge1$, then the average degree lies strictly between $r$ and $r+1$, so $\delta(G)\le r<r+1\le\Delta(G)$. Write $e_t=|\partial_t|$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:lb}]
+By connectivity, $e_{r+1}\ge1$, and each edge of $\partial_{r+1}$ costs at least $g(r,r+1)$ by~\eqref{eq:cutcost}. If $e_{r+1}\ge2$, then $\varepsilon\ge2g(r,r+1)\ge L(r)$, using Lemma~\ref{lem:mono} when $r$ is odd. So suppose $\partial_{r+1}=\{e\}$. By~\eqref{eq:parity}, both $\sum_{v\notin H_{r+1}}d_v$ and $\sum_{v\in H_{r+1}}d_v$ are odd.
+
+\emph{$r$ even.} If every vertex outside $H_{r+1}$ had degree $r$, the first sum would be even. So $\delta(G)\le r-1$, and $\partial_r\ne\emptyset$. If $e\in\partial_r$, then $e$ joins degrees $\le r-1$ and $\ge r+1$, so $g(e)\ge g(r-1,r+1)>2g(r,r+1)$ by Lemma~\ref{lem:ineq}(iii). Otherwise $\partial_r$ contains an edge $e''\ne e$, and $\varepsilon\ge g(r,r+1)+g(r-1,r)>2g(r,r+1)$.
+
+\emph{$r$ odd.} Vertices of degree $r+1$ have even degree, so $H_{r+1}$ contains a vertex of degree at least $r+2$, and $\partial_{r+2}\neq\emptyset$. If $e\in\partial_{r+2}$, then $g(e)\ge g(r,r+2)>2g(r,r+1)>L(r)$. Otherwise some $e'\in\partial_{r+2}$ differs from $e$. Since $e'\notin\partial_{r+1}$, its lower end has degree at least $r+1$, so $g(e')\ge g(r+1,r+2)$ and $\varepsilon\ge L(r)$.
+\end{proof}
+
+\begin{lemma}\label{lem:pair}
+If $G$ is connected with all degrees in $\{r,r+1\}$ and exactly two mixed edges, then the class $B$ of degree-$(r+1)$ vertices has $|B|=s$. Also $s\ge r+2$ and $n-s\ge r+1$.
+\end{lemma}
+\begin{proof}
+$|B|=2m-rn=s$. Let $X\in\{A,B\}$ be either class, with common degree $d_X\ge r\ge3$. At most two vertices of $X$ meet a mixed edge. If $|X|\ge3$, some vertex of $X$ has all its $d_X$ neighbours in $X$, so $|X|\ge d_X+1$. If $|X|\le2$, then $\sum_{v\in X}d_v\le |X|(|X|-1)+2\le4<|X|\,d_X$ for $|X|=2$, and $\le2<d_X$ for $|X|=1$, which is impossible. Hence $s=|B|\ge r+2$ and $n-s=|A|\ge r+1$.
+\end{proof}
+
+\begin{lemma}\label{lem:chain}
+Let $G$ be an $(a,a+1,a+2)$-chain with $a\ge3$, and let $A,B,C$ be its degree classes. Then $G[A]$, $G[B]$ and $G[C]$ are connected, $|A|\ge a+1$, $|B|\ge a+2$ and $|C|\ge a+3$. Moreover $a|A|$ and $(a+2)|C|$ are odd.
+\end{lemma}
+\begin{proof}
+Removing the two mixed edges leaves $G[A]\cup G[B]\cup G[C]$. Since $G$ is connected, this has at most three components, so each class induces a connected graph. Inside $C$, every vertex but one has all $a+2$ neighbours in $C$, so $|C|\ge a+3$. The degree sum inside $C$ is $(a+2)|C|-1$, which must be even. The same arguments apply to $A$. In $B$, at most two vertices meet a mixed edge. If $|B|\ge3$, some vertex has all $a+1$ neighbours in $B$. If $|B|\le2$, a vertex of $B$ has degree at most $3<a+1$.
+\end{proof}
+
+\begin{lemma}[realizations]\label{lem:real}
+Let $d\ge3$ and $k\ge d+1$.
+\begin{enumerate}
+\item[(R1)] If $kd$ is even, there is a connected graph on $k$ vertices with degree sequence $d^{\,k-2}(d-1)^2$.
+\item[(R2)] If $kd$ is odd, there is a connected graph on $k$ vertices with degree sequence $d^{\,k-1}(d-1)$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(R1) Take a connected $d$-regular graph containing a Hamiltonian cycle: the Harary graph $H_{d,k}$, i.e.\ the circulant $C_k(1,\dots,\lfloor d/2\rfloor)$, together with the diameters $\{i,i+k/2\}$ when $d$ is odd. Delete one edge not on the Hamiltonian cycle $C_k(1)$. Such an edge exists because $d\ge3$.
+
+(R2) Here $k$ and $d$ are odd, so $k\ge d+2$. Take the $(d-1)$-regular circulant $C_k(1,\dots,(d-1)/2)$ on $\mathbb Z_k$. Add the matching $\{i,\,i+\frac{k-1}2\}$, $1\le i\le\frac{k-1}2$, on $\{1,\dots,k-1\}$. These chords have circular length $\frac{k-1}2>\frac{d-1}2$, so they are new edges. The result has degree $d$ everywhere except at the vertex $0$, which has degree $d-1$. It is connected because it contains $C_k(1)$.
+\end{proof}
+
+\section{Proof of Theorem~\ref{thm:main}}
+We reuse the case analysis in the proof of Theorem~\ref{thm:lb}.
+
+\subsection*{(a) $r$ even}
+\emph{Equality.} In the proof of Theorem~\ref{thm:lb}, the case $e_{r+1}=1$ gave a strict inequality. So equality requires $e_{r+1}=2$, and each of the two edges has type $(r,r+1)$ by the equality case of Lemma~\ref{lem:mono}. There can be no further mixed edge. If some degree lay outside $\{r,r+1\}$, then some $\partial_t$ with $t\ne r+1$ would be nonempty, and its edges would be mixed edges other than the two $(r,r+1)$ edges, since those lie only in $\partial_{r+1}$. So $G$ is an $(r,r+1)$-pair. The converse is immediate.
+
+\emph{Existence.} Lemma~\ref{lem:pair} gives necessity. For sufficiency, let $a=n-s\ge r+1$. Since $r$ is even, $ar$ is even, and (R1) gives a connected graph $A$ on $a$ vertices with degree sequence $r^{a-2}(r-1)^2$. Since $s$ is even, (R1) gives a connected graph $B$ on $s\ge r+2$ vertices with degree sequence $(r+1)^{s-2}r^2$. Join the two deficient vertices of $A$ to the two deficient vertices of $B$ by two disjoint edges.
+
+\subsection*{(b) $r$ odd, chain}
+\emph{Equality.} If $e_{r+1}\ge2$, then $\varepsilon\ge2g(r,r+1)>L(r)$. So $\partial_{r+1}=\{e\}$, and in the proof of Theorem~\ref{thm:lb} equality forces $e\notin\partial_{r+2}$. It also forces an edge $e'\in\partial_{r+2}$ with $g(e')=g(r+1,r+2)$ and no further mixed edge. Then $e$ has type $(r,r+1)$ and $e'$ has type $(r+1,r+2)$. As in (a), all degrees lie in $\{r,r+1,r+2\}$: any other degree creates a nonempty cut $\partial_t$ with $t\notin\{r+1,r+2\}$, and $e$ and $e'$ lie in no such cut. Hence $G$ is a chain. Conversely, every chain has $\varepsilon=L(r)$.
+
+\emph{Existence.} Let $a,b,c$ be the class sizes. Then $a+b+c=n$, and $ar+b(r+1)+c(r+2)=2m$ gives $b+2c=s$. By Lemma~\ref{lem:chain}, $b\ge r+2$, and $c\ge r+3$ with $c$ odd. Since $r+3$ is even, $c\ge r+4$. So $s\ge 3r+10$.
+
+Conversely, let $s\ge 3r+10$. Put $c=r+4$, $b=s-2c\ge r+2$ and $a=n-s+c$. Since $n\equiv s\pmod2$, $a$ is odd, and $a\ge r+4$. Use (R2) for $A$ with sequence $r^{a-1}(r-1)$ and for $C$ with sequence $(r+2)^{c-1}(r+1)$. Both $ar$ and $c(r+2)$ are odd. Use (R1) for $B$ with sequence $(r+1)^{b-2}r^2$. Join the deficient vertex of $A$ to one deficient vertex of $B$, and the other deficient vertex of $B$ to the deficient vertex of $C$. The total degree sum is $ar+b(r+1)+c(r+2)=rn+b+2c=2m$.
+
+\subsection*{(c) $r$ odd, $s\le 3r+9$}
+If $e_{r+1}\ge2$, then $\varepsilon\ge2g(r,r+1)$, with equality iff $G$ is an $(r,r+1)$-pair, exactly as in (a). Suppose $\partial_{r+1}=\{e\}$. We show $\varepsilon>2g(r,r+1)$.
+\begin{itemize}
+\item If $\delta(G)\le r-1$, then $\partial_r\ne\emptyset$. If $e\in\partial_r$, then $g(e)\ge g(r-1,r+1)>2g(r,r+1)$. Otherwise $\varepsilon\ge g(r,r+1)+g(r-1,r)>2g(r,r+1)$.
+\item So $\delta(G)=r$. As in the proof of Theorem~\ref{thm:lb}, $\partial_{r+2}\ne\emptyset$. If $e\in\partial_{r+2}$, then $g(e)\ge g(r,r+2)>2g(r,r+1)$.
+\item Otherwise take $e'\in\partial_{r+2}\setminus\{e\}$. If $e_{r+2}\ge2$, then $\varepsilon\ge g(r,r+1)+2g(r+1,r+2)>2g(r,r+1)$ by Lemma~\ref{lem:ineq}(i).
+\item So $\partial_{r+2}=\{e'\}$. If $e'\in\partial_{r+3}$, then $g(e')\ge g(r+1,r+3)>g(r,r+1)$ by Lemma~\ref{lem:ineq}(iv).
+\item If $\Delta(G)\ge r+3$ and $e'\notin\partial_{r+3}$, then $\partial_{r+3}$ contains an edge other than $e$ and $e'$. Then $\varepsilon\ge g(r,r+1)+g(r+1,r+2)+g(r+2,r+3)>2g(r,r+1)$ by Lemma~\ref{lem:ineq}(ii).
+\item In the remaining case, all degrees lie in $\{r,r+1,r+2\}$ and $e_{r+1}=e_{r+2}=1$. Every mixed edge lies in $\partial_{r+1}$ or $\partial_{r+2}$, so $e$ and $e'$ are the only mixed edges. Since $e\notin\partial_{r+2}$ and $e'\notin\partial_{r+1}$, their types are $(r,r+1)$ and $(r+1,r+2)$. So $G$ is a chain, which by (b) needs $s\ge 3r+10$. This contradicts $s\le 3r+9$.
+\end{itemize}
+Existence of an $(r,r+1)$-pair: Lemma~\ref{lem:pair} gives necessity. For sufficiency, $n-s$ is even because $n\equiv s$, so $(n-s)r$ is even. Also $s(r+1)$ is even. Construct the pair as in (a).
+
+\subsection*{(d) $r$ even, $2\le s\le r$}
+By Lemma~\ref{lem:pair} no $(r,r+1)$-pair exists. Let $T=g(r-1,r)+g(r,r+1)$.
+\begin{itemize}
+\item If $e_{r+1}\ge3$, then $\varepsilon\ge3g(r,r+1)>T$ by Lemma~\ref{lem:ineq}(v).
+\item Suppose $e_{r+1}=2$. If all degrees were in $\{r,r+1\}$ and there were no other mixed edge, $G$ would be a pair, which is impossible. If all degrees are in $\{r,r+1\}$, then every mixed edge lies in $\partial_{r+1}$, so there is no other mixed edge. Hence some degree lies outside $\{r,r+1\}$.
+  \begin{itemize}
+  \item If $\delta(G)\le r-1$, then an edge of $\partial_r$ is either one of the two edges of $\partial_{r+1}$, giving $\varepsilon\ge g(r-1,r+1)+g(r,r+1)>T$, or a third mixed edge, giving $\varepsilon\ge2g(r,r+1)+g(r-1,r)>T$.
+  \item If $\Delta(G)\ge r+2$, an edge of $\partial_{r+2}$ is either in $\partial_{r+1}$, giving $\varepsilon\ge g(r,r+2)+g(r,r+1)>T$ by Lemma~\ref{lem:ineq}(iv), or a third mixed edge, giving $\varepsilon\ge2g(r,r+1)+g(r+1,r+2)>T$ by Lemma~\ref{lem:ineq}(vi). Here $r\ge4$ because $r$ is even.
+  \end{itemize}
+\item Suppose $\partial_{r+1}=\{e\}$. As in the proof of Theorem~\ref{thm:lb}, $\delta(G)\le r-1$. If $e\in\partial_r$, then $g(e)\ge g(r-1,r+1)>T$ by Lemma~\ref{lem:ineq}(iii). Otherwise there is $e''\in\partial_r\setminus\{e\}$, and $\varepsilon\ge g(r,r+1)+g(r-1,r)=T$. Equality holds iff $e$ has type $(r,r+1)$, $e''$ has type $(r-1,r)$, and there is no other mixed edge. As before, all degrees then lie in $\{r-1,r,r+1\}$, so $G$ is an $(r-1,r,r+1)$-chain.
+\end{itemize}
+
+\emph{Existence.} Let the class sizes be $p,q,t$ for degrees $r-1,r,r+1$. Then $t-p=s$ and $p+q+t=n$. By Lemma~\ref{lem:chain} (with $a=r-1$), $p(r-1)$ and $t(r+1)$ are odd, and $p\ge r$, $q\ge r+1$, $t\ge r+2$. Since $r$ is even, $p$ is odd and $p\ge r+1$, so $n=2p+s+q\ge 3r+3+s$.
+
+Conversely, if $n\ge3r+3+s$, take $p=r+1$, $t=r+1+s$ (odd, at least $r+3$) and $q=n-p-t\ge r+1$. Realize the classes by (R2), (R1), (R2) with sequences $(r-1)^{p-1}(r-2)$, $r^{q-2}(r-1)^2$ and $(r+1)^{t-1}r$, and join them in a chain. The degree sum is $(r-1)p+rq+(r+1)t=rn+(t-p)=2m$. Note that (R2) applies to the first block with $d=r-1\ge3$, $k=p=r+1\ge d+2$ and $kd$ odd. \qed
+
+\section{Computations}
+We computed $DSO_{\min}(m,n)$ exhaustively over all connected graphs with $n\le 11$ vertices, generated by \texttt{geng} from nauty. This covers more than $10^9$ graphs on $11$ vertices. In the range of the open problem there are 131 pairs $(n,m)$. Theorem~\ref{thm:main} applies to 30 of them and agrees with the exhaustive minimum in every case. Separately, we built the extremal graphs of Theorem~\ref{thm:main} for every admissible $(n,m)$ with $n\le60$ and checked their $DSO$ values exactly. A randomized local search on 382 random instances ($10\le n\le 24$) found no graph below the bound of Theorem~\ref{thm:lb}.
+
+The pairs not covered all have small $n$, or $s$ close to $0$ or to $n$. The exhaustive data show that the minimizers there have a different shape. Examples:
+\begin{itemize}
+\item a single vertex of degree $r$ acting as a hub between a block of degree $r-1$ and a block of degree $r+1$ (e.g.\ $n=11$, $m=23$: degrees $3^4\,4^1\,5^6$);
+\item a few vertices of degree $r+1$ each joined to many vertices of degree $r$ (e.g.\ $n=11$, $m=17$: $3^{10}4^1$ with four mixed edges);
+\item for dense graphs, the forced structure $K_n$ minus a few edges.
+\end{itemize}
+Table~\ref{tab} lists the minima for $n=10,11$ in the open range.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{rrrrl}
+\toprule
+$n$ & $m$ & $(r,s)$ & $\varepsilon_{\min}$ & minimizer (degrees; mixed edges)\\
+\midrule
+10&16&(3,2)&0.042365& $2^3 3^2 4^5$; $2\times(2,3)$, $2\times(3,4)$\\
+10&17&(3,4)&0.028716& $3^6 4^4$; $4\times(3,4)$\\
+10&18&(3,6)&0.014358& $3^4 4^6$; $2\times(3,4)$ \quad [Thm \ref{thm:main}(c)]\\
+10&19&(3,8)&0.028716& $3^2 4^8$; $4\times(3,4)$\\
+10&23&(4,6)&0.017406& $4^4 5^6$; $4\times(4,5)$\\
+10&28&(5,6)&0.023327& $5^4 6^6$; $8\times(5,6)$\\
+11&19&(3,5)&0.014358& $3^6 4^5$; $2\times(3,4)$ \quad [Thm \ref{thm:main}(c)]\\
+11&20&(3,7)&0.014358& $3^4 4^7$; $2\times(3,4)$ \quad [Thm \ref{thm:main}(c)]\\
+11&23&(4,2)&0.023061& $3^4 4^1 5^6$; $2\times(3,4)$, $2\times(4,5)$\\
+11&24&(4,4)&0.025888& $3^3 4^1 5^7$; $3\times(3,4)$, $1\times(4,5)$\\
+11&25&(4,6)&0.008703& $4^5 5^6$; $2\times(4,5)$ \quad [Thm \ref{thm:main}(a)]\\
+\bottomrule
+\end{tabular}
+\caption{Selected exhaustive minima of $\varepsilon=DSO-m/\sqrt2$.}\label{tab}
+\end{table}
+
+For the example $n=14$, $m=30$ of~\cite{AAFMR}, we have $(r,s)=(4,4)$. Theorem~\ref{thm:main}(d) gives the lower bound $\varepsilon\ge g(3,4)+g(4,5)\approx0.011530$, but equality would need $n\ge19$. Their candidate with degrees $3^5 5^9$ has $\varepsilon=g(3,5)\approx0.021762$. Whether it is optimal remains open.
+
+\section*{Data and code}
+All scripts (exhaustive search, constructions, numerical checks) are available at \url{https://github.com/markprizmic1-source/preprints}, folder \texttt{diminished-sombor/}.
+
+\begin{thebibliography}{9}
+\bibitem{AAFMR} S.~Akbari, A.~Ali, B.~Furtula, F.~Movahedi, M.~Rahmani Moghadam, Revisiting the diminished Sombor index, \emph{MATCH Commun.\ Math.\ Comput.\ Chem.} \textbf{96} (2026) 611--624.
+\bibitem{MGRF} F.~Movahedi, I.~Gutman, I.~Red\v{z}epovi\'c, B.~Furtula, Diminished Sombor index, \emph{MATCH Commun.\ Math.\ Comput.\ Chem.} \textbf{95} (2026) 141--162.
+\bibitem{AAHA} A.~M.~Alotaibi, A.~M.~Alanazi, T.~S.~Hassan, A.~Ali, On the diminished Sombor index of fixed-order molecular graphs with cyclomatic number at least 3, \emph{MATCH Commun.\ Math.\ Comput.\ Chem.} \textbf{95} (2026) 813--828.
+\bibitem{nauty} B.~D.~McKay, A.~Piperno, Practical graph isomorphism, II, \emph{J.\ Symbolic Comput.} \textbf{60} (2014) 94--112.
+\end{thebibliography}
+\end{document}

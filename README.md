@@ -8,6 +8,7 @@ Mathematics papers with code are in separate repositories:
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums)
 - [wiener-orientations](wiener-orientations) — minimum Wiener index orientations: the Knor–Škrekovski–Tepeh acyclicity conjecture holds for all subcubic graphs of girth ≥ 5, with W_min = |E| + 2τ_w(G) (cubic: 3n/2 + 4·oct(G)) (paper, code, data)
+- [diminished-sombor](diminished-sombor) — minimum diminished Sombor index over connected graphs of given order and size: sharp universal lower bound and exact minima with all extremal graphs in four regimes (open problem of Akbari–Ali–Furtula–Movahedi–Rahmani Moghadam, MATCH 96 (2026)) (paper, code, data)
 - [erdos-195-partial-results](erdos-195-partial-results) — partial results on Erdős Problem #195 (two notes, SAT certificates, Lean files, code)
 
 ## Historical cryptography (47)
