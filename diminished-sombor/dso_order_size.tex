@@ -717,7 +717,15 @@ In this case the extremal mixed edges are of type $(r-1,r+1)$, not $(r,r+1)$. Th
 \paragraph{What remains open.} The regime $n<7r+24$ remains open apart from its top layer $r=n-2$ (Theorem~\ref{thm:dense}); Conjecture~\ref{conj:dense} proposes the answer for $2r\ge n-1$. Our thresholds are not optimized, but this is where Theorems~\ref{thm:main} and~\ref{thm:boundary} stop applying. There the blocks of a ladder or chain no longer fit, and the exhaustive data show minimizers with hub vertices and with several classes of mixed edges. The lower bounds of Theorems~\ref{thm:lb} and~\ref{thm:boundary} remain valid for every $n$, but they are not attained there in general.
 
 \section*{Data and code}
-All scripts (exhaustive search, constructions, numerical checks) are available at \url{https://github.com/markprizmic1-source/preprints}, folder \texttt{diminished-sombor/}.
+All scripts (exhaustive search, constructions, numerical checks) are available at \url{https://github.com/markprizmic1-source/preprints}, folder \texttt{diminished-sombor/}. The checks for the dense regime (Section~\ref{sec:dense}) are in \texttt{code/layer/}:
+\begin{itemize}
+\item the weight lemmas, checked numerically over about $1.6\cdot10^9$ quadruples $(n,q,a,b)$;
+\item the per-pair loss bounds of Theorem~\ref{thm:linear};
+\item the two centred identities, on random graphs;
+\item exhaustive checks of the quadratic inequality for $n\le10$;
+\item the minimum sigma index for $n\le11$;
+\item simulated annealing on the true excess for $n\le40$.
+\end{itemize}
 
 \begin{thebibliography}{9}
 \bibitem{AAFMR} S.~Akbari, A.~Ali, B.~Furtula, F.~Movahedi, M.~Rahmani Moghadam, Revisiting the diminished Sombor index, \emph{MATCH Commun.\ Math.\ Comput.\ Chem.} \textbf{96} (2026) 611--624.
