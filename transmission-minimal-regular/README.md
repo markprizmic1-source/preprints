@@ -42,9 +42,7 @@ By the Moore-type bound plus explicit graphs (`data/ideal_*.g6`; all checked by 
 | cubic | 28, 30, 32, 34, 38 | n(4n−37)/2 = 1050, 1245, 1456, 1683, 2185 |
 | cubic | 36 | 1928 (attained only at diameter 5; see `sat/independent/`) |
 | quartic | 16, 17 | 210, 247 (exhaustive: 8,037,418 and 86,221,634 graphs) |
-| quartic | 19 ≤ n ≤ 38, 40 | n(3n−23)/2 (new girth-5 diameter-3 graphs at n = 38, 40) |
-| quartic | 41 | 2050 (Allwright's graphs 3–6) |
-| quartic | 39 | 1833 or 1834 (open; see below) |
+| quartic | 19 ≤ n ≤ 41 | n(3n−23)/2 (new girth-5 diameter-3 graphs at n = 38, 39, 40) |
 
 ## Chemical graphs (survey Conjecture 2)
 **Every chemical graph (maximum degree ≤ 4) with minimum Wiener index on n vertices is 4-regular, for every n with 5 ≤ n ≤ 41.** (Corollary in the paper.)
@@ -54,8 +52,8 @@ By the Moore-type bound plus explicit graphs (`data/ideal_*.g6`; all checked by 
 
 The analogous statement holds for maximum degree 3 and even n with 24 ≤ n ≤ 38.
 
-## Open: quartic n = 39 (possible second counterexample)
-Quartic graphs of girth 5 and diameter 3 exist on 38, 40 and 41 vertices (`data/ideal_r4_n38.g6`, `data/ideal_r4_n40.g6`, `data/allwright_r4_n41.g6`). On 39 vertices we found only a girth-5, diameter-4 graph with W = 1834 = W* + 1 (`data/quartic39_W1834.g6`). If no girth-5 diameter-3 quartic graph on 39 vertices exists, then (r, n) = (4, 39) is a second counterexample to Conjecture 4.5. Status: thousands of local-search runs and constructions found none. The max-root cube-and-conquer encoding has 1455 orbit cubes for quartic graphs, and the 200 cubes with K = 7 are all UNSAT. The rest (each cube takes minutes to hours) was not completed.
+## Quartic n = 39: not a counterexample
+Local search and constructions found only a diameter-4 graph (W = 1834 = W* + 1, `data/quartic39_W1834.g6`), which made n = 39 look like a second counterexample. Max-root cube-and-conquer (`sat/quartic39/`, 1455 orbit cubes) settled it: the last K = 7 cube (cube 1454) is SAT, giving a girth-5, diameter-3 quartic graph with W = 1833 = W* (`data/ideal_r4_n39.g6`). So Conjecture 4.5 holds for r = 4 at every 19 ≤ n ≤ 41.
 
 ## Code
 - `code/anneal.c`: simulated annealing for minimum Wiener index among r-regular graphs.

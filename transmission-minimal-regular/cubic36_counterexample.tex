@@ -39,7 +39,7 @@ The proof has two parts.
 \item A symmetry-reduced satisfiability computation shows that neither kind of graph exists. The computation splits into $169$ cases. It was carried out with two independently written encodings, and the main result was checked three times.
 \end{itemize}
 
-We also show that cubic graphs of girth at least $7$ and diameter $4$ exist on exactly $24,26,28,30,32,34$ and $38$ vertices, so $36$ is a gap in this spectrum. As further consequences we determine the minimum Wiener index of cubic graphs on $n\in\{28,\dots,38\}$ vertices and of quartic graphs on $19\le n\le38$, $n=40$ and $n=41$ vertices, extending OEIS A395986 and A395988. We also verify a related conjecture of the same authors on chemical graphs for all $5\le n\le41$.
+We also show that cubic graphs of girth at least $7$ and diameter $4$ exist on exactly $24,26,28,30,32,34$ and $38$ vertices, so $36$ is a gap in this spectrum. As further consequences we determine the minimum Wiener index of cubic graphs on $n\in\{28,\dots,38\}$ vertices and of quartic graphs on $19\le n\le41$ vertices, extending OEIS A395986 and A395988. We also verify a related conjecture of the same authors on chemical graphs for all $5\le n\le41$.
 \end{abstract}
 
 \section{Introduction}
@@ -73,7 +73,7 @@ A cubic graph of girth at least $7$ and diameter at most $4$ on $n$ vertices exi
 
 The lower bound $24$ comes from the McGee graph, the unique $(3,7)$-cage~\cite{McGee}. The upper bound $38$ comes from Buset's theorem that a cubic graph of diameter $4$ has at most $38$ vertices~\cite{Buset}. The order $36$ is the only gap.
 
-Theorem~\ref{thm:spectrum} also gives the exact minimum Wiener index of cubic graphs for all even $n$ with $24\le n\le38$. The analogous search for quartic graphs gives the minimum for $19\le n\le 38$ and $n=40$. Together with the Allwright graphs~\cite{Allwright} this answers part of Problem~11 of~\cite{KST}, and it verifies Conjecture~2 of~\cite{KST} on chemical graphs in a range of orders that was previously open (Section~\ref{sec:values}).
+Theorem~\ref{thm:spectrum} also gives the exact minimum Wiener index of cubic graphs for all even $n$ with $24\le n\le38$. The analogous search for quartic graphs gives the minimum for $19\le n\le 41$. Together with the Allwright graphs~\cite{Allwright} this answers part of Problem~11 of~\cite{KST}, and it verifies Conjecture~2 of~\cite{KST} on chemical graphs in a range of orders that was previously open (Section~\ref{sec:values}).
 
 \section{A Moore-type lower bound}\label{sec:moore}
 All graphs are finite, simple and connected. For a vertex $v$ write $B_k(v)$ for the ball of radius $k$ around $v$ and $\Tr(v)=\sum_u d(u,v)$ for its transmission, so that $\W(G)=\frac12\sum_v\Tr(v)$. For $r\ge3$ let
@@ -292,9 +292,9 @@ n & 24 & 26 & 28 & 30 & 32 & 34 & 36 & 38\\\hline
 \min\W & 708 & 871 & 1050 & 1245 & 1456 & 1683 & \mathbf{1928} & 2185
 \end{array}
 \]
-For $n\ne36$ this equals $n(4n-37)/2$. The minimum Wiener index of connected quartic graphs on $n$ vertices equals $n(3n-23)/2$ for $19\le n\le38$ and $n=40$, which gives $323,370,420,\dots,1729$ and $1940$, and it equals $2050$ for $n=41$. For $n=39$ it is $1833$ or $1834$.
+For $n\ne36$ this equals $n(4n-37)/2$. The minimum Wiener index of connected quartic graphs on $n$ vertices equals $n(3n-23)/2$ for $19\le n\le41$, which gives $323,370,420,\dots,1940,2050$.
 \end{theorem}
-The values for cubic $n\le26$ and quartic $n\le18$ were known~\cite{KST19,MW}. The new entries extend OEIS A395986 by $a(14),\dots,a(19)$ and A395988 by $a(19),\dots,a(38)$, $a(40)$ and $a(41)$. For $n=41$ the minimum is attained by Allwright's graphs 3--6~\cite{Allwright}, whose average distance is $2.5$.
+The values for cubic $n\le26$ and quartic $n\le18$ were known~\cite{KST19,MW}. The new entries extend OEIS A395986 by $a(14),\dots,a(19)$ and A395988 by $a(19),\dots,a(41)$. For $n=41$ the minimum is attained by Allwright's graphs 3--6~\cite{Allwright}, whose average distance is $2.5$.
 
 \paragraph{Chemical graphs.} A \emph{chemical graph} is a connected graph of maximum degree at most $4$. Knor, \v{S}krekovski and Tepeh conjectured that for $n\ge5$, every chemical graph on $n$ vertices with minimum Wiener index is $4$-regular~\cite[Conjecture~2]{KST}. They proved that such a graph has at most three vertices of degree less than $4$~\cite{KST19}.
 
@@ -309,7 +309,7 @@ Similarly, for every even $n$ with $24\le n\le38$, every graph of maximum degree
 \begin{proof}
 Lemma~\ref{lem:moore} applies to all graphs with $\Delta\le r$.
 
-\emph{Quartic case, $17<n\le53$.} A vertex $v$ of degree at most $3$ has $|B_1(v)|\le4$ and $|B_2(v)|\le13$, so $\Tr(v)-\Tr^*\ge5$ by~\eqref{eq:defect}. Each neighbour $u$ of $v$ has $|B_2(u)|\le16$, so $\Tr(u)-\Tr^*\ge1$. Hence $\W\ge\W^*(4,n)+3$. Quartic graphs with $\W\le\W^*+1$ exist for all orders $19\le n\le41$: for $n=39$ one with $\W=1834=\W^*+1$ (girth $5$, diameter $4$; \texttt{data/quartic39\_W1834.g6}), and for every other order graphs attaining $\W^*$ (for $n=38,40$ these are new: \texttt{data/ideal\_r4\_n38.g6}, \texttt{data/ideal\_r4\_n40.g6}). For $n\le15$, quartic graphs of diameter $2$ exist and the bound with $D=2$ applies.
+\emph{Quartic case, $17<n\le53$.} A vertex $v$ of degree at most $3$ has $|B_1(v)|\le4$ and $|B_2(v)|\le13$, so $\Tr(v)-\Tr^*\ge5$ by~\eqref{eq:defect}. Each neighbour $u$ of $v$ has $|B_2(u)|\le16$, so $\Tr(u)-\Tr^*\ge1$. Hence $\W\ge\W^*(4,n)+3$. Quartic graphs attaining $\W^*$ exist for all orders $19\le n\le41$ (for $n=38,39,40$ these are new: \texttt{data/ideal\_r4\_n3[89].g6}, \texttt{data/ideal\_r4\_n40.g6}; the one on $39$ vertices was found by the SAT search of Section~\ref{sec:sat}, adapted to $r=4$). For $n\le15$, quartic graphs of diameter $2$ exist and the bound with $D=2$ applies.
 
 \emph{Cubic case, $22<n\le46$.} A vertex of degree at most $2$ gives $\Tr(v)-\Tr^*\ge1+3+7$, so $\W\ge\W^*(3,n)+6$. By Theorem~\ref{thm:values}, cubic graphs with $\W\le\W^*+2$ exist for every even $n$ with $24\le n\le38$.
 
@@ -338,7 +338,7 @@ Is the minimum Wiener index of $r$-regular graphs on $n$ vertices always attaine
 \begin{question}
 Does Conjecture~\ref{conj} fail for infinitely many $(r,n)$? Natural candidates are orders strictly below $n(r,D)$ at which no $r$-regular graph of girth at least $2D-1$ and diameter $D$ exists.
 \begin{itemize}
-\item Quartic graphs of girth $5$ and diameter $3$ exist on $38$, $40$ and $41$ vertices. If none exists on $39$ vertices, then $(r,n)=(4,39)$ is a second counterexample, with minimum $1834$ attained at diameter $4$. Extensive local search and constructions found none. A cube-and-conquer SAT search (1455 orbit cubes, rooted as in Section~\ref{sec:sat}) showed the 200 cubes with $K=7$ to be unsatisfiable, but the remaining cubes are out of reach of our resources.
+\item Quartic graphs of girth $5$ and diameter $3$ exist on every order $19\le n\le41$, so the conjecture holds for $r=4$ in this range. For $n=39$, local search found only diameter-$4$ graphs (best $\W=1834$); the diameter-$3$ graph was found by cube-and-conquer (1455 orbit cubes), in the last of the 910 cubes with $K=7$, after $892$ other cubes with $K=7$ had been shown unsatisfiable. Such orders can look like counterexamples to heuristic search and still satisfy the conjecture.
 \item For cubic graphs on $40\le n\le 56$, the minimum possible diameter is $5$, while girth $9$ needs at least $58$ vertices.
 \end{itemize}
 \end{question}
@@ -420,7 +420,7 @@ esP??CA?_??@?A?AAG?_??O??@??B??????P??AO??A?c?_??@????a@???GOC??
 ???A?_???G@???O???CG?O??_???G_H?g????__A????c??_??A?CO?
 \end{verbatim}}
 
-The quartic graphs are in \texttt{data/ideal\_r4\_n*.g6}, \texttt{data/allwright\_r4\_n41.g6}, \texttt{data/quartic39\_W1834.g6} and \texttt{data/quartic1[678]*.g6}.
+The quartic graphs are in \texttt{data/ideal\_r4\_n*.g6}, \texttt{data/allwright\_r4\_n41.g6}, \texttt{data/quartic39\_W1834.g6} (diameter $4$) and \texttt{data/quartic1[678]*.g6}.
 
 \begin{thebibliography}{99}
 \bibitem{AFY} I.~Alegre, M.~A.~Fiol, J.~L.~A.~Yebra, Some large graphs with given degree and diameter, \emph{J.\ Graph Theory} \textbf{10} (1986) 219--224.
