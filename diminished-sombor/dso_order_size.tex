@@ -428,6 +428,78 @@ so such a graph has $\varepsilon\ge M_2\,g(r,r+1)$. For $r=n-2$ this is the valu
 If $2r\ge n-1$ and $M_2(n,r,s)>0$, then $DSO_{\min}(m,n)=m/\sqrt2+M_2(n,r,s)\,g(r,r+1)$.
 \end{conjecture}
 
+\subsection*{The layer $r=n-3$}
+We prove Conjecture~\ref{conj:dense} for the second layer. Here $2m=(n-3)n+s$ with $s$ even, the complement $H=\overline G$ has $\sum_v h_v=2n-s$, and
+\[
+M_2=\max\{\,s(n-1-s),\ (n-s)(s-2)\,\}.
+\]
+Write $c=g(n-3,n-2)$ and, for complementary degrees $0\le a<b\le n-2$, $W(a,b)=g(n-1-b,\,n-1-a)/c$. This is the cost of a mixed edge of $G$ whose ends have complementary degrees $a$ and $b$, measured in units of $c$. Note $W(1,2)=1$.
+
+\begin{lemma}\label{lem:quadw}
+Let $n\ge6$ and $0\le a<b\le n-2$.
+\begin{enumerate}
+\item[(i)] If $a+b\ge4$, then $W(a,b)>(b-a)^2$.
+\item[(ii)] If $a=0$ and $b\le3$, then $W(0,b)\ge b^2\bigl(1-\frac2{n-2}\bigr)$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Put $S=a+b$, $D=b-a$ and $M=2n-2-S\ge3$. Then $\kappa(n-1-b,n-1-a)=D/M$ and $\kappa(n-3,n-2)=1/(2n-5)=1/(M+S-3)$. By~\eqref{eq:g} and $\varphi(t)=t/(1+\sqrt{1+t})$,
+\[
+W(a,b)=D^2\Bigl(\frac{M+S-3}{M}\Bigr)^2\cdot\frac{1+\sqrt{1+(2n-5)^{-2}}}{1+\sqrt{1+D^2/M^2}}.
+\]
+The last factor is at least $2/(1+\sqrt{1+D^2/M^2})\ge1/(1+D^2/(4M^2))$.
+
+(i) If $S\ge4$, the middle factor is at least $1+2(S-3)/M$, so it suffices that $8(S-3)M>D^2$. If $S\ge n$, then $D\le 2(n-2)-S<M$ and $8(S-3)\ge 8(n-3)>2n-2-S=M$, so $8(S-3)M>M^2>D^2$. If $4\le S<n$, then $M>n-2$, $D\le S$ and $S-3\ge S/4$, so $8(S-3)M\ge 2S(n-1)>S^2\ge D^2$.
+
+(ii) Here $S=b\le3$. For $b=1$ the middle factor is $(1-\frac2{2n-3})^2\ge1-\frac4{2n-3}$ and the last is at least $1-\frac1{4(2n-3)^2}$. Their product is at least $1-\frac2{n-2}$, because $\frac2{n-2}-\frac4{2n-3}=\frac2{(n-2)(2n-3)}$. For $b=2$ the two factors are at least $1-\frac1{n-2}$ and $1-\frac1{(n-2)^2}$. For $b=3$ the middle factor is $1$ and the last is at least $1-\frac9{4(2n-5)^2}$. In each case the product is at least $1-\frac2{n-2}$.
+\end{proof}
+
+\begin{lemma}\label{lem:quadQ}
+Let $H$ be a graph on $n$ vertices with degrees $h_v\le n-2$, $\sum_vh_v=2n-s$, and $z$ isolated vertices. Then
+\[
+Q(H):=\sum_{uv\notin E(H)}(h_u-h_v)^2\ \ge\ M_2+(2n-2)z .
+\]
+\end{lemma}
+\begin{proof}
+Put $y_v=h_v-1$ and $p=n-s=\sum_vy_v$. Expanding $\sum_{u<v}(y_u-y_v)^2=n\sum y_v^2-p^2$ and $\sum_{uv\in E(H)}(y_u-y_v)^2=\sum_vh_vy_v^2-2\sum_{uv\in E(H)}y_uy_v$ gives
+\begin{equation}\label{eq:Qid}
+Q(H)=\sum_v(n-h_v)\,y_v^2-p^2+2\!\!\sum_{uv\in E(H)}\!\!y_uy_v .
+\end{equation}
+Every edge of $H$ joins vertices with $y\ge0$, so the last sum is at least $e_H(Y)$, where $Y=\{v:y_v\ge1\}$. Let $Z$ be the set of isolated vertices of $H$; each contributes $n$ to the first sum. For $v\notin Z$ we have $0\le y_v\le n-3$ and
+\[
+(n-h_v)y_v^2=(n-2)y_v+D(y_v),\qquad D(y)=y(y-1)(n-2-y)\ge0 .
+\]
+Since $\sum_{v\notin Z}y_v=p+z$, we get
+\begin{equation}\label{eq:Qlow}
+Q(H)\ \ge\ zn+(n-2)(p+z)-p^2+\sum_{v\in Y}D(y_v)+2e_H(Y).
+\end{equation}
+Dropping the last two terms gives $Q\ge p(n-2-p)+(2n-2)z=(n-s)(s-2)+(2n-2)z$.
+
+For the other bound, the edges of $H$ that leave $Y$ end at vertices with $h=1$, of which there are $n-z-|Y|$. Hence $2e_H(Y)\ge\sum_{v\in Y}h_v-(n-z-|Y|)=2|Y|+p+2z-n$. Also $D(y)\ge2(y-1)$ for $1\le y\le n-3$: this is an equality at $y=1$, and for $y\ge2$ it reads $y(n-2-y)\ge2$. So $\sum_{Y}D(y_v)\ge2(p+z)-2|Y|$. Substituting in~\eqref{eq:Qlow},
+\[
+Q(H)\ \ge\ p(n+1-p)-n+(2n+2)z=s(n-1-s)+(2n+2)z. \qedhere
+\]
+\end{proof}
+
+\begin{theorem}\label{thm:layer3}
+Let $n\ge6$, $r=n-3$, and let $s$ be even with $2\le s\le n-1$. Then
+\[
+DSO_{\min}(m,n)=\frac{m}{\sqrt2}+\max\{s(n-1-s),\,(n-s)(s-2)\}\;g(n-3,n-2).
+\]
+So Conjecture~\ref{conj:dense} holds for $r=n-3$.
+\end{theorem}
+\begin{proof}
+\emph{Lower bound.} For $n\le11$ this is the exhaustive computation below. Let $n\ge12$, let $G\in\mathcal G_{m,n}$ and $H=\overline G$. Then $h_v\le n-2$ because $G$ is connected. Every pair not in $E(H)$ is an edge of $G$, and edges of $G$ whose ends have equal degree cost nothing. By Lemma~\ref{lem:quadw}, $W(h_u,h_v)\ge(h_u-h_v)^2$ for every edge of $G$, except for edges from an isolated vertex of $H$ to a vertex with $h\in\{1,2,3\}$, where the loss is at most $\frac2{n-2}h^2\le\frac6{n-2}h$. Hence, by Lemma~\ref{lem:quadQ},
+\[
+\frac{\varepsilon(G)}{c}\ \ge\ Q(H)-\frac{6z}{n-2}\sum_vh_v\ \ge\ M_2+z\Bigl(2n-2-\frac{12n}{n-2}\Bigr)\ \ge\ M_2 ,
+\]
+since $(2n-2)(n-2)\ge12n$ for $n\ge9$.
+
+\emph{Constructions.} Let $U$ be a set of $s$ vertices and $L$ the other $n-s$. If $3s\le2n$, take for $H$ a disjoint union of $s/2$ paths, each with both ends in $U$ and at least one inner vertex, and cycles on the rest of $L$ (cycles can be avoided by lengthening the paths). Then $h=1$ on $U$, $h=2$ on $L$, and $e_H(L,U)=s$. If $3s>2n$, take $n-s$ paths $u\,\ell\,u'$ with $\ell\in L$, together with a perfect matching on the remaining $3s-2n$ vertices of $U$ (an even number). Then $e_H(L,U)=2(n-s)$. In both cases $\Delta(H)\le2$, so $G=\overline H$ is connected, and the mixed edges of $G$ are the $s(n-s)-e_H(L,U)=M_2$ pairs between $U$ and $L$ that are not in $H$. Each has type $(n-3,n-2)$.
+\end{proof}
+
+The proof shows more: with $W$ replaced by $(b-a)^2$, the problem becomes the purely combinatorial inequality of Lemma~\ref{lem:quadQ}. We checked numerically that $Q(\overline G)\ge M_2$ also holds for every connected graph $G$ in the layers $r=n-4$ ($7\le n\le10$) and $r=n-5$ ($9\le n\le10$). This suggests the same route for the remaining layers.
+
 For $n\le11$ there are 101 pairs $(n,m)$ in the open range with $M_2>0$. The formula $M_2\,g(r,r+1)$ equals the exhaustive minimum in 96 of them, including every pair with $2r\ge n-1$ (script \texttt{dense.py}). For $n=12,13,14$ we also enumerated all complements $H$ with $k\le17$, $15$, $14$ edges respectively (program \texttt{dense\_comp.c}; this covers the layers $r\ge n-4$, $r\ge n-3$, $r\ge n-3$). All 40 non-regular cases agree with Conjecture~\ref{conj:dense}, and the 17 cases with $r=n-2$ have a unique minimizer, as Theorem~\ref{thm:dense} requires (\texttt{data/dense\_complement\_n12\_14.txt}). The five exceptions, $(n,m)\in\{(9,15),(10,16),(11,18),(11,23),(11,24)\}$, all have $r\le4<(n-1)/2$; there chains and hubs of three degrees do better, much as in the sparser cases of Theorems~\ref{thm:main} and~\ref{thm:boundary}.
 
 \section{Computations}
