@@ -1,0 +1,110 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Minimum Wiener index orientations and reachability}
+\author{Mark Vladimir Prizmic\\ \small\texttt{markvprizmic@alumni.ucla.edu}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For an orientation $D$ of a graph $G$, let $W(D)$ be the sum of the directed distances over all ordered pairs, with unreachable pairs counting $0$. Let $W_{\min}(G)$ be the minimum of $W(D)$ over all orientations. Knor, \v{S}krekovski and Tepeh conjectured that $W_{\min}(G)$ is always attained by an acyclic orientation (Conjecture~16 of their 2023 survey).
+
+Let $R(D)$ be the number of ordered pairs $(u,v)$, $u\ne v$, such that $v$ is reachable from $u$, and let $R_{\min}(G)$ be its minimum over orientations. We observe three facts:
+\begin{itemize}
+\item every orientation minimizing $R$ is acyclic;
+\item $W(D)\ge 2R(D)-|E|$, with equality iff every reachable pair is at distance at most $2$;
+\item consequently, if $W_{\min}(G)=2R_{\min}(G)-|E|$, then \emph{every} orientation attaining $W_{\min}(G)$ is acyclic.
+\end{itemize}
+By computer, the identity $W_{\min}=2R_{\min}-|E|$ holds for every connected graph on at most $9$ vertices, for the first $6\cdot10^6$ of the $1.17\cdot10^7$ connected graphs on $10$ vertices, and for every connected subcubic graph on at most $14$ vertices. So the strong form of the conjecture holds for all these graphs. The identity fails for every graph of chromatic number at least $4$ and girth at least $6$; such graphs are the natural place to look for counterexamples.
+\end{abstract}
+
+\section{Definitions}
+Let $G$ be a simple graph with $m$ edges and let $D$ be an orientation. Write $u\rightsquigarrow v$ if there is a directed path from $u$ to $v$, and $d_D(u,v)$ for its length. Put
+\[
+W(D)=\sum_{u\rightsquigarrow v,\;u\neq v} d_D(u,v),\qquad R(D)=\bigl|\{(u,v):u\ne v,\ u\rightsquigarrow v\}\bigr|.
+\]
+Call $D$ \emph{short} if $d_D(u,v)\le2$ whenever $u\rightsquigarrow v$. Let $W_{\min}(G)$ and $R_{\min}(G)$ be the minima over all $2^m$ orientations.
+
+\section{Results}
+
+\begin{lemma}\label{lem:acyclic}
+If $D$ contains a directed cycle, there is an acyclic orientation $D'$ with $R(D')<R(D)$. In particular, every orientation attaining $R_{\min}(G)$ is acyclic.
+\end{lemma}
+\begin{proof}
+Let $K$ be a strong component of $D$ with $|K|\ge2$; then $|K|\ge3$. Let $D'$ be obtained by reorienting the edges of $G[K]$ acyclically and keeping all other arcs.
+
+Suppose $a\rightsquigarrow b$ in $D'$ via a path $P$. If $P$ avoids the arcs inside $K$, it is a path of $D$. Otherwise let $k_1$ be the first and $k_2$ the last vertex of $P$ in $K$. The segments $a\rightsquigarrow k_1$ and $k_2\rightsquigarrow b$ use no arc inside $K$, so they are paths of $D$. In $D$ we also have $k_1\rightsquigarrow k_2$, because $K$ is strongly connected. Hence $a\rightsquigarrow b$ in $D$.
+
+So every reachable pair of $D'$ is reachable in $D$. Moreover $D$ has all $|K|(|K|-1)$ ordered pairs inside $K$ reachable, whereas $D'$ has at most $|K|(|K|-1)/2$ of them. Repeating over the strong components gives an acyclic orientation.
+\end{proof}
+
+\begin{lemma}\label{lem:WR}
+For every orientation $D$, $W(D)\ge 2R(D)-m$, with equality iff $D$ is short.
+\end{lemma}
+\begin{proof}
+The pairs at distance $1$ are exactly the $m$ arcs. Every other reachable pair is at distance at least $2$.
+\end{proof}
+
+\begin{theorem}\label{thm:main}
+For a graph $G$ the following are equivalent:
+\begin{enumerate}
+\item[(i)] $W_{\min}(G)=2R_{\min}(G)-m$;
+\item[(ii)] some orientation attaining $R_{\min}(G)$ is short.
+\end{enumerate}
+If they hold, then every orientation attaining $W_{\min}(G)$ is acyclic, short, and attains $R_{\min}(G)$. In particular, Conjecture~16 of~\cite{KST} holds for $G$ in the strong form ``all minimum orientations are acyclic''.
+\end{theorem}
+\begin{proof}
+If $D^*$ attains $R_{\min}$ and is short, then by Lemma~\ref{lem:WR}, $W(D^*)=2R_{\min}-m$. For every $D$, $W(D)\ge2R(D)-m\ge2R_{\min}-m$. Hence (ii) implies (i).
+
+Conversely, assume (i) and let $D$ attain $W_{\min}$. Then $2R_{\min}-m=W(D)\ge2R(D)-m\ge 2R_{\min}-m$. So $R(D)=R_{\min}$ and equality holds in Lemma~\ref{lem:WR}, i.e.\ $D$ is short. This gives (ii), and $D$ is acyclic by Lemma~\ref{lem:acyclic}.
+\end{proof}
+
+\begin{remark}
+For bipartite $G$, orienting every edge from one side to the other gives $R=W=m$, so the theorem applies trivially. For subcubic graphs of girth at least $5$, the main theorem of~\cite{P} gives a short orientation with $W=m+2\tau_w(G)$, where $\tau_w$ is a weighted odd cycle transversal number. Combined with the lower bound proved there, this shows that (i) holds for that class too.
+\end{remark}
+
+\begin{proposition}\label{prop:obstr}
+If $\chi(G)\ge4$ and $G$ has girth at least $6$, then no orientation of $G$ is short. Hence $W_{\min}(G)\ge 2R_{\min}(G)-m+1$, and (i) fails.
+\end{proposition}
+\begin{proof}
+By the Gallai--Roy theorem, every orientation $D$ contains a directed path $v_1\to v_2\to v_3\to v_4$. If $d_D(v_1,v_4)\le 2$, then either $v_1v_4\in E$, giving a cycle of length $4$, or $v_1\to w\to v_4$ for some $w$. If $w\notin\{v_2,v_3\}$, this gives a closed walk of length $5$ and hence a cycle of length at most $5$. If $w=v_2$ or $w=v_3$, it gives a triangle. Each case contradicts girth at least $6$, so $d_D(v_1,v_4)=3$.
+\end{proof}
+
+So any counterexample to the identity must have $\chi\ge4$ or girth at most $5$. In particular, Proposition~\ref{prop:obstr} does not apply to subcubic graphs other than $K_4$, since they are $3$-colourable by Brooks' theorem.
+
+\section{Computations}
+We used two branch-and-bound programs, both reading graph6 from \texttt{geng}~\cite{nauty}. One computes $W_{\min}$ over all orientations, using the bound $W\ge m+2\cdot\#\{\text{reachable non-arc pairs}\}$ for partial orientations. The other computes $R_{\min}$ over acyclic orientations, which suffices by Lemma~\ref{lem:acyclic}.
+\begin{enumerate}
+\item $W_{\min}(G)=2R_{\min}(G)-m$ for every connected graph on at most $9$ vertices ($261{,}080$ graphs on $9$ vertices) and for every connected subcubic graph on at most $14$ vertices ($262{,}044$ on $14$ vertices). A run over all $1.17\cdot10^7$ connected graphs on $10$ vertices has found no exception in the first $6\cdot10^6$; it is still running.
+\item No connected graph on at most $9$ vertices, and no connected subcubic graph on at most $12$ vertices, has a cyclic orientation attaining $W_{\min}$. This was checked independently by a search that looks for a cyclic orientation with $W=W_{\min}$.
+\item For every connected subcubic graph on at most $10$ vertices, \emph{every} orientation attaining $R_{\min}$ is short.
+\item The identity also holds for the $17$ graphs of girth $5$ on $15$ vertices for which the girth-$5$ formula of~\cite{P} fails.
+\end{enumerate}
+
+\begin{conjecture}
+Every orientation of a connected subcubic graph that attains $R_{\min}$ is short. Consequently, for every connected subcubic graph, $W_{\min}=2R_{\min}-m$, and every minimum Wiener index orientation is acyclic.
+\end{conjecture}
+
+\begin{remark}
+A natural proof strategy is local exchange: if an acyclic orientation has a pair at distance $3$, find a move that decreases $R$. For subcubic graphs on at most $8$ vertices, for every acyclic orientation $D$ and every directed path $u\to x\to y\to z$ with $d_D(u,z)=3$, at least one of seven local moves strictly decreases $R$. The moves are: making $x$ or $y$ a source or a sink, reversing $xy$, making $u$ a sink, or making $z$ a source. A partial run on $9$ vertices ($2.1$ million instances) found no exception. No set of at most four of these moves works in all cases. On $8$ vertices, a fixed convex combination of the seven moves has negative average effect in every case (found by linear programming). This fails on $9$ vertices, so a simple averaging argument over these moves does not suffice. A proof by local exchange would need either larger moves or a case analysis that adapts to the structure.
+\end{remark}
+
+\begin{thebibliography}{9}
+\bibitem{KST} M.~Knor, R.~\v{S}krekovski, A.~Tepeh, Selected topics on Wiener index, \emph{Ars Math.\ Contemp.} (2024); arXiv:2303.11405.
+\bibitem{KST16} M.~Knor, R.~\v{S}krekovski, A.~Tepeh, Some remarks on Wiener index of oriented graphs, \emph{Appl.\ Math.\ Comput.} \textbf{273} (2016) 631--636.
+\bibitem{P} M.~V.~Prizmic, Minimum Wiener index orientations of subcubic graphs of girth at least five, preprint (2026).
+\bibitem{nauty} B.~D.~McKay, A.~Piperno, Practical graph isomorphism, II, \emph{J.\ Symbolic Comput.} \textbf{60} (2014) 94--112.
+\end{thebibliography}
+\end{document}
