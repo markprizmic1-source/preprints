@@ -1,6 +1,6 @@
 # The minimum diminished Sombor index of connected graphs with given order and size
 
-Mark Vladimir Prizmic, preprint, December 2026 (v3.8: double chains and bridges added; complete solution for n ≥ 4r+10). [PDF](dso_order_size.pdf) · [LaTeX source](dso_order_size.tex)
+Mark Vladimir Prizmic, preprint, December 2026 (v3.9: double chains and bridges added; complete solution for n ≥ 4r+10). [PDF](dso_order_size.pdf) · [LaTeX source](dso_order_size.tex)
 
 ## Problem
 The diminished Sombor index is DSO(G) = Σ_{uv∈E} √(d_u² + d_v²)/(d_u + d_v).
@@ -28,8 +28,8 @@ Write 2m = rn + s with 0 ≤ s < n (so r ≥ 3), and let g(a,b) = √(a²+b²)/(
   - The exception is r = 3, s ∈ {1,4}. There the minimum is 4g(3,4) for every n, attained exactly by the "hubs" (the degree-4 vertices form a K_s).
 - **Corollary 6: complete solution for n ≥ 4r+10** (was n ≥ 7r+24 before v3.7). For n ≥ 4r+10 the minimum and all extremal graphs are determined for every m, so the problem of Akbari et al. is solved for all m ≤ n(n−10)/8. Only n < 4r+10 remains open (apart from the dense results below).
 - **New in v3.8 (Theorem 7): bridges.** An (x,y)-bridge is two nearly regular blocks of degrees x and y joined by a single edge.
-  - (a) r even ≥ 8, 2 ≤ s ≤ r, n ≤ 3r+2+s: DSO − m/√2 ≥ g(r−1, r+1), with equality exactly for (r−1, r+1)-bridges. They exist iff n ≥ 2r+2+s and n ≡ s+2 (mod 4). This is the range just below the chain of Theorem 3(d).
-  - (b) r odd ≥ 7, n−r+1 ≤ s ≤ 3r+9 (no pair, no chain): DSO − m/√2 ≥ g(r, r+2), equality exactly for (r, r+2)-bridges, which exist iff s ≥ 2r+8 and s ≡ 2 (mod 4).
+  - (a) r even ≥ 6, 2 ≤ s ≤ r, n ≤ 3r+2+s: DSO − m/√2 ≥ g(r−1, r+1), with equality exactly for (r−1, r+1)-bridges. They exist iff n ≥ 2r+2+s and n ≡ s+2 (mod 4). This is the range just below the chain of Theorem 3(d).
+  - (b) r odd ≥ 5, n−r+1 ≤ s ≤ 3r+9 (no pair, no chain): DSO − m/√2 ≥ g(r, r+2), equality exactly for (r, r+2)-bridges, which exist iff s ≥ 2r+8 and s ≡ 2 (mod 4).
   - A single "long" mixed edge beats two short ones: g(r−1,r) + g(r,r+1) < g(r−1,r+1) < 2g(r−1,r) + 2g(r,r+1).
   - The optimal (14,30) graph below is the (3,5)-bridge (r = 4). For r = 4 the bound itself can fail: at (n,m) = (13,27) a hub graph 3⁵4¹5⁷ has excess g(3,4)+3g(4,5) < g(3,5). An exhaustive search of all 2.3·10⁹ connected (12,25)-graphs finds the (3,5)-bridge as the unique minimizer.
   - Checks: `code/bridgeineq.py` (the inequalities, R ≤ 2000), `code/blockenum.py` (independent block-structure enumeration: only bridges survive for R = 6, …, 16), `code/hub13.py`.
