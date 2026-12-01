@@ -1,0 +1,141 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{The minimum Wiener index of cubic graphs on 36 vertices\\ is not attained at the minimum diameter}
+\author{Mark Vladimir Prizmic\\ \small\texttt{markvprizmic@alumni.ucla.edu}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Knor, \v{S}krekovski and Tepeh conjectured that, among all $r$-regular graphs on $n$ vertices, the minimum Wiener index is attained by a graph of minimum possible diameter (Ars Math.\ Contemp.\ 11 (2016), Conjecture~4.5; Conjecture~9 in their 2023 survey). We show that this fails for cubic graphs on $36$ vertices.
+
+The minimum possible diameter of a cubic graph on $36$ vertices is $4$. We exhibit a cubic graph on $36$ vertices of diameter $5$ and girth $7$ with Wiener index $1928$. Every cubic graph on $36$ vertices of diameter $4$ has Wiener index at least $1929$. The last statement rests on two ingredients: a short counting argument, which shows that a diameter-$4$ graph with smaller index would have girth at least $7$, and a SAT computation showing that no cubic graph on $36$ vertices has girth at least $7$ and diameter $4$.
+
+Along the way we determine the minimum Wiener index of cubic graphs on $n\in\{28,30,32,34,38\}$ vertices and of quartic graphs on $19\le n\le37$ and $n=41$ vertices. These extend OEIS A395986 and A395988.
+\end{abstract}
+
+\section{A Moore-type lower bound}
+For a connected graph $G$ write $W(G)=\sum_{\{u,v\}}d(u,v)$ and $T(v)=\sum_u d(u,v)$, so that $W=\frac12\sum_vT(v)$. For $r\ge3$ let $M_k=1+r\sum_{i=0}^{k-1}(r-1)^i$ be the Moore bound for the ball of radius $k$.
+
+\begin{lemma}\label{lem:moore}
+Let $G$ be $r$-regular on $n$ vertices, and let $D\ge2$ satisfy $M_{D-1}<n$. Then
+\[
+W(G)\ \ge\ W^*(r,n):=\frac n2\Bigl(\sum_{i=1}^{D-1}i\,r(r-1)^{i-1}+D\,(n-M_{D-1})\Bigr).
+\]
+Equality holds iff $G$ has girth at least $2D-1$ and diameter $D$. More precisely, writing $B_k(v)$ for the ball of radius $k$,
+\begin{equation}\label{eq:defect}
+T(v)-T^*\ \ge\ \sum_{k=1}^{D-1}\bigl(M_k-|B_k(v)|\bigr)+\#\{u:d(u,v)>D\},
+\end{equation}
+where $T^*=2W^*/n$.
+\end{lemma}
+\begin{proof}
+$T(v)=\sum_{k\ge1}(n-|B_{k-1}(v)|)$ and $|B_k(v)|\le M_k$. Comparing termwise with the values $|B_k|=M_k$ for $k<D$ and $|B_D|=n$ gives \eqref{eq:defect}. Moreover $|B_{D-1}(v)|=M_{D-1}$ for all $v$ iff no cycle of length at most $2D-2$ exists.
+\end{proof}
+
+For cubic graphs and $22<n\le 46$ we have $D=4$ and $W^*(3,n)=n(4n-37)/2$. For quartic graphs and $17<n\le53$ we have $D=3$ and $W^*(4,n)=n(3n-23)/2$.
+
+\begin{lemma}\label{lem:girth}
+Let $G$ be cubic on $n$ vertices with $22<n\le46$. If $G$ has girth at most $6$, then $W(G)\ge W^*(3,n)+3$.
+\end{lemma}
+\begin{proof}
+Let $C$ be a shortest cycle, of length $\ell\le6$, and let $v\in C$. In a cubic graph, $B_3(v)$ has at most $22$ vertices, one for each non-backtracking walk of length at most $3$ from $v$. Two such walks around $C$ end at the same vertex, so $|B_3(v)|\le21$ and $T(v)\ge T^*+1$ by~\eqref{eq:defect}.
+
+If $\ell=6$, this gives $\sum_v(T(v)-T^*)\ge6$. If $\ell=5$, the two vertices of $C$ at distance $2$ from $v$ are adjacent, so $|B_3(v)|\le20$. If $\ell=4$, then $|B_2(v)|\le9$ and $|B_3(v)|\le19$. If $\ell=3$, then $|B_2(v)|\le8$ and $|B_3(v)|\le16$. In every case $\sum_v(T(v)-T^*)\ge6$, so $W\ge W^*+3$.
+\end{proof}
+
+\section{Cubic graphs on 36 vertices}
+Here $W^*(3,36)=1926$.
+
+\begin{proposition}\label{prop:examples}\leavevmode
+\begin{enumerate}
+\item[(a)] There is a cubic graph $H_{36}$ on $36$ vertices with girth $7$, diameter $5$ and $W(H_{36})=1928$. Its distance distribution is $(1,2,3,4,5)\mapsto(54,108,216,250,2)$.
+\item[(b)] There are cubic graphs on $36$ vertices of diameter $4$; for example, one of girth $6$ with $W=1932$.
+\item[(c)] Every cubic graph on $36$ vertices has diameter at least $4$, because a cubic graph of diameter $3$ has at most $20$ vertices (Elspas).
+\end{enumerate}
+\end{proposition}
+Both graphs are given in graph6 format in the repository and were checked independently with NetworkX.
+
+\begin{proposition}[computer]\label{prop:sat}
+There is no cubic graph on $36$ vertices with girth at least $7$ and diameter at most $4$.
+\end{proposition}
+
+\begin{theorem}\label{thm:main}
+Every cubic graph on $36$ vertices of diameter $4$ has $W\ge1929$, whereas $W(H_{36})=1928$. Consequently, the minimum Wiener index of cubic graphs on $36$ vertices is $1927$ or $1928$, and it is attained only by graphs of diameter at least $5$, although the minimum possible diameter is $4$. This disproves Conjecture~4.5 of~\cite{KST16} (Conjecture~9 of~\cite{KST}) for $r=3$.
+\end{theorem}
+\begin{proof}
+Let $G$ be cubic on $36$ vertices with diameter $4$. By Proposition~\ref{prop:sat}, $G$ has girth at most $6$, so $W(G)\ge1929$ by Lemma~\ref{lem:girth}. If $G$ has girth at least $7$ but diameter at least $5$, then $W(G)\ge1927$ by Lemma~\ref{lem:moore}.
+\end{proof}
+
+\subsection*{The SAT computation}
+Suppose $G$ is cubic on $36$ vertices with girth at least $7$ and diameter $4$. For a vertex $v$, let $e_{33}(v)$ be the number of edges joining two vertices at distance $3$ from $v$. Equivalently, $e_{33}(v)$ is the number of $7$-cycles through $v$. Each of the $14$ vertices at distance $4$ from $v$ has a neighbour at distance $3$. Counting edges leaving the third layer gives $2e_{33}(v)+e_{34}(v)=24$ with $e_{34}(v)\ge14$, so $e_{33}(v)\le5$.
+
+Choose the root $0$ to be a vertex with $K:=e_{33}(0)=\max_u e_{33}(u)$. Label its breadth-first tree canonically: $1,3,6,12$ vertices at depths $0,\dots,3$ and $14$ vertices at depth $4$. The $K$ edges between depth-$3$ vertices join different branches at the root, have maximum degree $2$, and create no cycle shorter than $7$ with the tree. Up to the automorphism group of the rooted tree (order $3072$), there are exactly $1,1,5,15,47,100$ such edge sets for $K=0,\dots,5$, i.e.\ $169$ in all.
+
+For each of them we built a CNF formula with the following ingredients:
+\begin{itemize}
+\item the fixed tree and the fixed set of depth-$3$ edges;
+\item Boolean edge variables for all other pairs of vertices of depth at least $3$;
+\item degree constraints (sequential counters);
+\item distance variables $D_k(u,v)\Leftrightarrow d(u,v)\le k$ for $k\le4$, defined by $D_k(u,v)\leftrightarrow D_{k-1}(u,v)\vee\bigvee_w\bigl(D_{k-1}(u,w)\wedge x_{wv}\bigr)$;
+\item the conditions $D_4(u,v)$ for all pairs (diameter $4$), and $|\{v:D_3(u,v)\}|\ge21$ for every $u$, which is equivalent to girth at least $7$;
+\item the condition $e_{33}(u)\le K$ for every $u$, encoded with exact-distance-$3$ variables;
+\item a lexicographic ordering of the adjacency rows of the depth-$4$ vertices, which breaks the $14!$ symmetry among them.
+\end{itemize}
+CaDiCaL~3.1.0 reports all $169$ formulas unsatisfiable, in about $15$ minutes in total. The case $K=0$ means girth at least $8$ and takes under $3$ minutes; the $100$ cases with $K=5$ take under a second each.
+
+As positive controls, the same pipeline is satisfiable for $n=38$ with $K=2$ and for $n=34$ with $K=5$. In both cases the decoded model was checked independently to be a cubic graph of girth $7$ and diameter $4$ with the stated $K$; the $38$-vertex one has $W=2185=W^*(3,38)$.
+
+\section{New exact values}
+By Lemma~\ref{lem:moore}, any graph attaining $W^*$ is transmission-minimal, and every transmission-minimal graph then has diameter $D$, so Conjecture~4.5 holds at those orders. Local search found graphs attaining $W^*$ for the following orders:
+\begin{itemize}
+\item cubic, $n=24,26,28,30,32,34,38$: minimum $W=n(4n-37)/2$, i.e.\ $708, 871, 1050, 1245, 1456, 1683, 2185$;
+\item quartic, $19\le n\le 37$: minimum $W=n(3n-23)/2$;
+\item quartic, $n=41$: minimum $W=2050$, attained by Allwright's graphs 3--6, which have average distance $2.5$.
+\end{itemize}
+The values for $n=24,26$ (cubic) and $n\le18$ (quartic) were known before~\cite{MW}. The new terms of A395986 are $a(14),\dots,a(17)$ and $a(19)$; the new terms of A395988 are $a(19),\dots,a(37)$ and $a(41)$. For quartic graphs on $38$, $39$ and $40$ vertices, local search reached only $W^*+1$, with diameter $4$. Since girth at most $4$ forces $W\ge W^*+2$ for quartic graphs, these orders are further candidates for counterexamples.
+
+\section{Chemical graphs and graphs of maximum degree $3$}
+Lemma~\ref{lem:moore} holds verbatim for connected graphs of maximum degree at most $r$: the Moore bounds $|B_k(v)|\le M_k$ still apply. Equality forces $|B_1(v)|=r+1$ for every $v$, so $G$ must be $r$-regular. Moreover, a vertex of smaller degree is expensive.
+\begin{itemize}
+\item If $\Delta(G)\le4$, $17<n\le53$, and some vertex has degree at most $3$, then $W(G)\ge W^*(4,n)+3$. Such a vertex $v$ has $|B_1(v)|\le4$ and $|B_2(v)|\le13$, so $T(v)\ge T^*+5$, and each neighbour $u$ of $v$ has $|B_2(u)|\le16$.
+\item If $\Delta(G)\le3$, $22<n\le46$, and some vertex has degree at most $2$, then $W(G)\ge W^*(3,n)+6$, since $T(v)\ge T^*+1+3+7$.
+\end{itemize}
+Knor, \v{S}krekovski and Tepeh conjectured that every chemical graph (maximum degree at most $4$) on $n\ge5$ vertices with minimum Wiener index is $4$-regular~\cite[Conjecture~2]{KST}. They proved that such a graph has at most three vertices of degree less than $4$.
+
+\begin{corollary}\label{cor:chem}
+Conjecture~2 of~\cite{KST} holds for $5\le n\le15$, for $19\le n\le38$, and for $n=41$.
+\begin{itemize}
+\item For $19\le n\le37$ and $n=41$, the minimizers are exactly the quartic graphs of girth at least $5$ and diameter $3$. For $5\le n\le15$, they are exactly the quartic graphs of diameter $2$.
+\item For $n=38$, the minimum is $1729$ or $1730$, attained only by quartic graphs. A quartic graph with $W=1730$ (girth $5$, diameter $4$) is given in the repository.
+\end{itemize}
+Similarly, for every even $n$ with $24\le n\le38$, every graph of maximum degree at most $3$ on $n$ vertices with minimum Wiener index is cubic. This is the case $k=3$ of the even-case Conjecture~12 of~\cite{KST} at these orders. That conjecture is stated only for $n$ large, so these orders lie outside its stated range.
+\end{corollary}
+\begin{proof}
+For $n\le15$, quartic graphs of diameter $2$ exist, and Lemma~\ref{lem:moore} applies with $D=2$. For the remaining orders, explicit quartic (respectively cubic) graphs with $W\le W^*+1$ (respectively $W\le W^*+2$) exist, as listed in the previous section and in Proposition~\ref{prop:examples}. By the two bullet points above, a graph with a vertex of smaller degree has $W\ge W^*+3$ (respectively $W\ge W^*+6$), so it cannot be a minimizer.
+\end{proof}
+
+\begin{remark}[Problem~11 of~\cite{KST}]
+Knor et al.\ asked whether graphs of minimum Wiener index can attain the largest order $n(k,d)$ of a $k$-regular graph of diameter $d$ for pairs other than $(3,2)$, $(3,3)$, $(4,2)$. They are attained for $(3,4)$: $n(3,4)=38$, and by Lemma~\ref{lem:moore} the transmission-minimal cubic graphs on $38$ vertices are exactly those of girth $7$ and diameter $4$. This set contains the Alegre--Fiol--Yebra graph (average distance $3.10811$) but not the Doty graph. For $(4,3)$, the largest known order is $41$, and Allwright's graphs 3--6 on $41$ vertices are transmission-minimal among quartic graphs. In the other direction, Theorem~\ref{thm:main} shows that minimal transmission need not be attained at the minimum diameter at all.
+\end{remark}
+
+\begin{thebibliography}{9}
+\bibitem{KST16} M.~Knor, R.~\v{S}krekovski, A.~Tepeh, Mathematical aspects of Wiener index, \emph{Ars Math.\ Contemp.} \textbf{11} (2016) 327--352.
+\bibitem{KST} M.~Knor, R.~\v{S}krekovski, A.~Tepeh, Selected topics on Wiener index, arXiv:2303.11405.
+\bibitem{MW} E.~W.~Weisstein, Transmission-Minimal Regular Graph, MathWorld (2026); OEIS A395986--A395989.
+\bibitem{Buset} D.~Buset, Maximal cubic graphs with diameter 4, \emph{Discrete Appl.\ Math.} \textbf{101} (2000) 53--61.
+\bibitem{All} J.~Allwright, New $(\Delta,D)$ graphs discovered by heuristic search, \emph{Discrete Appl.\ Math.} \textbf{37/38} (1992) 3--8.
+\end{thebibliography}
+\end{document}

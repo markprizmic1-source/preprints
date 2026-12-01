@@ -1,0 +1,52 @@
+# Cubic graphs on 36 vertices: minimum Wiener index is not attained at the minimum diameter
+
+Mark Vladimir Prizmic, preprint, December 2026. [PDF](cubic36_counterexample.pdf) · [LaTeX source](cubic36_counterexample.tex)
+
+## Main result
+Knor, Škrekovski and Tepeh conjectured that among all r-regular graphs on n vertices, the minimum Wiener index is attained by a graph of minimum possible diameter. This is Conjecture 4.5 in *Ars Math. Contemp.* 11 (2016) and Conjecture 9 in their 2023 survey. **It fails for r = 3, n = 36.**
+
+- Every cubic graph on 36 vertices has diameter ≥ 4, and diameter-4 examples exist (`data/cubic36_diam4_W1932.g6`).
+- `data/cubic36_W1928.g6` is a cubic graph on 36 vertices with girth 7, diameter 5 and Wiener index **1928**. Exactly 2 of its pairs are at distance 5.
+- Every cubic graph on 36 vertices of diameter 4 has Wiener index **≥ 1929**. Two facts give this:
+  - **Counting lemma:** a Moore-type bound gives W ≥ 1926, with equality iff girth ≥ 7 and diameter 4. Any cubic graph on 36 vertices with girth ≤ 6 has W ≥ 1929.
+  - **Computer proof (SAT):** there is no cubic graph on 36 vertices with girth ≥ 7 and diameter 4. Girth-7, diameter-4 cubic graphs do exist on 24, 26, 28, 30, 32, 34 and 38 vertices; 36 is a gap.
+- So the minimum over cubic graphs on 36 vertices is 1927 or 1928, and it is attained only at diameter ≥ 5.
+
+## SAT verification (`sat/`)
+- Root the graph at a vertex v maximizing e33(v), the number of 7-cycles through v (equivalently, edges inside v's distance-3 layer).
+- Fix v's breadth-first tree. Split into the 169 orbits (under the 3072 automorphisms of the rooted tree) of the edge set inside layer 3; see `cubes.txt`. Each orbit is one SAT instance:
+  - degree 3 everywhere;
+  - exact distance variables;
+  - diameter ≤ 4;
+  - |B₃(u)| = 22 for all u (girth ≥ 7);
+  - e33(u) ≤ K for all u;
+  - lexicographic ordering of the 14 distance-4 vertices.
+- CaDiCaL 3.1.0: all 169 instances are UNSAT (`max*.log`), about 15 minutes in total.
+- **Positive controls:** the same pipeline finds valid girth-7, diameter-4 graphs for n = 38 (K = 2) and n = 34 (K = 5). They were decoded and checked with NetworkX (`sanity*.out`, `decode.py`).
+
+Reproduce:
+```
+python3 encmax.py 3 4 36 maxK$K.cnf $K   # for K = 0..5
+python3 cubes.py                         # writes cubes.txt
+python3 runmax2.py 0 & python3 runmax2.py 1
+```
+
+## Exact minimum Wiener index (extends OEIS A395986 / A395988)
+By the Moore-type bound plus explicit graphs (`data/ideal_*.g6`; all checked by `code/verify_graphs.py`):
+
+| class | n | minimum W |
+|---|---|---|
+| cubic | 28, 30, 32, 34, 38 | n(4n−37)/2 = 1050, 1245, 1456, 1683, 2185 |
+| cubic | 36 | 1927 or 1928 |
+| quartic | 19 ≤ n ≤ 37 | n(3n−23)/2 |
+| quartic | 41 | 2050 (Allwright's graphs 3–6) |
+| quartic | 38 | 1729 or 1730 |
+
+## Chemical graphs (survey Conjecture 2)
+Every chemical graph (maximum degree ≤ 4) with minimum Wiener index on n vertices is 4-regular for 5 ≤ n ≤ 15, 19 ≤ n ≤ 38 and n = 41. For 19 ≤ n ≤ 37 and n = 41 the minimizers are exactly the quartic graphs of girth ≥ 5 and diameter 3. The analogous statement holds for maximum degree 3 and even n with 24 ≤ n ≤ 38.
+
+## Code
+- `code/anneal.c`: simulated annealing for minimum Wiener index among r-regular graphs.
+- `code/g7search.c`: search restricted to girth ≥ 7 for diameter-4 cubic graphs.
+- `code/diam4.c`: search for diameter-4 cubic graphs.
+- `code/verify_graphs.py`: independent check of every graph in `data/`.
