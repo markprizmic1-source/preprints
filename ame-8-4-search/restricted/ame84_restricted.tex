@@ -1,0 +1,104 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Z}{\mathbb{Z}}
+\title{No AME(8,4) state with uniform amplitudes on an additive support\\ and phases $\pm1$}
+\author{Mark Vladimir Prizmic\\ \small\texttt{markvprizmic@alumni.ucla.edu}}
+\date{December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Whether an absolutely maximally entangled state of eight ququarts, AME(8,4), exists is the smallest open case in the AME existence table. Stabilizer constructions are already excluded over $\F_4$, $\Z_4$ and for $\F_2$-additive codes \cite{bms}. We study the next simplest family: states $|\psi\rangle=\sum_{x\in C}\omega(x)|x\rangle$ with all nonzero amplitudes of equal modulus. We show that (i) the support $C$ must be an orthogonal array $\mathrm{OA}(256\lambda,8,4,4)$; (ii) if $|C|=512$ and $C$ is additive (under any labelling of the local alphabets), no phases whatsoever give an AME state; (iii) if $|C|=1024$ and $C$ is additive, then, after classifying all $1579$ inequivalent candidate supports, no choice of signs $\omega(x)\in\{\pm1\}$ gives an AME state. We report partial computational results for phases in $\{\pm1,\pm i\}$. All code is public.
+\end{abstract}
+
+\section{Setup}
+Let $n=8$, $q=4$, and identify each local alphabet with $\F_2^2$. A pure state $|\psi\rangle\in(\mathbb{C}^4)^{\otimes 8}$ is AME if $\rho_S=\tfrac{1}{256}I$ for every $S\subset[8]$ with $|S|=4$; by complementarity it suffices to check the $35$ cuts with $1\in S$.
+
+We call $\psi$ \emph{uniform-modulus} if $\psi=\frac{1}{\sqrt{|C|}}\sum_{x\in C}\omega(x)|x\rangle$ with $|\omega(x)|=1$.
+
+\begin{lemma}\label{lem:oa}
+If a uniform-modulus $\psi$ is AME(8,4), then $C$ is an orthogonal array of strength $4$, i.e.\ $\mathrm{OA}(256\lambda,8,4,4)$ with $|C|=256\lambda$. By the Delsarte linear programming bound, $|C|\ge 410$, so $\lambda\ge 2$.
+\end{lemma}
+\begin{proof}
+The diagonal entry $\langle a|\rho_S|a\rangle$ equals $|\{x\in C: x_S=a\}|/|C|$. It must equal $1/256$ for every $a\in\F_4^S$ and every $|S|=4$. The LP bound was computed directly (value $409.6$).
+\end{proof}
+
+\paragraph{Additivity is basis-free.} Every permutation of a 4-element set is an affine map of $\F_2^2$, since $S_4\cong \mathrm{AGL}(2,2)$. So whether $C$ is an $\F_2$-linear code, or a coset of one, does not depend on how the local alphabets are labelled. Local relabellings are local unitaries and preserve the AME property. We may therefore assume $C$ is an $\F_2$-linear subspace of $\F_2^{16}$, which we call \emph{additive}.
+
+For additive $C$ with $|C|=4^k$ ($k$ a half-integer), strength $4$ is equivalent to the dual code $D=C^\perp$ (with respect to the standard inner product on $\F_2^{16}$, pairing each coordinate's two bits) having minimum symbol weight at least $5$. Here $D$ is an additive $[8,8-k,\ge 5]_4$ code.
+
+\section{Index 2: nothing additive}
+\begin{lemma}\label{lem:a1}
+There is no uniform-modulus AME(8,4) state, with any phases, whose support is an additive code of size $512$.
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{lem:oa} we would need an additive $[8,3.5,\ge5]_4$ code. Following Kurz, let $n_k(s)$ be the largest length of an additive quaternary code of dimension $k$ and minimum distance $n-s$. Kurz proves $n_{3.5}(3)=7$ \cite{kurz}, so no $[8,3.5,5]_4$ additive code exists. This is consistent with the Blokhuis--Brouwer table of optimal additive codes of length at most $12$ \cite{bb}.
+\end{proof}
+
+\begin{remark}
+For index $2$, the AME condition forces every cut to split $C$ into $2\times 2$ ``rectangles''. It is tempting to conjecture that rectangle-decomposable strength-$t$ arrays must be additive. In the analogous four-party case $\mathrm{OA}(32,4,4,2)$, exhaustive SAT enumeration found many rectangle-decomposable arrays that are \emph{not} additive. Non-additive index-$2$ supports for AME(8,4) therefore remain open.
+\end{remark}
+
+\section{Index 4: classification of supports}
+For $|C|=1024$, the dual $D$ is an additive $[8,3,\ge5]_4$ code, i.e.\ $|D|=64$. Write a generator matrix of $D$ as $6\times16$ over $\F_2$. Each coordinate contributes two columns $p_i,q_i\in\F_2^6$, which span a line $\ell_i=\{p_i,q_i,p_i+q_i\}$ of $\mathrm{PG}(5,2)$. A codeword $mG$ vanishes on coordinate $i$ iff the hyperplane $m^\perp$ contains $\ell_i$. Hence:
+
+\begin{proposition}
+Additive $[8,3,\ge5]_4$ codes correspond to multisets of $8$ lines in $\mathrm{PG}(5,2)$ that span the space and of which at most $3$ lie in any hyperplane. Equivalence of codes (permuting coordinates, relabelling each local alphabet, and changing basis of $D$) corresponds to the action of $\mathrm{GL}(6,2)\times S_8$ on these line configurations.
+\end{proposition}
+
+We enumerated these configurations by orderly generation with isomorph rejection via canonical labelling (nauty), adding one line at a time and pruning on the hyperplane condition. The numbers of inequivalent partial configurations at $k=2,\dots,8$ lines were $3,12,13,76,597,2703,1579$.
+
+\begin{theorem}
+Up to equivalence there are exactly $1579$ additive $[8,3,\ge5]_4$ codes. Equivalently, there are $1579$ inequivalent additive $\mathrm{OA}(1024,8,4,4)$.
+\end{theorem}
+
+\paragraph{Block structure.} Fix a cut $S$ with $|S|=4$. Let $K_S=\{c\in C:\mathrm{supp}(c)\subseteq S^c\}$ and $K'_S=\{c\in C:\mathrm{supp}(c)\subseteq S\}$. Since $C$ has strength $4$, $|K_S|=|K'_S|=|C|/256=4$. Consider the $256\times256$ matrix $M_{a,b}=\psi(a,b)$, with rows indexed by $a=x_S$ and columns by $b=x_{S^c}$. Two support points with the same $S$-part differ by an element of $K_S$, and two with the same $S^c$-part differ by an element of $K'_S$. So the nonzero entries of $M$ form $64$ disjoint, fully occupied $4\times4$ blocks
+\[ B^{(x_0)}_{u,v}=\psi(x_0+u+v),\qquad u\in K'_S,\ v\in K_S. \]
+Then $\rho_S=MM^\dagger$ is block diagonal with blocks $B B^\dagger$, and $\rho_S=\frac1{256}I$ iff every block satisfies $BB^\dagger=\frac{4}{|C|}I$. Since all entries have modulus $|C|^{-1/2}$, this holds iff $\sqrt{|C|}\,B$ is a $4\times 4$ complex Hadamard matrix.
+
+\begin{lemma}
+Let all phases lie in $\{i^k\}$. Rows $r,r'$ of a block are orthogonal iff the four phase differences $k_{r,j}-k_{r',j}\pmod 4$ include equally many $0$s and $2$s, and equally many $1$s and $3$s.
+\end{lemma}
+\begin{proof}
+$\sum_j i^{d_j}=(n_0-n_2)+i(n_1-n_3)$.
+\end{proof}
+
+This gives a Boolean model: two bits per support point, a two-bit modular subtraction per row pair, and the forbidden difference patterns as clauses ($220$ of the $256$ patterns are forbidden). There are $35\cdot64$ blocks and $6$ row pairs per block.
+
+\paragraph{Gauge fixing.} Local diagonal unitaries $\mathrm{diag}(i^{g_j(0)},\dots,i^{g_j(3)})$ on party $j$, together with a global phase, change $k(x)$ by $c+\sum_j g_j(x_j)$. They preserve both the AME property and the phase alphabet. We greedily pick support points whose indicator vectors $(1,e_{x_1},\dots,e_{x_8})\in\F_2^{33}$ are independent mod $2$, and set $k=0$ on them (19 points in every case tested). Because the chosen indicator vectors are independent mod $2$, some maximal minor of the corresponding integer matrix is odd and hence invertible mod $4$; so any prescribed values of $k$ on these points (mod $2$ or mod $4$) can be achieved by a gauge transformation, and fixing them to $0$ loses no generality in either alphabet.
+
+\begin{theorem}\label{thm:b1}
+For none of the $1579$ additive supports $C$ of size $1024$ (hence for no additive or coset support of that size, under any local labelling) does there exist $\omega:C\to\{\pm1\}$ such that $\sum_{x\in C}\omega(x)|x\rangle$ is AME(8,4).
+\end{theorem}
+\begin{proof}
+For each of the $1579$ codes, the SAT instance above with all phases restricted to $\{0,2\}$ was shown unsatisfiable by CaDiCaL 1.5.3 via PySAT. Run times range from seconds to minutes per code.
+\end{proof}
+
+\paragraph{Validation.} The same pipeline, applied with $n=6$ to an additive $\mathrm{OA}(256,6,4,3)$ support of index $4$, returns SAT in both the $\pm1$ and $\Z_4$ modes. The decoded states were checked numerically to be AME(6,4), with residual $0$. So the encoding, gauge fixing and block construction do not over-constrain.
+
+\section{Phases in $\Z_4$ (partial)}
+Write $k=b_0+2b_1$. Reducing the row condition mod 2 shows that every row pair of every block has an even number of odd differences. These constraints are linear in $b_0$. Their solution space has dimension $56$--$65$ on the codes tested, against a gauge dimension of $19$, so enumerating $b_0$ is not feasible. Adding them as native XOR constraints (CryptoMiniSat) or as Tseitin chains did not speed up CaDiCaL. A complex-conjugation symmetry break ($k\mapsto -k$ fixes $b_0$ and maps $b_1\mapsto b_1\oplus b_0$) is included.
+
+\textbf{Status:} \input{z4status.tex}
+
+\section{What remains}
+\begin{itemize}
+\item $\Z_4$ (and general) phases on the $1579$ additive index-$4$ supports.
+\item Non-additive $\mathrm{OA}(512,8,4,4)$ supports. These have the forced distance distribution $A=(1,0,0,0,70,112,112,176,41)$ when $A_1=A_2=A_3=0$.
+\item Larger index, and states that are not of uniform modulus.
+\end{itemize}
+
+\begin{thebibliography}{9}
+\bibitem{kurz} S.~Kurz, Optimal additive quaternary codes of dimension $3.5$ and $4$, Serdica J.\ Computing 19 (2025) 37--71; arXiv:2410.07650.
+\bibitem{bb} A.~Blokhuis, A.~E.~Brouwer, Small additive quaternary codes, European J.\ Combin.\ 25 (2004) 161--167.
+\bibitem{bms} S.~Ball, R.~Moreno, R.~Simoens, arXiv:2401.06618 (nonexistence of $[[7,1,4]]_4$ and $[[8,0,5]]_4$ stabiliser codes).
+\end{thebibliography}
+\end{document}
