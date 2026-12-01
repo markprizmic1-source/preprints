@@ -28,7 +28,7 @@ Write 2m = rn + s with 0 ≤ s < n (so r ≥ 3), and let g(a,b) = √(a²+b²)/(
 - **Corollary: complete solution for n ≥ 7r+24.** For n ≥ 7r+24 the minimum and all extremal graphs are determined for every m, so the problem of Akbari et al. is solved for all m ≤ n(n−24)/14. Only the dense regime n < 7r+24 remains open.
 - **The (14, 30) example of Akbari et al. is settled (Proposition 17, computer-assisted).** The minimum is 30/√2 + g(3,5), so their candidate with degrees 3⁵5⁹ is optimal. Here the extremal mixed edge is of type (r−1, r+1), not (r, r+1). The proof combines a cut bound, which leaves only 7 degree sequences, with SAT over mixed-edge count vectors. See `code/n14m30_degseqs.py`, `code/n14m30_exact.py` and `data/n14m30_exact.txt`.
 - **Dense regime (v3.1, Dec 2026).** Conjecture 19, the two-class formula M₂·g(r, r+1) for 2r ≥ n−1, is now proved in three cases:
-  - the layer r = n−3, for all n (Theorem 22);
+  - the layers r = n−3 and r = n−4, for all n (Theorems 22 and 28);
   - every layer r = n−1−q with n ≥ 16q², i.e. all r ≥ n − 1 − √n/4 (Theorem 27);
   - the layer r = n−2, by the earlier Theorem 18.
 
