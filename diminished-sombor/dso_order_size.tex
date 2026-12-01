@@ -35,7 +35,7 @@ We also determine the minimum, and all minimizing graphs, in the following cases
 \end{itemize}
 In every case the minimizers have a rigid block structure: two or three nearly regular blocks joined by two edges.
 
-The two boundary families left over ($r$ odd with $1\le s\le r+1$, and $r$ even with $s\ge n-r$) behave differently. With $\rho$ the even member of $\{r-1,r\}$, we show that $DSO(G)-m/\sqrt2\ge 2g(\rho,\rho+1)+g(\rho+1,\rho+2)+g(\rho+2,\rho+3)$ in both families, apart from two small exceptions at $r=3$. This bound is sharp as soon as $n$ is moderately large, and the extremal graphs consist of nearly regular degree classes $\rho,\rho+1,\rho+2,\rho+3$ joined by $2$, $1$ and $1$ edges (the class of degree $\rho+1$ may split into two blocks). Together these results determine $DSO_{\min}(m,n)$ and all extremal graphs whenever $n\ge 7r+24$; in particular, for every $m\le n(n-24)/14$. At the dense end we settle the whole layer $r=n-2$: for $m=\binom n2-k$ with $k<n/2$ the unique minimizer is $K_n$ minus a matching, with excess $2k(n-2k)g(n-2,n-1)$; and we conjecture, with support from all exhaustive data, a two-class formula for $2r\ge n-1$. The proofs are short cut-and-parity arguments, plus a local superadditivity property of $g$. We also give exhaustive computer data for $n\le 11$.
+The two boundary families left over ($r$ odd with $1\le s\le r+1$, and $r$ even with $s\ge n-r$) behave differently. With $\rho$ the even member of $\{r-1,r\}$, we show that $DSO(G)-m/\sqrt2\ge 2g(\rho,\rho+1)+g(\rho+1,\rho+2)+g(\rho+2,\rho+3)$ in both families, apart from two small exceptions at $r=3$. This bound is sharp as soon as $n$ is moderately large, and the extremal graphs consist of nearly regular degree classes $\rho,\rho+1,\rho+2,\rho+3$ joined by $2$, $1$ and $1$ edges (the class of degree $\rho+1$ may split into two blocks). Together these results determine $DSO_{\min}(m,n)$ and all extremal graphs whenever $n\ge 7r+24$; in particular, for every $m\le n(n-24)/14$. At the dense end we settle the whole layer $r=n-2$: for $m=\binom n2-k$ with $k<n/2$ the unique minimizer is $K_n$ minus a matching, with excess $2k(n-2k)g(n-2,n-1)$; and we conjecture a two-class formula for $2r\ge n-1$, supported by all exhaustive data. We prove this conjecture for $r=n-3$ and, more generally, for $r=n-1-q$ whenever $n\ge16q^2$. The proofs are short cut-and-parity arguments, plus a local superadditivity property of $g$. We also give exhaustive computer data for $n\le 11$.
 \end{abstract}
 
 \section{Introduction}
@@ -498,7 +498,105 @@ since $(2n-2)(n-2)\ge12n$ for $n\ge9$.
 \emph{Constructions.} Let $U$ be a set of $s$ vertices and $L$ the other $n-s$. If $3s\le2n$, take for $H$ a disjoint union of $s/2$ paths, each with both ends in $U$ and at least one inner vertex, and cycles on the rest of $L$ (cycles can be avoided by lengthening the paths). Then $h=1$ on $U$, $h=2$ on $L$, and $e_H(L,U)=s$. If $3s>2n$, take $n-s$ paths $u\,\ell\,u'$ with $\ell\in L$, together with a perfect matching on the remaining $3s-2n$ vertices of $U$ (an even number). Then $e_H(L,U)=2(n-s)$. In both cases $\Delta(H)\le2$, so $G=\overline H$ is connected, and the mixed edges of $G$ are the $s(n-s)-e_H(L,U)=M_2$ pairs between $U$ and $L$ that are not in $H$. Each has type $(n-3,n-2)$.
 \end{proof}
 
-The proof shows more: with $W$ replaced by $(b-a)^2$, the problem becomes the purely combinatorial inequality of Lemma~\ref{lem:quadQ}. We checked numerically that $Q(\overline G)\ge M_2$ also holds for every connected graph $G$ in the layers $r=n-4$ ($7\le n\le10$) and $r=n-5$ ($9\le n\le10$). This suggests the same route for the remaining layers.
+\subsection*{All layers with $n\ge16q^2$}
+The proof of Theorem~\ref{thm:layer3} replaces the true cost $W$ of a mixed edge by the square of the difference of complementary degrees, and then proves a purely combinatorial inequality. The same route works for every layer once $n$ is large compared with the layer index. Write $r=n-1-q$ with $q\ge2$, so the conjecture concerns $2q+1\le n$. Here $\sum_vh_v=qn-s$, $1\le s\le n-1$,
+\[
+M_2=\max\{B_1,B_2\},\qquad B_1=s(n+1-q-s),\quad B_2=(n-s)(s-q),
+\]
+and $M_2>0$ for every such $s$. Put $c=g(n-1-q,\,n-q)$ and $W(a,b)=g(n-1-b,\,n-1-a)/c$ for $0\le a<b\le n-2$. A vertex $v$ is \emph{low} if $h_v\le q-2$, and then we put $\beta'_v=q-1-h_v\in[1,q-1]$.
+
+\begin{lemma}\label{lem:ratio}
+Let $n-q\ge6$ and $G\in\mathcal G_{m,n}$ with $2m=(n-1-q)n+s$.
+\begin{enumerate}
+\item[(i)] If some edge $uv$ of $G$ has $d_v\ge2d_u$, then $\varepsilon(G)>M_2\,c$.
+\item[(ii)] If no edge has $d_v\ge 2d_u$ and $n\ge32(q-1)$, then $\delta(G)>n/8$, that is, $h_v<\tfrac78n-1$ for every $v$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) Since $g$ depends only on the ratio of its arguments and increases with it, $\varepsilon(G)\ge g(1,2)=\sqrt5/3-1/\sqrt2>0.0382$. On the other hand $M_2\le(n+1-q)^2/4$ and $c\le\kappa^2/(2\sqrt2)$ with $\kappa=1/(2(n-q)-1)$, so with $t=n-q\ge6$ we get $M_2c\le(t+1)^2/\bigl(8\sqrt2(2t-1)^2\bigr)\le 49/(8\sqrt2\cdot121)<0.0358$.
+
+(ii) Let $K=\{v:d_v\le n/4\}$. Each $v\in K$ has $h_v\ge\frac34n-1$, and $\sum h_v<qn$, so $|K|<qn/(\frac34n-1)\le2q$. If $d_v\le n/8$, all neighbours of $v$ have degree $<n/4$, so they lie in $K$ and $d_v\le|K|-1\le2q-2$. Let $J=\{v:d_v\le 2q-2\}$. A neighbour of a vertex of $J$ has degree $<4q-4\le n/8$, so by the previous sentence it also lies in $J$. So $J$ is a union of components of $G$. Since $|J|\le|K|<n$ and $G$ is connected, $J=\emptyset$, and therefore no vertex has degree $\le n/8$.
+\end{proof}
+
+\begin{lemma}\label{lem:wgen}
+Let $0\le a<b\le n-2$, $D=b-a$, $x=a+b-2q+1$ and $M=2n-2-a-b$.
+\begin{enumerate}
+\item[(W1)] If $a\ge q-1$, then $W(a,b)\ge D^2$, with equality only for $(a,b)=(q-1,q)$.
+\item[(W2)] If $a\le q-2$, $x\ge1$, $b<\frac78n$ and $n\ge16q^2$, then $W(a,b)\ge D^2$.
+\item[(W3)] If $x\le0$, then $W(a,b)\ge D^2\bigl(1-2|x|/M-D^2/(4M^2)\bigr)$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+As in Lemma~\ref{lem:quadw}, $\kappa(n-1-q,n-q)=1/(M+x)$, so
+\[
+W(a,b)=D^2\Bigl(1+\frac xM\Bigr)^2R,\qquad R=\frac{1+\sqrt{1+(M+x)^{-2}}}{1+\sqrt{1+D^2/M^2}}\ \ge\ 1-\frac{D^2}{4M^2}.
+\]
+(W3) follows from $(1-u)^2\ge1-2u$. For $x\ge1$ we have $(1+x/M)^2\ge1+2x/M$, so $W>D^2$ follows from $8xM>D^2(1+2x/M)$.
+
+(W1) If $x=0$ then $(a,b)=(q-1,q)$ and $W=1=D^2$. Otherwise $x\ge1$, $D=a+b-2a\le x+1\le2x$ and $D=2b-a-b\le M-2$. Then $D^2\le 2xM$ and $2xD^2/M\le2xD\le2xM$, so $D^2(1+2x/M)\le4xM<8xM$.
+
+(W2) Here $S=a+b<\frac78n+q$ and $M>\frac98n-q-2\ge S$, so $1+2x/M<3$, and it suffices that $f(S)=8(S-2q+1)(2n-2-S)-3S^2\ge0$, because $D\le S$. The function $f$ is concave in $S$. At $S=2q$ we have $f=16(n-1-q)-12q^2>0$, and at $S=\frac78n+q$ we have $f\ge8\cdot\frac{13}{16}n\cdot n-3\bigl(\frac{15}{16}n\bigr)^2>0$, using $q\le n/16$.
+\end{proof}
+
+\begin{lemma}\label{lem:qgen}
+Let $n\ge16q^2$ and let $H$ be a graph on $n$ vertices with $\sum h_v=qn-s$ and all $h_v<\frac78n-1$. Then
+\[
+Q(H)=\sum_{uv\notin E(H)}(h_u-h_v)^2\ \ge\ M_2+(2n-4q)\sum_{v\ \mathrm{low}}\beta'_v .
+\]
+\end{lemma}
+\begin{proof}
+For any integer $t$ and $w_v=h_v-t$, the computation behind~\eqref{eq:Qid} gives
+\[
+Q(H)=\sum_v(n-h_v)w_v^2-\Bigl(\sum_vw_v\Bigr)^2+2\!\!\sum_{uv\in E(H)}\!\!w_uw_v .
+\]
+
+\emph{Bound by $B_1$} ($t=q$). Let $P=\{h>q\}$ with $\alpha_v=h_v-q$, and $A=\{h<q\}$ with $\beta_v=q-h_v$. Then $\sum_A\beta=s+\sum_P\alpha$. Writing $(n-q+\beta)\beta^2=(n-q+1)\beta+\beta(\beta-1)(n-q+\beta+1)$ gives
+\[
+Q-B_1=(n-q+1)\sum_P\alpha+\sum_P(n-q-\alpha)\alpha^2+\sum_A\beta(\beta-1)(n-q+\beta+1)+2\!\sum_{uv\in E(H)}\!w_uw_v .
+\]
+The only negative products come from edges $uw$ with $u\in P$ and $w\in A$, and each is at least $-2q\alpha_u$. A vertex $u\in P$ has at most $q+\alpha_u$ such edges, and $\alpha_u<\frac78n-1-q$. Hence
+\[
+(n-q+1)\alpha_u+(n-q-\alpha_u)\alpha_u^2-2q\alpha_u(q+\alpha_u)=\alpha_u\bigl[(n-q+1-2q^2)+\alpha_u(n-3q-\alpha_u)\bigr]\ge0,
+\]
+since $n-3q-\alpha_u>\frac n8-2q\ge0$ and $n\ge2q^2+q$. So $Q-B_1\ge\sum_A\beta(\beta-1)(n-q+\beta+1)$. A low vertex has $\beta=\beta'+1\ge2$, so its term is at least $2\beta'(n-q)$.
+
+\emph{Bound by $B_2$} ($t=q-1$). Now $w_v=y_v=h_v-q+1$ and $\sum y=n-s$. Let $P'=\{h\ge q\}$. For $v\in P'$, $(n-h_v)y_v^2=(n-q)y_v+y_v(y_v-1)(n-q-y_v)$. For a low vertex, $y_v=-\beta'_v$. This gives
+\[
+Q-B_2=(n-q)\sum_{\mathrm{low}}\beta'+\sum_{P'}y(y-1)(n-q-y)+\sum_{\mathrm{low}}(n-q+1+\beta')\beta'^2+2\!\sum_{uv\in E(H)}\!y_uy_v .
+\]
+Negative products come only from edges $uw$ with $u\in P'$ and $w$ low, and equal $-2y_u\beta'_w$. If $y_u\ge2$, the at most $q-1+y_u$ such edges at $u$ cost at most $2(q-1)y_u(q-1+y_u)$. This is at most $y_u(y_u-1)(n-q-y_u)$, because $n-q-y_u>n/8$ and $(y-1)\frac n8\ge2(q-1)(q-1+y)$ for $y\ge2$ when $n\ge16(q^2-1)$. If $y_u=1$, charge the cost $2\beta'_w$ to $w$. A low vertex has at most $q-1-\beta'$ edges, so it is charged at most $2\beta'(q-1-\beta')$. Therefore
+\[
+Q-B_2\ \ge\ \sum_{\mathrm{low}}\beta'\bigl[(n-q)+(n-q+1+\beta')\beta'-2(q-1-\beta')\bigr]\ \ge\ (2n-4q)\sum_{\mathrm{low}}\beta' .
+\]
+Both bounds hold, so the lemma follows.
+\end{proof}
+
+\begin{lemma}\label{lem:constr}
+Let $q\ge2$, $n\ge2q+3$ and $1\le s\le n-1$ with $qn-s$ even. There is a connected graph $G$ with degrees $n-q$ on a set $U$ of $s$ vertices and $n-1-q$ on the other $n-s$ vertices, and exactly $M_2$ edges between the two classes.
+\end{lemma}
+\begin{proof}
+We build $H=\overline G$ with $h=q-1$ on $U$ and $h=q$ on $L=V\setminus U$. Then $e_G(U,L)=s(n-s)-e_H(U,L)$, and $e_H(U,L)\le\min\{(q-1)s,\,q(n-s)\}$ gives exactly $M_2$ when equality holds. Suppose $(q-1)s\le q(n-s)$. Then $|L|\ge q+1$: otherwise $s\ge n-q$ gives $(q-1)(n-q)\le q^2$, which contradicts $n\ge2q+3$. Join the $i$-th vertex of $U$ to $q-1$ cyclically consecutive vertices of $L$, starting where the previous block ended. This is a bipartite graph in which every $L$-vertex receives $\lfloor(q-1)s/(n-s)\rfloor$ or one more edge, and at most $q$. The residual degrees on $L$ then take two consecutive values, are at most $q\le|L|-1$, and have even sum $qn-s-2(q-1)s$. Such a sequence is graphical (for instance by the Erd\H{o}s--Gallai criterion), so we can complete $H$ inside $L$. The case $(q-1)s>q(n-s)$ is symmetric: each $L$-vertex gets $q$ cyclically consecutive $U$-neighbours, and $|U|=s>qn/(2q-1)\ge q+1$. Since $\Delta(H)\le q\le(n-2)/2$, $G$ has minimum degree at least $n/2$ and is connected.
+\end{proof}
+
+\begin{theorem}\label{thm:farlayers}
+Let $q\ge2$ and $n\ge16q^2$. For every $s$ with $1\le s\le n-1$ and $qn-s$ even, and $m=\bigl((n-1-q)n+s\bigr)/2$,
+\[
+DSO_{\min}(m,n)=\frac m{\sqrt2}+M_2\,g(n-1-q,\,n-q).
+\]
+In particular, Conjecture~\ref{conj:dense} holds whenever $r\ge n-1-\frac14\sqrt n$.
+\end{theorem}
+\begin{proof}
+The upper bound is Lemma~\ref{lem:constr}; all its mixed edges have type $(r,r+1)$. For the lower bound, let $G\in\mathcal G_{m,n}$. Since $n\ge16q^2\ge\max\{q+6,\,32(q-1)\}$, Lemma~\ref{lem:ratio} shows that either $\varepsilon(G)>M_2c$, or $h_v<\frac78n-1$ for all $v$. Assume the latter. By (W1) and (W2), $W(h_u,h_v)\ge(h_u-h_v)^2$ for every edge of $G$, except possibly edges whose lower end $v$ is low and whose ends satisfy $h_u+h_v\le2q-1$. Fix a low vertex $v$ with $a=h_v$, and put $B=2\beta'_v+1$. Its exceptional neighbours have $D=h_u-a\le B$ and $|x|=B-D$, and $M\ge2n-2q-1\ge n$. By (W3) the total loss at $v$ is at most
+\[
+\frac{n-1}{M}\Bigl(\max_{D}2D^2(B-D)+\frac{B^4}{4M}\Bigr)\ \le\ \frac{8B^3}{27}+\frac{B^4}{4n}\ \le\ 8\beta'^3_v+\frac{81\beta'^4_v}{4n}.
+\]
+Since $\beta'_v\le q-1$ and $n\ge16q^2$, this is less than $(2n-4q)\beta'_v$. Summing over low vertices and using Lemma~\ref{lem:qgen},
+\[
+\frac{\varepsilon(G)}c\ \ge\ Q(\overline G)-\sum_{v\ \mathrm{low}}\Bigl(8\beta'^3_v+\frac{81\beta'^4_v}{4n}\Bigr)\ \ge\ M_2 . \qedhere
+\]
+\end{proof}
+
+Together with Theorems~\ref{thm:dense} and~\ref{thm:layer3}, this proves Conjecture~\ref{conj:dense} in the layers $r=n-2$ and $r=n-3$ for all $n$, and in the layer $r=n-1-q$ for all $n\ge16q^2$. The constant $16$ is not optimized. The cases left open are $3\le n-1-r\le(n-1)/2$ with $n<16(n-1-r)^2$. The combinatorial inequality $Q(\overline G)\ge M_2$, which is the heart of the argument, held in every case we tested: exhaustively for $r=n-4$ ($7\le n\le10$) and $r=n-5$ ($9\le n\le10$), and by simulated annealing on selected cases with $2\le q\le7$ and $15\le n\le70$ (\texttt{code/layer/}).
 
 For $n\le11$ there are 101 pairs $(n,m)$ in the open range with $M_2>0$. The formula $M_2\,g(r,r+1)$ equals the exhaustive minimum in 96 of them, including every pair with $2r\ge n-1$ (script \texttt{dense.py}). For $n=12,13,14$ we also enumerated all complements $H$ with $k\le17$, $15$, $14$ edges respectively (program \texttt{dense\_comp.c}; this covers the layers $r\ge n-4$, $r\ge n-3$, $r\ge n-3$). All 40 non-regular cases agree with Conjecture~\ref{conj:dense}, and the 17 cases with $r=n-2$ have a unique minimizer, as Theorem~\ref{thm:dense} requires (\texttt{data/dense\_complement\_n12\_14.txt}). The five exceptions, $(n,m)\in\{(9,15),(10,16),(11,18),(11,23),(11,24)\}$, all have $r\le4<(n-1)/2$; there chains and hubs of three degrees do better, much as in the sparser cases of Theorems~\ref{thm:main} and~\ref{thm:boundary}.
 

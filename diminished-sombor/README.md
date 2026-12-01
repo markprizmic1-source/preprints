@@ -27,6 +27,12 @@ Write 2m = rn + s with 0 ≤ s < n (so r ≥ 3), and let g(a,b) = √(a²+b²)/(
   - The exception is r = 3, s ∈ {1,4}. There the minimum is 4g(3,4) for every n, attained exactly by the "hubs" (the degree-4 vertices form a K_s).
 - **Corollary: complete solution for n ≥ 7r+24.** For n ≥ 7r+24 the minimum and all extremal graphs are determined for every m, so the problem of Akbari et al. is solved for all m ≤ n(n−24)/14. Only the dense regime n < 7r+24 remains open.
 - **The (14, 30) example of Akbari et al. is settled (Proposition 17, computer-assisted).** The minimum is 30/√2 + g(3,5), so their candidate with degrees 3⁵5⁹ is optimal. Here the extremal mixed edge is of type (r−1, r+1), not (r, r+1). The proof combines a cut bound, which leaves only 7 degree sequences, with SAT over mixed-edge count vectors. See `code/n14m30_degseqs.py`, `code/n14m30_exact.py` and `data/n14m30_exact.txt`.
+- **Dense regime (v3.1, Dec 2026).** Conjecture 19, the two-class formula M₂·g(r, r+1) for 2r ≥ n−1, is now proved in three cases:
+  - the layer r = n−3, for all n (Theorem 22);
+  - every layer r = n−1−q with n ≥ 16q², i.e. all r ≥ n − 1 − √n/4 (Theorem 27);
+  - the layer r = n−2, by the earlier Theorem 18.
+
+  The method compares each mixed edge's true cost with the squared difference of complementary degrees. It then proves the combinatorial inequality Q(H) = Σ_{uv∉H}(h_u−h_v)² ≥ M₂ plus slack, via two "centred" identities. Hubs are excluded by a ratio-2 argument. Checks are in `code/layer/`: the weight lemmas were verified numerically over 1.58·10⁹ (n, q, a, b) cases, the identities on random graphs, plus exhaustive small cases and annealing.
 - The proofs use cut-and-parity arguments, elementary inequalities for g, and a local superadditivity lemma for g (via convexity of √(1+tanh²u)).
 
 - **New in v3 (Theorem 18): the dense end r = n−2.** For m = C(n,2) − k with 1 ≤ k < n/2, the minimum of DSO − m/√2 is 2k(n−2k)·g(n−2, n−1). The unique minimizer is K_n minus a matching of size k. The proof works in the complement and uses the inequality g(n−1−h, n−1) > h²·g(n−2, n−1) for h ≥ 2.
