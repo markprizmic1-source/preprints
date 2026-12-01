@@ -22,6 +22,7 @@ Knor, Škrekovski and Tepeh conjectured that among all r-regular graphs on n ver
   - e33(u) ≤ K for all u;
   - lexicographic ordering of the 14 distance-4 vertices.
 - CaDiCaL 3.1.0: all 169 instances are UNSAT (`max*.log`), about 15 minutes in total.
+- An independent second run gave the same result on all 169 (`rv_p*.log`, `encg_rev.py`). It used the reversed column order in the symmetry-breaking constraint.
 - **Positive controls:** the same pipeline finds valid girth-7, diameter-4 graphs for n = 38 (K = 2) and n = 34 (K = 5). They were decoded and checked with NetworkX (`sanity*.out`, `decode.py`).
 
 Reproduce:

@@ -94,7 +94,7 @@ For each of them we built a CNF formula with the following ingredients:
 \item the condition $e_{33}(u)\le K$ for every $u$, encoded with exact-distance-$3$ variables;
 \item a lexicographic ordering of the adjacency rows of the depth-$4$ vertices, which breaks the $14!$ symmetry among them.
 \end{itemize}
-CaDiCaL~3.1.0 reports all $169$ formulas unsatisfiable, in about $15$ minutes in total. The case $K=0$ means girth at least $8$ and takes under $3$ minutes; the $100$ cases with $K=5$ take under a second each.
+CaDiCaL~3.1.0 reports all $169$ formulas unsatisfiable, in about $15$ minutes in total. A second, independent run reaches the same verdict on all $169$ cases. It uses a differently ordered row constraint (depth-$3$ columns reversed), and it handles the case $K=0$ through the same splitting rather than through a separate formula. The case $K=0$ means girth at least $8$ and takes under $3$ minutes; the $100$ cases with $K=5$ take under a second each.
 
 As positive controls, the same pipeline is satisfiable for $n=38$ with $K=2$ and for $n=34$ with $K=5$. In both cases the decoded model was checked independently to be a cubic graph of girth $7$ and diameter $4$ with the stated $K$; the $38$-vertex one has $W=2185=W^*(3,38)$.
 
