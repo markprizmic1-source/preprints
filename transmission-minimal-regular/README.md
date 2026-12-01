@@ -41,12 +41,21 @@ By the Moore-type bound plus explicit graphs (`data/ideal_*.g6`; all checked by 
 |---|---|---|
 | cubic | 28, 30, 32, 34, 38 | n(4n−37)/2 = 1050, 1245, 1456, 1683, 2185 |
 | cubic | 36 | 1928 (attained only at diameter 5; see `sat/independent/`) |
-| quartic | 19 ≤ n ≤ 37 | n(3n−23)/2 |
+| quartic | 16, 17 | 210, 247 (exhaustive: 8,037,418 and 86,221,634 graphs) |
+| quartic | 19 ≤ n ≤ 38, 40 | n(3n−23)/2 (new girth-5 diameter-3 graphs at n = 38, 40) |
 | quartic | 41 | 2050 (Allwright's graphs 3–6) |
-| quartic | 38 | 1729 or 1730 |
+| quartic | 39 | 1833 or 1834 (open; see below) |
 
 ## Chemical graphs (survey Conjecture 2)
-Every chemical graph (maximum degree ≤ 4) with minimum Wiener index on n vertices is 4-regular for 5 ≤ n ≤ 15, 19 ≤ n ≤ 38 and n = 41. For 19 ≤ n ≤ 37 and n = 41 the minimizers are exactly the quartic graphs of girth ≥ 5 and diameter 3. The analogous statement holds for maximum degree 3 and even n with 24 ≤ n ≤ 38.
+**Every chemical graph (maximum degree ≤ 4) with minimum Wiener index on n vertices is 4-regular, for every n with 5 ≤ n ≤ 41.** (Corollary in the paper.)
+- n ≤ 15: diameter-2 Moore bound.
+- n = 16, 17, 18 (new): exhaustive quartic minima 210 and 247, a quartic graph with W = 283 at n = 18, and pair-counting bounds showing that non-regular chemical graphs have W ≥ 212, ≥ 248 and ≥ 286 respectively. The n = 17 case uses ex(17; {C3, C4}) = 31 (Garnick–Kwong–Lazebnik).
+- 19 ≤ n ≤ 41: non-regular graphs have W ≥ W* + 3, and quartic graphs with W ≤ W* + 1 exist at every order (new witnesses at n = 38, 39, 40).
+
+The analogous statement holds for maximum degree 3 and even n with 24 ≤ n ≤ 38.
+
+## Open: quartic n = 39 (possible second counterexample)
+Quartic graphs of girth 5 and diameter 3 exist on 38, 40 and 41 vertices (`data/ideal_r4_n38.g6`, `data/ideal_r4_n40.g6`, `data/allwright_r4_n41.g6`). On 39 vertices we found only a girth-5, diameter-4 graph with W = 1834 = W* + 1 (`data/quartic39_W1834.g6`). If no girth-5 diameter-3 quartic graph on 39 vertices exists, then (r, n) = (4, 39) is a second counterexample to Conjecture 4.5. Status: thousands of local-search runs and constructions found none. The max-root cube-and-conquer encoding has 1455 orbit cubes for quartic graphs, and the 200 cubes with K = 7 are all UNSAT. The rest (each cube takes minutes to hours) was not completed.
 
 ## Code
 - `code/anneal.c`: simulated annealing for minimum Wiener index among r-regular graphs.

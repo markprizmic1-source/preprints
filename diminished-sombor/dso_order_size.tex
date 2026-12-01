@@ -424,7 +424,15 @@ $n$ & $m$ & $(r,s)$ & $\varepsilon_{\min}$ & minimizer (degrees; mixed edges)\\
 \caption{Selected exhaustive minima of $\varepsilon=DSO-m/\sqrt2$.}\label{tab}
 \end{table}
 
-For the example $n=14$, $m=30$ of~\cite{AAFMR}, we have $(r,s)=(4,4)$. Theorem~\ref{thm:main}(d) gives the lower bound $\varepsilon\ge g(3,4)+g(4,5)\approx0.011530$, but equality would need $n\ge19$. Their candidate with degrees $3^5 5^9$ has $\varepsilon=g(3,5)\approx0.021762$. Whether it is optimal remains open.
+For the example $n=14$, $m=30$ of~\cite{AAFMR}, we have $(r,s)=(4,4)$. Theorem~\ref{thm:main}(d) gives the lower bound $\varepsilon\ge g(3,4)+g(4,5)\approx0.011530$, but equality would need $n\ge19$. Their candidate with degrees $3^5 5^9$ has $\varepsilon=g(3,5)\approx0.021762$.
+
+\begin{proposition}\label{prop:1430}
+$DSO_{\min}(30,14)=30/\sqrt2+g(3,5)$. So the candidate of~\cite{AAFMR} is optimal.
+\end{proposition}
+\begin{proof}[Proof (computer-assisted)]
+Since $60/14\notin\mathbb Z$, every connected $(14,30)$-graph is non-regular. Note that $g(a,b)$ is increasing in $b/a$ for $a\le b$. Let $d$ be the degree sequence and let $u<w$ be consecutive distinct values in $d$. Let $H$ be the set of vertices of degree $\ge w$ and $h=|H|$. At least $e_H=\max\{1,\sum_{x\in H}(d_x-h+1)^+\}$ edges leave $H$, and $e_H$ can be raised by one when $\sum_{x\in H}d_x-e_H$ is odd. Each such edge costs at least $g(u,w)$. Among the $18{,}941$ graphical sequences with $n=14$ and sum $60$, only seven have this cut bound below $g(3,5)$: $3^34^45^7$, $3^24^65^6$, $3^44^25^8$, $3^34^55^56$, $3^44^35^66$, $3^54\,5^76$ and $3\,4^85^5$. For each of them, we list every vector of mixed-edge counts (one count per pair of distinct degrees) with total cost in $(0,g(3,5))$. There are 12 or 50 such vectors per sequence. For each vector, a SAT instance asks for a graph with that degree sequence and exactly those mixed-edge counts, and connectivity is added lazily through cut clauses. All instances are unsatisfiable. The script is \texttt{code/n14m30\_exact.py}.
+\end{proof}
+In this case the extremal mixed edges are of type $(r-1,r+1)$, not $(r,r+1)$. This is consistent with the observation of~\cite{AAFMR} that the extremal degrees need not differ by one.
 
 \paragraph{What remains open.} The dense regime $n<7r+24$ remains open. Our thresholds are not optimized, but this is where Theorems~\ref{thm:main} and~\ref{thm:boundary} stop applying. There the blocks of a ladder or chain no longer fit, and the exhaustive data show minimizers with hub vertices and with several classes of mixed edges. The lower bounds of Theorems~\ref{thm:lb} and~\ref{thm:boundary} remain valid for every $n$, but they are not attained there in general.
 

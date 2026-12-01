@@ -26,6 +26,7 @@ Write 2m = rn + s with 0 ≤ s < n (so r ≥ 3), and let g(a,b) = √(a²+b²)/(
   - Ladders exist iff n ≥ 6ρ+24−σ (ρ ≥ 4), or n ≥ 32−σ (ρ = 2).
   - The exception is r = 3, s ∈ {1,4}. There the minimum is 4g(3,4) for every n, attained exactly by the "hubs" (the degree-4 vertices form a K_s).
 - **Corollary: complete solution for n ≥ 7r+24.** For n ≥ 7r+24 the minimum and all extremal graphs are determined for every m, so the problem of Akbari et al. is solved for all m ≤ n(n−24)/14. Only the dense regime n < 7r+24 remains open.
+- **The (14, 30) example of Akbari et al. is settled (Proposition 17, computer-assisted).** The minimum is 30/√2 + g(3,5), so their candidate with degrees 3⁵5⁹ is optimal. Here the extremal mixed edge is of type (r−1, r+1), not (r, r+1). The proof combines a cut bound, which leaves only 7 degree sequences, with SAT over mixed-edge count vectors. See `code/n14m30_degseqs.py`, `code/n14m30_exact.py` and `data/n14m30_exact.txt`.
 - The proofs use cut-and-parity arguments, elementary inequalities for g, and a local superadditivity lemma for g (via convexity of √(1+tanh²u)).
 
 ## Verification
