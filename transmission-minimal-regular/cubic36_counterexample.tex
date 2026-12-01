@@ -22,7 +22,7 @@
 \begin{abstract}
 Knor, \v{S}krekovski and Tepeh conjectured that, among all $r$-regular graphs on $n$ vertices, the minimum Wiener index is attained by a graph of minimum possible diameter (Ars Math.\ Contemp.\ 11 (2016), Conjecture~4.5; Conjecture~9 in their 2023 survey). We show that this fails for cubic graphs on $36$ vertices.
 
-The minimum possible diameter of a cubic graph on $36$ vertices is $4$. We exhibit a cubic graph on $36$ vertices of diameter $5$ and girth $7$ with Wiener index $1928$. Every cubic graph on $36$ vertices of diameter $4$ has Wiener index at least $1929$. The last statement rests on two ingredients: a short counting argument, which shows that a diameter-$4$ graph with smaller index would have girth at least $7$, and a SAT computation showing that no cubic graph on $36$ vertices has girth at least $7$ and diameter $4$.
+The minimum possible diameter of a cubic graph on $36$ vertices is $4$. We exhibit a cubic graph on $36$ vertices of diameter $5$ and girth $7$ with Wiener index $1928$. Every cubic graph on $36$ vertices of diameter $4$ has Wiener index at least $1929$. The last statement rests on two ingredients: a short counting argument, which shows that a diameter-$4$ graph with smaller index would have girth at least $7$, and a SAT computation showing that no cubic graph on $36$ vertices has girth at least $7$ and diameter $4$. We confirmed this with a second, independently written encoding. A further SAT computation shows that no cubic graph on $36$ vertices has Wiener index $1927$, so the minimum is exactly $1928$.
 
 Along the way we determine the minimum Wiener index of cubic graphs on $n\in\{28,30,32,34,38\}$ vertices and of quartic graphs on $19\le n\le37$ and $n=41$ vertices. These extend OEIS A395986 and A395988.
 \end{abstract}
@@ -72,11 +72,15 @@ Both graphs are given in graph6 format in the repository and were checked indepe
 There is no cubic graph on $36$ vertices with girth at least $7$ and diameter at most $4$.
 \end{proposition}
 
+\begin{proposition}[computer]\label{prop:1927}
+There is no cubic graph on $36$ vertices with $W=1927$.
+\end{proposition}
+
 \begin{theorem}\label{thm:main}
-Every cubic graph on $36$ vertices of diameter $4$ has $W\ge1929$, whereas $W(H_{36})=1928$. Consequently, the minimum Wiener index of cubic graphs on $36$ vertices is $1927$ or $1928$, and it is attained only by graphs of diameter at least $5$, although the minimum possible diameter is $4$. This disproves Conjecture~4.5 of~\cite{KST16} (Conjecture~9 of~\cite{KST}) for $r=3$.
+Every cubic graph on $36$ vertices of diameter $4$ has $W\ge1929$, whereas $W(H_{36})=1928$. Consequently, the minimum Wiener index of cubic graphs on $36$ vertices is exactly $1928$. It is attained only by graphs of diameter at least $5$, although the minimum possible diameter is $4$. This disproves Conjecture~4.5 of~\cite{KST16} (Conjecture~9 of~\cite{KST}) for $r=3$.
 \end{theorem}
 \begin{proof}
-Let $G$ be cubic on $36$ vertices with diameter $4$. By Proposition~\ref{prop:sat}, $G$ has girth at most $6$, so $W(G)\ge1929$ by Lemma~\ref{lem:girth}. If $G$ has girth at least $7$ but diameter at least $5$, then $W(G)\ge1927$ by Lemma~\ref{lem:moore}.
+Let $G$ be cubic on $36$ vertices with diameter $4$. By Proposition~\ref{prop:sat}, $G$ has girth at most $6$, so $W(G)\ge1929$ by Lemma~\ref{lem:girth}. Every cubic graph on $36$ vertices has $W\ge1926$. Equality would need girth at least $7$ and diameter $4$, which Proposition~\ref{prop:sat} excludes. The value $1927$ is excluded by Proposition~\ref{prop:1927}, and $H_{36}$ attains $1928$.
 \end{proof}
 
 \subsection*{The SAT computation}
@@ -98,6 +102,20 @@ CaDiCaL~3.1.0 reports all $169$ formulas unsatisfiable, in about $15$ minutes in
 
 As positive controls, the same pipeline is satisfiable for $n=38$ with $K=2$ and for $n=34$ with $K=5$. In both cases the decoded model was checked independently to be a cubic graph of girth $7$ and diameter $4$ with the stated $K$; the $38$-vertex one has $W=2185=W^*(3,38)$.
 
+\paragraph{Independent encoding.} As a third check, we repeated the computation with a separately written encoding (folder \texttt{sat/independent}), run with CaDiCaL~1.9.5 through PySAT. It uses the same root tree and the same $169$ cases, but encodes the conditions differently.
+\begin{itemize}
+\item Girth at least $7$ is encoded by forbidding cycles of length $3,4,5,6$ directly, through exact ``path of length $2$'' variables.
+\item Diameter $4$ is encoded by asking that every pair is at distance at most $2$, or has a common vertex at distance at most $2$ from both.
+\item The bound $e_{33}(u)\le K$ is encoded with one-sided exact-distance-$3$ indicators.
+\end{itemize}
+All $169$ formulas are again unsatisfiable, each within $15$ seconds, and the same positive controls ($n=34$, $K=5$ and $n=38$, $K=2$) are satisfiable, with models checked by NetworkX.
+
+\paragraph{Proof of Proposition~\ref{prop:1927}.} Suppose $W(G)=1927$. By Lemma~\ref{lem:girth}, $G$ has girth at least $7$. By Lemma~\ref{lem:moore}, exactly one pair $\{u,v\}$ is at distance $5$ and all other pairs are at distance at most $4$. Root the breadth-first tree at $u$. The layers have $1,3,6,12,13$ vertices, and $v$ lies at depth $5$. Its three neighbours lie at depth $4$; we give them fixed labels. Each depth-$4$ vertex has a depth-$3$ neighbour, so $2e_{33}(u)+e_{34}(u)=24$ with $e_{34}(u)\ge13$, hence $e_{33}(u)\le5$. The same $169$ cases therefore cover all possibilities, with no maximality assumption.
+
+For each case, the independent encoding above, with the diameter condition dropped for the single pair $\{u,v\}$, is unsatisfiable. The slowest case took $146$ seconds. Lexicographic symmetry breaking is applied separately to the three neighbours of $v$ and to the other ten depth-$4$ vertices.
+
+As a positive control, allowing one further pair at distance at least $5$ makes the case containing $H_{36}$ (rooted at an endpoint of one of its far pairs) satisfiable in $6$ seconds. The decoded model is a graph with $W=1928$, isomorphic to $H_{36}$.
+
 \section{New exact values}
 By Lemma~\ref{lem:moore}, any graph attaining $W^*$ is transmission-minimal, and every transmission-minimal graph then has diameter $D$, so Conjecture~4.5 holds at those orders. Local search found graphs attaining $W^*$ for the following orders:
 \begin{itemize}
@@ -105,7 +123,7 @@ By Lemma~\ref{lem:moore}, any graph attaining $W^*$ is transmission-minimal, and
 \item quartic, $19\le n\le 37$: minimum $W=n(3n-23)/2$;
 \item quartic, $n=41$: minimum $W=2050$, attained by Allwright's graphs 3--6, which have average distance $2.5$.
 \end{itemize}
-The values for $n=24,26$ (cubic) and $n\le18$ (quartic) were known before~\cite{MW}. The new terms of A395986 are $a(14),\dots,a(17)$ and $a(19)$; the new terms of A395988 are $a(19),\dots,a(37)$ and $a(41)$. For quartic graphs on $38$, $39$ and $40$ vertices, local search reached only $W^*+1$, with diameter $4$. Since girth at most $4$ forces $W\ge W^*+2$ for quartic graphs, these orders are further candidates for counterexamples.
+The values for $n=24,26$ (cubic) and $n\le18$ (quartic) were known before~\cite{MW}. The new terms of A395986 are $a(14),\dots,a(17)$, $a(18)=1928$ (Theorem~\ref{thm:main}) and $a(19)$; the new terms of A395988 are $a(19),\dots,a(37)$ and $a(41)$. For quartic graphs on $38$, $39$ and $40$ vertices, local search reached only $W^*+1$, with diameter $4$. Since girth at most $4$ forces $W\ge W^*+2$ for quartic graphs, these orders are further candidates for counterexamples.
 
 \section{Chemical graphs and graphs of maximum degree $3$}
 Lemma~\ref{lem:moore} holds verbatim for connected graphs of maximum degree at most $r$: the Moore bounds $|B_k(v)|\le M_k$ still apply. Equality forces $|B_1(v)|=r+1$ for every $v$, so $G$ must be $r$-regular. Moreover, a vertex of smaller degree is expensive.

@@ -10,7 +10,8 @@ Knor, Škrekovski and Tepeh conjectured that among all r-regular graphs on n ver
 - Every cubic graph on 36 vertices of diameter 4 has Wiener index **≥ 1929**. Two facts give this:
   - **Counting lemma:** a Moore-type bound gives W ≥ 1926, with equality iff girth ≥ 7 and diameter 4. Any cubic graph on 36 vertices with girth ≤ 6 has W ≥ 1929.
   - **Computer proof (SAT):** there is no cubic graph on 36 vertices with girth ≥ 7 and diameter 4. Girth-7, diameter-4 cubic graphs do exist on 24, 26, 28, 30, 32, 34 and 38 vertices; 36 is a gap.
-- So the minimum over cubic graphs on 36 vertices is 1927 or 1928, and it is attained only at diameter ≥ 5.
+- **No cubic graph on 36 vertices has W = 1927.** A second SAT computation (`sat/independent/`) shows this. So the minimum over cubic graphs on 36 vertices is **exactly 1928** (new term A395986(18) = 1928), and it is attained only at diameter ≥ 5.
+- **Independent encoding (third check).** A separately written encoding (`sat/independent/`, CaDiCaL 1.9.5 via PySAT) reconfirms that no girth-≥7, diameter-4 cubic graph on 36 vertices exists. It uses direct short-cycle bans and meet-in-the-middle distance clauses, over the same 169 cases; all are UNSAT, and the same positive controls are SAT.
 
 ## SAT verification (`sat/`)
 - Root the graph at a vertex v maximizing e33(v), the number of 7-cycles through v (equivalently, edges inside v's distance-3 layer).
@@ -38,7 +39,7 @@ By the Moore-type bound plus explicit graphs (`data/ideal_*.g6`; all checked by 
 | class | n | minimum W |
 |---|---|---|
 | cubic | 28, 30, 32, 34, 38 | n(4n−37)/2 = 1050, 1245, 1456, 1683, 2185 |
-| cubic | 36 | 1927 or 1928 |
+| cubic | 36 | 1928 (attained only at diameter 5; see `sat/independent/`) |
 | quartic | 19 ≤ n ≤ 37 | n(3n−23)/2 |
 | quartic | 41 | 2050 (Allwright's graphs 3–6) |
 | quartic | 38 | 1729 or 1730 |
