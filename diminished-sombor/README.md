@@ -29,7 +29,7 @@ Write 2m = rn + s with 0 ≤ s < n (so r ≥ 3), and let g(a,b) = √(a²+b²)/(
 - **The (14, 30) example of Akbari et al. is settled (Proposition 17, computer-assisted).** The minimum is 30/√2 + g(3,5), so their candidate with degrees 3⁵5⁹ is optimal. Here the extremal mixed edge is of type (r−1, r+1), not (r, r+1). The proof combines a cut bound, which leaves only 7 degree sequences, with SAT over mixed-edge count vectors. See `code/n14m30_degseqs.py`, `code/n14m30_exact.py` and `data/n14m30_exact.txt`.
 - **Dense regime (v3.1, Dec 2026).** Conjecture 19, the two-class formula M₂·g(r, r+1) for 2r ≥ n−1, is now proved in three cases:
   - the layers r = n−3 and r = n−4, for all n (Theorems 22 and 28);
-  - every layer r = n−1−q with n ≥ 16q², i.e. all r ≥ n − 1 − √n/4 (Theorem 27);
+  - every layer r = n−1−q with n ≥ min(16q², 128q), i.e. all r ≥ n − 1 − n/128 (Theorems 27 and 30);
   - the layer r = n−2, by the earlier Theorem 18.
 
   The method compares each mixed edge's true cost with the squared difference of complementary degrees. It then proves the combinatorial inequality Q(H) = Σ_{uv∉H}(h_u−h_v)² ≥ M₂ plus slack, via two "centred" identities. Hubs are excluded by a ratio-2 argument. Checks are in `code/layer/`: the weight lemmas were verified numerically over 1.58·10⁹ (n, q, a, b) cases, the identities on random graphs, plus exhaustive small cases and annealing.
