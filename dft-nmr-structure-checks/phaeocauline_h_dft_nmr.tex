@@ -6,6 +6,7 @@
 \usepackage[version=4]{mhchem}
 \hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue}
 \sisetup{detect-all}
+\emergencystretch=2em
 
 \title{Phaeocauline H revisited by two-core DFT--NMR: the bicyclo[4.3.1]decanone constitution is supported, the stated configuration corresponds to a strained diastereomer, and the carbon skeleton has precedent}
 \author{Mark Vladimir Prizmic\\ \small\texttt{markvprizmic@alumni.ucla.edu}}
@@ -15,7 +16,7 @@
 \maketitle
 
 \begin{abstract}
-Phaeocauline H, a sesquiterpenoid from \emph{Curcuma phaeocaulis}, was recently reported with a bicyclo[4.3.1]decan-10-one framework described as unprecedented, and with the absolute configuration (4\emph{R},5\emph{R},10\emph{S}) [1]. We re-examined the assignment with GIAO \ce{^{13}C}/\ce{^1H} chemical-shift calculations and DP4 analysis. The workflow runs on two CPU cores with free software; density fitting in the SCF and coupled-perturbed steps brings B3LYP/6-31G* shielding calculations to about 7 min per conformer. On an X-ray-defined test compound, sanguisorbaol L [2], the workflow selects the correct diastereomer with 97\% DP4 probability (\ce{^{13}C} MAE 0.95~ppm, largest error 2.4~ppm). For phaeocauline H we find: (i) of the twelve carbon skeletons compatible with the robust NMR fragments, the reported bicyclo[4.3.1]decanone fits the published data well (\ce{^{13}C} MAE 1.6~ppm, \ce{^1H} MAE 0.05~ppm), while eudesmane alternatives do not; (ii) the relative configuration implied by the published descriptors corresponds to a bridgehead diastereomer 22--25~kcal\,mol$^{-1}$ above the alternative, in which the C-8 enone is twisted out of conjugation and C-11 is predicted about 20~ppm upfield of the observed 149.7~ppm, so the descriptors are inconsistent with the NMR data; (iii) the carbon skeleton is identical (graph isomorphism) to that of sanguisorbaol L, published two months earlier and itself described as following pogocablenes A and B [2,3]. We recommend that the configurational descriptors be re-checked and the novelty claim qualified.
+Phaeocauline H, a sesquiterpenoid from \emph{Curcuma phaeocaulis}, was recently reported with a bicyclo[4.3.1]decan-10-one framework described as unprecedented, and with the absolute configuration (4\emph{R},5\emph{R},10\emph{S}) [1]. We re-examined the assignment with GIAO \ce{^{13}C}/\ce{^1H} chemical-shift calculations and DP4 analysis. The workflow runs on two CPU cores with free software; density fitting in the SCF and coupled-perturbed steps brings B3LYP/6-31G* shielding calculations to 6--10 min per conformer. On two X-ray-defined test compounds, sanguisorbaol L and sanguisorbaol A [2], the workflow selects the crystallographic diastereomer with 97\% and $>$99.9\% DP4 probability; with level-specific error parameters it does so in a leave-one-out test (99.5\%, 100\%). For phaeocauline H we find: (i) of the twelve carbon skeletons compatible with the robust NMR fragments, the reported bicyclo[4.3.1]decanone fits the published data well (B3LYP \ce{^{13}C} MAE 1.7--1.9~ppm, \ce{^1H} MAE 0.07--0.11~ppm), while eudesmane alternatives do not; (ii) the relative configuration implied by the published descriptors corresponds to a bridgehead diastereomer 22--25~kcal\,mol$^{-1}$ above the alternative, in which the C-8 enone is twisted out of conjugation and C-11 is predicted about 20~ppm upfield of the observed 149.7~ppm, so the descriptors are inconsistent with the NMR data; (iii) the configuration at C-4 within the low-energy bridgehead pair cannot be assigned from the shifts, because \ce{^{13}C} and \ce{^1H} favor opposite epimers; (iv) the carbon skeleton is identical (graph isomorphism) to that of sanguisorbaol L, published two months earlier and itself described as following pogocablenes A and B [2,3]. We recommend that the configurational descriptors be re-checked and the novelty claim qualified.
 \end{abstract}
 
 \section{Introduction}
@@ -26,23 +27,33 @@ A methodological note is part of the result. An initial screen in this study pru
 \section{Methods}
 \paragraph{Conformers.} For each candidate, 60 RDKit ETKDGv3 conformers [7] were optimized with MMFF94. Up to 12 distinct conformers (heavy-atom RMSD $>0.3$~\AA{}, within 8~kcal\,mol$^{-1}$) were re-optimized with GFN2-xTB [8] (tblite), and up to three or four within 2.5~kcal\,mol$^{-1}$ were kept. For the enone-geometry analysis, 300 starting structures were used and all minima within 8~kcal\,mol$^{-1}$ were retained.
 \paragraph{Shieldings.} GIAO isotropic shieldings were computed with PySCF [9] in the gas phase. Screening used PBE/6-31G*; final values used B3LYP/6-31G*. In both cases the SCF and the coupled-perturbed response used density fitting (PySCF default auxiliary basis). This cut B3LYP shielding time for a 40-atom molecule from more than 25~min to 6--10~min per conformer on two cores.
-\paragraph{Scoring.} Shieldings were Boltzmann-averaged using GFN2-xTB energies at 298~K. Methyl and unresolved methylene protons were averaged. Diastereotopic pairs and the C-12/C-13 methyls were matched by rank. Scaled shifts came from a linear regression of experimental shifts on shieldings for each candidate. Probabilities used the DP4 $t$-distribution parameters of Smith and Goodman (\ce{^{13}C}: $\sigma=2.306$, $\nu=11.38$; \ce{^1H}: $\sigma=0.185$, $\nu=14.18$) [4]. We report \ce{^{13}C}, \ce{^1H} and combined probabilities, together with the mean absolute error (MAE) and the largest error. All code, inputs, geometries and shieldings are openly available (Data availability).
+\paragraph{Scoring.} Shieldings were Boltzmann-averaged using GFN2-xTB energies at 298~K. Methyl and unresolved methylene protons were averaged. Diastereotopic pairs, and carbons or methyls whose individual assignment is not secured by the published data (phaeocauline H: C-12/C-13 and C-2/C-3; sanguisorbaol A: C-13/C-14/C-15 and C-10/C-11), were matched by rank within the group; the same grouping was applied to every candidate. Scaled shifts came from a linear regression of experimental shifts on shieldings for each candidate. Probabilities used the DP4 $t$-distribution parameters of Smith and Goodman (\ce{^{13}C}: $\sigma=2.306$, $\nu=11.38$; \ce{^1H}: $\sigma=0.185$, $\nu=14.18$) [4]. As a robustness check we also used level-specific $\sigma$ values, taken as the root-mean-square scaled errors of the two X-ray structures at B3LYP (\ce{^{13}C} 1.34~ppm, $n=30$; \ce{^1H} 0.140~ppm, $n=22$; $\nu$ unchanged), and a leave-one-out version in which $\sigma$ is fitted on one validation compound and applied to the other. We report \ce{^{13}C}, \ce{^1H} and combined probabilities, together with the mean absolute error (MAE) and the largest error. All code, inputs, geometries and shieldings are openly available (Data availability).
 
-\section{Validation: sanguisorbaol L}
-Sanguisorbaol L (12 in ref.~[2]) is a bicyclo[4.3.1]decan-10-one sesquiterpenoid whose configuration was established by single-crystal X-ray diffraction (CCDC 2333292). We scored the X-ray diastereomer against its C-4, C-7 and C-9 epimers using the published CD$_3$OD data (Table~\ref{tab:val}). PBE reliably rejects the C-7 epimer but does not separate the X-ray structure from the C-4 and C-9 epimers (48\%). At the B3LYP level the X-ray structure is selected with 97\% combined probability, and its largest \ce{^{13}C} error is 2.4~ppm. We take $\leq 3$~ppm maximal error and combined DP4 $>90\%$ at B3LYP as the standard for a confident assignment, and PBE as a screen only.
+\section{Validation}
+Both test compounds are from ref.~[2], with configurations established by single-crystal X-ray diffraction and NMR data in CD$_3$OD. Sanguisorbaol L (12 in ref.~[2], CCDC 2333292) is a bicyclo[4.3.1]decan-10-one, the same carbon framework as phaeocauline H; we scored the X-ray diastereomer against its C-4, C-7 and C-9 epimers. Sanguisorbaol A (1 in ref.~[2], CCDC 2333284) is a tricyclic 9,12-dihydroxypatchoulol whose C-4 and C-9 configurations were assigned by NOESY before X-ray confirmation; we scored it against its C-4, C-9 and C-4/C-9 epimers (Table~\ref{tab:val}).
+
+For sanguisorbaol L, PBE rejects the C-7 epimer but does not separate the X-ray structure from the C-4 and C-9 epimers (48\%); B3LYP selects it with 97\% (largest \ce{^{13}C} error 2.4~ppm). For sanguisorbaol A both levels select the X-ray structure ($>$99.9\%; largest error 3.7~ppm), and every wrong epimer misses at least one carbon by 5--12~ppm. With level-specific parameters the probabilities for the X-ray structures are 99.8\% and 100\%, and in the leave-one-out test 99.5\% and 100\%. Two observations guide the interpretation below. First, \ce{^{13}C} identified the correct structure in both cases (74--100\%), whereas \ce{^1H} alone did not for sanguisorbaol L (43\% versus 54\% for the C-4 epimer). Second, correct structures show largest \ce{^{13}C} errors of 2.4--3.7~ppm. We therefore regard combined DP4 $>90\%$ at B3LYP, with \ce{^{13}C} and \ce{^1H} not in conflict and no error above about 4~ppm outside known systematic cases, as the standard for a confident assignment, and PBE as a screen only.
 
 \begin{table}[h]\centering\small
-\caption{Validation on sanguisorbaol L (three conformers per isomer).}\label{tab:val}
-\begin{tabular}{llcccccc}\toprule
-Level & Isomer & \ce{^{13}C} MAE & \ce{^{13}C} max & \ce{^1H} MAE & DP4 \ce{^{13}C} & DP4 \ce{^1H} & DP4 all\\\midrule
-PBE   & X-ray & 1.48 & 5.1 & 0.129 & 34.6 & 15.9 & 48.3\\
-      & 4-epi & 1.79 & 3.0 & 0.103 & 4.9 & 81.0 & 35.2\\
-      & 7-epi & 2.34 & 8.4 & 0.218 & 0.0 & 0.0 & 0.0\\
-      & 9-epi & 1.39 & 4.8 & 0.138 & 60.4 & 3.1 & 16.5\\\midrule
-B3LYP & X-ray & 0.95 & 2.4 & 0.096 & 74.4 & 43.0 & \textbf{97.0}\\
-      & 4-epi & 1.60 & 3.1 & 0.086 & 0.5 & 54.2 & 0.8\\
-      & 7-epi & 2.39 & 8.7 & 0.202 & 0.0 & 0.0 & 0.0\\
-      & 9-epi & 1.04 & 4.4 & 0.123 & 25.1 & 2.8 & 2.1\\\bottomrule
+\caption{Validation (three conformers per isomer). DP4 with the parameters of ref.~[4].}\label{tab:val}
+\begin{tabular}{lllcccccc}\toprule
+Compound & Level & Isomer & \ce{^{13}C} MAE & \ce{^{13}C} max & \ce{^1H} MAE & DP4 \ce{^{13}C} & DP4 \ce{^1H} & DP4 all\\\midrule
+Sanguisorbaol L & PBE   & X-ray & 1.48 & 5.1 & 0.129 & 34.6 & 15.9 & 48.3\\
+ &       & 4-epi & 1.79 & 3.0 & 0.103 & 4.9 & 81.0 & 35.2\\
+ &       & 7-epi & 2.34 & 8.4 & 0.218 & 0.0 & 0.0 & 0.0\\
+ &       & 9-epi & 1.39 & 4.8 & 0.138 & 60.4 & 3.1 & 16.5\\
+ & B3LYP & X-ray & 0.95 & 2.4 & 0.096 & 74.4 & 43.0 & \textbf{97.0}\\
+ &       & 4-epi & 1.60 & 3.1 & 0.086 & 0.5 & 54.2 & 0.8\\
+ &       & 7-epi & 2.39 & 8.7 & 0.202 & 0.0 & 0.0 & 0.0\\
+ &       & 9-epi & 1.04 & 4.4 & 0.123 & 25.1 & 2.8 & 2.1\\\midrule
+Sanguisorbaol A & PBE   & X-ray & 1.24 & 3.8 & 0.120 & 100.0 & 99.1 & \textbf{100.0}\\
+ &       & 4-epi & 2.87 & 10.7 & 0.158 & 0.0 & 0.9 & 0.0\\
+ &       & 9-epi & 2.42 & 5.3 & 0.203 & 0.0 & 0.0 & 0.0\\
+ &       & 4,9-epi & 3.29 & 12.4 & 0.247 & 0.0 & 0.0 & 0.0\\
+ & B3LYP & X-ray & 1.19 & 3.7 & 0.105 & 100.0 & 99.7 & \textbf{100.0}\\
+ &       & 4-epi & 2.83 & 10.7 & 0.162 & 0.0 & 0.2 & 0.0\\
+ &       & 9-epi & 2.37 & 5.7 & 0.192 & 0.0 & 0.0 & 0.0\\
+ &       & 4,9-epi & 3.29 & 12.3 & 0.233 & 0.0 & 0.0 & 0.0\\\bottomrule
 \end{tabular}
 \end{table}
 
@@ -51,7 +62,9 @@ B3LYP & X-ray & 0.95 & 2.4 & 0.096 & 74.4 & 43.0 & \textbf{97.0}\\
 
 \paragraph{Stereoisomers and energies.} The reported skeleton has two bridgehead arrangements, each with two C-4 epimers. One arrangement (A, B) lies 22--25~kcal\,mol$^{-1}$ below the other at PBE and B3LYP (GFN2-xTB: 18.5--19.4). In the low-energy pair the enone is nearly planar (torsion 20--22$^\circ$). In the strained pair it is twisted by 54--90$^\circ$ in every conformer within 8~kcal\,mol$^{-1}$. The published descriptors (4\emph{R},5\emph{R},10\emph{S}), interpreted with the authors' numbering and checked with the RDKit implementation of the new CIP rules, specify the strained arrangement. The low-energy isomers are A $=$ (4\emph{R},5\emph{R},10\emph{R}) and B $=$ (4\emph{R},5\emph{S},10\emph{S}) (or their enantiomers). Each differs from the published label at one center.
 
-\paragraph{Shifts.} Table~\ref{tab:phaeo} summarizes the scores, and Table~\ref{tab:shifts} compares individual carbons. Low-energy isomer A reproduces the data well. In a joint DP4 over all eight bicyclic and eudesmane candidates with full conformer sampling (PBE), A has 96\%, B 4\%, and every other candidate $<0.1\%$. The strained diastereomers fail on C-11 (predicted 128--129 vs 149.7~ppm), C-9 and C-8, as expected for a non-conjugated enone. The eudesmanes miss C-3 and C-5 by 7--15~ppm. Within the low-energy pair, B3LYP on the lowest conformer favors A (89\%), mainly from \ce{^1H} (93\%), while \ce{^{13}C} alone slightly favors B (62\%). On our validation standard, the constitution is therefore well supported, and A is the more probable relative configuration but is not yet assigned with confidence.
+\paragraph{Shifts.} Table~\ref{tab:phaeo} summarizes the scores, and Table~\ref{tab:shifts} compares individual carbons. The low-energy pair reproduces the data well: B3LYP \ce{^{13}C} MAE 1.93 (A) and 1.67~ppm (B), \ce{^1H} MAE 0.073 and 0.112~ppm. In a joint DP4 over all eight bicyclic and eudesmane candidates, with full conformer sampling at both levels, the low-energy pair holds essentially all of the probability (PBE: A 96\%, B 4\%; B3LYP: A 43\%, B 57\%), and every other candidate is below 0.1\%. This holds even when the eudesmanes are given the benefit of a C-2/C-3 assignment swap. The strained diastereomers fail on C-11 (predicted 129 vs 149.7~ppm), C-9 and C-8, as expected for a non-conjugated enone. The eudesmanes miss C-3 and C-5 by 5--15~ppm and fit the \ce{^1H} data poorly (MAE 0.23--0.49~ppm).
+
+Both low-energy isomers share systematic errors on the enone (C-11 +7 to +8~ppm, C-8 $-4$~ppm). This is a known weakness of gas-phase hybrid DFT for conjugated carbonyls, and it cancels between A and B. The C-4 configuration is not resolved. With full Boltzmann averaging at B3LYP, \ce{^{13}C} favors B (87.5\%) and \ce{^1H} favors A (84.2\%), giving 43:57 combined. With level-specific parameters the split widens (\ce{^{13}C} 97\% B; \ce{^1H} 92\% A; combined 23:77). PBE instead favors A (96\%), and B3LYP on the lowest conformer alone gives A 89\%. Because \ce{^{13}C} was the more reliable discriminator in validation, B is mildly preferred. By the standard set above, however, neither epimer is assigned.
 
 \begin{table}[h]\centering\small
 \caption{Phaeocauline H candidates (acetone-$d_6$ data of ref.~[1]). DP4 within each set; see the text for the joint analysis.}\label{tab:phaeo}
@@ -59,45 +72,45 @@ B3LYP & X-ray & 0.95 & 2.4 & 0.096 & 74.4 & 43.0 & \textbf{97.0}\\
 Candidate & Level & Confs & \ce{^{13}C} MAE & max & \ce{^1H} MAE & rel.\ $E$ (B3LYP) & DP4 all\\\midrule
 Reported skeleton, low-energy A & PBE & 3 & 1.62 & 6.1 & 0.049 & 0.3 & 96.1\\
 Reported skeleton, low-energy B & PBE & 3 & 1.77 & 5.2 & 0.097 & 0.0 & 3.9\\
-A & B3LYP & 1 & 2.01 & 7.4 & 0.063 & & 89.4\\
-B & B3LYP & 1 & 1.92 & 7.0 & 0.121 & & 10.6\\\midrule
+A & B3LYP & 3 & 1.93 & 7.8 & 0.073 & & 43.1\\
+B & B3LYP & 3 & 1.67 & 7.2 & 0.112 & & 56.9\\\midrule
 Strained (= published descriptors), 4\emph{R} & B3LYP & 3 & 4.32 & 19.9 & 0.444 & 25.3 & 0.0\\
 Strained, 4\emph{S} & B3LYP & 2 & 4.65 & 20.7 & 0.420 & 24.0 & 0.0\\
-Eudesmanes (4 isomers) & B3LYP & 1--3 & 2.66--3.60 & 7.4--14.6 & 0.22--0.49 & -- & $\leq$0.8 / 99.2$^a$\\\bottomrule
+Eudesmanes (4 isomers) & B3LYP & 1--3 & 2.66--3.60 & 7.4--14.6 & 0.22--0.49 & -- & 0.0$^a$\\\bottomrule
 \end{tabular}}\\[2pt]
-\footnotesize $^a$ Within the eudesmane-plus-strained set, (4\emph{S},5\emph{S},10\emph{S}) wins on \ce{^1H}. Its \ce{^{13}C} errors (C-3 12.9, C-5 8.9~ppm) exclude it.
+\footnotesize $^a$ In the joint analysis with the low-energy pair. Within the eudesmane-plus-strained set alone, (4\emph{S},5\emph{S},10\emph{S}) wins on \ce{^1H}, but its \ce{^{13}C} errors (C-3 12.9, C-5 8.9~ppm) exclude it.
 \end{table}
 
 \begin{table}[h]\centering\small
-\caption{\ce{^{13}C} shifts of phaeocauline H (ppm): experiment [1] and scaled calculations. C-2/C-3 and C-12/C-13 are matched by rank.}\label{tab:shifts}
+\caption{\ce{^{13}C} shifts of phaeocauline H (ppm): experiment [1] and scaled B3LYP/6-31G* values (Boltzmann-averaged). C-2/C-3 and C-12/C-13 are matched by rank.}\label{tab:shifts}
 \resizebox{\textwidth}{!}{\begin{tabular}{lccccc}\toprule
-C & exp & A (PBE, Boltzmann) & A (B3LYP, lowest conf.) & strained (B3LYP) & eudesmane 4\emph{S},5\emph{S},10\emph{S} (B3LYP)\\\midrule
-1 & 212.9 & 213.7 & 213.1 & 214.8 & 213.3\\
-2 & 36.7 & 36.0 & 36.0 & 41.2 & 44.1\\
-3 & 31.2 & 30.6 & 30.2 & 39.1 & 36.6\\
-4 & 77.2 & 77.7 & 75.4 & 74.0 & 72.2\\
-5 & 61.2 & 63.9 & 64.3 & 59.1 & 52.3\\
-6 & 29.3 & 29.8 & 29.3 & 27.2 & 29.9\\
-7 & 130.9 & 128.9 & 128.3 & 135.7 & 133.3\\
-8 & 200.6 & 195.8 & 196.5 & 205.9 & 199.8\\
-9 & 51.8 & 50.3 & 49.5 & 59.1 & 54.7\\
-10 & 46.9 & 46.5 & 45.3 & 50.2 & 49.0\\
-11 & 149.7 & 155.8 & 157.1 & \textbf{129.0} & 149.1\\
-12/13 & 23.5/23.6 & 21.9/24.8 & 22.5/25.4 & 20.3/23.1 & 23.5/23.7\\
-14 & 27.7 & 28.1 & 29.5 & 27.0 & 26.5\\
-15 & 24.9 & 24.3 & 25.5 & 22.3 & 20.1\\\bottomrule
+C & exp & A (4\emph{R},5\emph{R},10\emph{R}) & B (4\emph{R},5\emph{S},10\emph{S}) & strained (= published descriptors) & eudesmane (4\emph{S},5\emph{R},10\emph{S})\\\midrule
+1 & 212.9 & 213.2 & 212.9 & 214.8 & 211.4\\
+2 & 36.7 & 35.8 & 36.4 & 41.2 & 41.5\\
+3 & 31.2 & 31.6 & 30.4 & 39.1 & 33.4\\
+4 & 77.2 & 75.1 & 77.3 & 74.0 & 72.2\\
+5 & 61.2 & 63.1 & 63.7 & 59.1 & 55.8\\
+6 & 29.3 & 29.1 & 29.5 & 27.2 & 29.6\\
+7 & 130.9 & 128.3 & 128.1 & 135.7 & 131.8\\
+8 & 200.6 & 196.5 & 196.7 & 205.9 & 201.6\\
+9 & 51.8 & 49.6 & 49.3 & 59.1 & 48.9\\
+10 & 46.9 & 45.2 & 45.3 & 50.2 & 45.9\\
+11 & 149.7 & 157.5 & 156.9 & \textbf{129.0} & 152.7\\
+12/13 & 23.5/23.6 & 22.8/25.4 & 22.8/24.4 & 20.3/23.1 & 22.6/23.6\\
+14 & 27.7 & 29.4 & 28.7 & 27.0 & 29.5\\
+15 & 24.9 & 25.6 & 25.6 & 22.3 & 27.8\\\bottomrule
 \end{tabular}}
 \end{table}
 
 \paragraph{Precedent for the skeleton.} Removing heteroatoms and bond orders, the carbon graph of phaeocauline H is isomorphic to that of sanguisorbaol L [2], published online on 12 May 2026, two months before phaeocauline H [1]. Both have a quaternary methylated bridgehead, a methine bridgehead, a one-carbon ketone bridge, a C$_3$ unit on the four-carbon bridge and a methyl on the three-carbon bridge. The authors of ref.~[2] describe sanguisorbaol L as the third natural isopropenyl-branched bicyclo[4.3.1]decanone of its type, after pogocablenes A and B from \emph{Pogostemon cablin} [3]. Phaeocauline H differs in oxidation (C-4 hydroxy, C-8 oxo, $\Delta^{7(11)}$), not in its carbon framework. We did not examine the pogocablene structures directly.
 
 \section{Discussion and limitations}
-The published constitution of phaeocauline H is supported. Two points nevertheless deserve the authors' attention. First, the stated descriptors specify a diastereomer about 24~kcal\,mol$^{-1}$ less stable than its bridgehead alternative and incompatible with the observed enone shifts. Whether the structure drawing or only the descriptors are affected cannot be decided from the text alone. Second, the framework is shared with sanguisorbaol L and, according to ref.~[2], with pogocablenes A and B.
+The published constitution of phaeocauline H is supported at both levels of theory. Three points deserve the authors' attention. First, the stated descriptors specify a diastereomer about 24~kcal\,mol$^{-1}$ less stable than its bridgehead alternative and incompatible with the observed enone shifts. Whether the structure drawing or only the descriptors are affected cannot be decided from the text alone. Second, the C-4 configuration is not determined by the chemical shifts: the two epimers of the low-energy bridgehead arrangement fit about equally well, with \ce{^{13}C} and \ce{^1H} pointing in opposite directions. Independent evidence, such as quantitative NOE distances, $J$-based analysis, or an X-ray structure, would be needed. Third, the framework is shared with sanguisorbaol L and, according to ref.~[2], with pogocablenes A and B.
 
-The limitations are as follows. Calculations are gas phase, with GFN2-xTB geometries and a 6-31G* basis. Validation rests on one X-ray structure. The A/B distinction at the B3LYP level uses one conformer per isomer. DP4 parameters were not re-fitted for this level of theory. A broader benchmark, solvent models and full B3LYP Boltzmann averaging for A and B would strengthen the configurational conclusion.
+The limitations are as follows. Calculations are gas phase, with GFN2-xTB geometries and a 6-31G* basis. Validation rests on two X-ray structures from one paper, and the level-specific DP4 parameters are estimated from 30 carbons and 22 protons. Up to three conformers per isomer were used. Solvent models and DFT-optimized geometries might sharpen the C-4 comparison.
 
 \section*{Data availability}
-Code (\texttt{pipe.py}, \texttt{hyb2.py}, \texttt{make\_tables.py}, \texttt{enum\_skel.py}, \texttt{screen\_geo.py}), inputs, all conformer geometries, shieldings and energies, and the results table are at \url{https://github.com/markprizmic1-source/preprints/tree/main/dft-nmr-structure-checks}.
+Code (\texttt{pipe.py}, \texttt{hyb2.py}, \texttt{make\_tables.py}, \texttt{dp4\_custom.py}, \texttt{enum\_skel.py}, \texttt{screen\_geo.py}), inputs, all conformer geometries, shieldings and energies, and the results table are at \url{https://github.com/markprizmic1-source/preprints/tree/main/dft-nmr-structure-checks}.
 
 \section*{Use of AI tools}
 [AUTHOR TO COMPLETE before submission according to the target journal's policy. The calculations, code and draft text were produced with the assistance of an AI system (Anthropic's Claude), which most journals require to be disclosed here.]
