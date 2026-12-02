@@ -852,6 +852,22 @@ The candidate is the $(3,5)$-bridge for $(r,s)=(4,4)$; Theorem~\ref{thm:bridge}(
 \end{proof}
 In this case the extremal mixed edges are of type $(r-1,r+1)$, not $(r,r+1)$. This is consistent with the observation of~\cite{AAFMR} that the extremal degrees need not differ by one.
 
+\subsection*{Exact minima for $12\le n\le 19$}
+The degree-sequence filter used for Proposition~\ref{prop:1430} and after Theorem~\ref{thm:bridge} gives an exact solver for moderate $n$. Given an upper bound $U$, realized by an explicit graph, we list all graphical non-regular sequences whose threshold bound (Lemma~\ref{lem:thr}, with cut sizes and parity) is at most $U$. For each of them we list all vectors of mixed-edge counts with total cost at most $U$ that pass the parity and threshold conditions. These pairs are tested in order of increasing cost by a SAT solver, with connectivity added lazily. The first satisfiable pair gives $DSO_{\min}(m,n)$ and its minimizers' degree data (\texttt{code/exact/exact.py}). Against the exhaustive data for $n=10,11$ it reproduces all $64$ minima. As the upper bound we used $M_2\,g(r,r+1)$ when $M_2>0$ (realized by the two-class graphs), and otherwise a graph found by local search.
+
+We ran this for all $315$ non-regular pairs with $12\le n\le16$ and $r\ge3$, and for $137$ further pairs with $17\le n\le19$; that is $452$ pairs in all (\texttt{data/exact\_minima\_n12\_18.txt}).
+\begin{itemize}
+\item In all 68 pairs covered by Theorems~\ref{thm:main}, \ref{thm:boundary} and~\ref{thm:bridge}, the solver reproduces the predicted value.
+\item In all 267 pairs with $2r\ge n-1$, the minimum is $M_2\,g(r,r+1)$, as Conjecture~\ref{conj:dense} predicts. Together with the exhaustive data for $n\le11$, the conjecture now holds for every $n\le16$, and for all dense pairs with $n=17$ except $(17,69)$, where the run timed out.
+\item Of the 117 remaining pairs with $2r<n-1$, 64 again have minimum $M_2\,g(r,r+1)$. These are mostly pairs with $s\ge n-r$, or with $s\le r+1$ and $M_2=s(r+2-s)$ small. The other 53 have smaller minima, attained by three kinds of graphs: bridges; graphs with exactly two mixed edges, of type $(r-1,r+1)$ or $(r,r+2)$ (for odd $r$ and small $s$ the classes of degrees $r\pm1$ are even, so a single such edge is impossible); and graphs of degrees $r-1,r,r+1$ whose middle class has one or a few vertices (hubs).
+\end{itemize}
+The graphs with two mixed edges suggest a companion to Theorem~\ref{thm:bridge}. Two edges of type $(r-1,r+1)$ require even classes, which exist iff $n\ge2r+s$ and $n\equiv s\pmod 4$, that is, exactly in the residue class not covered by Theorem~\ref{thm:bridge}(a).
+
+\begin{conjecture}\label{conj:dbridge}
+Let $r\ge6$ be even, $2\le s\le r$, $n\equiv s\pmod 4$ and $2r+s\le n\le3r+s$. Then $DSO_{\min}(m,n)=m/\sqrt2+2g(r-1,r+1)$, attained exactly by connected graphs with degrees in $\{r-1,r+1\}$ and two mixed edges. Similarly, for odd $r\ge5$, $s\equiv0\pmod4$, $2r+6\le s\le 3r+7$ and $s\ge n-r+1$, $DSO_{\min}(m,n)=m/\sqrt2+2g(r,r+2)$.
+\end{conjecture}
+The data confirm this for $(n,m)=(14,43),(16,50),(18,55),(18,57)$ ($r=6$) and $(18,53)$ ($r=5$). The block-structure enumeration from the proof of Theorem~\ref{thm:bridge}, run with cost bound $2.001\,g(R-1,R+1)$ and at most four blocks for $R=12$, finds nothing cheaper in this range. Its only survivors there are the bridge, the two-edge bridge, and structures with three degree classes that need $n\ge 3R+1+s$ (\texttt{code/blockenum3.py}). In the case analysis of Theorem~\ref{thm:bridge}, two low--high edges already cost $2B$, so the remaining work is to rule out configurations with one or no low--high edge under the budget $2B$.
+
 \paragraph{What remains open.} The regime $n<4r+10$ remains open apart from the bridge ranges of Theorem~\ref{thm:bridge} and the dense layers (Theorems~\ref{thm:dense}, \ref{thm:layer3}, \ref{thm:layer4}, \ref{thm:linear}); Conjecture~\ref{conj:dense} proposes the answer for $2r\ge n-1$. Our thresholds are not optimized, but this is where Theorems~\ref{thm:main} and~\ref{thm:boundary} stop applying. There the blocks of a pair, chain or double chain no longer fit, and the exhaustive data show minimizers with hub vertices and with several classes of mixed edges. The lower bounds of Theorems~\ref{thm:lb} and~\ref{thm:boundary} remain valid for every $n$, but they are not attained there in general.
 
 \section*{Data and code}
