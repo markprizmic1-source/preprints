@@ -131,8 +131,14 @@ Parseval gives $|Z|\ge 2^{7-m}-1$.
 \end{itemize}
 \end{proof}
 
-\begin{remark}
-For $m=3$ ($\dim_{\rm aff}C=13$) the same linear program, restricted to weight $\le4$, is feasible for some codes, and the full version is too slow to run. The cases $\dim_{\rm aff}C\in\{13,14,15,16\}$, which include all ``generic'' non-additive arrays, remain open. It is also open whether any $\mathrm{OA}(512,8,4,4)$ exists at all.
+\begin{remark}[Dimension $13$, partial]
+For $m=3$ there are $322$ additive $[8,1.5,\ge5]_4$ codes, all with $|Z|\ge15$. Here the full LP is too large to solve directly. Instead we look for Farkas certificates of a restricted form.
+
+The dual weight is constant on classes of the points $t\in L$: the class records, for each coordinate, whether $t_i=0$, $t_i\in P_i^\perp$, or neither. Here $P_i$ is the projection of $L^\perp$ to coordinate $i$. The weight may also be chosen individually at points of weight $1$--$4$.
+
+The upper bounds $A(t)\le|C|$ are also used. Any nonnegative dual weight gives a valid certificate, so these restricted certificates are sound. All are verified in exact arithmetic. This excludes $257$ of the $322$ codes (file \texttt{results/m3\_certs.txt}).
+
+For the remaining $65$, no certificate of this form exists. They, and the cases $\dim_{\rm aff}C\in\{14,15,16\}$, remain open. It is also open whether any $\mathrm{OA}(512,8,4,4)$ exists at all.
 \end{remark}
 
 \section{What remains}
