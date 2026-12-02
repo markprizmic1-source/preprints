@@ -29,6 +29,9 @@ def block(tag, name, job, labels, level, conf0=False):
 sangA = ['XRAY', 'epi4', 'epi9', 'epi4_9']
 block('validation: sanguisorbaol A', 'sanguisorbaolA_validation', 'job_sangA.json', sangA, 'pbe')
 block('validation: sanguisorbaol A', 'sanguisorbaolA_validation', 'job_sangA.json', sangA, 'b3lyp')
+pb = ['XRAY', 'epi4', 'epi6', 'epi7']
+block('validation: paralemnanoid B', 'paralemnanoidB_validation', 'job_val3.json', pb, 'pbe')
+block('validation: paralemnanoid B (2 lowest conformers)', 'paralemnanoidB_validation', 'job_val3.json', pb, 'b3lyp')
 sang = ['XRAY_1R4R6S7S9S', 'epi4', 'epi7', 'epi9']
 block('validation: sanguisorbaol L', 'sanguisorbaolL_validation', 'job_sangL.json', sang, 'pbe')
 block('validation: sanguisorbaol L', 'sanguisorbaolL_validation', 'job_sangL.json', sang, 'b3lyp')

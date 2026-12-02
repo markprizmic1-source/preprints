@@ -1,0 +1,13 @@
+# TD-DFT (TDA) B3LYP/6-31G*, isomer B as (4S,5R,10R), lowest conformer (Boltzmann weight 0.76). R sign-calibrated on (1R)-camphor (n->pi* positive).
+# nm  f  R(calibrated, a.u.)
+336.3 0.0009 -0.02250
+300.4 0.0006 -0.00625
+267.3 0.0008 -0.00603
+233.7 0.0106 +0.03659
+230.4 0.1610 -0.15764
+218.0 0.0305 +0.13299
+210.8 0.1497 -0.13981
+191.4 0.0049 +0.03203
+188.1 0.0084 +0.05468
+186.7 0.0014 -0.04088
+# Experiment (ref 1): ECD (MeCN) 236 (+5.10), 303 (+3.42) nm  -> matches the enantiomer (4R,5S,10S)

@@ -15,6 +15,7 @@ def loadh(name, lab):
 SETS = {
  'sanguisorbaol L': ('sanguisorbaolL_validation', 'job_sangL.json', ['XRAY_1R4R6S7S9S', 'epi4', 'epi7', 'epi9'], None),
  'sanguisorbaol A': ('sanguisorbaolA_validation', 'job_sangA.json', ['XRAY', 'epi4', 'epi9', 'epi4_9'], None),
+ 'paralemnanoid B': ('paralemnanoidB_validation', 'job_val3.json', ['XRAY', 'epi4', 'epi6', 'epi7'], None),
  'phaeocauline H': (None, 'job_phaeoH.json', None, [[12, 13], [2, 3]]),
 }
 PH = [('phaeocaulineH', l) for l in ['bic431_4R_5S_10R', 'bic431_4S_5S_10R', 'eud_4S_5R_10S', 'eud_4R_5R_10S', 'eud_4S_5S_10S', 'eud_4R_5S_10S']] + \
@@ -33,7 +34,7 @@ for tag, (name, job, labs, g13) in SETS.items():
 
 # spread of errors for the X-ray structures
 eC, eH = [], []
-for tag, x in (('sanguisorbaol L', 'XRAY_1R4R6S7S9S'), ('sanguisorbaol A', 'XRAY')):
+for tag, x in (('sanguisorbaol L', 'XRAY_1R4R6S7S9S'), ('sanguisorbaol A', 'XRAY'), ('paralemnanoid B', 'XRAY')):
     if x in res.get(tag, {}): eC += res[tag][x]['C']['err']; eH += res[tag][x]['H']['err']
 eC, eH = np.array(eC), np.array(eH)
 sC, sH = float(np.sqrt(np.mean(eC ** 2))), float(np.sqrt(np.mean(eH ** 2)))
@@ -53,11 +54,12 @@ for label, sig in (('Goodman 2010', {'C': (2.306, 11.38), 'H': (0.185, 14.18)}),
         if len(rs) < 2: continue
         print(' ', tag, {k: v for k, v in score(rs, sig).items() if v[0] >= 0.05 or 'XRAY' in k})
 
-# leave-one-out: fit sigmas on one X-ray compound, score the other validation set
-xr = {'sanguisorbaol L': 'XRAY_1R4R6S7S9S', 'sanguisorbaol A': 'XRAY'}
-if all(x in res.get(t, {}) for t, x in xr.items()):
-    print('\n== leave-one-out (sigma fitted on the other compound): (all, 13C, 1H) %')
-    for test, train in (('sanguisorbaol L', 'sanguisorbaol A'), ('sanguisorbaol A', 'sanguisorbaol L')):
-        e = res[train][xr[train]]
-        s = {'C': (float(np.sqrt(np.mean(np.square(e['C']['err'])))), 11.38), 'H': (float(np.sqrt(np.mean(np.square(e['H']['err'])))), 14.18)}
-        print(f"  fit on {train} (sC={s['C'][0]:.2f}, sH={s['H'][0]:.3f}) -> {test}:", score(res[test], s))
+# leave-one-out: fit sigmas on the other X-ray compounds, score the held-out validation set
+xr = {'sanguisorbaol L': 'XRAY_1R4R6S7S9S', 'sanguisorbaol A': 'XRAY', 'paralemnanoid B': 'XRAY'}
+avail = [t for t, x in xr.items() if x in res.get(t, {})]
+print('\n== leave-one-out (sigma fitted on the other X-ray compounds): (all, 13C, 1H) %')
+for test in avail:
+    tr = [t for t in avail if t != test]
+    eCc = np.concatenate([res[t][xr[t]]['C']['err'] for t in tr]); eHh = np.concatenate([res[t][xr[t]]['H']['err'] for t in tr])
+    sg = {'C': (float(np.sqrt(np.mean(eCc ** 2))), 11.38), 'H': (float(np.sqrt(np.mean(eHh ** 2))), 14.18)}
+    print(f"  {test} (sC={sg['C'][0]:.2f}, sH={sg['H'][0]:.3f}):", {k: v for k, v in score(res[test], sg).items()})
