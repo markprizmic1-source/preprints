@@ -49,7 +49,7 @@ A pure state $|\psi\rangle\in(\C^q)^{\otimes n}$ is \emph{absolutely maximally e
 \item AME$(4,6)$ exists, but is not a stabilizer state~\cite{rather2022}.
 \item Very recently, the seven-party case was settled: AME$(7,q)$ exists exactly when $q\ge3$~\cite{shi2026}.
 \end{itemize}
-Among the remaining small cases, AME$(8,4)$ is the first open entry of the table~\cite{hubertable}.
+Among the remaining small cases, AME$(8,4)$ is the first open entry of the table~\cite{hubertable}; see~\cite{rajchel2025} for a recent survey. Concurrent work excludes other special structures, namely large eigenvalues of qubit-layer factorizations and dressed cycle symmetries~\cite{yu2026a,yu2026b}, while leaving the existence question open.
 
 Stabilizer AME$(8,4)$ states do not exist. Ball, Moreno and Simoens~\cite{bms} proved that there is no $[[8,0,5]]_4$ stabiliser code over $\F_4$. Their work identifies stabiliser codes on quqits of local dimension $2^h$ with binary stabiliser codes on $hn$ qubits, so the $\F_2$-additive (qubit-pair) description is covered as well. Linear programming and shadow bounds do not exclude a general AME$(8,4)$. Since AME$(4,6)$ shows that non-stabilizer AME states do occur, it is natural to look for AME$(8,4)$ outside the stabilizer world.
 
@@ -77,6 +77,7 @@ $|C|=256$ & any & impossible & Bush bound\\
 $|C|=512$, additive & any & impossible & Thm.~\ref{thm:a1} (Kurz)\\
 $|C|=512$, group code ($\Z_4$/$\Z_2^2$ per coordinate) & any & impossible & Thm.~\ref{thm:group}\\
 $|C|=512$, $\daff C\le13$ & any & impossible & Thm.~\ref{thm:aff} (certificates)\\
+$|C|=512$, $\daff C=14$ & any & $6$ of $34$ cases excluded & Rem.~\ref{rem:limits}\\
 $|C|=512$, $\daff C\ge14$ & any & open & ---\\
 $|C|=1024$, additive & $\pm1$ & impossible & Thm.~\ref{thm:b1} (SAT)\\
 $|C|=1024$, additive & $\pm1,\pm i$ & partial & App.~\ref{app:z4}\\\bottomrule
@@ -183,7 +184,7 @@ Suppose some $\Z_4$-coordinate has $s_i=4$. Then $2D\ne0$. Since $2x=0$ on $\Z_2
 
 At every $\Z_4$-coordinate, $D[2]$ projects into $\{0,2\}$. Applying the product bound to $D[2]$ with $R$ a set of four $\Z_4$-coordinates gives $2^4<32$, so $a\le3$. But then $2D$ is supported on at most $3$ coordinates, which contradicts minimum weight $5$.
 
-So every $\Z_4$-coordinate has $s_i\le2$, and by the first paragraph there is at most one of them. At such a coordinate the projection of $D$ lies in $\{0,2\}$, so the characters defining $C$ depend on $x_i$ only through $x_i\bmod 2$. Relabel $\Z_4\to\F_2^2$ by $x\mapsto(x\bmod2,\lfloor x/2\rfloor)$. Then $C$ becomes $\F_2$-additive, and Theorem~\ref{thm:a1} applies. (If all coordinates are of type $\Z_2^2$, $C$ is additive directly.)
+So every $\Z_4$-coordinate has $s_i\le2$, and by the first paragraph there is at most one of them. At such a coordinate the projection of $D$ lies in $\{0,2\}$, so the characters defining $C$ depend on $x_i$ only through $x_i\bmod 2$. Relabel $\Z_4\to\F_2^2$ by $x\mapsto(x\bmod2,\lfloor x/2\rfloor)$. Then $C$ becomes $\F_2$-additive. (If all coordinates are of type $\Z_2^2$, $C$ is additive directly.) The proof of Theorem~\ref{thm:a1} shows that no additive $\mathrm{OA}(512,8,4,4)$ exists, since its dual would be an additive $[8,3.5,\ge5]_4$ code.
 \end{proof}
 
 \subsection{Affine dimension}
@@ -196,7 +197,7 @@ The reduction is elementary; the remaining finite cases are settled by computer.
 
 \begin{lemma}\label{lem:deep}
 \begin{enumerate}
-\item $L^\perp$ has minimum weight $\ge5$. Hence $m\le6$, and for $m\le6$ we may replace $L^\perp$ by any $m$-dimensional subspace of it (which enlarges $L$).
+\item $L^\perp$ has minimum weight $\ge5$. Hence $m\le6$.
 \item Identify the characters of $L$ with $\F_2^{16}/L^\perp$. Then $\widehat{1_C}$ is supported on $\{0\}\cup Z$, where $Z$ is the set of \emph{deep holes}: the cosets of $L^\perp$ all of whose elements have weight $\ge5$.
 \item $|Z|\ge 2^{7-m}-1$.
 \item For $x\in L$ let $A(x)=|C\cap(C+x)|$ and $a_z=|\sum_{c\in C}\chi_z(c)|^2\ge0$. Then
@@ -233,8 +234,18 @@ Such certificates were found for all $322$ codes (Section~\ref{sec:comp}).
 All certificates are stored and verified by an independent program in exact integer arithmetic (Section~\ref{sec:comp}).
 \end{proof}
 
-\begin{remark}
-No bound beyond $0\le A(x)\le|C|$ is used. In particular we do not assume that $C$ has minimum distance $\ge3$, which the Delsarte LP does not force: it allows $A_1+A_2\le1$ and $A_3\le14/3$ on average. For $m=5$ we also confirmed infeasibility independently with an exact integer model. That model asks for a $0/1$ function of density $1/4$ on $L/\langle Z\rangle^\perp$ with Walsh support in $\{0\}\cup Z$, and CP-SAT reports it infeasible for all $11{,}645$ codes; planted solutions are found. For $m=2$ (affine dimension $14$) there are only $34$ codes, but $|L|=2^{14}$ and $|Z|\approx10^4$, and we have not attempted them.
+\begin{remark}\label{rem:limits}
+No bound beyond $0\le A(x)\le|C|$ is used. In particular we do not assume that $C$ has minimum distance $\ge3$, which the Delsarte LP does not force: it allows $A_1+A_2\le1$ and $A_3\le14/3$ on average. For $m=5$ we also confirmed infeasibility independently with an exact integer model. That model asks for a $0/1$ function of density $1/4$ on $L/\langle Z\rangle^\perp$ with Walsh support in $\{0\}\cup Z$, and CP-SAT~\cite{cpsat} reports it infeasible for all $11{,}645$ codes; planted solutions are found.
+
+\emph{Limits of the method.}
+\begin{itemize}
+\item For $m=2$ (affine dimension $14$) there are $34$ codes, with $|L|=2^{14}$ and $|Z|\approx10^4$. Certificates of the same kind, using only points of weight $1$--$4$, exist and are verified for $6$ of them. The remaining $28$ would need much larger cutting-plane computations.
+\item For $m=1$ (affine dimension $15$) there are $4$ codes, $L^\perp=\{0,d\}$ with $\wt(d)\in\{5,6,7,8\}$. Here the linear program of Lemma~\ref{lem:deep}(4) with $0\le A(x)\le|C|$ for \emph{all} $x\in L$ appears to be feasible.
+
+To see this, note that the program is invariant under the stabiliser $\Gamma$ of $L^\perp$ in the monomial group. Its orbits on $L$ are described exactly by the per-coordinate value classes (whether $x_i=0$, $x_i\cdot d_i=0$, or $x_i\cdot d_i=1$) counted separately on $\mathrm{supp}(d)$ and on its complement. Averaging over $\Gamma$ turns any Farkas certificate into one that is constant on orbits. The orbit-reduced dual has optimum $0$ (computed numerically) for all four codes.
+
+So, unless the computation is wrong, Lemma~\ref{lem:deep} alone cannot exclude affine dimension $15$, and new constraints (for example semidefinite ones) are needed beyond dimension $14$.
+\end{itemize}
 \end{remark}
 
 \section{Index four}\label{sec:index4}
@@ -272,7 +283,11 @@ codes & $1579$ & $26{,}299$ & $5{,}114$ & $322$\\ \bottomrule
 \end{tabular}
 \end{center}
 
-We cross-checked these counts in two ways. For $m=3$, the orbit--stabiliser mass formula $\sum|\mathrm{GL}(3,2)|/|\mathrm{Stab}|=33{,}020$ agrees with a brute-force count of all labelled valid multisets. For $m=4,5,6$, random valid configurations ($300$, $300$ and $50$ respectively) were all found to be equivalent to stored representatives.
+We cross-checked these counts in two ways.
+\begin{itemize}
+\item For $m=3$ and $m=4$, the orbit--stabiliser mass formula $\sum_{\text{reps}}|\mathrm{GL}(m,2)|/|\mathrm{Stab}|$ equals a brute-force count of all labelled valid multisets: $33{,}020$ and $86{,}727{,}220$ respectively. This proves that these two classifications are complete. Stabiliser orders were computed both by direct enumeration of $\mathrm{GL}(m,2)$ and from nauty automorphism groups.
+\item For $m=5,6$ the labelled totals ($253{,}820{,}510{,}400$ and $29{,}173{,}012{,}807{,}680$, from the mass formula) are too large to enumerate. Here random valid configurations ($300$ and $50$ respectively) were all found to be equivalent to stored representatives.
+\end{itemize}
 
 \subsection{Certificates for Theorem~\ref{thm:aff}}
 Certificates were obtained from a linear program solved with HiGHS~\cite{highs}. A slack variable was maximised, and the solution was rounded to rationals and then to integers.
@@ -280,14 +295,16 @@ Certificates were obtained from a linear program solved with HiGHS~\cite{highs}.
 A separate verifier (\texttt{verify\_certs.py}) shares no code with the generator. For each code it recomputes, directly from the stored configuration:
 \begin{itemize}
 \item the code and the deep-hole classes $Z$, by enumerating all $2^{16}$ vectors;
-\item that each certificate point lies in $L$ and has weight $1$--$4$;
+\item that each certificate point is a nonzero element of $L$ (for $m=4,5$ also of weight $1$--$4$);
 \item that $y\ge0$;
 \item both certificate inequalities, in exact integer arithmetic.
 \end{itemize}
 Results: $m=6$, all $1579$ excluded by $Z=\emptyset$; $m=5$, $14{,}654$ by Parseval and $11{,}645$ by certificate; $m=4$, $5{,}114$ by certificate; $m=3$, $322$ by certificate. There were no failures. For $m=3$ the certificates were generated in three ways: with dual weights constant on classes of points (the class of $x$ records, for each coordinate, whether $x_i=0$, $x_i\in P_i^\perp\setminus\{0\}$, or neither); by adding individual weights on points of weight $\le4$; and, for the last $65$ codes, by a full cutting-plane linear program. All are stored in the same per-point format. The verifier was also run on deliberately corrupted certificates, and it rejected them.
 
 \subsection{SAT and phase computations}
-Theorem~\ref{thm:b1} was obtained with CaDiCaL via PySAT~\cite{cadical,pysat}. Run times were seconds to minutes per code.
+Theorem~\ref{thm:b1} was obtained with CaDiCaL~\cite{cadical} (version 1.5.3, as bundled with PySAT~\cite{pysat}). Run times were seconds to minutes per code.
+
+We also ran an independent cross-check, with a different encoding and a different solver. In the second encoding each block's dephased $3\times3$ core must be one of the dephased $4\times4$ Hadamard matrices (the real case is forced by $b_0=0$); the difference-pattern clauses are not used. The solver is Glucose~4~\cite{glucose}. \bonecheck{} The same pipeline returns satisfiable, verified AME$(6,4)$ instances for the $n=6$ control.
 
 As a positive control, the identical pipeline for $n=6$ on an additive $\mathrm{OA}(256,6,4,3)$ returns satisfiable instances, and the decoded states are AME$(6,4)$ to machine precision. The torus solver for \eqref{eq:rect} recovers verified AME$(6,4)$ states on rectangle supports of size $128$ and verified AME$(4,4)$ states (Example~\ref{ex:n4}). It also reports unsolvable systems on most other $4$-party rectangle supports.
 
@@ -297,7 +314,7 @@ All code, the classifications, the certificates and the verifier are in the repo
 \section{Open problems}
 \begin{enumerate}
 \item Does an $\mathrm{OA}(512,8,4,4)$ exist at all? By Theorem~\ref{thm:aff}, any example has affine dimension $14$--$16$.
-\item Settle $\daff C=14$ (the $34$ codes with $m=2$). The same linear programs apply but are large. Semidefinite (Schrijver-type) bounds on $L$, or the extra structure of Lemma~\ref{lem:rect}, may be needed for dimensions $15$ and $16$.
+\item Settle $\daff C=14$ (the $28$ remaining codes with $m=2$). The same linear programs apply but are large. Semidefinite (Schrijver-type) bounds on $L$, or the extra structure of Lemma~\ref{lem:rect}, may be needed for dimensions $15$ and $16$.
 \item Complete the $\{\pm1,\pm i\}$ case for the $1579$ index-$4$ supports, and treat general phases on them.
 \item Exploit Lemma~\ref{lem:rect} together with the phase system for non-group supports, as in Example~\ref{ex:n4}.
 \end{enumerate}
@@ -307,7 +324,7 @@ All code, the classifications, the certificates and the verifier are in the repo
 
 Write $k=b_0+2b_1$. We used CaDiCaL with a complex-conjugation symmetry break ($k\mapsto-k$). We also used a second encoding that requires each block's dephased $3\times3$ core to be one of the $24$ dephased $4\times4$ Hadamard matrices with entries in $\{\pm1,\pm i\}$; this solves some instances that the first encoding cannot finish. To date, \zfourunsat{} of the $1579$ supports are unsatisfiable and none is satisfiable; \zfourtimeout{} timed out, and \zfouruntried{} have not been attempted.
 
-\paragraph{Acknowledgements.} The author thanks the developers of nauty, CaDiCaL, PySAT, HiGHS and OR-Tools.
+\paragraph{Acknowledgements.} The author thanks the developers of nauty, CaDiCaL, Glucose, PySAT, HiGHS and OR-Tools.
 
 \begin{thebibliography}{99}
 \bibitem{bms} S.~Ball, E.~Moreno, R.~Simoens, Stabiliser codes over fields of even order, \emph{IEEE Trans.\ Inf.\ Theory} 71 (2025) 3707--3718; arXiv:2401.06618.
@@ -320,12 +337,17 @@ Write $k=b_0+2b_1$. We used CaDiCaL with a complex-conjugation symmetry break ($
 \bibitem{helwig2012} W.~Helwig, W.~Cui, J.~I.~Latorre, A.~Riera, H.-K.~Lo, Absolute maximal entanglement and quantum secret sharing, \emph{Phys.\ Rev.\ A} 86 (2012) 052335.
 \bibitem{highs} Q.~Huangfu, J.~A.~J.~Hall, Parallelizing the dual revised simplex method, \emph{Math.\ Program.\ Comput.} 10 (2018) 119--142.
 \bibitem{huber2017} F.~Huber, O.~G\"uhne, J.~Siewert, Absolutely maximally entangled states of seven qubits do not exist, \emph{Phys.\ Rev.\ Lett.} 118 (2017) 200502.
-\bibitem{hubertable} F.~Huber, N.~Wyderka, Table of AME states, online, \url{https://tp.nt.uni-siegen.de/ame/ame.html}.
+\bibitem{hubertable} F.~Huber, N.~Wyderka, Table of AME states, online, \url{https://tp.nt.uni-siegen.de/ame/table.html}.
 \bibitem{kurz} S.~Kurz, Optimal additive quaternary codes of dimension $3.5$ and $4$, \emph{Serdica J.\ Comput.} 19 (2025) 37--71; arXiv:2410.07650.
 \bibitem{nauty} B.~D.~McKay, A.~Piperno, Practical graph isomorphism, II, \emph{J.\ Symbolic Comput.} 60 (2014) 94--112.
 \bibitem{pysat} A.~Ignatiev, A.~Morgado, J.~Marques-Silva, PySAT: a Python toolkit for prototyping with SAT oracles, in: \emph{SAT 2018}, LNCS 10929, Springer, 2018, 428--437.
 \bibitem{rather2022} S.~A.~Rather, A.~Burchardt, W.~Bruzda, G.~Rajchel-Mieldzio\'c, A.~Lakshminarayan, K.~\.Zyczkowski, Thirty-six entangled officers of Euler, \emph{Phys.\ Rev.\ Lett.} 128 (2022) 080507.
 \bibitem{scott2004} A.~J.~Scott, Multipartite entanglement, quantum-error-correcting codes, and entangling power of quantum evolutions, \emph{Phys.\ Rev.\ A} 69 (2004) 052330.
 \bibitem{shi2026} F.~Shi, X.~Zhang, Q.~Zhao, L.~Li, Complete existence classification of seven-partite absolutely maximally entangled states, arXiv:2608.01011 (2026).
+\bibitem{glucose} G.~Audemard, L.~Simon, Predicting learnt clauses quality in modern SAT solvers, in: \emph{IJCAI 2009}, 399--404.
+\bibitem{cpsat} L.~Perron, F.~Didier, CP-SAT, Google OR-Tools, \url{https://developers.google.com/optimization/}.
+\bibitem{rajchel2025} G.~Rajchel-Mieldzio\'c, Absolutely maximally entangled pure states of multipartite quantum systems, arXiv:2508.04777 (2025).
+\bibitem{yu2026a} Y.~Yu, Open Quantum Problems \#35: layer spectral bounds for AME$(8,4)$ and AME$(10,10)$, Zenodo (2026), doi:10.5281/zenodo.24708598.
+\bibitem{yu2026b} Y.~Yu, Open Quantum Problems \#35: a locally dressed cycle obstruction for AME$(8,4)$ and AME$(2d,d)$, Zenodo (2026), doi:10.5281/zenodo.24708841.
 \end{thebibliography}
 \end{document}
