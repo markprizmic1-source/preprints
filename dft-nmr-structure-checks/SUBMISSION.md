@@ -9,8 +9,8 @@
   - (d) a free two-core workflow, validated on three X-ray compounds from two groups. It comes with an honest negative result: ¹H and combined DP4 probabilities were unreliable in this gas-phase workflow (paralemnanoid B: 98.6 % for the wrong epimer).
 - **Main weaknesses a referee will raise:**
   1. **C-4 rests on ¹³C plus NOE.** ¹H favors the other epimer (A). We discount ¹H because it failed 2 of 3 validations. Still, ¹³C was only 74 % on one validation compound, and n = 3.
-  2. **ECD uses one conformer of B** (76 % of the population), in the gas phase, with TDA/6-31G* (no diffuse functions). The n→π* sign is robust; the 236 nm region is less certain.
-  3. **No solvent model for the shieldings** (PySCF has no PCM–NMR). A referee may ask for PCM-B3LYP or mPW1PW91/6-311+G(2d,p) shieldings, i.e. standard DP4+. ORCA is free for academics and could do this on a laptop in about a day.
+  2. **ECD is TDA-B3LYP/6-31G* in the gas phase** (no diffuse functions). It now covers the two main conformers of B (97 % of the population), and both give the same signs. The computed n→π* band is weak relative to experiment.
+  3. **No solvent model for the shieldings** (PySCF has no PCM–NMR). A referee may ask for PCM-B3LYP or mPW1PW91/6-311+G(2d,p) shieldings, i.e. standard DP4+. ORCA (free for academic, non-commercial use; registration required) could do this on a laptop in a day or two.
   4. **Claim (a) is a labelling issue if the drawing is right.** We have not seen the drawing; see step 1.
 - **Realistic odds** (updated 3 Dec):
   - Accepted somewhere as a Comment or Note after steps 1–3 below: ~60 %.
@@ -24,7 +24,7 @@
    - Edit Sections 4–5 and the title accordingly.
 2. **Look up pogocablenes A and B** (Li et al., Phytochemistry 214 (2023) 113829). Confirm their carbon skeleton and cite the precedent directly rather than via ref. [2].
 3. **Email the corresponding author** of the ACS Omega paper with the findings, courteously, and give them a few weeks to respond. Many journals prefer, and some require, that a comment's authors contact the original authors first. A correction they issue themselves may be the best outcome.
-4. Optional, if a referee asks: PCM shieldings in ORCA for A and B and the three validation compounds; a second ECD conformer of B.
+4. Optional, if a referee asks: PCM shieldings in ORCA for A and B and the three validation compounds; ECD with a diffuse basis.
 5. **Post a preprint on ChemRxiv** (free; gives a citable DOI). Mirror it on Zenodo like your other records, if you prefer.
 
 ## Venue options (verify current author guidelines before choosing)
@@ -42,4 +42,20 @@
 > We contacted the original authors on [date]. [Summarize any reply.]
 >
 > Sincerely,
+> Mark Vladimir Prizmic
+
+## Email to the corresponding author (template for step 3; fill in after step 1)
+> Subject: Phaeocauline H (ACS Omega 2026, 11, 42826): a question about the C-5 descriptor
+>
+> Dear Dr. [name],
+>
+> I read your paper on phaeocaulines H and I with interest. While reproducing the phaeocauline H assignment computationally, I found something that may be a labelling issue, and I wanted to raise it with you before posting anything.
+>
+> In my calculations, the published descriptors (4R,5R,10S) correspond to a bridgehead diastereomer about 24 kcal/mol less stable than the alternative. In that diastereomer the enone is twisted out of conjugation, and H-3 and H-9 are too far apart (4.7–5.5 Å) for the reported NOE. The alternative (4R,5S,10S) fits the 13C data, places all three reported NOE contacts within 2.6 Å, and reproduces the signs of both Cotton effects in TD-DFT ECD. [If step 1 shows the drawing is the low-energy isomer: "Your Figure 1 appears to show this isomer, so the issue may be confined to the descriptor at C-5."]
+>
+> I also noticed that the carbon skeleton appears to be the same as that of sanguisorbaol L (Nat. Prod. Bioprospect. 2026, 16, 63).
+>
+> All of my inputs and results are public at https://github.com/markprizmic1-source/preprints/tree/main/dft-nmr-structure-checks. I would be grateful for your view, and I am happy to share anything else that helps. If you agree, a correction from your side may be the simplest route.
+>
+> With best regards,
 > Mark Vladimir Prizmic

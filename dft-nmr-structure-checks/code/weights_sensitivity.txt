@@ -1,0 +1,15 @@
+== paralemnanoid B (X-ray vs 4-epi; 4 isomers scored)
+  pbe   weights from e_gfn2 : XRAY: H MAE 0.187, DP4 C/H/all 95.5/0.0/0.0 | epi4: H MAE 0.072, DP4 C/H/all 3.6/100.0/100.0
+  pbe   weights from e_pbe  : XRAY: H MAE 0.140, DP4 C/H/all 94.5/0.2/3.5 | epi4: H MAE 0.079, DP4 C/H/all 4.8/99.8/96.5
+  b3lyp weights from e_gfn2 : XRAY: H MAE 0.171, DP4 C/H/all 95.2/0.0/1.4 | epi4: H MAE 0.073, DP4 C/H/all 0.3/100.0/98.6
+  b3lyp weights from e_b3lyp: XRAY: H MAE 0.167, DP4 C/H/all 96.1/0.0/25.2 | epi4: H MAE 0.091, DP4 C/H/all 0.1/100.0/74.8
+== phaeocauline H (A vs B)
+  b3lyp weights from e_gfn2 : bicLE_A_4R_5R_10R: H MAE 0.073, DP4 C/H/all 12.5/84.2/43.1 | bicLE_B_4S_5R_10R: H MAE 0.112, DP4 C/H/all 87.5/15.8/56.9
+  b3lyp weights from e_b3lyp: bicLE_A_4R_5R_10R: H MAE 0.079, DP4 C/H/all 11.6/94.8/70.7 | bicLE_B_4S_5R_10R: H MAE 0.143, DP4 C/H/all 88.4/5.2/29.3
+== paralemnanoid B, single conformers (B3LYP where available, else PBE)
+  XRAY c0 [B3LYP]: H MAE 0.179, H-8 errors +0.43/-0.54, H-4 +0.31
+  XRAY c1 [B3LYP]: H MAE 0.129, H-8 errors +0.15/-0.11, H-4 +0.33
+  XRAY c2 [PBE]: H MAE 0.149, H-8 errors +0.04/+0.13, H-4 +0.23
+  epi4 c0 [B3LYP]: H MAE 0.074, H-8 errors -0.14/+0.04, H-4 +0.14
+  epi4 c1 [B3LYP]: H MAE 0.154, H-8 errors +0.22/-0.46, H-4 +0.19
+  epi4 c2 [PBE]: H MAE 0.159, H-8 errors +0.14/+0.19, H-4 +0.14

@@ -28,7 +28,7 @@ The compounds are sanguisorbaols L and A (CCDC 2333292, 2333284) and paralemnano
   - TDA-B3LYP ECD, with the sign calibrated on (1R,4R)-camphor, reproduces the positive Cotton effects at 236 and 303 nm for this enantiomer.
   - This differs from the published label only at C-5. Because the bridgeheads are coupled, (5R,10S) is the strained arrangement.
 - **Skeleton has precedent.** The carbon graph is isomorphic to sanguisorbaol L (online 12 May 2026), which in turn follows pogocablenes A/B (2023).
-- **Weakest point: the C-4 assignment.** It rests on ¹³C (once only 74 % in validation) and NOE geometry. The ECD rests on one conformer (76 %), gas phase, no diffuse functions. The authors' structure drawing was not inspected.
+- **Weakest point: the C-4 assignment.** It rests on ¹³C (once only 74 % in validation) and NOE geometry. The ECD uses the two main conformers of B (97 % of the population; both give the same signs), in the gas phase, with no diffuse functions. The authors' structure drawing was not inspected.
 
 A cautionary note is in the paper: an early screen discarded stereoisomers by intuition and produced a false "misassignment" signal. Rank every stereoisomer by computed energy first.
 
@@ -42,7 +42,8 @@ A cautionary note is in the paper: an early screen discarded stereoisomers by in
 - `code/dp4plus_like.py`, `code/tms.py`, `code/tms_ref.json` — DP4+-type scaled + unscaled scoring and TMS references. Outputs: `data/dp4plus_*.json`.
 - `code/noe_full.py`, `code/noe_full.txt` — Boltzmann-averaged NOE distances and Karplus couplings.
 - `code/ecd.py`, `code/ecd_B.txt` — TDA ECD (sign calibrated on camphor; `data/runs/ecd_test/`) and the computed spectrum of B.
-- `code/ohrot.py` — hydroxyl-rotamer diagnostic for the paralemnanoid B ¹H failure.
+- `code/weights_sensitivity.py`, `code/weights_sensitivity.txt` — DP4 verdicts with DFT instead of GFN2-xTB conformer weights; per-conformer ¹H errors for paralemnanoid B.
+- `code/ecd_boltz.py`, `fig_ecd.pdf` — Boltzmann-weighted ECD of B and the figure.
 - `code/pcm_nmr.py` — abandoned solvent shortcut (gave unphysical shifts; kept for the record).
 - `code/enum_skel.py`, `code/screen_geo.py`, `code/widesearch.py` — constitution enumeration, enone-planarity screen, exhaustive conformer search.
 - `code/job_*.json` — experimental shifts and candidate SMILES (atom maps = literature numbering).

@@ -1,0 +1,5 @@
+# conformers [0, 1], GFN2 weights (all) [0.757, 0.215, 0.028], renormalized [0.778, 0.222] (covering 97.2% of the population)
+c0 (4S,5R,10R): 236 nm -0.4374  303 nm -0.0398
+c1 (4S,5R,10R): 236 nm -0.6856  303 nm -0.0854
+Boltzmann (4S,5R,10R): 236 nm -0.4924  303 nm -0.0499
+Boltzmann (4R,5S,10S): 236 nm +0.4924  303 nm +0.0499   [experiment: 236 (+5.10), 303 (+3.42)]
