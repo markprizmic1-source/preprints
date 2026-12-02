@@ -9,14 +9,14 @@
 \newtheorem{remark}[theorem]{Remark}
 \newcommand{\F}{\mathbb{F}}
 \newcommand{\Z}{\mathbb{Z}}
-\title{No AME(8,4) state with uniform amplitudes on an additive support\\ and phases $\pm1$}
+\title{Restrictions on uniform-amplitude AME(8,4) states:\\ additive, group and low-dimensional supports}
 \author{Mark Vladimir Prizmic\\ \small\texttt{markvprizmic@alumni.ucla.edu}}
 \date{December 2026}
 \begin{document}
 \maketitle
 
 \begin{abstract}
-Whether an absolutely maximally entangled state of eight ququarts, AME(8,4), exists is the smallest open case in the AME existence table. Stabilizer constructions are already excluded over $\F_4$, $\Z_4$ and for $\F_2$-additive codes \cite{bms}. We study the next simplest family: states $|\psi\rangle=\sum_{x\in C}\omega(x)|x\rangle$ with all nonzero amplitudes of equal modulus. We show that (i) the support $C$ must be an orthogonal array $\mathrm{OA}(256\lambda,8,4,4)$; (ii) if $|C|=512$ and $C$ is additive (under any labelling of the local alphabets), no phases whatsoever give an AME state; (iii) if $|C|=1024$ and $C$ is additive, then, after classifying all $1579$ inequivalent candidate supports, no choice of signs $\omega(x)\in\{\pm1\}$ gives an AME state. We report partial computational results for phases in $\{\pm1,\pm i\}$. All code is public.
+Whether an absolutely maximally entangled state of eight ququarts, AME(8,4), exists is the smallest open case in the AME existence table. Stabilizer constructions are already excluded over $\F_4$, $\Z_4$ and for $\F_2$-additive codes \cite{bms}. We study the next simplest family: states $|\psi\rangle=\sum_{x\in C}\omega(x)|x\rangle$ with all nonzero amplitudes of equal modulus. We show that (i) the support $C$ must be an orthogonal array $\mathrm{OA}(256\lambda,8,4,4)$; (ii) if $|C|=512$ and $C$ is additive (under any labelling of the local alphabets), no phases whatsoever give an AME state; (iii) if $|C|=1024$ and $C$ is additive, then, after classifying all $1579$ inequivalent candidate supports, no choice of signs $\omega(x)\in\{\pm1\}$ gives an AME state. (iv) no group code of size $512$, under any choice of $\Z_4$ or $\Z_2^2$ structure on each coordinate, is a strength-$4$ array; and (v) every $\mathrm{OA}(512,8,4,4)$, linear or not, has affine $\F_2$-dimension at least $13$. We report partial computational results for phases in $\{\pm1,\pm i\}$. All code is public.
 \end{abstract}
 
 \section{Setup}
@@ -89,10 +89,56 @@ Write $k=b_0+2b_1$. Reducing the row condition mod 2 shows that every row pair o
 
 \textbf{Status:} \input{z4status.tex}
 
+\section{Index 2, non-additive supports}
+For $|C|=512$, Lemma~\ref{lem:a1} only excludes additive supports. Here we treat general supports.
+
+\begin{lemma}[Rectangles]\label{lem:rect}
+Let $\psi$ be a uniform-modulus AME(8,4) state with $|C|=512$. Fix a cut $S$. Every row $a=x_S$ of the $256\times256$ matrix $M$ has exactly two nonzero entries, and so does every column. Any two rows share either $0$ or $2$ columns. So the nonzero pattern of $M$ is a disjoint union of $128$ \emph{rectangles} $\{a,a'\}\times\{b,b'\}$. On each rectangle, $\theta(a,b)-\theta(a',b)-\theta(a,b')+\theta(a',b')\equiv\pi$.
+\end{lemma}
+\begin{proof}
+Each row has two entries because $\lambda=2$. Two rows sharing exactly one column have inner product of modulus $1/512\neq0$, which contradicts $\rho_S\propto I$. A $2\times2$ block is unitary up to scale iff the stated phase relation holds.
+\end{proof}
+
+The rectangle condition is purely combinatorial, and the phase condition is a linear system over $\mathbb{R}/2\pi\mathbb{Z}$. We decide solvability of that system exactly. The system is solvable iff it is solvable over $\Z/2^J$ for large $J$, which we check via a 2-adic Smith form (script \texttt{phase.py}). The test was checked in both directions. It recovers AME(6,4) states with $|C|=128$, numerically verified with residual $\sim10^{-31}$, and it rejects $292$ of $400$ four-party rectangle supports.
+
+\begin{theorem}[Group supports]\label{thm:group}
+Equip each local alphabet with a group structure ($\Z_4$ or $\Z_2^2$). Then no subgroup (or coset) $C\le G_1\times\dots\times G_8$ with $|C|=512$ is an $\mathrm{OA}(512,8,4,4)$. In particular, no uniform-modulus AME(8,4) state has such a support, with any phases.
+\end{theorem}
+\begin{proof}
+Let $D$ be the annihilator of $C$ in the character group, so $|D|=128$. Strength $4$ means every nonzero element of $D$ has weight $\ge5$, so deleting any $4$ coordinates is injective on $D$. Let $s_i$ be the size of the projection of $D$ onto coordinate $i$. Then any $4$ of the $s_i$ multiply to at least $128$, so at most one $s_i$ is $\le2$.
+
+Suppose some $\Z_4$-coordinate has $s_i=4$. Then $2D\ne0$, and $2D$ is a binary code (values in $2\Z_4$) of minimum weight $\ge5$. The Griesmer bound gives $\dim 2D\le2$. Hence $D[2]=\{d:2d=0\}$ has order $\ge32$. $D[2]$ projects onto subgroups of order $\le2$ at every $\Z_4$-coordinate. Applying the product bound to $D[2]$ shows there are at most $3$ such coordinates. But then $2D$ is supported on $\le3$ coordinates, which contradicts minimum weight $5$.
+
+So every $\Z_4$-coordinate has $s_i\le2$, and there is at most one $\Z_4$-coordinate. Its characters then depend only on $x_i\bmod 2$, so $C$ is $\F_2$-additive under a relabelling. Lemma~\ref{lem:a1} then applies.
+\end{proof}
+
+The group hypothesis cannot simply be dropped. For four parties, $\mathrm{OA}(32,4,4,2)$ supports with the rectangle property and solvable phases exist on which the partner involutions $\sigma_S$ generate a \emph{non-abelian} group. Such supports are not group codes.
+
+\paragraph{Affine dimension.} Identify each alphabet with $\F_2^2$ and let $\dim_{\rm aff}C$ be the dimension of the affine $\F_2$-span of $C\subseteq\F_2^{16}$. Coordinatewise relabellings are affine, so this number does not depend on the labelling. A subset of size $512$ has $\dim_{\rm aff}C\ge9$, and $\dim_{\rm aff}C=9$ means $C$ is additive.
+
+\begin{theorem}[Affine dimension]\label{thm:aff}
+Every $\mathrm{OA}(512,8,4,4)$, linear or not, has $\dim_{\rm aff}C\ge 13$. Hence so does the support of every uniform-modulus AME(8,4) state with $|C|=512$.
+\end{theorem}
+\begin{proof}
+Translate so that $0\in C$, and let $L=\mathrm{span}(C)$ with $\dim L=16-m$. If $v\in L^\perp$ has weight $1$--$4$, then $\sum_{x\in C}(-1)^{v\cdot x}=512\neq0$. So $L^\perp$ has minimum weight $\ge5$, and we may shrink $L^\perp$ to any $m$-dimensional subspace for $m\le 6$. The characters of $L$ are the classes of $\F_2^{16}/L^\perp$. Strength $4$ says that $\widehat{1_C}$ vanishes on every class containing a word of weight $1$--$4$. So $\widehat{1_C}$ is supported on $\{0\}\cup Z$, where $Z$ is the set of \emph{deep holes}: cosets of $L^\perp$ of minimum weight $\ge5$.
+
+Parseval gives $|Z|\ge 2^{7-m}-1$.
+\begin{itemize}
+\item $m\ge7$ is impossible by \cite{kurz}.
+\item $m=6$: all $1579$ codes have covering radius $4$, so $Z=\emptyset$.
+\item $m=5$: we classified all $26{,}299$ additive $[8,2.5,\ge5]_4$ codes. These are configurations of $8$ zero, point and line subspaces of $\mathrm{PG}(4,2)$, at most $3$ in any hyperplane, found by nauty orderly generation. The same code returns $1579$ for $m=6$. Exactly $11{,}503$ of them have $|Z|\ge3$. For each, CP-SAT proved infeasible the integer program asking for a $0/1$ function of density $\tfrac14$ on $L/Z^\perp$ with Walsh support in $\{0\}\cup Z$. Planted positive controls are found.
+\item $m=4$: there are $5{,}114$ additive $[8,2,\ge5]_4$ codes, all with $|Z|\ge144$. For each, the linear program with unknowns $a_z=|\widehat{1_C}(z)|^2\ge0$, the constraint $A(0)=|C|$, and $A(t)=|C\cap(C+t)|\ge0$ at the points $t\in L$ of weight $1$--$4$, is infeasible. We certify this by a Farkas certificate rounded to rationals and verified in exact integer arithmetic, for all $5{,}114$ codes. No Delsarte bound is used.
+\end{itemize}
+\end{proof}
+
+\begin{remark}
+For $m=3$ ($\dim_{\rm aff}C=13$) the same linear program, restricted to weight $\le4$, is feasible for some codes, and the full version is too slow to run. The cases $\dim_{\rm aff}C\in\{13,14,15,16\}$, which include all ``generic'' non-additive arrays, remain open. It is also open whether any $\mathrm{OA}(512,8,4,4)$ exists at all.
+\end{remark}
+
 \section{What remains}
 \begin{itemize}
 \item $\Z_4$ (and general) phases on the $1579$ additive index-$4$ supports.
-\item Non-additive $\mathrm{OA}(512,8,4,4)$ supports. These have the forced distance distribution $A=(1,0,0,0,70,112,112,176,41)$ when $A_1=A_2=A_3=0$.
+\item Index-$2$ supports $\mathrm{OA}(512,8,4,4)$ with $\dim_{\rm aff}C\ge13$ that are not group codes. The Delsarte LP allows $A_1+A_2\le1$ and $A_3\le 14/3$, and the pure distribution is $A=(1,0,0,0,70,112,112,176,41)$.
 \item Larger index, and states that are not of uniform modulus.
 \end{itemize}
 
