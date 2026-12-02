@@ -1,0 +1,331 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\wt}{\mathrm{wt}}
+\newcommand{\daff}{\dim_{\mathrm{aff}}}
+\input{z4numbers.tex}
+
+\title{Uniform-amplitude AME states of eight ququarts:\\ orthogonal arrays, additive codes and exclusions}
+\author{Mark Vladimir Prizmic\\ \small Independent Researcher \\ \small\texttt{markvprizmic@alumni.ucla.edu}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The existence of an absolutely maximally entangled state of eight four-level systems, AME$(8,4)$, is the smallest open case in the existence table of AME states. Stabilizer AME$(8,4)$ states are known not to exist. We study the most natural non-stabilizer family: states whose nonzero amplitudes all have the same modulus.
+
+For such a state the support is an orthogonal array $\mathrm{OA}(256\lambda,8,4,4)$, and the Delsarte bound forces $\lambda\ge2$. For index $\lambda=2$ we prove four results:
+\begin{enumerate}
+\item[(i)] the support cannot be additive, under any labelling of the local alphabets;
+\item[(ii)] more generally, no group code of size $512$ (with any choice of $\Z_4$ or $\Z_2^2$ structure on each coordinate) is an $\mathrm{OA}(512,8,4,4)$;
+\item[(iii)] every $\mathrm{OA}(512,8,4,4)$, linear or not, has affine $\F_2$-dimension at least $14$;
+\item[(iv)] the AME condition is equivalent to a ``rectangle'' decomposition of the support for every balanced cut, together with a linear system for the phases on the torus, whose solvability we decide exactly.
+\end{enumerate}
+For index $\lambda=4$ we classify all additive supports: there are exactly $1579$ inequivalent additive $\mathrm{OA}(1024,8,4,4)$. We prove that none of them carries a sign pattern ($\pm1$ amplitudes) giving an AME$(8,4)$ state.
+
+The proofs of (iii) and of the index-$4$ result are computer-assisted. Item (iii) is backed by exact Farkas certificates that are checked by an independent verifier in integer arithmetic. All code, classifications and certificates are public.
+\end{abstract}
+
+\section{Introduction}
+
+A pure state $|\psi\rangle\in(\C^q)^{\otimes n}$ is \emph{absolutely maximally entangled}, written AME$(n,q)$, if every reduced state on $\lfloor n/2\rfloor$ parties is maximally mixed~\cite{helwig2012,scott2004,goyeneche2014}. AME states are the same thing as pure quantum codes $((n,1,\lfloor n/2\rfloor+1))_q$. They are used in quantum secret sharing, holography and error correction, and their existence has been studied intensively.
+\begin{itemize}
+\item For qubits the picture is complete, the last case being the nonexistence of AME$(7,2)$~\cite{huber2017}.
+\item AME$(4,6)$ exists, but is not a stabilizer state~\cite{rather2022}.
+\item Very recently, the seven-party case was settled: AME$(7,q)$ exists exactly when $q\ge3$~\cite{shi2026}.
+\end{itemize}
+Among the remaining small cases, AME$(8,4)$ is the first open entry of the table~\cite{hubertable}.
+
+Stabilizer AME$(8,4)$ states do not exist. Ball, Moreno and Simoens~\cite{bms} proved that there is no $[[8,0,5]]_4$ stabiliser code over $\F_4$. Their work identifies stabiliser codes on quqits of local dimension $2^h$ with binary stabiliser codes on $hn$ qubits, so the $\F_2$-additive (qubit-pair) description is covered as well. Linear programming and shadow bounds do not exclude a general AME$(8,4)$. Since AME$(4,6)$ shows that non-stabilizer AME states do occur, it is natural to look for AME$(8,4)$ outside the stabilizer world.
+
+In this paper we study the simplest non-stabilizer family: \emph{uniform-amplitude} states
+\begin{equation}\label{eq:psi}
+|\psi\rangle=\frac{1}{\sqrt{|C|}}\sum_{x\in C}\omega(x)|x\rangle,\qquad |\omega(x)|=1,
+\end{equation}
+where $C\subseteq\{0,1,2,3\}^8$ is the \emph{support}. Every stabilizer state is of this form in a suitable local basis, but the family is much larger. In the computational basis, $\psi$ is determined by a combinatorial object (the support) and a phase function. We show that strong combinatorial obstructions apply to both.
+
+\paragraph{Results.} Write $\lambda=|C|/256$. Lemma~\ref{lem:oa} shows that $C$ is an orthogonal array of strength $4$ and that $\lambda\ge 2$. Our results are as follows.
+\begin{itemize}
+\item \textbf{Index 2, additive (Theorem~\ref{thm:a1}).} No additive support works, for any phases. This rests on Kurz's determination of optimal additive quaternary codes of dimension $3.5$~\cite{kurz}.
+\item \textbf{Index 2, group codes (Theorem~\ref{thm:group}).} There is no group code $\mathrm{OA}(512,8,4,4)$ for any of the $2^8$ choices of $\Z_4$ or $\Z_2^2$ structure on the coordinates.
+\item \textbf{Index 2, affine dimension (Theorem~\ref{thm:aff}).} Every $\mathrm{OA}(512,8,4,4)$ has affine $\F_2$-dimension at least $14$. This is a statement about arbitrary, possibly nonlinear, arrays, and it does not depend on how the local alphabets are labelled.
+\item \textbf{Index 2, structure (Lemma~\ref{lem:rect}).} The AME property is equivalent to a rectangle decomposition of the support in every balanced cut, together with an affine system of phase equations over $\mathbb{R}/\Z$. Example~\ref{ex:n4} shows that, for four parties, such supports need not be group codes, even when the phase system is solvable.
+\item \textbf{Index 4 (Theorems~\ref{thm:class} and~\ref{thm:b1}).} The additive $\mathrm{OA}(1024,8,4,4)$ fall into exactly $1579$ equivalence classes, and none of them supports an AME state with $\pm1$ amplitudes. Partial results for amplitudes in $\{\pm1,\pm i\}$ are in Appendix~\ref{app:z4}.
+\end{itemize}
+
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}llll@{}}\toprule
+Support $C$ & Phases & Result & Method\\\midrule
+$|C|=256$ & any & impossible & Bush bound\\
+$|C|=512$, additive & any & impossible & Thm.~\ref{thm:a1} (Kurz)\\
+$|C|=512$, group code ($\Z_4$/$\Z_2^2$ per coordinate) & any & impossible & Thm.~\ref{thm:group}\\
+$|C|=512$, $\daff C\le13$ & any & impossible & Thm.~\ref{thm:aff} (certificates)\\
+$|C|=512$, $\daff C\ge14$ & any & open & ---\\
+$|C|=1024$, additive & $\pm1$ & impossible & Thm.~\ref{thm:b1} (SAT)\\
+$|C|=1024$, additive & $\pm1,\pm i$ & partial & App.~\ref{app:z4}\\\bottomrule
+\end{tabular}
+\caption{Uniform-amplitude AME$(8,4)$ states $|C|^{-1/2}\sum_{x\in C}\omega(x)|x\rangle$: summary of results. All statements hold under every labelling of the local alphabets.}
+\label{tab:summary}
+\end{table}
+
+Table~\ref{tab:summary} summarises these results. Section~\ref{sec:comp} describes the computations and how they were verified: exact certificates, an independent verifier, positive controls, and completeness checks of the classifications.
+
+\section{Preliminaries}\label{sec:prelim}
+
+\subsection{Orthogonal arrays and labelling}
+An $\mathrm{OA}(N,n,s,t)$ is a set (or multiset) of $N$ words in $\{0,\dots,s-1\}^n$ such that every projection onto $t$ coordinates hits every $t$-tuple exactly $N/s^t$ times~\cite{hss}. We identify each local alphabet with $\F_2^2$. A word $x\in(\F_2^2)^8$ is then a vector in $\F_2^{16}$, and its symbol weight $\wt(x)$ is the number of nonzero coordinates. We use the inner product $u\cdot x=\sum_{j=1}^{16}u_jx_j$ and the characters $\chi_u(x)=(-1)^{u\cdot x}$.
+
+For $C\subseteq\F_2^{16}$, the strength-$4$ property is equivalent to the vanishing of character sums:
+\begin{equation}\label{eq:strength}
+\sum_{x\in C}\chi_u(x)=0\qquad\text{for all }u\text{ with }1\le\wt(u)\le4 .
+\end{equation}
+This is the standard Fourier form of Delsarte's duality~\cite{delsarte}.
+
+\begin{lemma}[Labelling]\label{lem:label}
+Every permutation of $\F_2^2$ is affine, since $S_4\cong\mathrm{AGL}(2,2)$. Consequently:
+\begin{enumerate}
+\item whether $C$ is additive (an $\F_2$-subspace, or a coset of one) does not depend on the labelling of the local alphabets;
+\item the affine dimension $\daff C$, i.e.\ the dimension of the affine $\F_2$-span of $C$, is invariant under all coordinatewise relabellings and coordinate permutations.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Coordinatewise affine maps of $\F_2^{16}$ are affine bijections. They map affine subspaces to affine subspaces of the same dimension.
+\end{proof}
+
+Relabellings and coordinate permutations act on states by local unitaries and party permutations, so they preserve the AME property. We may therefore always translate so that $0\in C$.
+
+\subsection{Uniform-amplitude AME states}
+
+\begin{lemma}[Support]\label{lem:oa}
+If \eqref{eq:psi} is AME$(8,4)$, then $C$ is an $\mathrm{OA}(256\lambda,8,4,4)$ of index $\lambda=|C|/256$, and $\lambda\ge2$.
+\end{lemma}
+\begin{proof}
+The diagonal entry $\langle a|\rho_S|a\rangle$ of a $4$-party marginal equals $|\{x\in C:x_S=a\}|/|C|$. This must equal $1/256$. For the second claim: the Delsarte linear programming bound for $\mathrm{OA}(N,8,4,4)$ gives $N\ge 409.6$, so $|C|\ge 410$.
+\end{proof}
+
+The index-$1$ case also fails for a classical reason. By Bush's bound, an orthogonal array $\mathrm{OA}(s^t,k,s,t)$ of index one with $s\le t$ has $k\le t+1$~\cite{bush,hss}, so an $\mathrm{OA}(256,k,4,4)$ has $k\le5$.
+
+\subsection{Additive codes as line configurations}\label{sec:geom}
+Let $D\le\F_2^{16}$ be a subspace of dimension $m$, viewed as an additive quaternary code of length $8$ and ``dimension'' $m/2$. Fix a generator matrix $G\in\F_2^{m\times16}$. For each coordinate $i$, the two columns of $G$ belonging to that coordinate span a subspace $P_i\le\F_2^m$ of dimension $0$, $1$ or $2$; in projective terms this is the empty set, a point or a line of $\mathrm{PG}(m-1,2)$.
+
+The codeword $\mu G$ vanishes at coordinate $i$ exactly when the hyperplane $\mu^\perp$ contains $P_i$. Hence $D$ has minimum symbol weight $\ge5$ iff every hyperplane contains at most $3$ of the $P_i$ (counted with multiplicity). Equivalence of codes (coordinate permutations, $\mathrm{GL}(2,2)$ on each coordinate, change of basis) corresponds to the action of $\mathrm{GL}(m,2)\times S_8$ on these configurations~\cite{bb,kurz}.
+
+\section{Index two}\label{sec:index2}
+
+Throughout this section $|C|=512$.
+
+\subsection{The rectangle structure}
+Fix a balanced cut $S\subset[8]$ with $|S|=4$. Write $x=(x_S,x_{\bar S})$ and let $M_S$ be the $256\times256$ matrix with entries $M_S(a,b)=\psi(a,b)$. Then $\rho_S=M_SM_S^\dagger$.
+
+\begin{lemma}[Rectangles]\label{lem:rect}
+The state \eqref{eq:psi} with $|C|=512$ is AME$(8,4)$ if and only if $C$ is an $\mathrm{OA}(512,8,4,4)$ and, for every balanced cut $S$, both of the following hold.
+\begin{enumerate}
+\item The nonzero pattern of $M_S$ is a disjoint union of $128$ rectangles $\{a,a'\}\times\{b,b'\}$.
+\item For each rectangle, writing $\omega=e^{i\theta}$,
+\begin{equation}\label{eq:rect}
+\theta(a,b)-\theta(a',b)-\theta(a,b')+\theta(a',b')\equiv\pi\pmod{2\pi}.
+\end{equation}
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+By the OA property, each row and each column of $M_S$ has exactly two nonzero entries, all of modulus $|C|^{-1/2}$. Consider two distinct rows. If they share exactly one column, their inner product has modulus $1/512$, which contradicts $\rho_S\propto I$. So rows share $0$ or $2$ columns, and the bipartite support graph is a disjoint union of $4$-cycles. A $2\times2$ block with unimodular entries is a multiple of a unitary iff \eqref{eq:rect} holds. Conversely, these two conditions make $\rho_S$ block diagonal with scalar blocks.
+\end{proof}
+
+In terms of \emph{partner involutions}: for a $4$-set $S$, let $\sigma_S(x)$ be the unique other word of $C$ that agrees with $x$ on $S$. Then condition~1 says exactly that $\sigma_S$ and $\sigma_{\bar S}$ commute for every cut. The conditions \eqref{eq:rect} form an affine system $A\theta\equiv\tfrac12\mathbf 1$ over $\mathbb{R}/\Z$ (with $\theta$ measured in turns), where $A$ has integer coefficients.
+
+Such a system is solvable over $\mathbb{R}/\Z$ iff it is solvable over $2^{-J}\Z/\Z$ for some $J$. Odd elementary divisors can always be absorbed, so it suffices to decide solvability of $Ax\equiv 2^{J-1}\mathbf1\pmod{2^J}$ for $J$ large. We do this exactly with a $2$-adic Smith normal form.
+
+\begin{example}[Four parties]\label{ex:n4}
+For $n=4$ (index $2$, $\mathrm{OA}(32,4,4,2)$), rectangle supports with solvable phase systems are plentiful, and many of them are not group codes. One example: the support
+\begin{center}\small
+\begin{tabular}{l}
+\input{example_n4.tex}
+\end{tabular}
+\end{center}
+(word $x_1x_2x_3x_4$; the superscript ${}^{-}$ marks amplitude $-1$, all other amplitudes are $+1$) is a real AME$(4,4)$ state. Its support has affine $\F_2$-dimension $6$, so it is not additive. Its partner involutions generate a non-abelian group of order $128$. Hence the rectangle property does not by itself force group structure, and any proof for AME$(8,4)$ must use more than Lemma~\ref{lem:rect}.
+\end{example}
+
+\subsection{Additive and group supports}
+
+\begin{theorem}\label{thm:a1}
+There is no uniform-amplitude AME$(8,4)$ state, with any phases, whose support is additive of size $512$.
+\end{theorem}
+\begin{proof}
+By \eqref{eq:strength}, the dual $C^\perp$ would be an additive $[8,3.5,\ge5]_4$ code. Kurz~\cite{kurz} proved that the maximal length of an additive quaternary code of dimension $3.5$ and minimum distance $n-3$ is $7$. Hence no such code exists. Lemma~\ref{lem:label} removes the dependence on labelling.
+\end{proof}
+
+\begin{theorem}\label{thm:group}
+For each coordinate $i$, let $G_i$ be $\Z_4$ or $\Z_2^2$ acting on the local alphabet. There is no subgroup, and no coset of a subgroup, $C\le G_1\times\cdots\times G_8$ with $|C|=512$ that is an $\mathrm{OA}(512,8,4,4)$.
+\end{theorem}
+\begin{proof}
+Cosets are translates, so it suffices to treat subgroups. Let $D$ be the annihilator of $C$ in the character group $\widehat G\cong G$. Then $|D|=128$. Strength $4$ means every nonzero element of $D$ has weight $\ge5$, so deleting any $4$ coordinates is injective on $D$.
+
+Let $s_i$ be the order of the projection of $D$ to coordinate $i$, so $s_i\in\{1,2,4\}$. Injectivity gives $\prod_{i\in R}s_i\ge128$ for every $4$-set $R$. In particular at most one $s_i$ is $\le2$.
+
+Suppose some $\Z_4$-coordinate has $s_i=4$. Then $2D\ne0$. Since $2x=0$ on $\Z_2^2$-coordinates, $2D$ is a binary code (values in $2\Z_4$) supported on the $a$ coordinates of type $\Z_4$, and its minimum weight is $\ge5$. By the Griesmer bound a binary $[n,3,5]$ code needs $n\ge10$, so $\dim 2D\le2$. Hence $D[2]=\{d:2d=0\}$ has order $|D|/|2D|\ge32$.
+
+At every $\Z_4$-coordinate, $D[2]$ projects into $\{0,2\}$. Applying the product bound to $D[2]$ with $R$ a set of four $\Z_4$-coordinates gives $2^4<32$, so $a\le3$. But then $2D$ is supported on at most $3$ coordinates, which contradicts minimum weight $5$.
+
+So every $\Z_4$-coordinate has $s_i\le2$, and by the first paragraph there is at most one of them. At such a coordinate the projection of $D$ lies in $\{0,2\}$, so the characters defining $C$ depend on $x_i$ only through $x_i\bmod 2$. Relabel $\Z_4\to\F_2^2$ by $x\mapsto(x\bmod2,\lfloor x/2\rfloor)$. Then $C$ becomes $\F_2$-additive, and Theorem~\ref{thm:a1} applies. (If all coordinates are of type $\Z_2^2$, $C$ is additive directly.)
+\end{proof}
+
+\subsection{Affine dimension}
+
+\begin{theorem}\label{thm:aff}
+Every $\mathrm{OA}(512,8,4,4)$ $C$ satisfies $\daff C\ge14$, under every labelling of the local alphabets. In particular, the support of every uniform-amplitude AME$(8,4)$ state with $|C|=512$ has affine dimension at least $14$.
+\end{theorem}
+
+The reduction is elementary; the remaining finite cases are settled by computer. Translate so that $0\in C$, and let $L=\langle C\rangle$ with $\dim L=16-m$.
+
+\begin{lemma}\label{lem:deep}
+\begin{enumerate}
+\item $L^\perp$ has minimum weight $\ge5$. Hence $m\le6$, and for $m\le6$ we may replace $L^\perp$ by any $m$-dimensional subspace of it (which enlarges $L$).
+\item Identify the characters of $L$ with $\F_2^{16}/L^\perp$. Then $\widehat{1_C}$ is supported on $\{0\}\cup Z$, where $Z$ is the set of \emph{deep holes}: the cosets of $L^\perp$ all of whose elements have weight $\ge5$.
+\item $|Z|\ge 2^{7-m}-1$.
+\item For $x\in L$ let $A(x)=|C\cap(C+x)|$ and $a_z=|\sum_{c\in C}\chi_z(c)|^2\ge0$. Then
+\[ |L|\,A(x)=|C|^2+\sum_{z\in Z}a_z\chi_z(x),\qquad A(x)\ge0,\qquad A(0)=|C|. \]
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) If $v\in L^\perp$ has weight $1$--$4$, then $\sum_{x\in C}\chi_v(x)=|C|$, which contradicts \eqref{eq:strength}. A subspace of a code with minimum weight $\ge5$ also has minimum weight $\ge5$. Since there is no additive $[8,3.5,5]_4$ code~\cite{kurz}, we get $m\le6$.
+
+(2) A character class containing a word of weight $1$--$4$ is killed by \eqref{eq:strength}.
+
+(3) Parseval on $L$ gives $\sum_{z\in Z}|\widehat{1_C}(z)|^2=p-p^2$ with $p=|C|/|L|=2^{m-7}$, and each coefficient is at most $p$ in absolute value.
+
+(4) This is the Wiener--Khinchin identity on $L$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:aff}]
+We must exclude $m\in\{3,4,5,6\}$; $m\ge7$ is impossible by Lemma~\ref{lem:deep}(1). For each $m$ we classify all additive $[8,m/2,\ge5]_4$ codes $L^\perp$ (Section~\ref{sec:class}) and show that no $C\subseteq L$ is compatible with Lemma~\ref{lem:deep}.
+
+\begin{itemize}
+\item $m=6$: there are $1579$ codes (Theorem~\ref{thm:class}). Each has covering radius $4$, so $Z=\emptyset$, which contradicts Lemma~\ref{lem:deep}(3).
+\item $m=5$: there are $26{,}299$ codes. Of these, $14{,}654$ have $|Z|\le2$ and are excluded by Lemma~\ref{lem:deep}(3). For the remaining $11{,}645$ we exhibit a Farkas certificate for the linear system in Lemma~\ref{lem:deep}(4), restricted to the points $x$ of weight $1$--$4$. The certificate consists of integers $y_x\ge0$ and $\mu$ with
+\[
+\mu-\sum_x y_x\chi_z(x)\ge0\ \ (z\in Z),\qquad |C|^2\sum_xy_x+\mu\,(|L||C|-|C|^2)<0 .
+\]
+Multiplying the inequalities $|L|A(x)\ge0$ by $y_x$, adding $\mu$ times the normalisation, and using $a_z\ge0$ gives $0<0$.
+\item $m=4$: there are $5{,}114$ codes, all with $|Z|\ge144$. Each has a certificate of the same kind.
+\item $m=3$: there are $322$ codes, all with $|Z|\ge15$. Here we also use the trivial upper bounds $A(x)\le|C|$, and the certificate may involve points $x\in L$ of any weight. The certificate consists of integers $y_x,u_x\ge0$ and $\mu$ with
+\[
+\mu-\sum_x y_x\chi_z(x)+\sum_x u_x\chi_z(x)\ge0\ \ (z\in Z),\qquad |C|^2\textstyle\sum_xy_x+(|L||C|-|C|^2)\big(\sum_xu_x+\mu\big)<0 .
+\]
+Such certificates were found for all $322$ codes (Section~\ref{sec:comp}).
+\end{itemize}
+All certificates are stored and verified by an independent program in exact integer arithmetic (Section~\ref{sec:comp}).
+\end{proof}
+
+\begin{remark}
+No bound beyond $0\le A(x)\le|C|$ is used. In particular we do not assume that $C$ has minimum distance $\ge3$, which the Delsarte LP does not force: it allows $A_1+A_2\le1$ and $A_3\le14/3$ on average. For $m=5$ we also confirmed infeasibility independently with an exact integer model. That model asks for a $0/1$ function of density $1/4$ on $L/\langle Z\rangle^\perp$ with Walsh support in $\{0\}\cup Z$, and CP-SAT reports it infeasible for all $11{,}645$ codes; planted solutions are found. For $m=2$ (affine dimension $14$) there are only $34$ codes, but $|L|=2^{14}$ and $|Z|\approx10^4$, and we have not attempted them.
+\end{remark}
+
+\section{Index four}\label{sec:index4}
+
+\subsection{Classification}
+\begin{theorem}\label{thm:class}
+Up to equivalence there are exactly $1579$ additive $[8,3,\ge5]_4$ codes. Equivalently, there are $1579$ additive $\mathrm{OA}(1024,8,4,4)$. In all of them every coordinate subspace is a line of $\mathrm{PG}(5,2)$.
+\end{theorem}
+
+\subsection{Block structure and signs}
+Let $C$ be additive with $|C|=1024$, and fix a cut $S$. Let $K_S=\{c\in C:\mathrm{supp}(c)\subseteq\bar S\}$ and $K'_S=\{c\in C:\mathrm{supp}(c)\subseteq S\}$; both have order $4$. The nonzero entries of $M_S$ then form $64$ disjoint, fully occupied $4\times4$ blocks
+\[
+B^{(x_0)}_{u,v}=\psi(x_0+u+v),\qquad u\in K'_S,\ v\in K_S .
+\]
+Hence $\psi$ is AME iff every block is, up to scale, a complex Hadamard matrix. For phases $i^{k}$, rows $r,r'$ of a block are orthogonal iff the four differences $k_{rj}-k_{r'j}\bmod 4$ contain equally many $0$s and $2$s, and equally many $1$s and $3$s. This gives a CNF formula with two Boolean variables per point.
+
+We fix the gauge by setting $k=0$ on $19$ points whose indicator vectors (one-hot encodings of the $8$ symbols, plus a constant) are independent modulo $2$. Some maximal minor of the corresponding integer matrix is then odd, so any prescribed values on these points can be realised by local diagonal unitaries in either alphabet.
+
+\begin{theorem}\label{thm:b1}
+For none of the $1579$ supports of Theorem~\ref{thm:class} is there a choice of signs $\omega:C\to\{\pm1\}$ making \eqref{eq:psi} AME$(8,4)$. Consequently, no uniform-amplitude AME$(8,4)$ state with real amplitudes has an additive support (or coset support) of size $1024$.
+\end{theorem}
+
+The proof is the unsatisfiability of $1579$ SAT instances (Section~\ref{sec:comp}). Amplitudes in $\{\pm1,\pm i\}$ are only partially resolved (Appendix~\ref{app:z4}).
+
+\section{Computations and verification}\label{sec:comp}
+
+\subsection{Classifications}\label{sec:class}
+Configurations of $8$ subspaces (zero, point or line) of $\mathrm{PG}(m-1,2)$ with at most $3$ in any hyperplane and spanning $\F_2^m$ were generated by adding one subspace at a time. Isomorph rejection used nauty canonical labelling~\cite{nauty} of the incidence graph (points, lines, a zero vertex, and coloured marker vertices).
+
+Completeness follows from the usual argument. Every valid $k$-configuration contains a valid $(k-1)$-configuration, which is equivalent to a stored representative, and we extend every representative by every subspace. The counts of inequivalent spanning configurations are:
+\begin{center}
+\begin{tabular}{ccccc}\toprule
+$m$ & $6$ & $5$ & $4$ & $3$\\ \midrule
+codes & $1579$ & $26{,}299$ & $5{,}114$ & $322$\\ \bottomrule
+\end{tabular}
+\end{center}
+
+We cross-checked these counts in two ways. For $m=3$, the orbit--stabiliser mass formula $\sum|\mathrm{GL}(3,2)|/|\mathrm{Stab}|=33{,}020$ agrees with a brute-force count of all labelled valid multisets. For $m=4,5,6$, random valid configurations ($300$, $300$ and $50$ respectively) were all found to be equivalent to stored representatives.
+
+\subsection{Certificates for Theorem~\ref{thm:aff}}
+Certificates were obtained from a linear program solved with HiGHS~\cite{highs}. A slack variable was maximised, and the solution was rounded to rationals and then to integers.
+
+A separate verifier (\texttt{verify\_certs.py}) shares no code with the generator. For each code it recomputes, directly from the stored configuration:
+\begin{itemize}
+\item the code and the deep-hole classes $Z$, by enumerating all $2^{16}$ vectors;
+\item that each certificate point lies in $L$ and has weight $1$--$4$;
+\item that $y\ge0$;
+\item both certificate inequalities, in exact integer arithmetic.
+\end{itemize}
+Results: $m=6$, all $1579$ excluded by $Z=\emptyset$; $m=5$, $14{,}654$ by Parseval and $11{,}645$ by certificate; $m=4$, $5{,}114$ by certificate; $m=3$, $322$ by certificate. There were no failures. For $m=3$ the certificates were generated in three ways: with dual weights constant on classes of points (the class of $x$ records, for each coordinate, whether $x_i=0$, $x_i\in P_i^\perp\setminus\{0\}$, or neither); by adding individual weights on points of weight $\le4$; and, for the last $65$ codes, by a full cutting-plane linear program. All are stored in the same per-point format. The verifier was also run on deliberately corrupted certificates, and it rejected them.
+
+\subsection{SAT and phase computations}
+Theorem~\ref{thm:b1} was obtained with CaDiCaL via PySAT~\cite{cadical,pysat}. Run times were seconds to minutes per code.
+
+As a positive control, the identical pipeline for $n=6$ on an additive $\mathrm{OA}(256,6,4,3)$ returns satisfiable instances, and the decoded states are AME$(6,4)$ to machine precision. The torus solver for \eqref{eq:rect} recovers verified AME$(6,4)$ states on rectangle supports of size $128$ and verified AME$(4,4)$ states (Example~\ref{ex:n4}). It also reports unsolvable systems on most other $4$-party rectangle supports.
+
+\subsection{Availability}
+All code, the classifications, the certificates and the verifier are in the repository \url{https://github.com/markprizmic1-source/preprints} (folder \texttt{ame-8-4-search}).
+
+\section{Open problems}
+\begin{enumerate}
+\item Does an $\mathrm{OA}(512,8,4,4)$ exist at all? By Theorem~\ref{thm:aff}, any example has affine dimension $14$--$16$.
+\item Settle $\daff C=14$ (the $34$ codes with $m=2$). The same linear programs apply but are large. Semidefinite (Schrijver-type) bounds on $L$, or the extra structure of Lemma~\ref{lem:rect}, may be needed for dimensions $15$ and $16$.
+\item Complete the $\{\pm1,\pm i\}$ case for the $1579$ index-$4$ supports, and treat general phases on them.
+\item Exploit Lemma~\ref{lem:rect} together with the phase system for non-group supports, as in Example~\ref{ex:n4}.
+\end{enumerate}
+
+\appendix
+\section{Amplitudes $\pm1,\pm i$ on index-four supports}\label{app:z4}
+
+Write $k=b_0+2b_1$. We used CaDiCaL with a complex-conjugation symmetry break ($k\mapsto-k$). We also used a second encoding that requires each block's dephased $3\times3$ core to be one of the $24$ dephased $4\times4$ Hadamard matrices with entries in $\{\pm1,\pm i\}$; this solves some instances that the first encoding cannot finish. To date, \zfourunsat{} of the $1579$ supports are unsatisfiable and none is satisfiable; \zfourtimeout{} timed out, and \zfouruntried{} have not been attempted.
+
+\paragraph{Acknowledgements.} The author thanks the developers of nauty, CaDiCaL, PySAT, HiGHS and OR-Tools.
+
+\begin{thebibliography}{99}
+\bibitem{bms} S.~Ball, E.~Moreno, R.~Simoens, Stabiliser codes over fields of even order, \emph{IEEE Trans.\ Inf.\ Theory} 71 (2025) 3707--3718; arXiv:2401.06618.
+\bibitem{bb} A.~Blokhuis, A.~E.~Brouwer, Small additive quaternary codes, \emph{European J.\ Combin.} 25 (2004) 161--167.
+\bibitem{bush} K.~A.~Bush, Orthogonal arrays of index unity, \emph{Ann.\ Math.\ Statist.} 23 (1952) 426--434.
+\bibitem{cadical} A.~Biere, T.~Faller, K.~Fazekas, M.~Fleury, N.~Froleyks, F.~Pollitt, CaDiCaL 2.0, in: \emph{CAV 2024}, LNCS 14681, Springer, 2024, 133--152.
+\bibitem{delsarte} P.~Delsarte, An algebraic approach to the association schemes of coding theory, \emph{Philips Res.\ Rep.\ Suppl.} 10 (1973).
+\bibitem{goyeneche2014} D.~Goyeneche, K.~\.Zyczkowski, Genuinely multipartite entangled states and orthogonal arrays, \emph{Phys.\ Rev.\ A} 90 (2014) 022316.
+\bibitem{hss} A.~S.~Hedayat, N.~J.~A.~Sloane, J.~Stufken, \emph{Orthogonal Arrays: Theory and Applications}, Springer, 1999.
+\bibitem{helwig2012} W.~Helwig, W.~Cui, J.~I.~Latorre, A.~Riera, H.-K.~Lo, Absolute maximal entanglement and quantum secret sharing, \emph{Phys.\ Rev.\ A} 86 (2012) 052335.
+\bibitem{highs} Q.~Huangfu, J.~A.~J.~Hall, Parallelizing the dual revised simplex method, \emph{Math.\ Program.\ Comput.} 10 (2018) 119--142.
+\bibitem{huber2017} F.~Huber, O.~G\"uhne, J.~Siewert, Absolutely maximally entangled states of seven qubits do not exist, \emph{Phys.\ Rev.\ Lett.} 118 (2017) 200502.
+\bibitem{hubertable} F.~Huber, N.~Wyderka, Table of AME states, online, \url{https://tp.nt.uni-siegen.de/ame/ame.html}.
+\bibitem{kurz} S.~Kurz, Optimal additive quaternary codes of dimension $3.5$ and $4$, \emph{Serdica J.\ Comput.} 19 (2025) 37--71; arXiv:2410.07650.
+\bibitem{nauty} B.~D.~McKay, A.~Piperno, Practical graph isomorphism, II, \emph{J.\ Symbolic Comput.} 60 (2014) 94--112.
+\bibitem{pysat} A.~Ignatiev, A.~Morgado, J.~Marques-Silva, PySAT: a Python toolkit for prototyping with SAT oracles, in: \emph{SAT 2018}, LNCS 10929, Springer, 2018, 428--437.
+\bibitem{rather2022} S.~A.~Rather, A.~Burchardt, W.~Bruzda, G.~Rajchel-Mieldzio\'c, A.~Lakshminarayan, K.~\.Zyczkowski, Thirty-six entangled officers of Euler, \emph{Phys.\ Rev.\ Lett.} 128 (2022) 080507.
+\bibitem{scott2004} A.~J.~Scott, Multipartite entanglement, quantum-error-correcting codes, and entangling power of quantum evolutions, \emph{Phys.\ Rev.\ A} 69 (2004) 052330.
+\bibitem{shi2026} F.~Shi, X.~Zhang, Q.~Zhao, L.~Li, Complete existence classification of seven-partite absolutely maximally entangled states, arXiv:2608.01011 (2026).
+\end{thebibliography}
+\end{document}
