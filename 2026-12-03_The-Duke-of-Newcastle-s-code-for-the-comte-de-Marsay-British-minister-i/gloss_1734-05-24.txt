@@ -1,0 +1,426 @@
+# Newcastle to Marsay, Whitehall 24 May 1734 (pp.6-7); interlinear decipherment present
+ 380  -> <null>
+ 788  -> <null>
+ 681  -> Par(is) / pareil
+ 182  -> les
+ 199  -> quel(le,s) / question(s)
+ 488  -> aussi / tost
+ 127  -> bi(en,que)
+ 579  -> <null>
+ 681  -> Par(is) / pareil
+ 110  -> quelque(s)
+ 363  -> un(e,i,r,que,ment)
+  42  -> s
+
+   6  -> de
+ 694  -> vos / votre
+ 490  -> pre(ci,s,pit)
+  45  -> ce(lle,s)
+ 580  -> den(t,e,s)
+ 139  -> le
+ 431  -> Roy(s), le Roy d'e
+  76  -> a
+ 502  -> est(e,ant)
+ 127  -> bi(en,que)
+ 527  -> ai(se,ment)
+ 651  -> de
+ 172  -> voir / voise / voisin(s)
+ 164  -> la
+
+ 823  -> satisfa(it,ction) / Sardaigne
+ 788  -> <null>
+ 120  -> que
+ 404  -> le
+ 713  -> cor(ps) / respond(ance)
+ 762  -> he(rit)
+  67  -> l
+ 338  -> ve(nu,nise)
+ 513  -> ti(re,r,tre,s)
+  17  -> que
+   8  -> et
+ 666  -> les
+ 761  -> can(ton,s)
+
+ 152  -> vers / vert(e)
+ 182  -> les
+ 199  -> quel(le,s) / question(s)
+  42  -> s
+  68  -> vous / voulant
+  21  -> et
+ 661  -> eur(e,s)
+ 317  -> ac(cord,e,r)
+ 882  -> cre(dit)
+  30  -> e
+  39  -> en
+ 557  -> on(s,t) / onereux(se)
+  24  -> t
+ 176  -> fai(re) / fait(e)
+
+ 719  -> Marchand(ise,s)
+  56  -> et
+ 666  -> les
+ 591  -> bon(ne,s,té)
+ 899  -> disp(os,e,r,ition,s)
+ 156  -> ou(bli,e,r)
+  92  -> il(s)
+ 828  -> son(de,r)
+  24  -> t
+  39  -> en
+ 152  -> vers / vert(e)
+ 722  -> sa(crifi,ce,er)
+ 337  -> Majesté(s), Sa, votre
+
+ 610  -> dan(s,ger,eux)
+ 794  -> les
+ 199  -> quel(le,s) / question(s)
+  68  -> vous / voulant
+ 856  -> ne(ant) / moins (neanmoins)
+ 789  -> manqu(e,r,z)
+ 484  -> es(cadre)
+  38  -> pas(se,r)
+  28  -> de
+ 182  -> les
+ 816  -> entre(r,e)
+ 509  -> ten(t,e,ir)
+ 767  -> ir(e,nt) / Irlande(ois)
+
+ 681  -> Par(is) / pareil
+ 283  -> tout(e,s)
+ 353  -> les
+ 391  -> vo(i,age,s)
+ 345  -> ye
+  42  -> s
+  40  -> qui
+  59  -> vous / voulant
+ 876  -> servi(r,ce,s)
+ 557  -> on(s,t) / onereux(se)
+ 123  -> possi(ble,s,bilité,s)
+ 665  -> <null>
+
+ 485  -> n
+ 662  -> ol / om(brage)
+  21  -> et
+ 331  -> tan(t,ost)
+ 328  -> po(i,d) / point
+ 785  -> sur(prendre,pris,e)
+ 283  -> tout(e,s)
+ 610  -> dan(s,ger,eux)
+ 182  -> les
+ 549  -> oc(casion,s)
+  33  -> de
+ 311  -> leu(r,s)
+  19  -> re / remede
+
+ 284  -> it(alie,n,s,ne,s)
+ 347  -> er(re,ur,s)
+ 347  -> er(re,ur,s)
+  16  -> de la
+ 288  -> manie(r,e,s)
+ 164  -> la
+ 746  -> plu(s,sieurs)
+ 660  -> for(t,e,ce,s)
+ 794  -> les
+  25  -> de la
+ 127  -> bi(en,que)
+ 524  -> ves / vet / veu(e,s)
+
+  81  -> il(s)
+  67  -> l
+ 401  -> article(s) / office(s)
+ 132  -> de
+ 337  -> Majesté(s), Sa, votre
+  49  -> et
+ 315  -> du
+ 231  -> desi(r,e,r)
+  14  -> qu
+ 604  -> el(le,cteur,de)
+  76  -> a
+ 715  -> de
+ 851  -> contribu(e,r,tion,s)
+ 283  -> tout(e,s)
+
+  58  -> ce(lle,s)
+  40  -> qui
+ 487  -> pour / pousse
+ 780  -> ra(e) / raccommode(r)
+ 202  -> dep(eche,r,s)
+  39  -> en
+ 188  -> dre(sse,r)
+  36  -> d
+ 604  -> el(le,cteur,de)
+ 420  -> a
+ 311  -> leu(r,s)
+ 900  -> inter(et,s,sse,s)
+ 612  -> et
+
+  22  -> a
+ 311  -> leu(r,s)
+ 534  -> avantage(s)
+ 790  -> <null>
+
+ 536  -> <null>
+ 139  -> le
+ 431  -> Roy(s), le Roy d'e
+ 502  -> est(e,ant)
+ 660  -> for(t,e,ce,s)
+ 432  -> conte(nt,s,tement)
+ 217  -> de
+ 825  -> vos / votre
+ 820  -> condu(i,re,it,e)
+
+  40  -> qui
+ 502  -> est(e,ant)
+ 647  -> ex(amin,e,r,ation)
+ 317  -> ac(cord,e,r)
+ 230  -> te(l,le,s)
+ 260  -> men(t,s) / menage(r)
+ 769  -> conform(e,ité)
+  89  -> a
+ 189  -> vos / votre
+ 140  -> instru(it,ire,ction,s)
+ 579  -> <null>
+ 131  -> <null>
+
+# p.7
+  56  -> et
+ 485  -> n
+ 108  -> ay(e,ant)
+ 207  -> po(i,d) / point
+ 258  -> change(r,ment)
+ 126  -> de
+ 218  -> sion(s) / Sisteme
+ 337  -> Majesté(s), Sa, votre
+ 485  -> n
+ 372  -> en
+  89  -> a
+ 207  -> po(i,d) / point
+ 225  -> de
+
+ 185  -> nou(s) / nouveau(x,elle,s)
+ 642  -> a
+ 378  -> vous / voulant
+ 298  -> do(nc,nequerque)
+ 485  -> n
+ 174  -> ner
+ 157  -> vous / voulant
+ 130  -> cont(inu,e,r,ation,s)
+ 484  -> es(cadre)
+ 466  -> <null>
+ 298  -> do(nc,nequerque)
+  28  -> de
+
+  59  -> vous / voulant
+ 296  -> lie(u,e,tenant)
+  13  -> r
+ 251  -> le
+ 746  -> plu(s,sieurs)
+ 522  -> confi(er,ance)
+ 344  -> dem(and,e,r,s)
+ 260  -> men(t,s) / menage(r)
+ 369  -> avec / avenir
+ 578  -> le
+  95  -> min(e,istre,s)
+ 132  -> de
+
+ 376  -> Emp(ereur), l'
+  21  -> et
+  36  -> d
+ 812  -> age(s,r)
+ 126  -> de
+ 440  -> conclu(re,sion)
+ 137  -> cer(tain,e,ment)
+  24  -> t
+ 369  -> avec / avenir
+ 194  -> lu(i) / lumiere(s)
+ 487  -> pour / pousse
+ 534  -> avantage(s)
+ 137  -> cer(tain,e,ment)
+
+ 666  -> les
+ 524  -> ves / vet / veu(e,s)
+  49  -> et
+ 794  -> les
+ 563  -> dessein(s) / dessus
+ 132  -> de
+ 722  -> sa(crifi,ce,er)
+ 337  -> Majesté(s), Sa, votre
+ 277  -> Imperi(al,e,aux), les
+ 788  -> <null>
+ 768  -> <null>
+ 629  -> cep(endant)
+
+ 331  -> tan(t,ost)
+ 326  -> di(ette), la Diette de
+  91  -> s
+ 120  -> que
+ 251  -> le
+ 431  -> Roy(s), le Roy d'e
+ 856  -> ne(ant) / moins (neanmoins)
+ 490  -> pre(ci,s,pit)
+ 485  -> n
+ 501  -> d
+ 582  -> aucun(e,s)
+ 639  -> part(i,e,age,r)
+  15  -> aux
+
+ 899  -> disp(os,e,r,ition,s)
+ 797  -> ut(ile,s,ilité)
+ 484  -> es(cadre)
+ 298  -> do(nc,nequerque)
+ 572  -> n
+  24  -> t
+  67  -> l
+ 661  -> eur(e,s)
+ 706  -> op(ini,on,s,atre)
+  60  -> e
+ 190  -> se(cond,e,r,ment)
+ 165  -> trou(pe,s,ve,r)
+ 688  -> pres(se,sent,e,s,ment)
+ 812  -> age(s,r)
+
+ 230  -> te(l,le,s)
+ 155  -> e
+ 593  -> mais(on,s,tre)
+ 198  -> ta(ch,e,r,z)
+  34  -> au
+  35  -> contr(e,aire,s)
+ 217  -> de
+ 190  -> se(cond,e,r,ment)
+ 509  -> ten(t,e,ir)
+ 372  -> en
+ 363  -> un(e,i,r,que,ment)
+ 538  -> etat(s) / Etats Generaux
+ 436  -> de
+
+ 775  -> pou(v,oi,r,s,t)
+ 851  -> contribu(e,r,tion,s)
+ 460  -> <null>
+ 681  -> Par(is) / pareil
+ 483  -> se(s,sion,s)
+ 591  -> bon(ne,s,té)
+  53  -> s
+ 537  -> offi(ce,s,cier,s)
+ 642  -> a
+ 463  -> y
+ 177  -> met(tre) / Methode
+ 841  -> fi(n,ance,s)
+   8  -> et
+
+  76  -> a
+ 780  -> ra(e) / raccommode(r)
+ 260  -> men(t,s) / menage(r)
+ 347  -> er(re,ur,s)
+  43  -> la
+ 467  -> pai(n,x) / païs
+
+ 460  -> <null>
+ 463  -> y
+  58  -> ce(lle,s)
+  17  -> que
+ 157  -> vous / voulant
+ 246  -> fer(me,té)
+ 484  -> es(cadre)
+ 487  -> pour / pousse
+ 404  -> le
+ 876  -> servi(r,ce,s)
+  33  -> de
+ 376  -> Emp(ereur), l'
+ 190  -> se(cond,e,r,ment)
+
+ 298  -> do(nc,nequerque)
+ 284  -> it(alie,n,s,ne,s)
+ 176  -> fai(re) / fait(e)
+ 611  -> sou(s,venir)
+ 357  -> main(s,tenir,ant)
+  21  -> et
+ 120  -> que
+  99  -> l
+ 647  -> ex(amin,e,r,ation)
+ 230  -> te(l,le,s)
+ 813  -> ri(en,gueur,goureu,x,se)
+ 758  -> eu(e,s,x)
+  32  -> r
+  28  -> de
+ 189  -> vos / votre
+
+ 820  -> condu(i,re,it,e)
+ 298  -> do(nc,nequerque)
+ 284  -> it(alie,n,s,ne,s)
+ 681  -> Par(is) / pareil
+ 151  -> oi(s,t)
+ 410  -> tre(mpe,r)
+ 230  -> te(l,le,s)
+ 811  -> que
+  43  -> la
+ 301  -> franc(e,ois,e), la France
+ 485  -> n
+  39  -> en
+ 245  -> puis(sant,e,s)
+ 190  -> se(cond,e,r,ment)
+ 554  -> avoi(r,t)
+
+ 582  -> aucun(e,s)
+ 405  -> sujet(s,te)
+ 132  -> de
+ 190  -> se(cond,e,r,ment)
+ 255  -> plai(sir) / plaisance
+ 572  -> n
+ 188  -> dre(sse,r)
+ 715  -> de
+  68  -> vous / voulant
+ 157  -> vous / voulant
+ 198  -> ta(ch,e,r,z)
+ 484  -> es(cadre)
+  39  -> en
+ 457  -> mem(e,s,oire,s)
+ 455  -> tem(s) / temoign(s,ne,r)
+
+   6  -> de
+ 176  -> fai(re) / fait(e)
+ 791  -> com(bien)
+ 490  -> pre(ci,s,pit)
+ 485  -> n
+ 188  -> dre(sse,r)
+  34  -> au
+  95  -> min(e,istre,s)
+  28  -> de
+ 337  -> Majesté(s), Sa, votre
+ 277  -> Imperi(al,e,aux), les
+  43  -> la
+ 482  -> necess(ité,aire,ment)
+  29  -> qu'il(s) / quit(te)
+ 365  -> y
+  22  -> a
+
+   4  -> que
+  68  -> vous / voulant
+ 812  -> age(s,r)
+  26  -> s
+ 103  -> Sicile, la
+ 484  -> es(cadre)
+ 126  -> de
+ 454  -> cet(te)
+ 288  -> manie(r,e,s)
+   8  -> et
+  17  -> que
+  59  -> vous / voulant
+ 487  -> pour / pousse
+ 620  -> res(te,r,titu,tion)
+ 457  -> mem(e,s,oire,s)
+ 544  -> etr(e,ange,r)
+
+ 681  -> Par(is) / pareil
+  45  -> ce(lle,s)
+ 890  -> moy(en,s,nant)
+ 746  -> plu(s,sieurs)
+  39  -> en
+ 538  -> etat(s) / Etats Generaux
+ 132  -> de
+ 194  -> lu(i) / lumiere(s)
+  19  -> re / remede
+ 485  -> n
+ 188  -> dre(sse,r)
+ 876  -> servi(r,ce,s)
+ 777  -> <null>
+ 594  -> <null>
+

@@ -1,0 +1,229 @@
+# Newcastle to Marsay, Whitehall 12 July 1734 (pp.1-2)
+ 799  -> <null>
+ 216  -> <null>
+
+   8  -> et
+ 502  -> est(e,ant)
+ 823  -> satisfa(it,ction) / Sardaigne
+   5  -> e
+   6  -> de
+ 189  -> vos / votre
+  19  -> re / remede
+  43  -> la
+ 624  -> tion(s) / tir
+  28  -> de
+
+ 198  -> ta(ch,e,r,z)
+  81  -> il(s)
+ 139  -> le
+ 484  -> es(cadre)
+  33  -> de
+  67  -> l
+ 538  -> etat(s) / Etats Generaux
+ 688  -> pres(se,sent,e,s,ment)
+ 126  -> de
+
+ 164  -> la
+ 201  -> sui(s,te,s,vant,re)
+ 190  -> se(cond,e,r,ment)
+ 488  -> aussi / tost
+   3  -> bi(en,que)
+   4  -> que
+ 132  -> de
+ 694  -> vos / votre
+ 803  -> ob(jet,s)
+
+ 876  -> servi(r,ce,s)
+ 161  -> va(gue,s)
+ 624  -> tion(s) / tir
+ 785  -> sur(prendre,pris,e)
+ 182  -> les
+ 753  -> affaire(s)
+  20  -> des
+ 515  -> gri / gro(s,se)
+ 828  -> son(de,r)
+
+  26  -> s
+ 430  -> <null>
+ 129  -> <null>
+ 722  -> sa(crifi,ce,er)
+ 337  -> Majesté(s), Sa, votre
+ 148  -> cro(i,s,it,re)
+ 646  -> ant(s)
+  29  -> qu'il(s) / quit(te)
+ 876  -> servi(r,ce,s)
+
+  22  -> a
+ 487  -> pour / pousse
+ 828  -> son(de,r)
+ 876  -> servi(r,ce,s)
+  17  -> que
+  59  -> vous / voulant
+  68  -> vous / voulant
+ 165  -> trou(pe,s,ve,r)
+ 428  -> vi(e,ce) / Viceroy
+ 484  -> es(cadre)
+
+  76  -> a
+ 897  -> la
+ 326  -> di(ette), la Diette de
+ 880  -> or(dinaire,s,ment)
+ 315  -> du
+ 713  -> cor(ps) / respond(ance)
+ 762  -> he(rit)
+  99  -> l
+ 338  -> ve(nu,nise)
+
+ 513  -> ti(re,r,tre,s)
+ 120  -> que
+   9  -> qui
+ 298  -> do(nc,nequerque)
+ 284  -> it(alie,n,s,ne,s)
+ 190  -> se(cond,e,r,ment)
+ 509  -> ten(t,e,ir)
+  89  -> a
+  52  -> baltique, la Mer
+   6  -> de
+
+ 483  -> se(s,sion,s)
+ 427  -> lon(g,ue,s)
+ 778  -> que
+ 200  -> marqu(e,is) / le Marquis de
+ 671  -> pri(e,r,re,x)
+ 477  -> l
+  97  -> a
+ 480  -> souhait(e,r)
+ 604  -> el(le,cteur,de)
+
+ 378  -> vous / voulant
+ 370  -> ord(re,s,onne)
+   2  -> d
+ 365  -> y
+ 733  -> Allemagne(nd,s)
+  13  -> r
+  90  -> <null>
+  21  -> et
+ 425  -> comm(e,rce)
+
+ 404  -> le
+ 107  -> pla(ce,r,s)
+ 485  -> n
+ 811  -> que
+ 157  -> vous / voulant
+ 378  -> vous / voulant
+  49  -> et
+ 484  -> es(cadre)
+
+ 473  -> propos(e,r,ition,s)
+ 586  -> pour / pousse
+ 189  -> vos / votre
+ 326  -> di(ette), la Diette de
+ 772  -> rec(eu,oir)
+ 624  -> tion(s) / tir
+ 133  -> a
+
+ 454  -> cet(te)
+ 549  -> oc(casion,s)
+ 502  -> est(e,ant)
+ 647  -> ex(amin,e,r,ation)
+ 317  -> ac(cord,e,r)
+ 230  -> te(l,le,s)
+ 260  -> men(t,s) / menage(r)
+ 769  -> conform(e,ité)
+
+  15  -> aux
+ 787  -> inten(tion,ne)
+ 339  -> du
+ 431  -> Roy(s), le Roy d'e
+  54  -> Jesuite(s)
+ 572  -> n
+ 108  -> ay(e,ant)
+  14  -> qu
+
+ 420  -> a
+  59  -> vous / voulant
+  51  -> re / remede
+ 865  -> command(e,r,ement)
+ 217  -> de
+ 578  -> le
+ 201  -> sui(s,te,s,vant,re)
+ 438  -> et
+
+ 225  -> de
+ 856  -> ne(ant) / moins (neanmoins)
+ 207  -> po(i,d) / point
+  68  -> vous / voulant
+  30  -> e
+ 530  -> car(actere) / Cardinal
+ 106  -> ter(re,s,min,e,r)
+ 436  -> de
+
+ 228  -> ces(se,sion)
+ 751  -> princ(e,s,ipe,s,al,e,s)
+ 612  -> et
+  48  -> qu
+ 253  -> en
+ 457  -> mem(e,s,oire,s)
+ 455  -> tem(s) / temoign(s,ne,r)
+
+ 778  -> que
+ 157  -> vous / voulant
+ 221  -> fa(cile,ité)
+ 391  -> vo(i,age,s)
+ 813  -> ri(en,gueur,goureu,x,se)
+ 483  -> se(s,sion,s)
+ 611  -> sou(s,venir)
+  42  -> s
+
+ 357  -> main(s,tenir,ant)
+ 666  -> les
+ 753  -> affaire(s)
+ 651  -> de
+ 376  -> Emp(ereur), l'
+ 378  -> vous / voulant
+  59  -> vous / voulant
+
+ 791  -> com(bien)
+ 273  -> port(e,r,ugal)
+  62  -> i
+ 484  -> es(cadre)
+ 501  -> d
+ 363  -> un(e,i,r,que,ment)
+ 288  -> manie(r,e,s)
+ 673  -> a
+
+ 856  -> ne(ant) / moins (neanmoins)
+ 328  -> po(i,d) / point
+ 298  -> do(nc,nequerque)
+ 572  -> n
+ 174  -> ner
+ 582  -> aucun(e,s)
+ 574  -> jus(ques,tice)
+ 230  -> te(l,le,s)
+
+ 405  -> sujet(s,te)
+ 444  -> au
+ 143  -> Ministere, le Ministere de
+ 715  -> de
+ 301  -> franc(e,ois,e), la France
+ 838  -> de
+ 190  -> se(cond,e,r,ment)
+ 255  -> plai(sir) / plaisance
+
+ 485  -> n
+ 188  -> dre(sse,r)
+ 846  -> de
+ 694  -> vos / votre
+ 639  -> part(i,e,age,r)
+ 682  -> a
+ 597  -> li(b,re,s,erté)
+ 230  -> te(l,le,s)
+
+ 586  -> pour / pousse
+ 794  -> les
+ 900  -> inter(et,s,sse,s)
+ 545  -> de
+ 337  -> Majesté(s), Sa, votre
+ 277  -> Imperi(al,e,aux), les
+ 362  -> <null>
+
