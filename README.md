@@ -1,18 +1,27 @@
 # Preprints and datasets by Mark Vladimir Prizmic
 
-Mirror of all my preprints and data packages published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). Each folder holds the files of one Zenodo record; the DOI is the citable version of record.
+Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-Mathematics papers with code are in separate repositories:
-- [oeis-conjecture-proofs](https://github.com/markprizmic1-source/oeis-conjecture-proofs) — proofs of OEIS conjectures (A208425, A370092, A000670, A048285, A225114, A167638, A237757, A118301/2, A277060)
-- [isthmus-free-toroidal-maps](https://github.com/markprizmic1-source/isthmus-free-toroidal-maps) — proof of the conjectured g.f. for A343093
-- [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
-- [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (47)](#historical-cryptography-47) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+
+## Mathematics and science projects
+
+Each folder has its own README, with the paper (PDF and LaTeX), code and data.
+
 - [wiener-orientations](wiener-orientations) — minimum Wiener index orientations: the Knor–Škrekovski–Tepeh acyclicity conjecture holds for all subcubic graphs of girth ≥ 5, with W_min = |E| + 2τ_w(G) (cubic: 3n/2 + 4·oct(G)) (paper, code, data)
 - [diminished-sombor](diminished-sombor) — minimum diminished Sombor index over connected graphs of given order and size: sharp universal lower bound and exact minima with all extremal graphs in four regimes (open problem of Akbari–Ali–Furtula–Movahedi–Rahmani Moghadam, MATCH 96 (2026)) (paper, code, data)
 - [transmission-minimal-regular](transmission-minimal-regular) — counterexample to the Knor–Škrekovski–Tepeh conjecture that minimum-Wiener r-regular graphs have minimum diameter (cubic, n = 36; SAT-verified), new exact minimum Wiener indices of cubic/quartic graphs (OEIS A395986/A395988), and survey Conjecture 2 (chemical graphs) for 19 ≤ n ≤ 38 and n = 41
 - [erdos-195-partial-results](erdos-195-partial-results) — partial results on Erdős Problem #195 (two notes, SAT certificates, Lean files, code)
 - [dft-nmr-structure-checks](dft-nmr-structure-checks) — phaeocauline H revisited by two-core DFT–NMR (draft for submission): constitution supported, but the published descriptors specify a diastereomer 22–25 kcal/mol higher and inconsistent with the 13C data; C-4 configuration unresolved; the carbon skeleton is shared with sanguisorbaol L. Free density-fitted B3LYP GIAO/DP4 workflow, validated on two X-ray structures (97 %, >99.9 %; leave-one-out 99.5 %, 100 %) (paper, code, data)
 - [cluster-global-minima](cluster-global-minima) — basin-hopping record hunt for Cambridge Cluster Database model potentials, TIP4P water and QCD Mg clusters: null result, validated code and data
+- [ame-8-4-search](ame-8-4-search) — AME(8,4) (Open Quantum Problems #35): a numerical search, with a negative result and a 34-of-35 near miss
+
+### In separate repositories
+
+- [oeis-conjecture-proofs](https://github.com/markprizmic1-source/oeis-conjecture-proofs) — proofs, counterexamples and corrections for several hundred OEIS conjectures, sorted by area, with a dedicated page of disproved conjectures
+- [isthmus-free-toroidal-maps](https://github.com/markprizmic1-source/isthmus-free-toroidal-maps) — proof of the conjectured g.f. for A343093
+- [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
+- [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
 ## Historical cryptography (47)
 
@@ -83,6 +92,3 @@ Mathematics papers with code are in separate repositories:
 ## License
 
 All files are released under CC BY 4.0, as on Zenodo.
-
-## AME(8,4) numerical search (30 Nov 2026)
-See [`ame-8-4-search/`](ame-8-4-search/). It is a negative result with a 34-of-35-cut near-miss state, a defect-conservation observation, stabilizer annealing baselines, and a lemma that hybrid graph states cannot be AME(8,4).
