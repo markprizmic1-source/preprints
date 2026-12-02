@@ -1,4 +1,4 @@
-# Quartic n = 39: partial SAT search (open)
+# Quartic n = 39: SAT search (resolved: a girth-5, diameter-3 quartic graph on 39 vertices exists)
 
 Question (now answered YES): does a 4-regular graph of girth ≥ 5 and diameter 3 on 39 vertices exist? If not, then (r, n) = (4, 39) is a second counterexample to Conjecture 4.5.
 

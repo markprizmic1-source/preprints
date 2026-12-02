@@ -51,7 +51,7 @@ In the class of all connected graphs on $n$ vertices, adding an edge decreases $
 Among all $r$-regular graphs on $n$ vertices, the minimum Wiener index is attained by a graph with the minimum possible diameter.
 \end{conjecture}
 
-The conjecture is natural. Minimizing $\W$ means keeping all distances small, and among trees the minimum is attained by the star, which has the smallest diameter. The minimum Wiener index of cubic and quartic graphs has been computed exhaustively for small orders. Knor, \v{S}krekovski and Tepeh~\cite{KST19} did this for cubic graphs up to $22$ vertices and for small quartic graphs. Weisstein and Rokicki extended it to cubic graphs on $24$ and $26$ vertices and quartic graphs up to $18$ vertices~\cite{MW}, recorded as OEIS A395986--A395989. All minimizers found had minimum diameter.
+The conjecture is natural. Minimizing $\W$ means keeping all distances small, and among trees the minimum is attained by the star, which has the smallest diameter. The minimum Wiener index of cubic and quartic graphs has been computed exhaustively for small orders. Knor, \v{S}krekovski and Tepeh~\cite{KST19} did this for cubic graphs up to $22$ vertices and for small quartic graphs. Weisstein extended it to cubic graphs on $24$ and $26$ vertices and quartic graphs on up to $18$ vertices~\cite{MW}, recorded as OEIS A395986--A395989. No counterexample to the conjecture was reported.
 
 Our main result is that the conjecture fails already for $r=3$.
 
@@ -73,7 +73,7 @@ A cubic graph of girth at least $7$ and diameter at most $4$ on $n$ vertices exi
 
 The lower bound $24$ comes from the McGee graph, the unique $(3,7)$-cage~\cite{McGee}. The upper bound $38$ comes from Buset's theorem that a cubic graph of diameter $4$ has at most $38$ vertices~\cite{Buset}. The order $36$ is the only gap.
 
-Theorem~\ref{thm:spectrum} also gives the exact minimum Wiener index of cubic graphs for all even $n$ with $24\le n\le38$. The analogous search for quartic graphs gives the minimum for $19\le n\le 41$. Together with the Allwright graphs~\cite{Allwright} this answers part of Problem~11 of~\cite{KST}, and it verifies Conjecture~2 of~\cite{KST} on chemical graphs in a range of orders that was previously open (Section~\ref{sec:values}).
+Theorem~\ref{thm:spectrum} also gives the exact minimum Wiener index of cubic graphs for all even $n$ with $24\le n\le38$. The analogous search for quartic graphs gives the minimum for $19\le n\le 41$. Together with the Allwright graphs~\cite{Allwright}, this bears on a remark in~\cite{KST} about graphs of maximum order for given degree and diameter (Remark~\ref{rem:dd}), and it verifies Conjecture~2 of~\cite{KST} on chemical graphs for all orders $5\le n\le41$ (Section~\ref{sec:values}).
 
 \section{A Moore-type lower bound}\label{sec:moore}
 All graphs are finite, simple and connected. For a vertex $v$ write $B_k(v)$ for the ball of radius $k$ around $v$ and $\Tr(v)=\sum_u d(u,v)$ for its transmission, so that $\W(G)=\frac12\sum_v\Tr(v)$. For $r\ge3$ let
@@ -252,7 +252,7 @@ statement & encoding & solver & result\\
 (B) girth $\ge7$, one far pair & II & CaDiCaL 1.9.5 & 169/169 UNSAT ($\le146$ s each)\\
 \bottomrule
 \end{tabular}
-\caption{Summary of the computations. Logs are in \texttt{sat/} and \texttt{sat/independent/}.}\label{tab:sat}
+\caption{Summary of the computations with the SAT solver CaDiCaL~\cite{CaDiCaL}. Logs are in \texttt{sat/} and \texttt{sat/independent/}.}\label{tab:sat}
 \end{table}
 
 \paragraph{Positive controls.} The same pipelines were run on instances known to be satisfiable. In every case the decoded model was checked independently with NetworkX.
@@ -268,7 +268,7 @@ The solver runs were not accompanied by checked DRAT certificates. Instead, the 
 
 \section{Proofs of the main theorems}\label{sec:proofs}
 \begin{proof}[Proof of Theorem~\ref{thm:main}]
-(a) A cubic graph of diameter $3$ has at most $20$ vertices~\cite{Elspas}, so every $G\in\mathcal C_{36}$ has diameter at least $4$. The graph \texttt{data/cubic36\_diam4\_W1932.g6} (Appendix~\ref{app:other}) is cubic on $36$ vertices with diameter $4$, girth $6$ and $\W=1932$.
+(a) By Lemma~\ref{lem:ball}, a cubic graph of diameter at most $3$ has at most $M_3=22$ vertices, so every $G\in\mathcal C_{36}$ has diameter at least $4$. The graph \texttt{data/cubic36\_diam4\_W1932.g6} (Appendix~\ref{app:other}) is cubic on $36$ vertices with diameter $4$, girth $6$ and $\W=1932$.
 
 (c) Let $G\in\mathcal C_{36}$ have diameter $4$, and suppose $\W(G)\le1928$. By Corollary~\ref{cor:reduction}(ii), $G$ has girth at least $7$ and diameter $4$. By Proposition~\ref{prop:normal}(A) and the computation in Table~\ref{tab:sat}, no such graph exists. Hence $\W(G)\ge1929$.
 
@@ -301,7 +301,7 @@ The values for cubic $n\le26$ and quartic $n\le18$ were known~\cite{KST19,MW}. T
 \begin{corollary}\label{cor:chem}
 The conjecture holds for every $n$ with $5\le n\le41$.
 \begin{itemize}
-\item For $19\le n\le38$, $n=40$ and $n=41$, the minimizers are exactly the quartic graphs of girth at least $5$ and diameter $3$.
+\item For $19\le n\le41$, the minimizers are exactly the quartic graphs of girth at least $5$ and diameter $3$.
 \item For $n\le15$, the minimizers are exactly the quartic graphs of diameter $2$.
 \end{itemize}
 Similarly, for every even $n$ with $24\le n\le38$, every graph of maximum degree at most $3$ on $n$ vertices with minimum Wiener index is cubic.
@@ -317,7 +317,7 @@ Lemma~\ref{lem:moore} applies to all graphs with $\Delta\le r$.
 \[
 \W=2\tbinom n2-m+F\qquad\text{and}\qquad \W\ge3\tbinom n2-2m-P_2,
 \]
-where $P_2\le\sum_v\binom{d_v}2-c$. Here $c$ is the number of $2$-paths in excess: every triangle contributes $3$ to $c$ and every $4$-cycle with non-adjacent diagonals contributes $2$, so $c=0$ means girth at least $5$ and $c=1$ is impossible. In a graph with $\Delta\le4$, a vertex of degree $d$ has at most $4d$ vertices within distance $2$. By exhaustive generation (\texttt{genquarticg}), the minimum over quartic graphs is $210$ for $n=16$ (one graph among $8{,}037{,}418$) and $247$ for $n=17$ (two graphs among $86{,}221{,}634$). For $n=18$ a quartic graph with $\W=283$ exists (\texttt{data/quartic18\_W283.g6}). Now let $G$ be a non-regular chemical graph.
+where $P_2\le\sum_v\binom{d_v}2-c$. Here $c$ is the number of $2$-paths in excess: every triangle contributes $3$ to $c$ and every $4$-cycle with non-adjacent diagonals contributes $2$, so $c=0$ means girth at least $5$ and $c=1$ is impossible. In a graph with $\Delta\le4$, a vertex of degree $d$ has at most $4d$ vertices within distance $2$. By exhaustive generation (\texttt{genquarticg} from nauty~\cite{nauty}), the minimum over quartic graphs is $210$ for $n=16$ (one graph among $8{,}037{,}418$) and $247$ for $n=17$ (two graphs among $86{,}221{,}634$). For $n=18$ a quartic graph with $\W=283$ exists (\texttt{data/quartic18\_W283.g6}). Now let $G$ be a non-regular chemical graph.
 
 $n=16$. If $m=31$, then $G$ has a vertex of degree $2$ (at least $15-8=7$ vertices at distance $\ge3$ from it) or two vertices of degree $3$ (at least $3+3-1$ far pairs), so $F\ge5$ and $\W\ge240-31+5=214$. If $m=30$, some vertex has degree $\le3$, so $F\ge3$ and $\W\ge213$. If $m\le29$, then $\W\ge211+3$. In every case $\W>210$.
 
@@ -326,8 +326,8 @@ $n=17$. Then $m\le33$. If $m=33$, the degrees are $4^{15}3^2$ or $4^{16}2$, and 
 $n=18$. Then $m\le35$ and $\sum\binom{d_v}2\le103$, so $\W\ge459-70-103=286>283$. For $m\le34$ the bound only increases.
 \end{proof}
 
-\begin{remark}[Problem~11 of~\cite{KST}]
-Knor et al.\ observed that, for $(k,d)\in\{(3,2),(3,3),(4,2)\}$, graphs of minimum Wiener index can be found among the largest $k$-regular graphs of diameter $d$, of order $n(k,d)$. They asked about larger $d$. For $(3,4)$, with $n(3,4)=38$, the transmission-minimal cubic graphs on $38$ vertices are exactly those of girth $7$ and diameter $4$. Among the two known extremal $(3,4)$-graphs, this set contains the Alegre--Fiol--Yebra graph~\cite{AFY} but not the Doty graph. For $(4,3)$, the largest known order is $41$, and Allwright's graphs 3--6 are transmission-minimal among quartic graphs on $41$ vertices.
+\begin{remark}[Degree--diameter graphs]\label{rem:dd}
+Write $n(k,d)$ for the largest order of a graph of maximum degree $k$ and diameter $d$; determining it is the degree--diameter problem, stated as Problem~11 in~\cite{KST}. Knor, \v{S}krekovski and Tepeh report that for $(k,d)\in\{(3,2),(3,3),(4,2)\}$ some graphs of order $n(k,d)$ have the minimum Wiener index. They suggest that this may also happen for larger $d$, and note that for larger $d$ such graphs need not minimize the Wiener index~\cite{KST}. Both remarks are borne out for $(3,4)$, where $n(3,4)=38$~\cite{Buset}. The transmission-minimal cubic graphs on $38$ vertices are exactly those of girth $7$ and diameter $4$, and of the two known $(3,4)$-graphs of order $38$ this set contains the Alegre--Fiol--Yebra graph~\cite{AFY} but not the Doty graph. For $(4,3)$ the largest known order is $41$, and Allwright's graphs 3--6~\cite{Allwright} are transmission-minimal among quartic graphs on $41$ vertices.
 \end{remark}
 
 \section{Further questions}
@@ -338,7 +338,7 @@ Is the minimum Wiener index of $r$-regular graphs on $n$ vertices always attaine
 \begin{question}
 Does Conjecture~\ref{conj} fail for infinitely many $(r,n)$? Natural candidates are orders strictly below $n(r,D)$ at which no $r$-regular graph of girth at least $2D-1$ and diameter $D$ exists.
 \begin{itemize}
-\item Quartic graphs of girth $5$ and diameter $3$ exist on every order $19\le n\le41$, so the conjecture holds for $r=4$ in this range. For $n=39$, local search found only diameter-$4$ graphs (best $\W=1834$); the diameter-$3$ graph was found by cube-and-conquer (1455 orbit cubes), in the last of the 910 cubes with $K=7$, after $892$ other cubes with $K=7$ had been shown unsatisfiable. Such orders can look like counterexamples to heuristic search and still satisfy the conjecture.
+\item Quartic graphs of girth $5$ and diameter $3$ exist on every order $19\le n\le41$, so the conjecture holds for $r=4$ in this range. For $n=39$, local search found only diameter-$4$ graphs (best $\W=1834$); the diameter-$3$ graph was found by cube-and-conquer (1455 orbit cubes), in the last of the $910$ cubes with $K=7$; before it, $892$ of the other $909$ had been shown unsatisfiable. Such orders can look like counterexamples to heuristic search and still satisfy the conjecture.
 \item For cubic graphs on $40\le n\le 56$, the minimum possible diameter is $5$, while girth $9$ needs at least $58$ vertices.
 \end{itemize}
 \end{question}
@@ -347,10 +347,13 @@ Does Conjecture~\ref{conj} fail for infinitely many $(r,n)$? Natural candidates 
 For which $(r,D)$ is the set of orders of $r$-regular graphs with girth at least $2D-1$ and diameter $D$ an interval of even (respectively all) integers? For $(3,4)$ it is not, by Theorem~\ref{thm:spectrum}.
 \end{question}
 
+\section*{Acknowledgements}
+AI-based tools (Claude, Anthropic) were used to assist with programming, computations and drafting; all proofs, computations and references were checked by the author, who takes full responsibility for the content.
+
 \section*{Data and code}
 Everything is in the repository
 \begin{center}\url{https://github.com/markprizmic1-source/preprints}\end{center}
-in the folder \texttt{transmission-minimal-regular/}:
+in the folder \texttt{transmission-minimal-regular/}; the same files accompany the arXiv version as ancillary files:
 \begin{itemize}
 \item \texttt{data/}: all graphs in graph6 format;
 \item \texttt{code/}: local-search programs and \texttt{verify\_graphs.py};
@@ -427,15 +430,15 @@ The quartic graphs are in \texttt{data/ideal\_r4\_n*.g6}, \texttt{data/allwright
 \bibitem{Allwright} J.~Allwright, New $(\Delta,D)$ graphs discovered by heuristic search, \emph{Discrete Appl.\ Math.} \textbf{37/38} (1992) 3--8.
 \bibitem{Buset} D.~Buset, Maximal cubic graphs with diameter 4, \emph{Discrete Appl.\ Math.} \textbf{101} (2000) 53--61.
 \bibitem{CGLR} J.~Crawford, M.~Ginsberg, E.~Luks, A.~Roy, Symmetry-breaking predicates for search problems, in \emph{Proc.\ KR'96}, 1996, 148--159.
-\bibitem{Elspas} B.~Elspas, Topological constraints on interconnection-limited logic, in \emph{Proc.\ 5th Symp.\ Switching Circuit Theory and Logical Design}, IEEE, 1964, 133--147.
 \bibitem{CaDiCaL} A.~Biere, T.~Faller, K.~Fazekas, M.~Fleury, N.~Froleyks, F.~Pollitt, CaDiCaL 2.0, in \emph{Computer Aided Verification (CAV 2024)}, LNCS 14681, Springer, 2024, 133--152.
 \bibitem{KST16} M.~Knor, R.~\v{S}krekovski, A.~Tepeh, Mathematical aspects of Wiener index, \emph{Ars Math.\ Contemp.} \textbf{11} (2016) 327--352.
 \bibitem{KST19} M.~Knor, R.~\v{S}krekovski, A.~Tepeh, Chemical graphs with the minimum value of Wiener index, \emph{MATCH Commun.\ Math.\ Comput.\ Chem.} \textbf{81} (2019) 119--132.
 \bibitem{KST} M.~Knor, R.~\v{S}krekovski, A.~Tepeh, Selected topics on Wiener index, \emph{Ars Math.\ Contemp.} \textbf{24} (2024) \#P4.07; arXiv:2303.11405.
 \bibitem{McGee} W.~F.~McGee, A minimal cubic graph of girth seven, \emph{Canad.\ Math.\ Bull.} \textbf{3} (1960) 149--152.
 \bibitem{PySAT} A.~Ignatiev, A.~Morgado, J.~Marques-Silva, PySAT: A Python toolkit for prototyping with SAT oracles, in \emph{SAT 2018}, LNCS 10929, Springer, 2018, 428--437.
-\bibitem{MW} E.~W.~Weisstein, Transmission-minimal regular graph, \emph{MathWorld} (2026); OEIS A395986--A395989.
+\bibitem{MW} E.~W.~Weisstein, Transmission-minimal regular graph, \emph{MathWorld} (2026), \url{https://mathworld.wolfram.com/Transmission-MinimalRegularGraph.html}; see also OEIS A395986--A395989.
 \bibitem{Wiener} H.~Wiener, Structural determination of paraffin boiling points, \emph{J.\ Amer.\ Chem.\ Soc.} \textbf{69} (1947) 17--20.
-\bibitem{GKL} D.~K. Garnick, Y.~H.~H. Kwong and F.~Lazebnik, Extremal graphs without three-cycles or four-cycles, \emph{J. Graph Theory} 17 (1993) 633--645.
+\bibitem{GKL} D.~K.~Garnick, Y.~H.~H.~Kwong, F.~Lazebnik, Extremal graphs without three-cycles or four-cycles, \emph{J.\ Graph Theory} \textbf{17} (1993) 633--645.
+\bibitem{nauty} B.~D.~McKay, A.~Piperno, Practical graph isomorphism, II, \emph{J.\ Symbolic Comput.} \textbf{60} (2014) 94--112.
 \end{thebibliography}
 \end{document}
