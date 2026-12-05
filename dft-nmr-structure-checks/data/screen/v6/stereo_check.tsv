@@ -1,0 +1,74 @@
+qid	recorded_kept	inverted_kept	dE_check	status
+Q104254371	True	True	75.04	ok
+Q104254368	True	True	77.09	ok
+Q100145877	True	True	87.28	ok
+Q104248871	True	True	111.8	ok
+Q104376088	False	True	97.26	ok
+Q104247132	True	True	61.74	ok
+Q104250330	True	True	81.89	ok
+Q104247139	True	True	65.98	ok
+Q104375726	True	True	76.95	ok
+Q104375724	True	True	76.76	ok
+Q104400765	True	True	70.04	ok
+Q104253338	True	True	84.51	ok
+Q104375515	True	True	54.85	ok
+Q104399069	True	True	50.6	ok
+Q104394463	True	True	42.86	ok
+Q104667243	True	True	84.65	ok
+Q104403295	True	True	40.24	ok
+Q104910947	True	True	39.68	ok
+Q104917664				error
+Q104912855	True	True	84.56	ok
+Q104915219	True	True	82.45	ok
+Q104912843	True	True	84.37	ok
+Q104919514	True	True	52.08	ok
+Q104920224	True	True	31.56	ok
+Q104403271	True	True	33.43	ok
+Q104944302	True	True	20.33	ok
+Q104920456	True	True	35.0	ok
+Q104937621				error
+Q104942102	True	True	80.4	ok
+Q104947721	True	True	68.92	ok
+Q104950621	True	True	22.44	ok
+Q104950542	True	True	39.77	ok
+Q104950547	True	True	41.66	ok
+Q104960135	True	True	37.52	ok
+Q104946499	True	True	25.26	ok
+Q104962409	True	True	21.16	ok
+Q104962542	True	True	21.78	ok
+Q104969281	True	True	35.93	ok
+Q104969575	True	True	46.18	ok
+Q104975612	True	True	19.63	ok
+Q104968219	True	True	70.44	ok
+Q104970487	True	True	74.76	ok
+Q104968034				error
+Q104967786	False	True	82.98	ok
+Q104985515	True	True	24.0	ok
+Q104974662				error
+Q104985520	True	True	18.83	ok
+Q104985509	True	True	18.92	ok
+Q104991505	True	True	23.81	ok
+Q104968032				error
+Q104981528	True	True	78.39	ok
+Q104947735				error
+Q104947747				error
+Q104947745				error
+Q105352319	True	True	82.78	ok
+Q105121453	True	True	20.43	ok
+Q105248932	True	True	40.66	ok
+Q105304987	True	True	28.57	ok
+Q105005954	True	True	23.3	ok
+Q105228543	True	True	16.58	ok
+Q105254494	True	True	81.71	ok
+Q105385994	True	True	37.89	ok
+Q105363278	False	True	81.47	ok
+Q105291113	True	True	20.73	ok
+Q105287401	True	True	16.48	ok
+Q105010499	True	True	36.3	ok
+Q105304986	True	True	27.18	ok
+Q105163121	True	True	23.29	ok
+Q105331566	True	True	15.45	ok
+Q105298570	True	True	19.17	ok
+Q105267648	False	False	27.85	ok
+Q105304623	True	True	21.52	ok
+Q105158669	True	True	62.18	ok

@@ -1,0 +1,2 @@
+A (4S,5S,10S): 236 nm +0.91  303 nm +0.04;  n-pi* states 300-340 nm rotatory strengths (revised frame): [0.0195, 0.0053]
+B (4R,5S,10S): 236 nm +0.92  303 nm +0.08;  n-pi* states 300-340 nm rotatory strengths (revised frame): [0.0225, 0.0063]

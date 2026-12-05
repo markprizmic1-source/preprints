@@ -1,5 +1,13 @@
 # Submission notes (phaeocauline H DFT–NMR paper)
 
+## v6 (5 Dec, late night): second round of three independent reviews + verification pass
+- Title: "A structure-only test for strained bridgehead configurations: correction of phaeocauline H and a screen of LOTUS natural-product records". Supporting Information added (supporting_information.pdf).
+- Phaeocauline H: all 6 alternative skeletons passing the enone filter scored (PBE 13C MAE 3.8–5.3 vs 1.6–1.8 reported); pulegone/C-11 reinterpreted (scaling artefact; unscaled C-11 within 1.6 ppm); A/B ranking robust to carbonyl handling (86–89%) but 66% on sp3 only; H-3 shift favours A; NOE recomputed with shift-identified protons; C-2/C-3 assignment confirmed by unscaled shifts; ECD of A computed (same signs, so ECD does not decide C-4). C-4 now explicitly tentative.
+- Screen: provenance corrected (retrieval order, not QID order); 'testable' defined once (fully specified ring system + embeddable inversion); ordered sample 55/831 (6.6%), random 24/290 (8.3%), 2.4% of eligible (1.5–3.6); missed-flag audit 0/222; 43 error records re-run (+1 flag); configuration retention checked for all 74 flags; controls: 3 flagged records are exact single-bridgehead epimers of established structures.
+- References renumbered in citation order; abbreviations defined; funding/competing interests and affiliation added.
+- Odds (v6): full article ~65–70%; Note ~80%.
+- Still not done: pre-specified X-ray control set (COD unreachable from this environment), full 14,273 screen, CREST/DFT geometries, CAM-B3LYP ECD, all-proton 1H scoring (needs the full 1H table from ref. 1).
+
 ## v5 (5 Dec night)
 - Random sample of 1,000 eligible records (full protocol): 2.4 % flagged (1.5–3.6 %), consistent with the QID-ordered 1.8 %.
 - Pulegone enone check: B3LYP/6-31G* scaled beta-carbon error +7.7 ppm, C=O −5.7 → the C-11 (+7.2) / C-8 (−3.9) deviations of isomer B are method error; strained isomer −20.7.
