@@ -1,0 +1,6 @@
+C10-C1 hash  C5-C1 hash  (as published): C4 R C5 R C10 S; strained bridgehead isomer; MMFF94 min 84.4 kcal/mol
+C10-C1 hash  C5-C1 wedge: C4 R C5 S C10 S; ent-B; MMFF94 min 49.4 kcal/mol
+C10-C1 wedge C5-C1 hash : C4 R C5 R C10 R; A; MMFF94 min 49.6 kcal/mol
+C10-C1 wedge C5-C1 wedge: C4 R C5 S C10 R; strained bridgehead isomer; MMFF94 min 82.8 kcal/mol
+reference A: MMFF94 min 49.6 kcal/mol
+reference B: MMFF94 min 48.7 kcal/mol

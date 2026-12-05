@@ -13,19 +13,20 @@
   3. **No solvent model for the shieldings** (PySCF has no PCM–NMR). A referee may ask for PCM-B3LYP or mPW1PW91/6-311+G(2d,p) shieldings, i.e. standard DP4+. ORCA (free for academic, non-commercial use; registration required) could do this on a laptop in a day or two.
   4. **Claim (a) is a labelling issue if the drawing is right.** We have not seen the drawing; see step 1.
 - **Realistic odds** (updated 3 Dec):
-  - Accepted somewhere as a Comment or Note after steps 1–3 below: ~60 %.
+  - Accepted somewhere as a Comment or Note: ~70 % (up from ~60 % after the Figure 1 check and solvent tests).
   - As a full article in its current form: ~25 %.
   - The configurational story is now concrete and multi-pronged. The ¹H failure is disclosed and explained, which helps credibility but invites requests for solvent-model shieldings.
 
-## Do these first (in order)
-1. **Look at Figure 1 of the ACS Omega paper** (open access). Which bridgehead isomer is drawn?
-   - **The low-energy B (or A) isomer is drawn, so only the labels are wrong.** Claim (a) becomes a descriptor error; the configurational revision is then C-4 only if A is drawn, or none if B is drawn.
-   - **The strained isomer is drawn.** The drawn structure is inconsistent with the data. That is a stronger claim.
-   - Edit Sections 4–5 and the title accordingly.
-2. **Look up pogocablenes A and B** (Li et al., Phytochemistry 214 (2023) 113829). Confirm their carbon skeleton and cite the precedent directly rather than via ref. [2].
-3. **Email the corresponding author** of the ACS Omega paper with the findings, courteously, and give them a few weeks to respond. Many journals prefer, and some require, that a comment's authors contact the original authors first. A correction they issue themselves may be the best outcome.
-4. Optional, if a referee asks: PCM shieldings in ORCA for A and B and the three validation compounds; ECD with a diffuse basis.
-5. **Post a preprint on ChemRxiv** (free; gives a citable DOI). Mirror it on Zenodo like your other records, if you prefer.
+## Status (5 Dec 2026)
+- **Preprint posted:** ChemRxiv, doi:10.26434/chemrxiv.15013290/v1 (3 Dec 2026). Linked to ORCID 0009-0005-7729-3029 via Crossref.
+- **Figure 1 of the original paper checked (done):** read by standard wedge conventions, the published drawing encodes the same strained (4R,5R,10S) isomer as the descriptors; flipping only the C-5–C-1 bond gives the revised (4R,5S,10S). See Section "The published drawing" and `code/fig1_drawing.py`.
+- **Pogocablenes (done, partly):** Li et al. (Phytochemistry 2023) confirm a bicyclo[4.3.1]decane core; exact carbon-graph identity still rests on the sanguisorbaol paper.
+- **Robustness added:** solvent-corrected conformer weights (B3LYP + ALPB); larger-basis shieldings and diffuse-basis ECD (see paper).
+
+## Still to do (Mark)
+1. Email the corresponding author with the DOI (template below). Many journals want this before a Comment.
+2. Post the revised PDF as ChemRxiv version 2 (it still carries the AI-use statement ChemRxiv requires).
+3. Submit through ChemRxiv's Direct Journal Transfer (ACS Omega if it takes Comments, else J. Nat. Prod. Note) or to Magnetic Resonance in Chemistry. Include the AI-use statement at submission.
 
 ## Venue options (verify current author guidelines before choosing)
 - **ACS Omega** (same journal as the original): check whether it accepts Comments/Correspondence on published articles. If it does, this is the natural home.

@@ -1,0 +1,32 @@
+phaeoH_bicLE (acetone) weights=gfn2 gas
+    DP4_C {'bicLE_A_4R_5R_10R': 12.5, 'bicLE_B_4S_5R_10R': 87.5}
+    DP4_H {'bicLE_A_4R_5R_10R': 84.2, 'bicLE_B_4S_5R_10R': 15.8}
+    DP4_all {'bicLE_A_4R_5R_10R': 43.1, 'bicLE_B_4S_5R_10R': 56.9}
+phaeoH_bicLE (acetone) weights=b3lyp+alpb
+    DP4_C {'bicLE_A_4R_5R_10R': 6.5, 'bicLE_B_4S_5R_10R': 93.5}
+    DP4_H {'bicLE_A_4R_5R_10R': 87.0, 'bicLE_B_4S_5R_10R': 13.0}
+    DP4_all {'bicLE_A_4R_5R_10R': 31.7, 'bicLE_B_4S_5R_10R': 68.3}
+sanguisorbaolL_validation (methanol) weights=gfn2 gas
+    DP4_C {'XRAY_1R4R6S7S9S': 74.4, 'epi4': 0.5, 'epi7': 0.0, 'epi9': 25.1}
+    DP4_H {'XRAY_1R4R6S7S9S': 43.0, 'epi4': 54.2, 'epi7': 0.0, 'epi9': 2.8}
+    DP4_all {'XRAY_1R4R6S7S9S': 97.0, 'epi4': 0.8, 'epi7': 0.0, 'epi9': 2.1}
+sanguisorbaolL_validation (methanol) weights=b3lyp+alpb
+    DP4_C {'XRAY_1R4R6S7S9S': 58.2, 'epi4': 0.0, 'epi7': 0.0, 'epi9': 41.8}
+    DP4_H {'XRAY_1R4R6S7S9S': 0.2, 'epi4': 99.4, 'epi7': 0.0, 'epi9': 0.4}
+    DP4_all {'XRAY_1R4R6S7S9S': 44.4, 'epi4': 0.0, 'epi7': 0.0, 'epi9': 55.6}
+sanguisorbaolA_validation (methanol) weights=gfn2 gas
+    DP4_C {'XRAY': 100.0, 'epi4': 0.0, 'epi9': 0.0, 'epi4_9': 0.0}
+    DP4_H {'XRAY': 99.7, 'epi4': 0.2, 'epi9': 0.0, 'epi4_9': 0.0}
+    DP4_all {'XRAY': 100.0, 'epi4': 0.0, 'epi9': 0.0, 'epi4_9': 0.0}
+sanguisorbaolA_validation (methanol) weights=b3lyp+alpb
+    DP4_C {'XRAY': 100.0, 'epi4': 0.0, 'epi9': 0.0, 'epi4_9': 0.0}
+    DP4_H {'XRAY': 97.6, 'epi4': 2.4, 'epi9': 0.0, 'epi4_9': 0.0}
+    DP4_all {'XRAY': 100.0, 'epi4': 0.0, 'epi9': 0.0, 'epi4_9': 0.0}
+paralemnanoidB_validation (chcl3) weights=gfn2 gas
+    DP4_C {'XRAY': 95.2, 'epi4': 0.3, 'epi6': 0.0, 'epi7': 4.5}
+    DP4_H {'XRAY': 0.0, 'epi4': 100.0, 'epi6': 0.0, 'epi7': 0.0}
+    DP4_all {'XRAY': 1.4, 'epi4': 98.6, 'epi6': 0.0, 'epi7': 0.0}
+paralemnanoidB_validation (chcl3) weights=b3lyp+alpb
+    DP4_C {'XRAY': 97.2, 'epi4': 0.0, 'epi6': 0.0, 'epi7': 2.7}
+    DP4_H {'XRAY': 0.1, 'epi4': 99.8, 'epi6': 0.0, 'epi7': 0.0}
+    DP4_all {'XRAY': 78.7, 'epi4': 21.3, 'epi6': 0.0, 'epi7': 0.0}

@@ -1,6 +1,6 @@
 # Phaeocauline H revisited by two-core DFT–NMR
 
-Mark Vladimir Prizmic, draft for submission, December 2026. [PDF](phaeocauline_h_dft_nmr.pdf) · [LaTeX source](phaeocauline_h_dft_nmr.tex) · [Submission notes](SUBMISSION.md)
+Mark Vladimir Prizmic, December 2026. **Preprint:** ChemRxiv, [doi:10.26434/chemrxiv.15013290/v1](https://doi.org/10.26434/chemrxiv.15013290/v1) (v1, 3 Dec 2026); this folder holds the revised version. [PDF](phaeocauline_h_dft_nmr.pdf) · [LaTeX source](phaeocauline_h_dft_nmr.tex) · [Submission notes](SUBMISSION.md)
 
 ## Summary
 We re-examined **phaeocauline H** (Liu et al., *ACS Omega* 11 (2026) 42826, doi:10.1021/acsomega.6c04662) with a free workflow on two CPU cores. The workflow has four parts:
@@ -27,6 +27,8 @@ The compounds are sanguisorbaols L and A (CCDC 2333292, 2333284) and paralemnano
 - **Absolute configuration: (4R,5S,10S).**
   - TDA-B3LYP ECD, with the sign calibrated on (1R,4R)-camphor, reproduces the positive Cotton effects at 236 and 303 nm for this enantiomer.
   - This differs from the published label only at C-5. Because the bridgeheads are coupled, (5R,10S) is the strained arrangement.
+- **The published drawing encodes the same strained isomer.** Transcribed with its wedges and read by RDKit (as ChemDraw would), Figure 1 of the original paper gives (4R,5R,10S); flipping only the C-5–C-1 bond gives the revised (4R,5S,10S) (`code/fig1_drawing.py`, `fig_drawing.png`).
+- **¹³C verdicts survive solvent-corrected conformer weights** (B3LYP + ALPB); ¹H and combined verdicts do not (`code/solvent_weights.py`).
 - **Skeleton has precedent.** The carbon graph is isomorphic to sanguisorbaol L (online 12 May 2026), which in turn follows pogocablenes A/B (2023).
 - **Weakest point: the C-4 assignment.** It rests on ¹³C (once only 74 % in validation) and NOE geometry. The ECD uses the two main conformers of B (97 % of the population; both give the same signs), in the gas phase, with no diffuse functions. The authors' structure drawing was not inspected.
 
@@ -44,6 +46,8 @@ A cautionary note is in the paper: an early screen discarded stereoisomers by in
 - `code/ecd.py`, `code/ecd_B.txt` — TDA ECD (sign calibrated on camphor; `data/runs/ecd_test/`) and the computed spectrum of B.
 - `code/weights_sensitivity.py`, `code/weights_sensitivity.txt` — DP4 verdicts with DFT instead of GFN2-xTB conformer weights; per-conformer ¹H errors for paralemnanoid B.
 - `code/ecd_boltz.py`, `fig_ecd.pdf` — Boltzmann-weighted ECD of B and the figure.
+- `code/fig1_drawing.py` (+ `.txt`) — transcription of the published drawing and the four bridgehead wedge markings.
+- `code/solvent_weights.py` (+ `.txt`) — DP4 with GFN2 vs B3LYP+ALPB conformer weights.
 - `code/pcm_nmr.py` — abandoned solvent shortcut (gave unphysical shifts; kept for the record).
 - `code/enum_skel.py`, `code/screen_geo.py`, `code/widesearch.py` — constitution enumeration, enone-planarity screen, exhaustive conformer search.
 - `code/job_*.json` — experimental shifts and candidate SMILES (atom maps = literature numbering).
