@@ -1,6 +1,11 @@
 # Submission notes (phaeocauline H DFT–NMR paper)
 
-## Frank assessment (updated 3 Dec)
+## Frank assessment (updated 5 Dec, v3)
+- **v3 change:** the paper is now an article, not a Note. The phaeocauline H revision is the case study; the new second result is a database screen (LOTUS, 3,085 bridged records, 54 impossible configurations, 1.8 %; GFN2-confirmed; all propagated to PubChem).
+- **Odds (v3):** accepted somewhere as a full article ~55 %; as a Note/Comment ~75 %. Best fits: J. Chem. Inf. Model. (application note) or J. Cheminform. for the screen-led framing; J. Nat. Prod. for the revision-led framing. Main referee asks to expect: screen all 14,273 (not a sample), sample-check flagged records against the original papers by hand, and a false-positive estimate.
+- **Cheapest next upgrade:** finish the full 14,273 screen (~6–8 h on 2 cores) and hand-check ~10 flagged papers.
+
+## Earlier assessment (3 Dec)
 - **What it is:** a short correction-type paper. The constitution is confirmed; the configuration is revised.
 - **New content:**
   - (a) the published descriptors (4R,5R,10S) specify a strained diastereomer (+24 kcal/mol). It does not fit the enone shifts and cannot produce the reported H-3/H-9 NOE (4.7–5.5 Å);

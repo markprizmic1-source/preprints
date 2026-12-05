@@ -1,4 +1,4 @@
-# Phaeocauline H revisited by two-core DFT–NMR
+# Impossible bridgeheads: phaeocauline H revisited by two-core DFT–NMR, and a LOTUS database screen
 
 Mark Vladimir Prizmic, December 2026. **Preprint:** ChemRxiv, [doi:10.26434/chemrxiv.15013290/v1](https://doi.org/10.26434/chemrxiv.15013290/v1) (v1, 3 Dec 2026); this folder holds the revised version. [PDF](phaeocauline_h_dft_nmr.pdf) · [LaTeX source](phaeocauline_h_dft_nmr.tex) · [Submission notes](SUBMISSION.md)
 
@@ -31,6 +31,16 @@ The compounds are sanguisorbaols L and A (CCDC 2333292, 2333284) and paralemnano
 - **¹³C verdicts survive solvent-corrected conformer weights** (B3LYP + ALPB); ¹H and combined verdicts do not (`code/solvent_weights.py`).
 - **Skeleton has precedent.** The carbon graph is isomorphic to sanguisorbaol L (online 12 May 2026), which in turn follows pogocablenes A/B (2023).
 - **Weakest point: the C-4 assignment.** It rests on ¹³C (once only 74 % in validation) and NOE geometry. The ECD uses the two main conformers of B (97 % of the population; both give the same signs), in the gas phase, with no diffuse functions. The authors' structure drawing was not inspected.
+
+### Database screen: impossible bridgeheads in LOTUS (new in v3)
+- **Test:** for each natural-product record with specified bridgeheads, MMFF94 energy of the recorded configuration vs. the best single-bridgehead inversion (RDKit ETKDGv3, 6 conformers). Flag if ΔE > 15 kcal/mol.
+- **Data:** LOTUS structure–organism pairs from Wikidata (5 Dec 2026): 132,827 compounds; 14,273 with specified bridgeheads and ≤40 heavy atoms; first 3,085 screened (QID order).
+- **Validation:** published phaeocauline H flagged (+32.9); revised structure and X-ray compounds not flagged.
+- **Result:** 54 flags (1.8 %); 37 tier A (ΔE > 30, no ring > 8 atoms). GFN2-xTB re-optimization confirmed all 10 tier-A flags tested (38–65 kcal/mol).
+- **Families:** lupin quinolizidines (records of cytisine, N-methylcytisine, N-formylalbine, epibaptifoline, argentine…), *Illicium* seco-prezizaanes (pseudoanisatin), compact tricyclic sesquiterpenes. Ingenol esters are expected (strained by nature).
+- **Plus 157 (5.1 %) not embeddable** in their recorded configuration although a one-bridgehead inversion embeds (0 of 20 embedded on a hard retry); listed separately as probable impossible configurations. 3 more energy flags from that pass (57 total).
+- **PubChem:** all 54 stored there with the same configuration; for 27 a plausible stereoisomer of the same constitution is also on record.
+- Files: `code/bridge_screen.py`, `bridge_refine.py`, `bridge_gfn2.py`, `bridge_crosscheck.py`; `data/screen/` (`flags54_annotated.tsv` = full flag list with PubChem CIDs and LOTUS reference DOIs).
 
 A cautionary note is in the paper: an early screen discarded stereoisomers by intuition and produced a false "misassignment" signal. Rank every stereoisomer by computed energy first.
 

@@ -1,0 +1,225 @@
+qid	smiles	status	E_recorded	E_best_inverted	inverted_atom
+Q104250872	C=C1C(=O)[C@@]23C(CC[C@H]1[C@H]2O)C12[C@@H](O)CC[C@@]4(C)CO[C@@H]1O[C@@H]3C[C@@H]24	partial_stereo			
+Q104250870	C=C1C(=O)[C@]23C(O)[C@@H]1CC[C@H]2[C@]1(CO)[C@@H](O)CCC(C)(C)[C@H]1C[C@H]3O	partial_stereo			
+Q104252878	C=C1[C@@H]2C[C@]3(C(CC2=O)[C@@]24C(O)CC[C@@]5(C)CN(CC)C2[C@@H]3CC54)[C@@H]1O	partial_stereo			
+Q103785551	C/C=C1/CN2[C@H]3C[C@H]1[C@@H](C=O)[C@@H]2Cc1c3[nH]c2ccccc12	partial_stereo			
+Q100145900	COC(=O)C[C@H]1C(C)(C)[C@@H]2O[C@@]34C[C@H]2C(=O)[C@]1(C)[C@H]3CC[C@@]1(C)[C@H](c2ccoc2)OC(=O)C[C@]14O	recorded_not_embeddable		99.67	13
+Q103815843	C[C@@]12CCC[C@@](C)(C(=O)O)[C@H]1CC[C@@]13C[C@@H]4[C@@H](C[C@H]12)[C@@]4(C)C3	recorded_not_embeddable		73.93	15
+Q104249824	C[C@H]1[C@H]2COC(O)C3[C@@H]4Cc5c([nH]c6ccccc56)[C@H](C[C@@H]32)N41	partial_stereo			
+Q104251967	C/C=C1/CN2C3C[C@@]45c6ccccc6N(C)[C@@H]4[C@@H]2C[C@H]1C3(C(=O)OC)C5OC(C)=O	partial_stereo			
+Q104253152	CC(=O)OC1C2C3C[C@@H]4C5=Nc6ccccc6[C@]51C[C@@H]2N4C(C)C3C=O	partial_stereo			
+Q104253281	C[C@@H]1C(=O)C[C@H]2C[C@H]1C2(C)C	recorded_not_embeddable		31.98	5
+Q104250880	CC[C@](C)(O)C(=O)O[C@H]1C(=O)O[C@@H]2C[C@H]3C(C)=C[C@H](O)[C@@H](O)[C@]3(C)[C@H]3[C@]4(O)OC[C@@]23[C@@H]1[C@@H](C)[C@H]4O	recorded_not_embeddable		169.23	25
+Q104251993	CC=C1CN2CC[C@@]34c5cc(O)ccc5N(C)[C@]35OC[C@@]4(C(=O)OC)C1C[C@@H]25	partial_stereo			
+Q104252035	CC=C1CN2[C@H]3C[C@]45C(=Nc6ccccc64)[C@H]2CC1C3C5OC(C)=O	partial_stereo			
+Q104249622	CC1=CC[C@]23C[C@@H]1C(C)(C)[C@@H]2CC[C@H]3C	recorded_not_embeddable		65.91	4
+Q104249816	CC=C1CN2CC[C@]34C(=Nc5ccccc53)[C@@H]2C[C@H]1[C@@]4(COC(C)=O)C(=O)OC	recorded_not_embeddable		39.98	18
+Q104253174	CC1=CC[C@@H]2[C@@H]3[C@H]1[C@]2(C)CCCC3(C)C	recorded_not_embeddable		58.62	7
+Q104253227	CC1=CC(=O)[C@@H]2C[C@@H]1C2(C)C	recorded_not_embeddable		38.79	5
+Q104253453	CC1=CC2O[C@@H]3[C@H](O)[C@@H](O)[C@](C)([C@]34CO4)[C@@]2(CO)CC1	partial_stereo			
+Q104253610	CC1CC[C@@]2(O)C(C)(C)[C@H]3CC[C@@]2(C)[C@H]1C3	partial_stereo			
+Q104253721	CC1CC(=O)[C@H]2C[C@]3(C)[C@@H]4CC[C@]1(C4)[C@]23C	partial_stereo			
+Q104390036	C[C@]12CCC[C@@](C)(CO)[C@@H]1[C@H](OC(=O)c1ccccc1)C[C@H]1CC(=O)[C@]3(C)CC[C@]12C3	recorded_not_embeddable		131.82	25
+Q104390402	C[C@]12CC(=O)[C@@H]3C[C@@]1(O)O[C@@H](O2)C3COC(=O)c1ccccc1	partial_stereo			
+Q104376090	C1=C2CCCN3CN4CCCCC4[C@]4(C[C@@H]1C1CCCCN1C4)C23	partial_stereo			
+Q104253044	COc1cc(C2[C@H]3C=C(C4Oc5cc(O)cc(O)c5C(=O)C4O)[C@H]4[C@H]2CO[C@@]4(O)C3=O)ccc1O	partial_stereo			
+Q104250958	CC1CN2C3[C@@H]1CC[C@]14COC(=O)CC[C@]31[C@@H]1CCCC13CC[C@@H]4[C@H]23	partial_stereo			
+Q104253183	CC1=CC[C@H]2[C@H]3[C@@H]1[C@@]2(C)CCCC3(C)C	recorded_not_embeddable		58.62	7
+Q104252704	CN1[C@H]2CC[C@H]1CC(OC(=O)[C@H](CO)c1ccccc1)C2	partial_stereo			
+Q104375528	C=C1C[C@@]23CCC4C(C)(C)CCC[C@@]4(C)C2CC[C@H]1C3	partial_stereo			
+Q104375610	C=C1CC[C@@H]2[C@@H]3[C@@H]1C2(C)CC[C@@H]3C(C)C	partial_stereo			
+Q104251595	Clc1ccc([C@@H]2C[C@H]3CC[C@H]2N3)cn1	recorded_not_embeddable		40.63	10
+Q104397292	C[C@@H]1CC[C@H]2C(C)(C)[C@H]3C[C@@]21C(=O)C[C@@]3(C)O	recorded_not_embeddable		75.05	10
+Q104375567	CC[C@@H]1C[C@@H]2CN3CCc4c([nH]c5ccc(OC)cc45)[C@@](C(=O)OC)(C2)[C@H]13	partial_stereo			
+Q104375570	CC[C@H]1C[C@@H]2CN3CCc4c([nH]c5cc(OC)ccc45)[C@](C(=O)OC)(C2)[C@H]13	partial_stereo			
+Q104399177	C[C@@H]1C[C@H]2O[C@]3(O[C@H]2C(C)(C)O)[C@H](O)[C@@]2(C)[C@@H]4CC[C@@H]5C(C)(C)[C@@H](O)CC[C@]56C[C@@]46CC[C@]2(C)[C@@H]13	recorded_not_embeddable		218.18	3
+Q104396330	C[C@]12CC[C@@H]3[C@]45CCC[C@@](C)(C(=O)OC4)[C@@H]5CC[C@@]3(C)[C@@H]1Cc1cc(O)ccc1O2	recorded_not_embeddable		97.34	5
+Q104402511	C[C@]12C=C[C@]3(CC[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)O)[C@H]3CC1)C2	recorded_not_embeddable		74.28	1
+Q104396393	C[C@@H]1[C@]2(O)C[C@]34CC(=O)O[C@]3(C[C@@H](O)[C@H]4C)[C@]1(C)CO2	recorded_not_embeddable		42.93	2
+Q104399395	C[C@@]12CCC[C@@](C)(C(=O)O)C1CC[C@@]13CC4[C@@H](CC12)[C@]4(C)C3	partial_stereo			
+Q104401030	C[C@@H]1C(=O)[C@@]2(C)CC[C@]34C[C@]56OC(=O)C[C@H]5OC(C)(C)[C@@H]6C[C@H](O)[C@H]3C(=O)[C@]3(O[C@H]5[C@H](OC(=O)[C@]5(C)O)[C@@H]1[C@@H]23)O4	recorded_not_embeddable		170.76	8
+Q104402074	C[C@]12CC[C@H](O)C[C@@H]1CC[C@]13O[C@@]4(C)O[C@@H]([C@H]21)[C@@H](O)[C@]1(C)[C@H]4CC[C@]31O	recorded_not_embeddable		129.49	10
+Q104401031	C[C@@H]1C(=O)[C@@]2(C)CC[C@]34C[C@]56OC(=O)C[C@H]5OC(C)(C)[C@@H]6CC=C3C(=O)[C@]3(O[C@H]5[C@H](OC(=O)[C@]5(C)O)[C@@H]1[C@@H]23)O4	recorded_not_embeddable		177.48	8
+Q104402561	C[C@@H]1[C@@H]2C[C@@]3(C)C(=O)c4ccoc4C[C@@]13C(=O)O2	recorded_not_embeddable		18.34	2
+Q104375631	C[C@@H]1CCC2=C1C[C@@H]1CC[C@]2(C)C1(C)C	recorded_not_embeddable		55.17	10
+Q104396362	C=C1C(=O)[C@@]23[C@H]4CCC1[C@H]2O[C@@H]1O[C@]3(O)C(O)[C@@H]2C(C)(C)CCC(O)[C@]412	partial_stereo			
+Q104401514	C=C(C)[C@H]1Cc2oc(cc2C=O)[C@H](O)[C@](C)(O)C[C@@H]2OC(=O)[C@@]3(O[C@@H]23)[C@H](OC(C)=O)C1	recorded_not_embeddable		84.55	22
+Q104398889	C=C1[C@H]2CC[C@H]3[C@@]45COC(O)([C@@H](OC(C)=O)[C@@H]4C(C)(C)CC[C@H]5O)[C@]3(C2)[C@@H]1OC(C)=O	partial_stereo			
+Q104397864	C=C1C(=O)[C@]23C[C@@H]1C[C@@H](O)[C@H]2[C@@]1(CCC[C@@](C)(COC(C)=O)[C@H]1C=O)COC3=O	recorded_not_embeddable		62.70	4
+Q104388183	CC12OC(=O)[C@]3(O)CC[C@H]4[C@@H](CC=C5CC=CC(=O)[C@]54C)C45OC[C@H]6C(=O)O[C@H]1C[C@@]6(C)[C@H](C4=O)C23O5	partial_stereo			
+Q104388184	CC12OC(=O)[C@@]3(O)CC[C@@H]4[C@H](C[C@@H](O)[C@@]5(O)CC=CC(=O)[C@@]45C)C45OC[C@@H]6C(=O)O[C@H]1C[C@]6(C)[C@H](C4=O)C23O5	partial_stereo			
+Q104376035	CC1(C)[C@H]2CC[C@@H](CO)[C@H]1C2	recorded_not_embeddable		35.64	3
+Q104392734	C/C=C1/[C@@H]2C=C(C)C[C@]1(N)c1ccc(O)nc1C2	recorded_not_embeddable		15.92	8
+Q104396400	C/C=C1/CN2[C@H]3CC1[C@H](C(=O)OC)C14C[C@H]2OC31Nc1cc(OC)c(OC)cc14	partial_stereo			
+Q104394462	C/C=C1/CN(C)[C@H]2C[C@@]3(C(=O)N(OC)c4ccccc43)[C@H]3C[C@H]1[C@H]2CO3	recorded_not_embeddable		139.82	20
+Q104395857	C/C=C1\CN2CC[C@]34C(=C(C=O)[C@@H]1C[C@H]23)Nc1ccccc14	recorded_not_embeddable		76.28	12
+Q104396264	C=C1C[C@@]23CC[C@@H]4C(C)(C)C(=O)CC[C@@]4(C)[C@@H]2C[C@H]1[C@@H](O)C3=O	recorded_not_embeddable		116.46	18
+Q104394764	C=C1[C@H]2C[C@]3(C4CC5[C@@]6(C)CC[C@H](O)[C@]5(C3C[C@@H]2O)C4[N+]([O-])(CC)C6)[C@@H]1O	partial_stereo			
+Q104398643	C=CC[C@]12C[C@H](OC)[C@@H](O)[C@@](OC)([C@@H](c3ccc4c(c3)OCO4)[C@@H]1C)[C@@H]2O	recorded_not_embeddable		156.92	3
+Q104402024	C=C1[C@@H]2C[C@H](O)[C@@H]3[C@@](C2)(C[C@H](O)[C@@H]2C(C)(C)[C@@H](OC(C)=O)C[C@H](O)[C@]23C)[C@@H]1OC(C)=O	recorded_not_embeddable		85.03	2
+Q104396812	C=C1C(=O)O[C@H]2[C@H]1CC[C@@](C)(O)[C@@]13C=C[C@](C)(OO1)[C@H]23	recorded_not_embeddable		101.89	15
+Q104399985	CC(=O)O[C@@H]1C[C@H](O)[C@@]23CO[C@@H](O)[C@@]1(C)[C@@H]2C[C@@H](O)[C@]1(C)[C@@H]3[C@H](O)C(=O)[C@@]2(C)[C@H](c3ccoc3)C[C@H]3O[C@]321	recorded_not_embeddable		123.28	8
+Q104400542	C=CCC1=C[C@]2(OC)[C@@H](O)[C@@H](C1=O)[C@H](c1ccc(OC)c(OC)c1)[C@H]2C	recorded_not_embeddable		110.32	5
+Q104399358	CC(=O)O[C@H]1C[C@]23C[C@@](C)(O)[C@@H](CC[C@@H]2[C@@](C)(O)[C@H]2[C@H]4O[C@H]4C(C)(C)[C@@]12O)[C@@H]3O	recorded_not_embeddable		145.78	6
+Q104395108	C=C1[C@H]2C[C@]3([C@@H]1O)[C@H]1C[C@@H]4[C@@]5(C)CC[C@H](O)[C@@]4([C@H]1NC5)[C@@H]3CC2=O	recorded_not_embeddable		117.63	17
+Q104401322	CC(=O)O[C@H]1O[C@@H]2C=C(C)[C@H]3C[C@@H]2[C@]13CC(=O)CC(C)C	recorded_not_embeddable		4.49	13
+Q104401320	CC(=O)O[C@H]1O[C@@H]2C=C(C)[C@H]3C[C@@H]2[C@]13CC(=O)C=C(C)C	recorded_not_embeddable		16.30	13
+Q104401953	CC(C)c1cc2c(c(O)c1O)[C@@]13CCCC(C)(C)[C@H]1C[C@H]2OC3	recorded_not_embeddable		89.94	20
+Q104394228	CCC1[C@H]2CCN3CC[C@@]4(C(=C2C(=O)OC)Nc2ccccc24)[C@@H]13	partial_stereo			
+Q104396145	CC1=CC(=O)[C@H]2[C@@H](C)C(=O)[C@H]3[C@@](C)(C[C@@]45OC(=O)C[C@@]3(C)[C@]4(C)CC[C@]34C[C@@H](C)C[C@H](CN35)O4)[C@@H]2C1	recorded_not_embeddable		101.79	19
+Q104393377	CCN1C[C@]2(COC)CC[C@@H](O)[C@]34C1[C@](O)([C@H](OC)[C@H]23)[C@@]1(O)C[C@@H](OC)[C@H]2C[C@@H]4[C@H]1[C@@H]2OC	partial_stereo			
+Q104391806	CCN1C[C@]2(COC)CC[C@H](O)[C@@]34[C@@H]5C[C@@H]6[C@@H](OC)C[C@@](O)([C@H]5[C@H]6OC(C)=O)[C@@](O)([C@@H](OC)[C@H]23)[C@H]14	recorded_not_embeddable		193.71	34
+Q104399533	CC[C@@H](O)[C@H]1CC[C@H]2O[C@]34CCC[N+]1([O-])[C@@H]2[C@H]3[C@H](C)/C(=C1/OC(=O)C(OC)=C1C)O4	partial_stereo			
+Q104399536	CC[C@@H](O)[C@H]1CC[C@H]2O[C@]34CCCN1[C@@H]2[C@H]3[C@H](C)/C(=C1/OC(=O)C(OC)=C1C)O4	recorded_not_embeddable		110.91	9
+Q104395903	CC1(C)CCC23CC[C@]4(C)C(O)(CC[C@@H]5[C@@]6(C)C[C@@H](O)[C@H](O)C(C)(COC2=O)C6CC[C@]54C)[C@H]3C1	partial_stereo			
+Q104401705	CC1(C)Oc2c3c(cc4oc(=O)ccc24)O[C@]2(C)CC[C@H]1[C@@H]3C2	recorded_not_embeddable		85.48	21
+Q104394232	CC=C1C[N+]2(C)CC[C@@]34c5ccccc5N[C@]32C(O)C[C@H]1[C@@]4(CO)C(=O)OC	partial_stereo			
+Q104396148	CC[C@H]1C[C@@H]2CN3CCc4c([nH]c5cc(O)ccc45)[C@](C(=O)OC)(C2)[C@H]13	partial_stereo			
+Q104396818	CCN1C[C@]2(C)CC[C@H](OC)[C@@]34[C@H]1[C@@]1(OCO[C@@]15C[C@H](OC)[C@H]1C[C@@H]3[C@@H]5[C@H]1OC)C(=O)[C@@H]42	recorded_not_embeddable		167.87	13
+Q104399640	CC1(C)C(=O)CC[C@]2(C)[C@H]3CC[C@H]4C[C@@]3(CC[C@@H]12)C[C@]4(O)CO	recorded_not_embeddable		116.79	12
+Q104400591	CC[C@H]1O[C@@]2(C)[C@@H](O)[C@H](/C=C/C=C/C=C/c3oc(=O)cc(OC)c3C)O[C@@]1(C)[C@@H]2O	recorded_not_embeddable		137.87	26
+Q104399686	CO[C@@H]1CC(=O)[C@]2(C)[C@H]3CC[C@@]4(O)C(=O)O[C@@]5(C)[C@H]6C[C@@]7(C)C8C(=O)[C@@](OC[C@H]7C(=O)O6)(O[C@]845)[C@@H]3C[C@H]3O[C@]32C1	partial_stereo			
+Q104397711	CCN1C[C@]2(COC)CC[C@H](OC)[C@]34C1[C@@](O)([C@@H](OC)[C@H]23)[C@@]1(O)C[C@H](OC)C2C[C@@H]4[C@@H]1[C@H]2OC(C)=O	partial_stereo			
+Q104396987	COC(=O)[C@@]12OC[C@]34[C@H](CC(=O)[C@H](OC(=O)/C=C(\C)C(C)C)[C@H]31)C[C@@H](C(C)=O)[C@](C)(CC(=O)O)[C@H]4[C@@H](O)[C@@H]2O	recorded_not_embeddable		137.31	7
+Q104401249	COC(=O)[C@@H]1[C@@H](O)[C@@]23CCCN4CC[C@@]5(c6ccccc6N[C@@]15CC2)[C@@H]43	recorded_not_embeddable		82.70	22
+Q104397690	COC/C=C1/CN2C3C[C@H]1[C@@H]1COC4=Nc5c(OC)cc(OC)c(OC)c5C43C[C@@H]12	partial_stereo			
+Q104399061	COC1=C(C)/C(=C2/O[C@]34CCCN5CCC[C@@H](O3)[C@H]5[C@H]4[C@@H]2C)OC1=O	recorded_not_embeddable		86.73	8
+Q104399775	COC(=O)[C@@H]1C[C@@]23C4=NC[C@@H](C)[C@]45CC[C@]2(COC(C)=O)[C@H](CCC2=C3[C@@H]1CC2)[C@H]5O	recorded_not_embeddable		137.24	12
+Q104403255	CC1(C)CC[C@]2(C(=O)O)CC[C@]3(C)C(=CC[C@@H]4[C@]56CC[C@@](O)(OC5)C(C)(C)[C@@H]6CC[C@]43C)[C@@H]2C1	recorded_not_embeddable		102.75	17
+Q104403315	C=C1[C@H]2CC[C@H]3[C@]45COC(CC4=O)C(C)(C)C5=C(O)C(=O)[C@]3(C2)[C@@H]1OC(C)=O	partial_stereo			
+Q104401670	Oc1ccc2c(c1)O[C@H]1c3c(O)cc(O)cc3O[C@H]2C1O	partial_stereo			
+Q104399825	COC(=O)CC[C@@]12C3=CCC[C@@H]3CC[C@@H]3CN[C@@H]1[C@@H](C(C)C)CC[C@@]32C	recorded_not_embeddable		166.82	24
+Q104666997	COC(=O)[C@@]12OC[C@@]34[C@H]1[C@@H](OC(C)=O)C(=O)O[C@@H]3C[C@H]1[C@H](C)C=C3OC(=O)C=C3[C@]1(C)[C@H]4[C@@H](O)[C@@H]2O	recorded_not_embeddable		134.87	4
+Q104403615	C[C@@H](O)[C@@H]1C[C@H]2C[C@H]3c4[nH]c5ccccc5c4CCN(C2)[C@H]31	partial_stereo			
+Q104403407	C1C[C@H]2[C@H]3CCCN4C3O[C@H](C1)[C@]21CCCN[C@@H]41	partial_stereo			
+Q104403588	C=C1C(=O)O[C@@H]2C[C@]1(C)OC[C@H]2[C@H]1CC[C@H]2[C@@H]3CC=C4CC=CC(=O)[C@]4(C)[C@H]3CC[C@@]21C	recorded_not_embeddable		109.98	5
+Q104403303	COC(=O)[C@@]12C[C@@H]3C[C@H]([C@H](C)O)[C@@H]1N(CCc1c2[nH]c2ccc(OC)cc12)C3	partial_stereo			
+Q104394168	O=C1C[C@H]2S[C@@H]3C[C@]2(C=C1Br)c1c(c(O)c2c4c1=NCCC=4C=N2)N3	recorded_not_embeddable		45.53	5
+Q104394172	O=C1C2=N[C@H]3CC45C[C@@H](C(=O)C=C4S3)N3CCc4c[nH]c1c4C3=C25	partial_stereo			
+Q104403036	C[C@@]12C[C@H]3OC(=O)[C@H]1CO[C@@]14O[C@@]5([C@H]2C1=O)[C@@]3(C)OC(=O)[C@@]5(O)CC[C@H]1[C@H]4CC=C2C=CCC(=O)[C@@]21C	recorded_not_embeddable		229.80	10
+Q104397655	O=C1C[C@]23CCCN4CC[C@@H]5c6ccccc6N1[C@]5(CC2)[C@H]43	recorded_not_embeddable		69.46	3
+Q104401960	O=C1C=C2C=C[C@@H]3C[C@]2(O1)[C@@H]1CCCCN31	recorded_not_embeddable		25.09	6
+Q104888215	C=C1C[C@@]23CC(=O)[C@@H]4[C@@]5(C)C[C@H](OC(C)=O)C[C@]46[C@@H]([C@H]2C(=O)[C@H]1C[C@H]36)N(C)C5	recorded_not_embeddable		109.78	3
+Q104888647	C=C1[C@@H]2CC[C@@]3(C)[C@@H](c4ccoc4)OC(=O)C[C@@]13O[C@H]1CC(=O)C(C)(C)[C@H]([C@@H](O)C(=O)OC)[C@]12C	recorded_not_embeddable		111.95	2
+Q104888299	C=C1C[C@]23C(=O)C(=O)[C@H]4[C@@]56C[C@@H](OC(C)=O)C[C@@]4(C)CN(C)[C@@H]5[C@H]2C(=O)[C@H]1C[C@@H]63	recorded_not_embeddable		119.37	9
+Q104908018	C[C@@]12C[C@H](c3ccoc3)OC(=O)[C@@H]1CC[C@]1(C)[C@H]2[C@@H]2C=C[C@]1(O)C(=O)O2	recorded_not_embeddable		119.64	18
+Q104909108	C[C@@]12CCC[C@@](C)(C=O)[C@@H]1CC[C@@]13C[C@H](CC[C@H]12)[C@@](O)(CO)C3	recorded_not_embeddable		120.40	12
+Q104909752	C[C@]1(O)CC[C@]23COC(=O)C=C4CCO[C@@]5(CCC=CC(=O)O[C@@H]6C[C@H]7O[C@@H]2[C@@H]1C[C@@]7(O)[C@]63C)[C@@H]4O[C@H](O)[C@@H]5O	recorded_not_embeddable		199.83	5
+Q104910125	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@@]12CCC[C@@]4(C)CO[C@H]1O[C@@]3(O)[C@@H](O)[C@H]42	recorded_not_embeddable		185.82	21
+Q104915935	C=C1C(=O)[C@@]23[C@@H]([C@@H](O)C[C@@H]1[C@H]2O)[C@]12CCCC(C)(C)[C@H]1[C@H](O)[C@]3(O)OC2	recorded_not_embeddable		107.46	22
+Q104917645	C[n+]1c[nH]c(SC2[C@@H]3C(=O)C=C4S[C@@H]5C[C@]42C2=C(N5)C(=O)C4=NC=C5CCN3C2=C54)c1C[C@H](N)C(=O)O	partial_stereo			
+Q104910106	C[C@H]1CN2C[C@H]3CC[C@H]4CCC=C4[C@]45CCC(=O)OC[C@]34CC[C@H]1[C@@H]25	recorded_not_embeddable		109.16	24
+Q104912138	C/C=C1/CN2CC[C@]34C(=C(C(=O)OC)[C@@H]1C[C@H]23)Nc1ccccc14	recorded_not_embeddable		65.94	14
+Q104917505	C=CC[C@]12C[C@H](OC)[C@@H](O)[C@@](OC)([C@H](c3ccc4c(c3)OCO4)[C@H]1C)[C@H]2O	recorded_not_embeddable		155.64	3
+Q104908829	C=C1C[C@@]23C[C@H]1[C@@H](O)C[C@H]2[C@]1(C=O)CCC[C@@](C)(C(=O)O)[C@H]1[C@@H]3C(=O)O	recorded_not_embeddable		55.86	3
+Q104908834	C=C1C[C@@]23C[C@H]1[C@H](O)C[C@H]2[C@]1(C=O)CCC[C@@](C)(C(=O)O)[C@H]1[C@@H]3C(=O)O	recorded_not_embeddable		54.83	3
+Q104917776	COC(=O)[C@@]12CO[C@]3(O)[C@H]4CCN(CC[C@@H]13)[C@H]4c1c2[nH]c2ccccc12	partial_stereo			
+Q104917941	CC1(C)[C@H]2C[C@H]1C(CO)=CC2=O	recorded_not_embeddable		27.64	5
+Q104914371	CO[C@@H]1O[C@@H](O)[C@@H]2C(C)N3[C@H]4C[C@@H]2[C@H]1[C@@H]3Cc1c4[nH]c2ccccc12	partial_stereo			
+Q104915535	C=C1C[C@]23CC[C@@]1(O)C[C@H]2[C@@]12CCC[C@](C)(C(=O)OC1)[C@H]2[C@@H]3C(=O)O	recorded_not_embeddable		67.56	14
+Q104910223	COc1cccc2c1N[C@]13CC[C@]45[C@@H](O)CCN6[C@@H]7O[C@H]4[C@]1(N)C(=O)[C@@H]7[C@]23[C@@H]65	partial_stereo			
+Q104911205	COc1ccc2c3c(n(C)c2c1)[C@H]1C[C@H]2C(C=O)=C(C)OC[C@H]2[C@H](C3=O)N1C	recorded_not_embeddable		82.26	12
+Q104909779	O=C1C[C@@H]2OCC=C3C[N@+]4([O-])CC[C@]56c7ccccc7N1[C@H]5[C@H]2[C@H]3C[C@H]64	recorded_not_embeddable		75.51	25
+Q104916798	CO[C@H]1O[C@@H]2C=C(C)[C@H]3C[C@@H]2[C@]13CC(=O)C=C(C)C	recorded_not_embeddable		27.73	11
+Q104908869	CO[C@]12CC[C@]3(CO1)C1CCC[C@H](O)C1C[C@H]1OC(=O)[C@]2(C)C13	partial_stereo			
+Q104916418	CCN1C[C@]2(O)CC[C@H](O)[C@]34C5C[C@H]6[C@@H](OC)C[C@@](O)(C5[C@H]6OC)[C@H]([C@@H](OC)C23)[C@H]14	partial_stereo			
+Q104908303	CCN1C[C@]2(C)C=C[C@H](OC)[C@@]34[C@H]1[C@@]1(OCO[C@@]15C[C@H](OC)[C@H]1C[C@@H]3[C@@H]5[C@H]1OC)[C@@H](OC(C)=O)[C@@H]42	recorded_not_embeddable		184.55	13
+Q104916894	CCN1C[C@]2(COC)CC[C@H](O)[C@]34[C@H]1[C@@](O)([C@@H](O)[C@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@H]2OC	recorded_not_embeddable		206.06	14
+Q104921965	C[C@]12CCC[C@@](C)(OC1)O2	recorded_not_embeddable		28.83	1
+Q104917268	Oc1c2c3c4c5c1=N[C@@H]1C[C@@]56CC([C@H](O)C[C@]6(O)S1)N4CCC=3C=N2	partial_stereo			
+Q104922324	C[C@@]12CC(=O)[C@H]3C[C@]1(O)O[C@H](O2)[C@@H]3COC(=O)c1ccccc1	recorded_not_embeddable		35.75	10
+Q104922327	C[C@]12CC(=O)[C@@H]3C[C@]1(O)O[C@H](O2)[C@H]3COC(=O)c1ccccc1	recorded_not_embeddable		36.12	7
+Q104920693	C=C(CC/C=C(\C)C(=O)O)[C@H]1CC[C@]2(C)[C@@H]1CC[C@@H]1[C@@]34CC[C@](O)(OC3)C(C)(C)[C@@H]4CC[C@]12C	recorded_not_embeddable		101.71	22
+Q104922458	C=C1C(=O)[C@@]23CC(=O)[C@@H]4C(C)(C)[C@@H](O)C[C@@H](OC(C)=O)[C@@]4(C)[C@@H]2[C@H](OC(C)=O)C[C@H]1[C@H]3OC(C)=O	recorded_not_embeddable		57.73	4
+Q104920371	CC(=O)O[C@H]1C[C@@H](C)[C@]23C[C@@H](c4ccoc4)O[C@@H]2OC[C@]12[C@@H]3CCC[C@]21CO1	recorded_not_embeddable		63.59	8
+Q104922427	CC1=C[C@@]23C[C@H]1CC[C@H]2[C@]1(C)CCC[C@](C)(CO)[C@H]1C[C@@H]3O	recorded_not_embeddable		104.82	5
+Q104924261	CC(C)[C@@H]1C[C@@H]2C[C@@]13CC[C@]1(C)[C@@H](Br)CC[C@@](C)(O)[C@H]1[C@@H]3[C@H]2O	recorded_not_embeddable		104.91	5
+Q104934716	C[C@@H]1CC(=O)[C@H](OC(=O)c2ccoc2)[C@@]2(C)[C@@H](OC(=O)c3ccoc3)C[C@H]3C[C@]12OC3(C)C	recorded_not_embeddable		63.25	26
+Q104937882	C[C@@H]1CC[C@@]2(C)[C@H]3C(=O)OC[C@]12Cc1occc13	recorded_not_embeddable		78.22	11
+Q104945127	C=C1[C@@H]2CC[C@H]3[C@@]45CO[C@@](O)([C@@H](O)[C@@H]4C(C)(C)CC[C@@H]5OC(C)=O)[C@@]3([C@@H]1O)[C@@H]2O	recorded_not_embeddable		108.28	9
+Q104944972	C[C@@H]1CC[C@@]2(O)[C@@]13CC(=O)[C@@]1(C)[C@@](OC(=O)c4ccccc4)(OC[C@@]21C)[C@@H]3O	recorded_not_embeddable		112.09	12
+Q104935578	C[C@]12C(=O)O[C@@H]3C[C@@H]4C(CCC[C@H]4O)[C@@]4(CC[C@@]1(O)OC4)C32	partial_stereo			
+Q104944976	C[C@@H]1CC[C@]2(O)[C@@]13CC(=O)[C@@]1(C)[C@@](OC(=O)c4ccccc4)(OC[C@]12C)[C@H]3O	recorded_not_embeddable		122.74	12
+Q104943261	CC(C)=CC[C@@H]1C[C@]2(C)C(=O)C3=C(OC(C)(C)C=C3)[C@](C(=O)C(C)C)(C2=O)C1(C)C	recorded_not_embeddable		100.88	7
+Q104939244	CC1(C)CCC[C@@]2(C)[C@@H]3C[C@@]4(O)O[C@]3([C@@H](O)C3=C4OC(=O)C3)[C@H](O)C[C@H]12	recorded_not_embeddable		114.16	10
+Q104938504	C[C@]12O[C@H]3C[C@@H](O1)[C@]1(C=O)[C@H]4[C@H](O)C[C@]5(C)[C@@H](c6ccc(=O)oc6)CC[C@]5(O)[C@@H]4CC[C@@]1(C3)O2	recorded_not_embeddable		30.28	1
+Q104945065	CC1=C2[C@@]3(C[C@@H]1O)[C@@H](OC(=O)c1ccccc1)[C@@H]1[C@]4(O)CO[C@@H]4C[C@H](O)[C@@]1(C)[C@@]2(O)C(=O)OC3(C)C	recorded_not_embeddable		184.37	3
+Q104945739	CC1=CC(=O)C[C@@]2(C)[C@@H]1[C@@H](O)[C@H]1OC(=O)[C@H](O)[C@@H]3[C@]14CO[C@@]3(C)[C@H](O)[C@H](O)[C@@H]24	recorded_not_embeddable		172.81	18
+Q104936347	CC1=C(C(=O)O[C@@]23OC[C@]4(C)[C@@]5(O)CC[C@@H](C)[C@@]5(CC(=O)[C@]24C)[C@H]3O)CCC1=O	recorded_not_embeddable		71.90	17
+Q104939402	COC(=O)N1c2c(OC)cccc2[C@@]23[C@H]4C(=O)[C@@]5(O)[C@@H]6O[C@H]4N4CC=C[C@]6(CC[C@@]152)[C@H]43	partial_stereo			
+Q104942639	COC(=O)[C@@]12C[C@@H]3C[C@H]([C@H](C)O)[C@@H]1N(CC[C@]1(O)C2=Nc2ccccc21)C3	partial_stereo			
+Q104955024	C/C=C1/CN2CC[C@]34C(=Nc5ccccc53)[C@@H]2C[C@H]1[C@H]4C=O	recorded_not_embeddable		62.08	18
+Q104938691	CCN1C[C@]2(COC)CC[C@H](O)[C@]34[C@H]1[C@@](O)([C@@H](OC)[C@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@H]2O	recorded_not_embeddable		200.14	14
+Q104952583	C=C1[C@H]2C[C@@]3([C@@H]1O)[C@H]1C[C@@H]4[C@@]5(C)CC[C@H](O)[C@@]4([C@@H]1N(CC)C5)[C@@H]3CC2=O	recorded_not_embeddable		120.70	4
+Q104952574	C=C1[C@H]2C[C@]3([C@H](CC2=O)[C@@]24[C@@H](O)CC[C@@]5(C)CN(CC)[C@H]2[C@@H]3C[C@H]54)[C@@H]1O	recorded_not_embeddable		139.73	20
+Q104949405	C[C@@H]1C[C@]2(O)OC[C@@]3(O)CCC[C@@H]4[C@@]1(CC(O)c1ccoc1)C(=O)OC[C@]423	recorded_not_embeddable		62.36	13
+Q104946749	CC(=O)O[C@@H]1C[C@@H](C)[C@H](C)[C@H]2C3=CC[C@@H]4[C@]56CC[C@@](O)(OC5)C(C)(C)C6CC[C@@]4(C)[C@]3(C)CC[C@]21C(=O)O	partial_stereo			
+Q104947922	CC(=O)OC[C@]12[C@H](OC(=O)c3ccccc3)[C@@H](OC(C)=O)[C@H]3C[C@]1(OC3(C)C)[C@H](C)C[C@H](O)[C@@H]2OC(C)=O	recorded_not_embeddable		87.04	21
+Q104946833	C1=C2CCCN[C@@H]2[C@@]2([C@@H]3CCCCN3)C[C@H]1[C@@H]1CCCCN1C2	recorded_not_embeddable		40.92	15
+Q104950318	CC(=O)O[C@@H]1[C@H]2[C@@H]3C[C@H]4C5=[N+]([O-])c6ccccc6[C@]51C[C@@H]2[N+]4([O-])[C@@H](C)[C@@H]3C(=O)O	partial_stereo			
+Q104946841	C[C@@H]1[C@@H]2C[C@H](O)C(C)(C)[C@]23O[C@]12CC[C@@H]1C[C@]2(C[C@H]3O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)C[C@@]1(C)O	recorded_not_embeddable		227.24	14
+Q104948162	CC(=O)OC[C@@]12C=C[C@]([C@H]3CC[C@H](Br)C(C)(C)C3)(CC1)OO2	recorded_not_embeddable		102.86	8
+Q104953190	CC(C)[C@H]1[C@H]2C(=O)O[C@H]1[C@@]13OCCN1C[C@H]1CC[C@@H]2[C@]13C	recorded_not_embeddable		83.49	8
+Q104950511	CC(C)=C[C@H](O)C[C@@H](C)[C@H]1CC[C@@]2(C)[C@@H]3C=C[C@]45OC[C@]3(CC[C@]12C)[C@@H]4CC[C@H](O)C5(C)C	recorded_not_embeddable		133.97	17
+Q104945896	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@@]12[C@@H](O)CCC(C)(C)[C@H]1[C@H](O)[C@@]3(O)O[C@H]2O	recorded_not_embeddable		90.87	11
+Q104945900	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@@]12C(O)O[C@@]3(O)[C@@H](O)[C@@H]1C(C)(C)CC[C@H]2O	partial_stereo			
+Q104945899	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@@]12[C@@H](O)O[C@@]3(O)[C@@H](O)[C@@H]1C(C)(C)CC[C@H]2O	recorded_not_embeddable		87.37	15
+Q104953442	CC(C)C(=O)CC[C@@]1(C)[C@H]2CC[C@H](C)[C@@]1(CC[C@@]1(C)C3=CC[C@@H](O)C(C)(C)O[C@@H]3CC[C@H]1C)O2	recorded_not_embeddable		133.59	14
+Q104953265	CC1=C(C)C(=O)O[C@@H]([C@]2(C)O[C@@]34CC[C@@]2(O)[C@@]3(C)CC[C@H]2[C@H]4C[C@@H](O)[C@@]3(O)CC=CC(=O)[C@]23C)C1	recorded_not_embeddable		205.42	14
+Q104955723	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@]12[C@@H](O)CCC(C)(C)[C@H]1[C@H](O)[C@]3(O)O[C@H]2OCC	recorded_not_embeddable		100.73	22
+Q104947735	CC1(C)C[C@@H](O)[C@@]23CC[C@H](O)[C@](C)(CC[C@H]12)C3	ok	186.02	76.44	6
+Q104947747	CC1(C)C[C@H](O)[C@]23CC[C@@H](O)[C@@](C)(CC[C@@H]12)C3	ok	188.75	75.76	6
+Q104947745	CC1(C)C[C@H](O)[C@@]23CC[C@@H](O)[C@](C)(CC[C@@H]12)C3	ok	207.28	75.76	11
+Q104946455	CC1=CC[C@H]2[C@H]3[C@H](C(C)C)[C@H](O)C[C@]2(C)[C@@H]13	recorded_not_embeddable		50.96	4
+Q104956799	N=C1N[C@H](O)[C@@H]2[C@H]3O[C@]4(O)O[C@H]([C@H](O)[C@@]2(N1)[C@@H]4O)[C@@]3(O)CO	recorded_not_embeddable		-108.06	11
+Q104956803	N=C1N[C@H](O)[C@@H]2[C@@H]3O[C@]4(O)O[C@@H]([C@@H](O)[C@@]2(N1)[C@@H]4O)[C@]3(O)CO	recorded_not_embeddable		-116.53	6
+Q104956540	COC(=O)[C@@]12CCC[C@@]3([C@@H](OC)OC1)[C@H]1Cc4occc4[C@H](C)[C@@H]1CC[C@@H]23	recorded_not_embeddable		44.51	4
+Q104947216	CCN1C2[C@@H]3CC4[C@@]2(C2CC[C@@]4(C)[C@@H]1O2)C1C[C@@H]2CC[C@@]3(O)C1[C@H]2O	partial_stereo			
+Q104957819	C=C1C(=O)[C@]23[C@H](O)[C@H]1CC[C@H]2[C@]12CCCC(C)(C)[C@H]1[C@H](O)[C@]3(O)OC2=O	recorded_not_embeddable		87.40	21
+Q104947480	CCN1C[C@]2(COC)CC[C@H](O)[C@]34[C@H]1[C@](O)([C@@H](OC)[C@H]23)[C@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H](C1)[C@H]2O	recorded_not_embeddable		246.23	20
+Q104948673	CCN1C[C@]2(COC)CC[C@H](OC)[C@]34[C@H]1[C@@](O)([C@@H](OC(C)=O)[C@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@H]2OC	recorded_not_embeddable		196.16	15
+Q104959520	CO[C@@H]1CC(=O)[C@]2(C)[C@H]3CC[C@@]4(O)C(=O)O[C@@]5(C)[C@H]6C[C@@]7(C)[C@@H](CO[C@@]8(O[C@]45[C@H]7C8=O)[C@@H]3C[C@H]3O[C@]32C1)C(=O)O6	recorded_not_embeddable		214.51	20
+Q104961062	C=C1C(=O)[C@@]23[C@@H]([C@@H](OC(C)=O)C[C@@H]1[C@H]2OC(C)=O)[C@]12CCCC(C)(C)[C@H]1[C@H](O)[C@]3(O)OC2	recorded_not_embeddable		83.89	28
+Q104967289	C=C1C(=O)[C@@]23CC[C@@H]4C(C)(C)CCC[C@@]4(C)[C@@H]2CC[C@H]1[C@H]3O	recorded_not_embeddable		100.96	4
+Q104965231	CC1=C2CC[C@H](C)[C@H]2[C@@H]2O[C@]1(C(=O)CC(C)C)Oc1c2c(=O)oc2cccc(C)c12	recorded_not_embeddable		97.21	10
+Q104962512	CCCC[C@@]12[C@@H]3C[C@H]4[C@H]5[C@H](C)/C(=C6\OC(=O)C(CO)=C6OC)O[C@@]5(O3)[C@@H]1CCN42	partial_stereo			
+Q104962513	CCCC[C@@]12[C@@H]3C[C@H]4[C@H]5[C@H](C)/C(=C6/OC(=O)C(CO)=C6OC)O[C@@]5(O3)[C@@H]1CCN42	partial_stereo			
+Q104967402	CC1=C([C@H](C)CO[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)C[C@@]2(O)[C@@]3(C)CC(=O)O[C@@H]4[C@@H](C)CC[C@@]3(O)[C@@]4(O)[C@@]12O	recorded_not_embeddable		271.85	34
+Q104960902	CC[C@H]1[C@H]2C[C@H]3[C@@H]4N(C)c5ccccc5[C@]45C[C@@H]([C@H]2[C@H]5O)N3[C@@H]1O	partial_stereo			
+Q104967454	COC(=O)CC[C@]12C3=CCC[C@@H]3CC[C@@H]3C=N[C@@H]1[C@@H](C(C)C)CC[C@@]32C	recorded_not_embeddable		95.78	17
+Q104965554	CC(C)=CC[C@]12C[C@H]3C[C@@H]4C(C)(C)[C@@H](C(C)(C)O)C[C@@]4(C1=O)C(=O)[C@](C(=O)c1ccccc1)(C2=O)C3(C)C	recorded_not_embeddable		121.30	7
+Q104965559	CC(C)=CC[C@]12C[C@H]3C[C@@H]4C(C)(C)[C@H](C(C)(C)O)C[C@@]4(C1=O)C(=O)[C@](C(=O)c1ccccc1)(C2=O)C3(C)C	recorded_not_embeddable		120.10	7
+Q104967413	CC(=O)O[C@H]1O[C@@H]2C[C@@H](C)[C@]3(C[C@@H](O)c4ccoc4)C(=O)OC[C@@]24[C@@H]1CCC[C@H]34	recorded_not_embeddable		26.37	10
+Q104968498	C[C@@]12CCC[C@@](C)(CO)[C@H]1CC[C@@]13C=C(C=O)[C@H](CC[C@H]12)C3	recorded_not_embeddable		92.19	17
+Q104975505	C[C@@]12CCC[C@@](C)(C(=O)O[C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O)[C@H]1[C@H](O)[C@H](O)[C@@]13C[C@H](CC[C@@H]21)[C@](O)(CO)C3	recorded_not_embeddable		212.53	28
+Q104965557	CC(C)=CC[C@@]12C[C@H]3C[C@@H]4C(C)(C)[C@@H](C(C)(C)O)C[C@@]4(C(=O)[C@@](C(=O)c4ccccc4)(C1=O)C3(C)C)C2=O	recorded_not_embeddable		121.26	5
+Q104972351	C[C@@H]1[C@H]2C[C@@]34COC(=O)[C@H]3C[C@H]3O[C@H]3[C@H]4[C@]13C[C@H](c1ccoc1)O[C@H]3O2	recorded_not_embeddable		49.63	15
+Q104972352	C[C@@H]1[C@H]2C[C@@]34COC(=O)[C@@H]3C[C@H]3O[C@H]3[C@H]4[C@]13C[C@H](c1ccoc1)O[C@H]3O2	recorded_not_embeddable		43.47	15
+Q104970443	C=C1[C@@H]2[C@@H](O)C[C@@H]3[C@@]([C@H](O)C[C@@H]4[C@@](C)(CO)CCC[C@]43C)([C@@H]1OC(C)=O)[C@@H]2O	recorded_not_embeddable		113.77	2
+Q104976864	C[C@@H]1[C@@H](O)C[C@@H]2C[C@]3(C)CC[C@H]4[C@H]3[C@]1(CC[C@]4(C)O)C2(C)C	recorded_not_embeddable		135.82	5
+Q104974263	C=C1[C@@H]2CC[C@@H]3[C@](C2)([C@@H]2C[C@@H]4C(C)(C)[C@@H]5CC[C@@]43C(O5)O2)[C@@H]1O	partial_stereo			
+Q104971526	C=C1C(=O)[C@@]23[C@@H]([C@@H](OC(C)=O)C[C@@H]1[C@H]2O)[C@]12CCCC(C)(C)[C@H]1[C@H](O)[C@]3(O)O[C@@H]2OC	recorded_not_embeddable		81.57	25
+Q104977384	C=C1[C@H]2C[C@]3([C@@H]1O)[C@H]1C[C@@H]4[C@]5(C)CC[C@H](O)[C@]4([C@@H]3C[C@@H]2O)[C@@H]1[N@@+]([O-])(CC)C5	recorded_not_embeddable		130.91	10
+Q104971508	C=C1C[C@@]23C[C@H]1CC[C@H]2[C@]1(C)CCC[C@@](C)(C(=O)O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H]1[C@@H]3C=O	recorded_not_embeddable		178.19	5
+Q104974363	C=C1C[C@@]23C[C@@]1(O)CC[C@H]2[C@@]1(C)C[C@H](O)C[C@@](C)(C(=O)O)[C@H]1[C@@H]3C(=O)O	recorded_not_embeddable		42.73	3
+Q104977023	C=C1C[C@]2(O)O[C@@]3(CC2=C(C)C)[C@@H](C)CC[C@@H]13	recorded_not_embeddable		69.09	3
+Q104979966	C=C1[C@H]2CC[C@]3([C@H]([C@H]2O)[C@@]24[C@@H](O)CC[C@@]5(C)CN(CC)[C@H]2[C@@H]3C[C@H]54)[C@@H]1O	recorded_not_embeddable		141.17	20
+Q104971993	C=C1CC23C[C@H]4[C@H]5[C@]67CC(OC(C)=O)C[C@@]5(C)CN4C6[C@@]2(O)C(OC(C)=O)[C@@H]1C(OC(C)=O)[C@H]37	partial_stereo			
+Q104972977	C/C=C1/CN2CC[C@@]34c5cc(OC)ccc5N(C)[C@H]3[C@@H]2C[C@H]1[C@@H]4C(=O)OC	recorded_not_embeddable		71.65	21
+Q104973097	CC1=CC(=O)[C@H](OC(=O)c2ccoc2)[C@@]2(C)[C@@H](OC(=O)c3ccoc3)C[C@H]3C[C@]12OC3(C)C	recorded_not_embeddable		52.82	28
+Q104969110	COC(=O)[C@]1(O)[C@H](O)[C@]23C=CCN4CC[C@@]5(c6ccccc6N[C@]15CC2)[C@@H]43	recorded_not_embeddable		180.94	23
+Q104974636	CC(=O)O[C@@H]1[C@H]2[C@@H]3C[C@H]4C5=Nc6ccccc6[C@]51C[C@@H]2[N+]4([O-])[C@@H](C)[C@@H]3C(=O)O	partial_stereo			
+Q104969763	CC1=CC(=O)[C@H]2[C@@H]3[C@H](C(C)C)CC[C@]2(C)[C@H]13	recorded_not_embeddable		48.50	13
+Q104986085	C[C@@]12C[C@@H](c3ccoc3)OC(=O)[C@@H]1C[C@H](O)[C@]1(C)[C@H]2[C@H]2C=C[C@@]1(O)C(=O)O2	recorded_not_embeddable		114.32	22
+Q104986829	C[C@]1(C(=O)O)CCC[C@@]2(C)[C@H]1[C@H](OC(=O)c1ccccc1)C[C@H]1CC(=O)[C@]3(C)CC[C@]12C3	recorded_not_embeddable		95.68	30
+Q104967918	CC1(C)CCC[C@@]2(C)[C@H]3[C@H](O)C[C@]2(CO)[C@H](O)[C@H]31	recorded_not_embeddable		92.97	6
+Q104989212	C[C@@]12C[C@@H]3OC(=O)[C@@H]1CO[C@]14O[C@]5([C@H]2C1=O)[C@@](O)(CC[C@H]1[C@H]4C[C@@H](O)[C@@]2(O)CC=CC(=O)[C@]12C)C(=O)O[C@]35C	recorded_not_embeddable		285.45	3
+Q104987156	C[C@@H]1C[C@H](O)[C@@H]2C[C@]3(C)C[C@@H](O)[C@H]4[C@H]3[C@]1(CC[C@]4(C)O)C2(C)C	recorded_not_embeddable		140.07	5
+Q104991113	CC(=O)OC[C@]12[C@H](O)CC(C)=C[C@H]1O[C@@H]1[C@H](O)[C@@H](OC(C)=O)[C@]2(C)[C@]12CO2	recorded_not_embeddable		86.58	22
+Q104981980	CC(C)[C@@]12OO[C@](C)(C[C@@H]1O)C1=C([C@H](C)CC1=O)[C@H]2O	recorded_not_embeddable		84.49	6
+Q104982641	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@@]12CO[C@@]3(O)[C@@H](O)[C@@H]1C(C)(C)CC[C@@H]2OC(C)=O	recorded_not_embeddable		106.06	14
+Q104981984	CC(C)[C@]12OO[C@@](C)(C[C@H]1O)C1=C([C@@H]2O)[C@H](C)CC1=O	recorded_not_embeddable		81.46	3
+Q104987727	CC[C@H]1C[C@H]2C[C@@H]3[C@H]1N(C2)C[C@@H](O)[C@@]31Nc2ccc(OC)cc2C1=O	partial_stereo			
+Q104988555	CC1(C)[C@H]2CC[C@@]1(C)[C@@H](O)C2	recorded_not_embeddable		54.87	3
+Q104987005	CC[C@@]12C3=CCC[C@H]3CC[C@@H]3CN4C[C@@H](C)[C@@H](CC[C@@]31CO)[C@@H]42	recorded_not_embeddable		111.39	22
+Q104990419	CC1(C)C(=O)CC[C@]2(C)[C@H]1CC[C@@]13C[C@H]4[C@@H](C[C@H]12)[C@]4(C)C3	recorded_not_embeddable		106.10	18
