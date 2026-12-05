@@ -26,13 +26,23 @@ def get_json(url, tries=3):
     return None
 
 
+def nspec(smi):
+    m = Chem.MolFromSmiles(smi)
+    return sum(1 for _, lab in Chem.FindMolChiralCenters(m, includeUnassigned=True, useLegacyImplementation=False) if lab != '?')
+
+
 def pubchem(smi):
     key = Chem.MolToInchiKey(Chem.MolFromSmiles(smi))
     B = 'https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/'
     same = get_json(B + f'inchikey/{key}/cids/JSON')
     same = [] if not same else same.get('IdentifierList', {}).get('CID', [])
     conn = get_json(B + 'fastidentity/smiles/' + urllib.parse.quote(smi, safe='') + '/cids/JSON?identity_type=same_connectivity')
-    cids = [] if not conn else conn.get('IdentifierList', {}).get('CID', [])[:20]
+    cids = [] if not conn else conn.get('IdentifierList', {}).get('CID', [])
+    if not cids and same:
+        # fall back to a connectivity search from the matching CID (the SMILES query fails for some records)
+        conn = get_json(B + f'fastidentity/cid/{same[0]}/cids/JSON?identity_type=same_connectivity')
+        cids = [] if not conn else conn.get('IdentifierList', {}).get('CID', [])
+    cids = cids[:40]
     props = []
     if cids:
         p = get_json(B + 'cid/' + ','.join(map(str, cids)) + '/property/SMILES,InChIKey/JSON')
@@ -69,13 +79,13 @@ if __name__ == '__main__':
         key, same, conn = pubchem(r.smiles)
         # MMFF94 energies of stereoisomers share one zero, so each stored isomer is compared directly with the
         # flagged record's best single-bridgehead inversion (E_best_inverted); feasible = within 10 kcal/mol.
-        ntag = r.smiles.count('@')
+        ntag = nspec(r.smiles)
         alt = []
-        for p in conn[:12]:
+        for p in conn[:25]:
             s = p.get('SMILES') or p.get('IsomericSMILES')
-            if not s or s.count('@') < ntag or Chem.MolToInchiKey(Chem.MolFromSmiles(s)) == key:
+            if not s or nspec(s) < ntag or Chem.MolToInchiKey(Chem.MolFromSmiles(s)) == key:
                 continue
-            e = emin(Chem.MolFromSmiles(s), nconf=4)
+            e = emin(Chem.MolFromSmiles(s), nconf=10)
             if e is not None:
                 alt.append((p['CID'], e - float(r.E_best_inverted)))
         feasible = [c for c, x in alt if x <= 10]

@@ -1,5 +1,11 @@
 # Submission notes (phaeocauline H DFT–NMR paper)
 
+## v4 (5 Dec evening): revised after three independent reviews
+- Reviews: comp-chem referee (major revision), cheminformatics referee (minor-to-major), editor/literature (major revision, mainly framing + refs).
+- Done: reframed title/abstract; 12 new verified refs + DOIs; r^-6 NOE with both C-2/C-3 assignments (the NOE argument against the published isomer depends on the authors' assignment; energy + C-11 carry it); leave-one-carbon-out (B 74–91 %); all reweighting variants reported; ECD claim softened to sign agreement; Table label fix; controls (12 established structures pass); convergence pass (4 weak flags dropped, 1 added → 54); PubChem cross-check bug fixed (47/54 have a plausible isomer); 157 non-embeddable given energies; ingenol-derivative records shown to be a non-ingenol stereoisomer; screen figure added.
+- Not done (say so if asked): CREST / DFT-optimized geometries, CAM-B3LYP ECD, enone validation compounds, PCM shieldings; pre-specified X-ray control set (COD/CSD) and a random 1,000-record sample.
+- Odds (v4): full article ~60 %; Note ~80 %. Best targets: J. Cheminform. or J. Chem. Inf. Model. (screen-led), J. Nat. Prod. (revision-led).
+
 ## Frank assessment (updated 5 Dec, v3)
 - **v3 change:** the paper is now an article, not a Note. The phaeocauline H revision is the case study; the new second result is a database screen (LOTUS, 3,085 bridged records, 54 impossible configurations, 1.8 %; GFN2-confirmed; all propagated to PubChem).
 - **Odds (v3):** accepted somewhere as a full article ~55 %; as a Note/Comment ~75 %. Best fits: J. Chem. Inf. Model. (application note) or J. Cheminform. for the screen-led framing; J. Nat. Prod. for the revision-led framing. Main referee asks to expect: screen all 14,273 (not a sample), sample-check flagged records against the original papers by hand, and a false-positive estimate.

@@ -1,4 +1,4 @@
-# Impossible bridgeheads: phaeocauline H revisited by two-core DFT–NMR, and a LOTUS database screen
+# Strained bridgehead configurations: phaeocauline H by two-core DFT–NMR, and a LOTUS database screen
 
 Mark Vladimir Prizmic, December 2026. **Preprint:** ChemRxiv, [doi:10.26434/chemrxiv.15013290/v1](https://doi.org/10.26434/chemrxiv.15013290/v1) (v1, 3 Dec 2026); this folder holds the revised version. [PDF](phaeocauline_h_dft_nmr.pdf) · [LaTeX source](phaeocauline_h_dft_nmr.tex) · [Submission notes](SUBMISSION.md)
 
@@ -32,15 +32,14 @@ The compounds are sanguisorbaols L and A (CCDC 2333292, 2333284) and paralemnano
 - **Skeleton has precedent.** The carbon graph is isomorphic to sanguisorbaol L (online 12 May 2026), which in turn follows pogocablenes A/B (2023).
 - **Weakest point: the C-4 assignment.** It rests on ¹³C (once only 74 % in validation) and NOE geometry. The ECD uses the two main conformers of B (97 % of the population; both give the same signs), in the gas phase, with no diffuse functions. The authors' structure drawing was not inspected.
 
-### Database screen: impossible bridgeheads in LOTUS (new in v3)
-- **Test:** for each natural-product record with specified bridgeheads, MMFF94 energy of the recorded configuration vs. the best single-bridgehead inversion (RDKit ETKDGv3, 6 conformers). Flag if ΔE > 15 kcal/mol.
-- **Data:** LOTUS structure–organism pairs from Wikidata (5 Dec 2026): 132,827 compounds; 14,273 with specified bridgeheads and ≤40 heavy atoms; first 3,085 screened (QID order).
-- **Validation:** published phaeocauline H flagged (+32.9); revised structure and X-ray compounds not flagged.
-- **Result:** 54 flags (1.8 %); 37 tier A (ΔE > 30, no ring > 8 atoms). GFN2-xTB re-optimization confirmed all 10 tier-A flags tested (38–65 kcal/mol).
-- **Families:** lupin quinolizidines (records of cytisine, N-methylcytisine, N-formylalbine, epibaptifoline, argentine…), *Illicium* seco-prezizaanes (pseudoanisatin), compact tricyclic sesquiterpenes. Ingenol esters are expected (strained by nature).
-- **Plus 157 (5.1 %) not embeddable** in their recorded configuration although a one-bridgehead inversion embeds (0 of 20 embedded on a hard retry); listed separately as probable impossible configurations. 3 more energy flags from that pass (57 total).
-- **PubChem:** all 54 stored there with the same configuration; for 27 a plausible stereoisomer of the same constitution is also on record.
-- Files: `code/bridge_screen.py`, `bridge_refine.py`, `bridge_gfn2.py`, `bridge_crosscheck.py`; `data/screen/` (`flags54_annotated.tsv` = full flag list with PubChem CIDs and LOTUS reference DOIs).
+### Database screen: strained bridgeheads in LOTUS (v4, after independent review)
+- **Test:** MMFF94 energy of each recorded bridged configuration vs. the best single-bridgehead inversion; flag if ΔE > 15 kcal/mol after a convergence pass (≥46 conformers per stereoisomer).
+- **Data:** LOTUS via Wikidata (5 Dec 2026): 132,827 compounds; 14,273 with specified bridgeheads (≤40 heavy atoms); first 3,085 screened (QID order, not random).
+- **Controls:** 12 well-established bridged natural products (cytisine CID 10235, N-methylcytisine, sparteine, lupanine, morphine, codeine, anisatin, ingenol…) all pass; published phaeocauline H fails (+32.9).
+- **Result:** 54 flags (1.8 % of screened; 5.6 % of the 964 testable); 40 tier A. GFN2-xTB kept all 11 tier-A flags tested above 15 kcal/mol.
+- **Database errors, not literature errors (where checked):** the records named cytisine and N-methylcytisine fail while the established structures pass. PubChem stores all 54 identically, and for 47 also holds a plausible stereoisomer.
+- **157 more** cannot be embedded in their recorded configuration; 95 of them, embedded without chirality enforcement, keep it at ≥59 kcal/mol (listed separately).
+- Files: `code/bridge_*.py`; `data/screen/flags_final_annotated.tsv` (final flag list), `converged.tsv`, `controls_dE.tsv`, `noembed_energy.tsv`.
 
 A cautionary note is in the paper: an early screen discarded stereoisomers by intuition and produced a false "misassignment" signal. Rank every stereoisomer by computed energy first.
 

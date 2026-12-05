@@ -1,0 +1,12 @@
+== A
+   authors C-2/C-3 {'Me14-H3_0': np.float64(2.78), 'H3_0-H9_0': np.float64(4.69), 'H3_0-H9_1': np.float64(3.64), 'Me14-H3_1': np.float64(3.71), 'H3_1-H9_0': np.float64(3.64), 'H3_1-H9_1': np.float64(2.13), 'Me14-H6_0': np.float64(4.61), 'Me14-H6_1': np.float64(4.59)}
+   swapped C-2/C-3 {'Me14-H3_0': np.float64(3.21), 'H3_0-H9_0': np.float64(3.01), 'H3_0-H9_1': np.float64(2.82), 'Me14-H3_1': np.float64(2.91), 'H3_1-H9_0': np.float64(3.3), 'H3_1-H9_1': np.float64(3.05), 'Me14-H6_0': np.float64(4.61), 'Me14-H6_1': np.float64(4.59)}
+== B
+   authors C-2/C-3 {'Me14-H3_0': np.float64(2.9), 'H3_0-H9_0': np.float64(4.28), 'H3_0-H9_1': np.float64(2.67), 'Me14-H3_1': np.float64(2.85), 'H3_1-H9_0': np.float64(3.76), 'H3_1-H9_1': np.float64(2.22), 'Me14-H6_0': np.float64(2.88), 'Me14-H6_1': np.float64(2.94)}
+   swapped C-2/C-3 {'Me14-H3_0': np.float64(4.64), 'H3_0-H9_0': np.float64(3.91), 'H3_0-H9_1': np.float64(3.58), 'Me14-H3_1': np.float64(5.01), 'H3_1-H9_0': np.float64(2.88), 'H3_1-H9_1': np.float64(2.69), 'Me14-H6_0': np.float64(2.88), 'Me14-H6_1': np.float64(2.94)}
+== strained 4R
+   authors C-2/C-3 {'Me14-H3_0': np.float64(2.7), 'H3_0-H9_0': np.float64(4.74), 'H3_0-H9_1': np.float64(4.85), 'Me14-H3_1': np.float64(3.3), 'H3_1-H9_0': np.float64(4.87), 'H3_1-H9_1': np.float64(5.34), 'Me14-H6_0': np.float64(3.75), 'Me14-H6_1': np.float64(3.11)}
+   swapped C-2/C-3 {'Me14-H3_0': np.float64(4.93), 'H3_0-H9_0': np.float64(3.16), 'H3_0-H9_1': np.float64(3.15), 'Me14-H3_1': np.float64(4.8), 'H3_1-H9_0': np.float64(2.54), 'H3_1-H9_1': np.float64(3.65), 'Me14-H6_0': np.float64(3.75), 'Me14-H6_1': np.float64(3.11)}
+== strained 4S (= published)
+   authors C-2/C-3 {'Me14-H3_0': np.float64(3.43), 'H3_0-H9_0': np.float64(4.71), 'H3_0-H9_1': np.float64(4.98), 'Me14-H3_1': np.float64(2.74), 'H3_1-H9_0': np.float64(4.77), 'H3_1-H9_1': np.float64(5.48), 'Me14-H6_0': np.float64(3.28), 'Me14-H6_1': np.float64(3.74)}
+   swapped C-2/C-3 {'Me14-H3_0': np.float64(4.63), 'H3_0-H9_0': np.float64(3.16), 'H3_0-H9_1': np.float64(3.92), 'Me14-H3_1': np.float64(3.43), 'H3_1-H9_0': np.float64(2.44), 'H3_1-H9_1': np.float64(3.62), 'Me14-H6_0': np.float64(3.28), 'Me14-H6_1': np.float64(3.74)}
