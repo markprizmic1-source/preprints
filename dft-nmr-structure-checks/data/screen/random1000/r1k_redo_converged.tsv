@@ -1,0 +1,14 @@
+qid	smiles	status	E_recorded	E_best_inverted	inverted_atom	dE
+Q105013272	CCCC[C@@]12[C@@H]3C[C@@H]4[C@H]5[C@H](C)[C@@H]([C@H]6OC(=O)C(C)=C6OC)O[C@]5(O3)[C@@H]1CCN42	recorded_not_embeddable		62.54	7	
+Q104989047	CCCC[C@@]12[C@@H]3C[C@H]4[C@H]5[C@H](C)/C(=C6/OC(=O)C(C)=C6OC)O[C@@]5(O3)[C@@H]1CCN42	recorded_not_embeddable		57.91	22	
+Q104375567	CC[C@@H]1C[C@@H]2CN3CCc4c([nH]c5ccc(OC)cc45)[C@@](C(=O)OC)(C2)[C@H]13	recorded_not_embeddable		107.16	26	
+Q105284655	C=C1C(=O)O[C@@H]2C[C@@]1(C)[C@@H]1C(=O)[C@@]3(O)OC14C(O)(CCC1[C@H]3C(O)C=C3CC=CC(=O)[C@@]31C)C(=O)OC24C	partial_stereo				
+Q105264809	C=C1C[C@@]23CC[C@@H]4C(C)(CO)CCC[C@@]4(C)[C@@H]2CC[C@H]1C3	partial_stereo				
+Q105269926	CC[C@H]1C[C@H]2CC3c4[nH]c5cc(OC)ccc5c4CCN(C2)[C@H]31	partial_stereo				
+Q104399395	C[C@@]12CCC[C@@](C)(C(=O)O)C1CC[C@@]13CC4[C@@H](CC12)[C@]4(C)C3	partial_stereo				
+Q105327800	COC(=O)C1=C2CCC3=C2[C@]2(C1)[C@@]1(C)CC[C@@H]4C(C)CN(C[C@@H]1C[C@H]3O)[C@@]42O	partial_stereo				
+Q105165536	CCN1C[C@]2(OC(C)=O)CC[C@H](O)[C@]34C5C[C@H]6[C@@H](OC)C[C@@](O)(C5[C@H]6OC)[C@H]([C@@H](OC)C23)[C@H]14	partial_stereo				
+Q104962512	CCCC[C@@]12[C@@H]3C[C@H]4[C@H]5[C@H](C)/C(=C6\OC(=O)C(CO)=C6OC)O[C@@]5(O3)[C@@H]1CCN42	recorded_not_embeddable		43.93	23	
+Q105340975	C=C1[C@H](OC(=O)C(C)C)[C@@]23CC4(O)[C@@H]5[C@@]6(C)CCC[C@@]57[C@@H]2[C@@H](O)[C@]1(O)C[C@H]3[C@H]7N4C6	partial_stereo				
+Q105158669	COC(=O)N1c2ccc(OC)cc2[C@]23CCN4C(=O)C=C[C@]45CC[C@]12[C@H](C5)C(=O)O3	ok	45.19	-16.99	25	62.18
+Q105209758	C=C1C[C@]23C[C@H]4[C@H]5[C@]67C[C@@H](O)C[C@@]5(C)CN4[C@@H]6[C@H]2[C@@H](O)[C@H]1[C@@H](O)[C@H]73	recorded_not_embeddable		142.51	23	

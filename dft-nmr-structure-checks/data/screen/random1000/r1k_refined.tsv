@@ -1,0 +1,44 @@
+qid	smiles	status	E_recorded	E_best_inverted	inverted_atom
+Q105121453	C=C1C(=O)O[C@@H]2/C=C(/CO)[C@@]3(O)CC[C@](C)(C[C@@H](OC(=O)/C(C)=C/C)[C@@H]12)O3	ok	24.67	0.51	10
+Q105352319	O=C1[C@H]2C[C@@H](CN3CCCC[C@@H]23)[C@H]2CCCCN12	ok	99.55	16.13	4
+Q104912843	O=C(N1C[C@@H]2C[C@@H](C1)c1cccc(=O)n1C2)N1C[C@@H]2C[C@@H](C1)c1cccc(=O)n1C2	ok	139.42	55.49	18
+Q105218196	CC1(C)C[C@@H](O)C[C@]2(C)[C@@H]1CC[C@@]13C[C@H](CC[C@H]12)[C@@](O)(CO)C3	recorded_not_embeddable		119.74	12
+Q105248932	C=C1C(=O)O[C@@H]2/C=C(/C)[C@]3(O)C=C[C@@](C)(C[C@@H](OC(=O)[C@]4(C)O[C@@H]4C)[C@@H]12)O3	ok	38.95	-0.28	13
+Q105008492	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@@]12CO[C@@]3(O)[C@@H](O)[C@@H]1[C@](C)(COC(C)=O)CC[C@@H]2OC(C)=O	recorded_not_embeddable		99.53	14
+Q104390402	C[C@]12CC(=O)[C@@H]3C[C@@]1(O)O[C@@H](O2)C3COC(=O)c1ccccc1	partial_stereo			
+Q105182480	CC(=O)[C@H]1[C@@H]2C=C[C@@H]3[C@H]4/C=C/CC(=O)NCC[C@@H]5NC(=O)C(=C5O)C(=O)/C=C/[C@@H]4C[C@@H]3[C@H]2C[C@H]1C	ok	79.95	73.09	17
+Q105233590	C=C1C[C@H]2O[C@H]([C@H]3[C@H](C(C)C)C[C@H](OC(C)=O)[C@@](C)(OC(C)=O)[C@H]32)[C@](C)(OC(C)=O)CCC1=O	ok	105.86	102.46	3
+Q105005954	C=C1CC[C@H](Br)[C@@]2(C)CC[C@@H](Br)[C@@]3(C)CC[C@H](OC(=O)c4ccc(O)c(c4)C[C@H]12)C(C)(C)O3	ok	168.60	151.43	16
+Q105304987	C=C1C(=O)O[C@H]2/C=C(/C)[C@]3(O)C[C@@H](O)[C@@](C)(C[C@@H](OC(=O)/C(C)=C\C)[C@@H]12)O3	ok	62.25	34.77	14
+Q105228543	C[C@H]1C=C2N3CCC[C@@H]4C(=O)C[C@H]([C@H]1O)[C@@]24[C@H](O)CC3	ok	69.01	53.70	15
+Q104971751	C=C1CC[C@H]2C[C@@H]1C(C)(C)C[C@@H](O)/C=C\2C	ok	56.82	72.06	4
+Q105385994	C/C=C(/C)C(=O)O[C@H]1C(C)=C[C@]23C(=O)[C@@H](C=C(COC(C)=O)[C@H](O)[C@@]12O)[C@H]1[C@@H](C[C@H]3C)C1(C)C	ok	180.14	142.44	11
+Q105142907	C=C1C(=O)O[C@H]2/C=C(/C)C3=CC(=O)[C@](C)(O3)[C@@H](O)[C@@H](OC(=O)/C(=C/C)COC(C)=O)[C@@H]12	ok	58.60	59.47	13
+Q105254494	O=c1ccn2c(c1)[C@H]1C[C@H](C2)[C@@H]2CCCCN2C1	ok	118.24	36.53	7
+Q104253183	CC1=CC[C@H]2[C@H]3[C@@H]1[C@@]2(C)CCCC3(C)C	recorded_not_embeddable		58.62	7
+Q105027434	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@]12[C@@H](O)CCC(C)(C)[C@H]1[C@H](O)[C@]3(O)O[C@@H]2OCCCC	recorded_not_embeddable		104.43	22
+Q104254368	C=CC[C@@H]1NC[C@H]2C[C@H]1[C@H]1CC(=O)C=CN1C2	ok	122.15	47.98	8
+Q104916798	CO[C@H]1O[C@@H]2C=C(C)[C@H]3C[C@@H]2[C@]13CC(=O)C=C(C)C	recorded_not_embeddable		27.73	11
+Q105363278	C1CC[C@H]([C@]23C[C@@H](C[C@@H]4CCCN[C@H]42)[C@H]2CCCCN2C3)NC1	ok	137.43	56.75	4
+Q104991505	C=C1C(=O)O[C@@H]2/C=C(/C)[C@@]3(O)C[C@@H](OC)[C@](C)(C[C@@H](OC(=O)C(C)C)[C@@H]12)O3	ok	45.38	22.71	15
+Q105287401	CC(=O)OCC1=C/CC/C(C)=C/CC[C@]2(C)CC[C@@](C(C)C)(/C=C/1)O2	ok	82.10	60.71	18
+Q105291113	C=C(CO)C(=O)O[C@H]1C[C@]23O[C@@H]2CC/C(=C/[C@H]2OC(=O)C(=C)[C@H]12)CO[C@H]3O	ok	48.80	25.09	9
+Q105144441	CC(=O)O[C@@H]1CC(=O)O[C@@H]2C[C@@H](CC/C(Cl)=C\C/C=C\1CO)O[C@@H]2[C@H](O)/C=C(\C)CC(=O)O	ok	26.53	17.87	9
+Q105010499	C[C@H]1OC=C2c3[nH]c4ccccc4c3CCN3C[C@@H]1[C@H]2CC3=O	ok	77.43	41.13	19
+Q104253494	CC(=O)OC1CCN2C[C@@H]3C[C@H](Cn4c3cccc4=O)C2C1	partial_stereo			
+Q110157650	CC1=C/[C@@H](C)/C=C(\C)C(=O)[C@H](C)[C@@H]2[C@@H](CC(C)C)C(=O)N[C@@]23CC(=O)c2c(cc(C)c(O)c2C(=O)/C(C)=C/1)C3=O	ok	111.50	109.42	21
+Q104375726	C=CC[C@H]1[C@H]2C[C@H](CN1C)CN1C=CC(=O)C[C@H]21	ok	128.89	54.10	4
+Q105304986	C=C1C(=O)O[C@@H]2/C=C(/C)[C@]3(O)C[C@H](O)[C@@](C)(C[C@@H](OC(=O)/C(C)=C\C)[C@@H]12)O3	ok	54.19	27.80	14
+Q105163121	C=C1C(=O)O[C@@H]2C[C@H](C)[C@]3(O)C[C@@H](OC(C)=O)[C@@](C)(C[C@@H](OC(=O)C(C)C)[C@H]12)O3	ok	51.64	28.04	17
+Q104397864	C=C1C(=O)[C@]23C[C@@H]1C[C@@H](O)[C@H]2[C@@]1(CCC[C@@](C)(COC(C)=O)[C@H]1C=O)COC3=O	recorded_not_embeddable		62.70	4
+Q105121043	C=C1[C@@H](O)CC[C@@]2(C)C[C@H](O)C3=C(C)C[C@H](OC(=O)CC)[C@@H]([C@@H](OC(C)=O)[C@H]12)C3(C)C	ok	88.72	103.25	21
+Q105298570	CC(=O)OCC1=C2/C(=C\[C@]3(C)CC[C@](O)(O3)[C@](C)(O)C[C@H]2O)OC1=O	ok	31.24	10.97	9
+Q104375568	CC[C@H]1C[C@H]2C[C@H]3c4[nH]c5cc(OC)ccc5c4CCN(C2)C13	partial_stereo			
+Q105331566	C[C@@H]1C[C@@H]2N3CCC[C@@H]4C(=O)C[C@@H]([C@H]1O)[C@@]42CCC3	partial_stereo			
+Q105267648	CC=C1CN(C)[C@H]2Cc3c([nH]c4ccccc34)C(=O)C[C@H]1[C@@H]2C(=O)OC	ok	69.32	46.81	20
+Q105282135	CC(=O)OC/C1=C\[C@H](O)[C@H]2C[C@H](OC(C)=O)C(C)=C([C@@H](OC(C)=O)/C(OC(C)=O)=C(\C)[C@H](O)CC1=O)C2(C)C	ok	21.01	17.34	9
+Q105116548	C[C@H]1CC[C@@H](O)[C@]23CC[C@@H](C(=O)O2)[C@]13C	recorded_not_embeddable		58.78	6
+Q105304623	C=C1[C@@H](O)C[C@@H]2C(C)(C)[C@@H]3CC[C@]2(C)[C@@H]1CC/C(C)=C/COC(=O)CC(=O)O3	ok	59.73	40.83	12
+Q104989608	CC(=CCC[C@H](C)[C@@]12CC[C@]3(C)C[C@@H]4[C@](C)(CC(=O)[C@@]45C(CO)=CC[C@@]135)O2)CO	recorded_not_embeddable		102.65	14
+Q104937621	C[C@@H]1CC[C@@]2(O)[C@@]13C[C@H](OC(=O)[C@@H]3O)[C@@]1(O)C(=O)OC[C@]12C	ok	218.60	132.12	6
+Q105034402	CCC1=N[C@H]2C[C@@]3(C(=O)N(OC)c4ccccc43)[C@@H]3OC[C@H]2[C@]1(O)[C@@H]3O	recorded_not_embeddable		140.91	22

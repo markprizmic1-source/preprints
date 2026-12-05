@@ -1,5 +1,13 @@
 # Submission notes (phaeocauline H DFT–NMR paper)
 
+## v5 (5 Dec night)
+- Random sample of 1,000 eligible records (full protocol): 2.4 % flagged (1.5–3.6 %), consistent with the QID-ordered 1.8 %.
+- Pulegone enone check: B3LYP/6-31G* scaled beta-carbon error +7.7 ppm, C=O −5.7 → the C-11 (+7.2) / C-8 (−3.9) deviations of isomer B are method error; strained isomer −20.7.
+- GFN2-xTB on 5 more tier-A flags (59–86 kcal/mol): 16/16 tier-A confirmed.
+- Figure 2 redrawn with full numbering and isomer A.
+- Still not done: X-ray control set, full 14,273 screen, CREST/DFT geometries, CAM-B3LYP ECD.
+- Odds (v5): full article ~65 %; Note ~80 %.
+
 ## v4 (5 Dec evening): revised after three independent reviews
 - Reviews: comp-chem referee (major revision), cheminformatics referee (minor-to-major), editor/literature (major revision, mainly framing + refs).
 - Done: reframed title/abstract; 12 new verified refs + DOIs; r^-6 NOE with both C-2/C-3 assignments (the NOE argument against the published isomer depends on the authors' assignment; energy + C-11 carry it); leave-one-carbon-out (B 74–91 %); all reweighting variants reported; ECD claim softened to sign agreement; Table label fix; controls (12 established structures pass); convergence pass (4 weak flags dropped, 1 added → 54); PubChem cross-check bug fixed (47/54 have a plausible isomer); 157 non-embeddable given energies; ingenol-derivative records shown to be a non-ingenol stereoisomer; screen figure added.

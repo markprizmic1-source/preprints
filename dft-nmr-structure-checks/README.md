@@ -36,8 +36,9 @@ The compounds are sanguisorbaols L and A (CCDC 2333292, 2333284) and paralemnano
 - **Test:** MMFF94 energy of each recorded bridged configuration vs. the best single-bridgehead inversion; flag if ΔE > 15 kcal/mol after a convergence pass (≥46 conformers per stereoisomer).
 - **Data:** LOTUS via Wikidata (5 Dec 2026): 132,827 compounds; 14,273 with specified bridgeheads (≤40 heavy atoms); first 3,085 screened (QID order, not random).
 - **Controls:** 12 well-established bridged natural products (cytisine CID 10235, N-methylcytisine, sparteine, lupanine, morphine, codeine, anisatin, ingenol…) all pass; published phaeocauline H fails (+32.9).
-- **Result:** 54 flags (1.8 % of screened; 5.6 % of the 964 testable); 40 tier A. GFN2-xTB kept all 11 tier-A flags tested above 15 kcal/mol.
+- **Result:** 54 flags (1.8 % of screened; 5.6 % of the 964 testable); 40 tier A. GFN2-xTB kept all 16 tier-A flags tested above 15 kcal/mol.
 - **Database errors, not literature errors (where checked):** the records named cytisine and N-methylcytisine fail while the established structures pass. PubChem stores all 54 identically, and for 47 also holds a plausible stereoisomer.
+- **Random sample (v5):** 1,000 random eligible records (seed 20261205): 24 flags = 2.4 % (95 % CI 1.5–3.6 %); 7.5 % of the testable; ~340 (210–510) of 14,273 projected.
 - **157 more** cannot be embedded in their recorded configuration; 95 of them, embedded without chirality enforcement, keep it at ≥59 kcal/mol (listed separately).
 - Files: `code/bridge_*.py`; `data/screen/flags_final_annotated.tsv` (final flag list), `converged.tsv`, `controls_dE.tsv`, `noembed_energy.tsv`.
 

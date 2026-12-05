@@ -1,0 +1,45 @@
+qid	smiles	status	n_embedded	n_config_kept	E_recorded	dE
+Q105308756	C[C@H]1C[C@]2(O)[C@H](O)[C@@]3(C)O[C@H](O)[C@]4([C@H](O)C[C@H]5[C@@H]([C@@H]34)C5(C)C)[C@H](O)[C@H]2[C@H]1O	ok	20	6	263.3	131.75
+Q104394462	C/C=C1/CN(C)[C@H]2C[C@@]3(C(=O)N(OC)c4ccccc43)[C@H]3C[C@H]1[C@H]2CO3	configuration_not_retained	20	0		
+Q105029918	CCN1C[C@@]2(C)CC[C@H](O)[C@@]34[C@@H]5C[C@@H]6[C@@H](OC)C[C@](O)([C@@H](C[C@H]23)[C@@H]14)[C@H]5[C@H]6O	ok	20	6	275.18	145.39
+Q105381858	C[C@@H]1[C@H]2C3=CC[C@@H]4[C@]56CC[C@@](O)(OC5)C(C)(C)[C@@H]6CC[C@@]4(C)[C@]3(C)CC[C@@]2(C(=O)O)[C@H](O)C[C@H]1C	configuration_not_retained	20	0		
+Q105141866	COC(=O)[C@@H]1C[C@@]23C4=C(CC[C@@H]5CN6C[C@@H](C)[C@@H](C=C[C@]52CO)[C@]63O)CC[C@@H]41	ok	20	6	402.32	309.95
+Q110169194	CS[C@@]12C[C@H]3C(=O)C=C[C@H](O)[C@H]3N1C(=O)[C@@]13C[C@H]4C(=O)C[C@H](SS1)[C@H](O)[C@H]4N3C2=O	ok	20	15	204.88	59.7
+Q105345613	CCC(=O)O[C@H]1[C@H]2CC[C@@H]3[C@]1(C[C@@]2(C)O)[C@H](OC(C)=O)[C@@H](O)[C@@]1(O)[C@@H](C[C@H](O)C1(C)C)[C@]3(C)O	ok	20	3	336.16	197.58
+Q105339933	C=C1C(=O)[C@]23C[C@H]1C[C@@H](O)[C@H]2[C@]12CCC[C@@](C)(COC(C)=O)[C@H]1[C@H](O)[C@]3(O)OC2	configuration_not_retained	20	0		
+Q105161479	C[C@@H]1[C@@H]2C[C@H](O)[C@@H]3[C@@]([C@@H]2O)([C@@H]1O)[C@@]1(O)OC[C@]32CCCC(C)(C)[C@H]2[C@@H]1O	configuration_not_retained	20	0		
+Q105196911	C=CCC(=O)O[C@@H]1C(=C)[C@H]2CC[C@H]3[C@]4(C)CCC[C@@](C)(C(=O)O)[C@H]4C(=O)C[C@@]31C2	ok	20	8	223.24	154.45
+Q105378793	CC(=O)OC[C@]1(C)CCC[C@]2(C)[C@@H]1CC[C@@]13C[C@H](C(=O)O)[C@H](CC[C@@H]21)C3	configuration_not_retained	20	0		
+Q105120510	CC1=C[C@H]2C3=C(C(=O)c4ccccc4C3=O)[C@]3(O)c4ccccc4C(=O)[C@@]2(/C=C/C(C)(C)O)[C@H]3C1	configuration_not_retained	20	0		
+Q104952574	C=C1[C@H]2C[C@]3([C@H](CC2=O)[C@@]24[C@@H](O)CC[C@@]5(C)CN(CC)[C@H]2[C@@H]3C[C@H]54)[C@@H]1O	configuration_not_retained	20	0		
+Q105184828	CC(C)=CCc1c(C)cc(O)c2c(O)c3c(cc12)[C@]1(CC=C(C)C)C[C@H](O)C(C)(C)[C@@H](C3=O)C1=O	ok	20	12	184.84	74.46
+Q105368720	C[C@H]1C(=O)N2c3ccccc3[C@@]3(O)C[C@@H]4C(=O)N[C@](C)(c5nc6ccccc6c(=O)n54)N1[C@H]23	ok	20	1	278.43	173.35
+Q105211819	C=C1[C@@H]2CC(=O)[C@@H]3[C@@]([C@H](O)C[C@@H]4[C@@](C)(CO)CCC[C@]43C)([C@@H]1O)[C@@H]2O	ok	20	3	318.17	229.96
+Q105349233	CCN1C[C@]2(C)CC[C@H](OC)[C@@]34[C@H]1[C@@]1(OCO[C@@]15C[C@H](OC)[C@H]1C[C@@H]3[C@@H]5[C@H]1O)[C@@H](OC)[C@@H]42	ok	20	1	928.82	732.14
+Q105142702	C[C@@]12CCC[C@@]3(COC1=O)[C@H]1CC[C@@H]4C[C@@]1(CC[C@H]23)C[C@@]4(C)O	ok	20	14	218.69	122.83
+Q105034688	C/C1=C\C(=O)OC[C@]23CC[C@](C)(O)[C@H]4C[C@@]5(O)[C@H](O[C@H]42)[C@H](O)[C@@H](OC(=O)/C=C\C=C\[C@@H]2O[C@H](C1)O[C@H]2C)[C@@]53C	ok	20	1	514.31	330.93
+Q105100780	C=C1CC[C@H]2[C@@]3(C=C(C(=O)OC)[C@@H]4C(=O)[C@@H](C(C)C)C[C@](O)(O3)[C@@]42C)C1	ok	20	7	288.77	252.68
+Q105291159	CC(=O)O[C@H]1CC[C@]2(C)O[C@@H](O)[C@@]1(C)[C@H]2CC[C@@]12[C@H]3N[C@@H]4[C@@H](CC[C@@]45CCC[C@H]51)[C@@]2(C)CC[C@@H]3C(C)C	ok	20	8	248.2	138.18
+Q105147026	Cc1cccc2oc(=O)c3c(c12)OC(C)(C)[C@@H]1[C@@H]3C[C@]2(C)C[C@@H]1c1c(c3c(C)cccc3oc1=O)O2	ok	20	6	249.99	141.14
+Q105135964	C=C1[C@@H]2CC[C@H]3[C@@]45CO[C@](O)([C@@H](O)[C@@H]4[C@](C)(CO)CC[C@H]5O)[C@]3([C@@H]1O)[C@@H]2O	ok	20	3	552.97	431.92
+Q105186854	C=CCC1=C[C@]2(OC)C(=O)[C@@H]([C@H]1O)[C@H](c1cc(OC)c(OC)c(OC)c1)[C@H]2C	configuration_not_retained	20	0		
+Q105192882	Cc1cccc2oc(=O)c3c(c12)O[C@]1(C(=O)CC(C)C)O[C@@H]3[C@H]2[C@@H](C)CC[C@H]2[C@@H]1C	ok	20	12	159.1	73.03
+Q105314677	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@]12CO[C@]3(O)[C@@H](O)[C@H]1[C@](C)(COC(C)=O)CC[C@H]2O	configuration_not_retained	20	0		
+Q104917505	C=CC[C@]12C[C@H](OC)[C@@H](O)[C@@](OC)([C@H](c3ccc4c(c3)OCO4)[C@H]1C)[C@H]2O	ok	20	4	304.48	148.84
+Q104944665	C[C@H]1CO[C@]23CC[C@@H]1[C@@H]2[C@H]1CC[C@@H]2[C@@]4(C)CC[C@H](O)C(C)(C)[C@@H]4CC[C@@]2(C)[C@]1(C)CC3	configuration_not_retained	20	0		
+Q105216979	CC1=C[C@@H]2[C@H]3[C@H](C(C)=C4[C@H]5OC(=O)[C@H](C)[C@@H]5CC[C@@](C)(O)[C@@H]43)[C@@]13[C@H]1OC(=O)[C@@H](C)[C@@H]1CC[C@](C)(O)[C@H]23	ok	20	1	567.1	432.8
+Q105033410	C=C1C[C@@]23CC[C@@H]4[C@@](C)(C(=O)O)CCC[C@@]4(C)[C@@H]2[C@H](OC(C)=O)C[C@H]1C3	ok	20	8	223.85	159.68
+Q105380615	COc1cc2c3c4c(ccnc14)-c1ccccc1N3[C@]1(C)C(=O)NC(=O)[C@@H]2[C@H]1C	ok	20	3	228.88	125.48
+Q105287161	CCN1C[C@]2(COC)CC[C@H](OC)[C@]34[C@H]1[C@](O)([C@@H](OC)[C@H]23)[C@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H](C1)[C@H]2O	ok	20	10	361.05	110.3
+Q105256476	C=C1CC[C@H]2[C@@H]1[C@@]13OC(=O)C(CO[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O)=C1C=C[C@@]2(CO)O3	configuration_not_retained	20	0		
+Q105256503	CC(=O)O[C@H]1C[C@]23[C@H](O)[C@@]4(CO4)[C@@H]1C[C@H]2[C@@]12[C@@H](O)CC[C@]4(C)CN(C)[C@@H]1[C@@H]3C[C@H]42	ok	20	2	746.5	486.71
+Q104396812	C=C1C(=O)O[C@H]2[C@H]1CC[C@@](C)(O)[C@@]13C=C[C@](C)(OO1)[C@H]23	ok	20	1	573.28	471.39
+Q105156813	CC1=C[C@]23CC[C@@H]4[C@@](C)([C@H]2[C@H]2[C@H](C3)[C@@H]12)[C@H](O)CC[C@@]4(C)C(=O)O	configuration_not_retained	20	0		
+Q105163167	C=C1[C@H](O)[C@@]23CC[C@@H]4[C@]5(C)CCC[C@@]4([C@H]4OCCN4C5)[C@@H]2CC[C@@H]1C3	ok	20	10	233.77	135.12
+Q105183146	C[C@H]1CC[C@@H]2N(C1)C[C@H]1[C@@H]3C[C@]45O[C@@]6(O)[C@@H](O)CC[C@@]4(C)[C@@H]6CC[C@H]5[C@]3(O)[C@@H](O)[C@H](O)[C@@H]1[C@]2(C)O	ok	20	4	330.18	145.02
+Q104916894	CCN1C[C@]2(COC)CC[C@H](O)[C@]34[C@H]1[C@@](O)([C@@H](O)[C@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@H]2OC	ok	20	11	369.18	163.12
+Q105351814	CCN1C[C@]2(C)CC[C@H](OC)[C@@]34[C@@H]5C[C@H]6CC[C@@](O)([C@H]5C(=O)O6)[C@@H]([C@@H](O)[C@@H]32)[C@@H]14	ok	20	11	317.46	196.36
+Q105162288	C=C1C[C@@]23C[C@@]1(O)CC[C@H]2[C@]12COC(=O)[C@](C)(C[C@@H](O)C1)[C@H]2[C@@H]3C(=O)O	ok	20	1	494.63	433.74
+Q105264845	C=C1C[C@]23C[C@@H]1CC[C@H]2[C@]1(C)CCC[C@@](C)(C(=O)O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H]1C[C@@H]3O	ok	20	7	343.06	169.64
+Q105146222	C=C1C(=O)[C@@]23[C@@H]([C@@H](O)[C@H](O)[C@H]1[C@H]2O)[C@]1(C)CCCC(C)(C)[C@H]1C[C@H]3O	configuration_not_retained	20	0		
+Q105168892	CCN1C[C@]2(CO)CC[C@H](O)[C@]34[C@H]1[C@@](O)([C@@H](OC)[C@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@H]2OC(=O)c1ccccc1	ok	20	8	393.0	157.65

@@ -1,0 +1,625 @@
+qid	smiles	n_stereo_bridgeheads	status	dE_recorded_minus_best_inverted	inverted_atom
+Q104987135	CC1=C(O)C(=O)[C@@]23C(=O)[C@]1(O)C(C)(C)[C@@H]2CC[C@H]3C	2	ok		
+Q105226330	C=C1[C@H]2C[C@@H]3[C@H]4N(CCO)C[C@]5(C)CCC[C@]46[C@H](C2)[C@]3([C@@H](O)C[C@@H]65)[C@@H]1O	6	ok		
+Q105340263	C=CC(C)(C)c1c(OC)cc(O)c2c1O[C@]13C[C@@H]4[C@H](C=C1C2=O)[C@@](CC=C(C)C)(OC4(C)C)C3=O	4	ok		
+Q105308756	C[C@H]1C[C@]2(O)[C@H](O)[C@@]3(C)O[C@H](O)[C@]4([C@H](O)C[C@H]5[C@@H]([C@@H]34)C5(C)C)[C@H](O)[C@H]2[C@H]1O	2	embed_fail		7
+Q104996801	CO[C@]12C[C@@]3(CC[C@@H]1O)CC[C@@H]1c4c(cc(O)c(c43)O2)CCN1C	2	ok		
+Q105151833	CC(=CCC[C@H](C)C1=C[C@@H]2O[C@]3(C)C[C@@]4(O)[C@@H]5C(CO)=CC[C@]14[C@@]2(C)C[C@@H]53)CO	5	ok		
+Q104402359	C[C@H]1C[C@@H]2CC[C@H]1C[C@@]2(N)[C@@]12Nc3ccccc3[C@]1(O)CCO2	2	ok		
+Q104246373	CO[C@@H](CC[C@H](C)[C@H]1O[C@@]23C[C@H](OC(=O)C2=C(O)[C@H](C)CC3(C)C)[C@@H]1C)c1cccc(O)c1	2	ok		
+Q105268536	O=C1[C@H]2C[C@H](CN3CCCC[C@H]23)C2=CCCCN12	2	ok		
+Q105029340	CC1(C)[C@H]2CC[C@]34C[C@H]5C[C@H](O[C@@]5(C)C3)[C@H]4[C@]2(C)CC[C@H]1O	4	ok		
+Q105035398	C=C(C)C(=O)O[C@@H]1CC[C@]2(C)[C@H]3C(C)=CC(=O)[C@@H]2[C@H]3C1(C)C	4	ok		
+Q104918859	CC1=CC(=O)OC[C@]23CCC(C(=O)O)=C[C@H]2O[C@@H]2C[C@H](OC(=O)/C=C\C=C\[C@H]([C@H](C)O)OCC1)[C@@]3(C)[C@]21CO1	2	ok		
+Q104400509	C=C1[C@@H]2CC[C@@H]3[C@](C2)(C(=O)[C@@H](O)[C@@H]2C(C)(C)[C@H]4CC(=O)[C@@]32CO4)[C@@H]1OC(C)=O	4	ok		
+Q105262466	CC(CO)C1=C2[C@H]3C[C@H]4O[C@](O)([C@H](O)[C@@H]4CO)[C@]3(C)CC[C@@]2(C)CC1=O	2	ok		
+Q105196743	CC(=O)O[C@H]1CC[C@@H](C)[C@]23OC(C)(C)[C@H](C[C@H](OC(=O)/C=C/c4ccccc4)[C@]12C)[C@H]3O	2	ok		
+Q105330620	COC(=O)C[C@H]1C(C)(C)[C@H](OC(C)=O)[C@]2(O)C=C3[C@H](CC[C@]4(C)[C@H]3[C@@H](O)C(=O)O[C@H]4c3ccoc3)[C@@]1(C)C2=O	2	ok		
+Q105369178	C/C=C(\C)C(=O)O[C@H]1C[C@H]2[C@H](O)[C@H](O)[C@@H](C1)N2C	2	ok		
+Q105206590	CC(C)[C@@H]1C[C@@]2(C)[C@@H]3CC[C@](C)(NC=O)[C@H]2C[C@@H]31	4	ok		
+Q105205291	C[C@@H]1CC[C@]23CC[C@]4(C)C(=C2[C@@]1(C)OC3=O)CC[C@@H]1[C@@]2(C)C[C@@H]3OC(C)(C)O[C@@H]3C(C)(C)[C@@H]2CC[C@]14C	2	ok		
+Q104972653	C=C(C)[C@@]12C[C@@H](C)[C@@]34OC(/C=C\C=C/CCCCC)(O[C@@H]1[C@@H]3[C@@H]1O[C@]1(CO)[C@@H](O)[C@]1(O)C(=O)C(C)=C[C@H]14)O2	2	ok		
+Q105291411	C=C1C(=O)[C@@]23CC[C@@H]4[C@@](C)(COC(C)=O)CCC[C@@]4(C)[C@@H]2CC[C@@H]1[C@H]3O	2	ok		
+Q105159348	CO[C@@]12C[C@]3(CCc4c5c3c(c(=O)cc-5ccn4C)O1)CC[C@@H]2O	2	ok		
+Q105152992	C/C=C1\CO[C@@H](O)[C@@]23C(=O)O[C@@H](C[C@@H]12)[C@]12N(C)CC[C@@]13c1ccccc1N2C	2	ok		
+Q105119826	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@]1(C)CCC[C@](C)(C(=O)O)[C@H]1C[C@H]3O	2	ok		
+Q105289054	C=CC[C@]12C=C(OC)[C@@H](O)[C@](OC)(C1=O)[C@H](c1ccc3c(c1)OCO3)[C@H]2C	2	ok		
+Q105345213	CC1=C[C@H]2O[C@@H]3C[C@H]4OC(=O)/C=C\C=C\[C@H]([C@@H](C)O)OCC[C@@]5(C)O[C@@H]5C(=O)OC[C@@]2(CC1)[C@]4(C)[C@]31CO1	2	ok		
+Q105301257	C=C1[C@H](OC(C)=O)[C@]23C[C@H]1CC[C@H]2[C@]12CO[C@H](CC1=O)C(C)(C)[C@H]2[C@H](OC(C)=O)C3=O	4	ok		
+Q105005155	CC1(C)CCC[C@]2(C)[C@@H]1CC[C@@]13C[C@@H](CC[C@H]12)[C@](C)(O)C3	2	ok		
+Q105162389	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2OC(C)=O)[C@]1(C)C=CC(=O)C(C)(C)[C@H]1C[C@H]3O	2	ok		
+Q105309783	C[C@@H]1[C@H]2[C@@H]3[C@H]4C[C@@H]5[C@@]6(C)CC[C@@H](O)C(C)(C)[C@@H]6CC[C@@]5(C)[C@]3(C)CC[C@]2(CC[C@H]1C)C(=O)O4	-1	error:ValueError		
+Q105209136	C[C@]12CC[C@@H]3[C@](CC[C@@H]4[C@](C)(CO)CCC[C@@]34C)(C1)[C@H](O)OC2	2	ok		
+Q104392873	CC(=O)O[C@H]1C[C@@H]2[C@@](C)(CO)CCC[C@@]2(C)[C@@H]2CC[C@@H]3C[C@]12C=C3C	2	ok		
+Q104922325	C[C@]12CC(=O)[C@@H]3C[C@@]1(O)O[C@H](O2)C3COC(=O)c1ccccc1	3	ok		
+Q104972151	CC1=C[C@H]2O[C@@H]3[C@H](O)[C@H]4OC(=O)/C=C\C=C\[C@H]([C@@H](C)O)OCC/C(C)=C/C(=O)OC[C@@]2(CC1)[C@]4(C)[C@]31CO1	2	ok		
+Q104998273	CCN1C[C@]2(COC)CC[C@H](OC)[C@@]34[C@@H]5C[C@@H]6[C@@H](OC)C[C@](OC)([C@@H](C[C@H]23)[C@@H]14)[C@H]5[C@H]6O	7	ok		
+Q105379503	CC(=O)OC[C@@]1(O)CC[C@]23C[C@H]1C[C@@H]2CC[C@@H]1[C@]3(C)[C@H](O)C[C@H]2OC(C)(C)OC[C@]21C	2	ok		
+Q105178197	CCN1C[C@]2(C)CC[C@H](OC)[C@]34[C@H]1[C@H](C[C@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@]4(O)[C@@H]1[C@H]2OC(C)=O	7	ok		
+Q105034424	C[C@@]12C[C@H]3OC(=O)[C@@H]1CO[C@]14O[C@@]5([C@H]2C1=O)[C@@]3(C)OC(=O)[C@@]5(O)CC[C@H]1[C@H]4CC=C2CC=CC(=O)[C@@]21C	5	ok		
+Q105264840	C=C1C[C@]23CC[C@H]4[C@]56CCC[C@@]4(C)C=[N+]([O-])[C@@H]5[C@H]2[C@H]1[C@H](OC(=O)/C(C)=C/C)[C@@H](O)[C@@H]63	6	ok		
+Q104978392	CC1(C)C(=O)CC[C@]2(C)[C@H]3CC[C@H]4C[C@]3(CC[C@@H]12)C[C@H]4C(=O)O	2	ok		
+Q105366357	C=C(CO)C(=O)O[C@H]1C[C@@]2(C)OC(=O)[C@H](CC)[C@]23CC[C@@](C)(O)/C=C2/OC(=O)C(=C)[C@@]21O3	2	ok	-45.12	30
+Q105014250	Cn1c(=O)c2c(c3ccccc31)OC(C)(C)[C@@H]1C2=C[C@]2(C)C[C@H]1c1c(c3ccccc3n(C)c1=O)O2	2	ok		
+Q105157269	COc1cc2c(cc1C(C)C)[C@@H]1C[C@H]3C(C)(C)CCC[C@]23C(=O)O1	2	ok		
+Q105114128	C/C=C1/CN2CC[C@]34c5ccccc5N(C(C)=O)[C@H]3[C@H](CO)[C@H]1C[C@H]24	2	ok		
+Q105345958	O=C1O[C@@H]2C[C@H]1[C@]13CC[C@@]4(O)C(=O)O[C@H](c5ccoc5)C[C@@]4(COC1=O)[C@@H]3C2	4	ok		
+Q105328717	C[C@H]1CC[C@]2(O)[C@]3(C)C[C@]4(O)O[C@@]2([C@@H]1O)[C@]1(O)[C@@]3(O)[C@H](OC(=O)c2ccccc2)[C@](O)([C@@H](C)CO)[C@]41C	6	ok		
+Q105282905	C[C@H]1[C@H]2C[C@@]34COC(=O)C3=CCC[C@@H]4[C@@]13C[C@H](c1ccoc1)O[C@H]3O2	2	ok		
+Q105113723	CC1=CC[C@@]23C[C@@H]1[C@](C)(C=O)[C@H]2CC[C@H]3C	2	ok		
+Q104910225	COc1cccc2c1N[C@]13CC[C@]45[C@@H](O)CCN6[C@@H]7O[C@H]4[C@@]1(N)C(=O)[C@@H]7[C@]23[C@@H]65	8	ok		
+Q105268520	C=C1[C@@H]2CC[C@H]3C(C)=C[C@]2(C[C@@H](O)[C@@]2(O)[C@H]1C[C@H](O)C2(C)C)[C@@H]3OC(C)=O	2	ok		
+Q105235775	COC(=O)C1=C[C@@H]2C[C@H]3[C@]4(C)C[C@@H](c5ccoc5)OC(=O)[C@]45CC[C@]13[C@H](O2)O5	5	ok	-73.62	25
+Q105327133	C/C=C1/CN2[C@@H]3C[C@@]45c6ccccc6N(C)[C@]4(O3)[C@@H]2C[C@@H]1[C@@]5(CO)C(=O)OC	4	ok		
+Q105280154	C/C=C1/CN2[C@H]3C[C@@H]1[C@H](CO)[C@@H]2Cc1c3n(C)c2ccccc12	3	ok	-68.88	11
+Q105262726	COc1ccc2c(c1)N[C@H]1[C@@H]3[C@H](OC)OC=C4CN5CC[C@]21[C@@H]5C[C@@H]43	2	ok		
+Q105324367	C=C1CC[C@@H](CC[C@@H]2CC[C@]3(OC2)O[C@@]2(O)CC[C@]3(C)OC2(C)C)C(C)(C)[C@H]1C/C=C1/C(=O)OC[C@H]1O	2	ok		
+Q104910126	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@@]12CCC[C@@]4(C)CO[C@@H]1O[C@]3(O)[C@@H](O)[C@H]42	7	ok	-79.76	19
+Q104400418	COC(=O)[C@@H](O)[C@@H]1[C@@]2(C)C3CC[C@@]4(C)[C@H](c5ccoc5)OC(=O)C[C@@]45O[C@H]4[C@@H](O)[C@]1(C)C[C@]2(OC(C)=O)[C@H]4[C@@]35O	2	ok		
+Q105192043	CC(=O)O[C@@H]1[C@@H]2C(=O)c3c(C)cc(O)c4c3[C@@]1(COC4=O)c1c(O)c3c4c(c(O)cc(C)c4c12)C(=O)OC3	2	ok		
+Q104403688	CC1=CC(=O)C2[C@@H](C)C(=O)[C@H]3C(C)(C(=O)C45OC(=O)C[C@]3(C)[C@]4(C)CC[C@]34C[C@@H](C)C[C@H](CN53)O4)[C@@H]2C1	3	ok	4.62	20
+Q104948225	COC(=O)[C@H](O)[C@@H]1[C@@]2(C)[C@H]3CC[C@]4(C)C(=CC(=O)O[C@H]4c4ccoc4)[C@@]3(O)[C@H]3C(=O)[C@@H](O)[C@]1(C)C[C@]32O	2	ok		
+Q104937343	C=C1CC[C@H]2[C@]3(C=C(C(=O)OC)[C@@H]4C(=O)[C@@H](C(C)C)C[C@@](O)(O3)[C@@]42C)C1	2	ok		
+Q105310119	CC1=CC(=O)[C@@H](O)[C@@]2(C)[C@H]1[C@@H](O)[C@H]1OC(=O)C[C@@]3(O)[C@]4(C)OC[C@]13[C@@H]2[C@@H](O)[C@@H]4O	2	ok		
+Q105236250	C=C(C)[C@H](O)CC1=C2O[C@@H](C(C)(C)O)C[C@]23C[C@@H](/C=C/C(C)(C)O)C(C)(C)[C@](C(=O)c2ccccc2)(C1=O)C3=O	2	ok		
+Q105143534	C=C1[C@@H]2CC[C@H]3[C@@]45CO[C@](O)([C@@H](O)[C@@H]4C(C)(C)C=CC5=O)[C@]3(C2)[C@@H]1OC(C)=O	4	ok		
+Q104994469	C=C1C(=O)[C@]23C[C@H]1C[C@@H](O)[C@H]2[C@]1(C)[C@H](O)C[C@H](OC(C)=O)C(C)(C)[C@H]1[C@@H](O)C3	2	ok		
+Q104989047	CCCC[C@@]12[C@@H]3C[C@H]4[C@H]5[C@H](C)/C(=C6/OC(=O)C(C)=C6OC)O[C@@]5(O3)[C@@H]1CCN42	5	embed_fail		22
+Q105245040	CC1=C2C[C@@H]3CC[C@H](C)[C@@]2(CC1)C3(C)C	2	ok		
+Q105238539	C=C1C[C@]23CC(=O)[C@@H]4[C@]5(C)CN(C)[C@@H]6[C@H]2C(=O)[C@H]1C[C@H]3[C@]46C[C@H](OC(C)=O)[C@H]5OC(=O)C(C)C	6	ok		
+Q105033516	C=C1C[C@]23C[C@H]1CC[C@H]2[C@]1(C)CCC[C@](C)(COC(=O)CCCCCCCCCCCCCCC)[C@H]1C[C@@H]3O	2	ok		
+Q105170849	CCN1C[C@]2(COC)CC[C@H](O)[C@]34[C@H]1[C@H](C[C@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@]4(O)[C@@H]1[C@H]2O	7	ok		
+Q104993263	COC(=O)[C@H](O)[C@H]1C(C)(C)[C@H](O)[C@@H]2C[C@@H]3[C@H](CC[C@]4(C)[C@H]3CC(=O)O[C@H]4c3ccoc3)[C@@]1(C)C2=O	2	ok	-61.84	31
+Q105272402	CC1=CCC[C@H]2[C@]13COC(=O)[C@H](C[C@@H]3O)[C@]2(C)CCC1=CCOC1=O	2	ok		
+Q105180605	CC1=C[C@@]23O[C@@H]4C[C@@H](O)[C@@](C)([C@]4(CO)O2)[C@@]3(C)CC1=O	2	ok		
+Q104954530	CC1(C)C=Cc2c(ccc3c4c([nH]c23)C(C)(C)[C@@H]2C[C@@]35CCCN3C(=O)[C@@]2(NC5=O)C4=O)O1	2	ok		
+Q104394462	C/C=C1/CN(C)[C@H]2C[C@@]3(C(=O)N(OC)c4ccccc43)[C@H]3C[C@H]1[C@H]2CO3	4	embed_fail		20
+Q104395954	C[C@@]12CC[C@@H](O)[C@](C)(CO)[C@H]1CC[C@@]13C=C[C@@](C)(CC[C@@H]21)[C@@H]3O	2	ok		
+Q105254970	C=C1C[C@@H]2[C@@H](OC(=O)CC(=O)OC)C[C@H]3C(C)(C)CCC[C@]3(C)[C@]23CC[C@H]1C3	2	ok		
+Q105361645	C=C1[C@H](O)[C@@]23CC[C@@H]4[C@@](C)(C(=O)OC)CCC[C@@]4(C)[C@@H]2CC[C@@H]1C3	2	ok		
+Q105172228	CC(C)[C@@]1(O)C[C@@]2(O)[C@@]3(C)C[C@]4(O)O[C@@]5(C(=O)[C@@H](C)CC[C@]35O)[C@@]2(O)[C@@]41C	6	ok		
+Q105223041	C/C=C\[C@]12CCN3[C@H](C1)c1[nH]c4ccccc4c1C[C@@H]3[C@]2(CO)C(=O)OC	3	ok	-68.55	19
+Q104934966	C[C@H]1[C@H](O)CC[C@H]2[C@]3(C)C[C@H]4OC(=O)[C@@]5(CC[C@@]6(C)CCC(C)(C)C[C@@H]6[C@]45C)[C@H]3CC[C@@]21C	2	ok		
+Q104915893	CC(=O)OC[C@@]1(O)CC[C@]23[C@@H](CC[C@@H]4[C@]2(C)CC[C@@H](O)[C@@]4(C)CO)C[C@@H]1[C@@H]3O	2	ok		
+Q105024295	CC(C)=CC[C@]12C[C@@H](/C=C/C(C)(C)O)C(C)(C)[C@@]3(C[C@H](C(C)(C)O)OC3=C(C(=O)c3ccccc3)C1=O)C2=O	2	ok		
+Q104959519	CO[C@@H]1CC(=O)[C@]2(C)[C@H]3CC[C@@]4(O)C(=O)O[C@@]5(C)[C@H]6C[C@]7(C)[C@@H](CO[C@@]8(O[C@]45[C@H]7C8=O)[C@@H]3C[C@H]3O[C@]32C1)C(=O)O6	5	ok		
+Q104394307	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@]1(C)C[C@H](O)CC(C)(C)[C@H]1C[C@H]3O	2	ok		
+Q105145884	CO[C@@]12CC[C@]3(C)[C@H](CC[C@@]45C[C@@H](CC[C@@H]43)[C@@](O)(CO)C5)C1=CC(=O)N2	2	ok		
+Q105124197	CC1(C)Oc2c(C(=O)/C=C/c3ccccc3)c(O)cc3c2[C@@H]2C[C@@](C)(CC[C@@H]21)O3	2	ok		
+Q104921575	C=C1[C@H]2C[C@]3([C@@H]1O)[C@H]1C[C@@H]4[C@@]5(C)CC[C@H](O)[C@@]4([C@@H]1N(CC)C5)[C@@H]3C[C@H]2O	7	ok	-128.69	10
+Q104399201	CCN1C[C@]2(COC)CC[C@H](O)[C@]34[C@H]1[C@](O)([C@H](O)[C@H]23)[C@@]1(OC)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@H]2OC(C)=O	7	ok		
+Q104986179	CC1(C)C[C@H](O)[C@@]23[C@H](O)C[C@]4(C)[C@@](CC[C@@H]5[C@@]6(C)CC[C@H](O)[C@@](C)(CO)[C@@H]6CC[C@]54C)(O[C@H]2O)[C@@H]3C1	2	ok		
+Q105305396	CC(C)[C@]1(O)C[C@@H]2C[C@H]3[C@H]4[C@](C)(CC[C@@]31C2)[C@@H](Br)CC[C@@]4(C)O	2	ok		
+Q105212069	C=C1[C@H]2CC[C@@]3([C@@H](OC(=O)/C(C)=C\C)C[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)OC)[C@@H]3C2)[C@@H]1OC(C)=O	2	ok		
+Q105380195	CC(=O)OC[C@@]1(OC(C)=O)[C@@H](OC(C)=O)[C@@]23O[C@@H]1[C@H]1CC(=O)C[C@@H](C)[C@]1(O)[C@@H]2C=C(C)[C@@H]3OC(C)=O	2	ok		
+Q105226765	C=C1C(=O)[C@]23C[C@H]1CC[C@H]2[C@]12CO[C@@H]4OC[C@](C)(CC[C@@H]1OC3=O)[C@@H]42	2	ok		
+Q104981645	CCN1C[C@]2(OC)CC[C@H](OC)[C@]34[C@H]1[C@](O)([C@@H](OC)[C@H]23)[C@@]1(O)C[C@@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@H]2O	7	ok	-134.68	4
+Q105266864	CC(=O)O[C@@]1(C)CO[C@@]23CC[C@@]4(C)[C@@](O)(CC[C@H]5Cc6c([nH]c7cc(Cl)ccc67)[C@@]54C)C2=CC(=O)[C@@H]1O3	2	ok		
+Q105144173	CC(C)[C@]12CC[C@@]3(CC[C@]4(C)[C@H](CC[C@@H]5[C@@]6(C)CCC(=O)C(C)(C)[C@@H]6CC[C@]54C)[C@@H]3O1)CO2	2	ok		
+Q105186767	C=C1C(=O)[C@]23C[C@H]1C[C@@H](OC(C)=O)[C@H]2[C@]12CCC[C@@](C)(COC(C)=O)[C@H]1[C@H](O)[C@@]3(O)OC2	4	ok		
+Q105203885	CO/C(CO)=C1/C[C@@]2(OC1=O)[C@@H]1O[C@@H]1[C@@]1(O)[C@H]3C(=O)O[C@@H]([C@@H](OC)[C@@]21C)[C@@]3(O)C(C)C	2	ok		
+Q105188554	C[C@@]12CC[C@]3(O)NC(=O)C[C@@H]3[C@H]1CC[C@@]13C[C@@H](CC[C@H]12)[C@@](O)(CO)C3	2	ok		
+Q105381359	COC(=O)[C@H]1[C@H]2C[C@H]3[C@@H]4N(C)c5cc(OC)ccc5[C@@]14CCN3C/C2=C/CO	3	ok		
+Q105029918	CCN1C[C@@]2(C)CC[C@H](O)[C@@]34[C@@H]5C[C@@H]6[C@@H](OC)C[C@](O)([C@@H](C[C@H]23)[C@@H]14)[C@H]5[C@H]6O	7	embed_fail		4
+Q105371497	C/C=C1\CN(C)CC[C@]23C(=O)C[C@@H]1[C@H]1CO[C@@H](OC)C(=O)N(c4ccc(OC)cc42)[C@@H]13	2	ok		
+Q105270459	C=C1C(=O)[C@]23C[C@H]1CCC2C12CO[C@@]3(O)[C@@H](O)C1[C@](C)(COC(C)=O)CC[C@H]2O	3	ok	7.66	13
+Q105013272	CCCC[C@@]12[C@@H]3C[C@@H]4[C@H]5[C@H](C)[C@@H]([C@H]6OC(=O)C(C)=C6OC)O[C@]5(O3)[C@@H]1CCN42	5	embed_fail		7
+Q105162516	C[C@H]1CCC(=O)C2=C3O[C@@]4(C)[C@@H](C)C[C@]3(OC2=O)[C@@H](CCC1=O)[C@@H]4O	3	ok	-25.48	18
+Q105141866	COC(=O)[C@@H]1C[C@@]23C4=C(CC[C@@H]5CN6C[C@@H](C)[C@@H](C=C[C@]52CO)[C@]63O)CC[C@@H]41	4	embed_fail		20
+Q104963838	C=C1[C@@H]2CC[C@H]3[C@]4(C)C=CC(=O)C(C)(C)[C@H]4C[C@@H](O)[C@@]3([C@H]1O)[C@@H]2O	2	ok		
+Q103787669	CN1[C@@H]2C[C@@H](OC(=O)[C@H](CO)c3ccccc3)C[C@H]1[C@H](O)C2	2	ok		
+Q104394596	C=C1CCCC(C)(C)[C@@H]2CC[C@@](C)([C@@H]3[C@@H]4OC(=O)C[C@H]3[C@H](OC(C)=O)O4)[C@H]12	2	ok		
+Q105014724	C=C1[C@@H]2CC[C@@]3(C)[C@H](c4ccoc4)OC(=O)C[C@]13O[C@H]1CC(=O)C(C)(C)[C@H]([C@@H](O)C(=O)OC)[C@]12C	2	ok		
+Q104888932	C/C=C1/CN2[C@@H]3C[C@@]45c6cc(OC)c(OC)cc6N(C)[C@]4(O3)[C@@H]2C[C@@H]1[C@H]5C(=O)OC	4	ok		
+Q105214647	C/C(=C/CCC(C)C)[C@H]1CC[C@@]2(C)[C@@H]3CC[C@H]4C(C)(C)[C@@H]5CC[C@]4(CO5)[C@H]3CC[C@]12C	2	ok		
+Q105186451	CC(=O)OC[C@@]1(O)CC[C@]23C[C@H]1C[C@@H]2CC(=O)C1=C(C)C(=O)CC[C@@]13C	2	ok		
+Q105179336	CC1(C)OC[C@]2(C)[C@@H](CC[C@@]3(C)[C@H]2CC=C2[C@H](O)[C@@H]4C[C@@]23CC[C@]4(O)CO)O1	2	ok		
+Q105146888	C[C@]12CC[C@H](O)CC1=CC[C@@H]1[C@@H]2CC[C@]2(C)[C@@H]3[C@H]4OC[C@@H]3O[C@@]12O4	2	ok		
+Q104924499	CC(=O)O[C@H]1C[C@@H]2[C@@](C)(C(=O)O)CCC[C@@]2(C)[C@@H]2CC[C@]3(C)C=C[C@]12C3	2	ok		
+Q105230003	CC1(C)N[C@@H]2Cc3c([nH]c4ccccc34)[C@@]3(C)CC[C@H]1C[C@H]23	2	ok		
+Q105008342	CC1(C)C[C@H](O)C[C@@]2(C)[C@H]1CC[C@H]1C[C@H]3C[C@]12CC[C@]3(C)O	2	ok		
+Q105346710	CC1=CC(=O)[C@H](O)[C@@]2(C)[C@H]1[C@H](O)C(=O)[C@@]1(C)[C@@H]3C(=O)O[C@@H]([C@H]3C)[C@H](O)[C@@H]12	2	ok		
+Q104400292	C=C1C(=O)[C@@]23[C@@H](C[C@H](O)[C@@H]1[C@H]2O)[C@]1(C)CCC[C@](C)(CO)[C@H]1C[C@H]3O	2	ok		
+Q105129298	CC1=C[C@H]2O[C@@H]3C[C@H]4OC(=O)/C=C\C=C\[C@H]([C@H](C)O)OC[C@@H](O)[C@H](C)CC(=O)OC[C@@]2(CC1)[C@]4(C)[C@]31CO1	2	ok		
+Q105139056	C/C=C(\C)C(=O)O[C@H]1C[C@](C)(O)[C@@]23C=C[C@@](C)(OO2)[C@@H]3[C@H]2OC(=O)[C@@H](C)[C@H]12	2	ok		
+Q105029994	CC(=O)OC[C@@]1(O)CC[C@]23C[C@H]1C[C@@H]2CC(=O)[C@@H]1[C@]3(C)CC[C@@H](O)[C@@]1(C)CO	2	ok		
+Q104392863	CC1(C)CCC[C@@]2(C)[C@@H]3C[C@@H](O)[C@]4(CO)C=C[C@]3(C4)[C@@H](O)C[C@H]12	2	ok		
+Q105127464	C=C(C)[C@H]1CC[C@@]23CC[C@@H](C[C@H]2[C@]1(C)CCC(=O)O)[C@@](O)(CO)C3	2	ok		
+Q105292317	C[C@@]12C[C@H]3OC(=O)[C@@H]1CO[C@]14O[C@]5([C@H]2C1=O)[C@](O)(CC[C@@H]1[C@H]4C[C@@H]2O[C@@]24CC=CC(=O)[C@]14C)C(=O)O[C@]35C	5	ok		
+Q105282374	C[C@H]([C@H]1C[C@@]2(C)O[C@@](C)(O1)OC2(C)C)[C@H]1CC[C@H]2[C@@H]3[C@@H]4O[C@@H]4[C@@]4(CCC(=O)O4)[C@@H](C)[C@]3(O)C=C[C@@]21C	2	ok		
+Q105133760	C[C@H](O)[C@@H]1C(=O)O[C@@H]2[C@H]1C1=CCCN3CCC[C@]14[C@H]2C[C@H]1CO[C@@]34C1	3	ok	-14.69	17
+Q105275605	COc1ccc2c(c1OC)[C@]13CC(=O)[C@H](OC)[C@]4(OC)O[C@H]2C[C@]14N(C)C(=O)C3	2	ok		
+Q105344203	C[C@@]1(O)[C@H]2O[C@@]3(O)O[C@@H]1[C@@H]1[C@@H](O)NC(=N)N[C@]1([C@@H]2O)[C@@H]3O	4	ok		
+Q105000863	C/C=C(\C)C(=O)O[C@@H]1C[C@H]2C[C@H](O)C[C@@H]1N2C	2	ok		
+Q104962512	CCCC[C@@]12[C@@H]3C[C@H]4[C@H]5[C@H](C)/C(=C6\OC(=O)C(CO)=C6OC)O[C@@]5(O3)[C@@H]1CCN42	5	embed_fail		23
+Q105292544	COC(=O)[C@H]1C[C@@]23C4=C(CC[C@@H]5CN6C[C@@H](C)[C@@H](C[C@@H](O)[C@@]52C)[C@]63O)CC[C@@H]41	4	ok	-53.72	11
+Q104957826	C=C1C(=O)[C@]23[C@H](O)[C@H]1CC[C@H]2[C@]12CCCC(C)(C)[C@H]1[C@H](O)[C@@]3(O)OC2=O	4	ok		
+Q105217781	C/C=C1/CN2CC[C@]34C(=Nc5ccccc53)[C@@H]2C[C@@H]1[C@]4(COC(C)=O)C(=O)OC	3	ok		
+Q105381858	C[C@@H]1[C@H]2C3=CC[C@@H]4[C@]56CC[C@@](O)(OC5)C(C)(C)[C@@H]6CC[C@@]4(C)[C@]3(C)CC[C@@]2(C(=O)O)[C@H](O)C[C@H]1C	2	embed_fail		7
+Q104375567	CC[C@@H]1C[C@@H]2CN3CCc4c([nH]c5ccc(OC)cc45)[C@@](C(=O)OC)(C2)[C@H]13	3	embed_fail		26
+Q105192600	C=C1C(=O)[C@]23C[C@H]1C[C@H](O)[C@H]2[C@]1(C)CCC[C@@](C)(C(=O)O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H]1[C@H](O)C3	2	ok		
+Q105347426	C=C1C(=O)[C@]23C[C@H]1CC[C@H]2[C@@]1(CC[C@H](O)[C@@](C)(COC(C)=O)[C@H]1C=O)COC3=O	2	ok		
+Q105194235	CCN1C[C@@H]2CC[C@@H](OC)[C@@]34[C@H]1[C@]1(OCO[C@]15C[C@H](OC)[C@@H]1C[C@@]3(O)[C@H]5[C@@H]1OC)[C@H](OC(C)=O)[C@H]24	7	ok		
+Q105185141	C/C=C(/C)C(=O)O[C@@H]1[C@H](OC(=O)/C(C)=C\C)[C@@H](O)C(C)(C)[C@H]2[C@@H]3[C@H](C)CC(=O)[C@H]2[C@@]31C	4	ok		
+Q110169194	CS[C@@]12C[C@H]3C(=O)C=C[C@H](O)[C@H]3N1C(=O)[C@@]13C[C@H]4C(=O)C[C@H](SS1)[C@H](O)[C@H]4N3C2=O	3	embed_fail		21
+Q105342896	COC(=O)C[C@@H]1C(C)(C)[C@H](OC(C)=O)[C@]2(O)CC3=C4CC(=O)O[C@@H](c5ccoc5)[C@]4(C)CC[C@H]3[C@@]1(C)C2=O	2	ok	-70.11	34
+Q105224501	Cc1cc(=O)cc2c3c1[C@@H]1O[C@@H]4[C@@H](C)[C@@]5(CC2)C(=O)O[C@@H]4[C@@H]1[C@@H]35	4	ok		
+Q105179473	C[C@H]1[C@H](C)CC[C@@]23CC[C@]4(C)[C@@](C=C[C@@H]5[C@@]6(C)CC[C@H](OC=O)C(C)(C)[C@@H]6CC[C@]54C)(OC2=O)[C@H]13	2	ok		
+Q105232779	CC(=O)O[C@H]1C[C@@]2(C)[C@H]3C[C@@H]1C(C)(C)[C@]2(O)CC[C@@H]3C	4	ok		
+Q105255981	C/C=C(/C)C(=O)O[C@H]1[C@H]2OC(=O)[C@@]3(C)[C@@H]1C[C@]14C2=CO[C@H](OC(=O)[C@H](C)[C@H](C)O)[C@H]1C[C@H](O)[C@H]34	3	ok		
+Q105345613	CCC(=O)O[C@H]1[C@H]2CC[C@@H]3[C@]1(C[C@@]2(C)O)[C@H](OC(C)=O)[C@@H](O)[C@@]1(O)[C@@H](C[C@H](O)C1(C)C)[C@]3(C)O	2	embed_fail		6
+Q104250849	CC=C1CN2[C@H]3CC1[C@](CO)(C(=O)OC)[C@@H]2Cc1c3[nH]c2ccccc12	2	ok		
+Q105284655	C=C1C(=O)O[C@@H]2C[C@@]1(C)[C@@H]1C(=O)[C@@]3(O)OC14C(O)(CCC1[C@H]3C(O)C=C3CC=CC(=O)[C@@]31C)C(=O)OC24C	3	ok	39.72	12
+Q104992762	COC(=O)[C@]12CCC[C@@]3([C@H]4Cc5occc5[C@H](C)[C@@H]4CC[C@H]31)[C@H](O)OC2	2	ok		
+Q105161479	C[C@@H]1[C@@H]2C[C@H](O)[C@@H]3[C@@]([C@@H]2O)([C@@H]1O)[C@@]1(O)OC[C@]32CCCC(C)(C)[C@H]2[C@@H]1O	4	embed_fail		12
+Q105252401	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2OC(C)=O)[C@]1(CO)[C@@H](O)CCC(C)(C)[C@H]1C[C@H]3O	2	ok		
+Q105163676	CC1(C)[C@H]2CC[C@@]34CC[C@@H](C[C@H]3[C@]2(C)CC[C@H]1O)[C@](O)(CO)C4	2	ok		
+Q104958672	C[C@]12CC[C@@H](O)[C@@](C)(CO)[C@@H]1CCC1=C[C@]3(O)C[C@@]12CC[C@]3(O)CO	2	ok		
+Q105034810	C=C1C[C@H]2O[C@@]3(Br)CC[C@@]4(C)O[C@@H]1C[C@@]24C3(C)C	3	ok		
+Q105278117	C=C1C[C@]23C[C@H]1[C@@H](O)C=C2[C@@]12CCC[C@@](C)(C(=O)O1)[C@H]2[C@@H]3C(=O)OC	4	ok		
+Q105207692	CC1=C[C@@H](O)[C@H](O)[C@@]2(C)[C@@H]3[C@@H](O)[C@H]4OC(=O)[C@H]([C@@H]4C)[C@]3(C)C(=O)C[C@H]12	2	ok		
+Q105188470	C=C1C(=O)O[C@@H]2[C@H]1[C@H](OC(=O)/C(C)=C\C)[C@@H](OC(C)=O)C1=CO[C@@]3(CO)CC[C@@H]1[C@@H]23	3	ok	-49.42	29
+Q105280400	C=C1C(=O)[C@@]23[C@H](O)C[C@H]4C(C)(C)CCC[C@]4(C)[C@H]2C[C@H](O)[C@@H]1[C@H]3O	2	ok		
+Q104398966	CC(C)[C@H]1CC[C@@]2(C)[C@@H]3CC[C@]45CCC[C@H]4[C@@]2(CCC(=O)[C@]2(C)CO[C@@]4(C)CC[C@@H]2O4)C1NC35	6	ok		
+Q104402926	C[C@]12CC[C@H]3[C@@H](C[C@H]4O[C@]45CC=CC(=O)[C@]35C)[C@@H]1CC[C@@]2(O)[C@H]1C[C@]2(C)C[C@H]1OC(=O)[C@]2(C)O	2	ok		
+Q105210183	Cc1cc(=O)c2c(O)cc3c(c2o1)[C@H]1C[C@@H](O3)N(C)C[C@H]1OC(=O)c1ccccc1	2	ok		
+Q105339933	C=C1C(=O)[C@]23C[C@H]1C[C@@H](O)[C@H]2[C@]12CCC[C@@](C)(COC(C)=O)[C@H]1[C@H](O)[C@]3(O)OC2	4	embed_fail		25
+Q105101893	C[C@H]1CN2[C@@H](O)[C@]34C[C@@]5(C(=O)Nc6c5ccc5c6C(=O)CC(C)(C)O5)C(C)(C)[C@@H]3C[C@@]2(C1)C(=O)N4C	2	ok		
+Q105121640	CO[C@]12C[C@]34CC(=O)O[C@]3(C[C@@H](O)[C@H]4C)[C@](C)(CO1)[C@@H]2C	2	ok		
+Q105218233	COC1=C(CC=C(C)C)C(=O)[C@]2(C(=O)c3ccccc3)C(=O)[C@@]1(CC=C(C)C)C[C@@H](CC=C(C)C)C2(C)C	2	ok		
+Q105167334	CCN1C[C@@H]2CC[C@H](OC)[C@@]34[C@@H]2C[C@@H]([C@@H]13)[C@@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@H]2OC(C)=O	7	ok		
+Q104990513	Cc1cccc2oc(=O)c3c(c12)O[C@@]1(/C=C/C(C)(C)O)O[C@@H]3[C@@H]2[C@@H](C)CC[C@@H]2[C@H]1C	2	ok		
+Q104971295	COC(=O)[C@H](O)[C@H]1C(C)(C)[C@@H](O)[C@@H]2CC3=C4CC(=O)O[C@@H](c5ccoc5)[C@@]4(C)CC[C@H]3[C@@]1(C)C2=O	2	ok	-50.96	12
+Q104952574	C=C1[C@H]2C[C@]3([C@H](CC2=O)[C@@]24[C@@H](O)CC[C@@]5(C)CN(CC)[C@H]2[C@@H]3C[C@H]54)[C@@H]1O	7	embed_fail		20
+Q105161955	Cc1cc(O)cc2c1[C@@H]1O[C@@](C)(Cc3cc4c(c(O)c31)C(=O)c1c(O)cc(O)cc1C4(C)C)O2	2	ok		
+Q105326531	C[C@]1(C(=O)O)CCC[C@]2(C)[C@@H]1CC[C@]13C=C(CO)[C@H](CC[C@@H]21)C3	2	ok		
+Q105196911	C=CCC(=O)O[C@@H]1C(=C)[C@H]2CC[C@H]3[C@]4(C)CCC[C@@](C)(C(=O)O)[C@H]4C(=O)C[C@@]31C2	2	embed_fail		27
+Q105258420	C=C1[C@H]2C[C@]3([C@@H]1O)[C@H]1C[C@@H]4[C@@]5(C)CC[C@H](O)[C@@]4(C1[N@+]([O-])(CC)C5)[C@@H]3C[C@@H]2OC(C)=O	6	ok	-137.30	10
+Q105250044	C/C=C(/C)C(=O)O[C@@H]1C[C@@H](OC(=O)CC(C)C)[C@@]2(C)[C@@H]3C(=O)C=C(C)[C@H]2[C@@H]3C1(C)C	4	ok		
+Q105015741	COC(=O)C1=C[C@@]23CCCN4CC[C@@]5(c6ccccc6N(C(=O)OC)[C@]15CC2)[C@@H]43	2	ok		
+Q105161341	CC(C)=CCC1=C2O[C@@H](C(C)(C)O)C[C@]23C[C@@H](/C=C/C(C)(C)O)C(C)(C)[C@](C(=O)c2ccccc2)(C1=O)C3=O	2	ok		
+Q105279530	CC(C)=CC(=O)O[C@@H]1C[C@@H]2C[C@@H](O)[C@H](C1)N2C	2	ok		
+Q105025691	CC(=O)O[C@H]1C[C@H](C)[C@@]23C[C@]4(C)[C@@H](C)[C@H]5C(=O)O[C@@](C)(OC4(OC[C@@]24C=CC(=O)OC(C)(C)[C@H]14)O3)[C@H]5OC(C)=O	3	ok	-1.92	8
+Q105331976	CC/C=C/[C@]12[C@@H]3C[C@@H]4[C@H]5[C@H](C)/C(=C6\OC(=O)C(C)=C6OC)O[C@]5(O3)[C@@H]1CCN42	5	ok		
+Q105181608	CC(C)[C@@H]1CC[C@]2(C)C1=CC[C@@]1(C)[C@H]2C[C@H](O)[C@@]2(C)[C@@H]3O[C@](C)(CC[C@@H]21)[C@@H]3O	2	ok		
+Q105369179	C/C=C(\C)C(=O)O[C@@H]1C[C@H]2[C@@H](O)[C@H](O)[C@@H](C1)N2C	2	ok		
+Q105380298	C=C1C[C@]23C[C@H]1C[C@@H](O)[C@H]2[C@]1(C)CC[C@H](O)[C@@](C)(C(=O)O)[C@H]1[C@@H]3C(=O)O	2	ok		
+Q105314766	CC1C[C@]23OC(=O)/C4=C(\O)CC[C@H](C)C(=O)[C@@H]5[C@@H](O)C2C(O)[C@@]1(C)OC453	2	ok		
+Q105157242	C=C1C[C@]23CC[C@H]1C[C@H]2[C@]12C=N[C@@H](OCC)[C@](C)(CCC1)[C@H]2[C@H](OC(C)=O)[C@H]3OC(C)=O	4	ok		
+Q105264809	C=C1C[C@@]23CC[C@@H]4C(C)(CO)CCC[C@@]4(C)[C@@H]2CC[C@H]1C3	2	embed_fail		19
+Q105378793	CC(=O)OC[C@]1(C)CCC[C@]2(C)[C@@H]1CC[C@@]13C[C@H](C(=O)O)[C@H](CC[C@@H]21)C3	2	embed_fail		21
+Q105120510	CC1=C[C@H]2C3=C(C(=O)c4ccccc4C3=O)[C@]3(O)c4ccccc4C(=O)[C@@]2(/C=C/C(C)(C)O)[C@H]3C1	4	embed_fail		33
+Q105255266	CCN1C[C@@]2(COC)[C@H]3C[C@H]4[C@@H]1[C@]3([C@@H](OC)C[C@H]2O)[C@@H]1C[C@@H]2[C@@H](OC)C[C@@]4(O)[C@H]1[C@H]2O	7	ok		
+Q105196608	CN1[C@H]2C[C@@H](O)[C@H]([C@H](O)c3ccccc3)[C@@H]1C[C@@H]2OC(=O)c1ccccc1	2	ok		
+Q105331743	C=C1C[C@@]23C[C@@H]1C(=O)C[C@H]2[C@@]12C[C@H](O[C@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O)[C@H](O)[C@@](C)(C(=O)O1)[C@@H]2[C@H]3C(=O)O	4	ok		
+Q105194990	C[C@]12CC[C@]3(O)C[C@@]1(CC[C@H]1[C@@]24CCC[C@@]1(C)C(=O)O4)C(=O)[C@@H]3CO	4	ok		
+Q104399762	Cc1cc2c3ccccc3n3c2c2c1O[C@@]1(C)CC[C@H]([C@@H]2C1)C3(C)C	2	ok		
+Q105329986	C/C=C1/CN2CC[C@]34C(=Nc5ccccc53)[C@@H]2C[C@@H]1C4(CO)C(=O)OC	3	ok		
+Q105157118	C=C1C(=O)[C@]23[C@@H](O)[C@H]1CC[C@H]2[C@]1(C)[C@H](OC(C)=O)CCC(C)(C)[C@H]1C[C@H]3O	2	ok		
+Q105155714	Oc1ccc([C@H]2Oc3c(c(O)cc4c3[C@@H]3c5c(O)cc(O)cc5O[C@](c5ccc(O)cc5)(O4)[C@H]3O)C[C@@H]2O)cc1	2	ok		
+Q104969804	CC1(C)C(=O)/C(=C/c2ccccc2)C[C@]2(C)[C@@H]1CC[C@]13C=C[C@](C)(C1)C(=O)C[C@@H]23	2	ok		
+Q104396760	C/C=C1/CN2CC[C@@]34c5ccccc5N[C@H]3[C@@H]2C[C@@H]1[C@H]4C(=O)OC	3	ok		
+Q105213799	C[C@]1(O)CC[C@@H]2[C@]34CCC[C@](C)(C(=O)OC3)[C@@H]4CC[C@@]2(C)[C@@H]1Cc1cc(O)ccc1O	2	ok		
+Q105382749	CC1=C[C@@]23OO[C@@](O)(C[C@@H](C)[C@@H]2CC1=O)[C@H]3C(C)C	2	ok		
+Q105185522	C/C=C1\CN2CCc3c4n(c5ccccc35)[C@H](C(=O)OC)[C@H]1C[C@@H]42	2	ok		
+Q105113509	CN1[C@H]2CC[C@@H]1C[C@H](OC(=O)[C@H](O)Cc1ccc(O)cc1)C2	2	ok		
+Q104907779	C=C1[C@H](OC(=O)C=C(C)C)[C@@]23CC[C@@H]4[C@](C)(C(=O)O)CCC[C@@]4(C)[C@]2(O)CC[C@@H]1C3	2	ok		
+Q105184828	CC(C)=CCc1c(C)cc(O)c2c(O)c3c(cc12)[C@]1(CC=C(C)C)C[C@H](O)C(C)(C)[C@@H](C3=O)C1=O	2	embed_fail		30
+Q105327687	COC[C@@]12CC[C@H](OC)[C@@]34[C@@H]5C[C@H]6[C@@H](O)[C@@H]5[C@](O)(C[C@@H]6OC)[C@@H](C[C@H]13)[C@H]4NC2=O	7	ok		
+Q104947738	CC1(C)C[C@H](O)[C@]23CC[C@H](O)[C@](C)(CC[C@@H]12)C3	2	ok	-103.92	11
+Q105164246	C[C@@]12CCC[C@@](C)(C(=O)O)[C@H]1CC[C@@]13C[C@H]4[C@@H](C[C@@H]21)[C@@]4(C)[C@@H]3O	4	ok		
+Q105311975	O=C(/C=C/C1=C[C@@H]2[C@H](c3ccc(O)c(O)c3)[C@@H](C(=O)O)[C@H]1C(=O)[C@@H]2O)O[C@H](Cc1ccc(O)c(O)c1)C(=O)O	2	ok		
+Q105276442	CCO[C@@H]1OC[C@@]23CCC[C@]1(C)[C@H]2CC[C@@]12C[C@@H](CC[C@H]13)[C@](C)(O)C2	4	ok		
+Q104401820	C=C1[C@H](O)[C@@]23CCC4C(C)(C)C(=O)O[C@@H](O)[C@@]4(C)C2CC[C@@H]1C3	2	ok		
+Q105386242	C=C1[C@@H]2CC(=O)O[C@@H]3C[C@H]4C(C)=CC(=O)[C@@H](O)[C@]4(C)[C@H]4[C@@H](OC[C@@]234)[C@@H]1O	2	ok		
+Q105149867	CC(C)=CC[C@@H]1C[C@]2(CC=C(C)C)C(=O)[C@@](C(=O)c3ccccc3)(C(=O)C3=C2OC(C)(C)[C@@H](OO)C3)C1(C)C	2	ok		
+Q104999248	C=C1C(=O)O[C@@H]2[C@H]1CCC(C)=C1[C@@H]3O[C@@](C)([C@H]3OC(=O)[C@H](C)CC)[C@@H]12	2	ok		
+Q104991438	COc1ccc(O)c2c1[C@H]1OC(=O)[C@]3(CCC=C(C)C2)O[C@H]13	2	ok	-24.37	9
+Q105003573	CC(=O)OC[C@@]1(C)CCC[C@]2(C)[C@@H]1C[C@H](O)[C@]13C=C(C)[C@H](CC[C@H]12)C3	2	ok		
+Q105202333	C=C(CO)C(=O)O[C@H]1C[C@@]2(C)OC(=O)/C(=C/C)[C@]23CC[C@@]2(C)O[C@@H]2[C@H]2OC(=O)C(=C)[C@]12O3	2	ok	-73.19	30
+Q105236974	COC/C=C1\CN2[C@@H]3C[C@]45C(=Nc6c(OC)cc(OC)c(OC)c64)OC[C@@H]3[C@@H]1C[C@@H]25	4	ok		
+Q105207898	CC(C)=CC(=O)O[C@@H]1C[C@@H]2CC[C@H](C1)N2C	2	ok		
+Q104400294	C=C1C(=O)[C@@]23[C@@H](C(=O)C[C@@H]1[C@H]2O)[C@]1(C)[C@@H](O)CC[C@@](C)(CC=O)[C@H]1C[C@H]3O	2	ok		
+Q105232091	CCN1C[C@]2(C)C=C[C@H](OC)[C@@]34[C@H]1[C@]1(OCO[C@@]15C[C@H](OC(C)=O)[C@H]1C[C@]3(O)[C@@H]5[C@H]1OC)[C@@H](OC(C)=O)[C@H]24	7	ok		
+Q105349233	CCN1C[C@]2(C)CC[C@H](OC)[C@@]34[C@H]1[C@@]1(OCO[C@@]15C[C@H](OC)[C@H]1C[C@@H]3[C@@H]5[C@H]1O)[C@@H](OC)[C@@H]42	7	embed_fail		13
+Q104396613	COC(=O)[C@H](O)[C@H]1C(C)(C)[C@H](OC(C)=O)[C@H]2C(=O)[C@]1(C)[C@H]1CC[C@@]3(C)[C@H](c4ccoc4)OC(=O)C[C@H]3[C@]13O[C@H]23	2	ok	-60.57	18
+Q110169090	CC1=C[C@H]2O[C@@H]3[C@H](O)[C@@H](OC(=O)/C=C\C=C\CO)[C@@](C)([C@]34CO4)[C@@]2(C)CC1	2	ok		
+Q105337919	Cc1cc2c(cc1O)[C@@]1(C)C[C@](O)(CC1(C)C)O2	2	ok		
+Q105365478	C=C1CCC(=O)[C@@]2(C)CC[C@@]3(O)O[C@@]12C[C@@]3(C)CCC(=O)C(C)C	2	ok		
+Q104990992	C=C[C@@](C)(O)CC[C@@]12C[C@H]3C(=O)C[C@@H]1[C@@](C)([C@H](OC(C)=O)C[C@H]2C)[C@@H]3C	4	ok		
+Q105189943	CCN1C[C@]2(CO)CC[C@H](O)[C@]34[C@H]1[C@](O)(C[C@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@H]2O	7	ok		
+Q105240166	CC1=C[C@@H](C)C/C=C/[C@H]2[C@H](O)[C@@]3(C)O[C@@]4(Cc5ccc(O)cc5)NC(=O)[C@]2(C(=O)CC[C@H](O)C1=O)[C@H]4[C@@H]3C	2	ok		
+Q105281773	C/C=C/[C@H]1C=C[C@H](O)[C@H]2O[C@@]3(C)[C@@H](O)[C@@]12C(=O)N3OC	2	ok		
+Q105009460	COC(=O)[C@]1(C)C[C@H]2C3=CC(=O)[C@@H]4[C@@]5(C)CC[C@H](O)C(C)(C)[C@H]5CC[C@@]4(C)[C@]3(C)C[C@H]3O[C@@H]1C[C@@]23C	2	ok		
+Q105125182	CCCC[C@@]12[C@@H]3C[C@@H]4[C@H]5[C@H](C)/C(=C6/OC(=O)C(C)=C6OC)O[C@@]5(O3)[C@@H]1[C@H](O)CN42	5	ok		
+Q105191997	C=C1[C@@H]2C[C@H](O)[C@H]3[C@]4(C)CCC[C@@](C)(C(=O)O[C@@H]5O[C@H](CO)[C@@H](O)[C@H](O)[C@H]5O)[C@H]4CC[C@]3(C2)[C@@H]1O	2	ok		
+Q105375635	C=C1C[C@@]23CC[C@H]4[C@@](C)(C(=O)O[C@@H]5O[C@H](COC(C)=O)[C@@H](O)[C@H](OC(C)=O)[C@H]5O)CCC[C@@]4(C)[C@H]2CC[C@@H]1C3	2	ok		
+Q105145224	C/C=C1/CN2CC[C@@]34c5ccccc5N(C)[C@@]23[C@H]2C[C@@H]1[C@]4(C(=O)OC)[C@H](O)O2	5	ok		
+Q104938341	C/C=C(\C)C(=O)O[C@H]1C[C@@H]2C[C@H](OC(=O)/C=C(\C)C(=O)OCC)C[C@H]1N2C	2	ok		
+Q105192546	C=C(C(=O)O)[C@@H]1CC[C@H](C)[C@]23C=C[C@](C)(O[C@H]2C1)O3	2	ok		
+Q105137491	C=C1C(=O)[C@@]23CC[C@@H]4[C@@]5(CCC[C@@]4(C)C(=O)O5)[C@@]2(C)CC[C@@H]1C3	4	ok		
+Q104399919	CC1=C[C@]23C=C(C)C[C@H](O2)[C@H]2COC(=O)[C@]23CC1	2	ok		
+Q104394446	CCN1C[C@]2(COC)CC[C@H](O)[C@]34C1[C@@H](C[C@H]23)[C@@]1(O)C[C@H](OC)[C@@H]2C[C@@H]4[C@@H]1[C@H]2O	6	ok		
+Q105030649	CC(C)[C@]12C[C@@]3(C)[C@](O)(C[C@@]4(C)Oc5cc(O)c6c(c5C[C@@]43O1)[C@@H](O)[C@@H](C)OC6=O)O2	2	ok		
+Q105030653	COc1ccc2cc1Oc1cc(ccc1O)C[C@]13SS[C@@]4(C(=O)N1C)[C@H](O)C1=COC=C[C@H](OC2=O)[C@H]1N4C3=O	2	ok		
+Q105291467	CC1(C)C=Cc2cc3c4c([nH]c3cc2O1)C(C)(C)[C@H]1C[C@]23CCCN2C(=O)[C@@]1(C4)NC3=O	2	ok		
+Q104888734	COC(=O)[C@H]1[C@H]2C[C@H]3C4=Nc5ccccc5[C@]41CCN3C/C2=C/CO	3	ok		
+Q105309388	COc1cc2c(c(OC)c1OC)-c1c(cc(O)c(OC)c1OC)[C@H]1O[C@@H]2[C@H](C)[C@@H]1C	2	ok		
+Q105158928	CC1(C)CCC[C@@]2(C)[C@@H]3C[C@@H](O)[C@]4(CO)C=C[C@@]3(CC[C@H]12)C4	2	ok		
+Q105233589	CCN1C[C@]2(COC(=O)c3ccccc3NC(C)=O)CCC[C@@]34[C@@H]5C[C@@H]6CC=C([C@H]5C6=O)[C@@](OC)(C[C@H]23)[C@@H]14	7	ok		
+Q104936685	C=C1C2=C([C@H](OCC)C[C@@]34C[C@@H](CC[C@@H]13)[C@](C)(O)C4)C(C)(C)[C@@H](O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C2	2	ok		
+Q105186952	CC(=O)O[C@@H]1[C@@H]2CC[C@@H]3[C@@](C)(O)[C@@H]4C[C@@H](O)C(C)(C)[C@]4(O)[C@@H](O)C[C@@]31C[C@]2(C)O	2	ok		
+Q105287580	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@]1(C)C=CC(=O)C(C)(C)[C@H]1C[C@H]3OC(C)=O	2	ok		
+Q105368720	C[C@H]1C(=O)N2c3ccccc3[C@@]3(O)C[C@@H]4C(=O)N[C@](C)(c5nc6ccccc6c(=O)n54)N1[C@H]23	2	embed_fail		14
+Q105269926	CC[C@H]1C[C@H]2CC3c4[nH]c5cc(OC)ccc5c4CCN(C2)[C@H]31	2	embed_fail		4
+Q105211819	C=C1[C@@H]2CC(=O)[C@@H]3[C@@]([C@H](O)C[C@@H]4[C@@](C)(CO)CCC[C@]43C)([C@@H]1O)[C@@H]2O	2	embed_fail		7
+Q105312650	COC1=C(C)C(=O)C2=C(C1=O)[C@@H](CO)N1[C@H]3[C@@H]4[C@@H](C[C@H]([C@H]1C#N)N4C)[C@H](C#N)N(CCO)[C@@H]23	2	ok		
+Q105326917	COc1ccc2c(c1)C(=O)[C@]13O[C@@]4(C)CC[C@H]([C@H]4C=C1C2=O)[C@@]3(C)C=O	4	ok		
+Q105142551	C=C1C[C@]23C[C@@]4(O)[C@@H]5[C@]6(C)CN4[C@@H]4[C@H]2[C@H](OC(C)=O)[C@H]1[C@H](O)[C@H]3[C@]54CC[C@H]6O	8	ok		
+Q105219462	C[C@@H]1C(=O)O[C@@H]2C[C@@]1(C)[C@@H]1C(=O)[C@]3(O)O[C@@]14[C@@](O)(CC[C@H]1[C@H]3[C@H](O)C=C3CC=CC(=O)[C@@]31C)C(=O)O[C@@]24C	4	ok	-69.32	7
+Q104983517	CCN1C[C@]2(CO)CC[C@H](O)[C@]34[C@H]1[C@](O)([C@H](OC)[C@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@H]2OC	7	ok		
+Q105312580	CN1[C@H]2CC[C@@H]1CC(OC(=O)/C=C/c1ccccc1)C2	2	ok		
+Q105142702	C[C@@]12CCC[C@@]3(COC1=O)[C@H]1CC[C@@H]4C[C@@]1(CC[C@H]23)C[C@@]4(C)O	4	embed_fail		5
+Q104985790	C=C(CC[C@@H](C)[C@H]1CC[C@H]2[C@@H]3C[C@H]4OC[C@@]5(CC[C@H](O)C[C@]45O)[C@H]3CC[C@@]21C)C(C)C	2	ok		
+Q105301783	C=C1C[C@]23C[C@H]4[C@@H]5[C@@]6(CO)CCC[C@]57[C@@H]([C@H]2C[C@H]1[C@H](O)[C@H]37)N4C6	8	ok		
+Q105291159	CC(=O)O[C@H]1CC[C@]2(C)O[C@@H](O)[C@@]1(C)[C@H]2CC[C@@]12[C@H]3N[C@@H]4[C@@H](CC[C@@]45CCC[C@H]51)[C@@]2(C)CC[C@@H]3C(C)C	8	embed_fail		29
+Q105022889	CCN1C[C@]2(COC)C=C[C@H](O)[C@]34[C@H]1[C@](O)([C@@H](OC)[C@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@H]2O	7	ok		
+Q105287088	CC(C)[C@H]1[C@@H]2C(=O)O[C@H]1C(=O)[C@@]1(C)[C@@H](CN(C)C)CC[C@@]21O	2	ok		
+Q105125180	CCCC[C@]12[C@H]3C[C@@H]4[C@H]5[C@H](C)/C(=C6\OC(=O)C(C)=C6OC)O[C@@]5(O3)[C@H]1[C@@H](O)CN42	5	ok		
+Q104994723	C=C1CC[C@@]23C(=O)O[C@@H]4O[C@@H](c5ccoc5)C[C@@]14[C@@H]2CCC=C3C(=O)OC	2	ok		
+Q104252028	C/C=C1\CN(CCO)[C@H]2C[C@@H]1[C@@H](C(=O)OC)n1c2cc2ccccc21	2	ok		
+Q105203850	CCN1C2O[C@H]3CC[C@]2(COC)[C@H]2[C@H](OC)[C@@]4(O)[C@@H]1[C@@]32[C@@H]1C[C@@H]2[C@@H](OC)C[C@@]4(O)[C@H]1[C@H]2OC	8	ok		
+Q105307258	COC(=O)[C@H]1[C@@H]2[C@](C)(C(=O)OC)[C@@H](O[Si](C)(C)C)CC[C@@]2(C(=O)OC)[C@@H]2CC[C@@H]3C[C@]12C[C@@]3(C)O[Si](C)(C)C	2	ok		
+Q105034688	C/C1=C\C(=O)OC[C@]23CC[C@](C)(O)[C@H]4C[C@@]5(O)[C@H](O[C@H]42)[C@H](O)[C@@H](OC(=O)/C=C\C=C\[C@@H]2O[C@H](C1)O[C@H]2C)[C@@]53C	8	embed_fail		15
+Q105023025	CC(=O)O[C@@H]1[C@H]2[C@@H](O)[C@@H](OC(=O)c3ccccc3)[C@]3(C)[C@@H](O)[C@@H](O)C[C@@H](C)[C@@]13OC2(C)C	2	ok		
+Q105160051	C=CC[C@@]12CC(=O)[C@H](O)[C@@](OC)([C@H](c3cc(OC)c4c(c3)OCO4)[C@H]1C)[C@H]2O	2	ok		
+Q104980294	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@@]1(C)[C@H](O)C[C@H](OC(C)=O)C(C)(C)[C@H]1C[C@H]3O	2	ok		
+Q105173354	CC(=O)OC1C2C3C[C@H]4C5=[N+](C)c6ccccc6[C@]51C[C@@H]2[N+]4([O-])[C@@H](C)[C@@H]3C(=O)[O-]	3	ok		
+Q105008959	CC1=C2C[C@H]3CC[C@@H](C)[C@]2(CC1=O)C3(C)C	2	ok		
+Q105291415	CC(C)=CC[C@@H]1C[C@@]2(CC=C(C)C)C(=O)C(C(=O)c3ccccc3)=C3O[C@H](C(C)(C)O)CC[C@]1(C)[C@H]3C2=O	2	ok	-76.32	7
+Q105280399	C=C1C(=O)[C@@]23[C@@H](C[C@H](O)[C@@H]1[C@H]2O)[C@]1(C)CCCC(C)(C)[C@H]1C[C@H]3O	2	ok		
+Q105171371	COC(=O)N1c2c(OC)cccc2[C@]23[C@H]4N5CCC[C@@]4(CC[C@]12C(=O)OC)CC(=O)[C@H]3C5	4	ok		
+Q105199773	CCN1C[C@@H]2CC[C@H](OC)[C@@]34[C@H]1[C@]1(OCO[C@]15C[C@@H](OC)[C@@H]1C[C@@]3(O)[C@H]5[C@@H]1O)[C@H](OC(C)=O)[C@H]24	7	ok		
+Q105264341	C=C1C(=O)O[C@H]2[C@H]1CC[C@@](C)(O)[C@]13C=C[C@](C)([C@H]21)[C@]1(C3)C(=O)O[C@@H]2[C@H]3C(C)=CC[C@H]3[C@](C)(O)C[C@H](OC(C)=O)[C@H]21	2	ok		
+Q105034444	COC(=O)N1c2ccccc2[C@@]23CCN4CC=C[C@]5(CC[C@]12[C@](O)(C(=O)OC)[C@H]5O)[C@H]43	2	ok		
+Q104999456	COc1c(O)c(C(C)C)cc2c1[C@@]13CCCC(C)(C)[C@@H]1[C@H](OC3=O)C2=O	2	ok		
+Q105263128	COC1=C[C@]23C[C@H](C[C@H](c4ccc5c(c4)OCO5)[C@H]2C)OC3=CC1=O	2	ok		
+Q105026028	COc1ccc2c(c1O)N1C(=O)C[C@@H]3OCC=C4CN5CC[C@@]26[C@@H]1[C@H]3[C@H]4C[C@]56O	2	ok		
+Q105100780	C=C1CC[C@H]2[C@@]3(C=C(C(=O)OC)[C@@H]4C(=O)[C@@H](C(C)C)C[C@](O)(O3)[C@@]42C)C1	2	embed_fail		5
+Q105280648	CC(=O)N1C[C@]2(C)CCC[C@@]3(C1=O)[C@H]1C[C@@H]4CC[C@]1(C=C4C[C@@]14C=C[C@@H](O)C[C@@H]1N(C)CC4)CC[C@H]23	4	ok		
+Q105273964	C=C1C[C@@]23CC[C@@H]4[C@@](C)(C(=O)O)CCC[C@@]4(C)[C@@H]2C[C@H](O)[C@@H]1C3	2	ok		
+Q105032842	CC(=O)O[C@H]1[C@]2(O)C[C@]34SSSS[C@](CO)(C(=O)N3[C@@H]2C[C@@]12OC(C)C(C)(C)C2=O)N(C)C4=O	2	ok		
+Q105178732	C/C=C(/C)C(=O)O[C@@H]1[C@@H](OC(=O)[C@@H](C)CC)C[C@]2(C)[C@H]3C(C)=CC(=O)[C@@H]2[C@H]3C1(C)C	4	ok		
+Q105212055	CN1[C@@H]2C[C@H](O)[C@H]1[C@H]([C@@H](O)c1ccccc1)[C@H](OC(=O)c1ccccc1)C2	2	ok		
+Q105274968	COC(=O)[C@@]1(O)C=C(C)C2=CC(=O)[C@@]3(C)[C@H]4C(=O)O[C@H]([C@@H]4C)[C@H](O)[C@@H]3[C@]21C	2	ok		
+Q105233580	C/C=C1\CN2[C@H]3C[C@@H]1[C@](CO)(C(=O)OC)[C@@H]2Cc1c3[nH]c2ccccc12	3	ok		
+Q104981398	C=C(C)[C@H]1CC(=O)C[C@@]23O[C@]4(C)C[C@@H]5OC(=O)[C@@H]([C@@H]5[C@@H]4C2=O)[C@@H]3C1	2	ok		
+Q105329387	C[C@@]12C=C[C@]3(CC[C@@H]4[C@](C)(CCC[C@@]4(C)COC(=O)/C=C/c4ccc(O)cc4)[C@H]3[C@@H](O)C1)C2	2	ok		
+Q105243805	CCN1C[C@]2(C)CC[C@H](O)[C@@]34[C@@H]5C[C@@H]6CC[C@](O)([C@@H](C[C@@H]32)[C@@H]14)[C@H]5[C@H]6O	7	ok		
+Q105005747	CCN1C[C@]2(C)CC[C@H](OC)[C@]34[C@H]1[C@H](C[C@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@]4(O)[C@@H]1[C@H]2O	7	ok		
+Q104918889	CCN1C[C@]2(COC)CC[C@H](OC)[C@@]34[C@@H]5C[C@@H]6[C@@H](OC)C[C@@](O)([C@H]5[C@H]6O)[C@@H]([C@H](O)[C@H]23)[C@@H]14	7	ok		
+Q104995204	C=C1C[C@@]23C=CC(=O)[C@@](C)(CCC(=O)Nc4c(O)ccc(C(=O)OC)c4O)[C@H]2C[C@@H]1C[C@H]3O	2	ok		
+Q104975410	CN1[C@H]2CC[C@@H]1CC(OC(=O)Cc1ccccc1)C2	2	ok		
+Q105250653	C=C1C(=O)[C@]23[C@H](O)[C@H]1CC[C@@H]2[C@@]12CO[C@]3(O)[C@@H](O)[C@@H]1C(C)(C)CC[C@@H]2O	4	ok		
+Q104944661	CC1(C)OC(=O)CC[C@]2(C)[C@@H]1CC[C@@]13CC[C@@H](C[C@@H]21)[C@@](C)(O)C3	2	ok		
+Q104999636	CCC[C@@H]1[C@H]2C(=O)OC(=O)[C@@]23CC[C@@]12C(=O)OC(=O)[C@@H]2C[C@H](C)[C@H]3O	2	ok		
+Q105277296	C=C1C[C@]23CC[C@H]4C(C)(C)C(=O)CC[C@@]4(C)[C@H]2C[C@H]1[C@H](O)C3=O	2	ok		
+Q105154119	C/C=C1\c2ccc(C=O)n2[C@@H]2C[C@H]1[C@@H](C(=O)OC)c1c2[nH]c2ccccc12	2	ok		
+Q105029178	C[C@@]1(CO[C@@H]2O[C@H](CO)[C@@H](OS(=O)(=O)O)[C@H](O)[C@H]2O)CCC[C@]2(C)[C@@H]1CC[C@@]13C[C@@H](CC[C@@H]21)[C@@](O)(CO)[C@@H]3O	2	ok		
+Q104936813	C/C=C(/C)C(=O)O[C@@H]1[C@@H](OC(=O)/C(C)=C/C)C[C@]2(C)[C@H]3C(C)=CC(=O)[C@@H]2[C@H]3C1(C)C	4	ok		
+Q105135964	C=C1[C@@H]2CC[C@H]3[C@@]45CO[C@](O)([C@@H](O)[C@@H]4[C@](C)(CO)CC[C@H]5O)[C@]3([C@@H]1O)[C@@H]2O	4	embed_fail		22
+Q105000383	Cc1cc2c(cc1O)[C@]1(CO)C[C@@](O)(CC1(C)C)O2	2	ok		
+Q105150834	C/C=C1/CN2CC[C@@]34c5cc(OC)ccc5N(C)[C@@]23CC[C@@H]1[C@@H]4C(=O)OC	3	ok		
+Q105283856	CCN1C[C@H]2CC[C@@H](OC)[C@]34[C@H]2C[C@H]([C@H]13)[C@@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@@H]2O	7	ok		
+Q105036120	C=C1[C@H](F)[C@]23C[C@H]1CC[C@H]2[C@@]12CC[C@H](O)[C@@](C)(C(=O)O1)[C@H]2[C@@H]3C(=O)OC	4	ok		
+Q105003492	CC(C)[C@@H](C)/C=C/[C@@H](C)[C@H]1CC[C@H]2[C@]34C=C[C@@]5(C[C@@H](O)CC[C@]5(C)C3=CC[C@]12C)OO4	2	ok		
+Q105169432	CC1(C)C(=O)CC[C@]2(C)[C@H]3CC[C@H]4C[C@]3(CC[C@@H]12)C[C@@]4(O)CO	2	ok		
+Q104399395	C[C@@]12CCC[C@@](C)(C(=O)O)C1CC[C@@]13CC4[C@@H](CC12)[C@]4(C)C3	3	embed_fail		19
+Q104986260	C/C=C1\CN2[C@H]3C[C@@H]1[C@@]1(C(=O)OC)[C@@H]2C[C@]2(c4ccccc4N(C)[C@H]32)[C@@H]1O	4	ok		
+Q105283142	C=C1C(=O)O[C@H]2[C@@H]1[C@H](OC(=O)/C(C)=C/C)[C@@H]1C(=C)[C@H]3OC[C@H](O3)[C@@]1(C)[C@H]2O	2	ok		
+Q105348813	CC(=O)O[C@@H]1[C@@H](O)[C@H]2O[C@@H]3C=C(C)CC[C@]3(CO)[C@]1(C)[C@]21CO1	2	ok		
+Q105005161	CC1(C)CCC[C@@]2(C)[C@H]3CC[C@@H]4C[C@@]3(CC[C@H]12)C[C@@]4(C)O	2	ok		
+Q105007496	C=C1C[C@]23C[C@@]1(O)CC[C@H]2[C@@]12CCC[C@@](C)(C(=O)O[C@H]1O)[C@H]2[C@@H]3C(=O)O	4	ok		
+Q104921182	CC(C)[C@@H]1CC[C@H]2[C@@]1(C)CC[C@]13CC[C@](C)(O1)[C@@H](CO)[C@]23O	2	ok		
+Q105113281	C=C1C(=O)[C@]23C[C@H]1CC[C@H]2[C@@]1(CCC[C@](C)(COC(C)=O)[C@H]1C=O)COC3=O	2	ok		
+Q105150067	CC1(C)CCC[C@@]2(C)[C@@H]1CC[C@]13C[C@H](CC[C@@H]21)[C@@](O)(CO)C3	2	ok		
+Q106029739	C/C=C1/CN2[C@H]3C[C@@]45c6ccccc6N(C)[C@H]4[C@@H]2C[C@@H]1[C@@H]3[C@H]5OC(=O)c1cc(OC)c(OC)c(OC)c1	4	ok		
+Q105153334	C[C@@]12CCC[C@@](C)(CO)[C@@H]1CC[C@]13C[C@H](C(=O)O)[C@H](CC[C@@H]12)C3	2	ok		
+Q105030862	C/C=C1/CN2[C@@H]3C[C@@]45c6cc(OC)c(OC)cc6N(C)[C@]4(O3)[C@@H]2C[C@@H]1[C@@]5(COC(C)=O)C(=O)OC	4	ok		
+Q105342150	CC(C)=C1CC[C@]2(C)C[C@@H]3O[C@]12CC[C@]3(O)C(=O)O	2	ok		
+Q105244457	CC1(C)[C@@H]2CC[C@]34C=C[C@](C)(CC[C@@H]3[C@@]23CC[C@]1(O)OC3)C4	4	ok		
+Q105152470	CC(C)[C@@H](C)C=C[C@H](C)[C@H]1CCC2=C3C(=O)C[C@@]45C[C@H](O)CC[C@@]4(C)[C@]3(CC[C@@]21C)OO5	2	ok		
+Q105172018	CC1=C[C@H]2O[C@@H]3C[C@H]4OC(=O)/C=C\C=C\[C@]5([C@H](C)O)OCC/C(=C/C(=O)OC[C@@]2(CC1)[C@]4(C)[C@]31CO1)[C@H]5O	3	ok	-4.12	15
+Q104923452	COc1ccc2c(c1O)N(C(C)=O)[C@@H]1[C@@H]3[C@@H](O)OCC=C4CN5CC[C@]21[C@@H]5C[C@@H]43	2	ok		
+Q105250435	Cc1cc(O)c2c3c1C(=O)[C@@H]1C4=C(C(=O)[C@]5(O)COC(=O)c6c(O)cc(C)c4c65)[C@@]3(COC2=O)[C@H]1O	2	ok		
+Q105177438	CC(=O)O[C@H]1CC[C@@]2(C)[C@@H](CC[C@]3(C)[C@@H]2C=C[C@]24OC(=O)[C@@]5(CC[C@H](C)[C@H](C)[C@H]52)CC[C@]43C)C1(C)C	2	ok		
+Q105279018	CCN1C[C@@]2(COC)CC[C@H](O)[C@]34[C@H]2[C@H](OC)[C@](O)([C@H]13)[C@@]1(OC)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@@H]2OC(C)=O	7	ok		
+Q104918498	O=C(O[C@@H]1C[C@@H]2CC[C@H](C1)N2)[C@@H](CO)c1ccccc1	2	ok		
+Q105262659	C=C1CC[C@H]2[C@]3(C)CCC[C@@]24[C@H](OC3=O)O[C@H](c2ccoc2)C[C@@H]14	2	ok		
+Q105147026	Cc1cccc2oc(=O)c3c(c12)OC(C)(C)[C@@H]1[C@@H]3C[C@]2(C)C[C@@H]1c1c(c3c(C)cccc3oc1=O)O2	2	embed_fail		19
+Q104398965	COC(=O)C1=C2CCC3=C2[C@]2(C1)[C@@]1(O)[C@@H]4CC[C@]2(C)[C@@H](CC3)CN1C[C@H]4C	4	ok		
+Q104947874	COC(=O)C1=C2Nc3cc(OC)ccc3[C@@]23CCN2C[C@]4(O[C@@H]4C)[C@@H]1C[C@H]23	2	ok		
+Q104971069	C[C@H](CO)c1cc2c(c(O)c1O)[C@@]13CCCC(C)(C)[C@@H]1[C@H](OC3=O)[C@H]2O	2	ok		
+Q104999172	CC(C)=CCC[C@@]1(C)CC[C@]2(C)[C@H]3CC[C@@H]4C(C)(C)[C@@H]5CC[C@]4(O5)[C@]3(C)CC[C@@]2(C)C1	2	ok		
+Q105188344	COC(=O)N1c2c(ccc3c2OCO3)[C@]23[C@H]4N5CCC[C@]46CC[C@]12[C@@](O)(C6)C(=O)[C@H]3C5	4	ok		
+Q105141739	CC[C@@H](C)C(=O)O[C@H]1C(=O)O[C@@H]2C[C@H]3[C@@H](C)C[C@H](C)[C@@H](O)[C@]3(C)[C@@H]3[C@@]24CO[C@@]3(O)[C@H](O)[C@H](C)[C@H]14	2	ok		
+Q105327800	COC(=O)C1=C2CCC3=C2[C@]2(C1)[C@@]1(C)CC[C@@H]4C(C)CN(C[C@@H]1C[C@H]3O)[C@@]42O	4	ok	49.44	22
+Q104980795	CC1=CC(=O)O[C@H]1[C@@]1(C)C[C@@H](O)[C@@]23CO[C@@H]4[C@@H](OC(=O)[C@@H](O)[C@@]42O)[C@H](O)[C@H]13	4	ok	-83.92	16
+Q105267164	CCN1C[C@]2(C)CC[C@H](OC)[C@@]34[C@H]1[C@]1(OCO[C@@]15C[C@H](OC)[C@H]1C[C@]3(O)[C@@H]5[C@H]1OC)C(=O)[C@H]24	7	ok		
+Q104910466	CCN1C[C@]2(C)CC[C@H](O)[C@]34[C@H]1[C@](O)([C@@H](OC)[C@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@]4(O)[C@@H]1[C@H]2OC(=O)c1ccccc1	7	ok		
+Q105184809	C=C1C(=O)[C@]23C[C@H]1CC[C@@]2(O)[C@]1(C)CCC[C@@](C)(C(=O)O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H]1[C@H](O)C3	2	ok		
+Q104970312	CC1=C(O)C(=O)[C@H]2c3ccccc3[C@@H]3Nc4c(cc(O)c5c4C(=O)c4c(O)ccc(O)c4C5=O)[C@@]2(O)[C@]13O	4	ok		
+Q105112196	COc1ccc(C(=O)O[C@@H]2[C@](O)(CO)[C@H]3CC[C@]24[C@@H](C3)[C@@]23CCC[C@@]5(C)CN(C)[C@@H]2[C@@H]4C[C@@H]35)cc1OC	7	ok	-114.99	24
+Q104375866	CCN1C[C@]2(COC)CC[C@H](O)[C@]34[C@H]1[C@](O)([C@@H](OC)[C@H]23)[C@@]1(O)C[C@H](OC)C2C[C@@H]4[C@@H]1[C@H]2O	6	ok		
+Q105246461	C=C1C[C@@]23CC[C@H]4[C@@](C)(CC[C@@H](O)[C@@]4(C)CO)[C@@H]2CC[C@@H]1C3	2	ok		
+Q105280017	CC1(C)C[C@@H](Cl)[C@]23[C@@H]4CC(=O)N2C=CC2=NC(=O)N[C@@]21N3c1ccccc14	2	ok		
+Q105122189	CC1=C[C@@]23CC[C@H]4[C@@](C)(CCC[C@@]4(C)C=O)[C@@H]2CC[C@@H]1C3	2	ok		
+Q105346616	CC1(C)CC[C@]23CO[C@@]4(CCC5[C@@]6(C)CCC(O)C(C)(C)C6CC[C@@]5(C)[C@]4(C)CC2(O)O)C3C1	2	ok		
+Q105186854	C=CCC1=C[C@]2(OC)C(=O)[C@@H]([C@H]1O)[C@H](c1cc(OC)c(OC)c(OC)c1)[C@H]2C	2	embed_fail		5
+Q105165536	CCN1C[C@]2(OC(C)=O)CC[C@H](O)[C@]34C5C[C@H]6[C@@H](OC)C[C@@](O)(C5[C@H]6OC)[C@H]([C@@H](OC)C23)[C@H]14	5	embed_fail		4
+Q104908747	CC1=C[C@@H]2[C@@]3(O[C@H]([C@H]4CC(=O)C[C@@H](C)[C@]24O)[C@](O)(CO)[C@H]3O)[C@H]1O	2	ok		
+Q105345694	C[C@H]1CC(=O)N2C[C@]34C[C@]5(CC(=O)N(C)C5=O)C(C)(C)[C@@H]3C[C@]12C(=O)N4C	2	ok		
+Q104912867	C=C(C)[C@H]1CC[C@]23CO[C@]4(OO2)C2=C(C(=O)C(C)=C[C@H]1[C@H]23)[C@@H](O)[C@@H]4C	2	ok		
+Q105282622	C=C1[C@H]2CC[C@H]3[C@](CC[C@H]4[C@](C)(C(=O)O)CCC[C@]34C)(C2)[C@@H]1OC/C(C)=C\C	2	ok		
+Q105328466	C=C1C(=O)[C@]23[C@@H](CC[C@H]1[C@H]2O)[C@]1(C)C[C@@H](O)CC(C)(C)[C@H]1C[C@H]3O	2	ok		
+Q105167056	CC1=C[C@@]23C[C@@H](O)[C@@]4(O)[C@@H]([C@@H](O)[C@H](O)C4(C)C)[C@](C)(O)[C@@H]2CC[C@@H]1[C@H]3O	2	ok		
+Q105187750	C=C1C(=O)[C@@]23CC[C@@H]4[C@](C)(CO)CCC[C@@]4(C)[C@@H]2CC[C@@H]1C3	2	ok		
+Q105116002	CC1(C)CC(=O)C=C2C(=O)[C@]3(Cl)C[C@@]21CC[C@@]3(C)Cl	2	ok		
+Q105192882	Cc1cccc2oc(=O)c3c(c12)O[C@]1(C(=O)CC(C)C)O[C@@H]3[C@H]2[C@@H](C)CC[C@H]2[C@@H]1C	2	embed_fail		21
+Q105279860	C/C=C(\C)C(=O)O[C@H]1C[C@@H]2CC[C@H](C1)N2C	2	ok		
+Q105139913	CC1=C[C@H]2O[C@@H]3C[C@H]4OC(=O)/C=C\C=C/[C@@H]([C@H](C)O)OCC/C(C)=C\C(=O)OC[C@@]2(CC1)[C@]4(C)[C@]31CO1	2	ok		
+Q105222592	COc1ccc2c(c1C)C=C[C@@]1(C)[C@@H]3CC[C@]21O[C@@]1(OC(C)(C)[C@@H](C)[C@H]1O)[C@H]3C	2	ok		
+Q105184497	C[C@@]12[C@@H]([C@H]3OC(=O)[C@]1(O)[C@@H]1O[C@H]31)[C@@]1(C)C[C@H](c3ccoc3)OC(=O)C1=C[C@H]2O	2	ok		
+Q105260017	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@]1(C)[C@@H](OC(C)=O)CC(=O)C(C)(C)[C@H]1C[C@H]3O	2	ok		
+Q105142764	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@@]12CO[C@]3(O)[C@@H](O)[C@@H]1[C@@](C)(CO)CC[C@@H]2OC(C)=O	4	ok		
+Q105300483	CC[C@H](O)[C@@H]1CC[C@@H]2O[C@@]34CCCN1[C@@H]2[C@H]3[C@H](C)/C(=C1/OC(=O)C(C)=C1OC)O4	2	ok		
+Q105153017	C/C=C1/CN2CC[C@@]34C5=CC(=O)C=CC5=N[C@@]23CC[C@@H]1[C@H]4C(=O)OC	3	ok		
+Q104941801	COC(=O)[C@]1(O)[C@H]2C[C@]3([C@@H](C)CC[C@]3(O)[C@]13COC3=O)[C@@H](O)C(=O)O2	2	ok	-74.20	8
+Q105279208	C=C1C(=O)O[C@@H]2[C@H](OC(C)=O)[C@H]1[C@@H](OC(=O)C(C)(C)O)[C@@H](C(=C)C=O)[C@]2(C)[C@H]1CO1	2	ok	-65.53	5
+Q105236114	CC(C)[C@]1(O)[C@H]2OC(=O)[C@@H]1[C@]1(O)[C@H]3O[C@H]3[C@@]3(CO3)[C@]1(C)[C@@H]2O	2	ok		
+Q105117271	C/C=C1/CN2[C@H]3C[C@@H]1[C@](OC)(C(=O)OC)[C@@H]2Cc1c3[nH]c2ccccc12	3	ok	-67.61	15
+Q104919757	CC[C@H]1C[C@H]2CN3CC[C@@]4(O)C(=Nc5ccc(OC)cc54)[C@](C(=O)OC)(C2)[C@H]13	3	ok	-101.80	21
+Q104995219	C[C@@H]1CCC=C2C(=O)[C@H]3OC(C)(C)[C@H]([C@@H]3O)[C@]21C	2	ok		
+Q105124402	CC(=O)c1c(O)c(C(C)C)cc2c(c1=O)[C@@]13CCCC(C)(C)[C@@H]1[C@@H](O)[C@@H]2O[C@H]3O	2	ok		
+Q104958358	C/C=C(/C)C(=O)O[C@@H]1[C@H](OC(=O)/C(C)=C\C)[C@@H](O)C(C)(C)[C@@H]2[C@H]3C(=O)C=C(C)[C@@H]2[C@@]13C	4	ok		
+Q105363345	COC(=O)[C@@H]1C[C@]23C4=C(CC[C@@H]5CN[C@H]2[C@@H](C(C)C)[C@@H](O)C[C@@]53C)CC[C@@H]41	4	ok	-56.81	11
+Q105142575	CC(C)=CC[C@H]1C[C@]2(CC=C(C)C)C(=O)C(=C(O)c3ccccc3)C(=O)[C@@](CC=C(C)C)(C2=O)C1(C)C	2	ok		
+Q105340285	CCN1C[C@]2(COC)CC[C@H](O)[C@]34C1[C@H]([C@H](OC)[C@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@H]2O	6	ok		
+Q105215429	CC[C@]12CC[C@@]3(CO)[C@H](CCC4=C5[C@H](CC4)[C@H](C(=O)OC)C[C@]513)CN2	4	ok	-59.34	8
+Q105253961	C[C@H]1C[C@H]2Cc3nc(O)ccc3[C@@]3(C1)[C@@H]2CCCN3C	2	ok	-72.07	3
+Q104983348	C=C(C)[C@@H]1C[C@]23C(=O)C(C(=O)[C@H](C)CC)=C(O)[C@](C)(C[C@H]2C1(C)C)C3=O	2	ok		
+Q105322894	C=C1[C@@H]2CC[C@@H]3[C@@H](OC(=O)[C@@H](C)[C@H](C)O)[C@@]2(C[C@@H](O)[C@@]2(O)[C@H]1[C@@H](O)[C@H](O)C2(C)C)C[C@@]3(C)O	2	ok		
+Q105219144	C=C1C(=O)[C@@]23[C@@H]([C@@H](O)C[C@@H]1[C@H]2O)[C@]12CCCC(C)(C)[C@H]1[C@H](OC(C)=O)[C@@]3(O)OC2	4	ok		
+Q105188566	C=C1C[C@]23CC[C@H]4[C@]56CC(=O)C[C@@]4(C)CN[C@@H]5[C@H]2[C@H](O)[C@H]1[C@@H](O)[C@H]36	6	ok		
+Q105192355	COc1c2c(c(CC=C(C)C)c3c1[C@@]1(O)C[C@@H](O3)c3c(O)cccc3O1)OC(C)(C)C=C2	2	ok		
+Q105328514	CC[C@@H]1CN2CCC34C(=Nc5ccccc53)C[C@H]1C[C@H]24	2	ok		
+Q105263098	CC(=O)O[C@@H]1CC(C)[C@H]2C[C@H]3CC[C@](C)(OC3(C)C)C12	2	ok		
+Q105302115	COC(=O)C[C@H]1C(C)(C)[C@H](O)[C@]2(C)CC3=C4CC(=O)O[C@@H](c5ccoc5)[C@]4(C)CC[C@@H]3[C@@]1(C)C2=O	2	ok		
+Q105283755	C/C(CO)=C1\CC[C@]2(C)[C@@H]3[C@H]1[C@H]2CC[C@]3(C)O	4	ok		
+Q105223824	COC(=O)C1=C2C[C@@H]3CN4CCC[C@H]([C@H](O)C1)[C@]24C[C@@H]3C	2	ok		
+Q105168832	C=C1C(=O)[C@@]23[C@@H]([C@@H](OC(C)=O)C[C@@H]1[C@H]2O)[C@]12CCCC(C)(C)[C@H]1C(=O)[C@@]3(O)[C@@H]2O	4	ok		
+Q105242242	C[C@H]1C[C@H](O)[C@H](O)[C@@]2(C)C1=CC(=O)[C@]1(C)[C@H]2[C@@H](O)[C@H]2OC(=O)[C@@H]1[C@@H]2C	2	ok		
+Q105215741	CC1(C)CC[C@H](O)[C@@]2(C)[C@@H]3CC[C@]4(C)C[C@@]3(CC[C@H]12)O[C@H]4CO	2	ok		
+Q104375739	C[C@H]1CC[C@@H]2C(C)(C)[C@@](C)(O)[C@@H]3CC[C@]12C3	2	ok		
+Q105277206	CC(C)=CC/C=C(/C)[C@H]1C=C[C@]2(C=O)[C@H]3CC(=O)[C@H]([C@@H]3C)[C@@H]12	2	ok		
+Q105152271	C/C=C(\C)C(=O)OC(C)CC(=O)O[C@]12CCC[C@H](C(C)C1)N2C	2	ok		
+Q105247014	C=C1C2CC[C@@]3(CC[C@H]4[C@]5(C=[N+](CCO)C[C@]4(C)CCC5)[C@@H]3C2)[C@@H]1O	3	ok	0.13	5
+Q105323156	COc1cc2c(cc1O)C[C@H]1c3cc(OC)c(OC)cc3[C@@H]2CN1C	2	ok		
+Q105326140	C[C@]12C[C@H]([C@H]3C[C@H]4C[C@]3(O)[C@@]3(C)CC[C@H]5[C@@H](C[C@H]6O[C@]67CC=CC(=O)[C@]57C)[C@]43O)O[C@@H](O)[C@@]1(C)O2	2	ok		
+Q105116637	C=C1C(=O)[C@]23C[C@H]1C[C@H](O)[C@H]2[C@]1(C)[C@@H](O)C[C@H](OC(C)=O)C(C)(C)[C@H]1[C@@H](O)[C@@H]3OC(C)=O	2	ok		
+Q104937419	C=C1[C@H](OC(=O)/C(C)=C/C)[C@@]23CC[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)O)[C@H]2CC[C@@H]1C3	2	ok		
+Q105348071	CO[C@]12C=C3C(=O)c4c(O)cc(O)cc4O[C@]34[C@H](C1)C(C)(C)O[C@]4(CC=C(C)C)C2=O	4	ok		
+Q105245935	C/C=C1/CN2CC[C@@]34c5ccccc5N[C@@]23[C@H](O)C[C@@H]1[C@@]4(COC(C)=O)C(=O)OC	3	ok		
+Q105158669	COC(=O)N1c2ccc(OC)cc2[C@]23CCN4C(=O)C=C[C@]45CC[C@]12[C@H](C5)C(=O)O3	4	ok	62.21	25
+Q105380595	C[C@@H]1CC[C@@]23O[C@@]4(O)C[C@@]12[C@@H](O)C(=O)OC[C@]3(C)[C@@]4(C)O	2	ok		
+Q104972477	C/C(=C\[C@H](O)[C@H](O)C(C)(C)O)[C@H]1CC[C@]2(C)[C@@H]1C[C@@H](O)[C@@H]1[C@]34CC[C@](O)(OC3)C(C)(C)[C@@H]4CC[C@]12C	2	ok		
+Q105276407	C[C@@H]1[C@H](O)C[C@]23OC(=O)C[C@]12C[C@@]1(O)OC[C@]3(C)[C@H]1C	2	ok		
+Q104944306	C=C1CC[C@]23C(C(=O)OC)=CCC[C@H]2[C@]12C[C@H](c1ccoc1)O[C@H]2O[C@H]3O	2	ok		
+Q105270466	CC(=O)OC[C@@]1(O)CC[C@]23C[C@H]1C=C2CC[C@@H]1[C@]3(C)CC[C@@H](O)[C@@]1(C)CO	2	ok		
+Q105207732	COC(=O)[C@]1(C)CCC[C@@]2(C)[C@@H]3CC[C@@H]4C[C@]3(C=C4C=O)CC[C@@H]21	2	ok		
+Q105314677	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@]12CO[C@]3(O)[C@@H](O)[C@H]1[C@](C)(COC(C)=O)CC[C@H]2O	4	embed_fail		14
+Q104402797	COC(=O)[C@@H]1C[C@]23CC[C@@]14Nc1ccccc1[C@@]41CCN(C[C@@H]4O[C@@H]42)[C@@H]31	2	ok		
+Q105260867	CC(C)=CCC1=C2O[C@H](C(C)(C)O)CC[C@]3(C)[C@@H](CC=C(C)C)C[C@](CC=C(C)C)(C1=O)C(=O)[C@]23C(=O)C(C)C	2	ok		
+Q105385021	C=C1[C@H](O)[C@@]23CC[C@@H]4[C@](C)(C(=O)O)CCC[C@@]4(C)[C@]2(O)CC[C@@H]1C3	2	ok		
+Q105363997	C=C(C)[C@@]12O[C@@]3(c4ccccc4)O[C@@H]1[C@@H]1[C@@H]4O[C@]4(CO)[C@@H](O)[C@]4(O)C(=O)C(C)=C[C@H]4[C@@]1(O3)[C@H](C)[C@H]2OC(C)=O	3	ok		
+Q105126283	CC(=O)O[C@@H]1[C@@H]2C(C)=C3C[C@H](C(C)C)C(=O)C[C@H](C)[C@@]31[C@H]1C(=O)C(C)=C3CC(=C(C)C)C(=O)C[C@@H](C)[C@]321	2	ok		
+Q104403304	CC[C@H]1C[C@@H]2C[C@]3(C(=O)OC)c4[nH]c5ccccc5c4[C@H]4CN([C@H]2O4)[C@@H]13	4	ok		
+Q104939069	CC1(C)CCC[C@@]2(C)[C@@H]3CC[C@]4(C)C=C[C@]3(C4)C(=O)C[C@H]12	2	ok		
+Q105287161	CCN1C[C@]2(COC)CC[C@H](OC)[C@]34[C@H]1[C@](O)([C@@H](OC)[C@H]23)[C@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H](C1)[C@H]2O	8	embed_fail		21
+Q105224455	CC1=CC[C@]2(OC1=O)O[C@H]1O[C@H]3C[C@@]14[C@H](CC[C@@]4(C)C1=C3C=C3C=CC(=O)OC(C)(C)[C@@H]3CC1)[C@@H]2C	2	ok		
+Q105218393	CCO[C@H]1C[C@@H]2O[C@@H]3[C@]14CC[C@@]1(N(C(=O)OC)c5c(OC)cccc5[C@@]15CCN2[C@@H]45)[C@]3(O)C(=O)OC	5	ok		
+Q105277028	C=C1CC[C@H]2[C@H]3[C@@H]1[C@]2(C)CC[C@@H]3C(C)C	4	ok		
+Q105228236	C=C1C[C@@]23C[C@H](O)[C@@H]4C(C)(C)CCC[C@@]4(C)[C@@H]2CC[C@@H]1C3	2	ok		
+Q105386893	COc1ccc2c(c1CO)C=C[C@@]1(C)[C@@H]3CC[C@]21O[C@@]1(OC(C)(C)[C@@H](C)[C@H]1O)[C@H]3C	2	ok		
+Q105112853	C=C1[C@H](O)[C@@]23[C@@H](O)[C@@H]1CC[C@@H]2[C@]12[C@@H](OC)O[C@@]3(O)[C@H](O)[C@H]1C(C)(C)CC[C@H]2O	4	ok		
+Q104917505	C=CC[C@]12C[C@H](OC)[C@@H](O)[C@@](OC)([C@H](c3ccc4c(c3)OCO4)[C@H]1C)[C@H]2O	2	embed_fail		10
+Q105150824	CC(=O)O[C@@H](C[C@]12C(=O)OC[C@@]34[C@@H]1CCC[C@]3(O)CO[C@]4(O)C[C@H]2C)c1ccoc1	2	ok		
+Q105247173	C=C1[C@@H]2C[C@@]3(C)[C@H](C4=C[C@@H](O)OC4=O)OC(=O)C[C@]13O[C@H]1C[C@@H](OC(C)=O)C(C)(C)[C@H](CC(=O)OC)[C@@]1(C)C2=O	2	ok		
+Q105265030	CC(=O)OC[C@]1(C)[C@H](O)CC[C@@]2(C)[C@H]1CCC1=C[C@@H]3C[C@@]12CC[C@]3(O)CO	2	ok		
+Q105252236	C=C1C(=O)O[C@H]2C[C@@]3(C)C[C@]4(O)[C@@H](O[C@H]5CC(=O)O[C@]54[C@H]12)O3	2	ok		
+Q104944665	C[C@H]1CO[C@]23CC[C@@H]1[C@@H]2[C@H]1CC[C@@H]2[C@@]4(C)CC[C@H](O)C(C)(C)[C@@H]4CC[C@@]2(C)[C@]1(C)CC3	2	embed_fail		4
+Q105130039	CCN1C[C@]2(CO)CC[C@H](O)[C@]34[C@H]1[C@](O)([C@@H](OC)[C@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@H]2OC(C)=O	7	ok		
+Q105216979	CC1=C[C@@H]2[C@H]3[C@H](C(C)=C4[C@H]5OC(=O)[C@H](C)[C@@H]5CC[C@@](C)(O)[C@@H]43)[C@@]13[C@H]1OC(=O)[C@@H](C)[C@@H]1CC[C@](C)(O)[C@H]23	2	embed_fail		22
+Q105160312	CCN1C[C@@]2(C)CC[C@@H](O)[C@@]34[C@@H]1[C@@H]([C@@H](OC)[C@@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@@H]2O	7	ok		
+Q105148054	Cc1cc(O)c2c(c1)C(=O)[C@@]13CC(=O)[C@H]4C5=C(C(=O)c6c(O)cc(C)c(O)c6C5=O)[C@@H](C(O)=C1C2=O)[C@@H](O)[C@H]43	2	ok		
+Q104970745	C=C1C[C@@H](O)[C@H]2O[C@H]3C[C@@](C)(Cl)[C@@H](Br)C[C@@]13C2(C)C	2	ok		
+Q105147905	C[C@@H]1C[C@]2(C[C@@H](C)[C@H]3[C@@H](C[C@@]4(C)[C@@H]5CC[C@H]6C(C)(C)OC(=O)C=C[C@@]67C[C@]5(CC[C@]34C)OO7)O2)OC1=O	2	ok		
+Q104401160	COC(=O)C[C@H]1C(C)(C)[C@H](OC(C)=O)[C@]2(O)CC3=C4CC(=O)O[C@@H](c5ccoc5)[C@]4(C)CC[C@@H]3[C@@]1(C)C2=O	2	ok	-76.39	14
+Q105250837	CC1=CC[C@@H]2[C@]34CC[C@](O)(OC3)C(C)(C)[C@]4(O)CC[C@@]2(C)[C@]12Cc1c(cc(-c3cccnc3)oc1=O)O2	2	ok		
+Q105188556	C[C@@]12CC[C@]3(O)NC(=O)C[C@@H]3[C@@H]1CC[C@@]13C[C@@H](CC[C@H]12)[C@@](O)(CO)C3	2	ok		
+Q105364275	C[C@H]1CN2C[C@]34Cc5c([nH]c6ccccc56)C(C)(C)[C@@H]3C[C@@]2(C1)C(=O)N4	2	ok		
+Q105268393	C/C=C1/C[N@+]2([O-])CC[C@@]34c5ccccc5N(C)[C@@H]3[C@@H]2C[C@@H]1[C@H]4C(=O)OC	3	ok		
+Q104403316	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@]1(CO)CC[C@H](O)C(C)(C)[C@H]1C[C@H]3O	2	ok		
+Q105033410	C=C1C[C@@]23CC[C@@H]4[C@@](C)(C(=O)O)CCC[C@@]4(C)[C@@H]2[C@H](OC(C)=O)C[C@H]1C3	2	embed_fail		24
+Q105109852	COC1=CC(=O)c2c(O)c3c(c(O)c2C1=O)C[C@]1(C)O[C@H]3C[C@H](C(=O)O)O1	2	ok	-64.31	20
+Q104956221	CO[C@@H]1C2=C(C(=O)C(=O)C(C(C)C)=C2)[C@@]23CCCC(C)(C)[C@@H]2[C@@H]1OC3=O	2	ok		
+Q105228657	C=C1C[C@@]23CC[C@H]4[C@@](C)([C@H](OC(C)=O)CC[C@@]4(C)C(=O)O)[C@@H]2CC[C@@H]1C3	2	ok		
+Q104968051	C=C1[C@@]2(C)C[C@H]3[C@](C)(CCC(=O)O)C(C(C)(C)O)=CC[C@]3(C)[C@]1(C(=O)OC)C(=O)[C@@](C)(O)C2=O	2	ok		
+Q105252246	C/C=C1/CN2CC[C@]34C(=C(C=N)[C@H]1C[C@H]23)N(C(C)=O)c1c4ccc(OC)c1O	2	ok		
+Q105272967	C[C@H]1[C@H](C)CC[C@@]23CC[C@]4(C)[C@](OC2=O)([C@H](O)C[C@@H]2[C@@]5(C)CC[C@H](O)C[C@@H]5CC[C@]24C)[C@H]13	2	ok		
+Q105306233	C=C1C(=O)O[C@@H]2C[C@@]1(C)OC[C@H]2[C@H]1CC[C@H]2[C@@H]3CC=C4CC=CC(=O)[C@]4(C)[C@H]3[C@H](O)[C@@H](O)[C@@]21C	2	ok		
+Q105178196	CCN1C[C@@]2(C)CC[C@@H](OC)[C@@]34[C@@H]1[C@@H](C[C@@H]23)[C@]1(O)C[C@@H](OC)[C@@H]2C[C@@]4(O)[C@H]1[C@@H]2OC(C)=O	7	ok		
+Q105283383	CCN1C[C@]2(CO)CC[C@H](OC)[C@@]34[C@@H]5C[C@@H]6[C@@H](OC)C[C@@](O)([C@H]5[C@H]6OC)[C@@H]([C@H](OC)[C@H]23)[C@@H]14	7	ok		
+Q105208879	C=C1[C@H]2C[C@@H]3[C@H]4N5C[C@@]6(C)CC[C@@H](O)[C@@]47[C@@H]6[C@@H]5C[C@]3([C@@H]1O)[C@H]7C2	8	ok		
+Q105313291	C=C1C[C@]23C[C@@]1(O)CC[C@@H]2[C@]12C=C[C@@H](O[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O)[C@](C)(C(=O)O1)[C@@H]2[C@H]3C(=O)O	4	ok		
+Q105179861	C=C1C[C@]23CC[C@@H]4[C@](C)(C(=O)O)CCC[C@]4(C)[C@H]2CC[C@H]1C3	2	ok		
+Q105293203	CC[C@H]1N[C@@H]2C[C@@]3(C(=O)N(OC)c4ccccc43)[C@H]3OC[C@@H]2[C@@H]1[C@H]3O	4	ok	-57.29	4
+Q105244586	CC(C)=CCc1c(O)c(CC=C(C)C)c2c(c1O)C(=O)C1=C[C@@H]3C[C@H]4C(C)(C)O[C@@](CC=C(C)C)(C3=O)[C@@]14O2	4	ok		
+Q105189487	CC(=O)O[C@@H]1[C@]2(C[C@H]3N4C(=O)[C@@H]5CO[C@@]4(C[C@@]13O)C(=O)N5C)O[C@H](C)C(C)(C)C2=O	2	ok		
+Q105227049	C[C@@]1(C(=O)O)CCC[C@@]2(C)C3=CC[C@@H]4C[C@@]3(CC[C@H]12)C[C@]4(O)CO	2	ok		
+Q105275764	C[C@@]12CCC[C@@](C)(C=O)[C@H]1CC[C@@]13CC(=O)[C@@](CO)(CC[C@@H]21)C3	2	ok		
+Q105380615	COc1cc2c3c4c(ccnc14)-c1ccccc1N3[C@]1(C)C(=O)NC(=O)[C@@H]2[C@H]1C	2	embed_fail		19
+Q105033198	O=C(O)C1=CO[C@H](O[C@H]2O[C@@H](CO)[C@H](O)[C@@H](O)[C@@H]2O)[C@H]2[C@H]3CN4CCc5c([nH]c6ccccc56)[C@]4(C[C@@H]12)O3	2	ok		
+Q105023209	C/C=C(/C)C(=O)O[C@H]1C[C@H](OC(=O)/C(C)=C/C)C(C)(C)[C@@H]2[C@H]3C(=O)C=C(C)[C@@H]2[C@@]13C	4	ok		
+Q105176651	C[C@H]1C[C@](C)(O)C(=O)[C@@H]2[C@@H](O)[C@H]3[C@H](O)[C@@]4(C)O[C@@]25C(=C1O)C(=O)O[C@@]35C[C@@]4(C)O	4	ok		
+Q105273251	C=CC[C@@]12C=C(OC)[C@@H](O)[C@@](OC)([C@H](c3ccc4c(c3)OCO4)[C@H]1C)[C@@H]2O	2	ok		
+Q105148402	C[C@]1(O)C[C@]23CC[C@H]1C[C@@H]2[C@]1(C)CCC[C@@](C)(OO)[C@H]1CC3	2	ok		
+Q105300929	CO[C@@]12c3c(C)cc(O)c4c(=O)occ(c34)C(=O)[C@@H]1[C@@]13COC(=O)c4c(O)cc(C)c(c41)C(=O)[C@@H]2[C@@H]3OC(C)=O	2	ok		
+Q105300568	C[C@]1(O)C[C@]23CC[C@H]4[C@]5(C)CCC[C@]4(C(=O)OC5)[C@H]2CC[C@H]1C3	4	ok		
+Q105254368	C/C=C1/CN(C)[C@H]2C[C@@]3(C(=O)N(OC)c4ccccc43)[C@H]3C[C@@H]1[C@@H]2CO3	4	ok	-32.16	6
+Q105246198	C=C1C[C@]23C[C@H]1[C@H](O)C[C@H]2[C@]1(C)CCC[C@@](C)(C(=O)O)[C@H]1[C@@H]3C(=O)O	2	ok		
+Q104932611	C[C@H]1CN2C[C@@H]3CCC4=CCC[C@H]4[C@@]45CCC(=O)OC[C@@]34CC[C@@H]1[C@@H]25	4	ok	-59.97	5
+Q105309063	CC1(C)[C@]2(Br)C=C[C@@](C)(O)[C@]13C[C@H](Br)[C@@](C)(Cl)C[C@H]3O2	2	ok		
+Q105350919	C=C1[C@@H]2CC[C@@]3(C)[C@H](C4=C[C@@H](O)OC4=O)OC(=O)C[C@]13O[C@H]1CC(=O)C(C)(C)[C@H]([C@@H](OC(C)=O)C(=O)OC)[C@]12C	2	ok		
+Q105032725	Cc1cccc(O)c1C(=O)C[C@H]1CC(C)(C)[C@H]2O[C@]1(C)CC2=O	2	ok		
+Q104989234	Cn1c(=O)c2c(c3ccccc31)OC(C)(C)[C@@H]1[C@H]2C[C@]2(C)C[C@H]1c1c(c3ccccc3n(C)c1=O)O2	2	ok		
+Q104956425	C=C1C[C@]23CC[C@H]1C[C@@H]2[C@]1(C=O)CCC[C@@](C)(C=O)[C@@H]1[C@H](OC(C)=O)[C@H]3OC(C)=O	2	ok		
+Q105256503	CC(=O)O[C@H]1C[C@]23[C@H](O)[C@@]4(CO4)[C@@H]1C[C@H]2[C@@]12[C@@H](O)CC[C@]4(C)CN(C)[C@@H]1[C@@H]3C[C@H]42	7	embed_fail		12
+Q105256476	C=C1CC[C@H]2[C@@H]1[C@@]13OC(=O)C(CO[C@@H]4O[C@H](CO)[C@@H](O)[C@H](O)[C@H]4O)=C1C=C[C@@]2(CO)O3	2	embed_fail		27
+Q105130133	c1ccc2c3ccn4c(c-3nc2c1)[C@H]1CC[C@@H]4[C@@H]2CCCN[C@H]12	2	ok		
+Q105167968	C=C1[C@H](O)[C@]23C[C@H]1CC[C@H]2[C@]1(C)CCC[C@](C)(CO)[C@H]1C[C@@H]3OC(C)=O	2	ok		
+Q105113981	C=C1[C@@]2(C)C[C@H]3[C@](C)(CC=C4C(=CC(=O)OC4(C)C)[C@]3(C)O)[C@@]13C(=O)O[C@@H](C)[C@@]3(O)C2=O	2	ok		
+Q105347587	CC1(C)[C@H](O)C(=O)C[C@]2(C)[C@@H]1CC[C@]13C=C(CO)[C@H](CC[C@@H]21)C3	2	ok		
+Q104949313	COc1cc(C)c(O)c(C/C=C(\C)C[C@]23O[C@H](C[C@@]4(O)[C@@H]2[C@]2(C)CCC[C@@]24C)C(C)(C)O3)c1	2	ok		
+Q105208850	CC(C)=CC[C@@H]1C[C@]2(CC=C(C)C)C(=O)[C@@](C(=O)c3ccccc3)(C(=O)C3=C2O[C@H](C(C)(C)O)C3)C1(C)C	2	ok		
+Q104993866	CC(=O)O[C@H]1C[C@@H]2C(C)(C)CCC[C@@]2(C)[C@@H]2CC[C@@H]3C[C@]12C=C3C	2	ok		
+Q105165654	CCC(=O)C1=C[C@H]2OC[C@@H]1[C@@H](NC=O)C[C@@]21C(=O)N(OC)c2ccccc21	2	ok		
+Q105218571	CCN1C[C@@]2(COC)CC[C@H](O)[C@]34[C@H]2[C@H](OC(C)=O)[C@](O)([C@H]13)[C@@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@@H]2OC	7	ok		
+Q104932410	C/C=C1\CN2[C@@H]3C[C@@]45c6ccccc6N[C@]4(O3)[C@@H]2C[C@@H]1[C@@H]5C(=O)OC	4	ok		
+Q105340975	C=C1[C@H](OC(=O)C(C)C)[C@@]23CC4(O)[C@@H]5[C@@]6(C)CCC[C@@]57[C@@H]2[C@@H](O)[C@]1(O)C[C@H]3[C@H]7N4C6	7	embed_fail		26
+Q105207935	C[C@]12CC[C@H]3[C@@H]([C@@H]4O[C@@H]4[C@@]4(O)CC=CC(=O)[C@]34C)[C@@H]1CC[C@H]2[C@H]1C[C@]2(C)C[C@H]1OC(=O)[C@]2(C)O	2	ok		
+Q104950595	CC1(C)CC[C@]23CC[C@]4(C)[C@H](CC[C@@H]5[C@]6(C)CC[C@H](O)C(C)(C)[C@@H]6CC[C@]54C)[C@H]2[C@H]1OC3	2	ok		
+Q104396832	COc1cc2c(cc1O)[C@@H]1Cc3cc4c(cc3[C@H](C2)N1C)OCO4	2	ok		
+Q105155772	C=C1C[C@]23CC[C@H]4C(C)(C)[C@H](O)CC[C@]4(C)[C@H]2CC[C@@]1(O)C3	2	ok		
+Q105219018	C=C1C(=O)O[C@@H]2C[C@@]1(C)OC[C@H]2C1CCC2C3C[C@H](O)[C@]4(O)CC=CC(=O)C4(C)C3CCC21C	2	ok		
+Q104392868	C=C1C[C@@]23C[C@@H]1CC[C@@H]2[C@@]1(C)CC[C@H](O)[C@@](C)(COC(C)=O)[C@@H]1C[C@H]3O	2	ok		
+Q105156813	CC1=C[C@]23CC[C@@H]4[C@@](C)([C@H]2[C@H]2[C@H](C3)[C@@H]12)[C@H](O)CC[C@@]4(C)C(=O)O	4	embed_fail		11
+Q105158054	C=C1C(=O)O[C@@H]2C[C@@H](C)[C@@H]3[C@@H]4CC(=O)[C@@]3(C[C@H]12)C[C@@]41C(=O)O[C@@H]2C[C@@H](C)[C@@H]3C=CC(=O)[C@@H]3C[C@@H]21	2	ok		
+Q105248806	CCN1C[C@]2(C)CC[C@H](O)[C@@]34[C@@H]5C[C@@H]6[C@@H](OC)C[C@@](O)([C@@]5(O)[C@H]6O)[C@@](O)(C[C@H]23)[C@@H]14	7	ok		
+Q104947200	CO[C@@H]1[C@@]23NC(=O)[C@]4(CCCN4C2=O)C[C@H]3C(C)(C)[C@@]12Nc1c(ccc3c1C=CC(C)(C)O3)C2=O	2	ok		
+Q105161150	CO[C@@H]1O[C@@H](O)[C@H]2[C@@H]3Cc4c([nH]c5ccccc45)[C@@H]4C[C@H]2[C@H]1[C@H](C)N43	5	ok	-67.27	7
+Q105251007	C=C1C[C@]23CC[C@@H]4[C@](C)(C(=O)O)CCC[C@@]4(C)C2=C[C@@H](OCC)[C@H]1C3	2	ok		
+Q104402247	CCN1C[C@]2(C)CC[C@H](OC)[C@@]34[C@@H]5C[C@@H]6[C@@H](OC)C[C@@](OC)([C@H]5[C@H]6O)[C@@H]([C@H](O)[C@@H]32)[C@@H]14	7	ok		
+Q105108460	CC(C)=CC[C@@H]1C(=O)N2c3ccccc3[C@H]1C21NC(=O)/C(=C\c2cnc[nH]2)N1	1	ok		
+Q104912419	C=C1C(=O)[C@@]23[C@@H](C[C@H](O)[C@@H]1[C@H]2O)[C@]12CCCC(C)(C)[C@H]1[C@H](O)[C@@]3(O)OC2	4	ok		
+Q105281993	Cc1cc(=O)cc2c3c1C[C@@H]1[C@@H]4C[C@@H](C)[C@@](CC2)(C(=O)O4)[C@@]31O	2	ok		
+Q104991577	C/C=C(/C)C(=O)O[C@@H]1[C@@H](OC(=O)[C@@H](C)CC)[C@@H](O)[C@@]2(C)[C@@H]3C(=O)C=C(C)[C@H]2[C@@H]3C1(C)C	4	ok		
+Q105299917	CO[C@@H]1[C@@H]2OC(=O)[C@H]([C@@H]3[C@H]4O[C@H]4[C@]4(C[C@@H](C(C)O)C(=O)O4)[C@]13C)[C@@]21OC1(C)C	2	ok		
+Q105308023	C[C@]12CC[C@H](O)C[C@H]1CC[C@@]13CC[C@H](C4=CC(=O)OC4)[C@@](C)(CC[C@H]21)C3=O	2	ok		
+Q105182929	C=C1C(=O)[C@]23C[C@H]1C[C@H](O)[C@H]2[C@]1(C)C[C@H](OC(C)=O)[C@H](O)C(C)(C)[C@H]1[C@@H](OC(C)=O)[C@@H]3OC(C)=O	2	ok		
+Q105259569	CC(C)=CC[C@@]12OC(C)(C)[C@@H]3C[C@]4(Oc5c(c(O)cc6c5C(C)(C)[C@@H](C)O6)C(=O)C4=C[C@@H]31)C2=O	4	ok		
+Q104923499	C=C(C)C(=O)O[C@H]1C[C@]2(C)O[C@@](O)(CC2=O)/C(C)=C/[C@@H]2OC(=O)C(=C)[C@@H]21	2	ok		
+Q105157062	COC(=O)C1=C2Nc3ccccc3[C@]23CCN2CC[C@H]1[C@H]([C@@H](C)OC)[C@@H]23	2	ok		
+Q105112044	CC(O)C[C@@H]1C[C@@H]2N3COC[C@H]1[C@@H]3C[C@]21C(=O)N(C)c2ccccc21	3	ok		
+Q104401648	C=C1C(=O)[C@]23C[C@H]1C[C@H](O)[C@H]2[C@]1(C)[C@@H](O)C[C@H](OC(C)=O)C(C)(C)[C@H]1[C@@H](O)C3	2	ok		
+Q105197141	CC[C@@H](C)C(=O)O[C@H]1C(=O)O[C@@H]2C[C@H]3C(C)=C[C@H](O)[C@@H](O)[C@]3(C)[C@@H]3[C@@]24CO[C@@]3(O)[C@H](O)[C@H](C)[C@H]14	2	ok		
+Q105240888	C=C1C(=O)[C@@]23[C@@H]([C@@H](O)[C@H](O)[C@@H]1[C@H]2O)[C@]1(C)CCCC(C)(C)[C@H]1C[C@H]3OC(C)=O	2	ok		
+Q105015430	CCN1C[C@@]2(COC)[C@H]3[C@H](OC)[C@@]4(O)[C@@H]1[C@]3(CC[C@H]2O)[C@@H]1C[C@@H]2[C@@H](OC)C[C@@]4(O)[C@H]1[C@H]2OC(=O)c1ccccc1	7	ok	-146.01	4
+Q105147539	CC1(C)CCC[C@@H]2C=C(C(=O)O)[C@H]3CC[C@]21C3	2	ok		
+Q105265721	COC(=O)[C@]12OC[C@@]34[C@H]1[C@@H](OC(C)=O)C(=O)O[C@@H]3C[C@H]1C(C)=C[C@H](O)[C@@H](O)[C@]1(C)[C@H]4[C@@H](O)[C@@H]2O	2	ok		
+Q104967257	C=C1C(=O)[C@]23C[C@H]1C[C@@H](O)[C@H]2[C@]12CO[C@@H]4OC[C@](C)([C@@H](O)C[C@@H]1OC3=O)[C@@H]42	2	ok		
+Q104400287	C=C1C(=O)[C@@]23[C@@H]([C@@H](O)C[C@@H]1[C@H]2O)[C@]1(C)CCCC(C)(C)[C@H]1C[C@H]3O	2	ok		
+Q105346215	C=C1[C@H]2CC[C@]3([C@H]1O)[C@H](O)C[C@H]1[C@@]4(C)CCC[C@@]1(COC4=O)[C@H]3C2	4	ok		
+Q105160145	C=C[C@@]12C(=O)N(C)[C@H]3[C@@H]1[C@@]1(C(=O)N(OC)c4ccccc41)[C@H]1C[C@H]2[C@H]3CO1	5	ok		
+Q104396812	C=C1C(=O)O[C@H]2[C@H]1CC[C@@](C)(O)[C@@]13C=C[C@](C)(OO1)[C@H]23	2	embed_fail		12
+Q104401877	C=C1CC[C@@H](CC[C@@H]2CC[C@]3(OC2)O[C@@]2(O)CC[C@]3(C)OC2(C)C)C(C)(C)[C@H]1C/C=C1\C(=O)OC[C@@H]1O	2	ok		
+Q105370329	CC1(C)O[C@@]2(C)C[C@@H](O)[C@@H]1C[C@@H]2O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O	2	ok		
+Q104999225	C=C1[C@@H]2CC[C@@H]3[C@](C2)(C(=O)OC[C@]32C(=O)C=CC(C)(C)[C@H]2C=O)[C@@H]1OC(C)=O	2	ok		
+Q105140599	C=C1C2=Nc3ccccc3[C@@]23CCN2CC(=CC)[C@@H]1C[C@H]23	2	ok		
+Q104909868	COC(=O)C[C@@](C)(O)CC(=O)OC[C@]1(C)CCC[C@]2(C)[C@@H]1CC[C@@]13C=C[C@@](C)(CC[C@@H]21)C3	2	ok		
+Q105191888	C=C[C@@H]1[C@@H]2CC(=O)O[C@H]1OC=C2CO[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O	2	ok		
+Q105252864	C[C@]12CC[C@H]3[C@@H](C[C@H](Cl)[C@]4(O)[C@@H](O)C=CC(=O)[C@]34C)[C@@H]1C[C@@H](O)[C@]2(O)[C@@H]1C[C@]2(C)C[C@H]1OC(=O)[C@]2(C)O	2	ok		
+Q104935410	CCCCOC(=O)[C@@]1(O)C[C@H]2O[C@H](COC(=O)c3ccccc3)[C@@H](O1)[C@H]2O	2	ok		
+Q105189347	C[C@]12CC[C@H]3[C@](CC[C@H]4[C@](C)(C=O)CCC[C@]34C)(CC1=O)C2	2	ok		
+Q105245328	CC(=O)OC1=C[C@]2(C)[C@H]3CC(=O)[C@@]4(C)C=C[C@]3(CC[C@H]2C(C)(C)C1=O)C4	2	ok		
+Q105237161	C=C1[C@@H]2C[C@H](O)[C@@H]3[C@@](C2)([C@@H]1O)[C@]1(O)OC[C@]32CCC[C@@](C)(CO)[C@H]2[C@@H]1O	4	ok		
+Q105233478	C=C1C(=O)[C@]23C[C@H]1C[C@H](OC(C)=O)[C@H]2[C@@]1(C)C[C@H](O)[C@H](OC(C)=O)C(C)(C)[C@H]1[C@@H](OC(C)=O)[C@@H]3OC(C)=O	2	ok		
+Q105254810	C=C1C[C@]23CC[C@H]1C[C@H]2[C@]12C=N[C@H](O)[C@](C)(CCC1)[C@H]2[C@H](OC(C)=O)[C@H]3OC(C)=O	4	ok		
+Q105134379	C[C@H]1C(=O)[C@@]23C[C@@H](O)[C@@H]4[C@](C)(C(=O)O)CCC[C@@]4(C)[C@]2(O)CC[C@@H]1C3	2	ok		
+Q105276444	CCO[C@H]1OC[C@@]23CCC[C@]1(C)[C@H]2CC[C@@]12C[C@@H](CC[C@H]13)[C@](C)(O)C2	4	ok		
+Q104936815	C/C=C(/C)C(=O)O[C@H]1C[C@]2(C)[C@H]3C(C)=CC(=O)[C@@H]2[C@H]3C(C)(C)[C@@H]1OC(=O)/C(C)=C\C	4	ok		
+Q105277852	COC(=O)[C@]1(O)[C@@H](O)[C@@]23CCCN4CC[C@@]5(c6ccccc6N[C@]15CC2)[C@@H]43	2	ok		
+Q105195950	C[C@@H]1C(=O)O[C@@H]2CC[C@]3(C)C(=O)O[C@H]4O[C@]5(c6ccoc6)C[C@@]1(O)[C@]2(C)[C@@]43O5	2	ok		
+Q105264135	COC(=O)[C@@H](O)[C@@H]1[C@@]2(C)[C@H]3CC[C@@]4(C)[C@H](c5ccoc5)OC(=O)C[C@]45O[C@@]35[C@H]3C(=O)[C@@H](O)[C@]1(C)C[C@]32O	2	ok		
+Q105224274	C[C@@]12O[C@H]3C[C@@H](O1)[C@]1(C=O)[C@H]4CC[C@]5(C)[C@@H](c6ccc(=O)oc6)CC[C@]5(O)[C@@H]4CC[C@@]1(C3)O2	4	ok		
+Q105338044	C=C1C(=O)O[C@H]2[C@H]1C[C@@H](OC(C)=O)[C@@](C)(O)[C@@]13C=C[C@@](C)(OO1)[C@@H]23	2	ok		
+Q105267332	COC(=O)[C@@H]1[C@H](OC(=O)c2ccccc2)[C@]2(C)[C@H](OC(C)=O)CC[C@@H](C)[C@]23OC(C)(C)[C@H]1[C@H]3OC(C)=O	2	ok		
+Q110169094	C/C=C/C=C\C(=O)O[C@@H]1[C@@H](O)[C@H]2O[C@@H]3C=C(CO)CC[C@]3(C)[C@]1(C)[C@]21CO1	2	ok		
+Q105274476	CC(=O)O[C@@H]1[C@@H]2O[C@@H]3[C@@]4(C(=O)O[C@H]5O[C@H]54)[C@@H](C)[C@@]1(C)[C@]3(C)[C@@H]2C	2	ok		
+Q105009551	C/C=C1\CN2C(=O)[C@]3(c4ccc(OC)cc4N)C[C@H]2[C@H]2CO[C@@H]3C[C@@H]12	5	ok		
+Q104972345	C[C@@H]1[C@H]2C[C@@]34COC(=O)[C@@H]3C[C@H]3O[C@H]3[C@H]4[C@@]13C[C@H](c1ccoc1)O[C@H]3O2	2	ok		
+Q105343858	CC(=O)O[C@@H]1C[C@@](C)(O)[C@]23C=C[C@](C)(OO2)[C@@H]3[C@H]2OC(=O)[C@H](C)[C@H]21	2	ok		
+Q105185089	O=C1C2=N[C@@H]3C[C@]45C(=C[C@@H](O)[C@H]([C@@H]4O)N4CCc6c[nH]c1c6C4=C25)S3	3	ok		
+Q105291534	CC(C)(O)[C@H]1CC[C@@](C)([C@H]2CC[C@]3(C)[C@@H]2CC[C@@H]2[C@]45CC[C@](O)(OC4)C(C)(C)[C@@H]5CC[C@]23C)O1	2	ok		
+Q105361653	C=C1[C@H](O)[C@@]23CC[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)OC)[C@@H]2CC[C@@H]1C3	2	ok		
+Q106045542	COC(=O)[C@@H]1C[C@@]23CCCN4C(=O)CC5(c6ccccc6N(C)[C@]15CC2)[C@@H]43	2	ok		
+Q105177443	C=C1C[C@]23CC(=O)[C@@H]4[C@@]5(C)C[C@H](O)C[C@]46[C@@H]([C@H]2C(=O)[C@H]1C[C@H]36)N(C)C5	6	ok		
+Q105230247	C/C=C1/C[N@@+]2(C)[C@H]3C[C@@H]1[C@@H](C(=O)OCC)[C@@H]2Cc1c3n(C)c2c(OC)cccc12	4	ok		
+Q105009151	CC(=O)O[C@@H]1C[C@@]2(C)[C@@H](CC[C@@H]3[C@@H]2[C@@H]2C[C@]45[C@H]3C[C@@H]3O[C@]6(C[C@H](C)C(C)(C)O6)[C@](C)(O[C@H]4O2)[C@@H]35)C[C@@H]1O	2	ok		
+Q104993166	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@@]12CC[C@@](O)(OC1)C(C)(C)[C@H]2C[C@H]3O	4	ok		
+Q104399833	COC(=O)C1C[C@@]23C(=O)[C@@H]4C[C@H]5N(CC4C)C[C@@H](CCC4=C2[C@@H]1CC4)[C@]53C	2	ok		
+Q105369155	C[C@@]12CC[C@H](O)[C@@](C)(C(=O)O)[C@H]1[C@H](C(=O)O)[C@]13C[C@@H](CO)[C@H](CC[C@@H]21)C3	2	ok		
+Q105214611	COC(=O)[C@@H]1[C@]2(C)C(=O)[C@](C)(C(=O)OC)O[C@]2(C)C=C2[C@]34CC[C@H](OC(C)=O)C(C)(C)[C@H]3[C@H](C[C@@]21C)OC4=O	2	ok		
+Q105179850	C=C1C[C@@]23CC[C@@H]4[C@@](C)(C(=O)O)CCC[C@@]4(C)[C@@H]2CC[C@@H]1C3	2	ok		
+Q105163167	C=C1[C@H](O)[C@@]23CC[C@@H]4[C@]5(C)CCC[C@@]4([C@H]4OCCN4C5)[C@@H]2CC[C@@H]1C3	4	embed_fail		13
+Q105329236	C=CC[C@@]12C[C@H](OC)C(=O)[C@@](OC)([C@H](c3ccc4c(c3)OCO4)[C@H]1C)[C@H]2OC(C)=O	2	ok		
+Q105031725	C=C1C(=O)[C@]23C[C@H]1C[C@H](O)[C@H]2[C@]1(C)C[C@H](OC(C)=O)[C@H](O)C(C)(C)[C@H]1[C@@H](O)[C@@H]3OC(C)=O	2	ok		
+Q104398664	CC1(C)CCC[C@@]2(C)[C@@H]3C[C@@H]4[C@@H]5C[C@]3(C[C@@]54C)[C@@H](O)C[C@H]12	4	ok		
+Q104995725	C=C1C[C@]23C[C@H]1C(=O)C[C@H]2[C@]1(C)CCC[C@@](C)(C(=O)O)[C@H]1[C@@H]3C(=O)O	2	ok		
+Q105292885	COc1ccccc1[C@@]1(O)c2ccc3[nH]c(C)c(OC)c(=O)c3c2[C@@H]2CC[C@H]1O2	2	ok		
+Q105147025	Cc1cccc2oc(=O)c3c(c12)OC(C)(C)[C@@H]1[C@@H]3C[C@]2(C)C[C@H]1c1c(c3c(C)cccc3oc1=O)O2	2	ok		
+Q105351814	CCN1C[C@]2(C)CC[C@H](OC)[C@@]34[C@@H]5C[C@H]6CC[C@@](O)([C@H]5C(=O)O6)[C@@H]([C@@H](O)[C@@H]32)[C@@H]14	9	embed_fail		14
+Q104397737	CCN1C[C@]2(OC(=O)c3ccccc3N)CC[C@H](OC)[C@@]34[C@@H]2C[C@@H]([C@@H]13)[C@@]1(O)C[C@H](OC)[C@H]2C[C@]4(O)[C@]1(O)[C@H]2OC	7	ok		
+Q105114033	CC(=O)O[C@H]1C[C@@H]2CC[C@@H]3[C@H]([C@@H]4C[C@]56[C@H]3C[C@@H]3O[C@]7(C[C@H](C)C(C)(C)O7)[C@](C)(O[C@H]5O4)[C@@H]36)[C@@]2(C)C[C@H]1O	2	ok		
+Q105128007	CC1(C)C[C@@](O)(C[C@@H]2CC[C@]34C(=O)O[C@](C)(CC[C@@H]3Br)[C@@H]24)CC[C@@H]1Br	2	ok		
+Q105352918	CC1(C)CCC[C@]2(C)[C@@H]1CC[C@@]13C[C@](O)(C=O)[C@@](O)(C1)[C@@H](O)C(=O)[C@@]32O	2	ok		
+Q105135741	COC(=O)[C@]1(O)C[C@]23CCCN4CC[C@@]5(c6ccc7c(c6N[C@@]15CC2)OCO7)[C@@H]43	2	ok		
+Q105183146	C[C@H]1CC[C@@H]2N(C1)C[C@H]1[C@@H]3C[C@]45O[C@@]6(O)[C@@H](O)CC[C@@]4(C)[C@@H]6CC[C@H]5[C@]3(O)[C@@H](O)[C@H](O)[C@@H]1[C@]2(C)O	4	embed_fail		13
+Q105276803	CC1(C)CC[C@]2(C(=O)O)CC[C@]3(C)C(=CC(=O)[C@@H]4[C@]56CC[C@](O)(OC5)C(C)(C)[C@@H]6CC[C@]43C)[C@@H]2C1	2	ok		
+Q105292214	C/C=C(/C)C(=O)O[C@@H]1C[C@]2(O)[C@@]3(CC[C@@H]4[C@@](C)(C(=O)O)CCC[C@]42C)C[C@@H]1[C@@]1(CO1)C3	2	ok		
+Q105301286	COC(=O)[C@@]12C[C@H]3C[C@H]([C@@H](O)CO)[C@@H]1N(CCc1c2[nH]c2ccccc12)C3	3	ok	-93.94	4
+Q104916894	CCN1C[C@]2(COC)CC[C@H](O)[C@]34[C@H]1[C@@](O)([C@@H](O)[C@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@H]2OC	7	embed_fail		14
+Q105299297	C=C1C[C@]23C[C@H]1C(=O)C[C@H]2[C@]1(C)CCC[C@@](C)(C(=O)O)[C@H]1[C@H](O)[C@@H]3O	2	ok		
+Q105228313	C=C1C[C@@]23CC[C@@H]4C(C)(C)CCC[C@@]4(C)[C@@H]2[C@H](O)C[C@@H]1C3	2	ok		
+Q104403341	CCN1C[C@]2(C)CC[C@H](OC)[C@@]34[C@@H]5C[C@@H]6[C@@H](OC)C[C@@](OC)([C@H]5[C@H]6O)[C@@H]([C@@H](O)[C@@H]32)[C@@H]14	7	ok		
+Q105252902	C[C@H]1[C@H](C)CC[C@@]23CC[C@]4(C)[C@@](C=C[C@@H]5[C@@]6(C)CCC(=O)C(C)(C)[C@@H]6CC[C@]54C)(OC2=O)[C@H]13	2	ok		
+Q105224736	COC(=O)N1c2c(OC)cccc2[C@@]23CC[N@@+]4([O-])CCC[C@]5(CC[C@]12[C@](O)(C(=O)OC)C5)[C@@H]34	2	ok		
+Q105227169	COC(=O)[C@]12OC[C@@]34[C@H]1[C@@H](OC(=O)c1ccccc1)C(=O)O[C@@H]3C[C@H]1C(C)=CC(=O)[C@@H](O)[C@]1(C)[C@H]4[C@@H](O)[C@@H]2O	2	ok		
+Q104396629	C=C(C)[C@@H]1CC[C@]23O[C@H]2[C@H](C/C(C)=C\C(=O)/C=C(/C)C(=O)C1)OC3=O	2	ok	-13.24	9
+Q105350267	C/C=C1/CN2[C@@H]3C[C@@]45c6cc(OC)c(OC)cc6N(C)[C@]4(O3)[C@@H]2C[C@@H]1[C@@]5(CO)C(=O)OC	4	ok		
+Q105307321	C[C@H]1CC[C@@]2(O)C(C)(C)[C@H]3C[C@@H]1[C@]2(C)C[C@H]3O	4	ok		
+Q105323562	C[C@H]1[C@]2(C)CC[C@@H](C)[C@]2(C)[C@H]2OC(=O)[C@]1(CCO)O2	2	ok		
+Q104399781	CC(=O)O[C@H]1CC[C@@]2(C)O[C@@H](O)[C@]1(C)[C@@H]2CC[C@]12C3CCC[C@@]34CC[C@@H]3C4N[C@H]1[C@@H](C(C)C)CC[C@@]32C	7	ok		
+Q105300443	C=C1C(=O)[C@@]23[C@@H](CC[C@@H]1[C@H]2O)[C@@]12[C@@H](O)O[C@]3(O)[C@@H](O)[C@@H]1C(C)(C)CC[C@@H]2OC(C)=O	4	ok		
+Q105162288	C=C1C[C@@]23C[C@@]1(O)CC[C@H]2[C@]12COC(=O)[C@](C)(C[C@@H](O)C1)[C@H]2[C@@H]3C(=O)O	4	embed_fail		5
+Q105168892	CCN1C[C@]2(CO)CC[C@H](O)[C@]34[C@H]1[C@@](O)([C@@H](OC)[C@H]23)[C@@]1(O)C[C@H](OC)[C@H]2C[C@@H]4[C@@H]1[C@H]2OC(=O)c1ccccc1	7	embed_fail		13
+Q105264845	C=C1C[C@]23C[C@@H]1CC[C@H]2[C@]1(C)CCC[C@@](C)(C(=O)O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H]1C[C@@H]3O	2	embed_fail		3
+Q105234258	C[C@@]12CCC[C@@](C)(C(=O)O)[C@H]1CC[C@@]13C[C@@H](CC[C@H]12)[C@](O)(CO[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)C3	2	ok		
+Q104399276	C=C1[C@@H]2CC[C@@]3(C)[C@H](c4ccoc4)OC(=O)C[C@]13O[C@H]1CC(=O)C(C)(C)[C@H](C(O)C(=O)O)[C@]12C	2	ok		
+Q105130676	CC(C)=CC(=O)O[C@@H]1[C@H]2C(C)=CC(=O)[C@@H](O)[C@]2(C)[C@@H]2[C@]34CO[C@@]2(O)[C@H](O)[C@H](C)[C@@H]3CC(=O)O[C@H]14	2	ok		
+Q104937101	CC1(C)CC[C@@]23CC[C@]4(C)[C@](OC2=O)([C@H]2O[C@H]2[C@@H]2[C@@]5(C)CCC(=O)C(C)(C)[C@@H]5[C@H](O)C[C@]24C)[C@@H]3C1	2	ok		
+Q105118608	Cc1cc2c3c(c1)O[C@@]1(C)CC[C@H]([C@@H]3C1)C(C)(C)O2	2	ok		
+Q105243312	CC(=O)O[C@]12CC(O)C[C@H](C(c3ccccc3)C1)N2C	2	ok		
+Q104955194	CC(C)[C@H]1[C@@H]2C(=O)O[C@H]1C(=O)[C@@]1(C)C(CO[C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O)=C[C@@H](O)[C@@H]21	2	ok		
+Q105146222	C=C1C(=O)[C@@]23[C@@H]([C@@H](O)[C@H](O)[C@H]1[C@H]2O)[C@]1(C)CCCC(C)(C)[C@H]1C[C@H]3O	2	embed_fail		4
+Q105372136	C=C1[C@H]2C[C@@]3(C(=O)O[C@H]4CCC(C)(C)[C@H]5[C@H](O)OC[C@@]45[C@@H]3[C@@H]3O[C@@H]32)[C@@H]1O	2	ok		
+Q105328836	C=CC[C@H]1[C@H]2C[C@H]3CN1[C@@H]1CCC[C@H]3N1[C@H]2C1=CN(C(C)=O)CCC1	4	ok		
+Q105246025	C=C1[C@@H]2C[C@H](O)[C@@H]3[C@@](C2)([C@@H]1O)[C@]1(O)OC[C@]32CCCC(C)(C)[C@H]2[C@@H]1OC(C)=O	4	ok		
+Q105130874	CCC(=O)O[C@H]1[C@@H]2CC[C@@H]3/C(C)=C/C[C@@H](O)C(C)(C)C(=O)[C@@H](O)C[C@]13C[C@]2(C)O	2	ok		
+Q105183038	C=C1C2CC[C@@]3(CC[C@@H]4[C@@]5(C)CCC[C@@]4(CN4CCO[C@H]45)[C@@H]3C2)[C@@H]1O	3	ok	-12.19	5
+Q105255941	CC(C)[C@@]1(O)[C@@H](OC(=O)c2ccc[nH]2)[C@@]2(O)[C@@]3(C)C[C@]4(O)O[C@@]5([C@H](O)C(CO)=CC[C@]35O)[C@@]2(O)[C@@]41C	6	ok		
+Q105209758	C=C1C[C@]23C[C@H]4[C@H]5[C@]67C[C@@H](O)C[C@@]5(C)CN4[C@@H]6[C@H]2[C@@H](O)[C@H]1[C@@H](O)[C@H]73	8	embed_fail		23
+Q104399790	C=C1C(=O)[C@@]23C[C@@H]1CC[C@@H]2[C@]12CO[C@@]3(O)[C@H](O)[C@H]1C(C)(C)CC[C@H]2OC(C)=O	4	ok		
+Q105366447	CC(=O)[C@H]1C[C@]23C(=O)[C@](C)(C[C@@H]2C1(C)C)C(=O)[C@](CC=C(C)C)(C(=O)C(C)C)C3=O	2	ok		
+Q105242224	C[C@]12CC[C@@H]3C[C@@]1(CC[C@H]1[C@@]24CCC[C@@]1(C)C(=O)O4)C(=O)[C@]3(O)CO	4	ok		
+Q104972439	CC(=O)O[C@H]1C=CCC2=CC[C@@H]3[C@H](CC[C@@]4(O)C(=O)O[C@@]5(C)[C@H]6C[C@]7(C)[C@@H](CO[C@@]38O[C@]45[C@H]7C8=O)C(=O)O6)[C@]21C	-1	error:ValueError		
