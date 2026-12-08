@@ -1,5 +1,20 @@
 # Submission notes (phaeocauline H DFT–NMR paper)
 
+## v7 (9 Dec): third round of three independent reviews (comp-NMR, database-screen, editor) + verification pass
+- Title: "...revision of the bridgehead configuration of phaeocauline H..." (was "correction").
+- **C-4 now stated as unresolved.** All-proton ¹H (15 protons, from the full table in ref. 7) favours A (MAE 0.08 vs 0.17 ppm). This is robust to conformer weights but weakened by an explicit acetone H-bonded to OH-4 (P(B,¹H) 0.1% → 8%). ¹³C and the Me-14/H-6 (2.86) NOE favour B. H-6 (2.63) overlaps H-5, so only one NOE discriminates. The 13.4 Hz coupling is vicinal, and both isomers fit it. HMBC fixes C-2/C-3 (the swapped-NOE rows were removed) and excludes the eudesmane. The secure revision is (5S*,10S*).
+- **ECD:** arrows rescaled; the fragility of the 236 nm sign is stated; absolute configuration is "consistent with", not proof.
+- **Screen:**
+  - Embedding-timeout bug found: "≥46 conformers" was not true. New final pass (`bridge_converge2.py`, conformer counts logged) on all 74 flags: 73 stay above 15 kcal/mol; one tier-B flag drops, so the ordered sample is 54/831 (6.5%).
+  - Random sample leads: 24/290 (8.3%); tier A 9/290 (3.1%), 0.9% of eligible records.
+  - The one-conformer gate was audited on all 683 gate-passed testable ordered records: 0 missed (three at 14.4–14.8).
+  - 15 family-matched controls were named in advance; only majucin was testable, and it passes.
+  - Threshold rationale added (≈10 kcal/mol at GFN2-xTB).
+  - Claims limited to "the retrieved subset".
+- **Fixes:** wrong ref numbers in Figs 1–2, ref 21 title, euphococcinine row, count reconciliations (224 non-embeddable, 74 distinct flags), DP4+ unscaled ¹³C term (B 72%, not "A 85%"), joint 8-candidate DP4 script added, twisted skeletons scored (MAE 5.6/7.9), ETKDGv3 and Clopper–Pearson refs added, pulegone details moved to SI S5.
+- **Not done:** DFT/PCM-optimized geometries and PCM weights (too slow on 2 cores; one PCM SCF did not finish in 12 CPU-min); acetone complexes for minor conformers; CAM-B3LYP ECD and a second ECD calibrant; full 14,273 screen; pre-specified crystal-structure controls.
+- **Odds (v7):** full article ~60–65%. The C-4 indeterminacy costs a little, and honesty about it helps. Best targets: J. Chem. Inf. Model. / J. Cheminform. (screen-led) or J. Nat. Prod. (revision-led, needs C-4 settled experimentally).
+
 ## v6 (5 Dec, late night): second round of three independent reviews + verification pass
 - Title: "A structure-only test for strained bridgehead configurations: correction of phaeocauline H and a screen of LOTUS natural-product records". Supporting Information added (supporting_information.pdf).
 - Phaeocauline H: all 6 alternative skeletons passing the enone filter scored (PBE 13C MAE 3.8–5.3 vs 1.6–1.8 reported); pulegone/C-11 reinterpreted (scaling artefact; unscaled C-11 within 1.6 ppm); A/B ranking robust to carbonyl handling (86–89%) but 66% on sp3 only; H-3 shift favours A; NOE recomputed with shift-identified protons; C-2/C-3 assignment confirmed by unscaled shifts; ECD of A computed (same signs, so ECD does not decide C-4). C-4 now explicitly tentative.

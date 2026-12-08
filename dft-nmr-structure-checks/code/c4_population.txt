@@ -1,0 +1,38 @@
+# 13C: 15 carbons (C-2/C-3, C-12/C-13 rank-matched); 1H: 15 protons (H-2, H-3, H-6, H-9 pairs rank-matched; OH excluded)
+[gas            | weights GFN2-xTB  ] wA [0.65, 0.31, 0.04] wB [0.76, 0.22, 0.03] | 13C MAE A 1.93 B 1.67 | 1H MAE A 0.082 B 0.169 | P(B): 13C 87.5 1H 0.0 all 0.1
+    1H errors A {'C20': -0.2, 'C21': -0.01, 'C30': 0.04, 'C31': 0.06, 'C50': -0.01, 'C60': 0.07, 'C61': 0.13, 'C90': -0.17, 'C91': 0.05, 'M12130': 0.03, 'M12131': 0.07, 'M140': -0.14, 'M150': 0.1}
+    1H errors B {'C20': 0.47, 'C21': -0.04, 'C30': -0.44, 'C31': 0.36, 'C50': -0.2, 'C60': -0.07, 'C61': -0.05, 'C90': -0.09, 'C91': 0.12, 'M12130': 0.03, 'M12131': 0.08, 'M140': -0.21, 'M150': 0.06}
+[gas            | weights B3LYP     ] wA [0.6, 0.34, 0.06] wB [0.74, 0.13, 0.12] | 13C MAE A 1.94 B 1.69 | 1H MAE A 0.084 B 0.163 | P(B): 13C 88.4 1H 0.0 all 0.2
+[gas            | weights B3LYP+ALPB] wA [0.57, 0.42, 0.01] wB [0.67, 0.29, 0.04] | 13C MAE A 1.95 B 1.59 | 1H MAE A 0.077 B 0.169 | P(B): 13C 93.5 1H 0.0 all 0.1
+
+# single conformers (gas shieldings; acetone complex in brackets): 1H MAE (15 H), 13C MAE, H-3 shifts (unscaled)
+  A c0: 1H 0.081 13C 2.01 H-3 [2.61, 1.73] H-2 [1.81, 1.63]
+  A c1: 1H 0.105 13C 2.12 H-3 [2.75, 1.46] H-2 [1.78, 1.59]
+  A c2: 1H 0.248 13C 2.94 H-3 [2.58, 1.51] H-2 [2.22, 1.67]
+  B c0: 1H 0.148 13C 1.92 H-3 [2.27, 1.88] H-2 [2.41, 1.67]
+  B c1: 1H 0.147 13C 1.97 H-3 [2.45, 1.3] H-2 [2.34, 1.66]
+  B c2: 1H 0.285 13C 1.56 H-3 [2.24, 1.71] H-2 [2.34, 2.08]
+
+# B: 1H MAE vs population of c1 (rest c0, c2 fixed at 0.028 ); A (GFN2 weights) 1H MAE 0.082
+  c1 fraction 0.00: 1H MAE 0.148 P(B,1H)   0.1  13C MAE 1.90 P(B,13C)  52.6
+  c1 fraction 0.10: 1H MAE 0.157 P(B,1H)   0.0  13C MAE 1.79 P(B,13C)  72.8
+  c1 fraction 0.22: 1H MAE 0.169 P(B,1H)   0.0  13C MAE 1.67 P(B,13C)  87.4
+  c1 fraction 0.30: 1H MAE 0.168 P(B,1H)   0.0  13C MAE 1.59 P(B,13C)  92.3
+  c1 fraction 0.40: 1H MAE 0.151 P(B,1H)   0.1  13C MAE 1.50 P(B,13C)  95.7
+  c1 fraction 0.50: 1H MAE 0.137 P(B,1H)   0.4  13C MAE 1.46 P(B,13C)  96.5
+  c1 fraction 0.60: 1H MAE 0.124 P(B,1H)   1.2  13C MAE 1.47 P(B,13C)  96.4
+  c1 fraction 0.70: 1H MAE 0.120 P(B,1H)   2.0  13C MAE 1.57 P(B,13C)  93.4
+  c1 fraction 0.80: 1H MAE 0.129 P(B,1H)   1.3  13C MAE 1.69 P(B,13C)  86.5
+  c1 fraction 0.90: 1H MAE 0.138 P(B,1H)   0.6  13C MAE 1.81 P(B,13C)  72.8
+  c1 fraction 1.00: 1H MAE 0.146 P(B,1H)   0.3  13C MAE 1.93 P(B,13C)  50.6
+  (c1 fraction 0.5 needs G(c1)-G(c0) = 0; GFN2 gives 0.74 kcal/mol; B3LYP 1.02; B3LYP+ALPB 0.50)
+
+# main conformers only (A c0, B c0): gas vs acetone complex (one acetone H-bonded to OH-4, GFN2-xTB-optimized complex)
+  [gas    ] 1H MAE A 0.081 B 0.148 P(B,1H) 0.1 | 13C MAE A 2.01 B 1.92 P(B,13C) 62.4 | H-2 A [1.81, 1.63] B [2.41, 1.67] | H-3 A [2.61, 1.73] B [2.27, 1.88]
+  [acetone] 1H MAE A 0.132 B 0.149 P(B,1H) 8.4 | 13C MAE A 1.86 B 1.72 P(B,13C) 79.4 | H-2 A [1.8, 1.65] B [2.41, 1.69] | H-3 A [2.6, 1.74] B [2.24, 1.81]
+  A: H(O)...O=C(acetone) 1.88 A
+  B: H(O)...O=C(acetone) 1.89 A
+
+# NOE effective distances <r^-6>^(-1/6) (A), GFN2-xTB weights; H-3beta/H-6a = more deshielded computed H-3/H-6 in each conformer
+  A: Me14/H-5 2.72, Me14/H-6 (2.86) 4.60, Me14/H-6 (2.63) 4.61, Me14/H-3b 3.87, H-3b/H-9b 2.13, H-5/H-6 (2.63) 2.44; H-2 antiperiplanar to H-3b: 100% of population
+  B: Me14/H-5 2.93, Me14/H-6 (2.86) 2.94, Me14/H-6 (2.63) 2.88, Me14/H-3b 2.84, H-3b/H-9b 2.13, H-5/H-6 (2.63) 3.00; H-2 antiperiplanar to H-3b: 100% of population

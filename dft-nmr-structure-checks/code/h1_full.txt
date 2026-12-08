@@ -1,0 +1,12 @@
+b3lyp: 1H MAE (15 protons) A 0.082 B 0.169; DP4 1H B 0.0%
+   per-proton err A: {'C20': np.float64(-0.2), 'C21': np.float64(-0.01), 'C30': np.float64(0.04), 'C31': np.float64(0.06), 'C50': np.float64(-0.01), 'C60': np.float64(0.07), 'C61': np.float64(0.13), 'C90': np.float64(-0.17), 'C91': np.float64(0.05), 'M12130': np.float64(0.03), 'M12131': np.float64(0.07), 'M140': np.float64(-0.14), 'M150': np.float64(0.1)}
+   per-proton err B: {'C20': np.float64(0.47), 'C21': np.float64(-0.04), 'C30': np.float64(-0.44), 'C31': np.float64(0.36), 'C50': np.float64(-0.2), 'C60': np.float64(-0.07), 'C61': np.float64(-0.05), 'C90': np.float64(-0.09), 'C91': np.float64(0.12), 'M12130': np.float64(0.03), 'M12131': np.float64(0.08), 'M140': np.float64(-0.21), 'M150': np.float64(0.06)}
+pbe: 1H MAE (15 protons) A 0.064 B 0.154; DP4 1H B 0.0%
+   per-proton err A: {'C20': np.float64(-0.15), 'C21': np.float64(0.05), 'C30': np.float64(0.02), 'C31': np.float64(0.04), 'C50': np.float64(-0.04), 'C60': np.float64(0.07), 'C61': np.float64(0.11), 'C90': np.float64(-0.11), 'C91': np.float64(0.01), 'M12130': np.float64(0.0), 'M12131': np.float64(0.04), 'M140': np.float64(-0.13), 'M150': np.float64(0.08)}
+   per-proton err B: {'C20': np.float64(0.47), 'C21': np.float64(0.03), 'C30': np.float64(-0.4), 'C31': np.float64(0.35), 'C50': np.float64(-0.24), 'C60': np.float64(-0.1), 'C61': np.float64(-0.01), 'C90': np.float64(-0.05), 'C91': np.float64(0.06), 'M12130': np.float64(-0.02), 'M12131': np.float64(0.04), 'M140': np.float64(-0.19), 'M150': np.float64(0.05)}
+PBE 1H MAE A: 0.064  max 0.15
+PBE 1H MAE B: 0.154  max 0.47
+PBE 1H MAE strained (4S,5R,10S): 0.439  max 1.18
+PBE 1H MAE published (4R,5R,10S): 0.405  max 1.03
+A H-2/H-3beta dihedrals per conformer (deg): [[53.0, 170.0], [170.0, 53.0], [45.0, 72.0]] weights [0.65, 0.31, 0.04]
+B H-2/H-3beta dihedrals per conformer (deg): [[172.0, 54.0], [56.0, 62.0], [48.0, 166.0]] weights [0.76, 0.22, 0.03]

@@ -1,0 +1,6 @@
+qid	smiles	status	E_recorded	E_best_inverted	inverted_atom	dE	n_conf_recorded	n_conf_best_inv	n_conf_min_inv
+Q104961319	C=C1CC[C@]2(O)C/C=C(\C)CC/C=C(\C)CC[C@H]1C2(C)C	ok	106.91	92.14	17	14.77	46	46	46
+Q104973674	C=C1C(=O)O[C@H]2C[C@@H]1CC[C@](C)(O)[C@H](O)CC/C(C)=C/CC[C@@]2(C)O	ok	97.63	91.25	5	6.38	46	46	46
+Q104972502	CC(=O)OC/C1=C/[C@H](O)[C@@H]2C[C@H](OC(C)=O)C(C)=C([C@@H](OC(C)=O)/C(OC(C)=O)=C(/C)[C@H](O)C[C@@H]1O)C2(C)C	ok	24.56	9.76	9	14.79	46	46	46
+Q104991253	C=C1C(=O)O[C@H]2[C@H](OC(=O)C(C)C)[C@@](C)(O)[C@H]3CC[C@H](C)[C@@](O)(O3)[C@@H](OC(=O)C(C)C)[C@H]12	ok	93.84	84.86	21	8.98	46	46	46
+Q104973539	O[C@@]12CCCCCC[C@H]3CCN4CCC[C@@H](CCCCCC[C@H]5CCN(CCC1)[C@@H]2O5)[C@H]4O3	ok	16.52	15.87	29	0.65	46	46	46

@@ -1,8 +1,8 @@
-A                        authors' C-2/C-3  dH3b 2.60 dH9b 3.62 {'Me14-H3b': np.float64(3.71), 'H3b-H9b': np.float64(2.13), 'Me14-H6a': np.float64(4.61), 'Me14-H6b': np.float64(4.59)}
-A                        swapped           dH3b 1.73 dH9b 3.62 {'Me14-H3b': np.float64(3.21), 'H3b-H9b': np.float64(2.82), 'Me14-H6a': np.float64(4.61), 'Me14-H6b': np.float64(4.59)}
-B                        authors' C-2/C-3  dH3b 2.06 dH9b 3.49 {'Me14-H3b': np.float64(2.85), 'H3b-H9b': np.float64(2.22), 'Me14-H6a': np.float64(2.88), 'Me14-H6b': np.float64(2.94)}
-B                        swapped           dH3b 2.39 dH9b 3.49 {'Me14-H3b': np.float64(4.64), 'H3b-H9b': np.float64(3.58), 'Me14-H6a': np.float64(2.88), 'Me14-H6b': np.float64(2.94)}
-strained (4S,5R,10S)     authors' C-2/C-3  dH3b 1.93 dH9b 2.74 {'Me14-H3b': np.float64(3.3), 'H3b-H9b': np.float64(4.87), 'Me14-H6a': np.float64(3.75), 'Me14-H6b': np.float64(3.11)}
-strained (4S,5R,10S)     swapped           dH3b 2.67 dH9b 2.74 {'Me14-H3b': np.float64(4.8), 'H3b-H9b': np.float64(2.54), 'Me14-H6a': np.float64(3.75), 'Me14-H6b': np.float64(3.11)}
-published (4R,5R,10S)    authors' C-2/C-3  dH3b 1.90 dH9b 2.81 {'Me14-H3b': np.float64(2.74), 'H3b-H9b': np.float64(4.77), 'Me14-H6a': np.float64(3.28), 'Me14-H6b': np.float64(3.74)}
-published (4R,5R,10S)    swapped           dH3b 2.30 dH9b 2.81 {'Me14-H3b': np.float64(3.43), 'H3b-H9b': np.float64(2.44), 'Me14-H6a': np.float64(3.28), 'Me14-H6b': np.float64(3.74)}
+A                        authors' C-2/C-3  dH3b 2.60 dH9b 3.62 {'Me14-H3b': np.float64(3.71), 'H3b-H9b': np.float64(2.13), 'Me14-H6(deshielded)': np.float64(4.61), 'Me14-H6(shielded)': np.float64(4.59), 'Me14-H5': np.float64(2.72)}
+A                        swapped           dH3b 1.73 dH9b 3.62 {'Me14-H3b': np.float64(3.21), 'H3b-H9b': np.float64(2.82), 'Me14-H6(deshielded)': np.float64(4.61), 'Me14-H6(shielded)': np.float64(4.59), 'Me14-H5': np.float64(2.72)}
+B                        authors' C-2/C-3  dH3b 2.06 dH9b 3.49 {'Me14-H3b': np.float64(2.85), 'H3b-H9b': np.float64(2.22), 'Me14-H6(deshielded)': np.float64(2.94), 'Me14-H6(shielded)': np.float64(2.88), 'Me14-H5': np.float64(2.93)}
+B                        swapped           dH3b 2.39 dH9b 3.49 {'Me14-H3b': np.float64(4.64), 'H3b-H9b': np.float64(3.58), 'Me14-H6(deshielded)': np.float64(2.94), 'Me14-H6(shielded)': np.float64(2.88), 'Me14-H5': np.float64(2.93)}
+strained (4S,5R,10S)     authors' C-2/C-3  dH3b 1.93 dH9b 2.74 {'Me14-H3b': np.float64(3.3), 'H3b-H9b': np.float64(4.87), 'Me14-H6(deshielded)': np.float64(3.11), 'Me14-H6(shielded)': np.float64(3.75), 'Me14-H5': np.float64(3.85)}
+strained (4S,5R,10S)     swapped           dH3b 2.67 dH9b 2.74 {'Me14-H3b': np.float64(4.8), 'H3b-H9b': np.float64(2.54), 'Me14-H6(deshielded)': np.float64(3.11), 'Me14-H6(shielded)': np.float64(3.75), 'Me14-H5': np.float64(3.85)}
+published (4R,5R,10S)    authors' C-2/C-3  dH3b 1.90 dH9b 2.81 {'Me14-H3b': np.float64(2.74), 'H3b-H9b': np.float64(4.77), 'Me14-H6(deshielded)': np.float64(3.74), 'Me14-H6(shielded)': np.float64(3.28), 'Me14-H5': np.float64(2.78)}
+published (4R,5R,10S)    swapped           dH3b 2.30 dH9b 2.81 {'Me14-H3b': np.float64(3.43), 'H3b-H9b': np.float64(2.44), 'Me14-H6(deshielded)': np.float64(3.74), 'Me14-H6(shielded)': np.float64(3.28), 'Me14-H5': np.float64(2.78)}

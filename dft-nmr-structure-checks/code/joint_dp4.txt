@@ -1,0 +1,54 @@
+== authors order, pbe
+  bicLE_A_4R_5R_10R      13C MAE 1.62 max 6.1 | 1H MAE 0.049 | DP4 C  77.7 H  87.5 all  96.1
+  bicLE_B_4S_5R_10R      13C MAE 1.77 max 5.2 | 1H MAE 0.097 | DP4 C  22.2 H  12.5 all   3.9
+  bic431_4R_5S_10R       13C MAE 4.74 max 21.8 | 1H MAE 0.459 | DP4 C   0.0 H   0.0 all   0.0
+  bic431_4S_5S_10R       13C MAE 4.86 max 22.6 | 1H MAE 0.441 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4S_5R_10S          13C MAE 2.36 max 11.0 | 1H MAE 0.363 | DP4 C   0.1 H   0.0 all   0.0
+  eud_4R_5R_10S          13C MAE 3.64 max 8.0 | 1H MAE 0.254 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4S_5S_10S          13C MAE 3.42 max 13.4 | 1H MAE 0.258 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4R_5S_10S          13C MAE 3.48 max 15.5 | 1H MAE 0.464 | DP4 C   0.0 H   0.0 all   0.0
+== authors order, b3lyp
+  bicLE_A_4R_5R_10R      13C MAE 1.93 max 7.8 | 1H MAE 0.073 | DP4 C  12.5 H  84.2 all  43.1
+  bicLE_B_4S_5R_10R      13C MAE 1.67 max 7.2 | 1H MAE 0.112 | DP4 C  87.5 H  15.8 all  56.9
+  bic431_4R_5S_10R       13C MAE 4.32 max 19.9 | 1H MAE 0.444 | DP4 C   0.0 H   0.0 all   0.0
+  bic431_4S_5S_10R       13C MAE 4.65 max 20.7 | 1H MAE 0.420 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4S_5R_10S          13C MAE 2.66 max 10.3 | 1H MAE 0.407 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4R_5R_10S          13C MAE 3.25 max 7.4 | 1H MAE 0.273 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4S_5S_10S          13C MAE 2.86 max 12.9 | 1H MAE 0.225 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4R_5S_10S          13C MAE 3.60 max 14.6 | 1H MAE 0.494 | DP4 C   0.0 H   0.0 all   0.0
+== C-2/C-3 swapped, pbe
+  bicLE_A_4R_5R_10R      13C MAE 1.62 max 6.1 | 1H MAE 0.049 | DP4 C  66.4 H  87.5 all  96.1
+  bicLE_B_4S_5R_10R      13C MAE 1.77 max 5.2 | 1H MAE 0.097 | DP4 C  19.0 H  12.5 all   3.9
+  bic431_4R_5S_10R       13C MAE 4.74 max 21.8 | 1H MAE 0.459 | DP4 C   0.0 H   0.0 all   0.0
+  bic431_4S_5S_10R       13C MAE 4.86 max 22.6 | 1H MAE 0.441 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4S_5R_10S          13C MAE 1.85 max 5.5 | 1H MAE 0.363 | DP4 C  14.5 H   0.0 all   0.0
+  eud_4R_5R_10S          13C MAE 3.06 max 6.0 | 1H MAE 0.254 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4S_5S_10S          13C MAE 3.40 max 8.3 | 1H MAE 0.258 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4R_5S_10S          13C MAE 3.32 max 10.3 | 1H MAE 0.464 | DP4 C   0.0 H   0.0 all   0.0
+== C-2/C-3 swapped, b3lyp
+  bicLE_A_4R_5R_10R      13C MAE 1.93 max 7.8 | 1H MAE 0.073 | DP4 C  12.4 H  84.2 all  43.1
+  bicLE_B_4S_5R_10R      13C MAE 1.67 max 7.2 | 1H MAE 0.112 | DP4 C  86.6 H  15.8 all  56.9
+  bic431_4R_5S_10R       13C MAE 4.32 max 19.9 | 1H MAE 0.444 | DP4 C   0.0 H   0.0 all   0.0
+  bic431_4S_5S_10R       13C MAE 4.66 max 20.7 | 1H MAE 0.420 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4S_5R_10S          13C MAE 2.24 max 5.4 | 1H MAE 0.407 | DP4 C   1.0 H   0.0 all   0.0
+  eud_4R_5R_10S          13C MAE 2.76 max 5.1 | 1H MAE 0.273 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4S_5S_10S          13C MAE 2.85 max 8.9 | 1H MAE 0.225 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4R_5S_10S          13C MAE 3.47 max 11.2 | 1H MAE 0.494 | DP4 C   0.0 H   0.0 all   0.0
+== C-2/C-3 rank-matched, pbe
+  bicLE_A_4R_5R_10R      13C MAE 1.62 max 6.1 | 1H MAE 0.049 | DP4 C  66.4 H  87.5 all  96.1
+  bicLE_B_4S_5R_10R      13C MAE 1.77 max 5.2 | 1H MAE 0.097 | DP4 C  19.0 H  12.5 all   3.9
+  bic431_4R_5S_10R       13C MAE 4.74 max 21.8 | 1H MAE 0.459 | DP4 C   0.0 H   0.0 all   0.0
+  bic431_4S_5S_10R       13C MAE 4.86 max 22.6 | 1H MAE 0.441 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4S_5R_10S          13C MAE 1.85 max 5.5 | 1H MAE 0.363 | DP4 C  14.5 H   0.0 all   0.0
+  eud_4R_5R_10S          13C MAE 3.06 max 6.0 | 1H MAE 0.254 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4S_5S_10S          13C MAE 3.40 max 8.3 | 1H MAE 0.258 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4R_5S_10S          13C MAE 3.32 max 10.3 | 1H MAE 0.464 | DP4 C   0.0 H   0.0 all   0.0
+== C-2/C-3 rank-matched, b3lyp
+  bicLE_A_4R_5R_10R      13C MAE 1.93 max 7.8 | 1H MAE 0.073 | DP4 C  12.4 H  84.2 all  43.1
+  bicLE_B_4S_5R_10R      13C MAE 1.67 max 7.2 | 1H MAE 0.112 | DP4 C  86.6 H  15.8 all  56.9
+  bic431_4R_5S_10R       13C MAE 4.32 max 19.9 | 1H MAE 0.444 | DP4 C   0.0 H   0.0 all   0.0
+  bic431_4S_5S_10R       13C MAE 4.66 max 20.7 | 1H MAE 0.420 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4S_5R_10S          13C MAE 2.24 max 5.4 | 1H MAE 0.407 | DP4 C   1.0 H   0.0 all   0.0
+  eud_4R_5R_10S          13C MAE 2.76 max 5.1 | 1H MAE 0.273 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4S_5S_10S          13C MAE 2.85 max 8.9 | 1H MAE 0.225 | DP4 C   0.0 H   0.0 all   0.0
+  eud_4R_5S_10S          13C MAE 3.47 max 11.2 | 1H MAE 0.494 | DP4 C   0.0 H   0.0 all   0.0

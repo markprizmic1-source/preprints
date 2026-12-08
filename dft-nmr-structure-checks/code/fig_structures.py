@@ -1,4 +1,4 @@
-"""Figure 2: the published drawing of phaeocauline H (ref. [1]) and the two low-energy bridgehead isomers, on the
+"""Figure 2: the published drawing of phaeocauline H (ref. [7]) and the two low-energy bridgehead isomers, on the
 published layout with full carbon numbering. Panel (a) uses the wedges of the published drawing; (b) changes the
 C5-C1 bond to a wedge (isomer B, the revised structure); (c) additionally inverts C-4 (isomer A). Each panel's CIP
 labels and identity (A/B or enantiomer) are derived by RDKit from the drawn molblock and printed.
@@ -17,14 +17,14 @@ def mol(s10, s5, s14):
     F.BONDS = B
     return m
 
-panels = [('(a) As drawn in ref. [1]', 6, 6, 1), ('(b) C5-C1 bond as wedge', 6, 1, 1), ('(c) As (b), C-4 inverted', 6, 1, 6)]
+panels = [('(a) As drawn in ref. [7]', 6, 6, 1), ('(b) C5-C1 bond as wedge', 6, 1, 1), ('(c) As (b), C-4 inverted', 6, 1, 6)]
 imgs = []
 for title, s10, s5, s14 in panels:
     m = mol(s10, s5, s14)
     rdCIPLabeler.AssignCIPLabels(m)
     cip = {F.names[a.GetIdx()]: a.GetProp('_CIPCode') for a in m.GetAtoms() if a.HasProp('_CIPCode')}
     smi = Chem.MolToSmiles(m)
-    ident = {'ent-B': 'B, revised', 'B': 'B, revised', 'ent-A': 'A, C-4 epimer', 'A': 'A, C-4 epimer'}.get(F.known.get(smi), 'strained, as published')
+    ident = {'ent-B': 'B (revised bridgeheads)', 'B': 'B (revised bridgeheads)', 'ent-A': 'A (revised bridgeheads, C-4 inverted)', 'A': 'A (revised bridgeheads, C-4 inverted)'}.get(F.known.get(smi), 'strained, as published')
     print(title, cip, ident)
     Chem.ReapplyMolBlockWedging(m)
     for a in m.GetAtoms():

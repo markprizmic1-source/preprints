@@ -3,3 +3,4 @@ c0 (4S,5R,10R): 236 nm -0.4374  303 nm -0.0398
 c1 (4S,5R,10R): 236 nm -0.6856  303 nm -0.0854
 Boltzmann (4S,5R,10R): 236 nm -0.4924  303 nm -0.0499
 Boltzmann (4R,5S,10S): 236 nm +0.4924  303 nm +0.0499   [experiment: 236 (+5.10), 303 (+3.42)]
+plotted (normalized to max |sum| over 190-380 nm), (4R,5S,10S): 236 nm +0.843  303 nm +0.086; ratio 303/236 0.101 (experiment 0.671)

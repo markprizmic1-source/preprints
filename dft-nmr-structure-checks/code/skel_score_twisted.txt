@@ -1,0 +1,2 @@
+skeleton  2 4S_5S_10S  twist   39  PBE 13C MAE 5.58  max 12.6 (C-9)
+skeleton  6 4S_5S_10S  twist   40  PBE 13C MAE 7.88  max 29.8 (C-11)

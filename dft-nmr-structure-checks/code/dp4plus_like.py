@@ -75,7 +75,8 @@ def score(res, st, parts=('s', 'u')):
     def norm(x): p = np.exp(x - x.max()); return p / p.sum()
     out = {}
     for key, comps in (('all', list(L)), ('C', [k for k in L if k[0] == 'C']), ('H', [k for k in L if k[0] == 'H']),
-                       ('unscaled', [k for k in L if k[1] == 'u']), ('scaled', [k for k in L if k[1] == 's'])):
+                       ('unscaled', [k for k in L if k[1] == 'u']), ('scaled', [k for k in L if k[1] == 's']),
+                       ('unscaled C', [('C', 'u')] if ('C', 'u') in L else []), ('unscaled H', [('H', 'u')] if ('H', 'u') in L else [])):
         if comps: out[key] = dict(zip(labs, (100 * norm(sum(L[k] for k in comps))).round(1).tolist()))
     return out
 
