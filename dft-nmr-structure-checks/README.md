@@ -1,6 +1,6 @@
 # Strained bridgehead configurations: phaeocauline H by two-core DFT–NMR, and a LOTUS database screen
 
-Mark Vladimir Prizmic, December 2026. **Preprint:** ChemRxiv, [doi:10.26434/chemrxiv.15013290/v1](https://doi.org/10.26434/chemrxiv.15013290/v1) (v1, 3 Dec 2026); this folder holds the revised version (v7). [PDF](phaeocauline_h_dft_nmr.pdf) · [LaTeX source](phaeocauline_h_dft_nmr.tex) · [Submission notes](SUBMISSION.md)
+Mark Vladimir Prizmic, December 2026. **Preprint:** ChemRxiv, [doi:10.26434/chemrxiv.15013290/v1](https://doi.org/10.26434/chemrxiv.15013290/v1) (v1, 3 Dec 2026); this folder holds the revised version (v7), archived on Zenodo: [doi:10.5281/zenodo.24988105](https://doi.org/10.5281/zenodo.24988105). [PDF](phaeocauline_h_dft_nmr.pdf) · [LaTeX source](phaeocauline_h_dft_nmr.tex) · [Submission notes](SUBMISSION.md)
 
 ## Summary (v7, 9 Dec 2026)
 We re-examined **phaeocauline H** (Liu et al., *ACS Omega* 11 (2026) 42826, doi:10.1021/acsomega.6c04662) with a free two-core workflow: RDKit → GFN2-xTB → density-fitted PBE or B3LYP/6-31G* GIAO in PySCF, DP4 and a DP4+-type analysis, NOE distances and TDA-B3LYP ECD. We then used the key idea, a structure-only strain test for bridgehead configurations, to screen LOTUS natural-product records.
