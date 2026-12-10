@@ -57,7 +57,7 @@ Note: `code/job_skel.json` is an early job file whose labels differ from the `da
 
 ## Reproduce
 ```
-pip install pyscf rdkit tblite networkx git+https://github.com/pyscf/properties
+pip install -r requirements.txt                          # pinned versions (Python 3.13)
 cd code && python3 make_tables.py                       # tables from stored data
-OMP_NUM_THREADS=2 python3 pipe.py job_bicLE.json        # recompute (~40 min on 2 cores)
+OMP_NUM_THREADS=2 python3 pipe.py job_bicLE.json        # example: recompute phaeocauline H A/B (~40 min on 2 cores)
 ```

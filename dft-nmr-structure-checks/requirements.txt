@@ -1,0 +1,8 @@
+# Tested with Python 3.13
+rdkit==2026.9.3
+tblite==0.8.0
+pyscf==2.15.1
+numpy==2.5.3
+scipy==1.18.1
+networkx
+git+https://github.com/pyscf/properties
