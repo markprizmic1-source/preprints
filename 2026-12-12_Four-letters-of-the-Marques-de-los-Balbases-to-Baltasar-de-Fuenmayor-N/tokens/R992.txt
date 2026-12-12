@@ -1,0 +1,42 @@
+# R992, Balbases (Nijmegen) to Fuenmayor, clear date on p.3 "Nimega a 19 de Sett. 1677" (DECODE name says Sep14)
+# Re-read by me from the DECODE images IMG_R992_I5135_P2.png and IMG_R992_I5136_P3.png (cloud browser, 3x and 4x crops, 11 Dec 2026),
+# with the public Cyphersolver transcription (prior-art-cyphersolver/tx/R992.txt) as a guide. Page 1 is clear text.
+# Signs: B = the looped "bs" sign (s); 3+ = the r/v-like sign (a); V* = the blotted double sign (v); J* = the tt/H-like sign (j);
+# d+ = struck d (que); p+ = struck p (de); H+ = V.S.; a number followed by a dot (15. 19.) is kept with its dot.
+# "?" after a token = figure doubtful on the scan; (x|y) = two possible figures.
+# Second pass 11 Dec 2026 06:45 UTC: every line compared with the scan again; see work/second_pass.md. Changes: p.2 l.5 184 (was 187), l.6 76 (was 70), l.9 "is" between the two strokes (was 15).
+# Third look 11 Dec 2026 19:25 UTC at the stamped spot on p.2 l.9: with the dark tones stretched the two groups under the stamp read 76? 55? (en la); before this the first was taken as 18 and the second left open. 58 (lo) for the second is not excluded.
+# page 2
+C: 700 41 18 55 26 68 71 28 70 d+ 58 B des 28
+C: de af 66 yo ud 10 57 da 68 y 76 fol 46 8 p+
+C: of 8 42 ic 76 73 46 55 21 ef 20 10 56 21 p+
+C: 10 66 ec y 25 73 48 58 46 ac B d+ H+ ec
+C: do uc 62 da 184? 55 do y ne 66 y di 21 p+
+C: 21 8 71 60 15. 76? 58 d+ 3+ 8 63 if ec 18 x 66 xe
+C: d+ 47 28 du 23 67 23 ud ye p+ fe 3+ ad 23 71
+C: 63 63 28 d+ 45 d+ aq de 23 if 63 ye lo y 72
+C: 64 80 / is fe 3+ 46 28 16 65 di 21 / 76? 55? p+ 71
+C: ec 23 182 76 150 66 of 59 di 78 42 18 56 y 70
+C: p+ ye of 28 do y ne 46 65 48 28 26 67 y di
+C: ad 8 dan if 46 28 ud ye 46 58 p+ at 23 56
+C: 68 25 77 28 70 66 24 76 55 J* 79 70 d+ 58 B
+C: des 28 p+ h 13 8 19. oc 72 40 y aq 41 23 ef
+C: p+ aq de 23 76 V* 81 46 24 21 58 28 #30 p+ ye
+C: 71 ec 28 76 d+ if y 49 45 ed y af 65? 25 21
+C: od if 72 43 66 ad 23 72 ic 76 73 p+ uf B
+C: do y d+ = 28 70 28 d+ ye 58 ed 83 d+ 63 28 ye
+C: 70 67 21 19. 01 300 pog
+C: 21 d+ = ef aq 18 iq 48 d+ 13 8 42 21 51?
+C: 46 8 at y di 8 56 23 p+ or 21 3+ 8 71 60 15.
+C: aq 42 21 8 56 40 48 ic 65 p+ 188 3+ 23 da of
+C: ic 76 73 p+ 8 eq 23 ac 63 p+ ye ef 153 do y
+C: iq J* 21 46 8 ep p+ de 8 ed 68 ud ye H+ 63
+# page 3
+C: 58 aq ed 61 27 65 48 62 ec 58 21 42 af 63? 56
+C: eq 45 48 9 66 47 73 if y 76 40 23 53 p+ d+
+C: 58 nu y 45 40 y 184 uf od 61? 23? d+ 55 iq J* 21
+C: 46 8 ep 8 56 40 ef 76 48 71 55 od 23 di 78
+C: 46 55 28 do y d+ = 28 70 28 46 uf ad e 66
+C: 21 uf 13 46 ef 28 76 58 28 49 da 48 28 p+
+C: 10 66 ec y 25 V* 81 46 y 13+? 01 ?? pog 700
+

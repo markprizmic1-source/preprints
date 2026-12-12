@@ -1,0 +1,13 @@
+R985 groups 146 | public key: no value 9 margin letters matched 0.829 | with my key: no value 3 matched 0.9 (margin letters 240 )
+R986 groups 354 | public key: no value 32 margin letters matched 0.698 | with my key: no value 26 matched 0.709 (margin letters 676 )
+R987 groups 466 | public key: no value 18 margin letters matched 0.795 | with my key: no value 11 matched 0.871 (margin letters 782 )
+R988 groups 591 | public key: no value 29 margin letters matched 0.804 | with my key: no value 19 matched 0.834 (margin letters 991 )
+R989 groups 545 | public key: no value 9 margin letters matched 0.83 | with my key: no value 7 matched 0.876 (margin letters 966 )
+R990 groups 275 | public key: no value 4 margin letters matched 0.782 | with my key: no value 1 matched 0.839 (margin letters 490 )
+R991 groups 386 | public key: no value 17 margin letters matched 0.831 | with my key: no value 7 matched 0.889 (margin letters 657 )
+R993 groups 626 | public key: no value 22 margin letters matched 0.837 | with my key: no value 16 matched 0.888 (margin letters 1076 )
+R994 groups 1157 | public key: no value 18 margin letters matched 0.892 | with my key: no value 7 matched 0.918 (margin letters 2009 )
+R995 groups 1216 | public key: no value 25 margin letters matched 0.869 | with my key: no value 7 matched 0.906 (margin letters 2122 )
+public all ten letters: groups 5762 without value 183 margin letters matched 8358 of 10009 = 0.835
+mine all ten letters: groups 5762 without value 104 margin letters matched 8766 of 10009 = 0.876
+

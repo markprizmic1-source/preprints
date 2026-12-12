@@ -1,0 +1,50 @@
+DECODE R2182 (Vienna, HHStA, Staatskanzlei Interiora, Chiffrenschluessel Kt. 20, Fasc. 27, f. 59; 1684)
+Reading made by hand on 11 Dec 2026 with the key of R2181. Latin; word division and capitals are mine.
+{xxx} = three-letter code word, with my guess after "=" where the context gives one (guesses, not proven).
+[..] = doubtful or supplied.
+
+Heading: {for} latin[e?]
+
+Sacrae {lom = Majestat}is nomine, Domino {non = Marchioni} de Borgomanie, hisce, significandum;
+intellexisse suam {lom = Majestatem} ex illius memoriali de {yas} hujus, quatenus, post occupatum
+{mom = Luxemburgum}, sine mandato Regis {tam = Hispaniarum} jam cesset arbitrium suae {lom = Majestati}
+commissum, in disponendo de {bos = armistitio} Gallico; adhoc necessarium sit, ut nihilominus arma
+confederatorum versus {sum} se moveant.
+
+Sane sua {lom = Majestas} persisti[t et] firmiter in priore sua {sir = resolution}e copias suas
+auxiliar[e]s tam pedestres quam equestres, [quae] jam reditum ex {wam = Hungaria} inierunt, reliquorum
+{bas = confoederatoru}m militi[ae] conjungendi, et pro bono publico suppetias ferendi; verum, cum {tar},
+ad alias cogitationes respicere, et per hoc, confederatos {sim = Imperii} non levi metu perstringere
+videantur, utpote sine illis, tantae Gallorum potentiae prorsus impares; {tom} vero, iam et ipse
+{lum = Rex} {tam = Hispaniarum}, nullis aut minus congruis auxiliis praesto sit; praeterea etiam totum
+{sim = Imperium} instet; et quidem aliqui ejusdem status, minando vim; ut quantocius {bos = armistitium}
+a Gallis oblatum acceptetur; ac in isto perplexo rerum statu, evidens periculum adsit, ne {for}
+{gam = Galliae} interea, plura, eaque principaliora fortalitia {obs} occupet.
+
+Hinc sua {lom = Majestas}, Domini Legati prudenti dijudicationi permi[tt]it; utrum suo Regi non foret
+consultius et conducibilius; ut etiam ejusdem nomine Gallicum {bos = armistitium} acceptaretur, ita et
+tali modo, ut stante tempore {bos = armistiti}i; Galli quidem in detentione {mom = Luxemburgi}
+permaneant, citra tamen ullam cessionem vel renunciati[ati]onem cujuscunque juris ad illud; sed ut de
+hoc, futuris pacis {uom = tractat}ibus, ratione permansura iniretur dispositio.
+
+Quod profecto, presenti rerum discrimine, unum videretur remedium, neque ambigitur, Dominum Legatum,
+condignam desuper suscepturum esse considerationem; cui de reliquo sua {lom = Majestas} [...].
+Signatum Lincii {yis} {m9} {tt}.
+
+--- sense in English ---
+In His Sacred Majesty's name the Marquis of Borgomanero is to be told: His Majesty has understood from
+his memorial of the [..] of this month that, Luxembourg having been taken, the discretion entrusted to
+His Majesty over the French truce has, without a fresh mandate from the King of Spain, lapsed, and that the
+confederates' forces should all the same move towards [..]. His Majesty holds firmly to his earlier
+resolution to join his auxiliary troops, foot and horse, now on their way back from Hungary, to the
+other confederates' forces. But [a power, in code] seems to be turning to other thoughts, which
+alarms the confederates of the Empire, who without it are no match for French power; the King of Spain
+himself has no or too little help at hand; and the whole Empire, some of its Estates even with
+threats, presses for the truce offered by France to be accepted at once; and in this tangled state of
+things there is plain danger that France will meanwhile take more and more important fortresses.
+His Majesty therefore leaves it to the ambassador's judgement whether it would not be wiser for his
+King that the French truce be accepted in his name too, in such a way that during the truce the French
+stay in possession of Luxembourg, but without any cession or renunciation of any right to it, the
+matter to be settled for good in the future peace negotiations. In the present crisis this seems the
+only remedy. Signed at Linz, [date in code].
+

@@ -1,0 +1,32 @@
+# DECODE R2180, image 1 (IMG_R2180_I15272_P1.png). Hand transcription from close-ups, 11 Dec 2026. First pass, not rechecked.
+# Tokens: sign + figure. h = h with a bar through it; ~ = tilde sign; o6 = a sign like "ob"; * after a token = marked with a double-crossed stroke; (x) = struck out; . and = and |: as written
+p1l01 Iam t3 s2 g1 31 = 18* 9* 12 q2 72*
+p1l02 Qm . r3 22 m4 q2 b1 t1 22 k3 15 q2 a2
+p1l03 17 m1 17 c4 . 24 34 g4 c3 21 d2 q3 s4
+p1l04 11 q3 ~ n4 33 c2 17 11 31 k1 t4 ~ 26
+p1l05 q1 c2 25* n1 ~ r1 s4 c3 o6 ~ 35 q5 13
+p1l06 d3 m4 11 h 15 t5 r3 q3 ~ n2 c3 ~ r2
+p1l07 24 31 t4 ~ 26 q4 b4 17 q3 15 q2 24 31
+p1l08 p1 k2 15 18 s1 s4 26 q1 26 s2 m5 26 s4
+p1l09 p3 n3 27 c3 p2 31 k4 h 15 24 34
+p1l10 h g1 t2 q2 24 t4 31 r5 s4 n2 17 h 15
+p1l11 24 34 t3 11 ~ r3 b5 q4 h 24 34 m4 33
+p1l12 c2 r3 c2 q4 b4 r1 m2 ~ r5 m1 s1 33 s4
+p1l13 p1 33 s4 k1 . 35 q2 r2 33 s2 b4 33 13 k5
+p1l14 r3 34 m2 c3 p2 ~ s4 11 21 d1 q2 . 24
+p1l15 31 b4 33 s2 c3 11 17 k3 33 22 s4 33
+p1l16 m2 31 k1 r5 11 k2 s2 q1 t3 c3 h 24
+p1l17 11 q2 q1 k1 l2 33 s2 c3 r5 11 l1 n s1
+p1l18 r4 35 q1 k3 11 17 s3 b4 k3 h 15 (b4) 22
+p1l19 k3 g1 t2 s2 l1 33 c1 s4 . 24 34 18 n2
+p1l20 q4 h 15 11 t3 15 33 m1 k1 l1 n s1
+p1l21 c2 31 ⊥ IMP r3 b4 32 n3 11 b2 q1
+p1l22 c3 k1 ~ r1 17 d5 34 q1 p2 31 11 17
+p1l23 s3 b4 k4 h 15 11 33 b4 17 h 15 k1
+p1l24 l1 n s1 c2 31 q2 l3 34 r3 22 . 15 21
+p1l25 q1 s2 31 k4 m4 33 g1 12 a3 c3 21 d3 b4
+p1l26 31 s1 n2 17 p2 31 k4 h 15 o6 n r4
+p1l27 r3 b4 33 s3 15 m2 15 r3 c3 h 24 11
+p1l28 q3 11 31 35 q2 r2 33 s2 c3 t4 k2 17
+p1l29 d1 q2 |: 15 13 b2 26 s4 p2 31 k4
+

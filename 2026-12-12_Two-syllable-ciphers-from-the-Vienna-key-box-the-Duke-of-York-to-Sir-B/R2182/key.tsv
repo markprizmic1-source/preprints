@@ -1,0 +1,34 @@
+# Key of DECODE R2181 (also fits R2182), rebuilt by hand 11 Dec 2026. Spanish.
+# A sign is a letter and a figure. The letter stands for the plain letter BEFORE it in the alphabet (b=a, c=b ... a=z).
+# Figure 2 = the letter alone. Figures 4 5 6 7 8 = the consonant followed by a e i o u.
+# Two dots over a sign = vowel first (p5 = ne, p5 with two dots = en).
+sign_letter	plain	with_2	with_4	with_5	with_6	with_7	with_8
+b	a / ll	a	lla	lle	lli	llo	llu
+c	b	b	ba	be	bi	bo	bu
+d	c	c	ca	ce	ci	co	cu
+e	d	d	da	de	di	do	du
+f	e	e	-	-	-	-	-
+g	f	f	fa	fe	fi	fo	fu
+h	g	g	ga	ge	gi	go	gu
+i	h	h	ha	he	hi	ho	hu
+k	i / j	i	ja	je	ji	jo	ju
+l (written like f)	ch	ch	cha	che	chi	cho	chu
+m	l	l	la	le	li	lo	lu
+n	m	m	ma	me	mi	mo	mu
+o	n / qu	n	qua	que	qui	quo	-
+p	o / n	o	na	ne	ni	no	nu
+q	p	p	pa	pe	pi	po	pu
+r	q	q	-	-	-	-	-
+s	r	r	ra	re	ri	ro	ru
+t	s	s	sa	se	si	so	su
+u	t	t	ta	te	ti	to	tu
+w	u / v	u, v	va	ve	vi	vo	vu
+y	x	x	xa	xe	xi	xo	xu
+z	y	y	ya	ye	yi	yo	yu
+a	z	z	za	ze	zi	zo	zu
+# Figure 9 signs: t9 = comma, u9 = semicolon, w9 = stop or abbreviation mark, x9 y9 = paragraph or quotation mark, d9 = ss, b9 = ch (Christiandad, once). k9 and r4 stand in dates (unread).
+# Code words (meanings are guesses from context): fen = V. (Vuestra), lom = Magestad, lum = Rey, gam = Francia, nam = Turcos, gen = enemigos, bas = Aliados, bos = tregua (armistitium in the Latin of R2182), non = Marques, nun = Ministr-, gan = Princ-, sim = Imperio, hum = inter(eses), hom = alianza or liga, sir = resolucion, kan = instruccion, des = Flandes, nip = Madrid.
+# Unread code words: tem, zam, con, gum, hem, der, ham, din, ten, has, xi, yus, nep.
+# Added from R2182 (Latin): r6 = ae (suae, tantae, potentiae, prae-); b8 = llu (illud); e9 = tt (permittit, by sense). Code words take Latin endings (lom + is = Majestatis; bos + i = armistitii).
+# R2182 code-word guesses: lom = Majestas, non = Marchio, mom = Luxemburgum, tam = Hispaniarum, lum = Rex, sim = Imperium, gam = Gallia, bos = armistitium, bas = confoederati, sir = resolutio, wam = Hungaria, uom = tractat-. Unread: for, yas, sum, tar, tom, obs, yis, m9, tt.
+

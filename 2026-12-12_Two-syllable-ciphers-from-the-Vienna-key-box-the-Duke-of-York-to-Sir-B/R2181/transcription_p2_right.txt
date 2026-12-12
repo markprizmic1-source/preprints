@@ -1,0 +1,45 @@
+# DECODE R2181, image 2 (IMG_R2181_I15276_P2.png), right page, 40 lines. Hand transcription 11 Dec 2026, read with the key known, then compared with the scan a second time on 11 Dec (19:23 to 19:26 UTC).
+# Second look changed one sign: p2R23 first sign u9 to w9 (a stop, not a semicolon). Doubt left: p2R20 't4 t6' gives 'sa-si' where the sense is 'assi'.
+# " = two dots over the sign (vowel first). Single dots not recorded. (x) = struck out or blotted sign.
+# l7 in line 40: written like b7; read as "cho" from the sense (mu-cho). See README.
+p2R01 e5 m4 d4 w2 t4 q8 c2 m6 d4 u9 c7" m6 h4 e7 e5 m2
+p2R02 d7 p7 d6 n6 p5" u7 e5 m4 q7 t2 u8 s4 q4 s2 u6 d8 m4
+p2R03 s2 e5 m4 t2 d7 t4 t2 e5 d4 e4 w2 p7 u9 t5" q5 s4 o2 e7
+p2R04 t9 o5 b2 t5" u7 e5 w4 d7 s5 t2 q7 o2 e5 s2 m4 g6 p5 a4
+p2R05 e5 t8 p2 c2 s4 s2 u9 q4 s4 o5 t9 t6 p7 c4 t2 u4 s5 u7 e7
+p2R06 m7 s5 g5 s6 e7 t9 b2 q7 p5 s2 m6 n6 u5 t9 p5" m4 t2 p6"
+p2R07 k8 t2 u4 t2 p2 q5 s4 d6 p7" t5" e5 m4 gam u9 u7 n5 o2
+p2R08 q2 s7 o2 u4 sir t9 p5" m4 w2 p6 p7" e5 m4 t2 g8 s5"
+p2R09 a4 t2 t9 o5 i4 c2 s4 o2 e5 t5 s2 p5 d5 t4 s6 t4" z2 d7
+p2R10 o2 t5 o5 o2 u5 t2 q4 s4 m4 p2 q7 t6 d6 p7" x9 y9 t7
+p2R11 c2 s5 u7 e7 m7 o4 m2 z2 m7 d7 o2 d5 s2 p6 p5" u5 b2
+p2R12 f2 b7 w9 q7 e2 s4 fen lom e4 s2 b2 n6 t2 nun t7"
+p2R13 t9 m4 t2 kan t5" z2 s7" e5 p5 t2 t9 o5 k8 a2 h4 s5 d7 o2
+p2R14 w5 p6 s2 t9 q4 s4 o5 m4 t2 f2 y5 d8 u5 o2 e5 b2 d8 s5"
+p2R15 e7 d7 o2 m7 t2 e5 fen lom u9 e5 t2 d8 c2 s6 p5" e7 m5 t2
+p2R16 z2 s5 d4 u4 o2 e7 m5 t2 m7 o5 q4 s5 d6 f2 s5 e5 t5" u4
+p2R17 d4 s2 u4 u9 o5 z7 m5 t2 q2 s5 w5 o2 h7 t9 o5 m4 t2 c7"
+p2R18 t5 s2 w5 o2 q8 o2 u8 m4 n5 o2 u5 t6 o2 e5 d2 m4 s4
+p2R19 s2 n5 n4 t2 u9 q7 s2 o5 t5" u4 sir t7 m7 m4 e5 q7 t6
+p2R20 u7 p5" fen lom x9 z2 t4 t6 i5 n4 o2 e4 e7 s5 t2 q7
+p2R21 o2 e5 s2 b2 m7 t2 nun t7" e5 gan k2 q5 t2 w9 o5 z4 i5
+p2R22 t5" d2 s6 u7 b2 fen lom m5" b2 p6 n7 t9 d7 o2 o5 n5 i4 b7
+p2R23 w9 t6 o2 q4 t4 s2 b2 n4 t2 u9 q8 t5" t9 t5 s6 b2 e5 h2 s4
+p2R24 w5 p6" d7 o2 w5 p6 p5" u5 u9 o5 b5 h4 t5 o2 b2 q5 p5 u2 s4
+p2R25 s2 m7 p4" u5 t2 t9 o5 fen lom e5 b2 o5 b7 t2 q4 t7 t2 t9
+p2R26 o5 m5 e6 d2 u4 s5 t8 h2 s4 o2 d7 n2 q2 s5 i5 o2 t6 p7"
+p2R27 u9 z2 q7 s2 o5 m5" ham din e5 n4 o2 t2 g5 m2 u2 t9 m7
+p2R28 h2 s5 m4 y5" d5 q2 d6 p7" e5 nun p2 e5 fen lom u9 m5 i5
+p2R29 n4 o2 e4 e7 s5 t2 q7 o2 e5 s2 p5" m7 t2 u5 s2 n6 p7 t2 z2
+p2R30 d7 o2 m4 m6 n6 u4 d6 p7" t9 o5 fen lom c5 s4 q7 s2 m4
+p2R31 d7 q6 b2 e4" k8 o2 u4 u9 z2 m7 n6 t2 n7 m4" e5 c7 s2 h7
+p2R32 n4 p6 f2 t9 q7 s2 o5 p7 t5" k8 t2 u7 t9 g6 s4" m5" u7
+p2R33 e7 b2 p2 u2 s7 o5 b2 fen lom b2 o6 p5" n6 s7 d7 n7 p2
+p2R34 u2 s7 z7 x9 p8 t5" u2 s7 ten has x9 xi yus e5 k9 &c
+p2R35 b2 t4 c5 s2 t9 o5 m5" q4 q5 m2 d6 u4 e7 t9 t5" m5" o5 fen
+p2R36 y5" d5 m2 w9 s5 n6 u6 p2 d7 o2 t8 d4 s2 u4 e5 zam e5 k9 r4
+p2R37 x9 y9 b2 t5" u4 d4 s2 u4 e5 m2 lum t9 s5 t2 q7 o2 e6 p2 t8
+p2R38 lom e5 n4 p7 q2 s7 q6 b2 b2 h2 s4 e5 d6 p5" e7 m4 d7 o2 g6
+p2R39 p4" a4 o5 n7 t2 u2 s4 w4 m5" lum u9 q5 s7 (x) o5 m5 q5 t4 w4
+p2R40 n8 l7 i4 w5 s2 b2 o5 b4 d4 s2 u4 b5 h4 e7 u4 o2 u4 s2 e5
+

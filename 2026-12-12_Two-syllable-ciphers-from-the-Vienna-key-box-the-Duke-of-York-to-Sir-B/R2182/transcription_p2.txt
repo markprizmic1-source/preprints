@@ -1,0 +1,19 @@
+# DECODE R2182, image 2 (IMG_R2182_I15279_P2.png), 16 lines. Hand transcription, 11 Dec 2026, read with the key known, then compared with the scan a second time, line by line, on 11 Dec (19:30 to 19:32 UTC). No sign changed.
+# Left as read by sense although the scan looks different: P2L02 u8? (scan has u5, 'acceptareter'), P2L03 s5? (scan has s2, 'tempor'), P2L08 last sign p5 (may be u5 with two dots: 'ratione' or 'ratio et'). P2L06 'ti-a-ti-a-ti-on' is on the scan (the clerk doubled a syllable in 'renunciationem'). Same notation as image 1.
+P2L01 u5" d7 o2 e8? d6 c6 m6 t8" u9 u8" f2 u6 n4" f2 k8 t2 e5 n2
+P2L02 p7 n6 p5 h4 b6 d8 n2 bos d4" d5 q2 u4 s5 u8? s2 t9 k2 u4
+P2L03 u5" u4 m6 n7 e7 t9 u8" t2 u4 o2 u5 u5 n2 q7 s5? bos k2
+P2L04 u9 h4 b6 o6 e5 n2 p6" e5 u5 o2 u6 p7" f2 mom q5 s2 n4
+P2L05 p5 p4" u2 t9 d6 u2? s4 u4 n5 o2 w2 b4 n2 d5 d9 k2 p7"
+P2L06 n5" w5 m2 s5 p8 o2 d6 b2 u6 b2 u6 p7" n5" d8 k8 t2 d8
+P2L07 o2 o5 k8 s6 t2 e4" k2 b8 e2 u9 t5 e2 u8" e5 i7 d2 t9
+P2L08 (x) g8 u8 s6 t2 q4 d6 t2 uom k2 c8 t2 t9 s4 u6 p2 p5
+P2L09 q5 s2 n4 o2 t8 s4 p6" k2 s5 u8 s2 e6 t2 q7 t6 u6 p2
+P2L10 x9 y9 o7 e2 q2 s7 g5 d2 u7 t9 (x) q2 s5 t5? o2 u6 s5 s8
+P2L11 n2 e6 t2 d2 s6 n6 p5 t9 w2 p8 n2 w6 e5 s5 u8 s2 s5
+P2L12 n5 e6 n8" t9 p5 o5 n4" c6 h6 u8 s2 t9 e7 n6 p8 n2
+P2L13 m5 h4 u8 n2 t9 d7 o2 e6 h2 p4 n2 e5 t8 q5 s2 t8
+P2L14 t2 d5 q2 u8 s8 n2 f2 d9 f2 d7 o2 t6 e5 s4 u6 p7" n5"
+P2L15 u9 d8 k2 e5 s5 m6 o7 t8 b2 lom x9 t6 h2 p4 u8 n2
+P2L16 m6? o2 d6 k2 yis m9 tt
+

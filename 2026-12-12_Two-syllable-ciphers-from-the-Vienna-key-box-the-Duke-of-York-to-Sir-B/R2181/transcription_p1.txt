@@ -1,0 +1,45 @@
+# DECODE R2181, image 1 (IMG_R2181_I15275_P1.png), 40 lines. Hand transcription, 11 Dec 2026. Lines 1-28: first pass made before the key was known, then rechecked against the scan with the key known (19:05 UTC); 29-40 read with the key known and compared with the scan again at 19:27 UTC, no change.
+# Single dots over signs are no longer recorded. ? after a token = doubtful sign (read by sense). l4, l7 = signs written like f4, f7, read cha, cho by sense (fecha, dicha, hecho).
+# Signs: letter + figure 2-9 (9 is written like g, 2 like z). ' = one dot over the sign, " = two dots. z2 = "z2" with a flourish under it.
+# Three-letter words (fen, lom, lum, tem, zam, nip, con, gum, bos, bas, non, gen, nam, gam) are written as words. (x) = struck out.
+L01 r4 p5" tem x9 y9 m5" lum p5" d4 s2 u4 t9 o5 t5" d2 s6 w6 p2
+L02 b2 lom t7? g5 l4 p5" nip t9 b2 zam e5 k9 t9 b2 m5 h4 p5" m5"
+L03 q2 s6 o2 d6 q6 p2 e5 b4 m4 t2 p6" t2 u4 o2 d6 t4 t9 o5 w2 y5" d5 m2
+L04 w9 i4 i5 l7 t9 t7 c2 s5 i4 d5 s2 m4 con gum p2 bos u9 p4" b2 e6 p5"
+L05 e7 u4 n2 c6 p5" m7 t2 g7" g6 d6 t7" t9 o5 p5" s7 e5 o2 b2 m7 n6 t2
+L06 n7 b2 w6 b2 i5 l7 m5" non e5 c7 s2 h7 n4 p6 f2 u9 z2 u2 s4 t2
+L07 t5" u7 e6 d5 m5" lum p5" m4 e6 l4 d4 s2 u4 m4 t2 q4 m4 c2 s4
+L08 t2 o5 t6 h2 w5 o2 x9 y9 z2 t6 c6 p5" n5 t4" t6 t2 u5 o2 u4 o2
+L09 u7 t2 z2 u4 o2 k8 t2 u7 t2 n7 u6 w7 t2 t9 q4 s4 b2 w5
+L10 o2 u8 s4 s2 u7 e4 n6 d7 s7 p4 t9 q7 s2 m4 e5 g5 o2 t4 e5
+L11 des? u9 n6 s4 o2 e7 m5 t9 d7 n7 p4" u5 n8 s4 m2 t9 d7 o2 u2 s4
+L12 m4 n4" c6 d6 p7" e6? p8 t5" u2 s7 t2 gen u9 o5 t7 c2 s5 m4 s8 p6" b2
+L13 e5 p8 t5" u2 s4 d4 t4 t9 t4" q6 s4 o2 b2 m4 e7 n6 p4 d6 p7" w2 p6
+L14 w5 s2 t4 m2 u9 u7 e4 w6 b2 t9 d7 o2 t6 e5 s4 o2 e7 b2 fen lom d7 o2
+L15 m5" k8 t2 u7 z2 t4 o2 u7 d8 k2 e4 e7 t9 e5 p2 q7 p5 s2 t5 m4" q7 e5
+L16 s2 g7 s2 n6 e4 c2 m5 e5 m7 t2 nam u9 z2 o5 q4 s4 q7 e5 s2 m7 h2
+L17 s4 s2 d7 o2 u2 s4 f2 b7 t2 t9 m7 t2 g5 m6 d5 t2 t8 d5 d9 t7" t9 o5
+L18 t5" q5 s7 t9 i4 e5 e4 s2 e6 t7" b2 fen lom t9 k8 a2 h4 q2 s5 d6 t7 fen
+L19 lom m4" h8 o2 b2 k8 t2 u5 d7 o2 m4 gam u9 i5 o5 s6 e7 t9 q7 s2 m5"
+L20 h2 s4 o2 e5 d4 s6 p7" z2 t5" q5 d6 m4" b2 g5 d2 u7 t9 o5 q2 s7 g5 t7 b2
+L21 fen lom u9 z2 q7 s2 m7 o5 (x) w5 p5 s7 t8 t2 e6 u4 n5 p5 t2 u9 t4
+L22 d2 s6 g6 d4 s2 u7 e4 m4 s4 a7 o2 o5 n5 t4" t6 t2 u5 w9 z2 m5" e7
+L23 m7 s2 e5 u4 o2 u4 t2 z2 u4 o2 f2 p7 s2 n5 t2 p6" g2 s4 d6 p7" t5"
+L24 y5" f2 d8 u4 e4 t2 q7 s2 m4 gam p5" n6 t2 e7 n6 p6 t7" w9 m4"
+L25 s5 q7 t7 w2 p6 w5 s2 t4 m2 e5 m4 b9 s6 t2 u6 p4" e4 e2 t9
+L26 z2 b2 m4 y5" u6 s2 q4 d6 p7" e5 t6? d7 n8 o2 f2 p5 n6 h7 u9
+L27 z2 s5 n6 u6 s2 p5" u5 s4 n5 o2 u5 t9 b2 m4 e6 s5 d6 p7"
+L28 e5 fen lom u9 q7 s2 m7 o5? g6 p2 e5 t8 b2 n7 s2 w9 z2
+L29 o5 n6 s4 s4 n6 t2 hum t5" t9 d7 n7 m7 t2 t8 z7 t2 q2
+L30 s7 q2 s6 t7 w9 (x) m5 b2 k8 t2 u5 e5' w2 p4 u2 s5 h2 w4
+L31 hem t9 d7 o2 m4 t2 t5 h8 s6 e4 e5 t2 d7 o2 w5 p6 p5" u5
+L32 t2 x9 y9 z2 t7 m7 e6 s5 b2 fen lom t9 o5 t9 b2 p8" o5 p5" m4
+L33 q2 m4 o2 u4 o5 g7 s2 n4 s7 o2 m7 t2 bas p5" m4 i4 z4 u9
+L34 t5 p6" d2 m8 z4 o2 m4 t2 q2 m4 a4 t2 e5' d7 s2 u2 s4 z2
+L35 z2 e6 y2 n8 e4 b2 g4 w7 s2 e5' m4 gam u9 e5' t5 p2 u9
+L36 (x) t6 t5 n5 s5 t2 u6 u8 z2 h4 o2 d7 n7 u4 o2 p5 d5 d9
+L37 b2 s6 t4" t9 q4 s4 t5" d8 t4 s2 p8 f2 w7 t2 e5 c4 u5 t2
+L38 d7 o2 gam u9 q4 s4 z2 o4 o2 e7 p7 t5" q8 f2 e4 o2 d7
+L39 o2 t5 h2 w6 s2 n4" c4 t2 w9 n5 o5 e5 d7 s2 u2 s4 z2
+L40 u9 q7 s2 t5 s2 m4 o5 d8 c2 s5 b2 h4 o2 u5 z2 u4 o2
+

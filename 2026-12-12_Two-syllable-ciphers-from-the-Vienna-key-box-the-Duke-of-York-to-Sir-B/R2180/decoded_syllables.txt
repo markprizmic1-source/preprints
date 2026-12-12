@@ -1,0 +1,74 @@
+p1l01 {Iam} vi te ha l = <18> <9> b re <72>
+p1l02 {Qm} . si g no re ca va g li e re be
+p1l03 r na r do . i o ho di f fe ri to
+p1l04 a ri s po n de r a l la vo s t
+p1l05 ra de <25> pa s sa to di in s p ru c
+p1l06 fi no a ch e vu si ri s pe di s se
+p1l07 i l vo s t ro co r ri e re i l
+p1l08 qua le e s ta to t ra t te nu t to
+p1l09 qui pi u di que l lo ch e i o
+p1l10 ch ha ve re i vo l su to pe r ch e
+p1l11 i o vi a s si cu ro ch i o no n
+p1l12 de si de ro co sa ne s su na ta n to
+p1l13 qua n to la . p re se n te co n c lu
+p1l14 si o ne di que s to a f fa re . i
+p1l15 l co n te di a r li n g to n
+p1l16 ne l la su a le te ra vi di ch i
+p1l17 a re ra la me n te di su a ma es ta
+p1l18 so p ra li a r ti co li ch e (struck) g
+p1l19 li ha ve te ma n da to . i o s pe
+p1l20 ro ch e a vi e n na la ma es ta
+p1l21 de l {⊥} {IMP} si co m pi a ce ra
+p1l22 di la s sa r fu o ra que l a r
+p1l23 ti co lo ch e a n co r ch e la
+p1l24 ma es ta de l re mi o si g . e f
+p1l25 ra te l lo no n ha b bi di f fi co
+p1l26 l ta pe r que l lo ch e in es so
+p1l27 si co n ti e ne e si di ch i a
+p1l28 ri a l p re se n te di vo le r
+p1l29 fa re |: e c ce t to que l lo
+p2L01 a t ti e ne a i so c co r si da
+p2L02 da r si vi ce n de vo l me n te
+p2L03 ch e sa ri a no in fa t ti bi li
+p2L04 no n me no a u no ch e a l {⊥}
+p2L05 a l t ro |: nu l la di me no
+p2L06 ri ma ra so lo a l la co n gi o
+p2L07 n tu ra de te m pi a fa r ne
+p2L08 u na p re se n te di ch i a ra
+p2L09 ti o ne ch e po t ri a es se re
+p2L10 di da n no no ta bi le a su o
+p2L11 i in te r es si e no n di u ti
+p2L12 le a l cu no a que l li de su a
+p2L13 {IMP} . se que s to si po t ra o t
+p2L14 te ne re da su a ma es ta tu t te
+p2L15 le co se a n de ra n no se co
+p2L16 n do i l mi o de si de ri o .
+p2L17 que s to {ep} di {er} m . a s si cu ra
+p2L18 ch e {er} a c co n se n ti ra a
+p2L19 l la s sa r fu o ra que s to
+p2L20 ca pi to lo pe r ch e lo ro
+p2L21 no n he b be ro ma i pe n
+p2L22 si e ro di me s co la re a f
+p2L23 fa ri di s ta to co n que s to
+p2L24 e mi gi o va di s pe ra re
+p2L25 ch e la ma es ta de l {IMP} no n
+p2L26 vo r ra di s se n ti r da que
+p2L27 s to . ne l me de mo
+p2R01 te m po i o so l le ci to i l
+p2R02 co : di pe te r bo r ro (struck) i l
+p2R03 pi u ch i o po s so pe r ch
+p2R04 e no n ma n ch i ni e n
+p2R05 te da l la pa r te mi a pe r fa
+p2R06 r me s te s so co si fo r tu
+p2R07 na to co me i o so ce r to ch e
+p2R08 i o lo sa ro qua n do que s to
+p2R09 ne go ti o sa ra in te ra me n
+p2R10 te fi ni to e t i o ci a
+p2R11 s si cu ro e p ro te s to
+p2R12 ch e i o no n ho ma i fe r
+p2R13 ma to i l mi o co re so p ra
+p2R14 (struck) co sa ni s su na ta n to
+p2R15 co me so p ra a que s to . &c
+p2R16 == ja me s == <19> <20> <39>
+tokens 842 unread 0
+

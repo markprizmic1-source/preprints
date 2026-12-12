@@ -1,0 +1,17 @@
+# R2181 image 3 (IMG_R2181_I15277_P3.png), 14 lines, read with the key known, then compared with the scan a second time on 11 Dec (19:25 to 19:26 UTC). Second look changed p3L10: 'e5 t2? u5' is 'e5 m2 t5" u5' on the scan (de-l-es-te; the m2 carries two small strokes above, perhaps a correction mark). Marks like ''' stand over u7 e7 in p3L04 and over n4" q2 m6 in p3L08 (reordering or correction marks, not recorded). Single dots not recorded.
+# l7 = sign written like f7/b7, read "cho" by sense. (x) = struck-out sign. ? after a token = doubtful sign.
+p3L01: z2 p5" m5" p6" u5 s6 o2 n8 e4 e7 t5 m5" t5" u4 e7 e5 m4 t2 d7
+p3L02: t4 t2 z2 m4" u5 s4 e7 t5 m4 c8 p5" b2 e6 t2 q7 t6 d6 p7" o5 i4
+p3L03: w6 b2 i4 w6 e7 p4" u5 t2 q4 s4 u4 m2 u2 s5 h2 w4 x9 d7 o2 u7
+p3L04: e7 f2 t7 z2 w4 t8 lom e6 t2 q7 p6 p5" e7 u7 e7 z2 b2 q2 m6
+p3L05: d4 o2 e7 u7 e7 t2 m7 t2 n5 e6 t7" k2 n4 h6 p4 c2 m5 t2 t9
+p3L06: q4 s4 o5 q7 s2 o4 m2 o6 s5" c6 b2 z2 n7 e7 q7 t6 c2 m5 t5
+p3L07: c5 b2 z2 u2 s4 u5 e5 b5 h4 s2 b2 e6 l7 g6 o2 t9 d7 n7 m7
+p3L08: s5 g5 s6 s4 n4 t2 n4" q2 m6? e6 t2 u6 o2 u4 n5 o2 u5 fen y5"
+p3L09: d5 m2 w9 d7 o2 t5 h8 s6 e4 e2 t9 e5 o5 t8 lom p7 m4" a4 s4
+p3L10: m4 n4 p7 e5 m2? t5" u5 p5 h7 d6 p2 t9 i4 t2 u4 (x) w5 s2
+p3L11: m7 m8" u6 n7 p5" o5 q4 s4 s4 t9 q4 s4 d7 n2 q2 s7 w4 s2
+p3L12: t8 w5 s2? t6 o2 d5 s7 b2 g5 u7 q4 s4 u7 e7 m7 t9 o5 g8 f2 s5
+p3L13: e5 m2 h8 t2 u7 e5 m2 s5 z2 t9 z2 e5 m2 n4 z7 s2 c6 p5" e5 t8
+p3L14: nep has x9 y9
+

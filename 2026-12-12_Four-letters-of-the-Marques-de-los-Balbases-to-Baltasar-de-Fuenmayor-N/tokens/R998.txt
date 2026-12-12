@@ -1,0 +1,39 @@
+# R998, Balbases (Nijmegen) to Fuenmayor, clear date at the end "Nimega a 22 de Marzo 1678". Page 1 opens with 9 lines of clear text
+# (thanks for the letter of the 8th; his own health, a new fluxion in the foot).
+# Re-read by me from the DECODE images IMG_R998_I5155_P1.png and IMG_R998_I5156_P2.png (cloud browser, 3x and 4x crops, 11 Dec 2026),
+# with the public Cyphersolver transcription (prior-art-cyphersolver/tx/R998.txt) as a guide. Signs as in R992.txt and R996.txt.
+# H. = the small H-like stop mark; uf* = "uf" standing alone as a noun; ex* = a two-letter group, e plus an r- or v-like letter (Dios?).
+# Second pass 11 Dec 2026 06:40 UTC: every line compared with the scan again; see work/second_pass.md. p.2 l.15 "52 28" is what the scan has (sense: vagel).
+# page 1
+C: o+ y+ 73 45 28 ye af 28 46 ed y 46 y xi ya 76 27 66
+C: 58 28 26 67 y xi ed 28 46 8 63 71 fe 28 21 57 21 48
+C: 28 nu 13 65 y 46 uf ni di 76 71 xa 57 10 66 05 71 61
+C: 23 63 28 76 40 65 as 48 28 21 63 184 ed af 23 70 y 73
+C: 13 8 26 68 id 18 ac 8 d+ 63 of 27 68 28 ye 70 oc 28
+C: ad 46 xi 76 48 ed 68 55 16 65 41 45 e 46 ye 71 uf
+C: ed 65 13 8 d+ 63 28 46 J* 13 48 58 23 05 d+ if y 70 oc
+C: 28 58 28 18 27 68 28 H. 42 200 76 58 xo 20 26 66 eq y
+C: 46 65 55 26 69 46 y di 21 46 H+ 148 66 do 63 de
+C: 13 8 80 66 15 21 70 48 26 66 di id di 18 d+ if 8 56
+C: 40 21 ban 25 ya if ye du of 47 28 du 23 67 23 76
+C: ef ec J* 75 71 dus 148 05 66 ec 47 18 ud 13 46 uf x 65
+# page 2
+C: 50 23 70 y od xo 13 8 d+ 63 of 27 68 28 46 ef 13 oc 28
+C: 58 ec J* 83 25 63 71 y 50 oc 28 no 23 ac 62 ec 47
+C: yo 46 58 16 65 23 58 H. uf* ye 13 8 75 72 48 73 76
+C: d+ ef aq 42 21 ni 21 48 13 8 15 13 61 63 46 fe 28 ac
+C: 56 28 46 d+ 56 21 26 57 d+ 42 76 ye 70 oc 28 73 45
+C: 42 21 ed y 47 76 71 28 ed 68 58 28 66 xe 58 28 76
+C: d+ 63 28 od 61 y uf 28 55 23 50 28 47 55 xi 78 ye 25
+C: 58 d+ 76 27 66 70 y 73 ef 21 46 55 y 70 y 58 28 13
+C: 35 27 66 oc 28 46 55 76 ne 23 ec 45 e 148 184 55 ed
+C: 23 47 45 46 50 y 71 ye 70 oc 28 71 ic 76 48 55 46
+C: 22 26 66 25 18 27 65 28 77 od? 23 70 y 71 28 26 55
+C: as 28 63 28 aq xe 42 15? 23 76 xo y 72 64 18 73
+C: 23 ec? y 73 25 77 id 46 13 8 d+ od 45 oc 28 ed y af
+C: 23 21 18 27 65 28 xo af 28 d+ 21 55 67? 54? 68 af 43
+C: 65 28 xa d+ 13 8 40 52 28 46 fe 28 26 68 id di
+C: yo 77 71 66 ef 28 40 xo 23 67 76 48 ex* 56 77 28
+C: id 66 100 42 76 ud 81 73 d+ 56 66 ad 66 H.
+# clear: "y g. de D. a V.S. largos y felices años. Nimega a 22 de Marzo 1678"
+

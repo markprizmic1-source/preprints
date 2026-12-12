@@ -1,0 +1,71 @@
+# Values added or changed by me (11 Dec 2026) on top of the public rebuilt key (prior-art-cyphersolver/key.json).
+# token	value	basis
+13	e	R992: h 13 8 = Zel, uf 13 46 ef 28 = Suedeses; public key had it as a null (13+ stays a null)
+3+	a	same sign as the public transcription's "r" and "v": fe 3+ = nuestra, 188 3+ 23 = tratar, d+ 3+ 8 = qual
+188	trat	188 3+ 23 = tratar, 188 3+ ic 76 73 = tratamiento (public: tr)
+fe	nuestr	fe 3+ = nuestra, fe 3+ 28 = nuestras (public: nue)
+51	ge	table row 50 to 54 = ga ge gi go gu (public: empty)
+52	gi	table row 50 to 54 (public: li)
+59	lu	table row 55 to 59 = la le li lo lu; R992 66 of 59 di 78 = resolucion
+67	ri	table row 65 to 69 = ra re ri ro ru; 26 67 y di ad 8 = principal (public: i)
+69	ru	table row 65 to 69
+82	ir	table row 80 to 84 = ar er ir or ur
+83	or	table row 80 to 84; R992 ed 83 = peor
+84	ur	table row 80 to 84
+153	rey	R992: ye ef 153 = esse Rey (public: re)
+iq	hi	vowel + q or g = h + vowel (aq ha, eq he, og ho): 18 iq 48 = ohido, iq J* 21 = hija
+J*	j	the tt-like sign: J* 79 70 = junta, iq J* 21 = hija (public writes u+ or 13+)
+V*	v	blotted double sign: V* 81 46 24 = Verden (twice in R992)
+15.	.	number with a dot after a name or at a stop: Altena 15. (twice); treated as a stop mark
+19.	.	as 15.: Zel 19., estaria 19.
+fol	ocasion??	context only (R992 "publicaron en [fol] del desolvimiento de la asamblea de Bremen"); the f- codes are N and O words (fe nuestr, fon orden), which fits; occurs once, no margin
+150	[150]	probably a null. R988 page 2: seen on the scan, the contemporary margin reads "pues veo que las ordenes de los Embax.s Imp.s" and skips the 150 that stands between "que" and "las ordenes". R992 "de temer siempre en [150] resolucion violenta" reads without it too ("en resolucion violenta"). Two occurrences in all fourteen letters
+189	sobre	not a separate group: it is 184 with the closed 4. Where the public transcription reads 189 (R993, R995) the margins have "sobre"; on the R998 scan the figure is the same closed 4 as in 148 beside it
+pog	.	end of paragraph mark (follows the nulls 01 300 and precedes a new indented paragraph)
+#30	30	a number written in clear with a small 3 above: "a los 30 de este mes"
+da	ca	da = ca (the c-disguise named in the public notes; public key.json left it empty): ud 10 57 da 68 y = publicaron
+la	ca	same disguise (public notes); public key.json left it empty
+or	Dinamarca	public notes give it; missing from public key.json
+182	siempre	R985 margin: [182] tengo por conveniente = siempre tengo por conveniente
+100	alguno/a	R985 margin: si no ay [100] oculta razon = alguna
+# Figure rule for this hand: the 4 is written with a closed loop and reads like 8 or 9. Groups read as 85 to 99 in the public
+# transcription are 45 to 49 (85 = 45 da, 86 = 46 de, 88 and 98 = 48 do, 89 = 49 du, 92 = 42 vi, 90 = 40 va, and so on).
+bon	fuerza(s)	R996: b-codes are F-words in order (ban Flandes, bef Francia, bin franceses, bon); "mejorarnos de [bon] 28 propias" = fuerzas propias
+15	u	R996: J* 15 67 47 xa = juridica, 15 21 xi 55 y 71 = vacilante (u and v one letter), 15 18 35 = vox (voz). The word "por" is "is"; the public transcription and key mix the two (15 = por there)
+is	por	as in the public key; in this hand "is" and "15" differ only by the dot, so sense decides which is meant
+oq	ho	vowel + q = h + vowel: 21 oq 65 = ahora (public: o)
+35	x	R996: 13 35 81 xi = exerci(ci)o, ac 35 22 ac 28 = maximas, 46 ni 35 18 = de fixo, 15 18 35 = vox (public: null)
+ô	o	the small looped o-like sign (public transcription wrote § and took it for "embaxador"): as ô as ô 10 65 28 = zozobras, nu y 45 dan ô = fundamento
+as	z	as ô as ô = zozobras (public: za; "za" would give zaozao)
+id	pi	vowel + d = p + vowel: 26 68 id ya = propias (public: p)
+44	vu	table row 40 to 44; R996 10 65 y 28 44 22 d+ 28 = Bransvuiques (Brunswick)
+163	razon	R986 margin "sin mas razon que el ser en todo desgraciado"; R996 "No hallo otra razon para". The public key's "Suecia" rests on R994, where the figure needs a re-check on the scan
+134	paz	R996 "tratados de paz"; R987 "proyecto de paz"; R989 "a la paz que" (public: az)
+116	carta	public notes give it; missing from public key.json
+105	Brandemburg	R996 "del Elector de [105]", R997 "con Daneses y [105]" (public: bourg)
+on	Electo	R996 "on 23 de [105]" = Elector de Brandemburg; context only
+114	Christian	R996 "153 114 = 28 if oc" = Rey Christianissimo; context only
+161	resolucion??	R996 "ha tomado [161] de volver a servir"; lies between 159 respuesta and 163 razon; occurs once, no margin
+187	tiempo	R996 "remitirnos a la claridad del [187] que diere de si"; R987 "contra[187]" = contratiempo; R993 "ganando [187]"; between 185 tam and 188 trat. Replaces my earlier guess "tocante". In R992 the figure before "la conferencia de Altena" is 184 sobre (second pass on the scan)
+fis	??	unread (R996 "tenemos tan poco parte juridica en el [fis] di ha sido muy prudente"); occurs once, no margin
+§	o	same sign as ô (kept under both spellings): iq as § = hizo, la as § = plazo, dan § = -mento
+en	embaxad	en § 66 28 = embaxadores (R994, R995, R997), en § 23 = embaxador. The public key split it as en = em, § = embax, which breaks hizo, plazo, zozobras, fundamento, Parlamento
+52	ge?	the public transcription's 52 stands in inteligencia, diligencia, progetos; either 52 = ge or these are 51 (ge) misread. 51 = ge is proven by "paz general" (R991) and "progeto de paz" (R987)
+uf*	Inglaterra	"uf" standing alone as a noun. Two margins prove it: R994 "de lo que Inglaterra hiziere y Holanda apoyare" = de lo que [uf] hiciere y [ul] apoyare; R995 "la guerra de Inglaterra" = la [bof] de [uf]. Fits R996, R997, R998
+ex*	Dios??	R998 last line "[e?] le inspire algun buen puerto que le repare"; the group is e plus an r- or v-like letter; the e- and o- codes are D and E words (en embaxador, ep duque, on Elector, or Dinamarca), which fits; occurs once, no margin
+H.	.	the small H-like mark (a joined 15) before a new sentence, as 15. in R992
+bof	guerra	R995 margin: "la guerra de Inglaterra" = la [bof] de [uf]
+185	tambien	R997 "quedo tambien en inteligencia"; R995 margin "querer tambien" (public: tam)
+ul	Holanda	R994 margin: "y Holanda apoyare" = y [ul] apoyare
+fos	[ningun|otro]??	unread (R997 "ni en el primer paso de los otros dias se hizo [fos] acto formal por escrito"); the f- codes are N and O words; occurs once, no margin
+800		null: R996 once, between sentences, like 300, 200, 700 of the public key
+76	en	table row 75 to 79 = an en in on un (already in the public key); noted because R992 page 2 line 6 is 76 58 d+ 3+ 8 = en lo qual, not 70 as I first read
+# Added 11 Dec 2026 about 06:55 UTC from the margins of the ten margined letters (public transcription; fun, 168 and 150 also seen on the scans)
+fun	obispo	R990 page 2 margin "del ministro del obispo de Strasbourg" = des p+ 8 fun p+ 28 27 65 28 49 (seen on the scan). Third f- code proven by a margin (fe nuestr, fon orden, fun obispo): the f- codes are N and O words
+168	S.M.	R990 page 2 margin "de Orange con S M Brit.ca" = con [168] b-ri-ta-ni-ca (seen on the scan); lies among the S words (163 razon, 182 siempre)
+121	congreso	R987 margin twice "en este congreso" = en es te [121]; the public key has 120 = congreso, so 121 is the same word or the same group misread
+139	paz	R995 margin "hasta la paz, pues" = a-ci-a la [139] pu-es: 134 written with the closed 4, as 189 = 184
+149	quanto	R989 margin "por nuestra parte quanto cabe" = [149] ca-ve; next to 148 quando
+dal	much	R991 margin "su mucha comprehension" = su [dal] a co-n-p-re-he-n-si-on; the d- codes are M words (des ministro, dis monsr, dus materia, dan -mente)
+2+	e	as in the public key (R991 margin: uf 2+ 46 ef 28 = Suedeses). In R996 p.2 l.6 the cross-like sign after ul is taken as this sign in the other hand: ul 2+ ef 28 = Holand-e-se-s; probable only, one occurrence in this hand
+

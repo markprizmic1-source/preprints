@@ -1,0 +1,41 @@
+# DECODE R2182, image 1 (IMG_R2182_I15278_P1.png). Hand transcription, 11 Dec 2026, read with the R2181 key known, then compared with the scan a second time, line by line, on 11 Dec (19:28 to 19:31 UTC).
+# Second look changed one sign: L07 'c5?' is h4 on the scan (ga-lli-co, 'de armistitio Gallico'). Left as read by sense although the scan looks different: L14 n6? (looks like n4), L30 m8 (looks like n8; periculum), L33 e7? (looks like d7; domini). L29 y7 has two dots on the scan (perplexo). L11 first t4"? has no visible dots (copias).
+# Same notation as R2181: letter + figure; " = two dots over the sign (vowel first); (x) = struck out; ? = doubtful sign. Single dots not recorded.
+# l-signs: none seen. r6 = a sign read "ae" by sense (suae, quae, tantae, prae-). Three-letter code words written as words.
+H00 (x) for m4 u2 p6" z2?
+L01 t4 d2 s4 f2 lom t6" p7 n6 p5 t9 e7 n6 p7 non e5 c7 s2
+L02 h7 n4 p6 f2 t9 i6 t2 d5 t9 t6 h2 p6 g6 d4 o2 e8 n2 u9
+L03 p6" u5 b5 y2? t6" t5 t8 n4" lom y5" m6" m6 t8" n5 n7 s6 b2
+L04 m6 e5 yas i8 k8 t2 t9 o4 u5 p8 t2 t9 q7 t2 u2 d7" d8 q4
+L05 u8 n2 mom t9 t6 p5 n4 o2 e4 u7 s5 h6 t2 tam k4? n2
+L06 d5 d9 u5" s4" c6 u2 s6 n8" t8 r6 lom d7 n2 n6 d9 n8" t9 p6"
+L07 e6 t2 q7 p5 o2 e7 e5 bos h4 b6 d7 u9 e4" i7 d2 p5 d5 d9 b2
+L08 s6 n8" t6 u2 t9 u8" p6 i6 m7 n6 p8 t2 s4" n4 d7 o2 g5 e5
+L09 s4 u7 s8 n2 w5 s2 t8 t2 sum t5 n7 w5 p4" u2 x9 y9 t4
+L10 p5 t8 b2 lom q5 s2 t6 t2 u6 t5" u2 g6 s2 n6 u5 s2 p6"
+L11 q2 s6 p2 s5 t8 b2 sir f2 d7 q6? t4"? t8 t4" w4" y2? k2 m6
+L12 s4" t6" u4 n2 q5 e5 t2 u2 s5 t2 o4 n2 f2 o5 t2 u2 s5 t2
+L13 w9 o4"? r2 r6 t9 k4 n2 s5 e6 u8 n2 y5" wam p6" k2 f2
+L14 s8 o2 u2 w9 s5 m6 o7 s8 n2 bas n2 n6? m6 u6 d7 o2
+L15 k8 o2 h5 o2 e6 t9 u5" q2 s7 c7 p7 q8 c2 m6 d7 t8 q2
+L16 q5 u6 t4" g5 s5 o2 e6 u9 w5 s8 n2 t9 d8 n2 tar t9
+L17 e4" b2 m6 t4" d7 h6 u4 u6 p7" t5" s5 t2 q6 d5 s5 t9
+L18 u5" q5 s2 i7 d2 t9 d7 o2 g5 e5 s4 u7 t2 (x) sim p7 o2
+L19 m5 w6 n5 u8 q5 s2 t2 u2 s6 o2 h5 s5 w6 e5 p4" u8
+L20 s2 w9 u8" q7 u5 t6 p5 k2 b6 t2 t9 u4 o2 u2 r6 h4
+L21 b7 s8 n2 q7 u5 o2 u6 r6 q2 s7 s2 t8 t2 n6" q4
+L22 s5 t2 u9 tom w5 s7 t9 k2 n4" u5" k2 q2 t5 lum
+L23 tam t9 p8 b6 t2 w4" u2 n6 p8 t2 d7 o2 h2 s8 t6"
+L24 w4" y2 k2 m6 t6" q2 s2 r6 t2 u7 t6 u2 u9 q2 s2 r6
+L25 u5 s5 b2 f2 u6 n4" u7 u8 n2 sim p6" t2 u5 u2 u9 u5"
+L26 o6 e5 n2 b2 m6 o6 f2 k8 t2 e5 n2 t2 u4 u8 t2 t9 n6
+L27 p4 o2 e7 w6 n2 u9 u8" o4 o2 u7 d6 t8" bos b2 h4 b6
+L28 t2 c7" m4 u8 n2 d4" d5 q2 u5 u8 s2 u9 d4" p6" t6" u7
+L29 q5 s2 q2 m5 y7 s5 s8 n2 t2 u4 u8 t9 f2 w6 e5 o2
+L30 t2 q5 s6 d8 m8 n2 e4" t6 u2 t9 p5 for gam p6" u5
+L31 s5 b2 t9 q2 m8 s4 t9 f2 b2 o5 q2 s6 o2 d6 q4 m6 p2
+L32 s4 g7? s2 u4 m6 u6 b2 (x) obs? d7" d8 q5 u2 x9 y9
+L33 i6? o2 d2 t8 b2 lom t9 e7? n6 p6 m5 h4 u6 q2 s8 e5
+L34 o2 u6 e6 k8 e6 d4 u6 p7" k2 q5 s2 n6 e9? u6" u9 w2 u2
+L35 s8 n2 t8 p2 s5 h6 p7 o2 g7? s5 u2 d7 o2 t8 m2 u6 t8"
+

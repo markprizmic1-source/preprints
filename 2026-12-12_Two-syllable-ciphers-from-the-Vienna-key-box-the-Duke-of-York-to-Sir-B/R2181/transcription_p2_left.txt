@@ -1,0 +1,43 @@
+# DECODE R2181, image 2 (IMG_R2181_I15276_P2.png), left page, 38 lines. Hand transcription 11 Dec 2026, read with the key known, then compared with the scan a second time on 11 Dec (19:20 to 19:25 UTC).
+# Second look changed two signs: p2L04 s6 to s5 (vendre), p2L34 w2 to w5 (the scan has w5, 've-ni-on'; the sense is 'union', so a clerk's slip or a 2 written like a 5).
+# Doubts left: p2L17 end 'd7 p5 b2' + p2L18 'u7' reads 'coneato' (the scan does show these signs); p2L21 'i7' is written like the cho sign (estrechos either way); p2L38 first sign written like b7, read l7 (mu-cho).
+# " = two dots over the sign (vowel first). Single dots are not recorded from here on: they do not change the reading. (x) = struck out or blotted sign.
+p2L01 n6" q7 s2 u4 o2 u5 t9 q4 s4 t8 d7 o2 t5 s2 w4 d6 p7" u9
+p2L02 n4 t2 t9 p7 q8 e6 p5" e7 t5 s2 d7 o2 t5 h2 w6 s2 t5 u9 p6
+p2L03 i4 b4 o2 e7 t5 p2 u2 s7 d4 n6 p7 q4 s4 m4 d7 o2 d2 m8
+p2L04 t6 p7" e5 m4 u2 s5 h2 w4 u9 w5 o2 e2 s5 u4 n2 c6 p5"
+p2L05 t9 p5" p2 n6 u6 s2 b2 d7 s2 u2 s4 z2 u9 p7 c7" t2 u4 o2
+p2L06 u5 m5" h2 s4 w5 q5 s2 k8 z2 d6 p2 e5 n6 t2 e7 n6 p6 t7"
+p2L07 u9 d7 o2 m4 t5 h8 s6 e4 e2 t9 o5 fen lom b2 u5 o2 e5 s4
+p2L08 t9 d7 n7 z7 q2 s7 q6 p2 u9 p7 t7 m7 b2 n6 t2 der k2 t4"
+p2L09 w9 t6 p7 m4" s5 t2 h2 w4 s2 e7 e5 n6 q8 o2 u7 z2 e5 d7
+p2L10 s7 u9 o5 u4 o2 p6" n5 e6 b2 u4 n5 o2 u5 t5" e5 fen lom
+p2L11 z2 e5 o6 (x) z7 m7 e5 w7 d7 o2 g6 s4" m5 x9 y9 z2 (x) u5
+p2L12 p6 p5" e7 fen lom q2 s5 t5 o2 u5 t9 m7 q7 d7 t9 o5 t5
+p2L13 n5" c4 s4 s4 m4 gam t9 p5" b2 u2 s7 q5 b4 s2 m4 t2 m5
+p2L14 z5 t2 e5 m4 k8 t2 u6 d6 b2 z2 m4 s5 m6 h6 p7" (x) e5 m2
+p2L15 k8 s4 n5 o2 u7 u9 q4 s5 d5 t9 d4 w2 u5 m4 s2 m4 t5 h8
+p2L16 s6 e4 e2 e5 m4 o5 p8 f2 w4 n5 o2 u5 t5 t5" u6 q8 m4 s5
+p2L17 u9 q4 s4 o5 t9 d7 o2 p6 o2 h8 o2 q2 s5 u5 y2 u7 d7 p5 b2
+p2L18 u7 t9 m4 m4" u5 s5 o2 e5 m7 d7 o2 w5 p6 e7 u9 p4" b2
+p2L19 e6 p5" e7 t5 t5" q2 s5 t4 e5 d2 m4 s4 d6 p7" w9 e5 d7 o2
+p2L20 u6 p8 s4" t5 z2 s4 u6 g6 d4 s2 t5 m4 b2 t7 d6 b2 d6
+p2L21 p7" e5 p6 n5 h4 t9 d7 o2 n4 t2 t5" u2 s5 d2 i7 t2 c6 o2
+p2L22 d8 m7 t2 e5 p8 t2 u2 s7 t2 bas u9 z2 p6" d2 m8 z5 o2
+p2L23 e7 p5" m4 p8 f2 w4 z2 p5 d5 t4 s6 b2 hom t9 b2 u7
+p2L24 e7 t2 m7 t2 gan k2 q5 t2 z2 d6 w2 e4 e5 t2 m6 c2 s5 t2
+p2L25 e5 m2 sim t9 d7 n7 u4 o2 p6" u5 s2 t5" b2 e7 t2 p5"
+p2L26 t8 e8 s4 d6 p7" t9 z2 m4 t2 e5 n4 t2 q7 u5 o2 d6 t4"
+p2L27 e5 w5" s7 q4 t9 o5 p7 q4 s5 d5 o2 m7 e5 w4 o2 s5 i8
+p2L28 t4 s2 u9 z2 o5 t5 q2 s7 d8 s5 u9 o5 d4 e4 gan k2 q5
+p2L29 t5 p4 m5 e5 t2 e5 m8 f2 h7 t9 m4 t2 g8 s5" a4 t2 t9
+p2L30 d7 o2 o5 i4 e5 d7 o2 d8 s6 s2 u9 z2 d7 o2 d7 o2 e6
+p2L31 d6 p7" y5" q2 s5 t4 t9 o5 b2 p8" o5 t9 q7 s2 b2 d6 e5 o2
+p2L32 u5 g4 m2 u5 m4" h8 p7 u9 p7 q7 s2 f2 t7 g4 m2 u5
+p2L33 o2 m7 t2 t9 o5 t5 i4 b4 s5 o2 q2 s7 o2 u7 t2 u9 t6
+p2L34 o2 b2 h2 w4 s2 e4 s2 b2 m4 w5 p6 p7" e5 u7 e7 t2
+p2L35 t9 p5" d8 z7 d4 t7 t9 t5 d7 o2 d8 s6 s4 e5 n6 q4 s2 u5
+p2L36 d7 o2 m4 o7 u4 t9 o5 n5 u7 d4 s5 u9 d7 o2 o5 d7 p7
+p2L37 d5 s4 m4" n8 o2 e7 z2 u7 e7 t2 n6 t2 bas t9 m7 n8
+p2L38 l7 t9 o5 t4 d2 s6 g6 d7 b2 t8 o6 f2 u8 e2 t9 z2 c6 p5"
+

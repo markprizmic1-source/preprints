@@ -1,0 +1,54 @@
+H00 (struck) {for}latiny
+L01sacrae {lom}isnomine ,domino {non}debor
+L02gomanie ,hisce ,significandum ;
+L03intellexissesuam {lom}exilliusmemoria
+L04lide {yas}hujus ,quatenus ,postoccupa
+L05tum {mom} ,sinemandatoregis {tam}jam
+L06cess?etarbitriumsuae {lom}commiss?um ,in
+L07disponendode {bos}gallico ;adhocnecess?a
+L08riumsit ,utnihilominusarmaconfede
+L09ratorumversus {sum}semoveant {x9} {y9}sa
+L10nesua {lom}persistiestfirmiterin
+L11prioresua {sir}ecopiassuasavxili
+L12aristampedestresquamequestres
+L13 {w9}aquqae ,jamreditumex {wam}inie
+L14runt {w9}reliquorum {bas}mmiliticon
+L15jungendi ,etprobonopublicosup
+L16petiasferendi ;verum ,cum {tar} ,
+L17adaliascogitationesrespicere ,
+L18etperhoc ,confederatos (struck) {sim}non
+L19levimetuperstringerevideantu
+L20r {w9}utpotesineillis ,tantaega
+L21llorumpotentiaeprorsusimpa
+L22res ; {tom}vero ,iametipse {lum}
+L23 {tam} ,nullisavtminuscongruis
+L24avxiliispraestosit ;prae
+L25tereaetiamtotum {sim}instet ;et
+L26quidemaliquiejusdemstatus ,mi
+L27nandovim ;utquantocius {bos}agalli
+L28soblatumacceptetur ;acinisto
+L29perplexorerumstatu ,eviden
+L30spericulumadsit ,ne {for} {gam}inte
+L31rea ,plura ,eaqueprincipalio
+L32rafortalitia (struck) {obs}occupet {x9} {y9}
+L33hincsua {lom} ,dominilegatiprude
+L34ntidijudicationipermitt?it ;ut
+L35rumsuoreginonforetconsultius
+P2L01etconducibilius ;utetiamejusdem
+P2L02nominegallicum {bos}acceptaretur ,ita
+P2L03ettalimodo ,utstantetempore {bos}i
+P2L04 ;galliquidemindetentione {mom}perma
+P2L05neant ,citratamenullamcess?ion
+P2L06emvelrenunciatiationemcujuscu
+P2L07nquejurisadillud ;sedutdehoc ,
+P2L08 (struck)futurispacis {uom}ibus ,ratione
+P2L09permansurainireturdispositio
+P2L10 {x9} {y9}quodprofecto , (struck)presentireru
+P2L11mdiscrimine ,unumvidereturre
+P2L12medium ,nequeambigitur ,dominum
+P2L13legatum ,condignamdesupersu
+P2L14scepturumess?econsiderationem
+P2L15 ;cuidereliquosua {lom} {x9}signatum
+P2L16lincii {yis} {m9} {tt}
+tokens 846unread 43
+

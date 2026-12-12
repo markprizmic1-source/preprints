@@ -1,0 +1,95 @@
+DECODE R2181 (Vienna, HHStA, Staatskanzlei Interiora, Chiffrenschluessel Kt. 20, Fasc. 27, f. 57-58; 1684)
+Reading made by hand on 11 Dec 2026 with the key in key.tsv. Spanish, word division and capitals are mine.
+{xxx} = three-letter code word, with my guess after "=" where the context gives one (guesses, not proven).
+[..] = doubtful or supplied. The scribe's spelling is kept (v for u, b for v, single r, n for ñ).
+
+--- image 1 ---
+{r4} en {tem}. El {lum = Rey} en carta, que escrivio a {lom = su Magestad}, su fecha en {nip = Madrid?}, a {zam}
+de {k9}, alega en el principio della las instanci[a]s, que V. Excel.a ha hecho, sobre hacer la {con}
+{gum} o {bos = tregua}; añadiendo tambien los officios, que en orden a lo mismo avia hecho el {non = Marques} de
+Borgomanie; y tras esto dice el {lum = Rey} en la dicha carta las palabras que sigven:
+"Y si bien me assisten tantos y tan justos motivos, para aventurar toda mi corona, por la defensa
+de {des? = Flandes?}; mirandole, como antemural, contra la ambicion de nuestros {gen = enemigos}; que sobre
+la ruina de nuestra casa, aspiran a la dominacion universal; todavia, considerando a {fen lom = V.M.}
+con el justo y santo cuidado, de oponerse al poder formidable de los {nam = Turcos}; y que para poder
+lograr contra ellos, los felices sucessos, que espero, ha de dar Dios a V.M., juzga preciso V.M.
+algun ajuste con la {gam = Francia}; he querido, por el grande cariño y especial afecto, que profeso a
+V.M.; y por lo que venero sus ditamenes; sacrificar toda la razon que me assiste, y el dolor de tantas
+y tan enormes infraciones executadas por la {gam = Francia} en mis dominios, al reposo universal de la
+[Ch]ristiandad, y a la extirpacion de s[u] comun enemigo; y remitir enteramente, a la direcion de V.M.;
+por lo [que] fio de su amor, y que mirara mis {hum = inter}eses, como los suyos propri[o]s, el ajuste de
+una tregua {hem}, con las seguridades convenientes."
+"Y solo dire a V.M., que, aunque en la planta que formaron los {bas = Aliados} en la Haya; se incluyan
+las plazas de Cortray y Dixmuda a favor de la {gam = Francia}; deseo; si se me restituygan como tan
+necessarias, para escusar nuevos debates con {gam = Francia}; para y quando no [s]e puedan consegvir
+ambas, me quede Cortray; por ser la que cubre a Gante y tan
+--- image 2, left page ---
+importante, para su conservacion; mas, no pudiendo ser consegvirse; ni hallandose otro camino para
+la conclusion de la tregva; vendre tambien, en omitir a Cortray; no obstante el grave perjuycio de
+mis dominios; con la seguridad, que V.M. atendera, como yo propio; no solo a mis {der}ias, sino al
+resgvardo de mi punto y decoro; que tan inmediatamente es de V.M. y de qui[en] yo lo devo confiarle."
+"Y teniendo V.M. presente, lo poco, que se embarara la {gam = Francia}, en atropellar las leyes de la
+justicia y la religion del juramento; parece, cautelar la seguridad de la que nuevamente se
+estipulare; para que, con ningun pretexto co[lor]eato, la alteren de lo convenido; añadiendose
+espresa declaracion, de continuarse y ratificarse la asociacion de Nimega, con mas estrechos binculos
+de nu[e]stros {bas = Aliados}; y incluyendo en la nueva y necesaria {hom = alianza?}, a todos los
+{gan = Princ}ipes y ciudades libres del {sim = Imperio}, como tan interesados en su duracion, y las demas
+potencias de Evropa, que no parece[n] lo devan rehusar; y que se procure; que cada {gan = Princ}ipe
+señale desde luego, las fuerzas, con que ha de concurir; y con condicion expresa, que aunque, por
+acidente falte alguno; no por eso falten los, que se hallaren prontos; sin agvardar a la [u]nion de
+todos, en cuyo caso, se concurira de mi parte con la quota, que me tocare; con que conocera al mundo
+y todos mis {bas = Aliados}, lo mucho, que sacrifico a su quietud, y bien
+--- image 2, right page ---
+de la causa publica; obligado del conocimiento de la postura particular de las cosas de cada uno;
+esperando, que a esto deva coresponder la fineza de su obrar; para que, si no bastare todo lo
+referido, a poner limite, en las injustas operaciones de la {gam = Francia}; tomen pronta
+{sir = resolucion?}, en la union de las fuerzas, que habran de ser necesarias y consequentes para la
+oposicion."
+"Sobre todo lo qual y lo concerniente a ello, podra V.M. dar a mis {nun = Ministr}os, las
+{kan = instruccion?}es y ordenes, que juzgare convenir, para que las executen de acuerdo con los de V.M.;
+descubriendoles y recatandoles lo que pareciere de esta carta; que yo les prevengo, que las observen
+puntu[a]lmente sin declararme mas; porque esta {sir = resolucion?} solo la deposito en V.M."
+"Y asi he mandado responder a los {nun = Ministr}os de {gan = Princ}ipes, que ya he escrito a V.M. el
+animo, con que me hallo. sin pasar a mas; pues, seria de grave inconveniente; que llegasen a
+penetrarlo antes, que V.M. de aquellos pasos, que le dictare su gran comprehension; y porque el
+{ham din = Conde?} de Mansfelt, logre la excepcion de {nun = Ministr}o de V.M.; le he mandado responder
+en los terminos y con la limitacion, que V.M. bera por la copia adjunta; y lo mismo al de
+Borgomanie, porque no es justo, fiar el todo a otro que a V.M. a quien miro como otro yo."
+"Nuestro {ten = Señor?} {has} {xi} {yus} de {k9} &c."
+A saber, que el papel citado, es el que V. Excel.a remitio con su carta de {zam} de {k9} {r4}.
+A esta carta del {lum = Rey}, respondio su {lom = Magestad} de mano propia agradeciendo la confianza que
+mostrava el {lum = Rey}; pero que le pesava mucho haver aquella carta llegado tan tarde
+--- image 3 ---
+y en el interin mudadose el estado de las cosas y alteradose la buena disposicion que havia havido
+antes para tal tregva. Con todo eso yva su {lom = Magestad} disponiendo todo y aplicando todos los
+medios imaginables, para que por qualquier bia y modo posible se bea y trate de llegar a dicho fin,
+como lo referira mas ampl[ia y] distintamente V. Excel.a, con seguridad, de que su {lom = Magestad} no
+alzara la mano de [es]te negocio, hasta ver lo ultimo en que parara, para comprovar su ver[dadero y]
+sincero afeto para todo lo, que fuere del gusto del Rey, y del mayor bien de su {nep} {has}.
+
+--- sense in English ---
+A note for a "Your Excellency" (not named). The King (of Spain) wrote to His Majesty (the Emperor):
+he recalls His Excellency's urging to make [peace] or a truce, and the offices of the Marquis of Borgomanero, then says in these
+words: though he has every just reason to risk his whole crown for the defence of [Flanders], the
+bulwark against enemies who aim at universal dominion over the ruin of "our house", he sees the
+Emperor engaged against the Turks and judging some settlement with France necessary. Out of affection
+for the Emperor he sacrifices his right, and the pain of France's breaches in his dominions, to the
+peace of Christendom, and leaves the settling of a truce, with fitting securities, entirely to the
+Emperor's direction. Although the plan drawn up at The Hague leaves Courtrai and Dixmude to France, he
+wishes them returned; if both cannot be had, let him keep Courtrai, which covers Ghent; if even that
+cannot be had and there is no other way to the truce, he will give up Courtrai too. Since France makes
+little of law and oaths, the new terms need a guarantee: an express declaration that the association
+of Nijmegen continues and is ratified, a new league with all princes and free cities of the Empire and
+the other powers of Europe, each prince naming at once the forces he will bring, those who are ready
+acting without waiting for the rest; he will bring his own quota. The Emperor may give the King's
+ministers what instructions and orders he sees fit; the King has told them to obey without telling
+them more, since he entrusts this resolution to the Emperor alone. He has answered the princes'
+ministers, the Count of Mansfeld and Borgomanero only in limited terms (copy enclosed), "because it is
+not right to trust the whole to anyone but Your Majesty, whom I regard as another self."
+Then the writer adds: the paper cited is the one Your Excellency sent with your letter. To this letter
+the Emperor replied in his own hand, thanking the King for his trust, but grieved that the letter had
+come so late, the state of things having changed meanwhile and the earlier good disposition for such a
+truce being altered. Even so His Majesty is arranging everything and using every means to reach that
+end, as will be reported more fully by (or to) Your Excellency, and will not take his hand from this business until he
+sees how it ends, to prove his sincere affection for whatever pleases the King.
+

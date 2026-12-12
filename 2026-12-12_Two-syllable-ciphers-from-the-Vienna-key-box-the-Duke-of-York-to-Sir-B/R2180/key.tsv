@@ -1,0 +1,50 @@
+# Key of DECODE R2180, recovered by hand on 11 Dec 2026. sign<TAB>value<TAB>rating<TAB>note
+# Syllable table: a letter sign followed by a figure 1-5. The figure is the vowel: 1 a, 2 e, 3 i, 4 o, 5 u.
+# The letter sign stands for the next consonant of the alphabet:
+a	b	sure	a2 = be, a3 = bi, a4 = bo
+b	c	sure	b1 = ca, b2 = ce, b4 = co, b5 = cu
+c	d	sure	c1 = da, c2 = de, c3 = di, c4 = do
+d	f	sure	d1 = fa, d2 = fe, d3 = fi, d4 = fo, d5 = fu
+f	g	sure	f2 = ge, f3 = gi, f4 = go
+g	h	sure	g1 = ha, g2 = he, g4 = ho
+plain h	j	likely	only in the signature: h1 l2 ~ = Ja me s
+k	l	sure	k1 = la ... k5 = lu
+l	m	sure
+m	n	sure
+n	p	sure
+p	qu	sure	p1 = qua, p2 = que, p3 = qui
+q	r	sure
+r	s	sure
+s	t	sure	written as a long s
+t	v	sure	sometimes written without its cross, like a u
+# Single letters: two-figure numbers
+11	a	sure
+12	b	sure
+13	c	sure
+15	e	sure
+17	r	sure
+18	s	sure
+21	f	sure
+22	g	sure
+24	i	sure
+26	t	sure
+27	u	sure
+31	l	sure
+32	m	sure
+33	n	sure
+34	o	sure
+35	p	sure
+# so the rows are 11-18 = a b c d e (q?) r s, 21-28 = f g h i (k) t u (x), 31-37 = l m n o p; 14, 16, 23, 25, 28, 36, 37 do not occur
+# Other signs
+~	s	sure	a tilde, used for s before a consonant or doubled
+barred h	ch	sure	h with a stroke through it; "barred h 15" = che
+n (alone)	es	sure	Ma-es-ta, in es-so, es-se-re
+o6	in	sure	a sign like "ob" or "d6": In-spruc, in-teramente, in-fattibili
+IMP	the Emperor	likely	a sign like "ub"; "a Vienna la Maesta del IMP", "la Maesta del IMP non vorra dissentir"
+ep	ambassador?	guess	"Questo ep di er m'assicura che er acconsentira"
+er	Spain?	guess	same sentence; the Venetian calendar says Spain had agreed to the match
+⊥	unknown	open	twice, before IMP and between "al" and "altro"; perhaps a filler
+double-crossed stroke over a number	the number is a real number	sure	18, 9, 72, 25
+Iam, Qm	unknown	open	the two opening marks, before the place and before the salutation
+19 20 39	unknown	open	after the signature
+

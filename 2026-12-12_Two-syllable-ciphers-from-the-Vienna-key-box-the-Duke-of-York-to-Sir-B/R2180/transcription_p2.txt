@@ -1,0 +1,50 @@
+# DECODE R2180, image 2 (a spread). First-pass transcription by Claude, 11 Dec 2026, from close-ups of the scan.
+# Second look, 11 Dec 19:32 to 19:34 UTC: every line of both pages compared with the scan again, sign by sign. Two signs changed: p2L06 last sign 27 to 34 (congiontura), p2L11 fifth sign ~ to n (inter-es-si).
+# Read by sense although the scan looks different: p2L06 second sign looks like m1 (read l1, rimara); p2L15 first sign looks like l2 (read k2, le cose).
+# Same conventions as transcription_p1.txt. p2L = left page, p2R = right page. (x) = struck out.
+# o6 = the sign read as "in"; IMP = the sign (looks like "ub"/"ot") that stands where the Emperor is meant;
+# ep, er = two signs of the name list (see README). j1 = the plain h with figure 1 (signature).
+p2L01 11 26 s3 15 m2 11 24 r4 13 b4 17 r3 c1
+p2L02 c1 17 r3 t3 b2 33 c2 t4 31 l2 33 s2
+p2L03 h 15 r1 q3 11 m4 o6 d1 26 s3 a3 k3
+p2L04 m4 33 l2 m4 11 27 m4 h 15 11 31 ⊥
+p2L05 11 31 26 q4 |: m5 31 k1 c3 l2 m4
+p2L06 q3 l1 q1 r4 k4 11 31 k1 b4 33 f3 34
+p2L07 33 s5 q1 c2 s2 32 n3 11 d1 17 m2
+p2L08 27 m1 35 q2 r2 33 s2 c3 h 24 11 q1
+p2L09 s3 34 m2 h 15 n4 26 q3 11 n r2 q2
+p2L10 c3 c1 33 m4 m4 s1 a3 k2 11 r5 34
+p2L11 24 o6 s2 17 n r3 15 m4 33 c3 27 s3
+p2L12 k2 11 31 b5 m4 11 p2 31 k3 c2 r5 11
+p2L13 IMP . r2 p2 ~ s4 r3 n4 26 q1 34 26
+p2L14 s2 m2 q2 c1 r5 11 l1 n s1 s5 26 s2
+p2L15 k2 b4 r2 11 33 c2 q1 33 m4 r2 b4
+p2L16 33 c4 24 31 l3 34 c2 r3 c2 q3 34 .
+p2L17 p2 ~ s4 ep c3 er 32 . 11 ~ r3 b5 q1
+p2L18 h 15 er 11 13 b4 33 r2 33 s3 q1 11
+p2L19 31 k1 ~ r1 17 d5 34 q1 p2 ~ s4
+p2L20 b1 n3 s4 k4 n2 17 h 15 k4 q4
+p2L21 m4 33 g2 12 a2 q4 l1 24 n2 33
+p2L22 r3 15 q4 c3 l2 ~ b4 k1 q2 11 21
+p2L23 d1 q3 c3 ~ s1 s4 b4 33 p2 ~ s4
+p2L24 15 l3 f3 34 t1 c3 18 n2 q1 q2
+p2L25 h 15 k1 l1 n s1 c2 31 IMP m4 33
+p2L26 t4 17 q1 c3 ~ r2 33 s3 17 c1 p2
+p2L27 ~ s4 . m2 31 l2 c2 l4
+p2R01 s2 32 n4 24 34 r4 31 k2 b3 s4 24 31
+p2R02 b4 : c3 n2 s2 17 a4 17 q4 (q4) 24 31
+p2R03 n3 27 h 24 34 n4 ~ r4 n2 17 h
+p2R04 15 m4 33 l1 33 h 24 m3 15 33
+p2R05 s2 c1 31 k1 n1 17 s2 l3 11 n2 17 d1
+p2R06 17 l2 18 s2 ~ r4 b4 r3 d4 17 s5
+p2R07 m1 s4 b4 l2 24 34 r4 b2 17 s4 h 15
+p2R08 24 34 k4 r1 q4 p1 33 c4 p2 ~ s4
+p2R09 m2 f4 s3 34 r1 q1 o6 s2 q1 l2 33
+p2R10 s2 d3 m3 s4 15 26 24 34 b3 11
+p2R11 18 r3 b5 q4 15 35 q4 s2 ~ s4
+p2R12 h 15 24 34 m4 33 g4 l1 24 d2 17
+p2R13 l1 s4 24 31 l3 34 b4 q2 r4 35 q1
+p2R14 (x) b4 r1 m3 ~ r5 m1 s1 33 s4
+p2R15 b4 l2 r4 35 q1 11 p2 ~ s4 . &c
+p2R16 == j1 l2 ~ == 19* 20* 39*
+
