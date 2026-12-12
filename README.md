@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (50)](#historical-cryptography-50) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (51)](#historical-cryptography-51) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -23,7 +23,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (50)
+## Historical cryptography (51)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -77,6 +77,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-03 | The Duke of Newcastle's code for the comte de Marsay, British minister in Switzerland, 1734: the key and two letters read with it (Archives cantonales vaudoises, P de Mestral III 484) | [10.5281/zenodo.24757241](https://doi.org/10.5281/zenodo.24757241) | [`2026-12-03_The-Duke-of-Newcastle-s-code-for-the-comte-de-Marsay-British-minister-i`](2026-12-03_The-Duke-of-Newcastle-s-code-for-the-comte-de-Marsay-British-minister-i) |
 | 2026-12-12 | Two syllable ciphers from the Vienna key box: the Duke of York to Sir Bernard Gascoigne (1672) and two notes on the Truce of Regensburg (1684) | [10.5281/zenodo.25113297](https://doi.org/10.5281/zenodo.25113297) | [`2026-12-12_Two-syllable-ciphers-from-the-Vienna-key-box-the-Duke-of-York-to-Sir-B`](2026-12-12_Two-syllable-ciphers-from-the-Vienna-key-box-the-Duke-of-York-to-Sir-B) |
 | 2026-12-12 | Four letters of the Marqués de los Balbases to Baltasar de Fuenmayor (Nijmegen, 1677 to 1678): a corrected key and complete readings | [10.5281/zenodo.25113299](https://doi.org/10.5281/zenodo.25113299) | [`2026-12-12_Four-letters-of-the-Marques-de-los-Balbases-to-Baltasar-de-Fuenmayor-N`](2026-12-12_Four-letters-of-the-Marques-de-los-Balbases-to-Baltasar-de-Fuenmayor-N) |
+| 2026-12-13 | Three diplomatic ciphers partly read: D. A. Sturdza's coded telegram to Alexandru Beldiman (29 September 1907), Leopoldo O'Donnell's cipher letters to Espartero (October 1839), and a sign cipher of 1698 in the Dresden Chiffren packet (working paper: partial results) | [10.5281/zenodo.25132015](https://doi.org/10.5281/zenodo.25132015) | [`2026-12-13_Three-diplomatic-ciphers-partly-read-D-A-Sturdza-s-coded-telegram-t`](2026-12-13_Three-diplomatic-ciphers-partly-read-D-A-Sturdza-s-coded-telegram-t) |
 
 ### On GitHub only (not on Zenodo)
 
