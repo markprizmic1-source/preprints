@@ -1,0 +1,20 @@
+# Beichlingen 1698, Dresden Loc. 8572/11, frames 1198 (recto) + 1199 (end + date). Enhanced-image transcription v2.
+# Sign = SHAPE+MARK. Shapes: Q=box, U=open top, N=open bottom, E=open right, D=open left, F=top+left, 7=top+right, L=bottom+left, J=bottom+right
+# Marks: o ring, . solid dot, ^ single small blob, s two stacked blobs, 3d three dots, x, * star, + plus, T inverted-perp, t perp(⊥), = two bars, ≡ three bars, ||| three verticals, c, 2, 3, 6, d big sigma, Phi, - dash, w (ш), r small ┐, f (F-like), h (‡-like), # (grid), H (⊞), up (stem through top), ///, ?, @ spiral, theta
+L1: Qo Ux Ns Nt | J'ay receu | 7f Q=
+L2: Ud Ft Uc Ns Qup F||| | la lettre que vous m'avez escritte le 22 du mois dernier et ce qu'il m'a dit de votre part a esté bien conforme aux asseurances que vous me donnez par cette lettre de vos sentiments sur ce qui me regarde
+L3: Do Ns F3 7w Ns F. Uc | que vous auriez souhaitté comme vous me l'escrivez de pouvoir me les faire connoitre
+L4: L+ Ns Q2 Ut D3d E. U. Fh No 7+ Ns NT L. | et comme je crois que vous desirez effectivement
+L5: Uc. QH | donner | U2 Q+ N. 7r N. L+ N? Q?
+L6: E^ L. J+ N# Eo Ns 72 F* 7/// F* N+ N||| F.
+L7: Ld Nc Q+ Ds Ns - Fo Ns Ns E= Uc F2
+L8: 7? Ns | douter aussi que | Do E= L- Ns NT
+L9: Ut E= Ds Fc | avec plaisir | Q^ J≡ E= U. F+ Etheta
+L10: 7r Ds J* 7c Fs N? Fo Ns Ns N+ N. U-
+L11: Do 7r L. Uc L. Fs 72 Q. Fo Fs
+L12: J* F^ Q@ U+ F^ Nt L. N^ N^ Jo Ft
+V1: L. F^ Uo D+ J+ F^ N^ Uc L^ UPhi F^
+V2: J. F6 N^ J* Q3 Q= | 27 | L= Fs N+ Lc | 1698
+# ADDRESS (frame 1200, verso panel, written rotated; read with page turned 90° anticlockwise) — provisional
+ADR1: J. Qo U- Ns N^ Q= 73 E^ U?
+ADR2: J* U^ 7r Ns Uc 7c Q- ?+
