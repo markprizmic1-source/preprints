@@ -76,6 +76,12 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-11-26 | I. Ferdinánd rejtjeles levele Giovanni Battista Castaldóhoz (Bécs, 1552. október 15.) | [10.5281/zenodo.24572097](https://doi.org/10.5281/zenodo.24572097) | [`2026-11-26_I-Ferdinand-rejtjeles-levele-Giovanni-Battista-Castaldohoz-Becs-1552-o`](2026-11-26_I-Ferdinand-rejtjeles-levele-Giovanni-Battista-Castaldohoz-Becs-1552-o) |
 | 2026-12-03 | The Duke of Newcastle's code for the comte de Marsay, British minister in Switzerland, 1734: the key and two letters read with it (Archives cantonales vaudoises, P de Mestral III 484) | [10.5281/zenodo.24757241](https://doi.org/10.5281/zenodo.24757241) | [`2026-12-03_The-Duke-of-Newcastle-s-code-for-the-comte-de-Marsay-British-minister-i`](2026-12-03_The-Duke-of-Newcastle-s-code-for-the-comte-de-Marsay-British-minister-i) |
 
+### On GitHub only (not on Zenodo)
+
+| Date | Title | Folder |
+|---|---|---|
+| 2026-12-12 | Thirteen cipher letters of Alonso Sánchez, Venice 1522: an edition (Real Academia de la Historia, Salazar y Castro 9/23 to 9/26; draft: readings by one reader, not yet checked by a second; no DOI) | [`2026-12-12_Thirteen-cipher-letters-of-Alonso-Sanchez-Venice-1522-an-edition`](2026-12-12_Thirteen-cipher-letters-of-Alonso-Sanchez-Venice-1522-an-edition) |
+
 ## Astronomy (2)
 
 | Date | Title | DOI | Folder |
