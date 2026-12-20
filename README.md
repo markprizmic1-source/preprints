@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (52)](#historical-cryptography-52) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (53)](#historical-cryptography-53) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -23,7 +23,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (52)
+## Historical cryptography (53)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -79,6 +79,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-12 | Four letters of the Marqués de los Balbases to Baltasar de Fuenmayor (Nijmegen, 1677 to 1678): a corrected key and complete readings | [10.5281/zenodo.25113299](https://doi.org/10.5281/zenodo.25113299) | [`2026-12-12_Four-letters-of-the-Marques-de-los-Balbases-to-Baltasar-de-Fuenmayor-N`](2026-12-12_Four-letters-of-the-Marques-de-los-Balbases-to-Baltasar-de-Fuenmayor-N) |
 | 2026-12-13 | Three diplomatic ciphers partly read: D. A. Sturdza's coded telegram to Alexandru Beldiman (29 September 1907), Leopoldo O'Donnell's cipher letters to Espartero (October 1839), and a sign cipher of 1698 in the Dresden Chiffren packet (working paper: partial results) | [10.5281/zenodo.25132015](https://doi.org/10.5281/zenodo.25132015) | [`2026-12-13_Three-diplomatic-ciphers-partly-read-D-A-Sturdza-s-coded-telegram-t`](2026-12-13_Three-diplomatic-ciphers-partly-read-D-A-Sturdza-s-coded-telegram-t) |
 | 2026-12-14 | “The lesser evil, to avoid the greater”: the Duke of Sessa's ciphered letter of 16 September 1523 on the eve of the conclave (Real Academia de la Historia, Salazar A-29, ff. 86-89) — version 2 | [10.5281/zenodo.25196630](https://doi.org/10.5281/zenodo.25196630) | [`2026-12-14_The-lesser-evil-to-avoid-the-greater-the-Duke-of-Sessa-s-ciphered-lett`](2026-12-14_The-lesser-evil-to-avoid-the-greater-the-Duke-of-Sessa-s-ciphered-lett) |
+| 2026-12-20 | “I fear this flame will soon break out”: three enciphered Polish newsletters on Sweden, August 1662 (Kraków, Archiwum Sanguszków, teka 282/2; DECODE R7520-R7522). Read with Brice Dudout's key for R7513 | GitHub only so far; Zenodo to follow | [`2026-12-20_I-fear-this-flame-will-soon-break-out-three-enciphered-Polish-newslett`](2026-12-20_I-fear-this-flame-will-soon-break-out-three-enciphered-Polish-newslett) |
 
 ### On GitHub only (not on Zenodo)
 
