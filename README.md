@@ -23,7 +23,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (53)
+## Historical cryptography (57)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -80,6 +80,10 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-13 | Three diplomatic ciphers partly read: D. A. Sturdza's coded telegram to Alexandru Beldiman (29 September 1907), Leopoldo O'Donnell's cipher letters to Espartero (October 1839), and a sign cipher of 1698 in the Dresden Chiffren packet (working paper: partial results) | [10.5281/zenodo.25132015](https://doi.org/10.5281/zenodo.25132015) | [`2026-12-13_Three-diplomatic-ciphers-partly-read-D-A-Sturdza-s-coded-telegram-t`](2026-12-13_Three-diplomatic-ciphers-partly-read-D-A-Sturdza-s-coded-telegram-t) |
 | 2026-12-14 | “The lesser evil, to avoid the greater”: the Duke of Sessa's ciphered letter of 16 September 1523 on the eve of the conclave (Real Academia de la Historia, Salazar A-29, ff. 86-89) — version 2 | [10.5281/zenodo.25196630](https://doi.org/10.5281/zenodo.25196630) | [`2026-12-14_The-lesser-evil-to-avoid-the-greater-the-Duke-of-Sessa-s-ciphered-lett`](2026-12-14_The-lesser-evil-to-avoid-the-greater-the-Duke-of-Sessa-s-ciphered-lett) |
 | 2026-12-20 | “I fear this flame will soon break out”: three enciphered Polish newsletters on Sweden, August 1662 (Kraków, Archiwum Sanguszków, teka 282/2; DECODE R7520-R7522). Read with Brice Dudout's key for R7513 | [10.5281/zenodo.25435232](https://doi.org/10.5281/zenodo.25435232) | [`2026-12-20_I-fear-this-flame-will-soon-break-out-three-enciphered-Polish-newslett`](2026-12-20_I-fear-this-flame-will-soon-break-out-three-enciphered-Polish-newslett) |
+| 2026-12-21 | Sforza's Envoys at Venice, December 1446: A First Decipherment, and the 1446 State of the Tranchedini Cipher (BnF italien 1583; DECODE R7911, R7908). Reading completed 5 November 2026, one day before D. Bourdeau's independent reading was posted | [10.5281/zenodo.25506745](https://doi.org/10.5281/zenodo.25506745) | [`2026-12-21_Sforza-s-Envoys-at-Venice-December-1446-a-first-decipherment`](2026-12-21_Sforza-s-Envoys-at-Venice-December-1446-a-first-decipherment) |
+| 2026-12-21 | The Ciphers of the Leticia Crisis: The Secret Telegrams of the Colombian Amazon Command, 1932 | [10.5281/zenodo.25506748](https://doi.org/10.5281/zenodo.25506748) | [`2026-12-21_The-Ciphers-of-the-Leticia-Crisis-Colombian-Amazon-Command-1932`](2026-12-21_The-Ciphers-of-the-Leticia-Crisis-Colombian-Amazon-Command-1932) |
+| 2026-12-21 | Castelcicala's Second Code: Decipherment of Two Neapolitan Diplomatic Letters (1816–1817; DECODE R9586, R9588) | [10.5281/zenodo.25506750](https://doi.org/10.5281/zenodo.25506750) | [`2026-12-21_Castelcicala-s-Second-Code-two-Neapolitan-letters-1816-1817`](2026-12-21_Castelcicala-s-Second-Code-two-Neapolitan-letters-1816-1817) |
+| 2026-12-21 | A Cipher and its Plaintext Twin: The Magdeburg Envoys' Cipher at the Osnabrück Peace Congress, 1647 (LASA A 1 Nr. 529, 530) | [10.5281/zenodo.25506978](https://doi.org/10.5281/zenodo.25506978) | [`2026-12-21_A-Cipher-and-its-Plaintext-Twin-Magdeburg-Envoys-Osnabrueck-1647`](2026-12-21_A-Cipher-and-its-Plaintext-Twin-Magdeburg-Envoys-Osnabrueck-1647) |
 
 ### On GitHub only (not on Zenodo)
 
