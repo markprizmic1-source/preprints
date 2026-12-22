@@ -1,0 +1,916 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Zt}{\mathbb{Z}_2}
+\newcommand{\bef}{\prec}
+\newcommand{\bit}{\operatorname{bit}}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\Bad}{\operatorname{Bad}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\lean}[1]{\textup{[Lean: \texttt{#1}]}}
+\DeclareUnicodeCharacter{2264}{\ensuremath{\le}}
+\DeclareUnicodeCharacter{2228}{\ensuremath{\vee}}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\to}}
+\newcommand{\hand}{\textup{[by hand only]}}
+\newcommand{\Kr}{\mathcal N}
+
+\newtheorem{example}[theorem]{Example}
+\title{Listing the nonnegative integers and almost all\\ negative integers without monotone four-term progressions}
+\author{Mark Vladimir Prizmic}
+\date{22 December 2026. Not peer-reviewed.}
+
+\emergencystretch=3em
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Erd\H{o}s Problem \#195 asks whether the integers can be listed, as a sequence indexed by $\N$, so that no four-term arithmetic
+progression appears in monotone order. The problem is open and this paper does not solve it. Call such a listing of a set $V\subset\Z$ \emph{good}.
+We give an explicit set $S\subset\N$ of natural density one such that all nonnegative integers together with $-S$ have a good listing. We also prove a local criterion: $V$ has a good listing if all but countably many $2$-adic integers $z$ have a
+neighbourhood $r+2^k\Zt$ in which $V$ is of a simple type, for example has only one sign, or has negative elements that avoid arbitrarily large intervals $(K,4K]$. The two criteria can be combined: different neighbourhoods may use different ones. These theorems are checked in Lean~4.
+Good listings of density-one sets obtained by deleting integers of both signs, and of all nonnegative integers together with a set of negative integers of \emph{upper} density one, were known.
+We also show that in a suitable listing of all of $\Z$ the monotone progressions can be kept away from any given countable closed set of $2$-adic integers, and we show, by hand, that constructions of the kind used here cannot avoid deleting integers.
+The proofs, the Lean files and the text were produced with an AI system, and no mathematician has reviewed them.
+\end{abstract}
+
+\section{Introduction}
+
+\subsection{The problem}
+A \emph{listing} of an infinite set $V\subset\Z$ is a bijection $f:\N\to V$. We write $x\bef y$ if $x$ is listed before $y$.
+A \emph{4AP} is a progression $(a,b,c,d)=(a,a+\delta,a+2\delta,a+3\delta)$ with $\delta\neq0$; it is \emph{monotone} if $a\bef b\bef c\bef d$. Since $\delta$ may be negative, this covers both
+directions. A listing is \emph{good} if it has no monotone 4AP.
+Every listing of $\Z$ has a monotone 3-term progression \cite{DEGS}, and some listing has no monotone 5-term progression \cite{Ade}. Problem \#195 \cite{EG,EP195} asks whether $\Z$ has a good
+listing. For the positive integers the answer is yes, by Ho \cite{Ho} and by Kohlmeyer and Kruer \cite{KK} (Problem \#196). A good listing restricts to a good listing of every infinite subset, so we ask which
+sets $V$ have one.
+
+\subsection{Results}
+A \emph{ball} of level $k$ is a residue class $r+2^k\Z$ or the corresponding set $r+2^k\Zt$ of $2$-adic integers. We also call it a \emph{class}, or, when its two halves $r+2^{k+1}\Z$ and $r+2^k+2^{k+1}\Z$ matter, a \emph{node}. Put $\N_0=\{0,1,\dots\}$, $\N=\{1,2,\dots\}$, and $X_S=\N_0\cup(-S)$ for $S\subset\N$.
+In Section~\ref{sec:M} we define \emph{fillable} sets $S$. Examples are the empty set; every $S$ with $S\cap(K,3K]=\emptyset$ for arbitrarily large $K$; and some sets with bounded gaps (Example~\ref{ex:alt}).
+
+\begin{definition}\label{def:base}
+Let $g=r+2^k\Z$ with $0\le r<2^k$, and $V_g=\{y\in\Z:r+2^ky\in V\}$. We call $g$ a \emph{base ball} of $V$ if there is a fillable $S$ with $V_g\subseteq X_S$ or $\{-1-y:y\in V_g\}\subseteq X_S$.
+\end{definition}
+Since $0\le r<2^k$, the integers $y$ and $r+2^ky$ have the same sign, where $0$ counts as positive. In particular $g$ is a base ball if all elements of $V\cap g$ have the same sign ($S=\emptyset$).
+
+\begin{theorem}\label{thm:MC}\lean{theorem\_MC}
+Let $V\subset\Z$ be unbounded above. If all but countably many $z\in\Zt$ lie in a base ball of $V$, then $V$ has a good listing.
+\end{theorem}
+If $V$ is infinite and bounded above, apply the theorem to $\{-1-x:x\in V\}$. The conditions in different base balls are unrelated. A ball $g=r+2^k\Z$ is a base ball, for example, if for arbitrarily large $K$ no negative element of $V\cap g$ has absolute value in $(K,4K]$: with $K'=\lceil(K+r)/2^k\rceil$, no $y\in V_g$ satisfies $K'<-y\le3K'$ once $K\ge2r+3\cdot2^k$.
+
+\begin{corollary}\label{cor:C}\lean{theorem\_C}
+Let $V\subset\Z$ be unbounded above, and let $V_+$ and $V_-$ be its sets of nonnegative and of negative elements. If the closures of $V_+$ and $V_-$ in $\Zt$ have countable intersection, then $V$ has a good listing.
+\end{corollary}
+\begin{proof}
+A point outside the intersection has a ball that misses $V_+$ or $V_-$.
+\end{proof}
+
+\begin{corollary}\label{cor:dens}\lean{density}
+Let $k\ge0$, $q=2^k$ and $A_n=2q\cdot100^n$. Let $S$ be $\N$ without the numbers $s\in(A_n,3A_n]$ with $s\equiv n\pmod q$, $n\ge0$. Then for every $X$ at most $X/q$ of the numbers $1,\dots,X$ are missing from $S$, and
+$\N_0\cup(-S)$ has a good listing.
+\end{corollary}
+\begin{proof}
+Let $g=r+q\Z$ with $0\le r<q$, and let $S_g=\{y\in\N:qy-r\in S\}$, so that $V_g\subseteq X_{S_g}$ for $V=X_S$. If $n\equiv-r\pmod q$ and $K=2\cdot100^n$, then for $y\in(K,3K]$ the number $qy-r$ is at most $3A_n$, exceeds $A_n$, and is
+$\equiv n$, so $y\notin S_g$. So $S_g$ is fillable and every $g$ of level $k$ is a base ball. The count: the blocks before $A_n$ contribute at most $\sum_{i<n}2A_i/q<A_n/(2q)$ missing numbers. So for $A_n<X\le3A_n$ at most
+$A_n/(2q)+(X-A_n)/q+1\le X/q$ numbers are missing, as $A_n\ge2q$, and for $3A_n<X\le A_{n+1}$ at most $5A_n/(2q)<X/q$.
+\end{proof}
+
+\begin{theorem}\label{thm:D}\lean{density\_one}
+For $j\ge0$ let $\lambda(j)=\lfloor\log_4(j+1)\rfloor$. Let $S$ be $\N$ without the numbers $s$ such that, for some $j$,
+\[ 100^j<s\le4\cdot100^j\quad\text{and}\quad -s\equiv j\pmod{2^{\lambda(j)}} .\]
+Then $S$ has natural density one, and $\N_0\cup(-S)$ has a good listing.
+\end{theorem}
+Near $100^j$ only one class modulo $2^{\lambda(j)}$ is thinned out, and $\lambda(j)\to\infty$. Theorem~\ref{thm:D} follows from a second criterion, Theorem~\ref{thm:H}, whose proof is independent of that of Theorem~\ref{thm:MC}. It is stronger than Corollary~\ref{cor:dens} as a statement about density, but
+Theorem~\ref{thm:MC} applies to sets that Theorem~\ref{thm:H} does not reach (Section~\ref{sec:limits}). The two criteria can be used side by side.
+
+\begin{theorem}\label{thm:comb}\lean{combined}
+Let $V\subset\Z$ be infinite. Suppose all but countably many $z\in\Zt$ lie in a ball $g$ with one of the following properties: $g$ is a base ball of $V$; or $V\cap g$, or its mirror image $\{-1-x:x\in V\cap g\}$, satisfies condition \textup{(H)} of Theorem~\ref{thm:H}. Then $V$ has a good listing.
+\end{theorem}
+Different balls may use different properties. Theorem~\ref{thm:MC} is the case in which only base balls occur, and Theorem~\ref{thm:H} the case $g=\Z$.
+
+\begin{theorem}\label{thm:wall}\lean{wall, wall\_ones}
+Let $K\subset\Zt$ be countable, closed and non-empty. Then $\Z$ has a listing in which every monotone 4AP has two terms $\ge0$ and two terms $<0$ and splits at a node that contains no point of $K$.
+Also, for every $r\geq0$, $\Z$ has such a listing in which these 4APs split only at nodes $\rho+2^k\Z$, $0\le\rho<2^k$, where $\rho$ has more than $r$ binary digits equal to~$1$.
+\end{theorem}
+(``Splits'' is defined in Section~\ref{sec:prelim}.) So a proof that every listing of $\Z$ has a monotone 4AP must, for each countable closed $K$, use 4APs with two terms of each sign at nodes that miss $K$.
+
+\subsection{What is not claimed}\label{sec:notclaimed}
+Problem \#195 remains open, and nothing here favours either answer. None of the results gives a good listing of $\Z$, or of any set that contains all but finitely many elements of a residue class (Section~\ref{sec:limits}).
+The following was known. Lopez \cite{Lopez} and Ledesma M\'arquez \cite{Ledesma} have good listings of sets of density one in $\Z$, and Geneson \cite{Gen26} of sets of lower symmetric density arbitrarily close to one; these constructions delete
+integers of both signs. A theorem of Ledesma M\'arquez (\texttt{half\_line\_dense}) gives a listing of $\Z$ whose monotone 4APs all start at negative integers, and these starts have lower density zero. Deleting them keeps all of $\N_0$ and leaves negative integers of
+upper density one. What is added here is natural density one with all of $\N_0$ kept, and criteria that can be checked for a given $V$. We found no earlier source for Theorems~\ref{thm:MC}, \ref{thm:D}, \ref{thm:comb} and \ref{thm:wall} or Corollary~\ref{cor:dens}
+(searches of 21 and 22 December 2026, not exhaustive). Section~\ref{sec:related} compares the methods.
+
+\subsection{How the statements were checked}\label{sec:labels}
+\begin{itemize}[nosep]
+\item \lean{name}: the statement is proved in Lean~4.14.0, core library only, without \texttt{sorry} and with no axioms beyond \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The files were recompiled for this draft; see Appendix~\ref{app:lean}.
+\item \hand: there is a written proof but no machine check. Lemmas~\ref{lem:finite}, \ref{lem:N} and \ref{lem:path} are steps of printed proofs whose Lean versions are organised differently, so as printed they are also \hand.
+\end{itemize}
+The printed proofs follow the Lean proofs in outline but not line by line. That the Lean definitions mean what the text says was checked by reading, by the AI system only.
+
+\paragraph{Use of AI.} This work was done with Claude (Anthropic), run in many sessions under the author's direction. Claude found and wrote the proofs, wrote the Lean files and the test programs, searched the literature, and drafted this text. Every ``check'' mentioned here was made by Claude or by a program it wrote. No mathematician has read the proofs.
+
+\section{Preliminaries}\label{sec:prelim}
+
+\paragraph{Nodes.} The node $h=r+2^k\Z$ has \emph{level} $k$ and two \emph{children} (halves), the classes
+$r+2^{k+1}\Z$ and $r+2^k+2^{k+1}\Z$. For $x\in h$ let $\bit_h(x)\in\{0,1\}$ be the $k$-th binary digit of $x$; it
+says which child contains $x$. Two integers $x\ne y$ \emph{split} at a unique node: the one that contains both of them in
+different children. A point $z\in\Zt$ determines the path of all nodes containing it.
+
+If $(a,b,c,d)$ is a 4AP with difference $\delta$ and $2^k$ is the exact power of $2$ dividing $\delta$, then all three
+consecutive pairs split at the same node $h$ of level $k$, so
+\begin{equation}\label{eq:alt}
+\bit_h(a)=\bit_h(c)\ne\bit_h(b)=\bit_h(d).
+\end{equation}
+We say that the 4AP splits at $h$. The same holds for 3-term progressions (3APs).
+
+\paragraph{Size.} The \emph{size} of an integer $x$ is $|x|$.
+
+\paragraph{Tree orders.} Let $e$ assign to each node a \emph{first} child. The \emph{tree order} $<_e$ on $\Z$
+puts $x$ before $y$ if $x$ lies in the first child of the node where $x$ and $y$ split. It is a total order. By
+\eqref{eq:alt} it contains no monotone 3AP: $a<_eb$ and $b<_ec$ would put both $a$ and $b$ in the first child.
+
+\paragraph{Types of 4AP.} The numerical order of a 4AP separates its negative terms from its nonnegative ones. Call a 4AP \emph{mixed} if it has two terms $\ge0$ and two terms $<0$. Up to
+reversal a mixed 4AP is $(y,t,-s,-s')$ with
+\begin{equation}\label{eq:mixed}
+s\ge1,\quad t\ge0,\quad y=s+2t,\quad s'=2s+t=2y-3t .
+\end{equation}
+If $a>b>c\geq0>d$ then $|d|\le a/2$, since $d=c-\delta'$ and $a=c+2\delta'$ with $\delta'>0$; by symmetry
+the same holds for $a<b<c<0\le d$.
+
+\paragraph{Scheme of the constructions.} All constructions here follow Ho and Kohlmeyer--Kruer: one adds finite blocks, each
+closed under a rule of the form ``if $y$ is in the block, so are certain $x$ with $|x|\le2|y|+{}$const'', and sorted by a tree order. We always keep an invariant of the form
+\begin{enumerate}[nosep,label=\textup{(I1)}]
+\item if $a\bef b\bef c$ are listed and $(a,b,c,d)$ is a 4AP of $V$, then $d$ is listed, and $d\bef c$.
+\end{enumerate}
+If the blocks exhaust $V$ and (I1) holds at every stage, the resulting listing is good. A
+second invariant (I2) records, for each node, which child must come first in the future.
+
+\section{The listing game}\label{sec:game}
+
+The \emph{game} on a set $V\subset\Z$ is played by one player against requests. Turns alternate between the two signs. At a turn of sign $\sigma$ a number $r\ge0$ is requested, and the player appends to the list a finite ordered batch of
+elements of $V$ of sign $\sigma$ that contains every unlisted $x\in V$ of sign $\sigma$ with $|x|\le r$. He may add more. He wins if the list never contains a monotone 4AP. We call $V$ \emph{playable} if he has a winning strategy whichever sign starts, and
+a ball $g$ \emph{playable} (for $V$) if $V\cap g$ is playable.
+
+\begin{lemma}\label{lem:game}\lean{Playable.mono, playable\_base, good\_of\_playable}
+\textup{(a)} Subsets of playable sets are playable; so balls inside playable balls are playable. \textup{(b)} If $V_g$ or $\{-1-y:y\in V_g\}$ is playable, then $g$ is playable. \textup{(c)} A playable set that is unbounded above has a good listing.
+\end{lemma}
+\begin{proof}
+(a) Play on the larger set and drop the elements outside the smaller one. (b) The map $y\mapsto r+2^ky$, $0\le r<2^k$, preserves signs and 4APs and does not decrease sizes, except that $y=-1$ may keep its size. The map $y\mapsto-1-y$ exchanges the signs, preserves 4APs and changes sizes by $1$. So a request $r$ on $g$ is answered by the request $r+1$ on $V_g$ or on its mirror image. (c) Request $1,2,3,\dots$ in turn.
+\end{proof}
+If $V$ is playable, infinite and bounded above, then $\{-1-x:x\in V\}$ is playable and unbounded above, so $V$ has a good listing as well.
+
+\subsection{One node}
+The two signs must have opposite preferences. For example, suppose both signs list even numbers before odd ones. Then $4\bef1$ and $-2\bef-5$, and if the two positive numbers come first, $(4,1,-2,-5)$ is monotone. If the negative numbers list odd before even, then $-5\bef-2$ and this 4AP is harmless.
+The next lemma says that opposite preferences at a node are enough if the preferred half is always listed far beyond the other one.
+
+Let $h$ be a node with children $p$ and $q$. Let one sign \emph{prefer} $p$ and the other sign prefer $q$, once and for all. Suppose a list of elements of $V$ is built in finite batches, each of one sign, the signs alternating. For each batch let $\sigma$ be its sign and
+$M$ the largest size of an element listed before it ($0$ if there is none), and suppose:
+\begin{enumerate}[nosep,label=\textup{(\roman*)}]
+\item after the batch, every $x\in V\cap h$ of sign $\sigma$ with $|x|\le M$ is listed;
+\item if $y\in h$ is in the batch and not in the child that $\sigma$ prefers, then after the batch every $x\in V$ of sign $\sigma$ in the preferred child with $|x|\le2|y|+M$ is listed;
+\item within the batch, elements of the preferred child of $h$ come before elements of the other child.
+\end{enumerate}
+
+\begin{lemma}\label{lem:node}\lean{Mixed.mixed}
+If $(a,b,c,d)$ is a 4AP of $V$ that splits at $h$ and $a\bef b\bef c$, then $d$ is listed and $d\bef c$. So no 4AP that splits at $h$ is monotone.
+\end{lemma}
+\begin{proof}
+Let $\sigma$ be the sign of $c$. By \eqref{eq:alt} $a$ and $c$ lie in one child, and $b$ and $d$ in the other.
+
+\emph{Case 1: $c$ is not in the child that $\sigma$ prefers.} Then $b$ and $d$ are.
+If $d$ has sign $\sigma$, consider $d=2c-b$. If $b$ also has sign $\sigma$, then $|d|\le2|c|$. Otherwise $b$ belongs to an earlier batch than $c$, and $|d|\le2|c|+M$ with the $M$ of $c$'s batch. By (ii), $d$ is listed when $c$'s batch ends, and $d\bef c$ by (iii).
+If $d$ has the other sign, then $a,b,c$ all have sign $\sigma$ and $|d|\le|a|$. As $a\bef b$ and $b$ is preferred, (iii) shows that $a$ is in an earlier batch than $b$. Between two batches of sign $\sigma$ there is one of the other sign, and by (i) it lists $d$. So $d\bef b\bef c$.
+
+\emph{Case 2: $c$ is in the child that $\sigma$ prefers.} We show that $a\bef b\bef c$ is impossible.
+If $b$ has sign $\sigma$, then $|c|=|2b-a|$ is at most $2|b|$ if $a$ has sign $\sigma$, and at most $2|b|+M$ with the $M$ of $b$'s batch otherwise. By (ii) and (iii), $c\bef b$.
+If $b$ has the other sign $\tau$, then so has $a$, and $|a|=|2b-c|\geq|c|$. Now $b$ is in the child that $\tau$ prefers and $a$ is not, so $a$ is in an earlier batch than $b$, and the batch of sign $\sigma$ between them lists $c$ by (i). So $c\bef b$.
+\end{proof}
+
+No condition on $V$ is used.
+
+\subsection{One branch}
+\begin{lemma}\label{lem:branch}\lean{chain}
+Let $w\in\Zt$, let $h_k$ be the ball of level $k$ that contains $w$, and $C_k=h_k\setminus h_{k+1}$. If $C_k$ is playable for every $k\ge k_0$, then $h_{k_0}$ is playable.
+\end{lemma}
+\begin{proof}
+We play on $V\cap h_{k_0}$ and use a winning strategy on each $C_k$. During play we decide for each $k$, in increasing order of $k$ and once and for all, which sign \emph{stays} at $k$, that is, prefers $h_{k+1}$; the other sign \emph{leaves} at $k$, that is, prefers $C_k$. The state consists of
+the list and a level $L\geq k_0$ such that the decisions are made for $k<L$ and no element of $h_L$ is listed, except possibly $w$ itself (if $w\in V$).
+
+\emph{A turn of sign $\sigma$ with request $r$.} Let $M$ be the largest size in the list, and $R=\max(r,M)$, replaced by $\max(r,2|w|+M)$ if $w\in V$. If $w\in V$ has sign $\sigma$ and is unlisted, it is put into the batch. Let $\xi$ always denote the largest size of an element
+chosen so far for this batch, including $w$ if $w$ was put into it.
+\begin{enumerate}[nosep,label=\arabic*.]
+\item For the $k<L$ at which $\sigma$ stays, in increasing order, make the request $\max(R,2\xi+M)$ on $C_k$ and add the answer to the batch.
+\item Choose $L'>L$ such that $h_{L'}$ contains no integer $x\ne w$ with $|x|\le\max(R,2\xi+M)$. Let $\sigma$ leave at all $k$ with $L\le k<L'$.
+\item For the $k<L'$ at which $\sigma$ leaves, in decreasing order, make the request $\max(R,2\xi+M)$ on $C_k$ and add the answer.
+\item Order the batch so that at every $h_k$, $k<L'$, the child that $\sigma$ prefers comes first, and inside each $C_k$ the order is that of the answer.
+\end{enumerate}
+Then replace $L$ by $L'$. Only finitely many games are asked, so the batch is finite, and it answers the request, since $V\cap h_{L'}$ has no element of size at most $r$ other than possibly $w$. From the first turn on which it is asked, each game on $C_k$ is asked at every turn, so signs alternate in it; the strategies work for either
+starting sign.
+
+A 4AP of $V\cap h_{k_0}$ lies in some $C_k$ or splits at some $h_k$. In the first case it is not monotone, by the strategy on $C_k$. For the second we check the hypotheses of Lemma~\ref{lem:node} at $h_k$.
+Condition (iii) is step 4. For (i): an unlisted $x\in V\cap h_k$ of sign $\sigma$ with $|x|\le M$ is $w$, or lies in some $C_j$ with $j<L'$, whose request was at least $M$. For (ii) let $k<L'$, let $y$ be in the batch and in the child of $h_k$ that $\sigma$ does not prefer, and let $x$ be in the other child, of sign $\sigma$, with
+$|x|\le2|y|+M$.
+If $\sigma$ stays at $k$, then $y\in C_k$ and $x\in h_{k+1}$. Either $x=w$, or $x\in C_j$ with $j>k$. Here $j<L'$ by the choice of $L'$, and $C_j$ was asked after $C_k$, in step 1 or in step 3, with a request of at least $2|y|+M$.
+If $\sigma$ leaves at $k$, then $x\in C_k$ and $y\in h_{k+1}$. If $y=w$ then $|x|\le R$. Otherwise $y\in C_j$ with $j>k$, and $C_j$ was asked before $C_k$. In both cases $x$ is in the answer on $C_k$.
+
+It remains to look at $h_k$ for batches made before the decision at $k$. At that time $h_k$ contains no listed element except possibly $w$, and by the choice of $L'$ no element of $V$ other than $w$ of size at most $\max(R,2\xi+M)$. So (i)--(iii) hold for either decision.
+\end{proof}
+
+\subsection{The set of bad points}
+Lemma~\ref{lem:branch} says that a single bad point can always be absorbed. The following argument of Baire type extends this to countably many.
+\begin{proposition}\label{prop:kernel}\lean{kernel}
+Let $\Kr(V)$ be the set of $z\in\Zt$ that lie in no playable ball. If $\Kr(V)$ is countable, then $V$ is playable.
+\end{proposition}
+\begin{proof}
+Let $g$ be a ball that is not playable, and $w\in\Zt$. Then there is a smaller non-playable ball inside $g$ that does not contain $w$: apply Lemma~\ref{lem:branch} to $g$ and $w$ if $w\in g$, and to $g$ and any point of $g$ if $w\notin g$; some $C_k$ is not playable.
+Let $w_0,w_1,\dots$ include all points of $\Kr(V)$, and suppose $\Z$ is not playable for $V$. We find balls $\Z=g_0\supsetneq g_1\supsetneq\cdots$, none of them playable, with $w_n\notin g_{n+1}$. They shrink to a point $z\in\Zt$ different from all $w_n$. Every ball that contains $z$ contains some
+$g_n$, so it is not playable by Lemma~\ref{lem:game}(a). So $z\in\Kr(V)$, a contradiction.
+\end{proof}
+
+\begin{remark}\hand\ The set $\Kr(V)$ is closed. If it had an isolated point, some ball $g$ would contain exactly one point of it, and Proposition~\ref{prop:kernel} for $V\cap g$ would make $g$ playable. So $\Kr(V)$ is empty or perfect. For $V=\Z$ all balls are affine copies of $\Z$, so $\Kr(\Z)$ is
+empty or all of $\Zt$. If it is empty, $\Z$ has a good listing. We do not know whether a good listing of $\Z$ would make $\Z$ playable.
+\end{remark}
+
+\section{Base balls}\label{sec:M}
+
+This section gives a strategy for sets that contain all of $\N_0$ and not too many negative integers. The positive batch is built first. It creates pairs $a\bef b$ of positive integers whose continuations $c=2b-a$ and $d=3b-2a$ are negative; the next negative batch has to list $d$ before $c$. A \emph{crossing} is a 4AP that is started in this way by
+one batch and has to be completed by the next. We need cuts $K$ at which all crossings inside a class ask for the same thing.
+
+\subsection{Fillable sets}
+Let $S\subset\N$. A decreasing 4AP $a>b>c>d$ in $X_S$ \emph{jumps} $(m,T)$, for $m,T\ge0$, if
+\[ a\le m,\qquad b\ge -T,\qquad d<-T .\]
+For a class $C$ and $K\ge0$, a \emph{$K$-crossing} of $C$ is a decreasing 4AP in $X_S\cap C$ that jumps $(K,K)$, has $a>0$, and does not contain $0$. We call $K$ \emph{fair for $C$} if, for each node $h\subseteq C$, all $K$-crossings
+of $C$ that split at $h$ have their first terms in the same child of $h$. This holds in particular when there are none. If $K$ is fair for $C$ it is fair for every class inside $C$. For example, $(5,1,-3,-7)$ is a $5$-crossing of $1+4\Z$ if $3,7\in S$. It splits at $1+4\Z$ and starts in $5+8\Z$. If $5$ is to be fair for $1+4\Z$, no $5$-crossing that splits there may start in $1+8\Z$.
+
+\begin{definition}\label{def:fill}
+$S$ is \emph{fillable} if
+\begin{enumerate}[nosep,label=\textup{(J)}]
+\item for every $m$ there are arbitrarily large $T$ such that no 4AP of $X_S$ jumps $(m,T)$,
+\end{enumerate}
+and there is a level $L$ such that every class of level $L$ has arbitrarily large fair $K$.
+\end{definition}
+By compactness of $\Zt$ the second condition holds if every $z\in\Zt$ lies in some class with arbitrarily large fair $K$ \lean{uniform\_of\_badEmpty}.
+
+\begin{proposition}\label{prop:online}\lean{playable\_M}
+If $S$ is fillable, then $X_S$ is playable.
+\end{proposition}
+
+\begin{proof}[Proof of Theorem~\ref{thm:MC} from Proposition~\ref{prop:online}]
+By the proposition and Lemma~\ref{lem:game}, base balls are playable. So $\Kr(V)$ is countable, and $V$ is playable by Proposition~\ref{prop:kernel}. By Lemma~\ref{lem:game}(c) it has a good listing.
+\end{proof}
+
+We first give examples. A decreasing 4AP with at most one negative term has $d\ge-a/2$, so it never jumps $(m,T)$ if $T\ge m$, and is never a $K$-crossing.
+
+\begin{corollary}\label{cor:Gstar}\lean{mtype\_of\_good}
+Suppose that for arbitrarily large $K$
+\begin{enumerate}[nosep,label=\textup{(\roman*)}]
+\item $S\cap(K,2K)=\emptyset$, and
+\item there is no 3AP $s_1<s_2<s_3$ in $S$ with $s_1\le K<s_2$ and $s_2-2s_1\le K$.
+\end{enumerate}
+Then $S$ is fillable. In particular $S$ is fillable if $S\cap(K,3K]=\emptyset$ for arbitrarily large $K$ \lean{mtype\_three}.
+\end{corollary}
+\begin{proof}
+Let $K\ge 2m$ satisfy (i) and (ii). We show that no 4AP jumps $(m,K)$ and that there is no $K$-crossing at all, so that
+$S$ is fillable with $L=0$.
+\emph{Two negative terms}, in the notation \eqref{eq:mixed}: if $y\le m$ then $s'\le2y\le K$. If $y\le K<s'$ and $t>0$, then
+$s'=2y-3t<2K$, against (i).
+\emph{Three}, $(x,-s_1,-s_2,-s_3)$ with $x=s_2-2s_1\ge0$: suppose $x\leq K$ and $s_1\le K<s_3$. If $s_2\le K$, then
+$s_3=2s_2-s_1<2K$, against (i). If $s_2>K$, this contradicts (ii).
+\emph{Four}, $(-s_1,\dots,-s_4)$ with $s_2\le K<s_4$: then $s_3<2s_2\le2K$, so $s_3\le K$ by (i), so $s_4<2s_3\le2K$ and
+$s_4\le K$ by (i), a contradiction. If $S\cap(K,3K]=\emptyset$, then (i) holds, and in (ii) $s_2>3K$ and $s_1\le K$ give $s_2-2s_1>K$.
+\end{proof}
+
+\begin{example}\label{ex:alt}\lean{alternating\_blocks, alt\_gaps}\ Let $1\le T_0<T_1<\cdots$ with $T_{j+1}\ge6T_j$, and let $S$ consist of the $s\in[T_j,T_{j+1})$ with $s\equiv j\pmod2$, $j\ge0$. Then
+$S$ is fillable with $L=1$. For $T_j=6^j$ it meets every set $\{s,s+1,s+2\}$, $s\ge1$.
+\end{example}
+\begin{proof}
+\emph{(J).} Given $m$, take $j$ with $3T_j\ge2m$ and $T=T_{j+1}-1\geq 2m$. Suppose $a>b>c>d$ jumps $(m,T)$.
+If $b\ge0$ then $d=3b-2a\ge-2m\geq -T$, a contradiction. So $b=-u$ and $d=-w$ with $u,w\in S$, $u\le T$, $w=3u+2a\ge T_{j+1}$ and $a\le m$. Then
+$3u\ge T_{j+1}-2m\ge6T_j-3T_j$, so $u\ge T_j$ and $u\equiv j$. Also $w\le3T+2m<6T_{j+1}\le T_{j+2}$, so
+$w\equiv j+1\pmod2$. But $w-u=2(u+a)$ is even.
+
+\emph{Fair $K$.} Let $C$ be the class $r+2\Z$ and let $K=T_j-1$ with $j\not\equiv r\pmod2$. A $K$-crossing of $C$ would have
+$-d\in S$, $d\equiv r$, and $T_j\le-d=2a-3b\le5K<T_{j+1}$, so $-d\equiv j$. This is impossible. Hence both classes modulo $2$ have
+arbitrarily large fair $K$.
+
+For $T_j=6^j$, the set $S$ contains exactly one of $s,s+1$ when both lie in one block, and one checks the ends of the blocks directly.
+\end{proof}
+
+\subsection{Outline and notation}
+We now prove Proposition~\ref{prop:online}. The list is built as $0,B^+_1,B^-_1,B^+_2,B^-_2,\dots$ with positive batches $B^+_i$ and negative batches $B^-_i$. At a node that already contains listed elements, a child $E(h)$ is stored. It is the child that the positive integers list first from now on; the
+negative ones list the other child first. At a node $h$ without listed elements the order of the next positive batch is free, and we choose its first child $\varphi(h)$ so that no crossing is violated. Afterwards the preference \emph{flips}: the stored child is the other one, $\bar\varphi(h)$. This flip is forced, because a pair $a\bef b$ of the batch has
+$b\in\bar\varphi(h)$, and if $c,d$ are positive and come later, then $d$, which lies in the child of $b$, must come before $c$. The negative batch that follows has to obey both the old and the new preference of the positive integers. It does so by size, as Table~\ref{tab:M} shows.
+
+\begin{table}[ht]\centering\small
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}lll@{}}
+\toprule
+ & $h$ contains listed elements & $h$ in a free class $C$\\
+\midrule
+positive batch & \fbox{$E(h)$}\,\fbox{other child} & \fbox{$\varphi(h)$}\,\fbox{$\bar\varphi(h)$}\\
+negative batch & \fbox{other child}\,\fbox{$E(h)$} & \fbox{$\bar\varphi(h)$}\,\fbox{$\varphi(h)$}\ then\ \fbox{$\varphi(h)$}\,\fbox{$\bar\varphi(h)$}\\
+stored afterwards & $E(h)$, unchanged & $\bar\varphi(h)$\\
+\bottomrule
+\end{tabular}
+\caption{The order of the elements of $h$ in one stage, from left to right. For the negative batch in a free class the first two boxes contain the sizes $\le X_C$ and the last two the sizes $>X_C$, where $X_C$ is the size up to which the positive batch fills $C$.}\label{tab:M}
+\end{table}
+
+\begin{example}\label{ex:stage}
+Let $1,2,3,4\in S$ and $S\cap(4,12]=\emptyset$. Start with the list $(0)$ and the request $3$. The positive batch has to contain $1,2,3$. The node $\Z$ contains $0$, and its child without listed elements is $1+2\Z$; so $E(\Z)=1+2\Z$, and $1,3$ come before $2$. The classes $1+2\Z$ and $2+4\Z$ are free. There is no crossing up to size $3$, so we may
+take $\varphi(1+2\Z)=1+4\Z$. The batch is $1,3,2$. Now cut the negatives at size $6$. Even numbers come first, since $E(\Z)$ consists of the odd numbers. Among $-2,-4$ the node $2\Z$, which contains $0$, stores $E(2\Z)=2+4\Z$, so $-4$ comes first. In the free class $1+2\Z$ we have $X_C=3$, and the first part of the batch begins with
+$\bar\varphi(1+2\Z)=3+4\Z$, that is with $-1$. The list is now
+\[ 0\ |\ 1,\,3,\,2\ |\ -4,\,-2,\,-1,\,-3 . \]
+From now on the positive integers in $1+2\Z$ prefer $3+4\Z$. For instance $1\bef3$ asks for $7\bef5$, and $7\in3+4\Z$.
+\end{example}
+
+\begin{center}\small
+\begin{tabular}{@{}ll@{\quad}ll@{}}
+\toprule
+$P$ & the finite list so far & $M$, $U$ & largest element of $P$, of $-P$\\
+$T$ & all of $-S$ up to size $T$ is in $P$ & $m$, $T'$ & largest element after $B^+$, new cut\\
+$E(h)$ & child the positives list first & $\gamma_C(y)$ & least fair $K\ge y$ for $C$\\
+$\varphi(h)$, $\bar\varphi(h)$ & first and second child in $B^+$ & $X_C$ & $A\cap C=C\cap[0,X_C]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Declared nodes} Let $S$ be fillable, with $L$ as in the definition. Let $P$ be a finite set of integers containing $0$, and suppose that at each node $h$ both of whose children meet $P$ (we say
+\emph{$P$ branches at $h$}) a child $E(h)$ is stored. A node is \emph{declared} if it meets $P$ or has level less than $L$. Declared nodes are closed under taking ancestors. Extend $E$ to all declared nodes: if exactly one child of $h$ meets $P$, let
+$E(h)$ be the child that does \emph{not} meet $P$; if $h$ does not meet $P$, choose any child. Then
+\begin{equation}\label{eq:fin}
+\text{every }z\in\Zt\text{ lies in }E(h)\text{ for only finitely many declared }h\text{ containing }z .
+\end{equation}
+Indeed $P$ branches at finitely many nodes, a path enters the $P$-free child of a node that meets $P$ at most once, and there are finitely many nodes of level less than $L$.
+
+The root is declared, so every undeclared node lies in a unique maximal undeclared class. We call these the \emph{free classes}. A
+free class $C$ has level at least $L$, so it has arbitrarily large fair $K$, and it contains no element of $P$. For $y\geq0$ let $\gamma_C(y)$ be the least $K\ge y$ that is fair for $C$.
+
+\subsection{One stage of the construction}\label{sec:stage}
+A \emph{state} is a finite list $P$ with $E$ stored at its branching nodes and an integer $T\geq0$, such that, with $M=\max P$:
+\begin{itemize}[nosep]
+\item[(M1)] if $a\bef b\bef c$ are in $P$ and $(a,b,c,d)$ is a 4AP of $X_S$, then $d\in P$ and $d\bef c$;
+\item[(M2)] if $a\bef b$ are in $P$, and $c=2b-a\ge0$ and $d=3b-2a\geq0$ are both not in $P$, then $b$ lies in $E(h)$, where
+$h$ is the node at which $a$ and $b$ split;
+\item[(M3)] $0\in P$, the negative elements of $P$ are exactly those of $-(S\cap[1,T])$, $T\ge2M$, and no 4AP of $X_S$ jumps $(M,T)$.
+\end{itemize}
+The initial state is $P=(0)$, $T=0$. Given a state, let $U$ be the largest size of a negative element of $P$ (or $0$), so $U\leq T$. A stage consists of a
+positive batch $B^+$, which answers a request $r$, and a negative batch $B^-$, which answers a request $r'$ made after $B^+$ is known.
+
+\paragraph{Positive batch.} Let $A$ be the least subset of $\N_0$ that contains $P\cap\N_0$ and $\{0,1,\dots,r\}$
+and is closed under two rules.
+\begin{itemize}[nosep]
+\item[(sat)] If $h$ is declared and $y\in A\cap h$ is not in $E(h)$, then $A$ contains every $x\ge0$ in $E(h)$ with $x\le2y+U$.
+\item[(fill)] If $C$ is a free class and $y\in A\cap C$, then $A$ contains every $x\in C$ with $0\leq x\le\gamma_C(y)$.
+\end{itemize}
+
+\begin{lemma}\label{lem:finite}\hand\ 
+$A$ is finite.
+\end{lemma}
+\begin{proof}
+Each element produces finitely many others in one step. Generate $A$ breadth first and suppose it is infinite. By K\"onig's lemma there is an
+infinite chain $y_0,y_1,\dots$ of distinct elements, each produced from the one before by a rule and none obtainable in fewer steps.
+Two consecutive steps of the chain are never both fills, because the second would be in the same class $C$ and
+$\gamma_C(x)\le\gamma_C(y)$ whenever $x\le\gamma_C(y)$. So there are infinitely many (sat) steps, at nodes $h_1,h_2,\dots$ of
+levels $k_1,k_2,\dots$. A fill in $C$ is followed by a (sat) step at a declared node that meets $C$. This node lies strictly above $C$, since
+nodes inside $C$ are undeclared. So the fill does not change the digits up to and including the level of that next (sat) step.
+
+If $l=\liminf k_i$ were finite, then from some point on all (sat) steps would have level at least $l$, and all digits below level $l$ would be fixed. A step
+at level $l$ would move the chain into the $E$-child of one fixed node of level $l$, after which nothing moves it back; so
+there is at most one more step at level $l$, a contradiction. Hence $k_i\to\infty$, and the chain converges in $\Zt$ to some $z$. For the infinitely many $i$ with
+$k_i<k_j$ for all $j>i$, the point $z$ lies in $E(h_i)$. This contradicts \eqref{eq:fin}.
+\end{proof}
+
+By (fill), for each free class $C$ that meets $A$ we have $A\cap C=C\cap[0,X_C]$ for some $X_C$ that is fair for $C$. If
+$A\cap C=\emptyset$ put $X_C=-1$; there are then no crossings to consider, and every $-s\in C$ counts as $s>X_C$. For each node $h\subseteq C$ choose a child $\varphi(h)$ as follows: if there are $X_C$-crossings that split at $h$,
+their first terms all lie in one child, and $\varphi(h)$ is the \emph{other} child; otherwise choose arbitrarily. Let $\bar\varphi(h)$ be the child that is not $\varphi(h)$.
+
+Let $B^+$ be $A\setminus P$ in the tree order whose first child is $E(h)$ at declared nodes and $\varphi(h)$ at undeclared ones.
+
+\paragraph{Negative batch.} Let $m=\max A$, and use (J) to choose $T'\ge\max(T,2m,r')$ such that no 4AP of $X_S$ jumps $(m,T')$.
+Let $B^-$ be the set $-(S\cap(T,T'])$ in the following order. Two elements that split at a declared node $h$: the one \emph{not} in
+$E(h)$ comes first. Inside a free class $C$: all $-s$ with $s\le X_C$ come before all $-s$ with $s>X_C$; within the first
+part the $\bar\varphi$-child comes first at every node, and within the second part the $\varphi$-child comes first.
+
+The new list is $Q=P\,B^+\,B^-$, the new bound is $T'$, and at each node $h$ where $Q$ branches and $P$ does not we store $E(h)$ if $h$ is declared and
+$\bar\varphi(h)$ otherwise.
+
+\begin{lemma}\label{lem:N}\hand\ 
+If a 3AP $(-u,-v,-w)$ is monotone in $B^-$, then it splits at an undeclared node $h$ of a free class $C$, $u\le X_C<w$, and
+$-u,-v,-w$ lie in $\bar\varphi(h),\varphi(h),\bar\varphi(h)$ respectively. In particular $u<v<w$, and $B^-$ has no monotone 4AP.
+\end{lemma}
+\begin{proof}
+The three terms alternate between the children of $h$. At a declared node the order of $B^-$ on $h$ consists of two consecutive segments, one for each
+child, which leaves no room for three alternating terms. At a node $h\subseteq C$ it consists of at most four consecutive segments, which
+lie in $\bar\varphi,\varphi$ (sizes $\le X_C$) and $\varphi,\bar\varphi$ (sizes $>X_C$). Three alternating terms
+must use the first, one of the middle two, and the last.
+\end{proof}
+
+\subsection{The invariants are preserved}
+(M3) for $Q$ holds by construction.
+
+\paragraph{(M2) for $Q$.} Let $a\bef b$ be in $Q$ with $c,d\geq0$ not in $Q$, splitting at $h$.
+If $b\in P$, then $a\in P$ and (M2) for $P$ applies.
+
+Let $b\in B^+$. Then $a\in P\cup B^+$. If $h$ is declared and $b\notin E(h)$, then $c\in E(h)$ and
+$0\le c=2b-a\le2b+U$, so $c\in A$ by (sat), a contradiction. If $h$ is undeclared, it is $P$-free, so $a\in B^+$; as $a$ comes before $b$, $a\in\varphi(h)$
+and $b\in\bar\varphi(h)$, which is the child that is stored.
+
+Let $b=-s\in B^-$. Since $c\ge0$ we have $a=-s'$ with $s'>s>T$, so $a\in B^-$, and $c=t=s'-2s$. As $0\in P$, $t>0$. If $h$ is declared, $a\bef b$ means $a\notin E(h)$, so
+$b\in E(h)$. If $h\subseteq C$ is undeclared, suppose $b\in\varphi(h)$. If $s'>X_C$, then $b$ comes before $a$: either $s\le X_C$ and $b$
+is in the earlier part, or $s>X_C$ and the $\varphi$-child is first. This is a contradiction. So $t<s'\le X_C$, and $t=c\in C$, so $t\in A$, a contradiction.
+
+\paragraph{(M1) for $Q$.} Let $a\bef b\bef c$ be in $Q$ with $(a,b,c,d)$ a 4AP of $X_S$. If $c\in P$, use (M1) for $P$. Let $h$ be the splitting node.
+
+\emph{Case $c\in B^+$, $d<0$.} Then $a>b>c\ge0$. Since a tree order has no monotone 3AP, not all of $a,b,c$ are in $B^+$, so $a\in P$. Then
+$|d|\le a/2\le M/2\le T$, so $d\in P$ by (M3).
+
+\emph{Case $c\in B^+$, $d\ge0$.} Again $a\in P$, so $h$ is declared. If $d\notin P$ then $b\in E(h)$: for $b\in B^+$ because $b$ comes before $c$ in $B^+$, and for
+$b\in P$ by (M2). So $c\notin E(h)$, $d\in E(h)$ and $0\le d=2c-b\le2c+U$. By (sat) $d\in A$, so $d\in B^+$, and $d$ comes before $c$.
+
+\emph{Case $c\in B^-$, $a<b<c$.} Then $a,b$ are negative of larger size than $c$, so $a,b,c\in B^-$. This contradicts Lemma~\ref{lem:N}, where sizes increase.
+
+\emph{Case $c=-s\in B^-$ and exactly two negative terms.} In the notation \eqref{eq:mixed}, $s'\le2y\le2m\le T'$, so $-s'\in Q$. Since $s'>s>T$, $-s'\in B^-$. Also
+$y\ge s>T\ge M$, so $y\in B^+$, and then $t\in B^+$, so $t>0$. If $h$ is declared, $y\bef t$ gives $y\in E(h)$; so $-s'\notin E(h)$, and $-s'$ comes
+before $-s$. If $h\subseteq C$ is undeclared, $y\bef t$ gives $y\in\varphi(h)$, and $y\le X_C$. If $s'>X_C$, then $(y,t,-s,-s')$
+would be an $X_C$-crossing that starts in $\varphi(h)$, against the choice of $\varphi$. So $s<s'\le X_C$, and $-s'\in\bar\varphi(h)$ comes first.
+
+\emph{Case $c\in B^-$ and three negative terms, $(x,-s_1,-s_2,-s_3)$ with $x\ge0$.} If $-s_1\in P$, then $x\in P$, $x\le M$ and $s_1\le T<s_2<s_3$, so the 4AP jumps
+$(M,T)$, against (M3). So $-s_1,-s_2\in B^-$. Now $x\le m$, $s_1\le T'$, and no 4AP jumps $(m,T')$, so $s_3\le T'$ and $-s_3\in B^-$. If $h$ is
+declared, $-s_1\bef-s_2$ shows that $-s_1$, and hence $-s_3$, is not in $E(h)$, so $-s_3$ comes before $-s_2$. Let $h\subseteq C$ be undeclared. Then
+$x\in B^+$, $x>0$ and $x\le X_C$. If $-s_3$ does not come before $-s_2$, Lemma~\ref{lem:N} gives $s_1\le X_C<s_3$ and $-s_2\in\varphi(h)$. By \eqref{eq:alt}, $x\in\varphi(h)$. But the
+4AP is an $X_C$-crossing starting at $x$, against the choice of $\varphi$.
+
+\emph{Case $c\in B^-$ and four negative terms, $(-s_1,-s_2,-s_3,-s_4)$ with $s_1<\dots<s_4$.} If $-s_2\in P$, then $s_2\le T<s_3<s_4$, so the 4AP jumps $(M,T)$, against
+(M3). So $-s_2,-s_3\in B^-$, and since nothing jumps $(m,T')$ we get $s_4\le T'$ and $-s_4\in B^-$. If $h$ is declared, $-s_2\bef-s_3$ puts $-s_2$ and $-s_4$ outside $E(h)$, so $-s_4$
+comes before $-s_3$. If $h\subseteq C$ is undeclared, then $-s_1\in B^-$ as well, and Lemma~\ref{lem:N} gives $-s_3\in\bar\varphi(h)$ and $s_3>X_C$. So $-s_4\in\varphi(h)$ and
+$s_4>X_C$, and $-s_4$ comes before $-s_3$.
+
+\begin{proof}[End of the proof of Proposition~\ref{prop:online}]
+By (M1) no list that arises contains a monotone 4AP; this holds also after a positive batch, since $P\,B^+$ is an initial part of $Q$. The batches $B^+$ and $B^-$ answer the requests $r$ and $r'$. So the player wins if he starts from the state $P=(0)$, $T=0$ and the positive sign moves first.
+
+If the negative sign moves first, start instead in the middle of a stage: take $P=(0)$, $T=0$, $A=\{0\}$ and $B^+$ empty. This $A$ is closed under (sat), since $x\le2\cdot0+0$ forces $x=0$, and under (fill), since free classes do not contain $0$. The construction of $B^-$ and the proofs above apply. In both cases $0$ is treated as listed although nobody
+listed it, so this is a winning strategy on $X_S\setminus\{0\}$. Finally apply Lemma~\ref{lem:branch} with $w=0$ and $k_0=0$. The balls $C_k$ do not contain $0$, so they are playable for $X_S$ by Lemma~\ref{lem:game}(a). Hence $X_S$ is playable.
+\end{proof}
+
+\begin{remark}\label{rem:Mcount}\hand\ Suppose $S$ satisfies (J) and all but countably many $z\in\Zt$ lie in a class with arbitrarily large fair $K$. Then $X_S$ has a good listing. Indeed for such a class $C$ the set $S'=S\cap(-C)$ is fillable: classes that miss $-S'$ have no crossings. (We do not rescale $C$ here: that would move the two ends of the cut $[-K,K]$ by different amounts.) So $X_{S'}$, and with it
+$X_S\cap C$, is playable, and Proposition~\ref{prop:kernel} applies.
+\end{remark}
+
+\section{Density one}\label{sec:D}
+
+\subsection{The criterion}
+\begin{theorem}\label{thm:H}\lean{theoremD}
+Let $V\subset\Z$ be infinite, and let $V_-$ be the set of its negative elements. Suppose
+\begin{enumerate}[nosep,label=\textup{(H)}]
+\item for every $R$ there are $n\ge R$ and integers $K(i,C)\ge R$, for $1\le i\le 2^n$ and every class $C$ modulo $2^n$, such that $3K(i,C)\le K(i',C')$ whenever $i<i'$, and $V_-\cap C$ has no element $x$ with $K(i,C)<|x|\le4K(i,C)$.
+\end{enumerate}
+Then $V$ has a good listing.
+\end{theorem}
+There is no condition on the nonnegative elements of $V$. We call the set of $x$ with $K<|x|\le 4K$ a \emph{window}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:D} from Theorem~\ref{thm:H}]
+Given $R\geq1$, let $n=R$ and $q=2^n$. For $1\le i\le q$ and $C=r+q\Z$, $0\le r<q$, let $J=4^n+(i-1)q+r$ and $K(i,C)=100^J$. Then $4^n\le J<2\cdot4^n$, so $\lambda(J)=n$, and $J\equiv r\pmod{2^n}$. If $x\in C$ is negative and $K(i,C)<|x|\le4K(i,C)$, then $-|x|=x\equiv J\pmod{2^{\lambda(J)}}$, so
+$|x|\notin S$. For $i<i'$ the exponent $J$ increases, so $K$ grows at least by a factor $100$. This proves (H). The number of missing elements up to $X$ is at most the sum of $3\cdot100^j2^{-\lambda(j)}+1$ over all $j$ with $100^j<X$. Since $\lambda(j)\to\infty$, this is $o(X)$.
+\end{proof}
+
+\begin{remark}\hand\ By compactness, (H) holds if every $z\in\Zt$ lies in a class $C$ such that $V_-\cap C$ has no element in the window of $K$, for arbitrarily large $K$: for large $n$ each class modulo $2^n$ lies in one of finitely many such $C$, and the numbers $K(i,C)$ can be chosen one after another.
+\end{remark}
+
+\subsection{Why windows help}\label{sec:whywin}
+Both signs now have permanent opposite preferences at every node that contains listed elements. The difficulty is a node $h$ at which both halves have just received their first positive elements. Say $h=\Z$ and the positive batch consists of $1,3,5$ in some order, followed by $2,4$. Then $1\bef4$ asks that later $10\bef7$. So from now on the positive integers prefer the even numbers, and
+the negative ones must prefer the odd numbers. But $5\bef2$ and the 4AP $(5,2,-1,-4)$ ask for $-4\bef-1$, that is, even before odd.
+
+This conflict concerns only small negative numbers: if $a,b$ have size at most $K$, then $c=2b-a$ has size at most $3K$. Let $K=5$. If $V$ has no negative elements in the window of $K$, the next negative batch can be ordered in two groups,
+\[ \underbrace{\fbox{$-4,\,-2$}\ \fbox{$-5,\,-3,\,-1$}}_{\text{size}\ \le K=5}\ \underbrace{\fbox{odd}\ \fbox{even}}_{\text{size}\ >4K=20} .\]
+The first group answers the old positive pairs. The second group follows the permanent preference of the negative numbers. For example $-61$ is listed before $-22$, and this pair asks for $56\bef17$, in agreement with the preference of the positive numbers for even ones. The order inside each box is decided at deeper nodes.
+
+To make this work at all nodes at once, a whole stage uses one set of balls $C$ modulo $2^n$, each with its own $K$, and larger $K$ in the balls that are more preferred. Table~\ref{tab:D} lists the resulting orders.
+
+\subsection{The construction}
+At every node $h$ we will choose a child $E(h)$. The nonnegative integers prefer $E(h)$ and the negative ones the other child. We write $\pi_\sigma(h)$ for the child that sign $\sigma$ prefers; so $\pi_+(h)=E(h)$. A state consists of
+\begin{itemize}[nosep]
+\item a finite list $P$ of elements of $V$ and a level $l$ such that any two elements of $P$ split at a level less than $l$;
+\item the choices $E(h)$ at all nodes of level less than $l$, which are never changed;
+\item after a stage of sign $+$ only: a finite set $\mathcal H$ of disjoint balls $C$ of level at most $l$, each with a number $K_C$.
+\end{itemize}
+After a stage of sign $-$, and at the start, $\mathcal H=\emptyset$. We start with $P=\emptyset$ and $l=0$. The signs of the stages alternate.
+
+\paragraph{The new elements in a stage of sign $\sigma$.} Let $U$ be the largest size of an element of $P$ ($0$ if $P=\emptyset$). Let $R$ be at least $l$, at least all $K_C$, and at least $U$ plus the number of the stage. Take $n\ge R$ and the $K(i,C)$ from (H). Choose $E(h)$ arbitrarily at the nodes of level $k$ with $l\le k<n$. Enumerate the classes modulo $2^n$ as
+$B_1,\dots,B_q$, $q=2^n$, from the least to the most preferred for $\sigma$: if $B_i$ and $B_j$ lie in different children of a node $h$ and $B_j\subset\pi_\sigma(h)$, then $i<j$. Put $K_i=K(i,B_i)$ and
+\[ A=\bigcup_i\{x\in V\cap B_i:\ x\text{ has sign }\sigma,\ |x|\le K_i\} .\]
+The new elements are those of $A\setminus P$. The set $A$ is finite and contains all $x\in V$ of sign $\sigma$ with $|x|\leq K_1$, and $K_1\geq R\ge U$. Moreover
+\begin{enumerate}[nosep,label=\textup{(S)}]
+\item if $y\in A\cap h$ with $h$ of level less than $n$ and $y\notin\pi_\sigma(h)$, then $A$ contains every $x\in V\cap\pi_\sigma(h)$ of sign $\sigma$ with $|x|\le2|y|+U$,
+\end{enumerate}
+because $y\in B_i$, $x\in B_j$ with $j>i$, and $2K_i+U\le3K_i\le K_j$.
+
+\paragraph{Old elements.} If $\sigma=-$, let $G$ be the set of all $x\in V_-\setminus P$ that lie in some $C\in\mathcal H$ and have $|x|\le K_C$; if $\sigma=+$ let $G=\emptyset$. As $K_1\ge R\geq K_C$, we have $G\subseteq A$. We will choose $l$ at the end of each stage so large that any two different integers in $P\cup\bigcup_{C\in\mathcal H}(C\cap[-K_C,K_C])$
+split at a level less than $l$. So a node of level at least $l$ contains at most one element of $P\cup G$. If there is one, we call it the \emph{old} element of the node.
+
+\paragraph{The order of the new elements.} For each $C\in\mathcal H$, the new elements of $C$ in $G$ (the \emph{first group} of $C$) come before all other new elements of $C$ (the \emph{second group}). Apart from this, two new elements that split at $h$ are ordered by a first child of $h$, as in Table~\ref{tab:D}.
+This is a total order, namely a tree order with one extra division into two groups at each $C\in\mathcal H$. It is appended to $P$.
+
+\begin{table}[ht]\centering\small
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}lll@{}}
+\toprule
+node $h$ of level $k$ & first child & after the stage\\
+\midrule
+$k<l$, $h$ not inside a $C\in\mathcal H$ & $\pi_\sigma(h)$ & \\
+$k<l$, $h\subseteq C\in\mathcal H$ (so $\sigma=-$) & 1st group: $\pi_+(h)$; 2nd group: $\pi_-(h)$ & \\
+$l\le k<n$ & $\pi_\sigma(h)$ & \\
+$k\ge n$ & $e(h)$, the child with the old element & $E(h)$ becomes the other child\\
+\bottomrule
+\end{tabular}
+\caption{The order of the new elements in a stage of sign $\sigma$. In all rows the first group of a ball $C\in\mathcal H$ precedes the second. If $h$ has no old element, $e(h)$ is arbitrary, and $E(h)$ becomes the other child.}\label{tab:D}
+\end{table}
+
+If $h$ has level at least $l$ and its old element $z$ is in $G$, then $z$ comes before all other new elements of $h$, because it is the only element of the first group in $h$.
+
+\paragraph{The new state.} The new list is $P$ followed by the new elements. For all $h$ of level at least $n$ let $E(h)$ be the child other than $e(h)$. After a stage of sign $+$ put $\mathcal H=\{B_1,\dots,B_q\}$ and $K_{B_i}=K_i$; after a stage of sign $-$ put $\mathcal H=\emptyset$. Choose the new $l\ge n$ as described above, and discard the values of $E$ at
+levels $\ge l$.
+
+\subsection{The invariants}
+Let $(a,b,c,d)$ always be a 4AP of $V$ that splits at $h$. After each stage the following hold.
+\begin{itemize}[nosep]
+\item[(D1)] If $a\bef b\bef c$ are listed, then $d$ is listed and $d\bef c$.
+\item[(D2)] If $a\bef b$ are listed, and $c,d$ are unlisted and both have sign $\tau$, then $b\in\pi_\tau(h)$. This is not claimed if $\tau=-$ and $h$ lies inside some $C\in\mathcal H$.
+\item[(D3)] For $C\in\mathcal H$: all $x\in V\cap C$ with $0\le x\le K_C$ are listed; the listed elements of $C$ lie in $[-K_C,K_C]$; and if $x\bef y$ are listed and split at $h\subseteq C$, then $y\in E(h)$.
+\item[(D4)] If $x$ was listed at a stage of sign $\sigma$, then after the next stage all $y\in V$ of the other sign with $|y|\le|x|$ are listed.
+\item[(D5)] Let $x$ be listed and let $y\in V$ have the same sign $\sigma$ and $|y|\le|x|/2$. Let $x,y$ split at $h$. If $h$ has level at least $l$, or if $x\notin\pi_\sigma(h)$ and $y\in\pi_\sigma(h)$, then $y$ is listed.
+\end{itemize}
+(D1) is what we want, and (D2) is what makes (D1) survive the next stage. The exception in (D2) is the conflict of Section~\ref{sec:whywin}; it is removed by the next negative stage.
+
+(D4) holds since $K_1\ge U$. For (D5) consider the stage at which $x$ was listed, with its numbers $n$ and $K_i$. If $h$ has level less than $n$ (so less than the present $l$), use (S). If not, $h$ lies in the ball $B_i$ that contains $x$, and $|y|<|x|\le K_i$, so $y$ is listed at the latest in the same stage.
+For (D3) after a stage of sign $+$ let $C=B_i$. The first statement holds by the definition of $A$. Before the stage $C$ contained at most one listed element, because $n\ge l$; it has size at most $U\leq K_i$, and the new ones have size at most $K_i$. If $x\bef y$ split at $h\subseteq B_i$, then $x\in e(h)$ and $y\in E(h)$.
+
+Now consider a stage of sign $\sigma$. For (D1) we may assume that $c$ is new, and for (D2) that $b$ is new or that the claim was not made before the stage. We use two facts about sizes: if $a,b,c$ have the same sign and $d$ the other, then $|d|\le|a|/2$ and $|a|>|b|>|c|$; if $a,b$ have the same sign and $c,d$ the other, then $|a|=2|b|+|c|$.
+
+\paragraph{Case i: $h$ has level at least $n$.} Then $h\subseteq B_i$ for some $i$, and $h$ contains at most one element of $P\cup G$. If $a\bef b$, then $a\in e(h)$ and $b\in E(h)=\pi_+(h)$. So $a\bef b\bef c$ is impossible, and (D1) is empty. (D2) holds for $\tau=+$. After a stage of sign $+$ it is not claimed for $\tau=-$. After a stage of sign $-$ and for $\tau=-$ we have
+$|a|,|b|\le K_i$, so $|c|\le3K_i$. As $c$ is not in the window of $K_i$, $|c|\le K_i$, so $c$ is listed and there is nothing to prove.
+
+\paragraph{Case ii: $h$ has level less than $n$ and is not a node of level less than $l$ inside some $C\in\mathcal H$.} If $x\bef y$ are new and split at $h$, then $x\in\pi_\sigma(h)$, with one exception: $h$ has level at least $l$ and $x$ is its old element. In the exceptional case $x\in G$, so $\sigma=-$ and $h$ lies inside some $C\in\mathcal H$.
+
+\emph{(D1), $d$ has sign $-\sigma$.} Then $a,b,c$ have sign $\sigma$. If $a\in P$, then $d$ is listed by (D4). If $a$ is new, so are $b,c$. They are in alternate children, so the exceptional case must occur with $x=a$. Then $h\subseteq C$, $d\ge0$, $d\in C$ and $|d|\le|a|/2\le K_C$, so $d$ is listed by (D3).
+
+\emph{(D1), $d$ has sign $\sigma$.} We may assume $d\notin P$. First, $b\in\pi_\sigma(h)$. If $b\in P$, then $a\in P$ and this is (D2) for the state before the stage. That (D2) may be used: if $h$ lies inside some $C\in\mathcal H$, then $h$ has level at least $l$ and contains at most one element of $P$, so $a,b\in P$ is impossible. If $b$ is new, then $b\bef c$ gives
+$b\in\pi_\sigma(h)$, unless $b$ is the old element of $h$; but then $a$, which is listed before $b$, would be in $P\cup G$ as well. So $c\notin\pi_\sigma(h)$ and $d\in\pi_\sigma(h)$, and $|d|=|2c-b|\le2|c|+U$, where the term $U$ is needed only if $b\in P$. By (S) $d\in A$. If $h$ has level at least $l$, then $c$ is not its old element, as $c$ is not the
+first element of $h$. So $d\bef c$.
+
+\emph{(D2), $b$ new, $\tau=\sigma$.} If $b\notin\pi_\sigma(h)$, then $c\in\pi_\sigma(h)$ and $|c|=|2b-a|\le2|b|+U$, so $c\in A$ by (S), a contradiction.
+
+\emph{(D2), $b$ new, $\tau=-\sigma$.} Suppose $b\notin\pi_\tau(h)$, so $b\in\pi_\sigma(h)$ and $a\notin\pi_\sigma(h)$. Here $a$ has sign $\sigma$ and $|b|\le|a|/2$. If $a\in P$, then $b$ was already listed by (D5), a contradiction. If $a$ is new, $a\bef b$ forces the exceptional case with $x=a\in G$. Then $b\in C$ and $|b|<K_C$, so $b\in P\cup G$ as well, and
+$h$ would contain two elements of $P\cup G$.
+
+\paragraph{Case iii: $h$ has level less than $l$ and lies inside $C\in\mathcal H$.} Then $\sigma=-$. Write $K=K_C$. By (D3) $P\cap C\subset[-K,K]$, and by (H) no element of $V_-\cap C$ is in the window of $K$.
+
+\emph{(D1), $d\ge0$.} Then $a,b,c<0$ and $|a|>|b|>|c|$. If $a\in P$, use (D4). Otherwise all three are new. As their sizes decrease along the list, they lie in the same group. Within a group the order at $h$ is by children, so three alternating terms are impossible.
+
+\emph{(D1), $d<0$ and $|c|\le K$.} Then $a$ and $b$ are in $P$ or in the first group, so $|a|,|b|\le K$ and $|d|\le3K$. So $|d|\le K$, and $d$ is in $P$ or in the first group. Moreover $b\in E(h)$: if $b\in P$ by (D3), and if $b$ is new because $b\bef c$ in the first group. So $d\in E(h)$ and $c\notin E(h)$, and $d\bef c$.
+
+\emph{(D1), $d<0$ and $|c|>K$.} Then $|c|>4K$. If $c\in E(h)$, then $c\notin\pi_-(h)$ and $d\in\pi_-(h)$ with $|d|\le2|c|+U$. By (S) $d\in A$, and $d$ is in $P$, in the first group, or before $c$ in the second group. If $c\in\pi_-(h)$, then $b\in E(h)$. As $b\bef c$, $b$ is not in the second group, and then $a$ is not either. So $|a|,|b|\le K$ and $|c|\le3K$, a
+contradiction.
+
+\emph{(D2), $\tau=-$.} If $b$ is new and $b\notin\pi_-(h)$, then $c\in\pi_-(h)$, $|c|\le2|b|+U$ and $c\in A$ by (S), a contradiction. If $b\in P$, then $|a|,|b|\le K$, so $|c|\le3K$, hence $|c|\le K$ and $c$ is listed. So after the stage (D2) holds at all nodes.
+
+\emph{(D2), $\tau=+$, $b$ new.} Then $a,b<0$. As $c$ is unlisted, $c>K$ by (D3), so $|a|>K$. So $a$ is new and in the second group, and so is $b$. As $a\bef b$, $b\notin\pi_-(h)$, that is, $b\in\pi_+(h)$.
+
+\begin{proof}[End of the proof of Theorem~\ref{thm:H}]
+The $j$-th stage lists all elements of $V$ of its sign of size at most $j$, so every element of $V$ is listed, at a finite position. By (D1) there is no monotone 4AP.
+\end{proof}
+
+\begin{proposition}\label{prop:Dgame}\lean{playable\_D}
+A set $V\subset\Z$ that satisfies \textup{(H)} is playable.
+\end{proposition}
+\begin{proof}
+Use the construction above; it did not need $V$ to be infinite. In a stage we may also require $R\ge r$ for the requested number $r$; then the stage answers the request, since $A$ contains all $x\in V$ of sign $\sigma$ with
+$|x|\le K_1$. The first stage may have either sign, because the start $P=\emptyset$, $\mathcal H=\emptyset$ is symmetric.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:comb}]
+Base balls are playable by Proposition~\ref{prop:online} and Lemma~\ref{lem:game}. If $V\cap g$ or its mirror image satisfies (H), then $g$ is playable by Proposition~\ref{prop:Dgame} and, for the mirror image, by the argument for Lemma~\ref{lem:game}(b). So $\Kr(V)$ is countable, and $V$ is playable by Proposition~\ref{prop:kernel}. An infinite playable set has a good listing.
+\end{proof}
+
+\section{Listings of $\Z$ that protect a countable set}\label{sec:C}
+Here we prove Theorem~\ref{thm:wall}. Theorem~\ref{thm:MC} cannot be used, since it gives no information about $V=\Z$; instead some 4APs are exempted. The method also gives a second proof of Corollary~\ref{cor:C}.
+Let $F$ be a set of nodes, the \emph{controlled} nodes, and let $p$ choose a child $p(h)$ of every $h\in F$. The nonnegative integers \emph{prefer} $p(h)$ and the negative ones the other child.
+
+\subsection{Tame sets of nodes}
+Fix a sign $\sigma$, a finite set $O$ of nodes with a preferred child for each, and $U\ge0$. For $h\in F$ the preferred child is that of the sign $\sigma$, and for $h\in O\setminus F$ it
+is the one given with $O$. A \emph{step} goes from an integer $y$ to an integer $x$ if there is a node $h\in F\cup O$ containing both, $y$ is in the non-preferred
+child of $h$, $x$ is in the preferred child, and $|x|\le2|y|+U$. We say that the step is \emph{at} $h$. A node $g$ is \emph{tame} if one can choose $p$ on the nodes of $F$ inside
+$g$ ($g$ included) so that for both signs and all $O$, $U$, only finitely many integers can be reached from any finite set by steps at nodes inside $g$.
+
+\begin{lemma}\label{lem:path}\hand\ 
+If infinitely many integers can be reached from a finite set by steps inside $g$, there is an infinite path of distinct
+integers whose step levels tend to infinity. It converges in $\Zt$ to a point $w'\in g$ that lies in infinitely many nodes of $F$.
+\end{lemma}
+\begin{proof}
+There are finitely many steps from each integer, so K\"onig's lemma gives an infinite path of distinct integers. A step at level $l$ leaves the digits below $l$ unchanged and
+moves digit $l$ from non-preferred to preferred. As in Lemma~\ref{lem:finite}, a finite $\liminf$ of the levels is impossible. So the levels
+tend to infinity and the path converges to some $w'$. If a step at $h$ has lower level than all later steps, then $w'\in h$. There
+are infinitely many such steps, and all but finitely many are at nodes of $F$ because $O$ is finite.
+\end{proof}
+
+\begin{lemma}\label{lem:chain}\lean{tame\_chain}
+Let $w\in\Zt$, let $h_k$ be the node of level $k$ containing $w$, and let $C_k=h_k\setminus h_{k+1}$ be the child of $h_k$ that misses $w$. If
+$C_k$ is tame for every $k\ge k_0$, then $h_{k_0}$ is tame.
+\end{lemma}
+\begin{proof}
+Use on each $C_k$ the choices that make it tame. For $k\ge k_0$ let $g_k(n)\geq n$ bound the size of every integer that can be reached inside $C_k$, for either sign, with $O=\emptyset$ and
+$U\le n$, from integers of size at most $n$. We may take $g_k$ nondecreasing.
+
+At the nodes $h_k\in F$ the signs take turns. We define $k_0=t_0<t_1<\cdots$ and let the nonnegative integers prefer $h_{k+1}$ (\emph{stay} with $w$) when $t_i\le k<t_{i+1}$ with
+$i$ even, and $C_k$ (\emph{leave}) when $i$ is odd. The negative integers then do the opposite. Given $t_i$, let $\phi_i(n)=\max(n,\max_{k_0\le k<t_i}g_k(3n))$, let
+$R_i$ be three times the value at $i$ of the $(t_i+1)$-fold iterate of $\phi_i$, and choose
+$t_{i+1}>t_i$ so large that no integer $x\neq w$ with $|x|\le R_i$ satisfies $x\equiv w\pmod{2^{t_{i+1}}}$.
+
+Suppose that for some sign, $O$ and $U$ infinitely many integers can be reached by steps inside $h_{k_0}$. Take the path of Lemma~\ref{lem:path}. If its limit were not $w$, the path would eventually
+stay in one $C_k$, against tameness of $C_k$. So it converges to $w$. Drop an initial part so that $w$ does not occur in the path and no later step is at a node of $O\setminus F$. Consider a step from $y\in C_j$. It is of
+one of three kinds.
+\begin{itemize}[nosep]
+\item It is at a node inside $C_j$. Then the path stays in $C_j$.
+\item It is at $h_j$. Then the preferred child is $h_{j+1}$, so the sign stays at level $j$, and the path moves to some $C_{j'}$ with $j'>j$.
+\item It is at $h_i$ with $i<j$. Then the sign leaves at level $i$ and the path moves to $C_i$. From $C_i$ no step at $h_i$ is possible, so the path can only move on to
+$C_{i'}$ with $i'<i$, again at a leaving level. So it never gets closer to $w$ again, which contradicts convergence to $w$.
+\end{itemize}
+Hence the path visits $C_{j_1},C_{j_2},\dots$ with $j_1<j_2<\cdots$, and the sign stays at every level $j_n$. Let $J$ be at least $U$ and the size of the first integer of the path that remains after the initial part was dropped. No step of this path uses $O\setminus F$. Choose $i\ge J$ such that $j_1<t_i$ and the sign
+leaves on $[t_i,t_{i+1})$. Since $j_1<j_2<\cdots$, there are at most $t_i$ visits to classes $C_j$ with $j<t_i$. If the path enters such a class with size at most $3n$, where $n\ge i\ge J\ge U$, then during the visit all
+sizes are at most $\phi_i(n)$, and the next class is entered with size at most $2\phi_i(n)+U\le3\phi_i(n)$. It starts with size at most $3i$. So the first integer $x$ of the path outside these classes has $|x|\le R_i$.
+It lies in some $C_{j}$ with $j\ge t_i$ at which the sign stays, so $j\ge t_{i+1}$ and $x\equiv w\pmod{2^{t_{i+1}}}$ with $x\ne w$. This contradicts the choice of $t_{i+1}$.
+\end{proof}
+
+\begin{lemma}\label{lem:split}\lean{tame\_join, tame\_split, tame\_F}
+\textup{(a)} If both children of $g$ are tame, so is $g$. \textup{(b)} If $g$ is not tame, some node inside $g$ ($g$ included) has two children that are not
+tame. \textup{(c)} If $g$ is not tame, some node of $F$ inside $g$ ($g$ included) is not tame.
+\end{lemma}
+\begin{proof}
+(a) Choose $p(g)$ arbitrarily. By Lemma~\ref{lem:path} an infinite path would converge to a point of one child and so eventually stay in that child.
+(b) Otherwise, by (a), every non-tame node inside $g$ has exactly one non-tame child. Following these children from $g$ gives a point $w$ such that all
+the classes $C_k$ of Lemma~\ref{lem:chain} are tame, so $g$ is tame by that lemma, a contradiction.
+(c) Suppose all nodes of $F$ inside $g$ are tame. The maximal ones among them are disjoint and contain all others, so we can use on each of them the choices that make it tame. An infinite path would converge to a
+point $w'$ that lies in some node of $F$, and so in a maximal one, and would eventually stay in it, against tameness.
+\end{proof}
+
+\begin{proposition}\label{prop:tame}\lean{tame\_countable}
+If only countably many $w\in\Zt$ lie in infinitely many nodes of $F$, then $\Z$ is tame.
+\end{proposition}
+\begin{proof}
+Let $W_0,W_1,\dots$ include all these points, and suppose $\Z$ is not tame. Put $g_0=\Z$. Given a node $g_n$ that is not tame, Lemma~\ref{lem:split}(b) gives a node inside it with two non-tame children, and one of
+these does not contain $W_n$. By (c) that child contains, or is, a non-tame node $g_{n+1}\in F$. The nodes $g_0\supsetneq g_1\supsetneq\cdots$ shrink to a point $w$ that lies in infinitely many
+nodes of $F$ and differs from every $W_n$, a contradiction.
+\end{proof}
+
+\subsection{From tameness to a listing}
+
+\begin{theorem}\label{thm:N}\lean{theoremN with finCl\_of\_tame; theoremC2}
+Let $V\subset\Z$ be infinite and suppose only countably many $w\in\Zt$ lie in infinitely many nodes of $F$. Then $V$ has a listing in which every monotone 4AP is
+mixed and splits at a node outside $F$.
+\end{theorem}
+\begin{proof}
+Fix $p$ as in Proposition~\ref{prop:tame}. For a sign $\sigma$ let $V_\sigma$ be $V_+$ or $V_-$. The \emph{$\sigma$-child} of $h\in F$ is the child that $\sigma$ prefers. The construction has stages of
+alternating sign, starting from the empty list. For a finite list $P$ let $O(P)$ be the set of nodes outside $F$ both of whose children meet $P$, and suppose that a child
+$E(h)$ is stored for each $h\in O(P)$; for $h\in O(P)$ this is also called the $\sigma$-child, for both signs. Call a 4AP of $V$ \emph{exempt} if it is mixed and splits outside $F$. The invariants are
+\begin{itemize}[nosep]
+\item[(W1)] if $a\bef b\bef c$ are in $P$ and $(a,b,c,d)$ is a non-exempt 4AP of $V$, then $d\in P$ and $d\bef c$;
+\item[(W2)] if $a\bef b$ are in $P$, $(a,b,c,d)$ is a non-exempt 4AP of $V$, and $c,d$ are not in $P$ and have the same sign $\tau$, then $b$ is in the
+$\tau$-child of the splitting node $h$.
+\end{itemize}
+(In (W2) both children of $h$ meet $P$, so $h\in F\cup O(P)$.)
+
+\emph{Stage of sign $\sigma$.} Let $M=\max_{x\in P}|x|$ ($M=0$ if $P$ is empty). The \emph{targets} are all $x\in V_\sigma$ with $|x|\le M/2$ and an unlisted element of $V_\sigma$ of least size, if there is one. Let $A$ be the
+least subset of $V_\sigma$ that contains $P\cap V_\sigma$ and the targets and is closed under the rule: if $h\in F\cup O(P)$, $y\in A\cap h$ is not in the $\sigma$-child, then $A$ contains every
+$x\in V_\sigma$ in the $\sigma$-child of $h$ with $|x|\le2|y|+M$. By tameness $A$ is finite. Sort $B=A\setminus P$ by the tree order whose first child $e(h)$ is the $\sigma$-child for
+$h\in F\cup O(P)$, the child that meets $P$ if $h\notin F$ and exactly one child does, and arbitrary otherwise. The new list is $Q=PB$. At $h\in O(Q)\setminus O(P)$ store the child that is not $e(h)$.
+
+We use the following consequence of the rule.
+\begin{equation}\label{eq:s2}
+\text{If }y\in A,\ b\in P\cup A\text{ split at }h\in F\cup O(P),\ b\text{ in the $\sigma$-child, and }x=2y-b\in V_\sigma,\text{ then }x\in A.
+\end{equation}
+Indeed $x$ lies in the child of $b$. If $b\in P$ then $|x|\le2|y|+M$. If $b\in A$ then $y,b,x$ all have sign $\sigma$, so $|x|\le2|y|$.
+
+\emph{(W1) for $Q$.} We may assume $c\in B$. A tree order has no monotone 3AP, so $a,b,c$ are not all in $B$, and $a\in P$.
+
+Suppose first that $d$ has sign $-\sigma$. Then $a,b,c$ have sign $\sigma$ and $|d|\le|a|/2$. The element $a$ was listed at an earlier stage of sign $\sigma$, and a stage of sign $-\sigma$ came between that one and the
+present one. Its targets included $d$. So $d\in P$.
+
+Suppose now that $d$ has sign $\sigma$ and $d\notin P$. If $h\in F\cup O(P)$, then $b$ is in the $\sigma$-child: for $b\in P$ by (W2), and for $b\in B$ because $b$ comes before $c$ in $B$. So $c$ is not, and $d=2c-b\in A$
+by \eqref{eq:s2}. Since $d$ is in the $\sigma$-child, it comes before $c$. If $h\notin F\cup O(P)$, then $b\in B$, and $h$ meets $P$ only in the child of $a$, which is $e(h)$ and which also contains
+$c$. So $c$ comes before $b$, a contradiction.
+
+\emph{(W2) for $Q$.} If $b\in P$, then $a\in P$ and nothing has changed. Let $b\in B$.
+
+Suppose $\tau=-\sigma$. Then $a$ and $b$ have sign $\sigma$, the 4AP is mixed and not exempt, so $h\in F$, and $|a|\geq2|b|$. If $b$ is not in the $\tau$-child, it is in the $\sigma$-child and $a$ is not. If $a\in P$, the rule put
+$b$ into the block that listed $a$ or an earlier one, so $b\in P$, a contradiction. If $a\in B$, then $b$ comes before $a$, a contradiction.
+
+Suppose $\tau=\sigma$. If $h\in F\cup O(P)$ and $b$ is not in the $\sigma$-child, then $a$ is, and $c=2b-a\in A$ by \eqref{eq:s2}, a contradiction. If $h\notin F\cup O(P)$, then $a\in e(h)$: for $a\in P$ by the
+definition of $e(h)$, and for $a\in B$ because $a$ comes before $b$. So $b$ is in the child stored at $h$.
+
+Every element of $V$ is eventually a target, and each block is finite. So the union of the lists is a listing of $V$, and (W1) shows that every monotone 4AP is exempt.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:wall}]
+Apply Theorem~\ref{thm:N} with $V=\Z$. For the first part let $F$ be the set of nodes that meet $K$; a point in infinitely many of them lies in the closure of $K$, which is $K$. For the second part let $F$ be the set of nodes $\rho+2^k\Z$, $0\le\rho<2^k$, for which $\rho$ has at most
+$r$ digits $1$. A point in infinitely many of them has at most $r$ digits $1$, so it is a nonnegative integer.
+\end{proof}
+With $F=\emptyset$ Theorem~\ref{thm:N} is the theorem of Roma-Shem \cite{RS} that $\Z$ has a listing whose monotone 4APs are all mixed.
+
+\section{Limits of the methods}\label{sec:limits}
+Everything in this section is \hand. The propositions concern our criteria and constructions, not all listings.
+
+\subsection{What the criteria do not cover}
+\begin{proposition}\label{prop:equiv}\hand\ If $V\subset\Z$ contains all but finitely many elements of some class $r+q\Z$, $q\ge1$, then $V$ has a good listing if and only if $\Z$ has one.
+\end{proposition}
+\begin{proof}
+A good listing of $\Z$ restricts to $V$. Conversely, let $V\supseteq(r+q\Z)\setminus G$ with $G$ finite, and let $n>|G|$. The $n$ disjoint classes $r+jq+nq\Z$, $0\le j<n$, make up $r+q\Z$, so one of them, say
+$r'+q'\Z$ with $q'=nq$, misses $G$ and lies in $V$. A good listing of $V$ restricts to
+$r'+q'\Z$, and $x\mapsto(x-r')/q'$ carries it to a good listing of $\Z$.
+\end{proof}
+
+\begin{proposition}\label{prop:limM}\hand\ Suppose $S$ satisfies \textup{(J)}. Then $S$ contains no infinite arithmetic progression, and its lower density is at most $\sqrt3/2=0.866\ldots$
+\end{proposition}
+\begin{proof}
+A 4AP $(-s_1,\dots,-s_4)$ with $s_2\le T<s_4$ jumps $(m,T)$ for every $m\geq0$. If $S\supseteq r+q\N$ and $T$ is large, take for $s_2$ the largest element of this progression that is at most $T$, and difference $q$. So (J) fails.
+
+For the density let $T$ be a value for which nothing jumps $(0,T)$, and consider the 4APs $(T-u-d,\;T-u,\;T-u+d,\;T-u+2d)$ with integers $0\le u<d\le T/2$. There are $T^2/8+O(T)$ of them, all contained in
+$[0,2T]$, and none is contained in $S$. A given integer $n$ belongs to at most $\frac12(T-|n-T|)+O(1)$ of them. To see this for $n=T-j$ with $0\le j\leq T$: it is the second term $\max(T/2-j,0)+O(1)$ times and the
+first term $\frac12\min(j,T-j)+O(1)$ times, and these add up to $(T-j)/2+O(1)$. For $n=T+j$ the third and fourth terms give the same count. If $2\eta T$ integers of
+$[1,2T]$ are missing from $S$, with $\eta\leq1$, they therefore meet at most
+\[ 2\int_0^{\eta T}\frac{T-v}2\,dv+O(T)=\Bigl(\eta-\frac{\eta^2}2\Bigr)T^2+O(T) \]
+of these 4APs. All of them must be met, so $\eta-\eta^2/2\ge\frac18-O(1/T)$, that is, $\eta\ge1-\frac{\sqrt3}2-o(1)$. By (J) this holds for arbitrarily large $T$, so the lower density of $S$ is at most
+$\frac{\sqrt3}2$.
+\end{proof}
+
+\begin{proposition}\label{prop:limMC}\hand\ Let $V=\N_0\cup(-S)$. If $S$ has density one, or if $S$ contains an infinite arithmetic progression, then Theorem~\ref{thm:MC} does not apply to $V$.
+\end{proposition}
+\begin{proof}
+Let $g=r+2^k\Z$ be a base ball of $V$. Then $V_g\supseteq\N_0$. If $\{-1-y:y\in V_g\}\subseteq X_{S'}$, then $S'\supseteq\N$, which contradicts Proposition~\ref{prop:limM}, as (J) holds for $S'$. So $V_g\subseteq X_{S'}$ with $S'$ fillable, and $\{y\in\N:2^ky-r\in S\}\subseteq S'$ has lower density at most $\sqrt3/2$. This is impossible if $S$ has density one, for
+every $g$. If $S\supseteq r_0+m\N$, let $2^j$ be the exact power of $2$ that divides $m$, and let $g$ be any ball that contains a point $z\in -r_0+2^j\Zt$. Then $g$ meets $-r_0-m\N$ in an infinite arithmetic progression, so $V_g$ contains an infinite progression of negative integers, which again contradicts
+Proposition~\ref{prop:limM}. So the uncountably many points of $-r_0+2^j\Zt$ lie in no base ball.
+\end{proof}
+
+So Theorem~\ref{thm:D} is out of reach of Theorem~\ref{thm:MC}. In the other direction, (H) fails for $V=\N_0\cup\{-2^i:i\geq0\}$, to which Corollary~\ref{cor:C} applies: with $g=2^n\Z$ and $q=2^n$ we have $K(q,g)\ge3^{q-1}\ge2^n$, and $V_-\cap g$ has an element with size in $(K,4K]$ for every $K\ge2^n$. Neither criterion covers a set $V$ that contains almost all
+of a residue class. For such $V$, by Proposition~\ref{prop:equiv}, the question is equivalent to Problem \#195.
+
+\subsection{Deletions are forced}\label{sec:forced}
+All constructions in this paper add positive and negative elements to a class in turn, and record at each node which child each sign has to list first. We now show that for a class whose nonnegative elements are listed first this is impossible without deleted integers, and we measure how many are needed.
+
+\begin{proposition}\label{prop:forced}\hand\ Let $\N_0\subseteq V\subset\Z$, let $C$ be a class modulo $2^n$ with children $C_0,C_1$, and let $K\ge2^{n+13}$. Consider a good listing of $V$ and a moment at which the following hold.
+\begin{enumerate}[nosep,label=\textup{(\alph*)}]
+\item The listed nonnegative elements of $C$ are at most $K$, and some $x\in C_0$ with $0.15K<x\le K$ was listed before all listed negative elements of $C$.
+\item All elements of $V\cap C$ in $[-K,-K/2]$ are listed, and the listed negative elements of $C_1$ come before those of $C_0$.
+\item Let $a\bef b$ be listed elements of different children of $C$, and let $c=2b-a$ and $d=3b-2a$ be unlisted elements of $V$. If $c,d\ge0$ then $b\in C_1$, and if $c,d<0$ then $b\in C_0$.
+\end{enumerate}
+Then at least $K/(61\cdot2^n)$ integers of $C\cap[-5K,-K/2]$ do not belong to $V$. In particular the sum of $1/|z|$ over these integers $z$ is at least $2^{-n}/305$.
+\end{proposition}
+\begin{proof}
+Let $m$ be the number of integers of $C\cap[-5K,-K/2]$ that are not in $V$, and let $R=V\cap C_1\cap[-K,-0.9K]$. For $b\in R$ put $c=2b-x$ and $d=3b-2x$. Then $c\in C_0$, $d\in C_1$, $K/2<|c|\le3K$ and $3K<|d|\le5K$. We claim that $c\notin V$ or $d\notin V$, unless $V\cap C_0\cap[-K,-K/2]$ is empty. Suppose $c,d\in V$, and let $b'\in V\cap C_0\cap[-K,-K/2]$.
+
+First, $d$ is unlisted. Otherwise $d\bef b'$ by (b). Put $c'=2b'-d$ and $d'=3b'-2d$. Then $c'=|d|-2|b'|>K$ and $d'=c'+|d|-|b'|>c'$. So $c',d'$ are nonnegative elements of $V$, unlisted by (a), and $b'\in C_0$ contradicts (c).
+Now $b$ is listed by (b), and $x\bef b$ by (a). If $c$ is listed, then $b\bef c$ by (b), and $d$ is listed later, so $(x,b,c,d)$ is monotone, a contradiction. If $c$ is unlisted, then the pair $x\bef b$ with $b\in C_1$ contradicts (c). This proves the claim.
+
+If $V\cap C_0\cap[-K,-K/2]$ is empty, then $m\ge K/2^{n+2}-1$. Otherwise each $b\in R$ gives a missing $c$ or a missing $d$, and each missing integer arises at most once as a $c$ and at most once as a $d$. So $2m\ge|R|\ge0.1K/2^{n+1}-1-m$, that is, $m\ge K/(60\cdot2^n)-\frac13$. In both cases $m\ge K/(61\cdot2^n)$, because $K/2^n\ge2^{13}$. The last statement follows, since $|z|\le5K$.
+\end{proof}
+
+In the proof of Theorem~\ref{thm:H}, with $\N_0\subseteq V$, this situation occurs in every class $C\in\mathcal H$ with $K=K_C$ large, at the moment when the first group of $C$ has just been listed, except that $C$ may contain one element listed earlier. (Here $C_1=E(C)$.) Such an element changes the count by a bounded number. The windows in (H) are the deletions that the proposition asks for. Each pair of consecutive
+stages meets $2^n$ classes modulo $2^n$, so it uses up a fixed amount of the sum of $1/|z|$ over the negative integers $z\notin V$. Hence this construction can work for $V\supseteq\N_0$ only if that sum diverges. For the set $S$ of Theorem~\ref{thm:D} it is of the order of $\sum_j2^{-\lambda(j)}$.
+A good listing of $\N_0\cup(-S)$ with $\sum_{s\in\N\setminus S}1/s<\infty$, and in particular one of $\Z$, has to be built in a different way: for example with states in which (c) fails and is repaired later, or with an order of the negative elements in which (b) fails. The proposition says nothing about whether such a listing exists.
+
+\section{Related work}\label{sec:related}
+The descriptions rest on reading by the AI system. The Lean projects of other authors were not compiled for this draft.
+\begin{itemize}[leftmargin=1.2em]\sloppy
+\item \textbf{Ho} \cite{Ho}, \textbf{Kohlmeyer and Kruer} \cite{KK}: the first good listings of the positive integers. Saturated blocks sorted by a binary tree order, with a preference stored at each node, are theirs. Proposition~\ref{prop:online} for $S=\emptyset$ is a form of their theorem.
+\item \textbf{Roma-Shem} \cite{RS} (Lean, and notes by hand): a listing of $\Z$ in which every monotone 4AP is mixed. Sections~\ref{sec:M} and \ref{sec:C} develop that method. His notes also contain the following (Lemma 11.2, by hand): if the nonnegative elements of a finite set are listed in a binary tree order and the negative ones in the opposite order, then no 4AP is
+monotone, however the two signs are merged. Lemma~\ref{lem:node} is a version of this at one node for lists built in many batches; there the conditions (i) and (ii) replace the single order.
+\item \textbf{Ledesma M\'arquez} \cite{Ledesma} (Lean): the closest earlier work.
+\begin{itemize}[nosep]
+\item \texttt{half\_line\_dense}, \texttt{half\_line\_bands}: see Section~\ref{sec:notclaimed}. We do not know whether his method gives positive lower density.
+\item \texttt{gauge\_deletion}, \texttt{sparse\_deletion}: good listings after the deletion of very sparse sets, of both signs.
+\item \texttt{Packets.join\_packet} (``gluing lemma''): two finite words, one for each parity, are joined by first choosing the word of the non-preferred parity, then asking the other to cover everything up to twice its size and more, and listing the preferred parity first. This is the domination step (ii), (iii) of Section~\ref{sec:game}, for one ray with
+finitely many negative first terms. We use it with two signs of opposite preference, for infinitely many batches, and along a $2$-adic branch.
+\item \texttt{three\_iff\_no\_cross}: a criterion for merging two listings of the two signs. It glues signs, not residue classes.
+\item \texttt{sieved\_islands}: a listing of $\Z$ without monotone 4APs at any level in a set $D$ of levels with $\sum_t2^{-|D\cap[0,t)|}=\infty$. Compare Theorem~\ref{thm:N}, which controls any set of nodes with countably many infinite branches. Neither statement contains the other.
+\item The notes on \texttt{Switch} use opposite preferences of the two signs at nodes where both signs have been listed. They prove limits for such rules.
+\item Waves 2 and 3 of the project (commit \texttt{5284521}, 22 December 2026) add necessary conditions for good listings of $\Z$. For these we read only the project's README and the statements that assert the existence of a listing; we found no overlap with our results.
+\end{itemize}
+\item \textbf{Lopez} \cite{Lopez} (partly Lean): good listings of sets of density one; listings of $\Z$ without monotone 4APs of difference not divisible by $2^t$ (a corollary of Geneson \cite[Section 5]{Gen26}, as Lopez notes; for positive integers due to Adenwalla \cite{Ade}, after LeSaulnier and Vijay \cite{LV} for odd differences); and bounds on how far a good listing of $\Z$
+must be from increasing order.
+\item \textbf{vincentmstark-spec} \cite{LTS} (16 December 2026): for any finite list of polynomial families of 4APs with nonconstant terms, a listing of $\Z$ with no monotone member of these families. The proof protects countably many $2$-adic branches one after another, which is close in spirit to Propositions~\ref{prop:kernel} and \ref{prop:tame}.
+\item \textbf{timlantin} and \textbf{jgabel27} \cite{LTS} (28 and 30 November 2026): arguments that some preference rules which work for $\N_0$ cannot hold at all nodes for $\Z$. They explain why the two signs need different preferences.
+\item \textbf{Martini} \cite{Martini} (Lean): in every good listing of $\Z$, $\limsup_r T(r)/r\ge3.6563$, where $T(r)$ is the last position of an element of $[-r,r]$.
+\item \textbf{Feingold} \cite{Fe}: among other obstructions, Ho's listing is not the nonnegative part of a good listing of $\Z$.
+\item \textbf{Thompson} \cite{Thompson}: for each finite set $A$, a listing of $\Z$ with no monotone 4AP whose first term is in $A$.
+\item \textbf{Geneson} \cite{Gen19,Gen26}, \textbf{Adenwalla} \cite{Ade}, \textbf{Davis, Entringer, Graham and Simmons} \cite{DEGS}: the earlier bounds in \#195, and densities of sets with listings that avoid monotone progressions of a given length.
+\end{itemize}
+
+\section{Questions}
+\begin{enumerate}[nosep]
+\item Does $\N_0\cup(-S)$ have a good listing for $S=\N\setminus\{k!+j:0\le j\le k\}$? This $S$ has density one and contains no infinite arithmetic progression, and the sum of $1/s$ over the deleted numbers converges. None of our criteria applies.
+\item Is $\Z$ playable?
+\end{enumerate}
+
+\appendix
+\section{The Lean files}\label{app:lean}
+The files use Lean 4.14.0 and its core library, not Mathlib. The namespace is \texttt{Gap}, except \texttt{Mixed} for Lemma~\ref{lem:node} and \texttt{NC} for the files \texttt{NodeThm} and \texttt{TheoremD}. The files are at \url{https://github.com/markprizmic1-source/preprints/tree/main/erdos-195-density-one}, together with a script that builds them all in about a minute.
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+In this paper & Lean theorem & File \\
+\midrule
+Theorem~\ref{thm:MC} & \texttt{theorem\_MC} & \texttt{MC}\\
+Corollaries~\ref{cor:C}, \ref{cor:dens} & \texttt{theorem\_C}, \texttt{density} & \texttt{MC}\\
+Theorem~\ref{thm:D} & \texttt{density\_one}, \texttt{density\_one\_sub} & \texttt{TheoremD}\\
+Theorem~\ref{thm:H} & \texttt{theoremD} & \texttt{TheoremD}\\
+Theorem~\ref{thm:comb} & \texttt{combined} & \texttt{Combined}\\
+Proposition~\ref{prop:Dgame} & \texttt{playable\_D}, \texttt{playable\_D'} & \texttt{DP}\\
+Theorem~\ref{thm:wall} & \texttt{wall}, \texttt{wall\_ones} & \texttt{NodeThm}\\
+Lemma~\ref{lem:game} & \texttt{Playable.mono}, \texttt{playable\_affine}, \texttt{good\_of\_playable} & \texttt{Game}\\
+ & \texttt{playable\_base} & \texttt{MC}\\
+Lemma~\ref{lem:node} & \texttt{mixed} & \texttt{Mixed}\\
+Lemma~\ref{lem:branch} & \texttt{chain} & \texttt{Chain}\\
+Proposition~\ref{prop:kernel} & \texttt{kernel} & \texttt{MC}\\
+Proposition~\ref{prop:online} & \texttt{playable\_M} & \texttt{Online}\\
+Corollary~\ref{cor:Gstar} & \texttt{mtype\_of\_good}, \texttt{mtype\_three} & \texttt{MC}\\
+Example~\ref{ex:alt} & \texttt{alternating\_blocks}, \texttt{alt\_gaps} & \texttt{ThmMCor}\\
+Lemmas~\ref{lem:chain}, \ref{lem:split}, Proposition~\ref{prop:tame} & \texttt{tame\_chain}, \texttt{tame\_join}, \texttt{tame\_split}, & \texttt{NodeThm}\\
+ & \texttt{tame\_F}, \texttt{tame\_countable} & \\
+Theorem~\ref{thm:N} & \texttt{theoremC2} & \texttt{NodeThm}\\
+Section~\ref{sec:limits}, Remark~\ref{rem:Mcount} & none & \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{How the definitions correspond.} A listing of $V$ is an injective \texttt{f : Nat → Int} with range exactly $V$ (\texttt{IsListing}). A monotone 4AP is given by positions $i_1<i_2<i_3<i_4$ carrying $a,a+d,a+2d,a+3d$ with $d\ne0$ (\texttt{HasMono4AP}).
+A point of $\Zt$ is a sequence \texttt{z : Nat → Int} with $z_{k+1}\equiv z_k\pmod{2^k}$ (\texttt{Coh}). In \texttt{theorem\_MC} the countable set is given as a sequence of points. \texttt{MType S} is ``fillable'', with the second condition in the pointwise form \texttt{BadEmpty}. \texttt{BaseBall V k c} is Definition~\ref{def:base} for the class of
+$c$ modulo $2^k$. \texttt{Playable V} says that there is a family of winning positions closed under all requests and containing the empty list for both signs. The theorem \texttt{alternating\_blocks} states the good listing of $X_S$; its proof verifies that $S$ is fillable.
+
+Some Lean statements differ in form from the printed ones. \texttt{mixed} is stated for a set all of whose elements carry a batch number, and concludes only $d\bef c$; the version for a list under construction, in which $d$ is also shown to be listed, is the one used inside \texttt{chain}. \texttt{chain} is stated for $k_0=0$; the general case of
+Lemma~\ref{lem:branch} is this statement for $V\cap h_{k_0}$. Lemma~\ref{lem:game}(b) is proved inside \texttt{playable\_base} from the general transport lemma \texttt{playable\_affine}. Tameness (Section~\ref{sec:C}) is stated in Lean with one bound for all $O$, $U$ and starting sets below a given bound; this is equivalent, because only finitely many cases occur
+below each bound. In \texttt{density\_one}, ``density one'' reads: for every $k$ and all large $X$ at most $X/2^k$ of the numbers $1,\dots,X$ are missing from $S$. In \texttt{combined}, condition (H) is \texttt{Windows}, with $i$ running from $0$ to $2^n-1$; \texttt{HypH} in \texttt{TheoremD} is the same condition. The Lean proof of \texttt{theoremD} uses the same construction as Section~\ref{sec:D}, with other bookkeeping.
+
+\paragraph{SHA-256 of the files} (first and last eight digits).
+\begin{center}\small
+\begin{tabular}{@{}ll@{\qquad}ll@{}}
+\texttt{MC} & \texttt{b967cfa3\dots 34004e2c} & \texttt{Online} & \texttt{d2d842b0\dots 1fe16877}\\
+\texttt{Chain} & \texttt{3b06331b\dots 52f39bab} & \texttt{Game} & \texttt{c39ddd34\dots 5aa8e09d}\\
+\texttt{Mixed} & \texttt{bb87cbc4\dots d0223ea2} & \texttt{ThmMCor} & \texttt{d67f42b6\dots 0bf01dc7}\\
+\texttt{ThmM} & \texttt{a95d1896\dots a3a0f1e4} & \texttt{ThmM1} & \texttt{1bff26e2\dots cf31d4c7}\\
+\texttt{GapStar} & \texttt{c6ce4ac8\dots 54b4578f} & \texttt{GapTheorem} & \texttt{8dfbe0fe\dots 33e8dfde}\\
+\texttt{NodeThm} & \texttt{81f300a6\dots f1b1fc00} & \texttt{TheoremD} & \texttt{c9cee81c\dots d7cdccf3}\\
+\texttt{DP} & \texttt{27926b1a\dots 246b48d5} & \texttt{DW} & \texttt{f7c4e9e4\dots 8c458538}\\
+\texttt{DW0} & \texttt{50c854b5\dots 7a51eb87} & \texttt{Combined} & \texttt{5c8cb4a4\dots b14e5bcd}\\
+\end{tabular}
+\end{center}
+
+\begin{thebibliography}{99}\small
+\bibitem{Ade} S. Adenwalla, \emph{Avoiding monotone arithmetic progressions in permutations of integers},
+Discrete Math. 347 (2024), 114183; arXiv:2211.04451.
+\bibitem{DEGS} J.~A. Davis, R.~C. Entringer, R.~L. Graham, G.~J. Simmons, \emph{On permutations containing no
+long arithmetic progressions}, Acta Arith. 34 (1977), 81--90.
+\bibitem{EG} P. Erd\H{o}s, R.~L. Graham, \emph{Old and new problems and results in combinatorial number theory:
+van der Waerden's theorem and related topics}, Enseign. Math. (2) 25 (1979), 325--344.
+\bibitem{EP195} Erd\H{o}s problem \#195, \url{https://www.erdosproblems.com/195}.
+\bibitem{Fe} J. Feingold, four submissions on Erd\H{o}s \#195, \emph{Erd\H{o}s Problem a Day}, 9--15 December 2026; in particular
+\url{https://www.erdosproblemaday.com/submission/paqnjz} and \url{https://www.erdosproblemaday.com/submission/npbfr7}.
+\bibitem{Gen19} J. Geneson, \emph{Forbidden arithmetic progressions in permutations of subsets of the
+integers}, Discrete Math. 342 (2019), 1489--1491.
+\bibitem{Gen26} J. Geneson, \emph{Density bounds for permutations avoiding monotone arithmetic progressions},
+arXiv:2608.12604 (2026).
+\bibitem{Ho} Boon Suan Ho, \emph{A 4AP-free permutation of the positive integers}, arXiv:2609.12780 (2026).
+\bibitem{KK} J. Kohlmeyer and L. Kruer, \emph{Erd\H{o}s 196: A permutation of the natural numbers with no monotone four-term arithmetic progression}, Hexagon preprint 2611.00785v1, 21 November 2026,
+\url{https://hexagonmath.org/2611.00785v1}; Lean files at \url{https://github.com/lkruer/conjectures}.
+\bibitem{LTS} Notes by timlantin (28 November 2026), jgabel27 (30 November 2026) and vincentmstark-spec (16 December 2026) on the page for Erd\H{o}s \#195
+at \emph{Left to Solve}, \url{https://lefttosolve.com/p/Erdos195.erdos_195}. Some of these notes are truncated on the page and were read only in part.
+\bibitem{Ledesma} A. Ledesma M\'arquez, \emph{Erd\H{o}s Problem \#195 (Wave 1): Kernel-Verified Partial Results, Ray Reductions, and Structural Obstructions in Lean 4}, Zenodo, 20 December 2026,
+doi:10.5281/zenodo.25447486; later waves at \url{https://github.com/AbrahamCete/erdos-195-lean}.
+\bibitem{LV} T.~D. LeSaulnier, S. Vijay, \emph{On permutations avoiding arithmetic progressions}, Discrete Math. 311 (2011), 205--207; arXiv:1004.1740.
+\bibitem{Lopez} A. Lopez, with Claude (Anthropic), \emph{Monotone arithmetic progressions in lists of the
+integers}, draft of 12 November 2026, \url{https://github.com/Alex-lop/erdos-195-197-paper} (commit
+\texttt{9faf749f}).
+\bibitem{Martini} N.~F. Martini, \emph{Erd\H{o}s Problem \#195: rank-growth lower bounds for monotone 4-AP-free
+permutations of $\Z$}, version 1.1.0, 17 December 2026, \url{https://github.com/rolottr/erdos-195-rank-growth}.
+\bibitem{RS} Roma-Shem (GitHub account name; no other name is given) and Claude (Anthropic), \emph{erdos-195-partial-results}, not peer-reviewed, November 2026,
+\url{https://github.com/Roma-Shem/erdos-195-partial-results} (commit \texttt{6faddd71}).
+\bibitem{Thompson} W. Thompson, \emph{Avoiding four-term progressions from finitely many starts},
+arXiv:2609.13350 (2026).
+\end{thebibliography}
+
+\end{document}
