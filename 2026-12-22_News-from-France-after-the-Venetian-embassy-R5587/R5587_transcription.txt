@@ -1,0 +1,25 @@
+# R5587 (ASMi cart. 1598 no. 113, DECODE R5587, image I30682, 1693x1707). First pass 22 Dec 2026, by eye at ~3.5x.
+# Labels: v=V with tail, 4, r=Gamma, 3=yogh, H, G=6 with long tail, b=plain 6, R=R-like, 9, L=lambda, to, z=z-with-loop, p=pi, o, w=omega, q=o with bar through (theta), 2, 8, f=phi, h'=b with bar, g, F=f-like
+# Glosses: L00 'in franza' over '4 z f 9 L z 3 b'; L01 'dice chel re ... a bordeos' (contemporary decipherer, partly blotted)
+L00	h' 4 z f 9 L z 3 b g F
+L01	v 4 r 3 r H G R 9 L r H G 9 b to z v b p 9 L r o w 9 v 3 w q / q 3 z G p 2 9 z b o b
+L02	to R G w z L 9 3 9 r H G L R 9 G v 3 q 9 b o z L H b o 3 8 to 4 z p 3 9 9 3 z 9 R b r w 9
+L03	v 4 w v G z b 8 to 9 b 3 p f b o 9 b z v 4 q q 4 T M b 9 b 9 3 r H 4 G 9 3 9 R G r w q 3
+L04	v G 4 p b R 4 to / {maxime} r w z p 9 to o 4 3 z 9 8 to 3 p R G v o r b v G T 4 R b z 2
+L05	9 3 9 r H G R 9 9 9 3 f b p 9 v o r b z 2 z 8 w R G o b 9 G p 9 b 9 q 4 v b R 4 T 9 9 3 z L
+L06	v 3 R 9 G L T G 3 p r H G o 4 to 3 9 to L o 4 b p Y R Y r o b q p L 9 v Y v Y 9 R 4 3 z q
+L07	3 p R Y 9 9 4 z r 4 9 G v G 9 3 v G T w z p G 9 3 9 8 G z 4 9 A 4 z L q p 3 p r w
+L08	T b z v to p 3 p o p G R G q o 3 B G z p L L R 9 b q q to 9 G v G T 2 z p 4 p 9 b
+L09	7 o b R 4 q b 9 to z 2 p w v 3 q r H 4 z y . T b z v to p 4 9 b 9 3 R v o r b v G
+L10	B1 w 9 q 2 q z b 3 p r H G R 9 G H b o 3 8 b r G q q G p o p G R 3 B G z p G p b
+L11	R 4 b z G R G 7 o b R G 9 w 4 H b o 3 8 to b q w R v G p G R 9 v o r b v 3 B1 3 9
+L12	p b o z b 3 p v 4 r 3 r H G 9 b q q 3 9 to z 2 v G R G 9 3 9 q w z G r 4 z 7 o b z
+L13	p to T 4 R 4 b 3 p 9 4 o q 4 9 4 8 B1 4 q w o z G 9 to 9 3 9 p b R G 4 T 9 9 3 z b? z 3
+L14	R b 7 o b R G H b 9 w q p Y R to z 4 T Y . 3 p r H G R H b T to z v to p Y . to R v o r b
+L15	v G r b R to B1 9 4 to . v o r b p 4 . Lc x . 3 p to R q 4 o z 2 9 G q 4 o M q T 2 z v S
+L16	v o r b p 4 z z b . v G R 4 7 o b R 4 z G H b H b o 8 p 4 D M z o 3 z G z 4 to . v o r b p 4
+L17	. x d y . / {Siche} . 9 b q q to z v 2 7 o 3 q p 4 r w q 4 o 9 Y q q 4 . f b 9 to z 2 f b r p 4
+L18	to q q to 4 . z 3 9 2 q q 2 r 9 3 v 3 9 G r H G R 4 o 3 z o b z 2 r H G z 2 z
+L19	H b B1 4 to z 2 4 z p 3 R 4 q 3 X z p 4 to r o T 7 o b R r H G q 4 o z 2 9 4 to v G
+L20	4 p b R 4 b / {ne aviso volintieri vostra S. acio che la possi} q w 9 9 G q q G
+L21	r w q 2 f b 9 G 9 3 z q b T 3 z p 9 X 3 p X z 3 z 9 3 r p b 9 G R b f 8 9 4 to .

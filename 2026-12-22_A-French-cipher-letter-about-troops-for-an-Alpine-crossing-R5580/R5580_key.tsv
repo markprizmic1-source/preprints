@@ -1,0 +1,36 @@
+label	value	description	count_note
+p3	p	three dots in a triangle	
+P4	p	four or five dots (once, in "escr(i)pt"; perhaps i+p)	1
+A	a	plain cross, straight arms	
+L	a	chevron (lambda)	
+R	r	H-shape	
+T	t	reversed c with a horizontal tail	
+Ox	o	p with a crossed descender	
+Ob	o	ligature like "b3"	
+I	i	reversed P with a flag	
+IB	i	the same, heavily inked	
+S	s	two uprights joined by top and bottom bars	
+SB	s	the same, heavily inked	
+S3	s	three uprights with bars (once, in "vous")	1
+Lb	l	square bracket open to the right	
+E	e	small ring	
+Ed	e	ring followed by a divide sign	
+U	u/v	cross with upturned arms (psi)	
+W	u/v	cup on a stem (omega-like)	
+N	n	crossed z / 4-shape	
+C	c	cup, often with a dot	
+C2	c	cup on a stem (once, in "escr(i)pt")	1
+D	d	loop with a descender (rho)	
+Q	q	delta or 8 with a tail	
+B	b	reversed c without tail	
+G	g	upright with a loop at the top right	
+F	f	upright with a 2-shape attached	
+Y	y	double loop	
+H	h	two rings joined by a bar	
+M	m	hash with three uprights	
+Z	z	phi joined to a ring	
+ET	et	hash with two uprights (word sign for "et"; once probably x, in "ceul[x]")	
+BOW	?	bow-tie (once, after "aide")	1
+NUM	?	phi joined to m (once, before "d'aost"; probably the day of the month)	1
+BLOT	-	blot over a cancelled sign (L9)	1
+.	.	dot in the line (L10)	1

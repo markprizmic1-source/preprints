@@ -1,0 +1,35 @@
+# R5547 ASMi Carteggio Sforzesco cart. 1598 no. 73 ("Ill.me princeps", 1478): merged first-pass transcription, 22 Dec 2026
+# one character = one sign, except R^o / R^u (R with superscript o/u). q and 4 = same sign (written 4). ? = unread.
+# Signs: o D(D-shaped o) O(o with bar) + #(crossed triple bar) x u(2-like) k & r(Gamma) 4 g b v %(per-cent) d(round d) 7 8 R(crossed R) f(phi) 3 p(crossed p) 9 s ~ E(barred E-like, alone) J(hook) L(barred l) A(alpha) P(p with ring) y V(v with bar) I
+L00 o+o#x Duk u&uku .d. J% o7L+u+7duu7J% 8vb7b% 7d Juv%8 9 dux7b% bu
+L01 O#r Duk 4x4Dugbr v%v dr o% D%dxb% brku Oxud#% Rr o7L+% 4gkrob% xku u4bru Duk
+L02 d7 4x8 xdbrR8dufuk7 bu ~uy dud Dku4 uvbu EJo g%R% o7k7v% rvbu4% x%4bku
+L03 gudvu .b. o8obqb7 u rvbk7b% rv d%g%dr gxR Ox7dOxu Job Duk4%yu 9 4r u Dku4%
+L04 xv% r8g% R% b7 g8Ro%3ku+% Jo% Ox7du brg%v% o7xuku g%v3uR7b% E drgb% dV% o7Dbr4bg
+L05 o7xuxx7 o7gbr gxR vku u4bru dr buvuku rd +%xukv% dr Juv%8 gxR d%g%dr 9 48v
+L06 3k7vgu4g% 9 d7 grb7oup8 9 gxR Dk%xr4r%vu dr grvOx7vb8Rrdr7 drOku 9 xku u4bru
+L07 buvu&uv% g74bup8ub? 9 bxfu du 7dbku 3%kbuJu du du krxuku Duk rd s
+L08 or4%v% sd o%oxd% u orx rv7vrRx7b% 7d#8 rRDku48 s DkrR7 Duk v%v x%duku Duk vruvbu
+L09 sd drgb% .b. o7obr4b7 +%xukvu 7d v%Ru dr x%4bku u4bru Ox7du drg%v% s gxR
+L10 Ox7vb% Dukd% v7&uv% drDuk7Ruvbu 8d %+vr%v% b7Ruv 4uRDku dr D7kukr7 u&uku
+L11 u&uku R7d bk7gb8gb I brguvb% 3k7 d%k% R7r%k u4b? rvrOxrb84 Ru8 Ox7R xb xuvr8R
+L12 Ruku7k 9 s o%r o7xukrgv% g%vbrvx7 +xubo7 g%d R^o 9 R^u 9 g7b8d8vr gxR Ox7dr o7v%
+L13 8d d7dbk% R%d% o%v7 D7gu 8d Juv%7 u +r%vb8 xv8 o%Ro7kb7 +k% &7 Ox7du 4r
+L14 gor8R7 8d3%v4rv8 Ox7du drg%v% bk7ku 4uDbu g7vb8k7 br Dubk7 9 d7 u4 Dugb7v%
+L15 Oxr gxR xv7dbk7 gor8R7b8 48vJ%kJ% gxR xv% g7Drb8vr% br R^u gor8R7b% D7dukR%
+L16 9 drg%v% E xv7 +8du8 u 8d grxub7xugor8 Ox7du u4 Dugb8 d8k grxu4g%x% dr Juv%8
+L17 Ox7du drg%v% kxRDrk7%rvu du4r+v% ?r xku u4bru R8 Dku+% br% s kxRD7 Drx Dku4b%
+L18 rd d%k% d7d g74bud#% d 47vJ%kJ% uvu 4%y% +r8 3x+rbr grvOxu 9 8x7vbu Dukr
+L19 gx+rv% d%r Ox7dr o7L4% brgb% 8d Oxu4b%k% E dr g%RD7+vr v%v o7L4% buv7kr 9 E
+L20 v%v x%duv% 4b7ku Drx 8d 4buvb8ku d8 xrb8 4uvJ7 buv7kr 9 rvbu4% Oxu4b%
+L21 o% 4gkrobu P rv g74bud#% Duk 8dxr48kdr dud bxf% 9 ubr8R E xku u4bru dr
+L22 R7vbuk7v% buv7kr 9 +r8 dr o7xukr8v% R7vb7br 4u dr 3x&u 4b8b8 d7 xr8 9 brgbu
+L23 P R7vb% Duk xv% kudr+r% 4% Ox7du o7 drguvbr8 7drOx7vd% 8vd7kdr 8d drku R?u&8
+L24 r 4u ouvu g%v4rbuk7bu du g%4u xku u4bru g%v4r+dr8v% rd 37gb% E dr ?D7ku
+L25 9 Rr g%A+7vb7v% 4u Duk Ru u 8d 37ku Drx xv7 g%48 E xv7dbk8 gor% v%v R7vgo7k%
+L26 x7r br u4 D%vuRr 8d J+vu rRDkuA7 D%RrDrdu Dxk gor% D%&8 37ku Rr% buorb%
+L27 xuk4% xku u4bru 8d Ox7du Rr krg%A+vb% 47%vu dru ~Duny
+L28 rd b7b7kr% Ox7du u Oxr o7 drgb% E d% 7uAbu dr g847v%x8 xuvu R7vb7b% b7d
+L29 R^o 9 d8 R^u gxR Dk%xr4r%vu du duv7kr Duk b7ku 8d .b. k% ou?b% 9 .b. orub%
+L30 8dgr% s xurv7v% rv d%R%o7kdr8 7d bxkD7ku Oxud#% D8u4bu gxR Dk%Rufuku
+L31 dr 37kdr u4u RDbr d7 du +k7xu&u I Dku+% xku u4bru 4br8v% Dk%xudxbu

@@ -1,0 +1,2 @@
+SCORE -11284.7 n=2332 words=446 symbols=39
+KEY Q=0 o=s +=g #=l x=u D=p u=e k=r &=s .d.=e J=d %=o 7=a L=n d=l 8=a v=n b=t 9=a O=q r=i 4=s g=c R=m f=t ~=s y=n E=a .b.=a 3=f V=i p=r s=a I=a R^o=h R^u=e P=a A=n n=r

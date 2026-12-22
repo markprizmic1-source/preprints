@@ -1,0 +1,12 @@
+# R5418 (ASMi Carteggio Visconteo-Sforzesco cart. 1597 no. 118; DECODE R5418, image I30432, 1774x894): first full pass, 22 Dec 2026, read by eye from the DECODE image at 3-6x (image viewed, not saved).
+# Clear signature on the leaf: "Idem Servitor + Petrus Cotta". Key: Pietro Cotta's, Albertoni 97 f.48r (8 March 1453). Token names as in Frackiewicz's key.tsv (cotta1453/outside_KubaFracek_2026-12-16), plus: nonN/perN/fN = the written nulls non/per/long s; arcuy = null C11; ee = name sign 'florentini'; 7ob = 7 read as 'ob'; CHE = word sign B03.
+# | = dark divider stroke on the leaf (word or phrase dividers); [x] = doubtful or blotted; {..} = clear text.
+01 lam@ rc: lz ii lz' rc+ rc: ii | o- rco | 7 9 | 7 ta rc: 2p | o- z' phi L' del hash | QUE lz b3 SV tu oI rco 3 rc: lam arcuy pi 9 33 lz 2p lam@ inf 8= inf += 9 bus
+02 9@ 9 L@ ooo = | lam@ rc: | nonN | lz 9 | =' del Ya 3^ | 2# | lz o+o Yoq o+o = ee | rc+ | E b3 A@ L hk L' Yc b3 | -o- phi hash Phi Yoq b3 nonN
+03 lz lam o z' del L@ lam | 9@ ooo QUE o- oI b3 9h del L@ 3^ | perN 3 ii NON Phi o3 rc: 3^ tu -o- phi Yo 3^ tu QUE o oI 9 | lam@ inf Yoq t L 9 9@ ooo [-o]
+04 pi t~ rc: 3^ | 7 b3 L Yi 3^ | v [tu] t' b3 | 3 rc+ hk -o- lam@ inf -o- rcH b3 | lz del L' 7. rc: 3^ | z' ooo 3 t. ii CHE ii_ ooo nonN o ii 7ob o- rc: del [9]
+05 QUE lz hash | 33 o 3^ lam@ phi 8- rc+ 3^ | fN rc+ z' rc+ rc: lam | z' 8- ii tu lz = lz rc+ rc: ii o = | 9@ ooo oI rco ii | 2oo ii_ ooo 3^ o- -o- Yoq
+06 b3 | nonN [Y] lz b3 rc=| rc+ b3 pi 9 lam@ rc: QUE bus NON o Yu L' Yc b3 | o- 3^ SV | rc+ ee o- L' Yoq = | 9@ ooo oI rco -o- L' | nonN
+07 lam z' rc. oI Yo = tu Phi b3 L' 3 t@ b3 z' 8- lam@ phi 8- rcH hash | bus rc+ [blot] lz c o+o 3 hash | o 3^ lam@ inf 9 oI += 9@ L 9 | tu QUE o- oI 9 lam^ o+o pi 9
+08 33 o- ne lz L' z' L~ b3 SV o- ii 3 rcT 2oo ii_ L' 9 | phi rcH lam@ ooo 3 rc: pi = | 9@ L' Yo hash 99 QUE lz b3 o = nonN L lam bus
+09 2p ss v Yo = tu oI o+o ii_ b3 2p 7 b3 | {Data ut in litteris}

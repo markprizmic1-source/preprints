@@ -1,0 +1,21 @@
+# R5558 (ASMi, Carteggio Visconteo-Sforzesco, cart. 1598 no. 84; DECODE record 5558, image I30645)
+# Second transcription, 22 Dec 2026 (one reader, from enlarged views of the DECODE image). '/' = word space as written.
+# Labels: y=r-shape; zp=z joined to p; b=b with a bar; fo=long s with a ring; 4d=4 with a dot; 4o=4 with a ring; 4=plain 4;
+# np=n with a descender; #=hash; mo=m with a ring; &=a looped p (et-like); 3s=3 joined to long s; 3=3; a=a with a tail;
+# 9=9-shape; h=h with a crossbar; e=epsilon; ss=beta; s=long s; ff=long s with a hook; f=f-shape; d=d with a bar; v=v;
+# rb=r with a ring; x=x; [=square bracket; o=ring alone; g=h-like sign in "bocha"; i=short upright;
+# UNK1=cross with a double bar (L5); UNK2=r-like sign with a hook (L5); m~=m with a hook (L7); Hd=H with a dot (L7);
+# E3=reversed E (L12); BLOT=blotted or cancelled sign; z=z with a tail.
+L01 y zp b fo 4d fo np # / mo fo / mo fo / & fo / y fo / 3s b y zp 3 fo / mo a / 4d # / 3s 9 y a
+L02 np a h zp e zp b fo ss 9 zp a / a np zp # / rb a y rb a / fo / np zp / fo / 9 4d 9
+L03 # / zp s 9 fo ss / d fo np # / v a y / s fo b fo ff 3 a y zp # / zp # / e a b z
+L04 mo a / y fo 3 v # 3 9 a / a / rb # b g a / fo 9 / [ / 4d fo ss fo s d # / a rb 3 #
+L05 mo 4d 9 fo UNK1 3 a / y zp a / & 3s # 3 v f 9 # / UNK2 fo / ss # b fo y a / 3
+L06 b zp 4d fo / y np fo / 3s # v y a / d fo 9 a / np a 9 fo y zp a / d fo / np y fo 3s fo
+L07 y a ss b ss # / m~ # / Hd / a 9 fo ss BLOT # / 4d fo / 3s ff / d zp y a / np a / a d fo
+L08 3s # / v a y / 3s # a / 3 zp h ss # / y zp a / np fo / 3s b y zp 4o a / 4d ss a
+L09 mo zp & fo y a / d fo / mo / y fo b f 4o ff y / b y a 9 zp / x 4o fo 3 9 i / BLOT 4o b
+L10 fo mo zp / o / zp ss / e zp ss / d fo / mo a / mo fo & fo y a / 4d ss / np # 9 # / d fo / a 4 fo
+L11 y b a y # / 3s fo ss 9 zp y / fo mo / y fo v # y 9 # / d fo mo zp / a ss rb a 3 a 9 # y zp np a
+L12 E3 / mo a / 3s zp b ss # / y zp a / 3 4o a / a y zp a b y fo d 4o 9 # / mo zp / & / a 4 fo 3 fo
+L13 ss # / a 4d 9 # / a mo 9 y a b # np zp 3s zp # ss fo / o b

@@ -1,0 +1,19 @@
+# R5580 (ASMi, Carteggio Visconteo-Sforzesco, cart. 1598 no. 106; DECODE record 5580, image I30673)
+# Second transcription, 22 Dec 2026, from enlarged views of the DECODE image (one reader). One token per cipher sign.
+# Sign labels (shape -> label): three dots=p3; plain cross=A; chevron/lambda=L; H-shape=R; reversed c with tail=T;
+# crossed p=Ox; b3 ligature=Ob; reversed P with flag=I (IB = same, heavily inked); two uprights with bars=S (SB heavy);
+# three uprights with bars=S3; square bracket=Lb; small o=E; o with divide sign=Ed; cross with upturned arms (psi)=U;
+# cup with stem (omega-like)=W; crossed z / 4-shape=N; cup, often dotted=C; cup on a stem=C2; loop with descender (rho)=D;
+# delta/8 with tail=Q; reversed c without tail=B; upright with loop at top right=G; upright with 2-shape=F; double loop=Y;
+# two rings joined by a bar=H; hash with three uprights=M; phi joined to o=Z; hash with two uprights=ET;
+# bow-tie=BOW (unread); dotted cross of four or five dots=P4; phi joined to m=NUM (unread); blot over a cancelled sign=BLOT.
+L01 p3 A R T R Ox I S Lb E T R Ed S U Ob W S L U Ob N S E S C R I p3 T D Ed N Ox S T R Ed W E
+L02 N U Ed ET Q U E Ed N T E N D Ob N S N Ob U S A I D E R D Ed S G Ed N S D U B A I Lb I
+L03 D E B A R T Ed Lb E M IB C Ob Lb Lb Ox N ET A U C U N S L R B L Lb E S T R I E R S p3 Ox U R
+L04 T I R E R U Ed R S C E N T A Lb ET p3 Lb U S A U L N T S U R Lb E S p3 L S p3 Ob U R
+L05 U Ob U S3 D Ox N E R A IB D Ed BOW Q U E p3 U I S S E Z p3 A S S E R ET SB I M E S T
+L06 I E R Ed S T C Ob U R R E S U R C E U Lb ET Q U I T I E N Ed N T Lb E S p3 A S S L
+L07 G E S S I N Ob U S A U I S Ed Z D U T E M p3 S ET Lb I Ed U D Ed U Ox S T R E
+L08 p3 A S S L G E A F I N Q U E U Ob U S S Ob Y Ox N S A U D Ed U L N T ET L U
+L09 S S I D E T Ob U T Ed U Ob Z N Ox U E Lb Lb Ed S L C E Q U Ed S L C BLOT H I
+L10 Ox N S Q U E . F A Y R E Ed S C2 R P4 T A S E U A NUM D A Ob S T
