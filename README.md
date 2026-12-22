@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (57)](#historical-cryptography-57) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (62)](#historical-cryptography-62) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -23,7 +23,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (57)
+## Historical cryptography (62)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -84,6 +84,11 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-21 | The Ciphers of the Leticia Crisis: The Secret Telegrams of the Colombian Amazon Command, 1932 | [10.5281/zenodo.25506748](https://doi.org/10.5281/zenodo.25506748) | [`2026-12-21_The-Ciphers-of-the-Leticia-Crisis-Colombian-Amazon-Command-1932`](2026-12-21_The-Ciphers-of-the-Leticia-Crisis-Colombian-Amazon-Command-1932) |
 | 2026-12-21 | Castelcicala's Second Code: Decipherment of Two Neapolitan Diplomatic Letters (1816–1817; DECODE R9586, R9588) | [10.5281/zenodo.25506750](https://doi.org/10.5281/zenodo.25506750) | [`2026-12-21_Castelcicala-s-Second-Code-two-Neapolitan-letters-1816-1817`](2026-12-21_Castelcicala-s-Second-Code-two-Neapolitan-letters-1816-1817) |
 | 2026-12-21 | A Cipher and its Plaintext Twin: The Magdeburg Envoys' Cipher at the Osnabrück Peace Congress, 1647 (LASA A 1 Nr. 529, 530) | [10.5281/zenodo.25506978](https://doi.org/10.5281/zenodo.25506978) | [`2026-12-21_A-Cipher-and-its-Plaintext-Twin-Magdeburg-Envoys-Osnabrueck-1647`](2026-12-21_A-Cipher-and-its-Plaintext-Twin-Magdeburg-Envoys-Osnabrueck-1647) |
+| 2026-12-22 | A cipher enclosure of Pietro Cotta from Genoa read with his key of 8 March 1453: the Florentine orator, the Doge and "messer Zohane Filipo" (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 118) | [10.5281/zenodo.25535471](https://doi.org/10.5281/zenodo.25535471) | [`2026-12-22_A-cipher-enclosure-of-Pietro-Cotta-read-with-his-key-of-1453-R5418`](2026-12-22_A-cipher-enclosure-of-Pietro-Cotta-read-with-his-key-of-1453-R5418) |
+| 2026-12-22 | Savona, October 1478: an agent's cipher letter to the Duke and Duchess of Milan on the Genoese crisis, deciphered without a key (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 73) | [10.5281/zenodo.25535135](https://doi.org/10.5281/zenodo.25535135) | [`2026-12-22_Savona-October-1478-an-agent-s-cipher-letter-on-the-Genoese-crisis-R5547`](2026-12-22_Savona-October-1478-an-agent-s-cipher-letter-on-the-Genoese-crisis-R5547) |
+| 2026-12-22 | "Un moto de aver caro sentir el reporto deli anbasatori": a first reading of a word-divided cipher letter to a "Magnificentia" in the Sforza archive (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 84) | [10.5281/zenodo.25535499](https://doi.org/10.5281/zenodo.25535499) | [`2026-12-22_A-word-divided-cipher-letter-to-a-Magnificentia-R5558`](2026-12-22_A-word-divided-cipher-letter-to-a-Magnificentia-R5558) |
+| 2026-12-22 | "Si mestier est courre sur ceulx qui tienent les passages": a French cipher letter about troops for an Alpine crossing, deciphered (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 106) | [10.5281/zenodo.25535473](https://doi.org/10.5281/zenodo.25535473) | [`2026-12-22_A-French-cipher-letter-about-troops-for-an-Alpine-crossing-R5580`](2026-12-22_A-French-cipher-letter-about-troops-for-an-Alpine-crossing-R5580) |
+| 2026-12-22 | News from France after the Venetian embassy: a first partial decipherment of an informant's cipher report in the Sforza archive (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 113) | [10.5281/zenodo.25535501](https://doi.org/10.5281/zenodo.25535501) | [`2026-12-22_News-from-France-after-the-Venetian-embassy-R5587`](2026-12-22_News-from-France-after-the-Venetian-embassy-R5587) |
 
 ### On GitHub only (not on Zenodo)
 
