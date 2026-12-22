@@ -3,7 +3,7 @@ title: "A cipher enclosure of Pietro Cotta from Genoa read with his key of 8 Mar
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v1, 22 December 2026
+  Working paper v2, 22 December 2026
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -16,9 +16,11 @@ urlcolor: blue
 
 A nine-line cipher slip in the Sforza "keys and ciphers" box of the Archivio di Stato di Milano (Carteggio Visconteo-Sforzesco, cart. 1597 no. 118; DECODE record 5418) is signed in clear "Idem Servitor + Petrus Cotta" and ends "Data ut in litteris". It was an enclosure to a dated letter that is not with it.
 
-The slip is read here, for the first time as far as we could find, with the key the Milanese chancery made for the ducal councillor Pietro Cotta on 8 March 1453. That key survives in the chancery's register of ciphers, Cremona, Biblioteca Statale, ms. Albertoni 97, f. 48r, and has been tabulated by others for other Cotta slips. The key's nulls and word signs all occur on the slip, and the decode is continuous Italian. Of 346 cipher signs, all but a handful are read.
+The slip is read here, for the first time as far as we could find, with the key the Milanese chancery made for the ducal councillor Pietro Cotta on 8 March 1453. That key survives in the chancery's register of ciphers, Cremona, Biblioteca Statale, ms. Albertoni 97, f. 48r, and has been tabulated by others for other Cotta slips. The key's nulls and word signs all occur on the slip, and the decode is continuous Italian. Of 346 cipher signs, 335 are read, three of them by sense; a group of nine signs and two single signs are not.
 
 Cotta writes that the clear letters say what the Duke will learn, but the real reason why "the [Florentine] orator and I" found an excuse with "this Doge" not to enter into the negotiation with "messer Zohane Filipo" is that he offers terms while saying that promises are not kept. Since they do not know whether the Duke and the Florentines are content to accept the proposed *compromesso* (arbitration) in their own hands, and the agreement is being negotiated in that form, he asks for clear instructions. The context is presumably Genoa under Doge Pietro Fregoso in 1453, with a Florentine orator beside Cotta; "messer Zohane Filipo" is very probably Gian Filippo Fieschi.
+
+*Version 2 (22 December 2026) corrects the count of read and unread signs in the abstract and in § 5. Nothing else is changed.*
 
 # 1. The document
 
@@ -64,7 +66,7 @@ Notes. 2: *florentino* renders the name sign for the Florentines. 3: the last si
 
 # 5. How much is read
 
-Of 346 sign tokens, five are doubtful or unread: the ring at the end of line 3, one sign in line 6 (read by sense), the blot in line 7, and the group of nine signs in line 4 that decodes to no word. Every other sign is read with a value of the key table. The reading needs one emendation (*Fi[l]ipo*) and chooses *er*/*el* by sense where only one of the two marks is visible.
+Of 346 sign tokens, 335 are read: 332 with a value of the key table and three by sense (the sign emended in *Fi[l]ipo* and the last sign of line 4, read *a* in *observa*, both in line 4, and the sign read *ad* in line 6). Eleven are not read: the ring at the end of line 3, the blot in line 7, and a group of nine clearly written signs in line 4 that decodes to no word (*detab t pr t eso*). The reading needs one emendation (*Fi[l]ipo*) and chooses *er*/*el* by sense where only one of the two marks is visible.
 
 # 6. Commentary
 
