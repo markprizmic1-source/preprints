@@ -42,19 +42,18 @@
 \maketitle
 
 \begin{abstract}
-Erd\H{o}s Problem \#195 asks whether the integers can be listed, as a sequence indexed by $\N$, so that no four-term arithmetic
+Erd\H{o}s Problem \#195 asks whether the integers can be listed as a sequence $x_0,x_1,x_2,\dots$ so that no four-term arithmetic
 progression appears in monotone order. The problem is open and this paper does not solve it. Call such a listing of a set $V\subset\Z$ \emph{good}.
-We give an explicit set $S\subset\N$ of natural density one such that all nonnegative integers together with $-S$ have a good listing. We also prove a local criterion: $V$ has a good listing if all but countably many $2$-adic integers $z$ have a
-neighbourhood $r+2^k\Zt$ in which $V$ is of a simple type, for example has only one sign, or has negative elements that avoid arbitrarily large intervals $(K,4K]$. The two criteria can be combined: different neighbourhoods may use different ones. These theorems are checked in Lean~4.
+We give an explicit set $S\subset\N$ of natural density one such that all nonnegative integers together with $-S$ have a good listing. We also prove a local criterion: an infinite set $V$ has a good listing if all but countably many $2$-adic integers have a neighbourhood $r+2^k\Zt$ in which $V$ is of a simple type; for example, $V$ has only one sign there, or for arbitrarily large $K$ it has no negative element there with absolute value in $(K,4K]$. The density theorem comes from a second criterion, in which such intervals are prescribed for all residue classes modulo $2^n$ at once, and different neighbourhoods may use different criteria. These theorems are checked in Lean~4.
 Good listings of density-one sets obtained by deleting integers of both signs, and of all nonnegative integers together with a set of negative integers of \emph{upper} density one, were known.
-We also show that in a suitable listing of all of $\Z$ the monotone progressions can be kept away from any given countable closed set of $2$-adic integers, and we show, by hand, that constructions of the kind used here cannot avoid deleting integers.
+We also show that in a suitable listing of all of $\Z$ the monotone progressions can be kept away from any given countable closed set of $2$-adic integers, and we show, by hand, that our criteria apply to a set $V$ containing all nonnegative integers only if the sum of $1/|z|$ over the negative integers $z\notin V$ diverges.
 The proofs, the Lean files and the text were produced with an AI system, and no mathematician has reviewed them.
 \end{abstract}
 
 \section{Introduction}
 
 \subsection{The problem}
-A \emph{listing} of an infinite set $V\subset\Z$ is a bijection $f:\N\to V$. We write $x\bef y$ if $x$ is listed before $y$.
+A \emph{listing} of an infinite set $V\subset\Z$ is a bijection $f:\{0,1,2,\dots\}\to V$. We write $x\bef y$ if $x$ is listed before $y$.
 A \emph{4AP} is a progression $(a,b,c,d)=(a,a+\delta,a+2\delta,a+3\delta)$ with $\delta\neq0$; it is \emph{monotone} if $a\bef b\bef c\bef d$. Since $\delta$ may be negative, this covers both
 directions. A listing is \emph{good} if it has no monotone 4AP.
 Every listing of $\Z$ has a monotone 3-term progression \cite{DEGS}, and some listing has no monotone 5-term progression \cite{Ade}. Problem \#195 \cite{EG,EP195} asks whether $\Z$ has a good
@@ -62,8 +61,18 @@ listing. For the positive integers the answer is yes, by Ho \cite{Ho} and by Koh
 sets $V$ have one.
 
 \subsection{Results}
-A \emph{ball} of level $k$ is a residue class $r+2^k\Z$ or the corresponding set $r+2^k\Zt$ of $2$-adic integers. We also call it a \emph{class}, or, when its two halves $r+2^{k+1}\Z$ and $r+2^k+2^{k+1}\Z$ matter, a \emph{node}. Put $\N_0=\{0,1,\dots\}$, $\N=\{1,2,\dots\}$, and $X_S=\N_0\cup(-S)$ for $S\subset\N$.
-In Section~\ref{sec:M} we define \emph{fillable} sets $S$. Examples are the empty set; every $S$ with $S\cap(K,3K]=\emptyset$ for arbitrarily large $K$; and some sets with bounded gaps (Example~\ref{ex:alt}).
+Put $\N_0=\{0,1,\dots\}$, $\N=\{1,2,\dots\}$, and $X_S=\N_0\cup(-S)$ for $S\subset\N$. Our main result keeps all nonnegative integers and almost all negative ones.
+
+\begin{theorem}\label{thm:D}\lean{density\_one}
+For $j\ge0$ let $\lambda(j)=\lfloor\log_4(j+1)\rfloor$. Let $S$ be $\N$ without the numbers $s$ such that, for some $j$,
+\[ 100^j<s\le4\cdot100^j\quad\text{and}\quad -s\equiv j\pmod{2^{\lambda(j)}} .\]
+Then $S$ has natural density one, and $\N_0\cup(-S)$ has a good listing.
+\end{theorem}
+Near $100^j$ only one residue class modulo $2^{\lambda(j)}$ is thinned out, and $\lambda(j)\to\infty$. The proof needs only Section~\ref{sec:prelim} and Section~\ref{sec:D} up to the end of the proof of Theorem~\ref{thm:H}, a criterion from which Theorem~\ref{thm:D} follows.
+
+The other results concern general sets $V$.
+A \emph{ball} of level $k$ is a residue class $r+2^k\Z$ or the corresponding set $r+2^k\Zt$ of $2$-adic integers. We also call it a \emph{class}, or, when its two halves $r+2^{k+1}\Z$ and $r+2^k+2^{k+1}\Z$ matter, a \emph{node}.
+In Section~\ref{sec:M} we define \emph{fillable} sets $S$; roughly, there are arbitrarily large $K$ at which the 4APs that cross from $[-K,K]$ to the integers below $-K$ make no conflicting demands. Examples are the empty set; every $S$ with $S\cap(K,3K]=\emptyset$ for arbitrarily large $K$; and some sets with bounded gaps (Example~\ref{ex:alt}).
 
 \begin{definition}\label{def:base}
 Let $g=r+2^k\Z$ with $0\le r<2^k$, and $V_g=\{y\in\Z:r+2^ky\in V\}$. We call $g$ a \emph{base ball} of $V$ if there is a fillable $S$ with $V_g\subseteq X_S$ or $\{-1-y:y\in V_g\}\subseteq X_S$.
@@ -73,7 +82,7 @@ Since $0\le r<2^k$, the integers $y$ and $r+2^ky$ have the same sign, where $0$ 
 \begin{theorem}\label{thm:MC}\lean{theorem\_MC}
 Let $V\subset\Z$ be unbounded above. If all but countably many $z\in\Zt$ lie in a base ball of $V$, then $V$ has a good listing.
 \end{theorem}
-If $V$ is infinite and bounded above, apply the theorem to $\{-1-x:x\in V\}$. The conditions in different base balls are unrelated. A ball $g=r+2^k\Z$ is a base ball, for example, if for arbitrarily large $K$ no negative element of $V\cap g$ has absolute value in $(K,4K]$: with $K'=\lceil(K+r)/2^k\rceil$, no $y\in V_g$ satisfies $K'<-y\le3K'$ once $K\ge2r+3\cdot2^k$.
+By Theorem~\ref{thm:comb} below it is enough that $V$ is infinite. The conditions in different base balls are unrelated. A ball $g=r+2^k\Z$ is a base ball, for example, if for arbitrarily large $K$ no negative element of $V\cap g$ has absolute value in $(K,4K]$: with $K'=\lceil(K+r)/2^k\rceil$, no $y\in V_g$ satisfies $K'<-y\le3K'$ once $K\ge2r+3\cdot2^k$.
 
 \begin{corollary}\label{cor:C}\lean{theorem\_C}
 Let $V\subset\Z$ be unbounded above, and let $V_+$ and $V_-$ be its sets of nonnegative and of negative elements. If the closures of $V_+$ and $V_-$ in $\Zt$ have countable intersection, then $V$ has a good listing.
@@ -92,13 +101,7 @@ $\equiv n$, so $y\notin S_g$. So $S_g$ is fillable and every $g$ of level $k$ is
 $A_n/(2q)+(X-A_n)/q+1\le X/q$ numbers are missing, as $A_n\ge2q$, and for $3A_n<X\le A_{n+1}$ at most $5A_n/(2q)<X/q$.
 \end{proof}
 
-\begin{theorem}\label{thm:D}\lean{density\_one}
-For $j\ge0$ let $\lambda(j)=\lfloor\log_4(j+1)\rfloor$. Let $S$ be $\N$ without the numbers $s$ such that, for some $j$,
-\[ 100^j<s\le4\cdot100^j\quad\text{and}\quad -s\equiv j\pmod{2^{\lambda(j)}} .\]
-Then $S$ has natural density one, and $\N_0\cup(-S)$ has a good listing.
-\end{theorem}
-Near $100^j$ only one class modulo $2^{\lambda(j)}$ is thinned out, and $\lambda(j)\to\infty$. Theorem~\ref{thm:D} follows from a second criterion, Theorem~\ref{thm:H}, whose proof is independent of that of Theorem~\ref{thm:MC}. It is stronger than Corollary~\ref{cor:dens} as a statement about density, but
-Theorem~\ref{thm:MC} applies to sets that Theorem~\ref{thm:H} does not reach (Section~\ref{sec:limits}). The two criteria can be used side by side.
+Corollary~\ref{cor:dens} is weaker than Theorem~\ref{thm:D} as a statement about density, but Theorem~\ref{thm:MC} applies to sets that Theorem~\ref{thm:H} does not reach (Section~\ref{sec:limits}). The two criteria can be used side by side.
 
 \begin{theorem}\label{thm:comb}\lean{combined}
 Let $V\subset\Z$ be infinite. Suppose all but countably many $z\in\Zt$ lie in a ball $g$ with one of the following properties: $g$ is a base ball of $V$; or $V\cap g$, or its mirror image $\{-1-x:x\in V\cap g\}$, satisfies condition \textup{(H)} of Theorem~\ref{thm:H}. Then $V$ has a good listing.
@@ -115,12 +118,12 @@ Also, for every $r\geq0$, $\Z$ has such a listing in which these 4APs split only
 Problem \#195 remains open, and nothing here favours either answer. None of the results gives a good listing of $\Z$, or of any set that contains all but finitely many elements of a residue class (Section~\ref{sec:limits}).
 The following was known. Lopez \cite{Lopez} and Ledesma M\'arquez \cite{Ledesma} have good listings of sets of density one in $\Z$, and Geneson \cite{Gen26} of sets of lower symmetric density arbitrarily close to one; these constructions delete
 integers of both signs. A theorem of Ledesma M\'arquez (\texttt{half\_line\_dense}) gives a listing of $\Z$ whose monotone 4APs all start at negative integers, and these starts have lower density zero. Deleting them keeps all of $\N_0$ and leaves negative integers of
-upper density one. What is added here is natural density one with all of $\N_0$ kept, and criteria that can be checked for a given $V$. We found no earlier source for Theorems~\ref{thm:MC}, \ref{thm:D}, \ref{thm:comb} and \ref{thm:wall} or Corollary~\ref{cor:dens}
+upper density one. What is added here is natural density one with all of $\N_0$ kept, and criteria that can be checked for a given $V$. We found no earlier source for Theorems~\ref{thm:D}, \ref{thm:MC}, \ref{thm:comb} and \ref{thm:wall} or Corollary~\ref{cor:dens}
 (searches of 21 and 22 December 2026, not exhaustive). Section~\ref{sec:related} compares the methods.
 
 \subsection{How the statements were checked}\label{sec:labels}
 \begin{itemize}[nosep]
-\item \lean{name}: the statement is proved in Lean~4.14.0, core library only, without \texttt{sorry} and with no axioms beyond \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The files were recompiled for this draft; see Appendix~\ref{app:lean}.
+\item \lean{name}: the statement is proved in Lean~4.14.0, core library only, without \texttt{sorry} and with no axioms beyond \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The files were recompiled for this draft; see Appendix~\ref{app:lean}. For four statements the Lean theorem has a different form, described there: Lemmas~\ref{lem:game}(b), \ref{lem:node} and \ref{lem:branch} and Example~\ref{ex:alt}. For these the printed statement follows from the Lean files by a short argument that is itself \hand.
 \item \hand: there is a written proof but no machine check. Lemmas~\ref{lem:finite}, \ref{lem:N} and \ref{lem:path} are steps of printed proofs whose Lean versions are organised differently, so as printed they are also \hand.
 \end{itemize}
 The printed proofs follow the Lean proofs in outline but not line by line. That the Lean definitions mean what the text says was checked by reading, by the AI system only.
@@ -141,7 +144,7 @@ consecutive pairs split at the same node $h$ of level $k$, so
 \end{equation}
 We say that the 4AP splits at $h$. The same holds for 3-term progressions (3APs).
 
-\paragraph{Size.} The \emph{size} of an integer $x$ is $|x|$.
+\paragraph{Size.} The \emph{size} of an integer $x$ is $|x|$. In speaking of signs, batches and stages, ``positive'' and ``$+$'' include $0$.
 
 \paragraph{Tree orders.} Let $e$ assign to each node a \emph{first} child. The \emph{tree order} $<_e$ on $\Z$
 puts $x$ before $y$ if $x$ lies in the first child of the node where $x$ and $y$ split. It is a total order. By
@@ -161,7 +164,7 @@ closed under a rule of the form ``if $y$ is in the block, so are certain $x$ wit
 \item if $a\bef b\bef c$ are listed and $(a,b,c,d)$ is a 4AP of $V$, then $d$ is listed, and $d\bef c$.
 \end{enumerate}
 If the blocks exhaust $V$ and (I1) holds at every stage, the resulting listing is good. A
-second invariant (I2) records, for each node, which child must come first in the future.
+second invariant (I2) records, for each node, which child must come first in the future. They appear below as (M1), (M2) in Section~\ref{sec:M}, as (D1), (D2) in Section~\ref{sec:D} and as (W1), (W2) in Section~\ref{sec:C}.
 
 \section{The listing game}\label{sec:game}
 
@@ -169,14 +172,12 @@ The \emph{game} on a set $V\subset\Z$ is played by one player against requests. 
 elements of $V$ of sign $\sigma$ that contains every unlisted $x\in V$ of sign $\sigma$ with $|x|\le r$. He may add more. He wins if the list never contains a monotone 4AP. We call $V$ \emph{playable} if he has a winning strategy whichever sign starts, and
 a ball $g$ \emph{playable} (for $V$) if $V\cap g$ is playable.
 
-\begin{lemma}\label{lem:game}\lean{Playable.mono, playable\_base, good\_of\_playable}
-\textup{(a)} Subsets of playable sets are playable; so balls inside playable balls are playable. \textup{(b)} If $V_g$ or $\{-1-y:y\in V_g\}$ is playable, then $g$ is playable. \textup{(c)} A playable set that is unbounded above has a good listing.
+\begin{lemma}\label{lem:game}\lean{Playable.mono, playable\_base, good\_of\_playable'}
+\textup{(a)} Subsets of playable sets are playable; so balls inside playable balls are playable. \textup{(b)} If $V_g$ or $\{-1-y:y\in V_g\}$ is playable, then $g$ is playable. \textup{(c)} An infinite playable set has a good listing.
 \end{lemma}
 \begin{proof}
-(a) Play on the larger set and drop the elements outside the smaller one. (b) The map $y\mapsto r+2^ky$, $0\le r<2^k$, preserves signs and 4APs and does not decrease sizes, except that $y=-1$ may keep its size. The map $y\mapsto-1-y$ exchanges the signs, preserves 4APs and changes sizes by $1$. So a request $r$ on $g$ is answered by the request $r+1$ on $V_g$ or on its mirror image. (c) Request $1,2,3,\dots$ in turn.
+(a) Play on the larger set and drop the elements outside the smaller one. (b) The map $y\mapsto r+2^ky$, $0\le r<2^k$, preserves signs and 4APs and does not decrease sizes. The map $y\mapsto-1-y$ exchanges the signs, preserves 4APs and changes sizes by $1$. So a request $r$ on $g$ is answered by the request $r+1$ on $V_g$ or on its mirror image. (c) Request $1,2,3,\dots$ in turn.
 \end{proof}
-If $V$ is playable, infinite and bounded above, then $\{-1-x:x\in V\}$ is playable and unbounded above, so $V$ has a good listing as well.
-
 \subsection{One node}
 The two signs must have opposite preferences. For example, suppose both signs list even numbers before odd ones. Then $4\bef1$ and $-2\bef-5$, and if the two positive numbers come first, $(4,1,-2,-5)$ is monotone. If the negative numbers list odd before even, then $-5\bef-2$ and this 4AP is harmless.
 The next lemma says that opposite preferences at a node are enough if the preferred half is always listed far beyond the other one.
@@ -610,7 +611,7 @@ Base balls are playable by Proposition~\ref{prop:online} and Lemma~\ref{lem:game
 \end{proof}
 
 \section{Listings of $\Z$ that protect a countable set}\label{sec:C}
-Here we prove Theorem~\ref{thm:wall}. Theorem~\ref{thm:MC} cannot be used, since it gives no information about $V=\Z$; instead some 4APs are exempted. The method also gives a second proof of Corollary~\ref{cor:C}.
+This section is independent of the rest, except for Section~\ref{sec:prelim} and one step in the proof of Lemma~\ref{lem:finite}. Here we prove Theorem~\ref{thm:wall}. Theorem~\ref{thm:MC} cannot be used, since it gives no information about $V=\Z$; instead some 4APs are exempted. The method also gives a second proof of Corollary~\ref{cor:C}.
 Let $F$ be a set of nodes, the \emph{controlled} nodes, and let $p$ choose a child $p(h)$ of every $h\in F$. The nonnegative integers \emph{prefer} $p(h)$ and the negative ones the other child.
 
 \subsection{Tame sets of nodes}
@@ -767,11 +768,10 @@ every $g$. If $S\supseteq r_0+m\N$, let $2^j$ be the exact power of $2$ that div
 Proposition~\ref{prop:limM}. So the uncountably many points of $-r_0+2^j\Zt$ lie in no base ball.
 \end{proof}
 
-So Theorem~\ref{thm:D} is out of reach of Theorem~\ref{thm:MC}. In the other direction, (H) fails for $V=\N_0\cup\{-2^i:i\geq0\}$, to which Corollary~\ref{cor:C} applies: with $g=2^n\Z$ and $q=2^n$ we have $K(q,g)\ge3^{q-1}\ge2^n$, and $V_-\cap g$ has an element with size in $(K,4K]$ for every $K\ge2^n$. Neither criterion covers a set $V$ that contains almost all
-of a residue class. For such $V$, by Proposition~\ref{prop:equiv}, the question is equivalent to Problem \#195.
+So Theorem~\ref{thm:D} is out of reach of Theorem~\ref{thm:MC}. In the other direction, (H) fails for $V=\N_0\cup\{-2^i:i\geq0\}$, to which Corollary~\ref{cor:C} applies: with $g=2^n\Z$ and $q=2^n$ we have $K(q,g)\ge3^{q-1}\ge2^n$, and $V_-\cap g$ has an element with size in $(K,4K]$ for every $K\ge2^n$. Neither criterion, nor Theorem~\ref{thm:comb}, covers a set $V$ that contains almost all of a residue class. For such $V$, by Proposition~\ref{prop:equiv}, the question is equivalent to Problem \#195.
 
 \subsection{Deletions are forced}\label{sec:forced}
-All constructions in this paper add positive and negative elements to a class in turn, and record at each node which child each sign has to list first. We now show that for a class whose nonnegative elements are listed first this is impossible without deleted integers, and we measure how many are needed.
+The constructions behind Theorems~\ref{thm:MC} and \ref{thm:H} add positive and negative elements to a class in turn, and record at each node which child each sign has to list first. We now show that, under three conditions, which the construction of Theorem~\ref{thm:H} meets up to one element, a class whose nonnegative elements are listed first must have deleted integers, and we measure how many are needed.
 
 \begin{proposition}\label{prop:forced}\hand\ Let $\N_0\subseteq V\subset\Z$, let $C$ be a class modulo $2^n$ with children $C_0,C_1$, and let $K\ge2^{n+13}$. Consider a good listing of $V$ and a moment at which the following hold.
 \begin{enumerate}[nosep,label=\textup{(\alph*)}]
@@ -779,7 +779,7 @@ All constructions in this paper add positive and negative elements to a class in
 \item All elements of $V\cap C$ in $[-K,-K/2]$ are listed, and the listed negative elements of $C_1$ come before those of $C_0$.
 \item Let $a\bef b$ be listed elements of different children of $C$, and let $c=2b-a$ and $d=3b-2a$ be unlisted elements of $V$. If $c,d\ge0$ then $b\in C_1$, and if $c,d<0$ then $b\in C_0$.
 \end{enumerate}
-Then at least $K/(61\cdot2^n)$ integers of $C\cap[-5K,-K/2]$ do not belong to $V$. In particular the sum of $1/|z|$ over these integers $z$ is at least $2^{-n}/305$.
+Then at least $K/(21\cdot2^n)$ integers of $C\cap[-5K,-K/2]$ do not belong to $V$. In particular the sum of $1/|z|$ over these integers $z$ is at least $2^{-n}/105$.
 \end{proposition}
 \begin{proof}
 Let $m$ be the number of integers of $C\cap[-5K,-K/2]$ that are not in $V$, and let $R=V\cap C_1\cap[-K,-0.9K]$. For $b\in R$ put $c=2b-x$ and $d=3b-2x$. Then $c\in C_0$, $d\in C_1$, $K/2<|c|\le3K$ and $3K<|d|\le5K$. We claim that $c\notin V$ or $d\notin V$, unless $V\cap C_0\cap[-K,-K/2]$ is empty. Suppose $c,d\in V$, and let $b'\in V\cap C_0\cap[-K,-K/2]$.
@@ -787,18 +787,34 @@ Let $m$ be the number of integers of $C\cap[-5K,-K/2]$ that are not in $V$, and 
 First, $d$ is unlisted. Otherwise $d\bef b'$ by (b). Put $c'=2b'-d$ and $d'=3b'-2d$. Then $c'=|d|-2|b'|>K$ and $d'=c'+|d|-|b'|>c'$. So $c',d'$ are nonnegative elements of $V$, unlisted by (a), and $b'\in C_0$ contradicts (c).
 Now $b$ is listed by (b), and $x\bef b$ by (a). If $c$ is listed, then $b\bef c$ by (b), and $d$ is listed later, so $(x,b,c,d)$ is monotone, a contradiction. If $c$ is unlisted, then the pair $x\bef b$ with $b\in C_1$ contradicts (c). This proves the claim.
 
-If $V\cap C_0\cap[-K,-K/2]$ is empty, then $m\ge K/2^{n+2}-1$. Otherwise each $b\in R$ gives a missing $c$ or a missing $d$, and each missing integer arises at most once as a $c$ and at most once as a $d$. So $2m\ge|R|\ge0.1K/2^{n+1}-1-m$, that is, $m\ge K/(60\cdot2^n)-\frac13$. In both cases $m\ge K/(61\cdot2^n)$, because $K/2^n\ge2^{13}$. The last statement follows, since $|z|\le5K$.
+If $V\cap C_0\cap[-K,-K/2]$ is empty, then $m\ge K/2^{n+2}-1$. Otherwise each integer $b\in C_1\cap[-K,-0.9K]$ is itself missing from $V$, or gives a missing $c\in C_0$ or a missing $d\in C_1$ with $|d|>3K$. These missing integers are different for different $b$. So $m\ge0.1K/2^{n+1}-1$. In both cases $m\ge K/(21\cdot2^n)$, because $K/2^n\ge2^{13}$. The last statement follows, since $|z|\le5K$.
 \end{proof}
 
-In the proof of Theorem~\ref{thm:H}, with $\N_0\subseteq V$, this situation occurs in every class $C\in\mathcal H$ with $K=K_C$ large, at the moment when the first group of $C$ has just been listed, except that $C$ may contain one element listed earlier. (Here $C_1=E(C)$.) Such an element changes the count by a bounded number. The windows in (H) are the deletions that the proposition asks for. Each pair of consecutive
-stages meets $2^n$ classes modulo $2^n$, so it uses up a fixed amount of the sum of $1/|z|$ over the negative integers $z\notin V$. Hence this construction can work for $V\supseteq\N_0$ only if that sum diverges. For the set $S$ of Theorem~\ref{thm:D} it is of the order of $\sum_j2^{-\lambda(j)}$.
-A good listing of $\N_0\cup(-S)$ with $\sum_{s\in\N\setminus S}1/s<\infty$, and in particular one of $\Z$, has to be built in a different way: for example with states in which (c) fails and is repaired later, or with an order of the negative elements in which (b) fails. The proposition says nothing about whether such a listing exists.
+In the proof of Theorem~\ref{thm:H}, with $\N_0\subseteq V$, this situation occurs in the classes $C\in\mathcal H$ with $K=K_C\ge2^{n+13}$, at the moment when the first group of $C$ has just been listed, except that $C$ may contain one element listed earlier. (Here $C_1=E(C)$.) That element lies in $C_0$. If it is negative, the proof goes through with any other $b'$ (if there is none, then all but one of the integers of $C_0\cap[-K,-K/2]$ are missing, which is more than enough); it is not one of the numbers $c$ used there, as $|c|>K$.
+The windows in (H) are deletions of the kind that the proposition asks for: they make the second half of (c) empty, since $|a|,|b|\le K$ gives $|c|\le3K$.
+
+The next result does not depend on Proposition~\ref{prop:forced}. It shows that our criteria always need a divergent sum of deletions.
+
+\begin{corollary}\label{cor:diverge}\hand\ Let $\N_0\subseteq V\subset\Z$. If Theorem~\ref{thm:comb} applies to $V$, then $\sum1/|z|=\infty$, where $z$ runs over the negative integers not in $V$.
+\end{corollary}
+\begin{proof}
+Some ball $g=r+2^m\Z$, $0\le r<2^m$, has one of the properties in Theorem~\ref{thm:comb}, since $\Zt$ is uncountable.
+
+Suppose $V\cap g$ satisfies (H). Let $R\ge1$, and take $n\ge\max(R,m)$ and numbers $K(i,C)\geq R$ as in (H). Give the $2^{n-m}$ classes $C\subseteq g$ modulo $2^n$ different indices $i$. At least $2^{n-m}-n$ of these indices exceed $n$, and then $K=K(i,C)\ge3^{i-1}R\ge3^n\geq2^n$. For such a $C$ all integers of $C\cap[-4K,-K)$ are missing from $V$. There are at least $3K/2^n-1$ of them, and they contribute at least
+$(3K/2^n-1)/(4K)\ge2^{-n}/2$ to the sum. Different classes are disjoint, so together they contribute at least $(2^{n-m}-n)2^{-n}/2$, which is at least $2^{-m}/4$ if $R$ is large, and all these integers have size greater than $R$. As $R$ was arbitrary, the sum diverges.
+
+The mirror image of $V\cap g$ does not satisfy (H): it contains all negative integers of a class modulo $2^m$, and so for $n\geq m$ all negative integers of some class $C$ modulo $2^n$, among them one in the window of $K(2^n,C)\ge3^{2^n-1}\ge2^n$.
+
+Suppose $g$ is a base ball. As in the proof of Proposition~\ref{prop:limMC}, $V_g\subseteq X_{S'}$ with $S'$ satisfying (J). By the proof of Proposition~\ref{prop:limM}, for arbitrarily large $T$ at least $(2-\sqrt3-o(1))T$ integers of $[1,2T]$ are not in $S'$. At most $T/10$ of them are $\le T/10$, so for large such $T$ at least $T/10$ of them lie in $(T/10,2T]$, and these contribute at least $1/20$ to $\sum_{y\in\N\setminus S'}1/y$. Taking a sequence of such $T$, each more than $20$ times the one before, makes the intervals disjoint, so this sum diverges. For each such $y$ the integer $r-2^my$ is negative, not in $V$, and of size at most $2^my$. So the sum over the missing $z$ diverges as well.
+\end{proof}
+For the set $S$ of Theorem~\ref{thm:D} the sum over the deleted numbers up to $100^J$ is of the order of $\sum_{j<J}2^{-\lambda(j)}$.
+A good listing of $\N_0\cup(-S)$ with $\sum_{s\in\N\setminus S}1/s<\infty$, and in particular one of $\Z$, has to be found in a different way: for example with states in which (c) fails and is repaired later, with an order of the negative elements in which (b) fails, or with batches of both signs mixed so that (a) fails. The results of this section say nothing about whether such a listing exists.
 
 \section{Related work}\label{sec:related}
 The descriptions rest on reading by the AI system. The Lean projects of other authors were not compiled for this draft.
 \begin{itemize}[leftmargin=1.2em]\sloppy
 \item \textbf{Ho} \cite{Ho}, \textbf{Kohlmeyer and Kruer} \cite{KK}: the first good listings of the positive integers. Saturated blocks sorted by a binary tree order, with a preference stored at each node, are theirs. Proposition~\ref{prop:online} for $S=\emptyset$ is a form of their theorem.
-\item \textbf{Roma-Shem} \cite{RS} (Lean, and notes by hand): a listing of $\Z$ in which every monotone 4AP is mixed. Sections~\ref{sec:M} and \ref{sec:C} develop that method. His notes also contain the following (Lemma 11.2, by hand): if the nonnegative elements of a finite set are listed in a binary tree order and the negative ones in the opposite order, then no 4AP is
+\item \textbf{Roma-Shem} \cite{RS} (Lean, and notes by hand): a listing of $\Z$ in which every monotone 4AP is mixed; moreover, for each $K$, one in which all terms of these 4APs also lie outside $[-K,K]$. Sections~\ref{sec:M} and \ref{sec:C} develop that method. His notes also contain the following (Lemma 11.2, by hand): if the nonnegative elements of a finite set are listed in a binary tree order and the negative ones in the opposite order, then no 4AP is
 monotone, however the two signs are merged. Lemma~\ref{lem:node} is a version of this at one node for lists built in many batches; there the conditions (i) and (ii) replace the single order.
 \item \textbf{Ledesma M\'arquez} \cite{Ledesma} (Lean): the closest earlier work.
 \begin{itemize}[nosep]
@@ -814,6 +830,7 @@ finitely many negative first terms. We use it with two signs of opposite prefere
 \item \textbf{Lopez} \cite{Lopez} (partly Lean): good listings of sets of density one; listings of $\Z$ without monotone 4APs of difference not divisible by $2^t$ (a corollary of Geneson \cite[Section 5]{Gen26}, as Lopez notes; for positive integers due to Adenwalla \cite{Ade}, after LeSaulnier and Vijay \cite{LV} for odd differences); and bounds on how far a good listing of $\Z$
 must be from increasing order.
 \item \textbf{vincentmstark-spec} \cite{LTS} (16 December 2026): for any finite list of polynomial families of 4APs with nonconstant terms, a listing of $\Z$ with no monotone member of these families. The proof protects countably many $2$-adic branches one after another, which is close in spirit to Propositions~\ref{prop:kernel} and \ref{prop:tame}.
+\item \textbf{Rosales} \cite{Rosales}: for total orders of $\Z$ without monotone 3APs that compare $a,b$ as they compare $c,d$ in every 4AP and have a least element, lists that contain this element and are safe for the order cannot exhaust $\Z$.
 \item \textbf{timlantin} and \textbf{jgabel27} \cite{LTS} (28 and 30 November 2026): arguments that some preference rules which work for $\N_0$ cannot hold at all nodes for $\Z$. They explain why the two signs need different preferences.
 \item \textbf{Martini} \cite{Martini} (Lean): in every good listing of $\Z$, $\limsup_r T(r)/r\ge3.6563$, where $T(r)$ is the last position of an element of $[-r,r]$.
 \item \textbf{Feingold} \cite{Fe}: among other obstructions, Ho's listing is not the nonnegative part of a good listing of $\Z$.
@@ -823,13 +840,13 @@ must be from increasing order.
 
 \section{Questions}
 \begin{enumerate}[nosep]
-\item Does $\N_0\cup(-S)$ have a good listing for $S=\N\setminus\{k!+j:0\le j\le k\}$? This $S$ has density one and contains no infinite arithmetic progression, and the sum of $1/s$ over the deleted numbers converges. None of our criteria applies.
+\item Does $\N_0\cup(-S)$ have a good listing for $S=\N\setminus\{k!+j:0\le j\le k\}$? This $S$ has density one and contains no infinite arithmetic progression, and the sum of $1/s$ over the deleted numbers converges. None of our criteria applies (Corollary~\ref{cor:diverge}).
 \item Is $\Z$ playable?
 \end{enumerate}
 
 \appendix
 \section{The Lean files}\label{app:lean}
-The files use Lean 4.14.0 and its core library, not Mathlib. The namespace is \texttt{Gap}, except \texttt{Mixed} for Lemma~\ref{lem:node} and \texttt{NC} for the files \texttt{NodeThm} and \texttt{TheoremD}. The files are at \url{https://github.com/markprizmic1-source/preprints/tree/main/erdos-195-density-one}, together with a script that builds them all in about a minute.
+The files use Lean 4.14.0 and its core library, not Mathlib. The namespace is \texttt{Gap}, except \texttt{Mixed} for Lemma~\ref{lem:node}, \texttt{NC} for the files \texttt{NodeThm} and \texttt{TheoremD}, and \texttt{ND} for \texttt{DW0}, \texttt{DW} and the first part of \texttt{DP}. The files are at \url{https://github.com/markprizmic1-source/preprints/tree/main/erdos-195-density-one}, together with a script that builds them all in a few minutes and a file \texttt{SHA256SUMS}.
 \begin{center}\small
 \begin{tabular}{@{}lll@{}}
 \toprule
@@ -842,17 +859,19 @@ Theorem~\ref{thm:H} & \texttt{theoremD} & \texttt{TheoremD}\\
 Theorem~\ref{thm:comb} & \texttt{combined} & \texttt{Combined}\\
 Proposition~\ref{prop:Dgame} & \texttt{playable\_D}, \texttt{playable\_D'} & \texttt{DP}\\
 Theorem~\ref{thm:wall} & \texttt{wall}, \texttt{wall\_ones} & \texttt{NodeThm}\\
-Lemma~\ref{lem:game} & \texttt{Playable.mono}, \texttt{playable\_affine}, \texttt{good\_of\_playable} & \texttt{Game}\\
+Lemma~\ref{lem:game} & \texttt{Playable.mono}, \texttt{playable\_affine} & \texttt{Game}\\
+ & \texttt{good\_of\_playable'} & \texttt{Combined}\\
  & \texttt{playable\_base} & \texttt{MC}\\
 Lemma~\ref{lem:node} & \texttt{mixed} & \texttt{Mixed}\\
 Lemma~\ref{lem:branch} & \texttt{chain} & \texttt{Chain}\\
 Proposition~\ref{prop:kernel} & \texttt{kernel} & \texttt{MC}\\
 Proposition~\ref{prop:online} & \texttt{playable\_M} & \texttt{Online}\\
+Definition~\ref{def:fill}, compactness & \texttt{uniform\_of\_badEmpty} & \texttt{ThmMCor}\\
 Corollary~\ref{cor:Gstar} & \texttt{mtype\_of\_good}, \texttt{mtype\_three} & \texttt{MC}\\
 Example~\ref{ex:alt} & \texttt{alternating\_blocks}, \texttt{alt\_gaps} & \texttt{ThmMCor}\\
 Lemmas~\ref{lem:chain}, \ref{lem:split}, Proposition~\ref{prop:tame} & \texttt{tame\_chain}, \texttt{tame\_join}, \texttt{tame\_split}, & \texttt{NodeThm}\\
  & \texttt{tame\_F}, \texttt{tame\_countable} & \\
-Theorem~\ref{thm:N} & \texttt{theoremC2} & \texttt{NodeThm}\\
+Theorem~\ref{thm:N} & \texttt{theoremN}, \texttt{finCl\_of\_tame}, \texttt{theoremC2} & \texttt{NodeThm}\\
 Section~\ref{sec:limits}, Remark~\ref{rem:Mcount} & none & \\
 \bottomrule
 \end{tabular}
@@ -862,7 +881,7 @@ Section~\ref{sec:limits}, Remark~\ref{rem:Mcount} & none & \\
 A point of $\Zt$ is a sequence \texttt{z : Nat → Int} with $z_{k+1}\equiv z_k\pmod{2^k}$ (\texttt{Coh}). In \texttt{theorem\_MC} the countable set is given as a sequence of points. \texttt{MType S} is ``fillable'', with the second condition in the pointwise form \texttt{BadEmpty}. \texttt{BaseBall V k c} is Definition~\ref{def:base} for the class of
 $c$ modulo $2^k$. \texttt{Playable V} says that there is a family of winning positions closed under all requests and containing the empty list for both signs. The theorem \texttt{alternating\_blocks} states the good listing of $X_S$; its proof verifies that $S$ is fillable.
 
-Some Lean statements differ in form from the printed ones. \texttt{mixed} is stated for a set all of whose elements carry a batch number, and concludes only $d\bef c$; the version for a list under construction, in which $d$ is also shown to be listed, is the one used inside \texttt{chain}. \texttt{chain} is stated for $k_0=0$; the general case of
+Some Lean statements differ in form from the printed ones. \texttt{theorem\_C} assumes that all but countably many $z$ have a ball on which $V$ has one sign; this is the condition on closures in Corollary~\ref{cor:C}. \texttt{mixed} is stated for a set all of whose elements carry a batch number, and concludes only $d\bef c$; the version for a list under construction, in which $d$ is also shown to be listed, is the one used inside \texttt{chain}. \texttt{chain} is stated for $k_0=0$; the general case of
 Lemma~\ref{lem:branch} is this statement for $V\cap h_{k_0}$. Lemma~\ref{lem:game}(b) is proved inside \texttt{playable\_base} from the general transport lemma \texttt{playable\_affine}. Tameness (Section~\ref{sec:C}) is stated in Lean with one bound for all $O$, $U$ and starting sets below a given bound; this is equivalent, because only finitely many cases occur
 below each bound. In \texttt{density\_one}, ``density one'' reads: for every $k$ and all large $X$ at most $X/2^k$ of the numbers $1,\dots,X$ are missing from $S$. In \texttt{combined}, condition (H) is \texttt{Windows}, with $i$ running from $0$ to $2^n-1$; \texttt{HypH} in \texttt{TheoremD} is the same condition. The Lean proof of \texttt{theoremD} uses the same construction as Section~\ref{sec:D}, with other bookkeeping.
 
@@ -903,12 +922,13 @@ at \emph{Left to Solve}, \url{https://lefttosolve.com/p/Erdos195.erdos_195}. Som
 doi:10.5281/zenodo.25447486; later waves at \url{https://github.com/AbrahamCete/erdos-195-lean}.
 \bibitem{LV} T.~D. LeSaulnier, S. Vijay, \emph{On permutations avoiding arithmetic progressions}, Discrete Math. 311 (2011), 205--207; arXiv:1004.1740.
 \bibitem{Lopez} A. Lopez, with Claude (Anthropic), \emph{Monotone arithmetic progressions in lists of the
-integers}, draft of 12 November 2026, \url{https://github.com/Alex-lop/erdos-195-197-paper} (commit
+integers}, draft of 12 November 2026, with addenda of 16 November 2026, \url{https://github.com/Alex-lop/erdos-195-197-paper} (commit
 \texttt{9faf749f}).
 \bibitem{Martini} N.~F. Martini, \emph{Erd\H{o}s Problem \#195: rank-growth lower bounds for monotone 4-AP-free
 permutations of $\Z$}, version 1.1.0, 17 December 2026, \url{https://github.com/rolottr/erdos-195-rank-growth}.
 \bibitem{RS} Roma-Shem (GitHub account name; no other name is given) and Claude (Anthropic), \emph{erdos-195-partial-results}, not peer-reviewed, November 2026,
 \url{https://github.com/Roma-Shem/erdos-195-partial-results} (commit \texttt{6faddd71}).
+\bibitem{Rosales} I. Rosales, submission on Erd\H{o}s \#195, \emph{Erd\H{o}s Problem a Day}, 20 December 2026, \url{https://www.erdosproblemaday.com/submission/pvdzm4}.
 \bibitem{Thompson} W. Thompson, \emph{Avoiding four-term progressions from finitely many starts},
 arXiv:2609.13350 (2026).
 \end{thebibliography}

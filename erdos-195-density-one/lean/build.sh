@@ -1,6 +1,6 @@
 #!/bin/bash
 # Checks every file with Lean 4.14.0 (core library only, no Mathlib). Needs `lean` on the PATH (elan reads lean-toolchain).
-# Takes about a minute and 1 GB of memory. Prints the axioms each main theorem depends on.
+# Takes a few minutes and 1 GB of memory. Prints the axioms each main theorem depends on.
 set -e
 cd "$(dirname "$0")"; mkdir -p build; export LEAN_PATH="$PWD/build"
 LEAN=${LEAN:-lean}
