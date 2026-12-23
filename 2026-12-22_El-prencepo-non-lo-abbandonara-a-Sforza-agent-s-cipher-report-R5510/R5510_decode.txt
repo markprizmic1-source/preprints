@@ -1,0 +1,46 @@
+L01 llustrissime dux messer mariano da monte deldonaco
+L02 della marca consiglieri et magestro [rationale] [·] [è venuto domino …]
+L03 [… ocupato(?) e de duy castella de Iohanni de Orlando da Roma, li forono concedute]
+L04 [in que… stado da papa Martino, et stato con meco duy dì :] et dalui o sentite
+L05 molte cose
+L06 dice [el vescovo de] marsilia ambasciatore [·] ad uenetia [haveva]
+L07 [… vescovato] che li uenitiani [l'anno gratiose veduto . e] [che]con loro t?ro-
+L08 ua [bono] fondamento [e speranza tra tutto] qullo p?erche era andato
+L09 dice elduca de seesse [haveva facto] capit?uli col figlolo [·] [e da]
+L10 [octo dì in qua] uno cancillieri [del] decto duca de s?es?s?e [essere stato]
+L11 ad marsilia [al] [·] [al quale à] facto homagio [e lo] [·] [la] confer-
+L12 mati li capitoli [la …] fact?i el figlolo [è mandato] alduca de
+L13 sesse [uno] gentile homo s?uo famiglo chiamato lo c?e?c?c?go scu-
+L14 deri de scoderia [Adomandandolo se lui haveva veduto] decto cancil-
+L15 lieri [dice de no : perché stava] ad {…} aquis [dove tengono] la cor-
+L16 te [ma] [che] e certo [che] [così è publicato fra] [·] loro del consiglo
+L17 scriuo quello che seno e?icc?d?ia alla mages?ta uostra tenerme
+L18 secreto [acciò non sia] p?erioloso ad mei fratelli [sonno] in lo ter-
+L19 me ??aliis signis [vedrete] sie uero
+L20 dice ancora [da dicto] di in qua elsignor?e e?igie
+L21 [era mandato] quello suo cancelleri [che]i? e?s?tato [molte altre volte]
+L22 [… e .] qullo [che] ce trouai [io quando fui] ad aquis [del mese di iugno]
+L23 [como altre volte] scri?psi.
+L24 dice [essere] {…} cert?is?s?imo elconte iacouo [essere ad]
+L25 petitione [del] [·] [et così de qua è notorio, et inter alia] capitula e che
+L26 li promectono darli [tutta la] signoria [haveva] nel reame la signo-
+L27 ria uostra [che] per mogle la figlola [·] [per fino al presente . dice] [·] ha hauuti
+L28 trentadui milia ducati
+L29 dice [·] [parola affectuosa] del princepe de taranto et fidarse de lui
+L30 [più che de homo che viva(?) e comendalo grandemente . e] excusalo [che] [per altre volte s'è]
+L31 [trovato] ad cacciarlo del reame [ne] ha hauuta. [cagione] per la guerra
+L32 [li] fe la regina iouanna [e] lo ree? loisi [suo fradello] [e] non per
+L33 nimicitia [habea] con? cas?a [·]de francia [e] dice [·] [essere certissimo]
+L34 [che] [may] el prencepo non lo abban- donara ne? se concodiara con
+L35 la sgnoria uostra [Datum ut in alia]
+
+groups 217
+signs 986
+letter signs 964
+clear passages 59
+word signs 20
+doubtful signs 32
+line-end hyphens 8
+struck passages 2
+signs without a value 2
+sign types 44
