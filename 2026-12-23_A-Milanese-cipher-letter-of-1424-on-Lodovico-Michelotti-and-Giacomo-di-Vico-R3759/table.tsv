@@ -1,0 +1,159 @@
+# Sign values used for R3759. sign: my label (the labels of my transcription of Gabbrielli's key 4, adapted to this hand).
+# source: K = Gabbrielli's key 4 "Zaninus et Conradinus" (ASF, Chiavi delle cifre ... Dieci di Balia vol. 1; DECODE R5690); K3 = his key 3 "Johannes" (R5689);
+#   L = found in this letter; - = no value (per-place readings, if any, are in transcription.tsv). uses: occurrences in lines 1-42.
+sign	value	source	uses	note
++6	ri	L	5	perhaps the table's sigma with a cross (ri)
++7	pos	K	3	
+-	g	K	9	
+-.	o	K	29	
+-..	ro	K	5	
+-6	am	K	1	
+-6+	ri	K	1	
+-6?		-	1	not read
+-;	sa	K	2	
+-c	rat	K	2	
+-o	bit	K	3	
+-p	fa	L	3	
+.1.		-	2	read here as: ru, vi
+.i.	ru	K	3	
+/	t	L	28	a slash; perhaps the table's 1
+//	r	K	5	
+1	t	K	19	
+2p	bis	K	5	
+3	u	K	17	
+4	ad	K	11	
+6	o	K	17	
+7	e	K	14	
+8	quam	K	6	
+9	u	K	39	also c and n at many places (look-alike signs)
+99	h	K	12	
+999	ccc	L	3	the numeral ccc
+:.	pec	K	4	
+:Z:	ce	K	5	
+a	a	L	1	
+aa	na	K	2	
+aaaa	nos	K	5	
+aa°	for	K	1	
+alpha	li	K	10	
+att	ris	K	4	
+b	l	K	1	
+b-		-	1	not read
+b3?	le	K	1	
+bb	qui	K	10	
+box	b	K	6	
+box+	lu	K	15	
+box-	lo	K	4	
+c	c	L	1	
+ciot	ne	K	18	
+ciota	tro	K	4	
+cul	de	K	19	
+d	u	K	33	
+d'		-	1	not read
+d8	o	L	2	doubtful; read re in L15
+Delta	ma	K	5	
+delta/	uit	K	1	
+dla	dictus	K	5	dictus (decoy)
+dlal		C	10	code word, not read
+dlauj		C	1	code word, not read
+f	da	K	5	
+f.		-	1	not read
+ff	pe	K	1	
+ffo	ret	K3	9	key 3 reading; key 4 has a doubtful value
+fir	ia	L	10	f with a crossbar + ir; also es and us at some places
+f°	ui	K	20	
+g+	po	K	4	
+Gi	cre	K	2	
+go	fac	K3	2	key 3 value (key 4: vel)
+gp		-	1	read here as: gen
+gul		-	1	not read
+H	ca	K	3	
+h	i	K	71	also re and t (see k)
+hec	ten	K	1	
+hic	tem	K	1	
+hir	dum	K	2	
+hoc	tel	K	2	
+h~	i	L	3	h with a stray stroke from the line above
+H°	fu	K	2	
+Ibeam	bus	K	15	
+Ibeam?	bus	K	1	
+iii	a	K	8	
+k	re	K	29	k and h look alike in this hand: also i and t
+lambda	fe	K	4	
+lll	tam	K	4	
+lvij?	te	K	1	
+lxiiij°	tor	K	2	
+lxij	to	K	6	
+lxl		-	1	read here as: ga
+lxuj		-	1	read here as: ri
+lxviij	tur	K	4	
+lxvj	tu	K	20	
+M	uo	K	2	
+n	u	L	4	doubtful (an n-like sign); read cur in L40
+n.	que	K	13	
+neg	nit	K	1	
+o	et	K	29	
+o_	gent	K	4	
+oo	d	K	54	
+ooo_	re	K	4	
+p	fa	K	58	also s and ex at some places
+p-	ci	K	15	
+pau	ut	K	5	
+perp	nu	K	2	
+phi	m	K	55	
+phi+	ber	K	1	
+phi-	non	K	5	
+pp	a	K	18	
+ppp	be	K	4	
+ps	s	K	15	
+p°		-	1	read here as: s
+Q	e	K	13	
+q9	c	K	53	also u and n at some places
+qp	uti	L	2	ligature of 9 and S°
+r	r	L	1	
+rc	p	K	4	
+rc-	per	K	9	
+rit	sub	K	6	
+S	a	K	16	
+S-	res	K	5	
+sel	pro	K	11	
+Si		-	1	read here as: la
+si	si	K	13	xviiij with a ring
+Sib		-	1	not read
+sic	men	K	1	
+sig	am	K	3	
+sir	es	K	1	
+Sla	papa	K	4	Papa (decoy)
+Slaf	pape	K	1	Papa (decoy)
+SS	fi	L	3	
+su	su	K	4	xxiiij with a ring
+S°	ti	K	18	
+ta	ta	L	24	the numeral xviiij without a ring; with the ring it is si
+ter	no	K	13	
+theta	le	K	1	Gabbrielli writes le; I first took it for la
+tt		-	1	read here as: gi
+u	f	K	7	
+u-		-	1	not read
+u_	pre	K	11	
+ut	ut	L	1	
+u°		-	1	read here as: f
+V	fer	K	5	
+VB	ni	K	12	
+w	q	K	5	
+x	e	K	27	
+x/	cum	K	2	
+XI	se	K	11	
+xiiij	mi	K	10	
+xlviij	mus	K	1	
+xviiij°		-	1	read here as: si
+XX	qua	K	1	
+xxiiij	su	L	5	xxiiij without the ring; with it (label su) the table has su
+xxviij		-	1	no value
+x°	dominus	L	16	also con, cum, com (two signs that I cannot tell apart?); dominus/domino only before names
+y	es	K	13	read in at most places (the table has es)
+z	ad	K	8	
+z:	ce	K	2	
+~	o	K	30	
+~.	ter	K	8	
+·X·		-	1	not read
+÷	quas	K	5	
+€		-	1	not read

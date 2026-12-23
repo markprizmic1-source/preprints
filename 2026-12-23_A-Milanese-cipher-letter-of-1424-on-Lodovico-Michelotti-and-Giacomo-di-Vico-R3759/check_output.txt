@@ -1,0 +1,27 @@
+checks: word rule ok, words from letters ok, read flags ok
+
+signs in lines 1-42: 1337
+read: 1143 (85.5%)   not read: 194
+read before the last pass: 1000 (74.8%)
+first counted as read in the last pass: 146   counted before, not now: 3
+
+src                                                 signs   read
+K    Gabbrielli's key 4                               999    858
+K3   Gabbrielli's key 3                                 5      4
+L    value found in this letter                        96     72
+P    reading of one place (before the last pass)      152    147
+M    reading of one place (last pass)                  65     62
+C    code word                                         11      0
+U    sign with no value                                 9      0
+     all                                             1337   1143
+value from Gabbrielli's keys (K, K3): 1004 signs, 862 read
+readings of one place (P, M): 217 signs, 209 read
+
+code words: {'dlal': 10, 'dlauj': 1}
+signs with no value: [('-6?', 'L8'), ('Sib', 'L13'), ('b-', 'L6'), ("d'", 'L26'), ('f.', 'L25'), ('gul', 'L11'), ('u-', 'L14'), ('·X·', 'L20'), ('€', 'L10')]
+distinct sign labels used: 155
+table entries: 155   by source: {'-': 19, 'C': 2, 'K': 115, 'K3': 2, 'L': 17}
+words: 530   accepted: 401
+
+per line (read / signs, read before the last pass):
+L1:21/28(21) L2:33/34(25) L3:27/31(22) L4:21/27(21) L5:27/29(22) L6:20/28(18) L7:31/33(24) L8:24/35(16) L9:23/29(20) L10:29/34(17) L11:27/34(27) L12:25/34(25) L13:31/34(28) L14:29/36(29) L15:30/37(25) L16:29/30(29) L17:30/31(27) L18:28/34(18) L19:24/31(17) L20:27/30(27) L21:13/15(9) L22:24/28(24) L23:30/33(21) L24:24/27(24) L25:18/27(18) L26:28/32(28) L27:32/32(27) L28:34/34(34) L29:23/36(24) L30:32/33(27) L31:34/34(33) L32:29/33(24) L33:29/32(25) L34:28/34(25) L35:23/35(23) L36:32/35(31) L37:16/32(16) L38:29/30(24) L39:32/35(20) L40:34/34(30) L41:30/33(24) L42:33/34(31)

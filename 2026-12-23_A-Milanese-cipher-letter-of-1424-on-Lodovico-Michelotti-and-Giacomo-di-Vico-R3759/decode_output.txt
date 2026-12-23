@@ -1,0 +1,89 @@
+== Part 1: each sign, line by line
+L0   {Dilecte noster.}
+L1   u e nit ad nos h a ru m la* tor no mi ne t u ti lu s s ut ta f i c ia cum tu
+L2   lu d o ui ci de mi c h e lo ti s sub se cre to no bis i e i u* s* q u* o* d lu d o* u i* c
+L3   u* s* [DLAL] tam i a pre ma ni bus h a bet* qui bus cre d i* t et s pe* rat pre ta e e s ta tu m
+L4   ci ui ta ti* s per u ta re tur* na le pos se e o que ci ui ta tem de pape ma ni bus a
+L5   u fer re* que si* da* su c* ce de re o u ti e et c* o* m o da for et pro no bis et s ta
+L6   tu no s tro et pro q uti u d i fa <b-> ni non d u bit a mus a te mi rat quam a n* o*
+L7   bis i n* tel li gi* ad se ru i* t que i d e m t uti lu s* dictus dominus lu d o ui c u s [DLAL] non d ad
+L8   <-6?> et ad e am* per fi* ci* e* n* d am* i m su f fi* ce re* e qui te* s ccc u et ret u et i t u d i que
+L9   fa re o d o mi no nos tro papa sub ve* n* ti o ne m [DLAL] e que t u m ccc et f* lo re* no
+L10  ru m non d a u r i pro s* ti pe* n* d i o pe* d i* tu* m d per u nu m m men se m es <€> que m
+L11  quam b t <gul> tu ne g o ti* u m ad e f fe c t u m per d u ci a u u re ia sa* n* c* ti ta te*
+L12  g r a ti o s* u m i q e si* o res po n* s* u m ut ca pre be n* d a m e t* ia m o d i
+L13  sub u e n* ti* o ne m tam e qui t u m quam pe c* u ni e no dominus <Sib> t u am ia pro vi* d e n* s* [DLAL]
+L14  lu d o u i c u s i qui i re gent* i bus ad h a n* c* in* pre s* i* am pro <u-> e u tu i fa in* ter ri s*
+L15  e c* le s* i e re c e p t u m fa h non i s* u a s* re d pro r su s* re* c u sa re* ad se i u fa
+L16  ta es con* ()* ten ta ri et se da t u ru* m o* pe* ra* m ut in* ter ri s i* a c o b i de
+L17  ui c* o re* ce p* t u m h a be ret si ad h o c ad tu es ta qui i* a c* o bus re* qui si*
+L18  tu s* e t* ia m o d re gent i* bus re* ce p t u m da re* i nu i* t ad ()* qui si ti o ne m pre d
+L19  i c* ti papa ui de tur* ta ia d re u u to lu d o ui c o res po n* d i* s* se dictus quam d o
+L20  <·X·> que sub no mi ne nos tro et tam quam gent es no s* bus pro fi ci fa ce re* n* tur* r e ce p tu m
+L21  in* su i fa ter ris g i* s* de m non ne ga* re {Igitur his attentis volumus quod omni postposita dilatione}
+L22  dominus d i c to l u d o ui c o tu i per i ad ui de ad que si t a ia [DLAL] o e
+L23  u* m ad nos dominus e t ia m o d re com* i* s* si o ne mi s* su s* fu i* t et si pre d i c t a
+L24  ut pre fer tur in* fa c to ta o que ta e a que lu d o ui c u s [DLAL] pro per u si
+L25  ni s* ta tu fa e uit si o ne pre ma ni bus h a bet* et si* ta li ter f o u <f.> ta
+L26  ta dictus <d'> re o si mi li ter ad e f fe c t u m d u* ci pos set* et qua li ter qui bus a m o d
+L27  i s* lo cum* h a bit u ra* u ta a u d i* e n* d o in* tel li gen* d* o et ma tur e po n* de
+L28  ra* n* d o t o tu m ne g o ti u m cum* ra* ti* o ni bus res pec ti* bus ca u* si s* et m o ti ui s*
+L29  que e i de m lu d o ui c o c u i et in* ca su q u o i per re ad d i* c t u* m t g e lu m
+L30  de pre d i c ti* s* no bis re* fe re* n* d i s* c e o de m lu d o ui c o com* i s* si o ne
+L31  m h a b u i* s* se et e a de m i* p sa ut pre fer tur in* fa c t o con* si s* t e re* com* pre h
+L32  e n* da s* que re* s* pec tu s* et m o* ti uo d i* c ti lu d o ui ci u re ta mi li a na e et
+L33  ne g o ci u m fa ci li ter pos se et s* [DLAL] s* i* mi li con* i e c tur a de be re* b dominus s* o
+L34  r ti ri et e f fe c t u m uo da fa cum* de li ber a ti o ne [DLAL] lu d o ui ci ad papa et ad o d
+L35  [DLAL] o per e ris pro ui ri bus et in* s* t e s* ut pro e re ia m o et t tu re fu c t u fa ne g o ci
+L36  o fac i* t e i de m lu d o ui c o sub u e n* ti o ne s e qui t u m et pec u ni e ci ce i
+L37  i qui si i et si i [xxviij] fac t t to u u u es fa tu fa no bis tor cum t e dominus i* a c o b o
+L38  de ui c o dictus gent i bus [DLAL] tam quam no s* t* ri* s* gent i bus et no mi ne nos tro pro fi ci s* c
+L39  e n* ti bus i et d u c t u m in* su i s ter ris ex* h i* be a ad q u o d e ta su se fi po tue*
+L40  ris u n* a cum* d i c to lu d o ui c o h* u i* us* ne g o ci i ex* pe* d i ci o ne m cur* a
+L41  re* que m ad m o dum am am ui de ret i s* ex* pe* d i* re* u b i [DLAUJ] papa de s* u m ma pec u ni e
+L42  se g ra* v* a re in* s* t e s* dictus sub u e ni re* ve* li t o dum de f lo re* ()* ni s* a u ri m ccc
+
+== Part 2: the reading as words (CAPITALS: not accepted)
+L0   {Dilecte noster.}
+L1   uenit ad nos harum lator nomine tutilus S ut TA FICI a cum TU
+L2   ludouici de michelotis sub secreto nobis I eius quod ludouicus
+L3   [DLAL] tam IA premanibus habet quibus credit et sperat PR et a e est a tum
+L4   ciuitatis per UTARE TU R N ALE posse eoque ciuitatem de pape manibus auferre
+L5   que si DA succedere O uti e et comoda foret pro nobis et statu
+L6   nostro et proq ut IU DI F a <b-> NI non dubitamus a te mira T quam a nobis
+L7   intelligi adseruitque idem tutilus dictus dominus ludouicus [DLAL] non D ad
+L8   <-6?> et ad eam perficiendam IM sufficere equites ccc U et RE TU et I TU DI que
+L9   F a REO domino nostro papa subuentionem [DLAL] e que TU mccc et florenorum
+L10  non D auri pro stipendio peditum D per unum M mensem ES <€> quemquam
+L11  B T <gul> TU negotium ad effectum perduci AU U rei a sanctitate
+L12  gratiosum I Q ES IO responsum ut C a prebendam etiam ODI
+L13  subuentionem tam equitum quam pecunie NO dominus <Sib> tua mi a prouidens [DLAL]
+L14  ludouicus I qui IRE gentibus ad hanc inpresiam pro <u-> EU tui F a in terris
+L15  eclesie receptum F AH non I suas RE D prorsus recusare ad se IU fata
+L16  ES contentari et se daturum operam ut in terris iacobi de
+L17  uico receptum haberet si ad hoc ad TU est a qui iacobus requisitus
+L18  etiam O D RE gentibus receptum dare in UI T adquisitionem predicti
+L19  papa uidetur TA I ad RE U ut O ludouico respondisse dictus quam DO
+L20  <·X·> que sub nomine nostro et tamquam gentes nos B U S profici facerent U R receptum
+L21  in sui F a terris G isdem non negare {Igitur his attentis volumus quod omni postposita dilatione}
+L22  dominus dicto ludouico tui peri ad uide ad que sit AI a [DLAL] O eum
+L23  ad nos dominus etiam O D RE comissione missus fuit etsi predicta
+L24  ut prefertur in fac tota O que TA eaque ludouicus [DLAL] pro perusini
+L25  statu F AEUI T si O ne premanibus habet etsi taliter F OU <f.> TATA
+L26  dictus <d'> REO similiter ad effectum duci posset et qualiter quibus a modis
+L27  locum habitura ut a audiendo intelligendo et mature ponderando
+L28  totum negotium cum rationibus respectibus causis et motiuis
+L29  que eidem ludouico cui et in casu quoi per RE ADDICTUM T GELU M
+L30  de predictis nobis referendis C eodem ludouico comissionem
+L31  habuisse et eadem ipsa ut prefertur in facto consistere comprehendas
+L32  que respectus et motiuo dicti ludouici U RE tam ILI an a e et
+L33  negocium faciliter posse et S [DLAL] simili coniectura debere B dominus sortiri
+L34  et effectum U O DA F a cum deliberatione [DLAL] ludouici ad papa et ad O D
+L35  [DLAL] opereris pro uiribus et instes ut pro e rei AMO et T TU RE FU C TU F a negocio
+L36  facit eidem ludouico subuentiones equitum et pecunie CI CEII
+L37  quis II etsi I [xxviij] fac TTTOUUUESFATUFA nobis TO R cum te dominus iacobo
+L38  de uico dictus gentibus [DLAL] tamquam nostris gentibus et nomine nostro proficiscentibus
+L39  I et ductum in suis terris exhibea ad quod etas U se FI potueris
+L40  una cum dicto ludouico huius negocii expedicionem curare
+L41  quemadmodum AMA M uideret is expedire ubi [DLAUJ] papa de summa pecunie
+L42  se grauare instes dictus subuenire uelit O dum de florenis auri mccc
