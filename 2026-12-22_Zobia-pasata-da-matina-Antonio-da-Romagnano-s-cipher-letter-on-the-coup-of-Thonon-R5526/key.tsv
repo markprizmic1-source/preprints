@@ -1,0 +1,169 @@
+# Key: Cremona, Biblioteca Statale, ms. Albertoni 97, f. 123v (DECODE R2853, image P133, left page): "Mediolani die xvij (or xxvij) Maij 1462. Cum d. Antonio de Ro(ma)no" [raised -no]
+# read sign by sign at 4x to 10x on 22 Dec 2026. plain<TAB>sign<TAB>note
+# b-family: b plain; b- tail to the right; B bar to the right at the top of the ascender; bX ascender crossed; b+ tail crossed; ba bc bo b7 the letter/figure joined to the tail;
+#   B+ Ba Be Bo Bp top bar with cross, a, e, o, looped p; b' b, tail with a dot above / below; b^x raised letter over the tail; b1 tail with one tick up; bT one tick down;
+#   bII two ticks down; bW two ticks up; B= two bars at the top; B7 top bar with a 7-like end; b/ tail with a slash; bp looped p; b+o cross and o; b.a b.e b.i small letter set beside the b, no tail;
+#   bn bm; bb; BB two b's under one bar; bb' second b with a hook; bz (b with 2); bY b with a stem going down; bs bf bd bg.
+# signs of the sheet that do not occur in the letter keep short descriptive labels (for example bq1, bq2 = the two signs for the letter q; qa, qi ... = double-letter signs); they are given for completeness and were not needed to read the letter
+a	b
+a	b-
+a	B
+b	bX
+b	b+
+c	ba
+c	bc
+d	bo
+d	b7
+e	B+
+e	Ba
+e	Be
+f	Bo
+f	Bp
+g	b'
+g	b,
+h	b^a
+h	b^c
+i	b^o
+i	b^u
+i	b^i
+l	b1
+l	bT
+m	bII
+m	bW
+n	B=
+n	B7
+o	b/
+o	bp
+o	b+o
+p	b.a
+p	b.e
+p	b.i
+q	bq1
+q	bq2
+r	bn
+r	bm
+s	bb
+s	BB
+t	bb'
+t	bz
+u	bY
+u	b^z
+u	b^d
+x	bs
+x	bf
+z	bd
+z	bg
+qua	q	on the sheet a figure like 7; in the letter a plain q
+que	q_
+qui	q^a
+che	q^e
+perche	qp_
+como	qp
+quando	qp~
+non	q^o
+la Signoria Vostra	q^u
+la Signoria sua	q^i
+nuy	q__
+vuy	q-
+bb	qa
+cc	qc
+dd	qi
+ff	qII
+ll	qW
+mm	q1
+nn	qT
+pp	qo
+rr	qp&
+ss	q+
+tt	q7
+ab	p
+ac	p^a
+ad	p^e
+af	p^c
+ag	p^o
+al	p^u
+am	p-
+an	p7
+ap	p+
+ar	pp
+as	p/
+at	pa
+au	pc
+ax	pi
+eb	pu
+ec	po
+ed	p+o
+ef	p1
+eg	pT
+el	pW
+em	pII
+en	p+a
+ep	p+e
+er	p+u
+es	p-^a
+et	p-^e
+eu	p-^i
+ex	p-^o
+ib	L
+ic	L+
+id	L7
+if	Lp
+ig	L1
+il	LT
+im	LW
+in	LII
+ip	L^a
+ir	L^e
+is	L^o
+it	L^i
+iu	L^u
+ix	La
+ub	Lc
+uc	Li
+ud	Lu
+uf	Lo
+ug	L+o
+ul	L#
+um	f
+un	E
+up	E=
+ur	Ep
+us	L'
+ut	L,
+uu	L#o
+ux	L+a
+ob	d
+oc	d-
+od	d/
+of	d+
+og	dp
+ol	d7
+om	dX
+on	d#
+op	d=
+or	d+o
+os	dd
+ot	D
+ou	D+
+ox	Dp
+[Papa]	da
+[Imperatore]	do
+[Re de Franza]	de
+[Re de Aragona]	di
+[Re Renato]	d^u
+[Re Ferdinando]	d^c
+[Duca Iohanne]	d^o
+[Duca de Savoia]	d^i
+[Marchese de Monferrato]	d^uu
+[Veneti]	d^m
+[Florentini]	d'
+[Duca d'Orliens]	f+
+[Duca de Borgogna]	fp
+[Re d'Angliterra]	fa
+[Duca de Modena]	fo
+[Genoesi]	d,
+[NULL]	o
+[NULL]	o-
+[NULL]	o/
+[NULL]	op
+[NULL]	o+

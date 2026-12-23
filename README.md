@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (69)](#historical-cryptography-69) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (70)](#historical-cryptography-70) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (69)
+## Historical cryptography (70)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -97,6 +97,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-22 | "Una praticha che ho a le mano": Roberto Malatesta's cipher letter to Francesco Sforza from Cesena on the Rimini affair of January 1465, read with its key (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 93) | [10.5281/zenodo.25554192](https://doi.org/10.5281/zenodo.25554192) | [`2026-12-22_Una-praticha-che-ho-a-le-mano-Roberto-Malatesta-s-cipher-letter-from-Cesena-R5567`](2026-12-22_Una-praticha-che-ho-a-le-mano-Roberto-Malatesta-s-cipher-letter-from-Cesena-R5567) |
 | 2026-12-22 | "Parcite tyroni": Ottone del Carretto's cipher report on the Genoese exiles, Morsasco, 31 October [1455], read with the key of Tommaso da Rieti (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 64) | [10.5281/zenodo.25554198](https://doi.org/10.5281/zenodo.25554198) | [`2026-12-22_Parcite-tyroni-Ottone-del-Carretto-s-cipher-report-on-the-Genoese-exiles-R5538`](2026-12-22_Parcite-tyroni-Ottone-del-Carretto-s-cipher-report-on-the-Genoese-exiles-R5538) |
 | 2026-12-22 | Three short Sforza cipher pieces read with their keys in the Cremona register Albertoni 97: Gerardo Colli at Venice (DECODE 5508), Giovanni Bianco on Louis XI and Provence (DECODE 5489), and a slip in Alessandro Spinola's cipher of 1470 (DECODE 5531) | [10.5281/zenodo.25554211](https://doi.org/10.5281/zenodo.25554211) | [`2026-12-22_Three-short-Sforza-cipher-pieces-read-with-their-keys-in-Albertoni-97-R5508-R5489-R5531`](2026-12-22_Three-short-Sforza-cipher-pieces-read-with-their-keys-in-Albertoni-97-R5508-R5489-R5531) |
+| 2026-12-22 | "Zobia pasata da matina": a cipher letter of Antonio da Romagnano to Francesco Sforza on the coup of Thonon, 12 July 1462, read with its key (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 52) | [10.5281/zenodo.25554368](https://doi.org/10.5281/zenodo.25554368) | [`2026-12-22_Zobia-pasata-da-matina-Antonio-da-Romagnano-s-cipher-letter-on-the-coup-of-Thonon-R5526`](2026-12-22_Zobia-pasata-da-matina-Antonio-da-Romagnano-s-cipher-letter-on-the-coup-of-Thonon-R5526) |
 
 ### On GitHub only (not on Zenodo)
 

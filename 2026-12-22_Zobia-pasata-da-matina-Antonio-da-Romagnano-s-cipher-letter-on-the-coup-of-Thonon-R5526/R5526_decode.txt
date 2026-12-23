@@ -1,0 +1,32 @@
+1 illustissime princeps io me recomando a la Signoria Vostra
+2 et como essa a piacere sapere de le cosse occurente
+3 sapia la Signoria Vostra como zobia pasata da matina lo ilustre filipo
+4 monsegnor de sauoia a compagnato del conte de gruere
+5 e da molti altri gentilomini al leuare del sole intro
+6 in lo loc?o de tonono et recta uia se nando al
+7 castelo et desmontato che fu ando a la camera del s{re}
+8 de uarax et li p?er alcuni fu morto le dicte s{re} d?e uarax
+9 et li fu taliata la gola posa fu piglato et impersonato
+10 meser iacobo de ualperga et so figlolo aluixe et menati
+11 fora ligati sussa du?i cauali aquale loco non se sa ancoc!a et questo ho
+12 per persona qui era in lo dicto loco et qui uidi ligati et
+13 sua casa et roba misa a sacomano item ced!o la Signoria Vostra sapia como [Re de Franza] ha uoluto
+14 hauere la ilustre madamisela maria de sauoia et como ho
+15 per uno mio messo qui e uenuto de franza che [Re de Franza] la uole maritare
+16 al figlolo del s{re} de sancto paul?o qui se dice esser grando s{re} in franza
+17 et se ten que [Re de Franza] habia complus!o dicto matrimonio et questa fu pratica de
+18 meser iacobo in dispecto de la Signoria Vostra item lo [Re de Franza] e in amboixa a preso a torx
+19 et fa armata grosa per mandare a ualenza in fauore del [Re de Aragona] et lo [Re de Franza]
+20 ha dicto al mio messo che infra sancto michaele uole esser in le
+21 parte de lombardia ulterius credo la Signoria Vostra sapa como mom!segnor de dunois uene
+22 in queste parte et za piu iorni e in lione non mena pero g?randa e!ompagnia
+23 item ho litera dast como madama del [Duca d'Orliens] ha habiuto uno belo figlolo
+24 item e rimasto uno altro mio messo cum lo [Re de Franza] e quando hauero altro certo
+25 de franza et de sauoia ne faro auissata la la Signoria Vostra la quale non se maruegla se
+26 piu tosto non ho rescricto a la Signoria Vostra perche aspectaua hauere noue certe non
+27 altro saluo iterum me recomando a la la Signoria Vostra la quale dio preserua
+28 ex sancta uictoria die {.xij.} iullii
+29 e d seruitor antonius cancelarius [Duca de Savoia]
+{'clear': 5, 'doubtful': 6, 'groups': 350, 'letters': 787, 'null': 13, 'signs': 1087, 'slip': 5, 'syllables': 243, 'words': 44}
+109 sign types
+unknown {}
