@@ -1,0 +1,9 @@
+# DECODE R3121 (HCPortal 911, cpc_1900-03-28_DE_Mitterfels_DE_Mitterfels_), picture side. After the printed words "GRUSS aus".
+# From "auch" in line 4 on, the vowels are written as other letters: a = m, e = l, i = f, o = long s (written s here), u = h; ch and r (once) stay in clear.
+01	1e4 2ä8e abe4 3ei1
+02	e217e421
+03	U21 8abe2
+04	5ie ahch 3lr9lbl2 1l2
+05	2s43h47 1l2 2l41mch1
+06	1sch 9s"2l2 5fl 2fch1
+07	1m9l9l2 514lbl2

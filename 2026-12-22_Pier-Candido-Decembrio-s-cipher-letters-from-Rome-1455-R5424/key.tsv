@@ -1,0 +1,56 @@
+# Key of Pier Candido Decembrio's letters from Rome (1455) as used here for R5424 and R5523.
+# columns: sign label, value, shape, times in R5424, times in R5523, of these: agreeing with the letter printed in 1893, source of the value
+# Gupta = Prabal Gupta, R5523 key (cyphersolver pull request 825); Beling = Andrew Beling (pull requests 1621, 1685); cyphersolver, MIT licence, (c) 2026 Dan Bourdeau.
+# 2 before o: the pair is u/v (R5424: 15 pairs, R5523: 7 pairs, 6 agreeing); value from Beling.
+o	a	small closed round o (now and then open at the top); after the sign 2 the pair stands for u/v	75	40	39	Gupta
+T	a	capital T	43	10	9	Gupta
+dvb	a	bar with one dot below	12	8	8	Gupta
+2	b	z-shape, flat top and bottom; before o the pair stands for u/v	2	4	3	Beling
+4	b	4-shaped cross: loop at the upper left joined to a crossbar	5	2	2	here: split from + and q (Beling: second value b)
+s>	c	o with a stroke running to the RIGHT from its top	31	20	20	Gupta (s = c); split from s< here
+pi	c	pi, two legs under one bar	13	6	6	Gupta
+3	d	3 or yogh with a tail	22	16	16	Gupta
+6	d	numeral 6	25	11	10	Gupta
+dvt	e	bar with one dot above	101	45	42	Gupta
+z4	e	z whose foot runs out in a bar, crossed by a long slanting stroke	41	29	29	Gupta
+8	e	plain figure 8	11	0	-	Beling
+eq2d	e	bar under two or three marks	1	2	2	Gupta
+2e	e	z and rho written as one sign	0	2	2	here
+dd	f	two dots side by side	11	3	3	Gupta
+C	f	c open to the right, often with a dot	4	2	2	Gupta
+k	g	short upright with a bar to the right from its middle	10	1	1	Beling
+1	g	single short upright	3	1	1	Beling
+r	g	short upright with a bar to the right from its top	0	1	1	Beling
+s<	h	o with a stroke running to the LEFT from its top	10	4	2	here: split from s (Beling: second value h)
+ii	h	two short uprights	10	6	6	Gupta
+oo	i	two closed loops (infinity)	64	24	24	Gupta
+w	i	omega	19	9	8	Gupta
+pt	i	p with a long flat bar at the top	31	4	4	Gupta
+q+	l	q with a bar across the descender	45	12	11	Gupta
+bx	l	b with a bar across the top of its stem, the stem rising above the bar	13	14	14	Gupta
+p-	l	p with ONE bar across the descender	0	3	3	here: split from p+ (Gupta: l)
+8/	m	8 with a long slanting stroke through it	16	5	5	Gupta
+p=	m	p with TWO bars across the descender	9	2	2	here: split from p+ (Beling: m)
+rc	n	c open to the left	66	33	33	Gupta
+pib	n	pi with a bar above and a bar below	34	11	10	Gupta
+e	o	looped rho-like sign	102	36	35	Gupta
+q	o	q or 4-like: open head, long descender	22	11	11	Gupta
+q^	o	q with a small arc or bar above it	1	1	1	Gupta
+8x	o	small loop with an X above it	7	14	13	Gupta
+3d	p	three dots, two above and one below	25	12	12	Gupta
+eq	p	two parallel bars	8	4	4	Gupta
+f	q	long f with a hooked top and a crossbar	12	4	3	Gupta (his reading)
+dia	q	lozenge	1	1	1	Gupta (his reading)
+m	r	m	53	26	26	Gupta
+g	r	g with a flat stroke to the right at the top	16	4	4	Gupta
+B	s	beta	44	20	20	Gupta
+bt	s	loop hanging from a stem capped by a bar (T over o)	26	13	13	Gupta
+p^	t	p with an arc above it	48	17	16	Gupta
+h	t	h whose right leg ends in a tail crossed by a bar	28	6	6	Gupta
+9	u	9 with a long tail (u, v)	46	16	16	Gupta
+5z	z	5-like sign with a long tail	1	0	-	here (one case, from the sense)
+v	x	open v, seen only in numerals (x = 10)	0	1	1	here (numeral)
++		plain cross: no value (between words, at line ends and at the close)	4	3	-	Beling (null)
+dot	.	point (abbreviation, numerals)	16	9	-	Beling (point)
+ast~		a sign struck out by the writer	1	1	-	here: struck-out sign (Gupta: e)
+x~		a sign struck out by the writer	1	0	-	here: struck-out sign

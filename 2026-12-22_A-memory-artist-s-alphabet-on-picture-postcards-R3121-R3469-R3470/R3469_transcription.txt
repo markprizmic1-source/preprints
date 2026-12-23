@@ -1,0 +1,19 @@
+# DECODE R3469 (HCPortal 1054, cpc_--___DE_Scharnhorst_walter-01), message side. One manuscript line per line.
+# digits as written; letters = letters written in clear in German Kurrent; "-" = syllable break written on the card (at a line end also "=")
+# (..) = struck out by the writer; {P>6} = P corrected to 6; a word broken at a line end is marked "\"
+01	6ie-6e 5c8we5-1e4!
+02	5e2-1e 1i4 ei-2e 9a4-\
+03	1e 7o2 1e4 5c86o55-wa-\
+04	c8e wi451 3ic8 wo86
+05	9au3 7i2-1e2. 5a-9e 1oc8
+06	6i1-1e {P>6}a-6a (wi) ic8
+07	9o3-3e 74ei-1a9 6ei 74anz
+08	u21 64i2-9e 3ei-2e Wä5c8e
+09	1o41 8i2. 5o251 wü5-1e
+10	ic8 2ic815 2eue5.
+11	5ei 2u2 8e4z-6ic8
+12	9e-94ü551 u21 9e-9ü551
+13	7o2 1ei-2e2 64u-1e4
+14	8u-9o. 5c84ei-6e 6a61
+15	wie-1e4 ei2-3a6.
+margin	7ie-6e 94ü5-5e a2 A6-6e 6e-9a22-1e.

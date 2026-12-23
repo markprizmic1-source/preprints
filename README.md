@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (62)](#historical-cryptography-62) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (64)](#historical-cryptography-64) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (62)
+## Historical cryptography (64)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -90,6 +90,8 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-22 | "Un moto de aver caro sentir el reporto deli anbasatori": a first reading of a word-divided cipher letter to a "Magnificentia" in the Sforza archive (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 84) | [10.5281/zenodo.25535499](https://doi.org/10.5281/zenodo.25535499) | [`2026-12-22_A-word-divided-cipher-letter-to-a-Magnificentia-R5558`](2026-12-22_A-word-divided-cipher-letter-to-a-Magnificentia-R5558) |
 | 2026-12-22 | "Si mestier est courre sur ceulx qui tienent les passages": a French cipher letter about troops for an Alpine crossing, deciphered (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 106) | [10.5281/zenodo.25535473](https://doi.org/10.5281/zenodo.25535473) | [`2026-12-22_A-French-cipher-letter-about-troops-for-an-Alpine-crossing-R5580`](2026-12-22_A-French-cipher-letter-about-troops-for-an-Alpine-crossing-R5580) |
 | 2026-12-22 | News from France after the Venetian embassy: a first partial decipherment of an informant's cipher report in the Sforza archive (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 113) | [10.5281/zenodo.25535501](https://doi.org/10.5281/zenodo.25535501) | [`2026-12-22_News-from-France-after-the-Venetian-embassy-R5587`](2026-12-22_News-from-France-after-the-Venetian-embassy-R5587) |
+| 2026-12-22 | Pier Candido Decembrio's cipher letters from Rome, 1455: the letter of 26 November deciphered, and the key confirmed by a text printed in 1893 (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 124) | [10.5281/zenodo.25548996](https://doi.org/10.5281/zenodo.25548996) | [`2026-12-22_Pier-Candido-Decembrio-s-cipher-letters-from-Rome-1455-R5424`](2026-12-22_Pier-Candido-Decembrio-s-cipher-letters-from-Rome-1455-R5424) |
+| 2026-12-22 | A memory artist's alphabet on picture postcards: three German cipher cards of the Schrödel collection read (Mitterfels 1900; two cards to Else Walter at Scharnhorst near Vietz) | [10.5281/zenodo.25548998](https://doi.org/10.5281/zenodo.25548998) | [`2026-12-22_A-memory-artist-s-alphabet-on-picture-postcards-R3121-R3469-R3470`](2026-12-22_A-memory-artist-s-alphabet-on-picture-postcards-R3121-R3469-R3470) |
 
 ### On GitHub only (not on Zenodo)
 

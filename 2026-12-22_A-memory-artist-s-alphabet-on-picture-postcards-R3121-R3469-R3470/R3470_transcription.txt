@@ -1,0 +1,15 @@
+# DECODE R3470 (HCPortal 1055, cpc_--___DE_Scharnhorst_walter-02), message side, pencil, written across the card. Conventions as in R3469.
+# [..] = blotted, not read
+01	3ei-2e 6ie-6e 5c8we5-1e4!
+02	Wa-4u3 5c84ei651 1u 2ic81? 1e2951 1u 1a5
+03	i51 8ü65c8 1a5 1u 3i4 1a5 9e-5c8e-8e-2e
+04	7e48ei3-6ic851 8a51? 1a-zu 9a22 ei2
+05	Je-1e4 9o3-3e2. 6i2 1ic8 1e5-8a66 auc8
+06	2ic81 6ö-5e wie-1e4u3 64auc81[..] e5
+07	auc8 2ic81 5ei2. U21 2u2 5c86u55 1a-\
+08	7o2. 5c84ei-6e 3i4 9e-2au 1a-4ü-6e4
+09	6e-5c8ei1, u2 5o4-9e 1a-7ü4, 1a5 3ei-2e
+10	Wä-5c8e 4ec81 6a61 7e4-1i9 wi41.
+11	2u2 5ei 4ec81 8e4z6. 9e-94ü551 u21 9e-9ü551
+12	7o2 1. 64u-1e4 8u-9o.
+margin	A6-5o 5c84ei-6e 4ec81 6a61
