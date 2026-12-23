@@ -100,6 +100,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | Date | Title | Folder |
 |---|---|---|
 | 2026-12-12 | Thirteen cipher letters of Alonso Sánchez, Venice 1522: an edition (Real Academia de la Historia, Salazar y Castro 9/23 to 9/26; draft: readings by one reader, not yet checked by a second; no DOI) | [`2026-12-12_Thirteen-cipher-letters-of-Alonso-Sanchez-Venice-1522-an-edition`](2026-12-12_Thirteen-cipher-letters-of-Alonso-Sanchez-Venice-1522-an-edition) |
+| 2026-12-22 | A cipher letter to the Duke of Milan on "le cose de Arimino": the key "cum Magnifico domino Roberto de Malatestis" of 27 January 1465 and a partial reading (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 93; DECODE record 5567; draft: key identified and confirmed, lines 1 to 12 read, the rest in part, no transcription or data file yet; no DOI) | [`2026-12-22_DRAFT-A-cipher-letter-on-le-cose-de-Arimino-and-the-Malatesta-key-of-1465-R5567`](2026-12-22_DRAFT-A-cipher-letter-on-le-cose-de-Arimino-and-the-Malatesta-key-of-1465-R5567) |
 
 ## Astronomy (2)
 
