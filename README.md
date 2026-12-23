@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (65)](#historical-cryptography-65) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (66)](#historical-cryptography-66) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (65)
+## Historical cryptography (66)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -93,6 +93,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-22 | Pier Candido Decembrio's cipher letters from Rome, 1455: the letter of 26 November deciphered, and the key confirmed by a text printed in 1893 (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 124) | [10.5281/zenodo.25548996](https://doi.org/10.5281/zenodo.25548996) | [`2026-12-22_Pier-Candido-Decembrio-s-cipher-letters-from-Rome-1455-R5424`](2026-12-22_Pier-Candido-Decembrio-s-cipher-letters-from-Rome-1455-R5424) |
 | 2026-12-22 | A memory artist's alphabet on picture postcards: three German cipher cards of the Schrödel collection read (Mitterfels 1900; two cards to Else Walter at Scharnhorst near Vietz) | [10.5281/zenodo.25548998](https://doi.org/10.5281/zenodo.25548998) | [`2026-12-22_A-memory-artist-s-alphabet-on-picture-postcards-R3121-R3469-R3470`](2026-12-22_A-memory-artist-s-alphabet-on-picture-postcards-R3121-R3469-R3470) |
 | 2026-12-22 | "El prencepo non lo abbandonarà": a Sforza agent's cipher report on the Angevin party in the Kingdom of Naples, deciphered without a key (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 36) | [10.5281/zenodo.25549252](https://doi.org/10.5281/zenodo.25549252) | [`2026-12-22_El-prencepo-non-lo-abbandonara-a-Sforza-agent-s-cipher-report-R5510`](2026-12-22_El-prencepo-non-lo-abbandonara-a-Sforza-agent-s-cipher-report-R5510) |
+| 2026-12-22 | "Ich und Lucas Pauli nemen unsern Weg mit grosser Gefar": an imperial envoy's cipher letter from Danzig on the way to Moscow, 18 January [1589], deciphered without a key and joined from two sets of fragments (Vienna, Haus-, Hof- und Staatsarchiv; DECODE record 1579) | [10.5281/zenodo.25550363](https://doi.org/10.5281/zenodo.25550363) | [`2026-12-22_Ich-und-Lucas-Pauli-an-imperial-envoy-s-cipher-letter-from-Danzig-1589-R1579`](2026-12-22_Ich-und-Lucas-Pauli-an-imperial-envoy-s-cipher-letter-from-Danzig-1589-R1579) |
 
 ### On GitHub only (not on Zenodo)
 

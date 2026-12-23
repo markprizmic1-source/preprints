@@ -1,0 +1,71 @@
+# DECODE R1579, images 9 (I7068) and 7 (I7066): one letter, photographed as two complementary sets of fragments.
+# Transcription v3, 22 Dec 2026. One row per fragment: line <TAB> image <TAB> tokens.
+# Signs are separated by dots, words by spaces. "~" at the edge of a fragment: the word runs on in the next fragment.
+# "?" after a label: doubtful sign; a bare "?" is a sign not read. {..} = words written in clear, or a remark. Labels: see key.tsv.
+L00	9	Y.F.Fs.U.J.H.F.V.R.C B.I.V.S.R.T.K B.F.V I.S.Yh.R.F.V.B.F.V J.I.V.C.I.U.K
+L01	9	D UND L.C.S.D.O 7.I.X1.L.J V.F.M.G.V C.V.O.F.U.V P.G.Y M.J.N Y.U.A.O.O.F.U Y.G.E.D.U
+L02	9	C.A.V Yh.J~
+L02	7	~V.V.F B.C.U~
+L02	9	~S.Yh G.J.E.L.I.V.B?~
+L02	7	~N Y.I.U D.L.F.J?.V M.J.N B.G.M
+L02	9	S.I.O~
+L02	7	~7.G.U T.U.A.V.F.U
+L03	9	T.D.C.E.M~
+L03	7	~I.V C.A.V
+L03	9	L.C.H.F.Fk I.C.E
+L03	7	7.L.F.O.Fk.I.C R.C {one sign struck out} ?.D.H.O.S.Yh.J.F.Fk?~
+L03	9	~C.V.E~
+L03	7	~X3?.O.N B.C.U.S.Yh
+L04	9	DAS Y.I.V.K.G L.I.V.B L.I.C.N.H.I.U R.C.B?.F.M
+L04	7	J.O.N DER B.I.V.S.R.T.K.F.U O.A C.A.U M.F.J.V.F.M
+L05	9	I.H.U.F.J.O.F.V R.C 7.U.I.Y.F Y.F.L.F.Y.G.V UND
+L05	7	O.J.S.Yh C.A.U.L.I.C.N.F.V L.I.O.O.F.V F.Yh.U P.A.L.L.F
+L06	9	C.V.O Q1 I.C.E B.F.V B.J.G.V.O.N P.D.U.N.F~
+L06	7	~V ? C.A.U C.V.O I.L.Yh.F.U T.A.M.M.F.V C.V.O H.F.J
+L07	9	B.F.O 4 U.I.Yh?.U Y.U.I.E F.U.J.S.Yh.F.V
+L07	7	P.F.L.S.Yh.F.U J.R.A I.L.Yh.F.J R.C B.I.V.S.R.T.F L.J.Y.N
+L08	9	D.V.Y.F.H.F.V DAS WIR V.I.S.Yh DER M.A.Fs.T.I.C U.F.J.O.F.V P.C.U.B.F.V B.I.U.B.C.U.S.Yh J.O.N DER.M
+L09	9	F.J.V N.A.B.N.O.Fs?.L.I?.Y B.F.V F.Yh.U C.A.U.M J.I.U.G I.L.Yh.J.F H.F.Y.I.V.Y.F.V C.A.U.R.J.Yh.F.V P.A.U.B.F.V
+L10	9	B.A?.I?.S.Yh M.J.N B.F.M H.F.Fs.F.J.B.N I.C.E DAS F.Yh.U E.L.F.J.O.O.J.Y I.C.E C.V.O L.I.C.U.F.V O.A.L.N
+L11	9	P.F.L.I.S.Yh.O F.J.V Y.U.A.O C.H.F.U.O.F.Yh.F.V DAS M.I.V J.Yh.V I.C.E M.F.J.V H.F.Y.F.U.V R.C 7.U.I.4.F
+L12	9	V.J.N F.J.V.Y.F.R.A.Y.F.V Yh.I.N B.I WIR M.I.V.I.S.Yh.F.U Y.F.E.I.U UND O.A.U.Y.F.V C.H.U.Yh.F.7.N
+L13	9	P.F.U.F.V T.A.U.B.F.V Q2 Q3 {Latin words in clear} WIR P.A.L.L.I.V
+L14	9	V.C.V I.C.E.O C.A.U.O.J.S.Yh.N.J.Y.O.N P.F.J.N.F.U C.A.U.N.R.K.Yh.F.V J.V Yh.A.E.V.C.V.Y DER
+L15	9	D.L.M.I.S.Yh.N.J.Y.F Y.A.N P.G.U.B.F C.V.O B.C.U.S.Yh.L.F.J.N.F.V UND P.I.V O.J.F V.I.S.Yh
+L16	9	F.Yh?.F.O.N O.A E.L.F.J.O.O.J.Y D.C.E C.V.O L~
+L16	7	~I.C.U.N.F.V {in clear: vor funffundzwantzig}
+L17	9	{in clear: mal}
+L17	7	{in clear: hundert tausent}
+L17	9	{in clear: H.}
+L17	7	{words in clear, not read}
+L17	9	{in clear: Gro..}
+L18	9	E.F.U.V~
+L18	7	~F.U EUR MT
+L18	9	Yh.I~
+L18	7	~H D I.L.Yh.J.F
+L18	9	R.?.K~
+L18	7	~N.C.V.4 C.A.U.V.F.M.M.F.V A.H O.J.F V.C.V 4.F.P.J.O
+L19	9	A.B.F.U V.J.N B.I.O P.F.J.O D V.J.S.Yh.N P.F.J.L M.I.V I.H.F.U O.N.I.U.T
+L20	9	B.I.C.A.V U.F.B.F.N Yh.I.H D V.J.N C~
+L20	7	~V.N.F.U.L.I.O.O.F.V C~
+L20	9	~A.L.L.F.V EUR MT O.A.L.S.Yh.F.O
+L21	9	R.C.H.F.U.J.S.Yh.N.F.V Q2 {in clear: auff ..}
+L21	7	{words in clear, not read} UND
+L21	9	J.O.N DAS O.A.L.S.Yh?~
+L22	9	O.I.Y.F.N G.O O.A.L.L.F P.F.Y.F.V B.F.O.O.F~
+L22	7	~V DAS DER GF O.F.J.V 4.F.M.I.Yh.L J.V.O T.L.A.O.N.F.U
+L23	9	C.A.U.O.X2.A.O.O.F.V J.Yh.V P U.I.N.Yh R.C.U
+L23	7	M.A.O.T.I.C F.J.V Y.U.A.O D.C.E.U.C.Yh.U 4.F.P.F~
+L24	9	~O.F.V O.F.J.V I.L.O.A DAS DER H.A.U.J.O
+L24	7	E.A.B.U.A.P.J.K.R Y.C.V?.B.F.V?.I?.C DER Y.U.A.O~
+L25	9	~E.C.U.O.N.J.V H.U.C.B.F.U I.Yh.V B.F.V GF Yh.I.V.B.N
+L25	7	I.V.Y.F.L.F.4.F.N UND J.Yh.V.F.V Yh.I.U.N 4.F~
+L26	9	~O.N.A.?.S.Yh.F.V B.A.S.Yh O.A.L F.O D.Yh.M L.F.H.F~
+L26	7	~V J.Yh.M.F V.J.N O.S.Yh.I.B.F.V B.I.U.I.C.E O.A.L
+L27	9	DER N.C.M.C.L.N O.A 4.U.A.O 4.F.P.A.U.B.F~
+L27	7	~V O.F.J.V DAS DER H.A.U.J.O F.V.N~
+L28	9	~P.F.?.J.S.Yh.F.V M.C.O.O.F.V UND O.F.J.V.F E.L.C.S~
+L28	7	~Yh.N V.I.S.Yh DER Q6 4.F.V.A.M.M.F.V {a struck-out group follows}
+L29	9	F.O J.O.N I.C.S.Yh B.F.V T.D.C.E.L.F.C.N.F.V O.A
+L29	7	J.V M.A.O.T.I.C Yh.D.V.B.L.F.V B.I.U.J.V.V.F
+L30	9	O.A.E.J.L R.C C.U.O.F.Yh.G.V 4.F.4.F.H.G.V P.A.U.B.F.V DAS G.U.M.F.L.N.F.U H.A.U.J.O O.F.J.V.F

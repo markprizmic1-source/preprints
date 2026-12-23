@@ -1,0 +1,81 @@
+# decode of R1579_transcription.txt
+L00: (9) geschribenzu danczkj den achzenden ianuarj
+L01: (9) ich [und] lucas pa[u?]li nemen unsern weg mit grosser gefar
+L02: (9) uon hi~  |  (7) ~nne dur~  |  (9) ~ch eifland~  |  (7) ~t gar alein mit dem  |  (9) cas~  |  (7) ~per kroner
+L03: (9) kaufm~  |  (7) ~an uon  |  (9) lubeck auf  |  (7) plesckau zu {one sign struck out} ?abschieck~  |  (9) ~unf~  |  (7) ~[?]st durch
+L04: (9) [das] ganje land lautbar zudem  |  (7) ist [der] danczkjer so uor meinem
+L05: (9) abreisen zu prage gelegen [und]  |  (7) sich uorlauten lassen ehr wolle
+L06: (9) uns [?] auf den dienst warte~  |  (7) ~n ? uor uns alher kommen uns bei
+L07: (9) des g rahr graf erichen  |  (7) welcher izo alhei zu danczke ligt
+L08: (9) angeben [das] [wir] nach [der] moschkau reisen wurden dardurch ist [der]m
+L09: (9) ein todtsschlag den ehr uorm iare alhie begangen uorzihen worden
+L10: (9) doach mit dem bescheidt auf [das] ehr fleissig auf uns lauren solt
+L11: (9) welachs ein gros ubersehen [das] man ihn auf mein begern zu prage
+L12: (9) nit eingezogen hat da [wir] manacher gefar [und] sorgen ubrhept
+L13: (9) weren korden [?] [?] {Latin words in clear} [wir] wollan
+L14: (9) nun aufs uorsichtigst weiter uortzjhen in hofnung [der]
+L15: (9) almachtige got werde uns durchleiten [und] wan sie nach
+L16: (9) ehest so fleissig auf uns l~  |  (7) ~aurten {in clear: vor funffundzwantzig}
+L17: (9) {in clear: mal}  |  (7) {in clear: hundert tausent}  |  (9) {in clear: H.}  |  (7) {words in clear, not read}  |  (9) {in clear: Gro..}
+L18: (9) fern~  |  (7) ~er [Eur] [Mt.]  |  (9) ha~  |  (7) ~b ich alhie  |  (9) z?j~  |  (7) ~tung uornemmen ob sie nun gewis
+L19: (9) oder nit das weis ich nicht weil man aber stark
+L20: (9) dauon redet hab ich nit u~  |  (7) ~nterlassen u~  |  (9) ~ollen [Eur] [Mt.] solches
+L21: (9) zuberichten [?] {in clear: auff ..}  |  (7) {words in clear, not read} [und]  |  (9) ist [das] solch~
+L22: (9) saget es solle wegen desse~  |  (7) ~n [das] [der] [Grosfurst] sein gemahl ins kloster
+L23: (9) uors[t?]ossen ihn w rath zur  |  (7) moskau ein gros aufruhr gewe~
+L24: (9) ~sen sein also [das] [der] boris  |  (7) fodrowijz gundenau [der] gros~
+L25: (9) ~furstin bruder ahn den [Grosfurst] handt  |  (7) angeleget [und] ihnen hart ge~
+L26: (9) ~sto?chen doch sol es ahm lebe~  |  (7) ~n ihme nit schaden darauf sol
+L27: (9) [der] tumult so gros geworde~  |  (7) ~n sein [das] [der] boris ent~
+L28: (9) ~we?ichen mussen [und] seine fluc~  |  (7) ~ht nach [der] [?] genommen {a struck-out group follows}
+L29: (9) es ist auch den kaufleuten so  |  (7) in moskau handlen darinne
+L30: (9) sofil zu ursehen gegeben worden [das] ermelter boris seine
+
+# joined text
+L00: geschribenzu danczkj den achzenden ianuarj
+L01: ich [und] lucas pa[u?]li nemen unsern weg mit grosser gefar
+L02: uon hinne durch eiflandt gar alein mit dem casper kroner
+L03: kaufman uon lubeck auf plesckau zu {one sign struck out} ?abschieckunf[?]st durch
+L04: [das] ganje land lautbar zudem ist [der] danczkjer so uor meinem
+L05: abreisen zu prage gelegen [und] sich uorlauten lassen ehr wolle
+L06: uns [?] auf den dienst warten ? uor uns alher kommen uns bei
+L07: des g rahr graf erichen welcher izo alhei zu danczke ligt
+L08: angeben [das] [wir] nach [der] moschkau reisen wurden dardurch ist [der]m
+L09: ein todtsschlag den ehr uorm iare alhie begangen uorzihen worden
+L10: doach mit dem bescheidt auf [das] ehr fleissig auf uns lauren solt
+L11: welachs ein gros ubersehen [das] man ihn auf mein begern zu prage
+L12: nit eingezogen hat da [wir] manacher gefar [und] sorgen ubrhept
+L13: weren korden [?] [?] {Latin words in clear} [wir] wollan
+L14: nun aufs uorsichtigst weiter uortzjhen in hofnung [der]
+L15: almachtige got werde uns durchleiten [und] wan sie nach
+L16: ehest so fleissig auf uns laurten {in clear: vor funffundzwantzig}
+L17: {in clear: mal} {in clear: hundert tausent} {in clear: H.} {words in clear, not read} {in clear: Gro..}
+L18: ferner [Eur] [Mt.] hab ich alhie z?jtung uornemmen ob sie nun gewis
+L19: oder nit das weis ich nicht weil man aber stark
+L20: dauon redet hab ich nit unterlassen uollen [Eur] [Mt.] solches
+L21: zuberichten [?] {in clear: auff ..} {words in clear, not read} [und] ist [das] solch
+L22: saget es solle wegen dessen [das] [der] [Grosfurst] sein gemahl ins kloster
+L23: uors[t?]ossen ihn w rath zur moskau ein gros aufruhr gewe
+L24: sen sein also [das] [der] boris fodrowijz gundenau [der] gros
+L25: furstin bruder ahn den [Grosfurst] handt angeleget [und] ihnen hart ge
+L26: sto?chen doch sol es ahm leben ihme nit schaden darauf sol
+L27: [der] tumult so gros geworden sein [das] [der] boris ent
+L28: we?ichen mussen [und] seine flucht nach [der] [?] genommen {a struck-out group follows}
+L29: es ist auch den kaufleuten so in moskau handlen darinne
+L30: sofil zu ursehen gegeben worden [das] ermelter boris seine
+
+# counts
+lines 31 | fragments image 9: 41 | fragments image 7: 26
+signs 1277
+groups 310
+letter 1222
+letter group 7
+word sign 35
+open 8
+signs not read 5
+doubtful 15
+D alone = ich 4
+clear or remark 11
+sign types used 41
+word-sign counts {'UND': 7, 'DAS': 9, 'DER': 10, 'WIR': 3, 'EUR': 2, 'MT': 2, 'GF': 2}
+open-sign counts {'X1': 1, 'X3': 1, 'Q1': 1, 'Q2': 2, 'Q3': 1, 'X2': 1, 'Q6': 1}
