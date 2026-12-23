@@ -1,0 +1,15 @@
+# DECODE R5417 (ASMi, Carteggio Visconteo-Sforzesco, cart. 1597 no. 117), image IMG_R5417_I30429_P1. Transcription v1, 22 Dec 2026.
+# Same conventions and sign labels as the R5510 file, except that '/' here marks word division by reading (the writer uses few slashes in this letter). W1 = the q with a tail-stroke, as in 5510; W2 = the sign also found in 5510, l. 16.
+L01	7 / GB y 8 7 7 / D 7 / 3 33 L T 7 N 3b y / [sonno in tutto] D 7 11 7 / 7 7d / [quelle non sonno] 3 y 33 7d I 7d 7 / 3b? L N N L / GB I y
+L02	y 33 G y 7d 7 / [che la] 11 I T 33 G y / [anno tolta delle] GB 7 N 7d 7 / D 7 8 / 3 y 7 3b? 7 / 7 7d / 3 y 33 7d I 33 y N N L / [fra octo di .]
+L03	Qb / y / D L N y 7d I / W1 / [.Lm.] F 33 y N 11 Pi I / [sopre] 8 7 / 7d y GB 8 7 / D 7 / 8 7 N GB T y D L 11 Pi y / [. Devenose] 3 y GB y 33 7 / y D
+L04	L G N I y / 3b y N 7d I / W1 / y / T 7 N D T 7d I / D I 11 7d I / [.Lm.] F 33 y N 11 Pi I / y D / G 7 33 11 y 7d y N 7d I / D 7 / y T I GB N L N 7
+L05	[& toltone] 3 y N N I / D 7 / 8 y N y / [&] D 7 / 8 I N L / [che denari] N L N / y / 7d 33 L T y 7d I / 7 7d / 7d T 11 7d I / 8 I / 3 33 I N HY
+L06	11 7 3 y 8 I / 3b T L? I / 11 L 33 7d 7 3b y N I / 3b 7 / 3b L N N L / L EQ 8 I GB y 7d I / y 8 / A 7 33 11 y 7d y N 7d I / [predicti de farli boni]
+L07	D I 11 7d 8? / [.Lm.] F 33 y N 11 Pi I / [ane perduto piu che per terzo / et non na tracti per] D 7 11 7 / L 11 7d L / G I 8 I y / D T HY
+L08	11 y 7d I / D 7 / 3 y N N I / 8 I / x T y 8 I / 3b 7 / 3 L 33 7d y N L / I N / 8 7 / D 7 11 7d 7 / GB y 8 7 7 / [dove] 3b 7 / D I 11 7 / G y N D y 33 y
+L09	11 7 33 11 y / x T I N D I 11 I / A I 8 I y / 3b 11 T D I / y 33 7 3b 11 L 3b 3b I / D 7 8 8 / y 8 7d 33 I / 3b T L / D L G I N I I / [ha in] F 33 y N 11 HY
+L10	I y / [. Non se dice in francia .o. de qua] 3b 7 / F y 11 11 I y / y D T N y N 3b y / N T 8 8 y / D 7 / GB 7 N 7d 7
+L11	D y 33 G 7 / 3 7 33 / G y N D y 33 7 / {I} I N / I 7d y 8 I y / 3b 7 11 L N D L / 3b 7 / D I 11 7 / T y / GB I y / x T I N D I 11 I / D I
+L12	8? y 3b 3b y 7d I . / D 7 8 / W1 / 3b 7d y G L / 3b L 3b 3? 7 11 7d I / N L N / F y 11 11 I y / GB T 7 33 33 y / y D / x T 7 3b 7d 7 / 7d 7 33 33 7
+L13	D 7 8 / 3 y 3 y / [et simo ben] 3 33 L T 7 D T 7d I / W2 / W4 / [. 6 . Dat. ult. Aprilis]

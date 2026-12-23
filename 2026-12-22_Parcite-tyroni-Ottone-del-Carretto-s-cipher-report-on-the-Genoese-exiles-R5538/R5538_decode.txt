@@ -1,0 +1,45 @@
+1	«Magnifice et prestans domine. heri summo mane» applicui capriate «ubi inveni» mag(?)ifi=
+2	cum «.d.»bernabam adurnum «. cui retuli que a» principe «hueram. statim conuo-»
+3	«-cauit(?) .»d«.»rafaele et «.»d«.»iohane antonio spinula «in ca-»stro
+4	«Sil-»uani dixi [que] erant dicenda «quibus valde» e(!)onsolati sunt
+5	«nihil est enim» [quod] «magis» optent qam cum principis nostri
+6	«benivolentia et beneficio in» patrie di«-tionem redire : et ut» eius uotis
+7	satis «faciant miserunt statim» numtium ad «.»d«.»petrum
+8	spinulam «. ut significet ubi» secrete conuenire «possimus»
+9	«ut» inteligat ame [que] ipsi intelexerunt est
+10	enim ipse «.»d«.»petrus «in loco» saseli ubi «preteritis»
+11	«his diebus confugerat ut haberet» seri(!)onem cum «.»d«.»bartolomeo
+12	«et» gabriele de auria «tum etiam quia» timebat
+13	ne [Ianuenses] «uel» [dux Ianue] «eum» detineri facerent «ut fuerant»
+14	«inter-»minati «quia dicunt eius causa» prede «datos eorum» stipendiatos
+15	«quos in suo presidio» duxerat ianuam «. proximis his diebus. petuntque eorum» iactur[
+16	satis «fieri. creditur tamen concedent» saluum conduc«-tum» st(?)a(?)ndi in
+17	aquis «ut solitus est. habito itaque» sermone cum «.»ipso «.»d«.»petr[
+18	«capient ordinem inter se ut uel omnes uel pars ipsorum nomine / omnium supranominatorum»
+19	«qui bene sunt» de acordio conueniant in unum locum «ut»
+20	«ipse ab his petit et capiant cum eo conclusionem. et si aliquid erit in quo» non
+21	possint esse de acordio «.»remittent «.»ad prin
+22	cipem «. Sperant tamen facile congruent quia et hij et ille id summe cupere»
+23	«uidentur. Interim persuadendum est» principi «ut commonefaciat» dominu[
+24	iohanem philipum «sibi» gratissimum fore «si cum his»
+25	conclusionem «et» inteligentiam capiet «. Ego curaui»
+26	horum animos «ita» disponere ut ab «omni alia» pratica desi=
+27	stant «et licet aliqui uidelicet illi» de auria «summe nittantur ut» prati[
+28	cepta cum duce calabrie succedat «tamen omnis»
+29	«eorum opera frustatoria est maxime cum eis non faueat» dominus ioha=
+30	nes de careto nec «. pars» spinula «. sine quibus quamuis in» sao?(?)a
+31	parum p(?)otest «ubi illi principaliter eorum faciunt fundamentum .» spero
+32	«rem hanc» ita dirigere [quod] «omnia (struck word)» fient pr(?)incipis
+33	nutu «. hec omnia» notificaui «.»d«.»ioani «. de» carreto «qui omnibus»
+34	«summe» gratus est «. et hac in re plurimum potest. habita conclusione»
+35	«que» infra dies sex «habebitur statim» ad principem conuo=
+36	labo cui interim hec «notificabitis. et eius optatissime»
+37	gratie me comendabitis «.»ex muresasco «.»die ultimo
+38	octobris
+39	«Si quid erratum erit parcite tyroni.» otto
+
+{'clear passages': 82, 'letter': 839, 'null': 88, 'signs': 940, 'syllable': 6, 'unread': 1, 'word sign': 6}
+sign types 62
+unknown []
+doubtful [('1', 'pg'), ('16', '8'), ('16', 'pA'), ('30', '+_'), ('31', 'pq'), ('32', "p'")]
+slips [('4', 'Re'), ('11', 'po')]

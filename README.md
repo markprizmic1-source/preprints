@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (66)](#historical-cryptography-66) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (69)](#historical-cryptography-69) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (66)
+## Historical cryptography (69)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -92,15 +92,18 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-22 | News from France after the Venetian embassy: a first partial decipherment of an informant's cipher report in the Sforza archive (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 113) | [10.5281/zenodo.25535501](https://doi.org/10.5281/zenodo.25535501) | [`2026-12-22_News-from-France-after-the-Venetian-embassy-R5587`](2026-12-22_News-from-France-after-the-Venetian-embassy-R5587) |
 | 2026-12-22 | Pier Candido Decembrio's cipher letters from Rome, 1455: the letter of 26 November deciphered, and the key confirmed by a text printed in 1893 (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 no. 124) | [10.5281/zenodo.25548996](https://doi.org/10.5281/zenodo.25548996) | [`2026-12-22_Pier-Candido-Decembrio-s-cipher-letters-from-Rome-1455-R5424`](2026-12-22_Pier-Candido-Decembrio-s-cipher-letters-from-Rome-1455-R5424) |
 | 2026-12-22 | A memory artist's alphabet on picture postcards: three German cipher cards of the Schrödel collection read (Mitterfels 1900; two cards to Else Walter at Scharnhorst near Vietz) | [10.5281/zenodo.25548998](https://doi.org/10.5281/zenodo.25548998) | [`2026-12-22_A-memory-artist-s-alphabet-on-picture-postcards-R3121-R3469-R3470`](2026-12-22_A-memory-artist-s-alphabet-on-picture-postcards-R3121-R3469-R3470) |
-| 2026-12-22 | "El prencepo non lo abbandonarà": a Sforza agent's cipher report on the Angevin party in the Kingdom of Naples, deciphered without a key (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 36) | [10.5281/zenodo.25549252](https://doi.org/10.5281/zenodo.25549252) | [`2026-12-22_El-prencepo-non-lo-abbandonara-a-Sforza-agent-s-cipher-report-R5510`](2026-12-22_El-prencepo-non-lo-abbandonara-a-Sforza-agent-s-cipher-report-R5510) |
+| 2026-12-22 | "El prencepo non lo abbandonarà": Angelo Geraldini's cipher report of 19 November 1459 on the Angevin party in the Kingdom of Naples, and his letter to Cicco Simonetta of 30 April [1460], deciphered without a key (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 36 and cart. 1597 no. 117) (v2; [v1](https://doi.org/10.5281/zenodo.25549252)) | [10.5281/zenodo.25554187](https://doi.org/10.5281/zenodo.25554187) | [`2026-12-22_El-prencepo-non-lo-abbandonara-a-Sforza-agent-s-cipher-report-R5510`](2026-12-22_El-prencepo-non-lo-abbandonara-a-Sforza-agent-s-cipher-report-R5510) |
 | 2026-12-22 | "Ich und Lucas Pauli nemen unsern Weg mit grosser Gefar": an imperial envoy's cipher letter from Danzig on the way to Moscow, 18 January [1589], deciphered without a key and joined from two sets of fragments (Vienna, Haus-, Hof- und Staatsarchiv; DECODE record 1579) | [10.5281/zenodo.25550363](https://doi.org/10.5281/zenodo.25550363) | [`2026-12-22_Ich-und-Lucas-Pauli-an-imperial-envoy-s-cipher-letter-from-Danzig-1589-R1579`](2026-12-22_Ich-und-Lucas-Pauli-an-imperial-envoy-s-cipher-letter-from-Danzig-1589-R1579) |
+| 2026-12-22 | "Una praticha che ho a le mano": Roberto Malatesta's cipher letter to Francesco Sforza from Cesena on the Rimini affair of January 1465, read with its key (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 93) | [10.5281/zenodo.25554192](https://doi.org/10.5281/zenodo.25554192) | [`2026-12-22_Una-praticha-che-ho-a-le-mano-Roberto-Malatesta-s-cipher-letter-from-Cesena-R5567`](2026-12-22_Una-praticha-che-ho-a-le-mano-Roberto-Malatesta-s-cipher-letter-from-Cesena-R5567) |
+| 2026-12-22 | "Parcite tyroni": Ottone del Carretto's cipher report on the Genoese exiles, Morsasco, 31 October [1455], read with the key of Tommaso da Rieti (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 64) | [10.5281/zenodo.25554198](https://doi.org/10.5281/zenodo.25554198) | [`2026-12-22_Parcite-tyroni-Ottone-del-Carretto-s-cipher-report-on-the-Genoese-exiles-R5538`](2026-12-22_Parcite-tyroni-Ottone-del-Carretto-s-cipher-report-on-the-Genoese-exiles-R5538) |
+| 2026-12-22 | Three short Sforza cipher pieces read with their keys in the Cremona register Albertoni 97: Gerardo Colli at Venice (DECODE 5508), Giovanni Bianco on Louis XI and Provence (DECODE 5489), and a slip in Alessandro Spinola's cipher of 1470 (DECODE 5531) | [10.5281/zenodo.25554211](https://doi.org/10.5281/zenodo.25554211) | [`2026-12-22_Three-short-Sforza-cipher-pieces-read-with-their-keys-in-Albertoni-97-R5508-R5489-R5531`](2026-12-22_Three-short-Sforza-cipher-pieces-read-with-their-keys-in-Albertoni-97-R5508-R5489-R5531) |
 
 ### On GitHub only (not on Zenodo)
 
 | Date | Title | Folder |
 |---|---|---|
 | 2026-12-12 | Thirteen cipher letters of Alonso Sánchez, Venice 1522: an edition (Real Academia de la Historia, Salazar y Castro 9/23 to 9/26; draft: readings by one reader, not yet checked by a second; no DOI) | [`2026-12-12_Thirteen-cipher-letters-of-Alonso-Sanchez-Venice-1522-an-edition`](2026-12-12_Thirteen-cipher-letters-of-Alonso-Sanchez-Venice-1522-an-edition) |
-| 2026-12-22 | A cipher letter to the Duke of Milan on "le cose de Arimino": the key "cum Magnifico domino Roberto de Malatestis" of 27 January 1465 and a partial reading (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 93; DECODE record 5567; draft: key identified and confirmed, lines 1 to 12 read, the rest in part, no transcription or data file yet; no DOI) | [`2026-12-22_DRAFT-A-cipher-letter-on-le-cose-de-Arimino-and-the-Malatesta-key-of-1465-R5567`](2026-12-22_DRAFT-A-cipher-letter-on-le-cose-de-Arimino-and-the-Malatesta-key-of-1465-R5567) |
+| 2026-12-22 | A cipher letter to the Duke of Milan on "le cose de Arimino": the key "cum Magnifico domino Roberto de Malatestis" of 27 January 1465 and a partial reading (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 93; DECODE record 5567; draft: key identified and confirmed, lines 1 to 12 read, the rest in part, no transcription or data file yet; no DOI; superseded by the full reading, [10.5281/zenodo.25554192](https://doi.org/10.5281/zenodo.25554192)) | [`2026-12-22_DRAFT-A-cipher-letter-on-le-cose-de-Arimino-and-the-Malatesta-key-of-1465-R5567`](2026-12-22_DRAFT-A-cipher-letter-on-le-cose-de-Arimino-and-the-Malatesta-key-of-1465-R5567) |
 
 ## Astronomy (2)
 

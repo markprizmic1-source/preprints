@@ -1,0 +1,62 @@
+pA	a	p with a stroke across the stem
+p~	a	p with a bar above
+p-	b	p with a dash
+pn	c	p with raised n
+oo	c	double o (no dash)
+p_	d	p with a bar at the foot
+do	d	do ligature
+pe	e	p, dash and loop
+Re	e	p with a low stroke and loop (R-like)
+pf	f	p with a dash ending in an upright tick
+te	f	t with dash and loop
+pg	g	p with a dash crossed by a long tick
+t'	g	t with dash and dot(s) above
+ph	h	p, dash, o
+#	h	double-crossed dash (tt-)
+po	i	po
+t-	i	t with dash
+po-	l	po with dash
+ol	l	o joined to a reversed c
+pm	m	po with a bar above
+om	m	o crossed by a tall stroke, o
+cp	n	c-hook joined to p
+oe	n	o, dash and loop
+pa	o	p with raised a
+oo-	o	double o with dash
+pq	p	p with raised q
+qp	p	q-shaped double bowl on one stem
+q_	q	q with a bar through the stem
+ap	q	p with a low left hook
+p'	r	p, dash with a dot or tick above
+qe	r	q, dash and loop
+p.	s	p, dash with a dot below
+7	s	7
+p:	t	p, dash with dots above and below
+8	t	8
+pt	u	p with raised cross
+pu	u	p, dash with raised m
+p"	u	p, dash with two dots above
+pL	x	p with a rising stroke at the foot
+6	x	6
+tte	ss	tt with dash and loop
+S-	tt	S with dash and o
+$	rr	crossed s
+f+	[que]	word sign: long s, dash with long tick
+fi	[quod]	word sign: long s, dash ending in upright
+fe	[que]	word sign: long s, dash and loop
+b7	[Ianuenses]	name sign: b with crossed ascender ending in 7
+b0	[dux Ianue]	name sign: b with crossed ascender ending in o
+L	-	null: lambda
+L~	-	null: lambda with bar
+L+	-	null: lambda with foot dash and tick
+L"	-	null: lambda with dash and two dots
+g-	-	null: g with dash
+H	-	null: H with a middle tick
+H~	-	null: the same with a mark above
+N-	-	null: n-n with a stroke through
+oDo	-	null: o-d-o with cross above
+oPo	-	null: o-p-o with bar (or loop) at the foot
+m/	-	null: m with a long stroke
+f-	-	null: long s with dash
+qf	-	null: q-f
++_	?	upright with a low bar (once)

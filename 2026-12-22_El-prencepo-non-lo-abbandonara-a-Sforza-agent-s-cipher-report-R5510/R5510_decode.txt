@@ -1,14 +1,14 @@
 L01 llustrissime dux messer mariano da monte deldonaco
-L02 della marca consiglieri et magestro [rationale] [·] [è venuto domino …]
+L02 della marca consiglieri et magestro [rationale] [re Renato] [è venuto domino …]
 L03 [… ocupato(?) e de duy castella de Iohanni de Orlando da Roma, li forono concedute]
 L04 [in que… stado da papa Martino, et stato con meco duy dì :] et dalui o sentite
 L05 molte cose
-L06 dice [el vescovo de] marsilia ambasciatore [·] ad uenetia [haveva]
+L06 dice [el vescovo de] marsilia ambasciatore [re Renato] ad uenetia [haveva]
 L07 [… vescovato] che li uenitiani [l'anno gratiose veduto . e] [che]con loro t?ro-
 L08 ua [bono] fondamento [e speranza tra tutto] qullo p?erche era andato
-L09 dice elduca de seesse [haveva facto] capit?uli col figlolo [·] [e da]
+L09 dice elduca de seesse [haveva facto] capit?uli col figlolo [re Renato] [e da]
 L10 [octo dì in qua] uno cancillieri [del] decto duca de s?es?s?e [essere stato]
-L11 ad marsilia [al] [·] [al quale à] facto homagio [e lo] [·] [la] confer-
+L11 ad marsilia [al] [re Renato] [al quale à] facto homagio [e lo] [re Renato] [la] confer-
 L12 mati li capitoli [la …] fact?i el figlolo [è mandato] alduca de
 L13 sesse [uno] gentile homo s?uo famiglo chiamato lo c?e?c?c?go scu-
 L14 deri de scoderia [Adomandandolo se lui haveva veduto] decto cancil-
@@ -22,23 +22,23 @@ L21 [era mandato] quello suo cancelleri [che]i? e?s?tato [molte altre volte]
 L22 [… e .] qullo [che] ce trouai [io quando fui] ad aquis [del mese di iugno]
 L23 [como altre volte] scri?psi.
 L24 dice [essere] {…} cert?is?s?imo elconte iacouo [essere ad]
-L25 petitione [del] [·] [et così de qua è notorio, et inter alia] capitula e che
+L25 petitione [del] [re Renato] [et così de qua è notorio, et inter alia] capitula e che
 L26 li promectono darli [tutta la] signoria [haveva] nel reame la signo-
-L27 ria uostra [che] per mogle la figlola [·] [per fino al presente . dice] [·] ha hauuti
+L27 ria uostra [che] per mogle la figlola [re Renato] [per fino al presente . dice] [.q.] ha hauuti
 L28 trentadui milia ducati
-L29 dice [·] [parola affectuosa] del princepe de taranto et fidarse de lui
+L29 dice [re Renato] [parola affectuosa] del princepe de taranto et fidarse de lui
 L30 [più che de homo che viva(?) e comendalo grandemente . e] excusalo [che] [per altre volte s'è]
 L31 [trovato] ad cacciarlo del reame [ne] ha hauuta. [cagione] per la guerra
 L32 [li] fe la regina iouanna [e] lo ree? loisi [suo fradello] [e] non per
-L33 nimicitia [habea] con? cas?a [·]de francia [e] dice [·] [essere certissimo]
+L33 nimicitia [habea] con? cas?a [·]de francia [e] dice [re Renato] [essere certissimo]
 L34 [che] [may] el prencepo non lo abban- donara ne? se concodiara con
 L35 la sgnoria uostra [Datum ut in alia]
 
-groups 217
-signs 986
+groups 216
+signs 985
 letter signs 964
-clear passages 59
-word signs 20
+clear passages 60
+word signs 19
 doubtful signs 32
 line-end hyphens 8
 struck passages 2

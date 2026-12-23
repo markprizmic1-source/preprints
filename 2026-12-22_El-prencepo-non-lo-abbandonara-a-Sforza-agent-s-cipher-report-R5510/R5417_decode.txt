@@ -1,0 +1,23 @@
+L01 e galee de prouensa [sonno in tutto] dece et [quelle non sonno] partite s?onno gia
+L02 armate [che la] ciurma [anno tolta delle] gente del paes?e et partiranno [fra octo di .]
+L03 [re de Francia] a donati [re Renato] [.Lm.] franchi [sopre] le tagle de lenguadocha [. Devenose] pagare ad
+L04 omnia santi [re Renato] a uenduti dicti [.Lm.] franchi ad mercatanti de auignone
+L05 [& toltone] panni de lana [&] de lino [che denari] non a trouati et tucti li prin-
+L06 cepali suo?i cortesani se sonno obligati al mercatanti [predicti de farli boni]
+L07 dictl? [.Lm.] franchi [ane perduto piu che per terzo / et non na tracti per] dece octo milia du-
+L08 cati de panni li quali se portano in le decte galee [dove] se dice mandara
+L09 cerca quindici milia scudi arescossi dell altri suo dominii [ha in] franc-
+L10 ia [. Non se dice in francia .o. de qua] se faccia adunansa nulla de gente
+L11 darme per mandare {…} in italia secondo se dice ua gia quindici di
+L12 l?assati. del [re Renato] stamo sosp?ecti non faccia guerra ad queste terre
+L13 del papa [et simo ben] proueduti [·] [·] [. 6 . Dat. ult. Aprilis]
+
+groups 123
+signs 546
+letter signs 540
+clear passages 20
+doubtful signs 6
+word signs 6
+line-end hyphens 3
+struck passages 1
+sign types 24

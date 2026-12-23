@@ -1,0 +1,12 @@
+# DECODE R5531, upper slip (ASMi, Carteggio Visconteo-Sforzesco, cart. 1598 no. 57): signs, one line per row
+# names of the signs in key_upper.tsv; {..} = in clear; <..> = lost in the hole; ~..~ = struck out
+01 {Superest} que pp 8p. W p J Cu eq p W J qu Cu + b v0 om J qu oo + b v0 belli non b e k 3 W qu J qu oo + b
+02 {parlarme} d eq 77 PER {ma per quelo ho inteso} v0 p oo 3 J qu oo 3 p 77 J S + J qu 20 + J tbo
+03 W oo S g 3 b qu oo 3 S J qu pu {cum bona conclusione . rearchero intender} h- # b 3 W k eq b 3 J
+04 PER p S v0 g # 3 oo # g W p qu oo {et de tuto avisero Vostra Excellentia . qui se atendeno}
+05 {oratori apostolici et per quelo ho possuto intender} ip Papa 77 oo W qu 3 J p S qu eq qu oo
+06 eq g v0 b 3 d oo 77 # p J W b 3 k ~PER~ b qu d oo S om g 3 77 J 3 e b d eq 77 tbo box que sp. tbo n
+07 3 b om 3 b + b 3 p J # b 3 oxo eq b W qu oo {sero atento ad intender tuto et poy che havero}
+08 {parlato} ip d eq 77 Papa + b oxo eq b W ou J 77 J qu <b> 3 p J {se potera meglio intender} n* eq J
+09 p S d v0 20 S J qu p oo S b {et de tuto avisero Vostra Excellentia ala quale humiliter me}
+10 {ricomando . datum ut in litteris}

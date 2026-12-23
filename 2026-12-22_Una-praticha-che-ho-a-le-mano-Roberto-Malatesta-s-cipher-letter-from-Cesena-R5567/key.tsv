@@ -1,0 +1,70 @@
+## Cremona, Biblioteca Statale, ms. Albertoni 97, f. 143r (DECODE R2853 image P163 right = R10054): "Mediolani die xxvii Januarii MCCCCLXquinto. Cifra cum Mag.co d. Roberto de Malatestis"
+## sign <TAB> value <TAB> form. d = the uncial d of the sheet. All values are from the sheet except where noted.
+1	b	number
+2	b	number
+3	c	number
+4	c	number
+5	d	number
+6	d	number
+7	f	number
+8	f	number
+9	g	number
+10	g	number
+11	h	number
+12	h	number
+13	l	number
+14	l	number
+15	m	number
+16	m	number
+17	n	number
+18	n	number
+19	p	number
+20	p	number
+21	q	number
+22	q	number
+23	r	number
+24	r	number
+25	s	number
+26	s	number
+27	t	number
+28	t	number
+d	a	plain d (first or second a-sign of the sheet; the column is in the gutter)
+d-	a	d with a bar across the top (a-sign; the column is in the gutter)
+dx	a	d with the top crossed by a stroke (a-sign; the column is in the gutter)
+dv	e	d with a horn joined to the top
+d^a	e	d with raised a
+d^e	e	d with raised e
+d^1	i	d with a raised upright, not joined
+d^o	i	d with raised o
+d^u	i	d with raised u
+da	o	d + a on the line
+de	o	d + e on the line
+d1	o	d + short upright on the line
+do	u	d + o on the line
+du	u	d + u on the line
+dd	u	double d
+-	x	long dash (sheet: dash with a short stroke below)
+T	z	T (sheet: inverted T, second z-sign)
+t^p	con	t with a looped stroke and a ring above
+r	ab	r
+r'	al	r, dash, dot above
+r:	am	r, dash, dots above and below
+r.	an	r, dash, dot below
+r#	ap	r, double-crossed dash
+a^1	et	a with raised upright on a dash
+aL	el	a with a long foot
+a-|	en	a, dash ending in an upright
+a^e	es	a with raised e on a dash
+n-|	il	n, dash ending in an upright
+n+	in	n, crossed dash
+n^o	ix	n with raised o on a dash
+e-	ue	e with a bar above; the sheet has "uc" (read as "ue" by the writer)
+e^e	us	e with raised e
+ee~	un	double e with a tilde
+e^u	uu	e with raised u
+hp	[che]	h, dash and p
+h-|	[quanto]	h, dash ending in an upright
+b^a	[Veneti]	b with raised a
+bu	[Arimino]	b + u
+fe	[fanti]	f + e; the sheet: pedites
+#	-	double cross; null in the sheet

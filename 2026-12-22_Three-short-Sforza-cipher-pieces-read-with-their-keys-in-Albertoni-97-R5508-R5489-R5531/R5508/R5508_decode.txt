@@ -1,0 +1,7 @@
+1 heuenutounomesodabolognainfretaa [Signoria di Venezia]  che  
+2 dominoiohanebentiuogli che andato [Signoria di Venezia] nonauolute[ 
+3 tornaresubitodice che mandatoper [Comunita di Bologna] la [Signoria di Venezia] harispos[ 
+4 farpregai {/ V. Ex. he mo advisata del tuto e sapera provedere / due [}
+5 inportantisime {non si po sapere quello che sia}
+{'signs': 137, 'letters': 130, 'words': 7, 'struck': 1}
+41 sign types {'s.': 12, 'd': 10, '9': 9, 'D9': 8, 'i': 7, 'q^o': 5, 'o-': 4, 't^o': 4, 'theta': 4, 'q_': 4, 'p=': 4, '+': 4, '2p': 4, 'L^o': 3, 'g8': 3, 'oto': 3, 'f^o': 3, 'tp': 3, 'a': 3, '2o': 3, '2p^o': 3, 'D-': 3, "q'": 3, 'gra': 2, 'g^o': 2, 'to': 2, '$': 2, 'fo': 2, 'k': 2, 'Do': 2, 'Dxo': 2, 'L': 2, '_|_': 2, 'T': 1, '8': 1, 'phi': 1, 'dq': 1, 'q8': 1, 'oo': 1, 'gt': 1, 'co': 1}

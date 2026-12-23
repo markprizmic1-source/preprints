@@ -1,0 +1,38 @@
+01	«Illustrissime me princeps et Ex.me domine domine mi Singular.me post humilem comendatione(m) etc. p(er) altra»
+02	«mia auixay v(ost)ra Ex.tia como passauano le cose de arimino et ch(e) de qui se teneua lo» signiore
+03	mio patre essere uuiuo «et cusy certamente tene» el signiore mio zio [che] let(?)t(?)re
+04	et missi sonno uenuti dela «/e/ le cose se sono» un poco aquietade «Creda v(ost)r[a»[
+05	«ch(e) quella cosa sia stata mossa a bono o/ a catiuo fino e/ stata una legier cosa p(er) che uolendo» [Veneti] cum c[
+06	tiuo annimo fare una cosa piu [che] unaltra [quanto] si cogniosse [che] ille andaua(?)[
+07	[il(?)le anno fatto una tro(!)sta cosa «senza un fundam(en)to alguno i(n) forma ..o»[
+08	[«..sto elloro catiuo animo et no(n) ano» fatto niente «quando» ille «fossino andati a lor.. g»[
+09	«cho et» [che] ille «auessero creso» el signiore mio patre essere morto «no(n) bixo»
+10	«gniaua q(ue)ste demostratio(n)e in dano como ano fatto no(n) demeno q(ue)sta he stata una cosa .. uoli»[
+11	«de dio et che se cogniosuto elloro .(?).» catiuo annimo «desse cogniosuto zaschuno de che zio p»[
+12	«no in forma ha aperto lochio de la me(n)te ad multi e/» non uoria «p(er) una gram cosa no(n)»[
+13	«siguito q(ue)sto che . El coloro che . loro danno a questa matteria si e.» [che] dicone [che] da chiomen[
+14	loro «che fo a quisti dy passati» am ilano intixe da uno di quille di «v(ost)ra Ex.tia ..»[
+15	«de certo menaua» uno tratato in rimino apetione «de v(ost)ra Ex.tia .. et ch(e)»[
+16	«sentando de» la morte «del» signiore mio patre «. auendo loro q(ue)llo auixo de mi»[
+17	«dubitano che io no(n) mouasse qualche cosa / a petitio(n)e de v(ost)ra Ex.tia . se mossino a fare q(ue)llo ch(e)»[
+18	«et cusy ho . uisto» una litera sd(!)riue madi(!)na ixotta al signiore[
+19	cio «de quella matteria /e/ secondo el suo scriuire» lei «el crede certamente . Siche Signiore le cose»
+20	«stano a questo termino / Et quando v(ost)ra Ex. .» uora fare piu una [che] unaltra «del continuo c.»[
+21	pod(!)ha spesa «ghe» reusira ziasd(!)uno pense(?)ro [che] la fara «. Se dio no(n) ze uora . esser»
+22	«i(n) tutto i(n) contro / aza . p(er) una» praticha [che] ho ale mano «la qual piu presto / mi par piu tosto douer»
+23	«dire» abbocha «che» scriuire «. mi par sia meglio a sup(er)sedere v(ost)ra Ex. . intendera lo tucto»
+24	«e/ poy comandara et sara obidita fina la uita ze durara /» madonn ixotta «com..e»[
+25	«p(er)» la terra [che] he stata piu di [che] non he us(?)d(!)ita di chatello «/e/ Cre»[
+26	«a stare» in la terra «como .» staua «prima inanti che passi pochi»[
+27	«Apresso quando agustino da martinengo se parti de rauena p(er) uenire . arimino .»[
+28	«Antonello de forli se li fezi incontro co(n) quelle giente darme de lichiesa co(n)»[
+29	«e/ cosy bixognio tornasse in dreto . El gouernatore zoe . lo uescouo de peruxa . ma»[
+30	[che] ui(!)lendo mandare [fanti] in [Arimino] [che](?) hera molto contento[
+31	de giente darme et de tutto qello [che] l podisse «. et»[
+32	[«etc. Iterum me rac[omando] .. a la v(ost)ra .. Cese»[
+
+{'clear passages': 51, 'letter': 521, 'null': 1, 'signs': 579, 'syllable': 39, 'word sign': 18}
+sign types 63
+unknown []
+doubtful [('03', '27'), ('03', '27'), ('06', 'dx'), ('07', 'n-|'), ('21', 'd^a'), ('25', 'e^e'), ('30', 'hp')]
+slips [('07', 'd1'), ('18', '6'), ('18', 'd^1'), ('21', '6'), ('21', '5'), ('25', '6'), ('30', 'd^o')]
