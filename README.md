@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (70)](#historical-cryptography-70) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (72)](#historical-cryptography-72) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (70)
+## Historical cryptography (72)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -98,6 +98,8 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-22 | "Parcite tyroni": Ottone del Carretto's cipher report on the Genoese exiles, Morsasco, 31 October [1455], read with the key of Tommaso da Rieti (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 64) | [10.5281/zenodo.25554198](https://doi.org/10.5281/zenodo.25554198) | [`2026-12-22_Parcite-tyroni-Ottone-del-Carretto-s-cipher-report-on-the-Genoese-exiles-R5538`](2026-12-22_Parcite-tyroni-Ottone-del-Carretto-s-cipher-report-on-the-Genoese-exiles-R5538) |
 | 2026-12-22 | Three short Sforza cipher pieces read with their keys in the Cremona register Albertoni 97: Gerardo Colli at Venice (DECODE 5508), Giovanni Bianco on Louis XI and Provence (DECODE 5489), and a slip in Alessandro Spinola's cipher of 1470 (DECODE 5531) | [10.5281/zenodo.25554211](https://doi.org/10.5281/zenodo.25554211) | [`2026-12-22_Three-short-Sforza-cipher-pieces-read-with-their-keys-in-Albertoni-97-R5508-R5489-R5531`](2026-12-22_Three-short-Sforza-cipher-pieces-read-with-their-keys-in-Albertoni-97-R5508-R5489-R5531) |
 | 2026-12-22 | "Zobia pasata da matina": a cipher letter of Antonio da Romagnano to Francesco Sforza on the coup of Thonon, 12 July 1462, read with its key (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 52) | [10.5281/zenodo.25554368](https://doi.org/10.5281/zenodo.25554368) | [`2026-12-22_Zobia-pasata-da-matina-Antonio-da-Romagnano-s-cipher-letter-on-the-coup-of-Thonon-R5526`](2026-12-22_Zobia-pasata-da-matina-Antonio-da-Romagnano-s-cipher-letter-on-the-coup-of-Thonon-R5526) |
+| 2026-12-23 | The ministers' code of 1717: seven French despatches of 1717–1718 among the Blenheim intercepts, read with a key in the British decipherers' volume (British Library, Add MS 61574 and Add MS 32263; DECODE R8075, R8078, R8080, R8081, R8086, R8087, R8088) | [10.5281/zenodo.25575310](https://doi.org/10.5281/zenodo.25575310) | [`2026-12-23_The-ministers-code-of-1717-seven-French-despatches-among-the-Blenheim-intercepts-R8075-R8088`](2026-12-23_The-ministers-code-of-1717-seven-French-despatches-among-the-Blenheim-intercepts-R8075-R8088) |
+| 2026-12-23 | "El secreto alma del estado": a Spanish number key of the Vigenère kind and its two example sentences (Vienna, Haus-, Hof- und Staatsarchiv, Staatskanzlei, Interiora, Chiffrenschlüssel, Kt. 20, alt Fasz. ad 27, f. 3; DECODE R2223) | [10.5281/zenodo.25575338](https://doi.org/10.5281/zenodo.25575338) | [`2026-12-23_El-secreto-alma-del-estado-a-Spanish-number-key-of-the-Vigenere-kind-R2223`](2026-12-23_El-secreto-alma-del-estado-a-Spanish-number-key-of-the-Vigenere-kind-R2223) |
 
 ### On GitHub only (not on Zenodo)
 
@@ -105,6 +107,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 |---|---|---|
 | 2026-12-12 | Thirteen cipher letters of Alonso Sánchez, Venice 1522: an edition (Real Academia de la Historia, Salazar y Castro 9/23 to 9/26; draft: readings by one reader, not yet checked by a second; no DOI) | [`2026-12-12_Thirteen-cipher-letters-of-Alonso-Sanchez-Venice-1522-an-edition`](2026-12-12_Thirteen-cipher-letters-of-Alonso-Sanchez-Venice-1522-an-edition) |
 | 2026-12-22 | A cipher letter to the Duke of Milan on "le cose de Arimino": the key "cum Magnifico domino Roberto de Malatestis" of 27 January 1465 and a partial reading (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 93; DECODE record 5567; draft: key identified and confirmed, lines 1 to 12 read, the rest in part, no transcription or data file yet; no DOI; superseded by the full reading, [10.5281/zenodo.25554192](https://doi.org/10.5281/zenodo.25554192)) | [`2026-12-22_DRAFT-A-cipher-letter-on-le-cose-de-Arimino-and-the-Malatesta-key-of-1465-R5567`](2026-12-22_DRAFT-A-cipher-letter-on-le-cose-de-Arimino-and-the-Malatesta-key-of-1465-R5567) |
+| 2026-12-23 | A cipher letter of Cosimo de' Medici(?) to Francesco Sforza, read in part with the key "Zifra cum Cosma de Medicis" (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 53; DECODE record 5527; draft: key identified, more than half read, not yet in sentences throughout; one reader; no DOI) | [`2026-12-23_DRAFT-A-cipher-letter-of-Cosimo-de-Medici-to-Francesco-Sforza-read-in-part-R5527`](2026-12-23_DRAFT-A-cipher-letter-of-Cosimo-de-Medici-to-Francesco-Sforza-read-in-part-R5527) |
 
 ## Astronomy (2)
 
