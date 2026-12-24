@@ -1,0 +1,18 @@
+cipher signs: 1024 (letter, lines 2-29: 896 in 28 lines; slip: 128 in 5 lines)
+  letters, doubles and con by the sheet value       948  (92.6%)
+  the t sign standing alone for et                   15  (1.5%)
+  word signs of the sheet                            14  (1.4%)
+  value set by sense against the sheet value          2  (0.2%)
+  nulls                                              41  (4.0%)
+  not read                                            4  (0.4%)
+signs that carry text: 983; read: 979 (99.6%); not read: 4
+doubtful readings among the signs read: 8; read without a doubt mark: 971 (98.8% of the signs that carry text)
+doubtful nulls: 1
+labels: 58 (clear 1, double 5, letter 41, none 1, null 5, syllable 1, word 4)
+table uses agree with the transcription: yes
+word signs: [Duca] 8, [Papa] 3, [ambassatore] 2, [perche] 1
+letters with signs: 21; signs per letter: a 3, b 1, c 2, d 2, e 2, f 1, g 2, h 2, i 3, l 2, m 2, n 2, o 3, p 1, q 1, r 3, s 2, t 2, u 3, x 1, z 1
+the t sign (trident): as t 4, alone for et 15
+nulls by sign: K 15, O/ 14, phi 8, ss 3, , 1
+doubtful places: L4.36 -o, L16.17 h, L19.22 3, L19.24 AMB, L23.27 b, L27.23 ss, S2.7 AMB, S3.14 4, S4.19 o-
+not read: L3.5 ?, L14.22 w, L14.23 dq, L17.14 ?

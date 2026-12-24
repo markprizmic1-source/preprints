@@ -1,0 +1,59 @@
+label	description	value	class	uses
+o-	o with a stroke to the right	a	letter	48
+=	two short bars	a	letter	44
+3	round 3	a	letter	21
+c	c	b	letter	4
+4	4	c	letter	32
+7	7	c	letter	9
+dq	small q with a curled tail	d	letter	21
+~	flat cup with a stroke on each side (tilde-like)	d	letter	14
+-o	o with a stroke to the left	e	letter	100
+th	thorn-like sign	e	letter	23
+g	g, 8-shaped	f	letter	16
+h	h	g	letter	10
+w	omega	g	letter	2
+m	m	h	letter	12
+L	L	h	letter	11
+O.	o with a dot inside	i	letter	46
+ff	ff	i	letter	27
+p+	p with two crossbars	i	letter	13
+6	6	l	letter	22
+Y	two-prong Y	l	letter	10
+q	q	m	letter	32
+s	s (also 5-like)	m	letter	9
+R	R	n	letter	28
+r	r	n	letter	22
+d	delta	o	letter	64
+a	a	o	letter	26
+q+	q with a bar across the descender	o	letter	12
+S	long s	p	letter	17
+qu	delta with a hook to the right	q	letter	8
+e	e (theta-like)	r	letter	60
+b	b	r	letter	7
+z3r	flat 3 (in "ianuarii" only)	r	letter	1
+b-	b with a bar	s	letter	27
+h-	h with a bar	s	letter	21
+z3	flat-topped ezh	t	letter	55
+psi	trident (psi)	t	letter	19
+x	x	u	letter	34
+X'	x with a loop	u	letter	8
+X3	x-like form (in "Pandulfus" only)	u	letter	1
+div	7-like sign with dots	x	letter	4
+Z	circle with a dot, on a cross	z	letter	5
+cc	f-like hooked sign	cc	double	1
+M	M-like sign	ff	double	1
+k	k	ll	double	5
+nn	alpha-like crossed sign	nn	double	1
+vv	v with dots above	ss	double	11
+con	p-like sign with a tail to the left	con	syllable	3
+A	A with a bar and a small o	[Duca]	word	8
++	cross	[Papa]	word	3
+AMB	long s and r with a flourish, after an at-like stroke	[ambassatore]	word	2
+N	N	[perche]	word	1
+K	k with a bar		null	15
+O/	o with a long stroke through it		null	14
+phi	phi		null	8
+ss	ss		null	3
+,	comma-like stroke		null	1
+?	sign under a blot		none	2
+1461	the figures 1461 in clear	1461	clear	1
