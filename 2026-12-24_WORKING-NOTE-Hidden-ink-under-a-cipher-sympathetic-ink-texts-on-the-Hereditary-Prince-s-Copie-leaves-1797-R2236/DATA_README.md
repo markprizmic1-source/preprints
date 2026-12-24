@@ -8,3 +8,5 @@
 - `copie1_transcription_cyphersolver.txt` - transcription of Copie No. 1 by the CypherSolver project (MIT licence, (c) 2026 Dan Bourdeau), unchanged.
 
 The blind readings were made by independent AI readers (each saw only the image strips and wrote its own file); the counting rule and the chance test are designed for that. The blank-paper control tests for words seen in noise.
+
+Zenodo record: https://doi.org/10.5281/zenodo.25616403 (working note PDF and this data as a zip, version v1, 24 December 2026).
