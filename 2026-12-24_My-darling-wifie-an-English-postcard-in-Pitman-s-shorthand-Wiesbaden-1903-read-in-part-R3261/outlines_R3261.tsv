@@ -1,0 +1,33 @@
+card	line	n	outline (what is drawn)	reading	status
+R3261	1	1	m, diphthong I	My	read
+R3261	1	2	d-r-l, dot -ing	darling	read
+R3261	1	3	wi- angle sign, f, dot, then exclamation mark	wifie	read
+R3261	1	4	d logogram	Do	read
+R3261	1	5	u sign	you	read
+R3261	1	6	l-k, diphthong I	like	read
+R3261	1	7	th-s logogram, dot	this	read
+R3261	1	8	v, diphthong U, full stop	view	read
+R3261	1	9	I sign	I	read
+R3261	2	1	m, light dot above its end	am	doubtful
+R3261	2	2	open s circle, rising stroke, tick on the left, dot on the right (1889 dictionary: sorry has these parts with a straight r; the curve here is nearer s-l)	sorry	doubtful
+R3261	2	3	dot	the	read
+R3261	2	4	k, rising r, d/t, dot (1889 dictionary, p. 36, joins r and d in one curved stroke; the parts are the same)	card	read
+R3261	2	5	s circle above the line (table: has, as; on the line: is, his)	is / has	doubtful
+R3261	2	6	d-r, heavy mark above, dot; followed by the wavy DASH, which is punctuation	dirty	doubtful
+R3261	2	7	sh-p, hyphen ticks, w-r-n with heavy dash (aw), semicolon	shop-worn	read
+R3261	3	1	short tick	but	read
+R3261	3	2	t logogram	it	read
+R3261	3	3	s circle	is	read
+R3261	3	4	dot	the	read
+R3261	3	5	b-st loop, dot	best	read
+R3261	3	6	pr-k-r-bl, dash and U sign	procurable	read
+R3261	3	7	n logogram	in	read
+R3261	3	8	th-s logogram, dot	this	read
+R3261	3	9	t-n, diphthong OW, full stop	town	read
+R3261	4	1	long heavy m with large final loop (47 dictionary words of the type m/mp + s, st, ses viewed; none fits)	-	unread
+R3261	4	2	s circle	-	unread
+R3261	4	3	dot, light f curve	-	unread
+R3261	4	4	v curve on the line (table: have), no sense in context	-	unread
+R3261	4	5	narrow loop inside a v/f curve, vowel dot (e) before it, final n hook (Stephen, 1889 dictionary p. 295, fits about as well)	seven	doubtful
+R3261	5	1	ch/j-m, vowels before and after m, two capital strokes (a name)	Jimmy	doubtful
+R3261	5	2	same consonants and vowel places, two capital strokes	Jimmy	doubtful
