@@ -1,0 +1,57 @@
+# Sign table: label <TAB> value <TAB> class <TAB> shape in the slip <TAB> place on the key sheet (Cremona, ms. Albertoni 97, f. 59r) <TAB> uses
++	a	letter	cross	a, 1st	8
+o	a	letter	small ring	a, 2nd	18
+q	a	letter	small q (ring on a stem)	a, 3rd	5
+L	b	letter	lambda	b	4
+d	c	letter	round d with a curl	c	5
+Q	d	letter	q with a bar through the stem	d	19
+v	e	letter	v	e, 1st	21
+T	e	letter	T	e, 2nd	6
+//	e	letter	two slanting strokes	e, 3rd (two bars)	7
+G	f	letter	Gamma	f	3
+J	g	letter	reversed L	g	4
+:	h	letter	colon	h	1
+f	i	letter	f	i, 1st	11
+g	i	letter	g with a flat top	i, 2nd	4
+K	i	letter	K	i, 3rd	6
+2	l	letter	2	l	5
+W	m	letter	inverted T between two dots	m	3
+I:	n	letter	upright with a colon	n	12
+6	o	letter	6	o, 1st	3
+pp	o	letter	two looped long strokes	o, 2nd	4
+4	o	letter	4	o, 3rd	10
+r	p	letter	r-like hook	p	7
+Y	q	letter	Y	q	3
+u	r	letter	u	r	13
+z	s	letter	z with a bar	s	13
+B	t	letter	b with a top bar	t	8
+ff	u	letter	ff	u, 1st	7
+x	u	letter	x	u, 2nd	7
+inf	u	letter	lying 8	u, 3rd	1
+ooo	ll	double	two rings joined, dots	ll	2
+H	mm	double	two crossed uprights	mm	2
+pi2	nn	double	pi with two rings above	nn	1
+pi1	nn	double	pi with a ring above	nn (sheet: two dots)	2
+g*	rr	double	g with a ring above	rr	2
+8^	ss	double	8 with horns	ss	1
+P	Imperatore	word	reversed-P loop	Imperator	1
+Q2	perche	word	q with two bars	perche	1
+x*	la Signoria Vostra	word	x with a ring above	La S. V.	1
+R*	la Maesta sua	word	n with long tail and hook	La M.ta s.	1
+E	non	word	E with three bars	non	1
+6n	-	null	6 at the head of a line	null list, 1st	3
+9	-	null	9	null list	2
+++	-	null	double-barred cross	null list	2
+c*	-	null	c with tilde and ring	null list	1
+fo	-	null	f joined to a small o	null list	1
+gp	-	null	g joined to a looped stroke	null list	3
+8	-	null	8	null list	2
+h	-	null	b/h (with 3)	null list (b3)	1
+3	-	null	3	null list (b3)	1
+V_	-	null	v underlined	null list	1
++:	-	null	cross with dots	null list	1
+infn	-	null	lying 8 at the head of a line	null list	1
+...	-	null	dots with a dash	null list	2
+z8	-	null	z with an 8	null list	1
+oTo	-	null	ring, T, ring	null list	1
+&	-	null	lying 8 with a stem	null list	1

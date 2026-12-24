@@ -1,0 +1,9 @@
+lines: 10
+cipher signs: 258
+by class: letter 218, double 10, word 5, null 24, lost 1
+signs that carry text: 234 ; read: 233 (99.6%) ; lost in the hole: 1
+sign forms in the table: 56 ( letter 29, double 6, word 5, null 16 )
+letters of the alphabet used: 19 abcdefghilmnopqrstu
+forms used once: 19
+nulls at the head of a line (unbroken run from the first sign): 16 ; elsewhere: 8
+all checks passed
