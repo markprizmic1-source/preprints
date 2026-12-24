@@ -1,0 +1,43 @@
+line	side	position	word	confidence	note
+19	L	-	[?]	-	strip only 5 px tall; nothing readable
+18	R	~x620	L[?]	P	capital L/loop then illegible; same text as lower writing line in line17 R
+18	R	~x880	&	P	ampersand-like loop
+17	L	upper ~x560	&	P	small ampersand/l' between words; upper writing line
+17	L	upper ~x1380	la	P	short word before illegible word at right edge
+16	L	~x560	[?]ent	P	ending -ent visible
+16	L	~x710	pour	C	p-o-u-r clear in both filters
+16	L	~x880	en	P	may join next word (en[?]ner / entra[?]ner)
+16	L	~x1000	[?]ner	P	ending -ner; first letters faint
+16	L	~x1280	le	P	
+16	L	~x1400	prob[?]	P	p-r-o-b visible, rest runs off edge
+16	R	~x350	[?]an[?]	P	could be dans; first letter not seen
+16	R	~x800	l'atta[?]	P	l'atta then 2-4 faint letters
+16	R	~x1250	pou[?]	P	
+15	L	~x1100	par	P	
+15	L	~x1400	l'Empereu[?]	P	capital loop + mpereu; last letter at edge; R side starts with [?]pereur overlap
+14	L	-	[?]	-	only -ment-like strokes; nothing secure
+13	L	~x620	la	P	short word
+12	L	~x700	pou[?]	P	weak
+12	R	~x700	prom[?]	P	p-r-o-m then -esse-like run
+11	L	-	[?]	-	illegible
+10	L	-	[?]	-	illegible
+10	R	-	[?]	-	illegible
+09	L	~x1100	et	P	weak
+08	L	~x850	comp[?]	P	c-o-m-p then run of minims
+07	R	~x560	[?]ités	P	-ités/-ides ending
+07	R	~x790	bien	P	b-i-e-n; could be bon
+06	L	~x700	pourqu[?]	P	p..rqu visible
+06	L	~x1050	proj[?]	P	
+05	R	~x1000	[?]ai[?]e	P	weak
+04	L	~x1250	publi[?]	P	publi + 1 letter (c/é)
+04	L	~x1480	pour	C	clear; repeated at start of R side (overlap)
+04	R	~x980	Citoyen	P	C-i-t-o-y-e-n; best word in R4
+03	R	~x640	pour	P	
+02	L	~x480	pou[?]	P	pou + long tail (pourr-?)
+02	L	~x760	[?]ation	P	could be nation; first letter uncertain
+02	R	~x620	à	P	isolated a
+02	R	~x760	[?]ous	P	vous or nous
+01	L	~x950	Com[?]ent	P	capital C + om + -ent; middle unreadable
+00	L	upper ~x960	les	P	
+00	L	upper ~x1130	[?]rand	P	possibly grand
+00	L	lower ~x880	Su[?]	P	S-u then faint

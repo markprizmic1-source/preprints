@@ -1,0 +1,77 @@
+line	side	position	word	confidence	note
+00	L	1	Je	P	large initial J at left of upper pale line; could be J'ai
+00	L	2	reçu	P	r-e-c-u visible, cedilla not seen
+00	L	3	[?]ment	P	partial; -ment ending only
+00	L	4	les	P	short word before long gap, upper loop of l
+00	L	5	gra[?]d	P	partial; could be grand
+00	L	6	[?]	-	rest of upper line unreadable
+00	L	7	et	P	lower pale line, short word ~x400
+00	L	8	Sui[?]e	P	partial; Suisse or Suite, not resolved
+01	L	1	la	P	before capital-like stroke ~x750
+01	L	2	[?]ven[?]	P	partial only; long word x860-1500
+01	R	1	[?]	-	unreadable
+02	L	1	pre[?]	P	partial; x400-650
+02	L	2	de	P	x960-1040
+02	R	1	donner	P	x450-620, weak
+02	R	2	à	P	short stroke after donner
+03	L	1	en	P	x470-520
+03	R	1	[?]	-	unreadable
+04	L	1	et	P	first pale word x280
+04	L	2	[?]ment	P	partial; long word x430-760 ending -ment
+04	L	3	génér[?]	P	partial; g-e-n-e-r visible x790-1010
+04	L	4	publi[?]	P	partial; public or publié
+04	L	5	pour	C	clearest word of line, x1380-1500
+04	R	1	pour	C	overlap with end of 04 L
+04	R	2	être	P	e-t-r-e, circumflex not seen
+04	R	3	fourni[?]	P	partial; f-o-u-r-n-i visible
+04	R	4	du	P	short word x650-720
+04	R	5	citoyen	P	x880-1060; c-i-t-o-y-e-n
+04	R	6	[?]	-	long capitalised word x1110-1500, possibly a name; not read
+05	L	1	[?]	-	unreadable
+05	R	1	[?]	-	unreadable
+06	L	1	à	P	isolated short word x500
+06	L	2	pr[?]	P	partial x600-830
+06	R	1	en	P	x760-800
+07	R	1	comm[?]	P	partial x780-880; comme?
+07	R	2	f[?]	P	word starting f x900-1100
+08	L	1	[?]	-	unreadable
+08	R	1	[?]	-	unreadable
+09	L	1	[?]embre	P	partial x570-800; membre?
+09	L	2	de	P	x960
+09	L	3	géné[?]	P	partial x1280-1560
+09	R	1	[?]	-	unreadable start
+09	R	2	et	P	x1110
+09	R	3	[?]ssion	P	partial ending
+10	L	1	de	P	x540-600
+10	L	2	[?]	-	unreadable
+10	L	3	ex[?]	P	partial x940-1000
+10	R	1	[?]	-	several short words, not resolved
+11	L	1	[?]	-	unreadable
+11	R	1	[?]	-	unreadable
+12	L	1	elle	P	x820-900
+12	L	2	forme	P	x980-1180; f-o-r-m-e
+12	R	1	promesse	P	x620-860; p-r-o-m-e-s-s-e
+12	R	2	de	P	x900
+12	R	3	[?]ment	P	partial ending at right
+13	L	1	Bru[?]	P	first pale word; possibly Bruxelles, not confirmed
+13	R	1	et	P	x1000
+14	L	1	[?]	-	unreadable
+14	R	1	[?]	-	unreadable
+15	L	1	l'[?]pereur	P	partial x1330-1580; L-...-pereu visible
+15	R	1	[?]	-	unreadable
+16	L	1	pour	C	upper pale line x690-790, clear p-o-u-r
+16	L	2	entraîner	P	x880-1260; en-traîner, circumflex not seen
+16	L	3	le	P	x1280
+16	L	4	prob[?]	P	partial x1300-1580
+16	R	1	l'amb[?]	P	partial x320-440; could be l'ambition, not confirmed
+16	R	2	attach[?]	P	partial x750-1000
+16	R	3	par	P	x1170-1240
+16	R	4	le	P	x1260
+16	L	5	&	P	lower pale line x560, ampersand form
+16	L	6	le	P	lower pale line x1380 (same text as 17 L upper)
+17	L	1	en	P	lower pale line x980 (same text as 18 L)
+17	L	2	arg[?]	P	partial x1100-1500
+17	R	1	&	P	lower pale line x900, ampersand form
+18	L	1	-	-	duplicate of 17 L lower line
+18	R	1	-	-	duplicate of 17 R lower line
+19	L	1	-	-	strip empty

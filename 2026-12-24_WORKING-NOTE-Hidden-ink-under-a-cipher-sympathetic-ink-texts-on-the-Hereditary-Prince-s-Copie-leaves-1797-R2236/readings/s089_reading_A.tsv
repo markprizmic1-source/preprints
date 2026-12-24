@@ -1,0 +1,56 @@
+line	side	position	word	confidence	note
+00	L	1	[heading only]	-	Copia Copiae heading; no pale text seen
+01	R	1	[?]	-	upper pale row; letters look like "-lenendu.." then "n vorrelle"; not readable as words
+01	R	2	[?]	-	lower pale row; traces only
+02	L	1	comp[?]e	P	partial; first word of pale row, c-o-m-p visible, could be compte/comple
+02	L	2	[?]	-	long word, R?spe?t?b?e-like shape; unread
+02	L	3	de	P	short word mid-row
+02	R	1	[?]	-	traces only
+03	L	1	les	P	first word of pale row; could also be lui
+03	L	2	[?]	-	capitalised word ?atriot-like; unread
+03	R	1	corps	P	upper pale row, before germanique
+03	R	2	germaniques	P	g-e-r-m-a-n-i-?-u-e(s) visible; ending uncertain
+03	R	3	de	P	lower row
+03	R	4	la	P	lower row
+03	R	5	Coalition	P	capital C + -lition clear; middle letters (oa) uncertain; alt Constitution less likely by length
+04	L	1	de	P	before l'Empire
+04	L	2	l'Empire	P	l'E?pire; m read from shape
+04	R	1	leur	P	before integrité
+04	R	2	integrité	P	i-n-t-e-g-r-i-t-e visible; final accent not seen; followed by full stop
+05	L	1	[?]ment	P	partial; long word ending -ment (u..s..ment)
+05	L	2	avec	P	after the -ment word
+05	R	1	Gouvernement	P	G + -ouvernement visible in m and b
+06	L	1	que	C	clear
+06	L	2	les	P	or lui
+06	L	3	pr[?]	P	partial; long word starting pr- (pre?d...), ending unread
+06	R	1	[?]ement	P	partial; first word of row, -ement
+06	R	2	qui	P	
+06	R	3	l'attachent	P	l'att?ch?nt; middle vowels uncertain
+07	L	1	la	P	first word of pale row
+07	L	2	nation	P	n-a-t-i-o-n; t/c ambiguous
+07	L	3	Françoise	P	F + -rançoise shape; ending -oise / -aise uncertain
+07	L	4	qui	P	or que
+07	R	1	[?]	-	row present but unread; ends with long word d?sobl?g?- shape
+08	L	1	[H]ollande	P	-ollande clear, initial capital unclear (H/K)
+08	R	1	[?]	-	traces only
+09	L	1	[?]	-	upper row; s?uvenir-like word, unread
+09	R	1	[?]	-	upper row; long capitalised word unread
+10	L	1	[?]ment	P	partial; row begins -ment
+10	L	2	et	P	
+10	L	3	que	P	or qui
+10	L	4	lui	P	
+10	L	5	pr[?]pose	P	partial; propose/prepare ambiguous
+10	R	1	propr[?]	P	partial; near right end of row
+10	L	6	[?]	-	lower row; unread
+11	L	1	[?]	-	lower row; fait-like shape, unread
+12	L	1	[?]	-	no legible pale text
+13	L	1	[?]	-	no legible pale text
+14	L	1	[?]	-	no legible pale text
+15	L	1	[?]	-	only ruled-line trace
+16	R	1	[?]	-	faint row, unread
+17	R	1	a	P	before l'Empire
+17	R	2	l'Empire	P	l'E?pire shape; m uncertain
+17	R	3	[?]	-	lower row; word ending -t followed by full stop (fait.?)
+18	R	1	[?]	-	traces only
+19	L	1	[?]	-	no legible pale text
+20	L	1	[?]	-	no legible pale text

@@ -1,0 +1,60 @@
+line	side	position	word	confidence	note
+15	L	1	[?]donne[?]	P	upper pale line (main line of strip); "donne" or "donné", ending unclear
+15	L	2	le	P	upper/main line; after donne
+15	L	3	lesqu[?]	P	main line; "lesquel..." partial, rest unreadable
+15	L	4	[?]	-	main line; 2-3 words unreadable before "con..."
+15	R	1	con[?]	P	main line; overlaps end of 15L
+15	R	2	importante	P	main line; could be "importantes"
+15	R	3	de	P	main line
+15	R	4	le	P	main line
+15	R	5	Di[?]man[?]	P	main line; looks like "Dimanche"-shaped but only D-i-...-m-a-n legible
+16	L	1	[?]	-	main line start unreadable
+16	L	2	a	P	main line
+16	L	3	faire	P	main line, right end of L half ("a faire")
+17	L	1	perman[?]	P	upper pale line (=lower line of strip 16); "permanent/permanence" shape
+17	R	1	par	P	upper pale line, middle
+17	R	2	[?]jours	P	upper pale line; "jours" or "pour", weak
+18	R	1	l'espoir	P	upper pale line, left; "l'esp..." clear-ish, ending weak
+18	R	2	Quant	P	upper pale line; capital Q/G + "ant"
+18	R	3	Angl[?]	P	upper pale line, right end; "Anglais/Angleterre" shape, A-n-g-l only
+19	L	1	que	P	upper pale line, middle
+19	L	2	on	P	upper pale line, after que
+20	L	1	probablement	P	upper pale line (=lower line of strip 19); letters p-r-o-b-a-b-l-e-m-e-n-t traceable in both filters
+21	L	1	[?]	-	lines 21-22 essentially unreadable in both filters
+23	L	1	[?]	-	unreadable
+24	R	1	Pa[?]	P	lower pale line, far right; capital P + a; possibly "Paris" (not verified)
+25	L	1	[?]	-	unreadable
+26	L	1	[?]	-	unreadable
+27	L	1	[?]	-	unreadable
+28	R	1	de	P	lower pale line, middle
+29	L	1	de	P	main line, right end
+29	L	2	la	P	main line, right end after de
+29	R	1	con[?]	P	main line; "conduite?" shape, only c-o-n sure
+29	R	2	que	P	main line, right end
+14	L	1	que	P	main line, middle-right
+14	L	2	le	P	main line, after que
+14	L	3	Senat	P	main line; capital S + e-n-a-t, accent not visible
+14	R	1	Bell[?]	P	main line, left; "Bell..." (Bellune/Belleau? not resolved)
+14	R	2	je	P	main line
+14	R	3	pou[?]	P	main line; "pourra/pouvois" shape
+13	L	1	communiqu[?]	P	main line; "communiqué/communiquer"
+13	L	2	inform[?]	P	main line, right; "information(s)/informer"
+13	R	1	en	P	main line
+12	L	1	propo[?]	P	main line; "propo-/propa-" uncertain
+12	L	2	Con[?]t	P	main line; "Concert/Contrat"-shaped
+12	L	3	Mon[?]	P	main line, right end; capital M + o-n
+11	L	1	[?]sque	P	main line; "lorsque/jusque" ambiguous
+11	L	2	de	P	main line, right of middle
+10	R	1	plus	P	main line, right
+10	R	2	de	P	main line, right end
+09	R	1	communiqu[?]	P	upper pale line (=lower line of strip 08); weak
+09	R	2	le	P	upper pale line, right end
+08	R	1	que	P	upper pale line
+08	R	2	par	P	upper pale line, right
+08	L	1	de	P	lower pale line, middle
+07	R	1	M.	P	upper pale line (=lower line of strip 06), right
+07	R	2	le	P	upper pale line, after M.
+07	R	3	par	P	lower pale line, right
+03	R	1	de	P	upper pale line, middle-right
+03	R	2	la	P	upper pale line, after de
+01	L	1	[?]	-	lines 00-02 unreadable except isolated letters

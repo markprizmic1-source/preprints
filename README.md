@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (110)](#historical-cryptography-110) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (111)](#historical-cryptography-111) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (110)
+## Historical cryptography (111)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -147,6 +147,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-24 | "That place with no name on it": a shorthand postcard from South Coventry, Connecticut, 1906 (Schrödel collection; DECODE record 3298; English, most probably in Graham's Standard Phonography, a published shorthand system, so a reading and not the breaking of a cipher; 58 of 66 outlines firm, 87.9%, 5 doubtful, 3 unread; one reader, no second reading; no DOI) | [`2026-12-24_That-place-with-no-name-on-it-a-shorthand-postcard-from-South-Coventry-Connecticut-1906-R3298`](2026-12-24_That-place-with-no-name-on-it-a-shorthand-postcard-from-South-Coventry-Connecticut-1906-R3298) |
 | 2026-12-24 | "Charlie is attending Supreme Court this morning": a shorthand postcard from Topeka, 1939 (Schrödel collection; DECODE record 3260; English, in Pitman's published shorthand, so a reading and not the breaking of a cipher; a partial reading: 30 of 43 outlines firm, 69.8%, 7 doubtful, 6 unread; one reader, no second reading; no DOI) | [`2026-12-24_Charlie-is-attending-Supreme-Court-this-morning-a-shorthand-postcard-from-Topeka-1939-R3260`](2026-12-24_Charlie-is-attending-Supreme-Court-this-morning-a-shorthand-postcard-from-Topeka-1939-R3260) |
 | 2026-12-24 | Smith from the Highlands, and "of commissions": partial readings of a royalist cipher letter in Abraham Cowley's hand (Paris, 28 Dec 1652; BL Harley MS 7003 f. 314; DECODE record 7768) and of Burghley's letter to Walsingham of 2 Sept 1571 (BL Harley MS 260 f. 143v; DECODE record 8357) (partial and probable, not proven: 13 of 22 code numbers of the Cowley letter, about 80% likely right; one of two items of the Burghley letter, about 60%; no key found; 14 of 39 items in five related records; one reader) | [10.5281/zenodo.25615790](https://doi.org/10.5281/zenodo.25615790) | [`2026-12-24_Smith-from-the-Highlands-and-of-commissions-partial-readings-of-a-Cowley-cipher-letter-1652-and-a-Burghley-letter-1571-R7768-R8357`](2026-12-24_Smith-from-the-Highlands-and-of-commissions-partial-readings-of-a-Cowley-cipher-letter-1652-and-a-Burghley-letter-1571-R7768-R8357) |
+| 2026-12-24 | Working note: hidden ink under a cipher, the sympathetic-ink texts on the Hereditary Prince's *Copie* leaves of 1797 (Koninklijk Huisarchief A32-630; DECODE R2236) (a partial reading: 125 word occurrences confirmed by two or more of three blind readers per leaf, 29.6 expected by chance, net about 95 of an estimated 1,300 words, about 7%; a blank-paper control gave 0; scan 89 follows a passage of Haugwitz's memorandum of 30 January 1797, Bailleu 1881 no. 87, in a variant wording; the Dutch code of Copie No. 1 is a word list with an ending table, no values secure; the key and 1797 drafts in KHA A35-199 are not yet seen; no DOI) | [`2026-12-24_WORKING-NOTE-Hidden-ink-under-a-cipher-sympathetic-ink-texts-on-the-Hereditary-Prince-s-Copie-leaves-1797-R2236`](2026-12-24_WORKING-NOTE-Hidden-ink-under-a-cipher-sympathetic-ink-texts-on-the-Hereditary-Prince-s-Copie-leaves-1797-R2236) |
 
 ## Astronomy (2)
 

@@ -1,0 +1,68 @@
+line	side	position	word	confidence	note
+23	L	1	[?]	-	strip only 44 px; no legible pale strokes
+23	R	1	[?]	-	no legible pale strokes
+22	L	1-8	[?]	-	cursive strokes visible across x~400-1560 but letters not resolvable in either filter
+22	R	1	[?]tem[?]	P	partial, x~0-120
+22	R	2	le	P	x~250-300 before capital
+22	R	3	G[?]uvern[?]ment	P	partial; capital loop + long word x~350-660; middle letters uncertain
+21	L	1-5	[?]	-	strokes x~250-1050 not resolvable
+21	L	6	les	P	x~1080-1150
+21	L	7	[?]eurs	P	partial, x~1220-1560 (co..eurs?), continues into 21R start
+21	R	1	[?]	-	x~450-1450 strokes, unreadable
+20	R	1	[?]tabliss[?]ment	P	partial; lower writing x~640-1000 (shared with top of 21R); letters t-a-b-l-i-s-s seen faintly
+20	L	1	[?]	-	unreadable
+19	L	1	[?]	-	unreadable
+19	R	1	[?]	-	unreadable
+18	L	1	autrement	P	upper hidden line x~1050-1210; a-u-t-r-...-ment
+18	L	2	[?]	-	other words on same line x~200-900 unreadable
+18	R	1	[?]	-	unreadable
+17	L	1	accord[?]	P	partial, x~520-700
+17	R	1	[?]	-	unreadable
+16	R	1	les	P	x~630-680
+16	L	1	[?]	-	unreadable
+15	L	1	par	P	x~640-700
+15	R	1	[?]mais	P	partial x~300-370 (mais / jamais?)
+15	R	2	Jus[?]	P	partial x~1000-1080
+14	L	1	[?]	-	unreadable
+14	R	1	&	P	ampersand x~780
+14	R	2	des	P	x~810-860
+14	R	3	Fr[?]	P	partial x~870-950
+13	L	1	en	P	x~520-560
+13	L	2	con[?]	P	partial x~600-800
+13	R	1	[?]	-	unreadable
+12	L	1	[?]	-	unreadable
+12	R	1	[?]	-	unreadable
+11	L	1	aupr[?]s	P	partial x~950-1050
+11	L	2	pa[?]	P	partial x~1060-1120 (par/pas)
+11	R	1	[?]	-	unreadable
+10	L	1	[?]	-	unreadable
+10	R	1	[?]	-	unreadable
+09	L	1	[?]	-	unreadable
+09	R	1	[?]	-	unreadable
+08	R	1	&	P	ampersand x~490
+08	R	2	la	P	x~520-570
+08	R	3	[?]	-	long word x~640-800 unreadable
+08	L	1	[?]	-	unreadable
+07	L	1	[?]	-	unreadable
+07	R	1	[?]	-	unreadable
+06	L	1	[?]	-	unreadable
+06	R	1	[?]	-	unreadable
+05	L	1	[?]	-	only ruled line visible
+05	R	1	[?]	-	only ruled line visible
+04	L	1	[?]	-	unreadable
+04	R	1	[?]	-	unreadable
+03	L	1	[?]	-	unreadable
+03	R	1	[?]	-	unreadable
+02	L	1	[?]	-	unreadable
+02	R	1	[?]	-	unreadable
+01	L	1	[?]	-	unreadable
+01	R	1	[?]	-	unreadable
+00	L	1	J'ai	P	x~240-330, J-a-i visible (no apostrophe seen)
+00	L	2	[?]	-	2-3 letters x~340-420 (eu/me?)
+00	L	3	une	P	x~600-680
+00	L	4	Con[?]	P	partial x~700-930; C-o-n clear, rest unresolved
+00	L	5	[?]	-	x~990-1560 unreadable
+00	R	1	[?]enue	P	partial x~0-120 (continues line 00 L end)
+00	R	2	[?]ment	P	partial x~230-370
+00	R	3	le	P	x~700-740
+00	R	4	[?]	-	x~740-1500 unreadable

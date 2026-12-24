@@ -1,0 +1,108 @@
+line	side	position	word	confidence	note
+22	L	1	l'orig[?]	P	first word; l' + orig visible, ending unclear (m and b)
+22	L	2	pendant	P	p-e-n-d-a-n-t visible in both filters
+22	L	3	qu'il	P	short word with apostrophe
+22	L	4	en	P	
+22	L	5	est	P	
+22	L	6	t[?]	P	t + 3-4 letters; possibly tems/temps, not certain
+22	L	7	encore	P	continues into R half
+22	R	2	de	P	after comma
+22	R	3	le	P	
+22	R	4	montrer	P	m-o-n-t-r-e-r, fairly clear in m filter
+22	R	5	à	P	
+22	R	6	la	P	
+22	R	7	[?]	-	capital letter word (S? or P?), unreadable
+22	R	8	[?]	-	two more words to margin, unreadable
+21	L	1	guerre	P	g descender, -erre
+21	L	2	tout	P	
+21	L	3	[?]	-	3-4 words unreadable
+21	L	6	le	P	
+21	L	7	plus	P	p-l-u-s, uncertain l
+21	L	8	pr[?]	P	pr + 4-5 letters (prompt?), not certain
+21	R	5	par	P	
+21	R	6	les	P	
+21	R	7	[?]	-	last word unreadable
+20	L	1	même	P	
+20	L	2	à	P	
+20	L	3	la	P	
+20	L	4	France	P	capital F, -rance
+20	L	5	dans	P	uncertain
+20	R	1	[?]	-	whole right half unreadable
+19	L	1	[?]	-	left half unreadable
+19	R	3	est	P	
+19	R	4	[?]ouvent	P	souvent? first letter unclear
+18	L	1	[?]	-	first word unreadable (Juste?)
+18	L	2	que	P	
+18	L	3	Louis	P	capital L, ascenders
+18	L	4	XVI	C	Roman numeral clearly legible in both filters
+18	L	5	[?]	-	rest unreadable
+18	R	1	[?]	-	right half unreadable
+17	L	1	[?]	-	first word (Leur?) unreadable
+17	L	2	gouvernement	P	g descender, long word with -ement
+17	L	3	[?]	-	rest unreadable
+17	R	5	pour	P	
+17	R	6	le	P	uncertain
+16	L	1	nation	P	
+16	L	2	[?]	-	rest unreadable
+16	R	1	[?]	-	right half unreadable
+15	L	1	[?]	-	first word unreadable
+15	L	2	générale	P	g descender, -érale
+15	L	3	[?]	-	
+15	L	4	que	P	
+15	L	5	à	P	
+15	L	6	la	P	
+15	L	7	nat[?]	P	nature/nation? only nat visible
+15	R	1	[?]	-	right half unreadable
+14	L	1	[?]	-	
+14	L	2	peut	P	
+14	L	3	être	P	
+14	L	4	[?]	-	p-word, unclear
+14	L	5	dans	P	uncertain
+14	R	1	[?]roit	P	ends -roit (auroit?)
+14	R	2	[?]	-	rest unreadable
+13	L	1	[?]	-	long word unreadable
+13	L	2	de	P	
+13	L	3	fortune[?]	P	f-o-r-t-u-n-e visible, ending unclear
+13	L	4	[?]	-	
+13	L	5	et	P	
+13	R	1	[?]	-	right half unreadable
+12	L	1	révolutionnaire	P	long word, -ution-naire visible
+12	L	2	[?]	-	
+12	L	3	tr[?]chant	P	ending -chant visible
+12	R	2	répand[?]	P	r-e-p-a-n-d visible
+12	R	3	[?]	-	
+12	R	4	peut	P	uncertain
+11	L	1	[?]	-	line unreadable
+11	R	1	[?]	-	line unreadable
+10	L	1	[?]	-	
+10	L	3	et	P	
+10	L	4	le	P	
+10	L	5	[?]	-	
+10	L	6	pour[?]	P	pour + ending unclear
+10	R	1	[?]	-	right half unreadable
+9	L	1	[?]	-	line unreadable
+9	R	2	est	P	uncertain
+8	L	1	[?]	-	line unreadable
+8	R	1	[?]	-	line unreadable
+7	L	1	par	P	
+7	L	2	le	P	
+7	L	3	but	P	
+7	L	4	[?]	-	rest unreadable
+7	R	2	la	P	
+7	R	3	Franc[?]	P	capital F, Franc-
+7	R	4	[?]	-	rest unreadable
+6	L	1	[?]	-	line unreadable
+6	R	1	[?]	-	line unreadable
+5	L	1	pl[?]ce	P	place?
+5	L	2	une	P	uncertain
+5	R	1	[?]	-	right half unreadable
+4	L	1	[?]	-	line unreadable
+4	R	1	[?]	-	line unreadable
+3	L	1	[?]	-	line unreadable
+3	R	1	[?]	-	line unreadable
+2	L	1	[?]	-	line unreadable
+2	R	1	[?]	-	line unreadable
+1	L	1	[?]	-	pale strokes visible, no word readable
+1	R	1	[?]	-	pale strokes visible, no word readable
+0	L	1	[?]	-	strip too narrow
+0	R	1	[?]	-	strip too narrow

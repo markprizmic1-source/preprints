@@ -1,0 +1,18 @@
+line	side	position	word	confidence	note
+01	R	1	[?]	-	two rows of pale cursive visible, no word resolvable letter by letter
+02	L	1	[?]	-	pale cursive row under numbers; letters not separable
+03	R	1	corps	P	upper pale row, middle; c-o-r-p-s seen
+03	R	2	germaniq[?]	P	follows corps; ending unclear
+03	R	3	la	P	lower pale row, right half
+03	R	4	Coalition	P	lower row, right; capital C, -tion ending fairly clear
+04	L	1	de	P	pale row, centre-left
+04	L	2	l'Empire	P	capital E and -pire visible
+04	R	1	territ[?]	P	pale row, middle; ending lost
+04	R	2	integrit[?]	P	right of territ-; final letters unclear
+05	R	1	gouvernement	P	pale row, centre; long word with -ment ending
+06	L	1	que	P	pale row, centre
+06	L	2	les	P	follows que
+06	R	1	l'att[?]	P	pale row, right; rest of word unclear
+07	L	1	d'[?]range	P	pale row, centre-left; initial letter after apostrophe unclear
+09	L	1	ouv[?]	P	upper pale row, centre-left
+17	R	1	l'Empe[?]	P	pale row, centre-right; capital E clear, rest lost

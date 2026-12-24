@@ -1,0 +1,110 @@
+line	side	position	word	confidence	note
+00	L	1	J[?]	P	upper pale row; initial J/G loop visible, rest of word faint
+00	L	2	rec[?]ont	P	long word ~x350-690; r-e-c start and -ont end shapes; middle letters not resolved
+00	L	3	les	P	x~930-990; l + e + s, masked dot near e
+00	L	4	gr[?]nd	P	x~1040-1200; g descender, r, n-d end; vowel unclear
+00	L	5	[?]	-	x~1280-1560 two short words unreadable
+00	L	6	[?]	-	lower pale row start x~150-450 unreadable
+00	L	7	et	P	lower row x~470-520
+00	L	8	p[?]t[?]	P	lower row x~540-770; p-e-t start visible
+00	L	9	S[?]	P	lower row x~820-940; tall long-s/capital S then 3-4 letters
+00	L	10	[?]es	P	lower row x~1180-1390; ends -es
+00	R	1	[?]	-	both rows on R half essentially unreadable (very faint)
+01	L	1	C[?]t[?]	P	x~760-1000; capital C clear, then -nt- shapes; whole word not resolved
+01	R	1	[?]	-	unreadable
+02	L	1	p[?]	P	x~400-560 word starting p
+02	L	2	[?]ation	P	x~650-860; -ation ending fairly clear in both filters
+02	L	3	d'[?]	P	x~950-1000 d with apostrophe-like stroke
+02	R	1	[?]	-	x~0-650 unreadable
+02	R	2	a	P	x~640 isolated a/à
+02	R	3	co[?]e	P	x~1150-1450 possibly co(mm)e; middle minims only
+03	L	1	de	P	x~460-520
+03	L	2	[?]urop[?]	P	x~580-820; u-r-o-p sequence visible after a C/L-like initial
+03	L	3	qu[?]que	P	x~1000-1300; q descender, -que end
+03	R	1	pour	P	x~560-700; p descender + our
+03	R	2	[?]	-	rest unreadable
+04	L	1	et	P	x~290-330
+04	L	2	[?]tre[?]	P	x~430-760; long word, -tre- in middle
+04	L	3	[?]	-	x~790-1000 word with g/p descender
+04	L	4	p[?]bli[?]	P	x~1030-1250; tall b and l clear, ends with i/e
+04	L	5	pour	C	x~1330-1450; p-o-u-r each visible in m and b
+04	R	1	pour	P	x~0-80 (overlap with L end)
+04	R	2	[?]tre	P	x~100-180, possibly etre
+04	R	3	[?]ourni[?]	P	x~420-640; s/f long letter, -ourni- visible, ending -es?
+04	R	4	Ci[?]oyen	P	x~850-1100; capital C, -oyen end clear; second/third letters faint
+04	R	5	[?]	-	x~1130-1500 unreadable
+05	L	1	[?]	-	unreadable
+05	R	1	de	P	x~620-680
+05	R	2	la	P	x~760-820
+05	R	3	[?]ou[?]a[?]	P	x~860-1080 capital then -ou-; not resolved
+06	L	1	à	P	x~470-500
+06	L	2	[?]rquo[?]	P	x~600-830; q descender visible
+06	L	3	[?]	-	rest unreadable
+06	R	1	de	P	x~300-360
+06	R	2	fa[?]	P	x~400-620 long f/s start
+06	R	3	en	P	x~710-760
+06	R	4	de[?]	P	x~850-1000
+07	L	1	[?]	-	unreadable
+07	R	1	[?]alt[?]rable	P	x~300-720 long word; alt...able shapes
+07	R	2	Com[?]	P	x~750-1000 C-o-m then faint
+08	L	1	[?]	-	unreadable
+08	R	1	[?]	-	unreadable
+09	L	1	pr[?]n[?]re	P	x~400-720 (cf. prendre); p + r start, -re end
+09	L	2	de	P	x~760-810
+09	L	3	la	P	x~1100-1150
+09	L	4	[?]ama[?]s	P	x~1280-1550; descender initial, -ama- visible
+09	R	1	ne	P	x~0-60
+09	R	2	[?]oit	P	x~350-700; ends -oit
+09	R	3	et	P	x~1060-1110
+09	R	4	m[?]	P	x~1190-1400 word starting m
+10	L	1	[?]	-	unreadable apart from minims
+10	R	1	[?]	-	unreadable
+11	L	1	[?]	-	unreadable
+11	R	1	[?]	-	unreadable
+12	L	1	p[?]r	P	x~180-370; pour/par
+12	L	2	[?]	-	x~520-680
+12	L	3	a	P	x~760
+12	L	4	été	P	x~790-900; e-t-e with tall t
+12	L	5	form[?]	P	x~950-1150; f-o-r-m clear, end letter faint
+12	R	1	est	P	x~280-330
+12	R	2	que	P	x~350-420
+12	R	3	de	P	x~600-650
+12	R	4	prom[?]ss[?]	P	x~650-900; p-r-o-m clear, double long-s shape
+12	R	5	et	P	x~980-1010
+12	R	6	de	P	x~1020-1060
+12	R	7	la	P	x~1070-1110
+13	L	1	pr[?]ndre	P	x~170-420 first word; -ndre end
+13	L	2	de	P	x~520-570
+13	R	1	[?]	-	unreadable
+14	L	1	[?]	-	unreadable
+14	R	1	[?]	-	unreadable
+15	L	1	pour	P	x~1100-1200
+15	L	2	l'[?]mpereu[?]	P	x~1290-1600; continues on R start as 'pereur'
+15	R	1	[?]pereur	P	x~0-120 overlap with L end
+15	R	2	la	P	x~800-850
+15	R	3	[?]	-	rest unreadable
+16	L	1	[?]tées	P	upper row x~380-550
+16	L	2	pour	C	upper row x~640-780; p-o-u-r clear
+16	L	3	entra[?]ner	P	upper row x~860-1240; e-n-t-r-a and -ner visible
+16	L	4	le	P	upper row x~1250-1290
+16	L	5	prob[?]	P	upper row x~1300-1590
+16	L	6	[?]ment	P	lower row x~150-560
+16	L	7	et	P	lower row x~580-610
+16	L	8	le	P	lower row x~1360-1400
+16	R	1	dans	P	upper row x~300-420
+16	R	2	le	P	upper row x~440-480
+16	R	3	[?]	-	upper row x~520-680
+16	R	4	le	P	upper row x~720-770
+16	R	5	re[?]ard[?]r	P	upper row x~780-1000
+16	R	6	par	P	upper row x~1040-1120
+16	R	7	de	P	upper row x~1180-1220
+16	R	8	en	P	lower row x~300-360
+17	L	1	en	P	lower row (new line) x~980-1040
+17	L	2	[?]pr[?]	P	lower row x~1050-1350
+17	R	1	son	P	lower row x~460-560
+17	R	2	L[?]ber[?]	P	lower row x~620-880; capital L, -ber- visible
+17	R	3	&	P	lower row x~900
+18	L	1	-	-	duplicate of line 17 lower row; nothing new
+18	R	1	-	-	duplicate of line 17 lower row; nothing new
+19	L	1	-	-	empty strip
+19	R	1	-	-	empty strip

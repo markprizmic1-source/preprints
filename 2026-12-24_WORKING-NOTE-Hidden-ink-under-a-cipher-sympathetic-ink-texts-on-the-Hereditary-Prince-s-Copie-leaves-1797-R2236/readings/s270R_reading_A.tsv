@@ -1,0 +1,49 @@
+line	side	position	word	confidence	note
+01	L	1	[?]cle	P	end of upper pale line; letters -cle visible, preceding letters (s/r/e?) unclear; may be same word as 01R pos1
+01	R	1	[?]rcle	P	start of R strip, overlaps 01L end; reads -rcle/-ecle
+01	R	2	comp[?]	P	end of upper pale line R; "comp" or "con" then illegible
+03	R	1	&	P	upper pale line, mid-right
+03	R	2	la	P	follows "&"
+04	L	1	des	P	start of upper pale line (same pale line as lower line of strip 03)
+04	L	2	&	P	after "des"
+04	L	3	voyag[?]	P	mid-line; v-o-y-a-g shapes, ending unclear
+05	R	1	pour	P	lower pale line, right half, mid
+06	R	1	de	P	lower pale line R
+06	R	2	la	P	after "de"
+06	R	3	[?]mission	P	"commission"? only -mission/-nision shapes; initial letters not read
+07	R	1	par	P	lower pale line R, right part
+07	R	2	un	P	after "par"
+08	L	1	Comm[?]	P	lower pale line L near start; capital C + "omm", ending unread (Commerce?)
+08	R	1	avec	P	lower pale line R near right end
+08	R	2	le	P	after "avec", at strip edge
+09	L	1	pour	P	lower pale line L, mid
+10	L	1	prop[?]	P	lower pale line L, start
+10	L	2	jours	P	lower pale line L, mid-right; could be "jour"
+10	R	1	la	P	lower pale line R near end
+11	L	1	pu[?]sque	P	lower pale line L, mid; "puisque"? letters p-u-s-q-u-e seen, i not seen
+12	L	1	propos[?]	P	lower pale line L, start (long p descenders)
+12	L	2	Monarq[?]	P	lower pale line L, end of half; continues as 12R "narque"
+12	R	1	[?]narque	P	start of R strip; joins 12L Monarq -> "Monarque"
+12	R	2	ainsi	P	clearest word on strip; a-i-n-s-i
+12	R	3	ne	P	after "ainsi"
+12	R	4	[?]ment	P	-ment ending visible mid-right
+13	L	1	[?]formu[?]	P	lower pale line L; "formule"? only -formu- seen
+13	L	2	&	P	after it
+13	L	3	conf[?]	P	right part of 13L; "conform-"? initial con-f
+14	L	1	pouvant	P	lower pale line L, start; p-o-u-v-a-n-t (first letters weak)
+14	L	2	&	P	mid
+14	L	3	que	P	right part
+14	L	4	le	P	after "que"
+14	L	5	Senat	P	capital S, e-n-a-t; next word "de"/"d[?]" at edge
+14	R	1	pouvo[?]	P	lower pale line R mid; "pouvoir/pouvoit"
+15	R	1	comporte[?]	P	lower pale line R mid; "comporteroit"? ending unread
+15	R	2	de	P	after comporte[?]
+15	R	3	la	P	after "de"; next word starts D (Dim[?]?)
+16	L	1	faire	P	lower pale line L end; preceded by "a"?
+16	R	1	La	P	upper pale line R, capital L-a
+17	R	1	pour	P	upper pale line R (same as lower 16R), mid
+18	L	1	que	P	lower pale line L, mid
+18	L	2	en	P	after "que"
+20	R	1	qu'il	P	upper pale line R (same as 19R lower), early; q-u-'-i-l
+24	R	1	que	P	lower pale line R mid; low certainty
+29	R	1	&	P	pale line R; mid

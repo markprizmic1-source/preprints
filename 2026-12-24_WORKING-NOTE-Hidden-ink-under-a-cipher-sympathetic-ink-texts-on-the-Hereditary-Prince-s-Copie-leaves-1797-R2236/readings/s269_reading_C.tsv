@@ -1,0 +1,67 @@
+line	side	position	word	confidence	note
+00	L	-	[?]	-	only fragments at strip edge; nothing legible
+00	R	-	[?]	-	nothing legible
+01	L	-	[?]	-	pale strokes visible, no letters resolvable
+01	R	-	[?]	-	pale strokes, unreadable
+02	L	-	[?]	-	nothing legible
+02	R	-	[?]	-	pale line visible, unreadable
+03	L	-	[?]	-	nothing legible
+03	R	-	[?]	-	nothing legible
+04	L	-	[?]	-	nothing legible
+04	R	-	[?]	-	nothing legible
+05	L	2	pl[?]	P	partial; perhaps place/plutot, not decided
+05	R	-	[?]	-	strokes visible, unreadable
+06	L	-	[?]	-	nothing legible
+06	R	-	[?]	-	nothing legible
+07	L	1	par	P	initial p-a-r; weak
+07	R	-	[?]	-	strokes, unreadable
+08	L	-	[?]	-	nothing legible
+08	R	-	[?]	-	nothing legible
+09	L	-	[?]	-	strokes visible, unreadable
+09	R	2	est	P	weak
+10	L	5	pour	P	right third of L strip
+10	R	2	que	P	
+10	R	4	interet[?]	P	partial i-n-t-e-r; ending unclear
+11	L	-	[?]	-	strokes visible, unreadable
+11	R	-	[?]	-	strokes visible, unreadable
+12	L	1	revolutionnaire	P	'...volutionnaire' fairly clear, first letters faint
+12	L	2	et	P	
+12	L	4	[?]	-	capital P/V word ('Prince'/'Vincent'?) not decided
+12	R	2	repondre	P	r-e-p-o-n-d-r-e visible in both filters
+12	R	4	pas	P	
+13	L	2	de	P	
+13	L	3	fortune[?]	P	long f clear; ending s? unclear
+13	R	1	tout	P	weak
+14	L	2	peut	P	
+14	L	3	etre	P	
+14	L	6	qui	P	near right end
+14	R	1	auroit	P	partial '..uroit'
+14	R	2	comme	P	weak
+15	L	2	generale	P	g-e-n-e-r-a-l-e clear in band-pass
+15	L	3	et	P	
+15	L	4	que	P	
+15	L	5	la	P	
+15	R	-	[?]	-	strokes visible, unreadable
+16	L	1	nation	P	first word
+16	R	-	[?]	-	unreadable
+17	L	3	gouvernement[?]	P	partial g...rnement
+17	R	5	pour	P	weak
+18	L	2	que	P	
+18	L	3	Louis	P	
+18	L	4	XVI	C	Roman numerals clearly visible in both filters
+18	R	-	[?]	-	nothing legible
+19	L	-	[?]	-	nothing legible
+19	R	2	est	P	
+20	L	3	la	P	
+20	L	4	France	P	capital F
+20	R	-	[?]	-	unreadable
+21	L	2	tout	P	
+21	L	5	plus	P	
+21	R	-	de	P	near right end
+22	L	1	lorsqu[?]	P	partial
+22	L	2	pendant	P	clear in mask filter
+22	L	3	qu'il	P	
+22	R	3	montr[?]	P	partial (montrer/montroit)
+22	R	4	de	P	
+23	L	-	[?]	-	nothing legible
+23	R	-	[?]	-	nothing legible

@@ -1,0 +1,19 @@
+line	side	position	word	confidence	note
+00	L	lower-3	Lettre	P	lower script line; L/capital and -ttre visible
+00	L	lower-5	nécess[?]	P	lower script line; ne-cess legible, ending unclear (necessaires?)
+00	L	upper-4	le	P	upper script line, short word mid-strip
+00	L	upper-5	grand	P	upper script line; g-r-a-n-d shape, faint
+04	L	5	public	P	b-l-i-c readable
+04	L	6	pour	C	clear p-o-u-r at right edge of L
+04	R	1	pour	P	overlap with L strip end
+04	R	4	citoyen	P	c-i-t-o-y-e-n shape, faint middle
+06	R	3	fr[?]ntieres	P	initial f and -ntieres; second letter unclear
+07	R	4	[?]form[?]	P	partial only
+10	R	2	plus	P	pl-us, faint
+16	L	upper-2	tout	P	upper script line
+16	L	upper-3	pour	C	upper script line, clear
+16	L	upper-4	entrainer	P	upper script line; e-n-t-r-a-i-n-e-r, dot of i visible
+16	L	lower-6	le	P	lower script line near right
+16	R	upper-6	par	P	upper script line
+17	L	upper-6	le	P	same writing line as 16L lower
+17	L	lower-4	propositions	P	lower script line; p-r-o-p-o-s-i-t-i-o-n-s shape, middle faint

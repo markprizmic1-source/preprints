@@ -1,0 +1,44 @@
+line	side	position	word	confidence	note
+01	R	1	[?]encontre	P	upper row; first letter unclear (r/l)
+01	R	2	a	P	
+02	L	1	accep[?]	P	start 'accep' visible, ending unclear
+03	L	1	les	P	
+03	L	2	Patriot[?]	P	P-a-t-r-i-o-t readable, ending lost
+03	R	1	des	P	upper row
+03	R	2	corps	P	upper row
+03	R	3	[?]ouvernement[?]	P	upper row; could be gouvernements
+03	R	4	la	P	lower row
+03	R	5	que	P	lower row
+03	R	6	la	P	lower row
+03	R	7	[?]o[?]lition	P	lower row; c?llition / coalition-shaped, uncertain middle
+04	L	1	de	C	
+04	L	2	l'Empire	P	'l'Empire' letters visible
+04	R	1	dans	P	
+04	R	2	toute[?]	P	
+04	R	3	leur	P	
+04	R	4	integrite	P	final letters 'ite' faint
+05	L	1	fait	P	
+05	L	2	[?]ement	P	ending -ement clear, stem unreadable
+05	L	3	avec	P	
+05	L	4	confer[?]	P	conferen..? ending lost
+05	R	1	Gouvernement	P	initial capital G
+06	L	1	que	C	
+06	L	2	les	P	
+06	L	3	pr[?]	P	
+06	R	1	[?]ement	P	
+06	R	2	avec	P	
+06	R	3	qui	P	
+07	L	1	la	C	
+07	L	2	[M]aison	P	first letter M/n uncertain
+07	L	3	d'Orange	P	O/G of initial uncertain
+07	L	4	qui	P	
+08	L	1	la	P	
+08	L	2	Hollande	P	H faint
+09	L	1	convenir	P	
+10	L	1	qu'il	P	upper row
+10	R	1	de	P	
+10	R	2	la	P	
+16	R	1	[?]	P	row of text visible but not legible
+17	R	1	en	P	
+17	R	2	a	P	
+17	R	3	l'[?]mport[?]	P	looks like l'import..., ending lost
