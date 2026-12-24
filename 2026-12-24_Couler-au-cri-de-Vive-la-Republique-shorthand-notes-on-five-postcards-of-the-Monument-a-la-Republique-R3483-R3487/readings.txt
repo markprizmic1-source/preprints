@@ -1,0 +1,67 @@
+# Five cards of the Monument a la Republique, DECODE R3483-R3487: readings, line by line
+# plain word = firm; word? = from context; word* = longhand on the card; #letters = not read (consonants as far as made out)
+# _ joins words written as one sign; T = heading, F = foot of the card; numbers = lines of the message side
+
+[R3483 card 08]
+T: 1er* Juin* 1794* naufrage héroïque du vaisseau le Vengeur*
+1: Les armées de_la République sous la stratégie de Carnot* Pichegru* Jourdan* Moreau* Souham* Dumerbion*
+2: Bonaparte* Augereau* Pérignon* avait? reculé nos frontières et vaincu la résistance de l'ennemi? à l'intérieur
+3: Toulon* avait? été repris aux Anglais la victoire? nous #s-s-è #d-n #con-m de? ce? #v-v-oir en sous notre?
+4: puissance la Belgique la Hollande la #proper l'Italie et l'Espagne
+5: un seul point était? vulnérable? les Anglais nous faisaient une guerre acharnée sur les mers nos vaisseaux pris ou coulés
+6: et nos colonies de Pondichéry* les Antilles* et la Corse* tombaient en leur pouvoir
+7: L'amiral Villaret-Joyeuse* vient de protéger un convoi de grains attendu avec impatience qu'attend? le port de Brest*
+8: il? livre à l'amiral anglais Howe* une bataille qui dura trois jours l'héroïsme de_nos matelots fut si
+9: grand qu'il fit oublier nos désastres successifs
+10: #d-è l'heure? gigantesque les marins du vaisseau le Vengeur* clouèrent leur pavillon plutôt que_de
+11: l'amener et se laissèrent couler au cri de Vive la République
+
+[R3484 card 09]
+T: 29* Juillet* 1830* le peuple de Paris acclame le drapeau tricolore
+1: Après les ordonnances de Charles Dix #v-oir-el peuple que? les #k-b-s et #cl-d éclatèrent? dans la population parisienne
+2: de la matinée du vingt-six/sept? Thiers* et quelques députés se réunissent dans les bureaux du National et rédigent une protestation #b-s
+3: l'illégalité des ordonnances Le même jour l'insurrection avait? gagné? tous les quartiers de_la ville les barricades s'élevaient partout
+4: elles étaient? défendues aux cris de Vive la Charte? le peuple s'empare de l'Hôtel de Ville une commission municipale
+5: s'installa et décréta le rétablissement de_la garde nationale elle en confia le commandement au général Lafayette*
+6: La résistance de Marmont* devient? impossible la #v-s #n-t malgré cela le roi ne voulait point céder
+7: et lorsqu'il voulut agir dans? le silence? de_la revendication populaire? il lui? fut répondu qu'il était trop tard
+8: le drapeau tricolore fut? arboré? à l'Hôtel de Ville et acclamé de tous par? le peuple se ralliait #x-s
+9: aux trois couleurs sous lesquelles avait? vaincu leurs ennemis? en 1792*
+10: Charles Dix épouvanté? se retira? en Angleterre et quelques jours après le 7* août 1830* le duc? Louis-Philippe? fut proclamé
+11: roi de France sous le nom? de Louis-Philippe? premier
+
+[R3485 card 10]
+T: 4* Mars* 1848*
+1: Le 22* février 1848* dès le lever du jour une multitude imprévue? arrivant de tous les faubourgs se
+2: dirigea vers la Madeleine et? les Champs Élysées la #b-n les #j-r-chain la troupe est? consignée dans leur quartier
+3: les Tuileries sont envahies aux cris de Vive la Réforme à bas les ministres la garde nationale
+4: 24* février 1848* #f-è #k-u #k-m-in #r-on le peuple l'École Polytechnique est? dans les barricades et énergique?
+5: comme en 1830* la jeunesse des faubourgs aux yeux #d-p-an les soins? de? ce? #t-r-a indignait Louis-Philippe? et
+6: les #s #f-i un? #v-an le peuple jugeant qu'il était plus sage de_s'en remettre à M. Dupont* de l'Eure?
+7: Arago* de Lamartine* Garnier-Pagès* Ledru-Rollin* Marie* Crémieux* sur? se
+8: réunissent aussitôt à l'Hôtel de Ville appelés par la foule a formé? un gouvernement provisoire quelques heures après la République
+9: est proclamée 4* mars 1848*
+F: Flocon* Louis* Blanc* Albert* Marrast*
+
+[R3486 card 11]
+T: 4* septembre* 1870*
+1: La Chambre_des_députés le 3* septembre 1870* décida en se retirant qu'elle se se? réunirait le lendemain dimanche 4* septembre
+2: à 3* heures le ministère? tint? conseil aux Tuileries un? moment après la séance? depuis 9* heures jusqu'à 8* heures c'est là qu'il
+3: apprit nos désastres par ce télégramme parvenu à l'Impératrice
+4: L'armée est défaite et captive moi-même je_suis prisonnier Napoléon
+5: le lendemain 4* septembre la foule était? nombreuse? autour du Corps législatif lorsque la grille du palais? s'ouvrit
+6: pour donner? passage aux gardes mobiles il fut impossible de_la refermer ce fut le signal d'une? escalade? générale
+7: toute la salle #v-è envahie les cris à_bas l'Empire Vive la République
+8: la République est proclamée retentissaient de_toutes parts
+
+[R3487 card 12]
+T: 14* Juillet* 1880*
+1: M. Jules Grévy* président de_la République l'Assemblée nationale Léon Gambetta* président décident que la fête nationale de_la République
+2: sera fixée au 14* juillet de chaque année et que la Marseillaise sera l'hymne national de_la France
+3: 3* mois après 14* juillet 1880* dès la veille au soir la fête commence partout on illumine partout on
+4: rivalise d'entrain? et d'enthousiasme chaque arrondissement l'air? #d-r-n #j-è #k-in fait? #p-r-el
+5: le 14* au matin on inaugure place de_la République un modèle en plâtre de_la colossale statue de_la République l'inauguration
+6: définitive du modèle en bronze n'aura lieu que 3* ans après ce_soir? la #f-in #8h de Longchamp* Grévy*
+7: entouré de_tous ses ministres des présidents de_la Chambre_des_députés et du Sénat passe la revue des troupes par un temps splendide
+8: dans la ville des bals en plein vent #k-j-n-i partout #f-l-i #p-r-s-u et #m-l-k-t lanternes? #t-r et de chaque
+9: bouquet? de chaque famille tous portent un toast à_la République

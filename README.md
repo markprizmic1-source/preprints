@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (91)](#historical-cryptography-91) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (92)](#historical-cryptography-92) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (91)
+## Historical cryptography (92)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -118,6 +118,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-24 | Jasmine-arbour kisses: a cipher card from Kiel to Hedwig Zipfel, 11 February 1901, read with the alphabet of its sister cards (DECODE record 3348) (406 of 406 signs, 2 doubtful; the alphabet was rebuilt from HCPortal's published solution of a sister card; one reader, no blind transcription) | [10.5281/zenodo.25614908](https://doi.org/10.5281/zenodo.25614908) | [`2026-12-24_Jasmine-arbour-kisses-cipher-card-Kiel-to-Hedwig-Zipfel-1901-R3348`](2026-12-24_Jasmine-arbour-kisses-cipher-card-Kiel-to-Hedwig-Zipfel-1901-R3348) |
 | 2026-12-24 | "Meine liebe Dora": a postcard in stroke signs from Sande near Bergedorf to Lütjenburg, 22 February 1901, deciphered (DECODE records 3109 and 3345) (198 of 198 signs, 5 doubtful; one reader, no blind transcription) | [10.5281/zenodo.25614912](https://doi.org/10.5281/zenodo.25614912) | [`2026-12-24_Meine-liebe-Dora-postcard-in-stroke-signs-Sande-1901-R3109-R3345`](2026-12-24_Meine-liebe-Dora-postcard-in-stroke-signs-Sande-1901-R3109-R3345) |
 | 2026-12-24 | "Wir sitzen so fröhlich beisammen": a folk song in cipher on a postcard of the Nebelhöhle, 1898, deciphered from the text alone (DECODE record 3423) (114 of 118 signs, 3 of them doubtful, 4 not read; one reader, no blind transcription) | [10.5281/zenodo.25614918](https://doi.org/10.5281/zenodo.25614918) | [`2026-12-24_Wir-sitzen-so-froehlich-beisammen-Nebelhoehle-postcard-1898-R3423`](2026-12-24_Wir-sitzen-so-froehlich-beisammen-Nebelhoehle-postcard-1898-R3423) |
+| 2026-12-24 | "Couler au cri de Vive la République": shorthand notes on five postcards of the Monument à la République, Paris, read for the first time (DECODE records 3483 to 3487; French shorthand in the published Prévost-Delaunay system, so a reading and not the breaking of a cipher; 675 of 711 shorthand units, 94.9%, of which 610 firm and 65 from the context, 36 not read; one reader, no blind second reading; no printed source found) | [10.5281/zenodo.25615014](https://doi.org/10.5281/zenodo.25615014) | [`2026-12-24_Couler-au-cri-de-Vive-la-Republique-shorthand-notes-on-five-postcards-of-the-Monument-a-la-Republique-R3483-R3487`](2026-12-24_Couler-au-cri-de-Vive-la-Republique-shorthand-notes-on-five-postcards-of-the-Monument-a-la-Republique-R3483-R3487) |
 
 ### On GitHub only (not on Zenodo)
 

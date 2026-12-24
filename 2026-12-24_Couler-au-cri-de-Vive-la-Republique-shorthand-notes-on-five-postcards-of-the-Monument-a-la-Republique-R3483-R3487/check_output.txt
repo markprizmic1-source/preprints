@@ -1,0 +1,6 @@
+R3483 card 08: 145 shorthand units; firm 127 (87.6%), context 12, not read 6; read 139 (95.9%); longhand 21; content words read 99 of 105 (94.3%)
+R3484 card 09: 188 shorthand units; firm 158 (84.0%), context 23, not read 7; read 181 (96.3%); longhand 9; content words read 128 of 135 (94.8%)
+R3485 card 10: 128 shorthand units; firm 104 (81.2%), context 13, not read 11; read 117 (91.4%); longhand 22; content words read 79 of 90 (87.8%)
+R3486 card 11: 108 shorthand units; firm 96 (88.9%), context 11, not read 1; read 107 (99.1%); longhand 10; content words read 86 of 87 (98.9%)
+R3487 card 12: 142 shorthand units; firm 125 (88.0%), context 6, not read 11; read 131 (92.3%); longhand 13; content words read 95 of 106 (89.6%)
+All five: 711 shorthand units; firm 610 (85.8%), context 65, not read 36; read 675 (94.9%); longhand 75; content words read 487 of 523 (93.1%)
