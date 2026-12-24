@@ -1,0 +1,7 @@
+R3260 outlines 43 {'firm': 30, 'unread': 6, 'doubtful': 7} firm 69.8% with doubtful 86.0%
+OK   abstract counts
+OK   total in section 4
+OK   unread in words
+OK   number of lines
+OK   3 Oct 1939 is a Tuesday
+OK   name marks: Charlie twice, Sunday, Supreme Court, closing name

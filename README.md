@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (107)](#historical-cryptography-107) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (109)](#historical-cryptography-109) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (107)
+## Historical cryptography (109)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -144,6 +144,8 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-24 | "Hast du etwas über Krönig's Stelle gehört?": a postcard in Gabelsberger shorthand, Königsberg to Berlin-Wilmersdorf, 19 June 1911 (Schrödel collection; DECODE record 3282; a published shorthand system, so a reading and not the breaking of a cipher; 28 of 31 shorthand words read, 90.3%, 2 doubtful, 1 unread; one reader, no blind second reading) | [10.5281/zenodo.25615672](https://doi.org/10.5281/zenodo.25615672) | [`2026-12-24_Hast-du-etwas-ueber-Kroenigs-Stelle-gehoert-Gabelsberger-shorthand-postcard-Koenigsberg-1911-R3282`](2026-12-24_Hast-du-etwas-ueber-Kroenigs-Stelle-gehoert-Gabelsberger-shorthand-postcard-Koenigsberg-1911-R3282) |
 | 2026-12-24 | "Csókolom, a pici ...": a two-line cipher on a postcard to Etelka Lutz, Budapest, January 1912, with a proposed reading (Schrödel collection; DECODE record 3297; 17 signs; a proposal, not a proven solution: the card cannot confirm its own key and the last word has two candidates; the four values of line 1 were first proposed by hcsolve; one reader) | [10.5281/zenodo.25615676](https://doi.org/10.5281/zenodo.25615676) | [`2026-12-24_Csokolom-a-pici-two-line-cipher-on-a-postcard-to-Etelka-Lutz-Budapest-1912-R3297`](2026-12-24_Csokolom-a-pici-two-line-cipher-on-a-postcard-to-Etelka-Lutz-Budapest-1912-R3297) |
 | 2026-12-24 | "Factia przeciwko": the key of Jan Andrzej Morsztyn's cipher letter to Jerzy Sebastian Lubomirski, after 20 July 1660, and its unglossed words (Archiwum Narodowe w Krakowie, Archiwum Sanguszków, teka 247/13; DECODE R7517) (37 of 52 cipher words; the 15 left are name codes; not a first decipherment: the letter is printed (2002) with the glosses of the time; new are the key and 18 unglossed words; one reader) | [10.5281/zenodo.25615698](https://doi.org/10.5281/zenodo.25615698) | [`2026-12-24_The-cipher-of-Jan-Andrzej-Morsztyn-s-letter-to-Jerzy-Lubomirski-1660-key-and-unglossed-words-R7517`](2026-12-24_The-cipher-of-Jan-Andrzej-Morsztyn-s-letter-to-Jerzy-Lubomirski-1660-key-and-unglossed-words-R7517) |
+| 2026-12-24 | "That place with no name on it": a shorthand postcard from South Coventry, Connecticut, 1906 (Schrödel collection; DECODE record 3298; English, most probably in Graham's Standard Phonography, a published shorthand system, so a reading and not the breaking of a cipher; 58 of 66 outlines firm, 87.9%, 5 doubtful, 3 unread; one reader, no second reading; no DOI) | [`2026-12-24_That-place-with-no-name-on-it-a-shorthand-postcard-from-South-Coventry-Connecticut-1906-R3298`](2026-12-24_That-place-with-no-name-on-it-a-shorthand-postcard-from-South-Coventry-Connecticut-1906-R3298) |
+| 2026-12-24 | "Charlie is attending Supreme Court this morning": a shorthand postcard from Topeka, 1939 (Schrödel collection; DECODE record 3260; English, in Pitman's published shorthand, so a reading and not the breaking of a cipher; a partial reading: 30 of 43 outlines firm, 69.8%, 7 doubtful, 6 unread; one reader, no second reading; no DOI) | [`2026-12-24_Charlie-is-attending-Supreme-Court-this-morning-a-shorthand-postcard-from-Topeka-1939-R3260`](2026-12-24_Charlie-is-attending-Supreme-Court-this-morning-a-shorthand-postcard-from-Topeka-1939-R3260) |
 
 ## Astronomy (2)
 

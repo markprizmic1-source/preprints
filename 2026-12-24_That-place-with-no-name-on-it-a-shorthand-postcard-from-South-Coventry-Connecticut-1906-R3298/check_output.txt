@@ -1,0 +1,9 @@
+R3298 outlines 66 {'firm': 58, 'unread': 3, 'doubtful': 5} firm 87.9% with doubtful 95.5%
+OK   abstract counts
+OK   total in section 4
+OK   unread in words
+OK   to is supplied
+OK   number of lines
+OK   Table 1 has twelve entries
+OK   24 Nov 1906 is a Saturday
+OK   last Thursday of Nov 1906 is the 29th
