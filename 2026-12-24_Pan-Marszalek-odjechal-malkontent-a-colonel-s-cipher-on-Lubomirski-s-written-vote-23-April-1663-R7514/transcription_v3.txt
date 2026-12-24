@@ -1,0 +1,15 @@
+# DECODE R7514, AN Krakow, Archiwum Sanguszkow, teka 163/6, archival p. 50 (image IMG_R7514_I33961_P2.jpg). Third transcription, 24 Dec 2026.
+# One label = one sign. Labels name shapes only:
+#  oo+ = two joined rings with a T-cross above     bow = two joined loops (like Capricorn)     8 = eight, mostly open at the top (like Taurus)
+#  8c  = the same, top loop closed                 is  = short stroke joined to a ring, flag    n = n-form
+#  6+  = 6 with a small cross on its stroke         6w = 6 with a flourished double loop above  6 = plain 6, long curved stroke
+#  qe  = q with a bar and e-loop                    ii  = two slanting strokes between two dots  bs = thick backslash between two dots
+#  mj  = m with a long tail (like Scorpio)          sq  = square      H = two uprights, one bar   # = two uprights, two bars      x 2 3 4 7 9 as written
+#  {..} = clear word inside the run. Numbers after @ give the place of the first sign, in thousandths of the page width.
+R1a @765 qe n bs 8c qe is x n 4
+R1b @115 x 8 bs mj x
+R2 @115 H 8 7 8 oo+ n sq 6+ n 6+ bs H n 6+ 8 3 ii is n 6+ ii x 9 H sq n
+B0 @437 6w 8 oo+ 4 8 9 is H 8 6 6+ x oo+ bs n 6+ sq 2 8 6 4 8c 6 x ii oo+
+B1 @105 bow 6+ oo+ bow n ii is bow 8 bow oo+ n 6+ qe ii bow mj 4 is qe ii n 6+ oo+ 8 6w n is 4 n 6+ bs 8c 6 sq ii bow 8 x mj 9 8
+B2 @92 H n 6 ii {malevolos} # 6+ sq 2 sq 8 6w ii is 6 8 sq 6w ii qe ii n 6+ qe ii sq bow qe 8 sq 2 6w n is
+B3 @97 4 8 n 8 x n is 6w 6 mj 7 8 qe 6+ oo+ 8c oo+

@@ -1,0 +1,6 @@
+# DECODE R7466, AN Krakow, "Krakow_UNK_1", archival pp. 613-616 (image IMG_R7466_I33771_P1.jpg, p. 613). Transcription, 24 Dec 2026.
+# Labels name the shapes: lb = l with a bar across the top (the Polish barred l); H2 = two uprights with a long bar; everything else is the plain letter as written.
+# The clear word before line 1 is "Postaremusz"; the clear text goes on after line 2 with "Wiecey n[ie moge] wyrazic".
+# [hole] = burnt hole at the end of line 1, about 11 to 14 signs lost (sign spacing 0.0141 of the page width; the hole runs from 0.760 to the margin at about 0.94)
+L1 H2 i o b z b l b y a i H2 lb l w o u a lb d [hole]
+L2 q l o m o l f m a u o lb o i l H2 lb l w d a q f y x h p H2 k o lb

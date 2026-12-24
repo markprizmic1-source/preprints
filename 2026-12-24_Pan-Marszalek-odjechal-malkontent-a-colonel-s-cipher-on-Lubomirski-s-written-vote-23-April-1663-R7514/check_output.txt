@@ -1,0 +1,6 @@
+R1 14 widawskim kaduk
+R2 26 za ganice iedzie abo sie okrzci
+B 118 pan marszaLek ndiechaL maLkontent i ostatnie wotum swoie na pismie daL co tak uraziLo Ze chca posLac po woiewoctwach pisma iakis pLugawe nan
+signs 158 | different signs 21 (8 and 8c counted as one) | letters 21
+clear words inside the cipher 1 | cipher words 31 all read | slips of the writer 2
+signs seen once: ['3', '#'] | commonest: [('n', 18), ('8', 18), ('6+', 13), ('ii', 12), ('is', 9), ('oo+', 9)]

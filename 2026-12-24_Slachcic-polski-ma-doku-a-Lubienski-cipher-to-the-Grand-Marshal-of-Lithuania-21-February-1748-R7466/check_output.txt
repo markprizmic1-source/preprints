@@ -1,0 +1,3 @@
+{'L1': 'slachcicpolskimadoku', 'L2': 'niawaiewodakaliskimuoneprzysLak'}
+signs 51 | different 19 | in mutual pairs 14 = 7 pairs
+cipher words 10 | cut by the hole 2

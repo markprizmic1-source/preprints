@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (102)](#historical-cryptography-102) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (104)](#historical-cryptography-104) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (102)
+## Historical cryptography (104)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -139,6 +139,8 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-24 | "My darling wifie": an English postcard in Pitman's shorthand, Wiesbaden, 15 September 1903, read in part (Schrödel collection; DECODE record 3261; a published shorthand system, so a reading and not the breaking of a cipher; a partial reading: 21 of 32 outlines firm, 65.6%, 7 doubtful, 4 not read; one reader, not checked by a Pitman expert; no DOI) | [`2026-12-24_My-darling-wifie-an-English-postcard-in-Pitman-s-shorthand-Wiesbaden-1903-read-in-part-R3261`](2026-12-24_My-darling-wifie-an-English-postcard-in-Pitman-s-shorthand-Wiesbaden-1903-read-in-part-R3261) |
 | 2026-12-24 | "Sine omni strepitu": two cipher letters of Mihály Teleki on arms for the Hungarian exiles, November 1677, one in Hungarian and one in Latin, read against each other (Teleki letter book, nos. 273 and 274; DECODE R4826 and R4827; 279 of 283 and 227 of 252 letters in read words; an unknown pencil hand had glossed part of both; one reader) | [10.5281/zenodo.25615165](https://doi.org/10.5281/zenodo.25615165) | [`2026-12-24_Sine-omni-strepitu-two-cipher-letters-of-Mihaly-Teleki-on-arms-for-the-Hungarian-exiles-November-1677-R4826-R4827`](2026-12-24_Sine-omni-strepitu-two-cipher-letters-of-Mihaly-Teleki-on-arms-for-the-Hungarian-exiles-November-1677-R4826-R4827) |
 | 2026-12-24 | "Kubini has gone blind": four cipher letters from Mihály Teleki's letter book, November 1677 (nos. 221, 236, 242 and 258; DECODE R4821 to R4824; 405 of 424, 103 of 116, 18 of 18 and 555 of 616 letters in read words; two keys, the one of no. 236 solved from the text alone; nos. 221 and 258 partly glossed by an unknown pencil hand; one reader) | [10.5281/zenodo.25615167](https://doi.org/10.5281/zenodo.25615167) | [`2026-12-24_Kubini-has-gone-blind-four-cipher-letters-from-Mihaly-Teleki-s-letter-book-November-1677-R4821-R4824`](2026-12-24_Kubini-has-gone-blind-four-cipher-letters-from-Mihaly-Teleki-s-letter-book-November-1677-R4821-R4824) |
+| 2026-12-24 | "Pan Marszałek odjechał malkontent": a colonel's cipher on the Grand Marshal's written vote, 23 April 1663 (Archiwum Narodowe w Krakowie, Archiwum Sanguszków, teka 163/6; DECODE R7514) (158 of 158 signs, 31 of 31 cipher words; DECODE's date 1763 corrected to 1663; one reader) | [10.5281/zenodo.25615584](https://doi.org/10.5281/zenodo.25615584) | [`2026-12-24_Pan-Marszalek-odjechal-malkontent-a-colonel-s-cipher-on-Lubomirski-s-written-vote-23-April-1663-R7514`](2026-12-24_Pan-Marszalek-odjechal-malkontent-a-colonel-s-cipher-on-Lubomirski-s-written-vote-23-April-1663-R7514) |
+| 2026-12-24 | "Ślachcic polski ma doku[menta]": two cipher lines in a news letter to the Grand Marshal of Lithuania, 21 February 1748 (Archiwum Narodowe w Krakowie; DECODE R7466) (51 of 51 surviving signs; 8 of 10 cipher words whole, 2 cut by a burnt hole; one reader) | [10.5281/zenodo.25615597](https://doi.org/10.5281/zenodo.25615597) | [`2026-12-24_Slachcic-polski-ma-doku-a-Lubienski-cipher-to-the-Grand-Marshal-of-Lithuania-21-February-1748-R7466`](2026-12-24_Slachcic-polski-ma-doku-a-Lubienski-cipher-to-the-Grand-Marshal-of-Lithuania-21-February-1748-R7466) |
 
 ## Astronomy (2)
 
