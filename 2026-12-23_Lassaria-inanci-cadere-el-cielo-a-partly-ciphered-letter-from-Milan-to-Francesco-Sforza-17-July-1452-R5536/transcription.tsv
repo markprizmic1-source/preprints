@@ -1,0 +1,1019 @@
+line	pos	kind	label	value	source	seen_twice	doubtful
+3		clear		li dinari per vetture de cavallari		
+3	1	sign	%	[per]	W	1	0
+3	2	sign	ql	p	P	1	1
+3	3	sign	3.	r	T	1	0
+3	4	sign	h	o	T	1	0
+3	5	sign	q-	u	T	1	0
+3	6	sign	x-	i	P	1	0
+3	7	sign	F	s	T	1	0
+3	8	sign	y	i	T	1	0
+3	9	sign	rho	o	T	1	0
+3	10	sign	II	n	T	1	0
+3	11	sign	4	a	T	1	0
+3	12	sign	2.	t	T	1	0
+3	13	sign	9-	i	T	1	0
+3		stroke	/			
+3	14	sign	8	d	T	1	0
+3	15	sign	s	e	T	1	0
+3	16	sign	x-	l	T	1	0
+3		stroke	/			
+3	17	sign	9°	c	T	1	0
+3	18	sign	ae	a	T	1	0
+3	19	sign	F	s	T	1	0
+3	20	sign	2.	t	T	1	0
+3	21	sign	p	e	T	1	0
+3	22	sign	cl	l	T	1	0
+3	23	sign	h	o	T	1	0
+3		stroke	/			
+3	24	sign	o.		N	1	0
+3	25	sign	G		U	1	0
+3	26	sign	a°		N	1	0
+3	27	sign	Lo		N	1	0
+3		clear		et altre		
+4		clear		spese necessarie accadeno alla giornata cossi dal		
+4	1	sign	do		N	1	0
+4	2	sign	g°		N	1	0
+4		stroke	/			
+4	3	sign	9	c	T	1	0
+4	4	sign	.1.	a	T	1	0
+4	5	sign	II	n	T	1	0
+4	6	sign	2.	t	T	1	0
+4	7	sign	r	o	T	1	0
+4		stroke	/			
+4	8	sign	8	d	T	1	0
+4	9	sign	6	e	T	1	0
+4	10	sign	cl	l	T	1	0
+4	11	sign	ae	a	T	1	0
+4	12	sign	Hp	[SV]	W	1	1
+4	13	sign	#		N	1	0
+4	14	sign	px		U	1	0
+4	15	sign	II	n	T	1	0
+4	16	sign	c°		N	1	0
+4	17	sign	m		N	1	0
+4	18	sign	4	a	T	1	0
+4	19	sign	x-	l	T	1	0
+4	20	sign	6	e	T	1	0
+4	21	sign	c	x	P	1	0
+4	22	sign	.1.	a	T	1	0
+4	23	sign	II	n	T	1	0
+5	1	sign	8.	d	T	1	0
+5	2	sign	3.	r	T	1	0
+5	3	sign	9-	i	T	1	0
+5		stroke	/			
+5	4	sign	II	n	T	1	0
+5	5	sign	.1.	a	T	1	0
+5		stroke	/			
+5	6	sign	a°		N	1	0
+5	7	sign	Lo		N	1	0
+5	8	sign	oo		N	1	0
+5	9	sign	c:		N	1	0
+5		stroke	/			
+5	10	sign	V	[et]	W	1	0
+5		stroke	/			
+5	11	sign	2.	t	T	1	0
+5	12	sign	s~	e	T	1	0
+5	13	sign	3.	r	T	1	0
+5	14	sign	8	d	T	1	0
+5	15	sign	h	o	T	1	0
+5	16	sign	G		U	1	0
+5	17	sign	4+		N	1	0
+5	18	sign	II	n	T	1	0
+5	19	sign	p°		N	1	0
+5	20	sign	F	s	T	1	0
+5	21	sign	s	e	T	1	0
+5		stroke	/			
+5	22	sign	o:		N	1	0
+5	23	sign	g		N	1	0
+5	24	sign	do		N	1	0
+5	25	sign	Lo		N	1	0
+5	26	sign	#		N	1	0
+5		clear		po imaginare et esser certa la S.V. Lassamo		
+6		clear		stare provisionati salariati de qui		
+6	1	sign	#		N	1	0
+6	2	sign	F	s	T	1	0
+6	3	sign	h	o	T	1	0
+6	4	sign	n°	n	T	1	0
+6	5	sign	rho	o	T	1	0
+6		stroke	/			
+6	6	sign	E	[con]	W	1	0
+6	7	sign	2.	t	T	1	0
+6	8	sign	s~	e	T	1	0
+6	9	sign	F	s	T	1	0
+6	10	sign	2.	t	T	1	0
+6	11	sign	.1.	a	T	1	0
+6	12	sign	+	b	T	1	0
+6	13	sign	6	e	T	1	0
+6	14	sign	x-	l	T	1	0
+6	15	sign	xx	i	T	1	0
+6		clear		et altre persone		
+6	16	sign	a	ch	P	1	0
+6	17	sign	c		G	1	0
+6		stroke	/			
+6	18	sign	o,		U	1	0
+6	19	sign	i:		U	1	0
+6		stroke	/			
+6	20	sign	o-	g	T	1	0
+6	21	sign	x-	l	T	1	0
+6	22	sign	9-	i	T	1	0
+6		stroke	/			
+6	23	sign	rho.	p	T	1	0
+7	1	sign	h	o	T	1	0
+7		stroke	/			
+7	2	sign	8	d	T	1	0
+7	3	sign	.1.	a	T	1	0
+7	4	sign	3.	r	T	1	0
+7	5	sign	s	e	T	1	0
+7		stroke	/			
+7	6	sign	ql	u	T	1	1
+7	7	sign	II	n	T	1	1
+7	8	sign	h	o	T	1	1
+7	9	sign	oo-		N	1	0
+7		stroke	/			
+7	10	sign	ae	a	T	1	1
+7	11	sign	g~		N	1	0
+7	12	sign	m		N	1	0
+7		stroke	/			
+7	13	sign	8	d	T	1	0
+7		stroke	/			
+7	14	sign	y	i	T	1	0
+7	15	sign	II	n	T	1	0
+7	16	sign	ae	a	T	1	0
+7	17	sign	3.	r	T	1	0
+7	18	sign	r	o	T	1	0
+7		stroke	/			
+7	19	sign	G		U	1	0
+7	20	sign	o:		N	1	0
+7	21	sign	do		N	1	0
+7	22	sign	g		N	1	0
+7		clear		ne bisogna ogni di		
+7	23	sign	c°		N	1	0
+7	24	sign	m		N	1	0
+7	25	sign	3.	r	T	1	0
+7	26	sign	s~	e	T	1	0
+7	27	sign	9	c	T	1	0
+7	28	sign	.1.	a	T	1	0
+7	29	sign	rho	p	P	1	0
+7	30	sign	2.	t	T	1	0
+7	31	sign	4	a	T	1	0
+7	32	sign	3.	r	T	1	0
+7	33	sign	6	e	T	1	0
+7	34	sign	op		N	1	0
+7	35	sign	a°		N	1	0
+8		clear		quali come se possano trovare et havere maxime se non se tole de quelli		
+8	1	sign	o:		N	1	0
+8	2	sign	do		N	1	0
+8		stroke	/			
+8	3	sign	4-	a	P	1	0
+8	4	sign	8	d	T	1	0
+8	5	sign	9	c	T	1	0
+8	6	sign	G	h	T	1	0
+8	7	sign	y	i	T	1	0
+8	8	sign	r.		N	1	0
+8	9	sign	4+		N	1	0
+8	10	sign	F	s	T	1	0
+8	11	sign	rho	o	T	1	0
+8	12	sign	n°	n	T	1	0
+8	13	sign	r	o	T	1	0
+8		stroke	/			
+8	14	sign	4	a	T	1	0
+8	15	sign	9-	ss	P	1	1
+9	1	sign	9-	i	T	1	0
+9	2	sign	o-	g	T	1	0
+9	3	sign	II	n	T	1	0
+9	4	sign	.1.	a	T	1	0
+9	5	sign	2.	t	T	1	0
+9	6	sign	x-	i	P	1	0
+9		stroke	/			
+9	7	sign	Lo		N	1	0
+9	8	sign	.		N	1	0
+9	9	sign	lo		N	1	0
+9	10	sign	%	[per]	W	1	0
+9	11	sign	9	c	T	1	0
+9	12	sign	3.	r	T	1	0
+9	13	sign	6	e	T	1	0
+9	14	sign	8	d	T	1	0
+9	15	sign	y	i	T	1	0
+9	16	sign	2.	t	T	1	0
+9	17	sign	h	o	T	1	0
+9		stroke	/			
+9		clear		et etiam non se possendo havere de terra alcuna		
+9		stroke	/			
+9	18	sign	F	s	T	1	0
+9	19	sign	q-	u	T	1	0
+9	20	sign	+	b	T	1	0
+9	21	sign	F	s	T	1	0
+9	22	sign	9-	i	T	1	0
+9	23	sign	8	d	T	1	0
+9	24	sign	y	i	T	1	0
+9	25	sign	rho	o	T	1	0
+9		stroke	/			
+9	26	sign	8	d	T	1	0
+10	1	sign	6	e	T	1	1
+10	2	sign	op		N	1	0
+10	3	sign	4	a	T	1	1
+10	4	sign	x-	l	T	1	1
+10	5	sign	oo		U	1	0
+10	6	sign	II	n	T	1	1
+10	7	sign	xx	i	T	1	1
+10		clear		et fuore		
+10	8	sign	oo		N	1	0
+10	9	sign	m		N	1	0
+10	10	sign	o:		N	1	0
+10	11	sign	do		N	1	0
+10	12	sign	g~		N	1	0
+10	13	sign	c°		N	1	0
+10	14	sign	op		N	1	0
+10	15	sign	Lo		N	1	0
+10	16	sign	4+		N	1	0
+10	17	sign	8	d	T	1	0
+10	18	sign	s	e	T	1	0
+10	19	sign	cl	l	T	1	0
+10	20	sign	6	e	T	1	0
+10	21	sign	.1.	a	T	1	0
+10	22	sign	x-	ss	P	1	0
+10	23	sign	9-	i	T	1	0
+10	24	sign	o-	g	T	1	0
+10	25	sign	II	n	T	1	0
+10	26	sign	.1.	a	T	1	0
+10	27	sign	2.	t	T	1	0
+10	28	sign	y	i	T	1	0
+10	29	sign	rho	o	T	1	0
+10	30	sign	II	n	T	1	0
+10	31	sign	s	e	T	1	0
+10		stroke	/			
+10	32	sign	a°		N	1	0
+10	33	sign	do		N	1	0
+10	34	sign	o	[non]	W	1	0
+10	35	sign	F	s	T	1	0
+10	36	sign	s~	e	T	1	0
+10	37	sign	rho.	p	T	1	0
+10	38	sign	h	o	T	1	0
+11		clear		ne vole per comandamento della S.V. Po credere la S.V. come debiamo stare. Et per sapere che fare et potere re-		
+12		clear		mediare accadendo delle cose che se		
+12	1	sign	y	i	T	1	1
+12		stroke	/			
+12	2	sign	F	s	T	1	1
+12	3	sign	rho	o	T	1	1
+12	4	sign	o-	g	T	1	1
+12	5	sign	II	n	T	1	1
+12	6	sign	x-	i	P	1	1
+12	7	sign	T	m	T	1	0
+12	8	sign	rho	o	T	1	0
+12	9	sign	8	d	T	1	0
+12	10	sign	h	o	T	1	0
+12	11	sign	a°		N	1	0
+12	12	sign	m		N	1	0
+12		clear		bisognano		
+12	13	sign	oo		N	1	0
+12	14	sign	do		N	1	0
+12	15	sign	3.	r	T	1	0
+12	16	sign	6	e	T	1	0
+12	17	sign	9	c	T	1	0
+12	18	sign	ae	a	T	1	0
+12	19	sign	rho	p	P	1	0
+12	20	sign	2.	t	T	1	0
+12	21	sign	.1.	a	T	1	0
+12	22	sign	3.	r	T	1	0
+12	23	sign	s~	e	T	1	0
+12	24	sign	R	[per]	W	1	0
+13	1	sign	F	s	T	1	0
+13	2	sign	2.	t	T	1	0
+13	3	sign	.1.	a	T	1	0
+13	4	sign	2.	t	T	1	0
+13	5	sign	h	o	T	1	0
+13	6	sign	8	d	T	1	0
+13	7	sign	p	e	T	1	0
+13	8	sign	cl	l	T	1	0
+13	9	sign	.1.	a	T	1	0
+13	10	sign	Hp	[SV]	W	1	1
+13		stroke	/			
+13	11	sign	r	[et]	W	1	0
+13		stroke	/			
+13	12	sign	8	d	T	1	0
+13		stroke	/			
+13	13	sign	p	e	T	1	0
+13	14	sign	phi	f	T	1	0
+13	15	sign	s	e	T	1	0
+13	16	sign	F	s	T	1	0
+13	17	sign	4	a	T	1	0
+13		stroke	/			
+13	18	sign	8	d	T	1	0
+13	19	sign	6	e	T	1	0
+13	20	sign	cl	l	T	1	0
+13	21	sign	6	e	T	1	0
+13		stroke	/			
+13	22	sign	2.	t	T	1	0
+13	23	sign	s	e	T	1	0
+13		stroke	/			
+13	24	sign	r.		N	1	0
+13	25	sign	s	e	T	1	0
+13		stroke	/			
+13	26	sign	c°		N	1	0
+13	27	sign	oo		N	1	0
+13		stroke	/			
+13	28	sign	4	a	F	1	0
+13	29	sign	.1.	a	F	1	0
+13	30	sign	ae	a	F	1	0
+13	31	sign	p	e	F	1	0
+13	32	sign	s	e	F	1	0
+13	33	sign	6	e	F	1	0
+13		clear		noy dessemo uno memo-		
+14		clear		riale al Sp.		
+14	1	sign	T	m	T	1	0
+14	2	sign	p	e	T	1	0
+14	3	sign	x-	ss	P	1	0
+14	4	sign	s	e	T	1	0
+14	5	sign	3.	r	T	1	0
+14	6	sign	oo		N	1	0
+14	7	sign	m		N	1	0
+14	8	sign	T	m	T	1	0
+14	9	sign	.1.	a	T	1	0
+14	10	sign	2.	t	T	1	0
+14	11	sign	G	h	T	1	0
+14	12	sign	6	e	T	1	0
+14	13	sign	h	o	T	1	0
+14		stroke	/			
+14	14	sign	o:		N	1	0
+14		stroke	/			
+14	15	sign	do		N	1	0
+14	16	sign	8	d	T	1	0
+14	17	sign	ae	a	T	1	0
+14	18	sign	rho.	p	T	1	0
+14	19	sign	p	e	T	1	0
+14	20	sign	F	s	T	1	0
+14	21	sign	4	a	T	1	0
+14	22	sign	3.	r	T	1	0
+14	23	sign	r	o	T	1	0
+14		stroke	/			
+14		clear		et de questo et de parechie altre		
+15		clear		cose quale notificasse alla S.V. poy subito de tutto ne advisasse et respondesse del quale non havemo		
+16		clear		may havuta resposta. Credemo bene sia successo per brevita del tempo per lo quale a luy e stato necessario		
+17		clear		andare prestissimo dove li ha comandato la S.V. per la quale casone non ne ha possuto respondere pur		
+18		clear		strengendone		
+18	1	sign	x-	l	T	1	0
+18	2	sign	.1.	a	T	1	0
+18	3	sign	II	n	T	1	0
+18	4	sign	p	e	T	1	0
+18	5	sign	9	c	T	1	0
+18	6	sign	3	e	T	1	0
+18	7	sign	x-	ss	P	1	0
+18	8	sign	xx	i	T	1	0
+18	9	sign	2.	t	T	1	0
+18	10	sign	ae	a	T	1	0
+18		stroke	/			
+18	11	sign	8		U	1	0
+18	12	sign	o	[non]	W	1	1
+18	13	sign	G	h	T	1	0
+18	14	sign	.1.	a	T	1	0
+18	15	sign	q-	u	T	1	0
+18	16	sign	p	e	T	1	0
+18	17	sign	II	n	T	1	0
+18	18	sign	8	d	T	1	0
+18	19	sign	h	o	T	1	0
+18		stroke	/			
+18	20	sign	II	n	T	1	0
+18	21	sign	q-	u	T	1	0
+18		stroke	/			
+18	22	sign	6	e	T	1	0
+18	23	sign	x-	l	T	1	0
+18	24	sign	T	m	T	1	0
+18	25	sign	h	o	T	1	0
+18	26	sign	8	d	T	1	0
+18	27	sign	r	o	T	1	0
+18		stroke	/			
+18	28	sign	rho.	p	T	1	0
+18	29	sign	y	i	T	1	0
+18	30	sign	q-	u	T	1	0
+18		stroke	/			
+18	31	sign	a	ch	P	1	0
+18	32	sign	c		G	1	0
+18	33	sign	rho	e	P	1	0
+18	34	sign	G	h	T	1	0
+18	35	sign	.1.	a	T	1	0
+18	36	sign	+	b	T	1	0
+19	1	sign	9-	i	T	1	0
+19	2	sign	4	a	T	1	0
+19	3	sign	T	m	T	1	0
+19	4	sign	rho	o	T	1	0
+19		stroke	/			
+19	5	sign	#		N	1	0
+19	6	sign	8	d	T	1	0
+19	7	sign	9-	i	T	1	0
+19	8	sign	9	c	T	1	0
+19	9	sign	2.	t	T	1	0
+19	10	sign	r	o	T	1	0
+19		stroke	/			
+19	11	sign	s	e	F	1	0
+19	12	sign	p	e	F	1	0
+19	13	sign	6	e	F	1	0
+19		clear		ne havendo resposta dalla S.V. ne da veruno et stando noy		
+19	14	sign	+	s	P	1	0
+19	15	sign	q-	u	T	1	0
+19	16	sign	x-	l	T	1	0
+19	17	sign	%	[per]	W	1	0
+19	18	sign	7	i	T	1	0
+20	1	sign	9	c	T	1	0
+20	2	sign	q-	u	T	1	0
+20	3	sign	x-	l	T	1	0
+20	4	sign	h	o	T	1	0
+20		stroke	/			
+20	5	sign	8	d	T	1	0
+20	6	sign	p	e	T	1	0
+20	7	sign	b	qu	T	1	0
+20	8	sign	a	a	T	1	0
+20	9	sign	x-	l	T	1	0
+20	10	sign	a	ch	P	1	0
+20	11	sign	c		G	1	0
+20		stroke	/			
+20	12	sign	F	s	T	1	0
+20	13	sign	9	c	T	1	0
+20	14	sign	.1.	a	T	1	0
+20	15	sign	II	n	T	1	0
+20	16	sign	8	d	T	1	0
+20	17	sign	ae	a	T	1	0
+20	18	sign	x-	l	T	1	0
+20	19	sign	rho	o	T	1	0
+20		stroke	/			
+20	20	sign	q-	u	T	1	0
+20	21	sign	p	e	T	1	0
+20	22	sign	3.	r	T	1	0
+20	23	sign	o-	g	T	1	0
+20	24	sign	r	o	T	1	0
+20	25	sign	o-	g	T	1	0
+20	26	sign	II	n	T	1	0
+20	27	sign	.1.	a	T	1	0
+20		stroke	/			
+20	28	sign	8	[et]	W	1	0
+20	29	sign	8	d	T	1	0
+20	30	sign	4	a	T	1	0
+20	31	sign	n°	n	T	1	0
+20	32	sign	rho	o	T	1	0
+20		stroke	/			
+20	33	sign	R	[per]	W	1	0
+20	34	sign	xx	i	T	1	0
+20	35	sign	T	m	T	1	0
+20	36	sign	rho.	p	T	1	0
+20	37	sign	h	o	T	1	0
+20	38	sign	2.	t	T	1	0
+20	39	sign	p	e	T	1	0
+20	40	sign	II	n	T	1	0
+20	41	sign	2.	t	T	1	0
+20	42	sign	y	i	T	1	0
+20	43	sign	.1.	a	T	1	0
+20	44	sign	e		N	1	0
+20	45	sign	xx	i	T	1	0
+21		clear		se siamo retrorsi ad questi M.S.		
+21	1	sign	a°		N	1	0
+21	2	sign	8	d	T	1	0
+21	3	sign	Lo		N	1	0
+21	4	sign	p	e	T	1	0
+21	5	sign	9°		N	1	0
+21	6	sign	x-	l	T	1	0
+21	7	sign	a.		N	1	0
+21	8	sign	E	[con]	W	1	0
+21	9	sign	F	s	T	1	0
+21	10	sign	y	i	T	1	0
+21	11	sign	o-	g	T	1	0
+21	12	sign	x-	l	T	1	0
+21	13	sign	9-	i	T	1	0
+21	14	sign	h	o	T	1	0
+21		stroke	/			
+21	15	sign	n°	n	T	1	0
+21	16	sign	m		N	1	0
+21	17	sign	F	s	T	1	0
+21	18	sign	s~	e	T	1	0
+21	19	sign	9	c	T	1	0
+21	20	sign	3.	r	T	1	0
+21	21	sign	6	e	T	1	0
+21	22	sign	2.	t	T	1	0
+21	23	sign	rho	o	T	1	0
+21	24	sign	h		U	1	0
+21	25	sign	r		U	1	0
+21		clear		et nazarde		
+22		clear		tutte le conditione		
+22	1	sign	II	n	T	1	0
+22	2	sign	rho	o	T	1	0
+22	3	sign	F	s	T	1	0
+22	4	sign	2.	t	T	1	0
+22	5	sign	3.	r	T	1	0
+22	6	sign	p	e	T	1	0
+22	7	sign	S	e	P	1	1
+22		stroke	/			
+22	8	sign	II	n	T	1	0
+22	9	sign	s	e	T	1	0
+22	10	sign	9	c	T	1	0
+22	11	sign	6	e	T	1	0
+22	12	sign	x-	ss	P	1	0
+22	13	sign	9-	i	T	1	0
+22	14	sign	2.	t	T	1	0
+22	15	sign	.1.	a	T	1	0
+22		stroke	/			
+22		clear		per vedere sel se potesse trovare qualche modo o		
+23		clear		via che se potessemo		
+23	1	sign	q-	u	T	1	0
+23	2	sign	.1.	a	T	1	0
+23	3	sign	c°		N	1	0
+23	4	sign	x-	l	T	1	0
+23	5	sign	oo		N	1	0
+23	6	sign	p	e	T	1	0
+23	7	sign	3.	r	T	1	0
+23	8	sign	s~	e	T	1	0
+23		stroke	/			
+23	9	sign	o:		N	1	0
+23	10	sign	do		N	1	0
+23	11	sign	8	d	T	1	0
+23	12	sign	p	e	T	1	0
+23	13	sign	b	qu	T	1	0
+23	14	sign	a	a	T	1	0
+23	15	sign	x-	l	T	1	0
+23	16	sign	a	ch	P	1	0
+23	17	sign	c		G	1	0
+23	18	sign	op		N	1	0
+23		stroke	/			
+23	19	sign	R	[per]	W	1	0
+23	20	sign	F	s	T	1	0
+23	21	sign	q-	u	T	1	0
+23	22	sign	rho.	p	T	1	0
+23	23	sign	rho+	p	T	1	0
+23	24	sign	x-	l	T	1	0
+23	25	sign	V	i	T	1	0
+23	26	sign	3.	r	T	1	0
+23	27	sign	s~	e	T	1	0
+23		stroke	/			
+23	28	sign	.1.	a	T	1	0
+23	29	sign	cl	l	T	1	0
+23	30	sign	s~	e	T	1	0
+23	31	sign	9	c	T	1	0
+23	32	sign	h	o	T	1	0
+23	33	sign	F	s	T	1	0
+23	34	sign	6	e	T	1	0
+23	35	sign	rho+	p	T	1	0
+23	36	sign	3.	r	T	1	0
+24	1	sign	p	e	T	1	0
+24	2	sign	8	d	T	1	0
+24	3	sign	9-	i	T	1	0
+24	4	sign	i:	c	P	1	0
+24	5	sign	2.	t	T	1	0
+24	6	sign	6	e	T	1	0
+24		stroke	/			
+24		clear		loro dolendossene grandemente et respondendone che questo medesimo pensiero hanno		
+25		clear		facti parechi di et septimane sono et che cognosseno venire ad		
+25	1	sign	a°		N	1	0
+25	2	sign	q-	u	T	1	0
+25	3	sign	c°		N	1	0
+25	4	sign	II	n	T	1	0
+25	5	sign	h	o	T	1	0
+25	6	sign	o:		N	1	0
+25	7	sign	o-	g	T	1	0
+25	8	sign	3.	r	T	1	0
+25	9	sign	.1.	a	T	1	0
+25	10	sign	II	n	T	1	0
+25	11	sign	8	d	T	1	0
+25	12	sign	s~	e	T	1	0
+25	13	sign	g~		N	1	0
+25	14	sign	o.		N	1	0
+25	15	sign	R	[per]	W	1	0
+25	16	sign	9-	i	T	1	0
+25	17	sign	?		U	1	0
+25	18	sign	9	c	T	1	0
+25	19	sign	q-	u	T	1	0
+26	1	sign	x-	l	T	1	0
+26	2	sign	rho	o	T	1	0
+26		stroke	/			
+26	3	sign	q-	u	T	1	0
+26	4	sign	op		N	1	0
+26	5	sign	II	n	T	1	0
+26	6	sign	g		N	1	0
+26	7	sign	h	o	T	1	0
+26	8	sign	c°		N	1	0
+26	9	sign	8	d	T	1	0
+26	10	sign	y	i	T	1	0
+26		clear		sel non se tene modo		
+26	11	sign	.1.	a	T	1	0
+26	12	sign	cl	l	T	1	0
+26	13	sign	4	a	T	1	0
+26	14	sign	II	n	T	1	0
+26	15	sign	p	e	T	1	0
+26	16	sign	9	c	T	1	0
+26	17	sign	s~	e	T	1	0
+26	18	sign	x-	ss	P	1	0
+26	19	sign	9-	i	T	1	0
+26	20	sign	2.	t	T	1	0
+26	21	sign	ae	a	T	1	0
+26	22	sign	Hp	[SV]	W	1	1
+26		stroke	/			
+26	23	sign	9	c	T	1	0
+26	24	sign	4	a	T	1	0
+26	25	sign	F	s	T	1	0
+26	26	sign	y	i	T	1	0
+26		stroke	/			
+26	27	sign	oo		N	1	0
+26	28	sign	a°		N	1	0
+26	29	sign	rho+	p	T	1	0
+26	30	sign	h	o	T	1	0
+26	31	sign	x-	ss	P	1	0
+26	32	sign	rho	o	T	1	0
+26	33	sign	II	n	T	1	0
+27	1	sign	r	o	T	1	0
+27		stroke	/			
+27	2	sign	.1.	a	T	1	0
+27	3	sign	9	c	T	1	0
+27	4	sign	9	c	T	1	0
+27	5	sign	ae	a	T	1	0
+27	6	sign	8	d	T	1	0
+27	7	sign	s	e	T	1	0
+27	8	sign	3.	r	T	1	0
+27	9	sign	6	e	T	1	0
+27		stroke	/			
+27	10	sign	o:		N	1	0
+27	11	sign	q-	u	T	1	0
+27	12	sign	do		N	1	0
+27	13	sign	II	n	T	1	0
+27	14	sign	h	o	T	1	0
+27	15	sign	4+		N	1	0
+27	16	sign	8	d	T	1	0
+27	17	sign	9-	i	T	1	0
+27		stroke	/			
+27	18	sign	rho	o	T	1	0
+27	19	sign	do		N	1	0
+27		clear		de havere		
+27	20	sign	.1.	a	T	1	0
+27	21	sign	x-	l	T	1	0
+27	22	sign	T	m	T	1	0
+27	23	sign	ae	a	T	1	0
+27	24	sign	II	n	T	1	0
+27	25	sign	9	c	T	1	0
+27	26	sign	h	o	T	1	0
+27		stroke	/			
+27	27	sign	.1.	a	T	1	0
+27	28	sign	8	d	T	1	0
+27	29	sign	II	n	T	1	0
+27	30	sign	rho	o	T	1	0
+27	31	sign	F	s	T	1	0
+27	32	sign	2.	t	T	1	0
+27	33	sign	3.	r	T	1	0
+27	34	sign	.1.	a	T	1	0
+27		stroke	/			
+27	35	sign	rho+	p	T	1	0
+27	36	sign	rho	o	T	1	0
+27	37	sign	F	s	T	1	0
+27	38	sign	2.	t	T	1	0
+27	39	sign	.1.	a	T	1	0
+28		clear		... sey octo o fine ad diecemilia ducati ne hanno dicto per questa casone haverene scripto alla S.		
+29		clear		V. parechi di fa et maxime de dui partiti et che ancora la S.V. non li ha resposto et che ne stano de		
+29	1	sign	T	m	T	0	0
+30	1	sign	.1.	a	T	1	0
+30	2	sign	x-	l	T	1	0
+30	3	sign	ae	a	T	1	0
+30	4	sign	q	u	T	1	0
+30	5	sign	h	o	T	1	0
+30	6	sign	o-	g	T	1	0
+30	7	sign	x-	l	T	1	0
+30	8	sign	xx	i	T	1	0
+30	9	sign	4	a	T	1	0
+30	10	sign	9	c	T	1	0
+30	11	sign	h	o	T	1	0
+30	12	sign	o-	g	T	1	0
+30	13	sign	II	n	T	1	0
+30	14	sign	rho	o	T	1	0
+30	15	sign	F	s	T	1	0
+30	16	sign	9	c	T	1	0
+30	17	sign	p	e	T	1	0
+30	18	sign	II	n	T	1	0
+30	19	sign	8	d	T	1	0
+30	20	sign	r	o	T	1	0
+30		stroke	/			
+30	21	sign	g		N	1	0
+30	22	sign	g~		N	1	0
+30	23	sign	p	e	T	1	0
+30	24	sign	x-	l	T	1	0
+30	25	sign	%	[per]	W	1	0
+30	26	sign	xx	i	T	1	0
+30	27	sign	9	c	T	1	0
+30	28	sign	h	o	T	1	0
+30	29	sign	x-	l	T	1	0
+30	30	sign	rho	o	T	1	0
+30		stroke	/			
+30	31	sign	9°		N	1	0
+30	32	sign	o:		N	1	0
+30	33	sign	II	n	T	1	0
+30	34	sign	s~	e	T	1	0
+30	35	sign	rho+	p	T	1	0
+30	36	sign	h	o	T	1	0
+30	37	sign	F	s	T	1	0
+30	38	sign	q-	u	T	1	0
+30	39	sign	9	c	T	1	0
+30	40	sign	9	c	T	1	0
+30	41	sign	p.	e	P	1	0
+30	42	sign	8	d	T	1	0
+31	1	sign	s	e	T	0	0
+31	2	sign	3.	r	T	0	0
+31	3	sign	6	e	T	0	0
+31		clear		et non sano anche loro come remediare per altra via che per quelle doe hano scripto alla S.V.		
+32		clear		I. S. mio circa questa parte adviso la S.V. che preso el partito de		
+32	1	sign	p	e	T	1	1
+32	2	sign	e	ss	P	1	1
+32	3	sign	V	i	T	1	1
+32	4	sign	o:		N	1	0
+32	5	sign	do		N	1	0
+32	6	sign	F	s	T	1	0
+32	7	sign	x-	i	P	1	0
+32	8	sign	o-	g	T	1	0
+32	9	sign	II	n	T	1	0
+32	10	sign	h	o	T	1	0
+32	11	sign	3.	r	T	1	0
+32	12	sign	V	i	T	1	0
+32		stroke	/			
+32	13	sign	8	d	T	1	0
+32	14	sign	s	e	T	1	0
+32	15	sign	x-	l	T	1	0
+33	1	sign	E	[con]	W	1	0
+33	2	sign	F	s	T	1	0
+33	3	sign	9-	i	T	1	0
+33	4	sign	o-	g	T	1	0
+33	5	sign	2.	l	P	1	0
+33	6	sign	V	i	T	1	0
+33	7	sign	rho	o	T	1	0
+33		stroke	/			
+33		clear		sel non se gli piglia partito inanci che		
+33	8	sign	y	i	T	1	0
+33	9	sign	II	n	T	1	0
+33	10	sign	2.	t	T	1	0
+33	11	sign	3.	r	T	1	0
+33	12	sign	xx	i	T	1	0
+33	13	sign	II	n	T	1	0
+33	14	sign	h	o	T	1	0
+33		stroke	/			
+33	15	sign	x-	l	T	1	0
+33	16	sign	9-	i	T	1	0
+33		stroke	/			
+33	17	sign	9	c	T	1	1
+33	18	sign	V	i	T	1	1
+33	19	sign	II	n	T	1	1
+33	20	sign	b	qu	T	1	1
+33	21	sign	7	i	T	1	1
+33		stroke	/			
+33	22	sign	T	m	T	1	0
+33	23	sign	p	e	T	1	0
+33	24	sign	F	s	T	1	0
+33	25	sign	9-	i	T	1	0
+33	26	sign	9	c	T	1	0
+33	27	sign	V	i	T	1	0
+34	1	sign	rho	o	T	1	0
+34	2	sign	s~	e	T	1	0
+34	3	sign	.1.	a	T	1	0
+34	4	sign	o-	g	T	1	0
+34	5	sign	h	o	T	1	0
+34	6	sign	F	s	T	1	0
+34	7	sign	2.	t	T	1	0
+34	8	sign	r	o	T	1	0
+34		clear		non se poteria poy pigliare partito		
+34	9	sign	.1.	a	T	1	0
+34	10	sign	8	d	T	1	0
+34	11	sign	ql	u	T	1	1
+34	12	sign	s~	e	T	1	1
+34	13	sign	3.	r	T	1	1
+34	14	sign	ql	u	T	1	1
+34	15	sign	II	n	T	1	1
+34	16	sign	rho	o	T	1	1
+34	17	sign	rho		U	1	0
+34	18	sign	rho+	p	T	1	0
+34	19	sign	p	e	T	1	0
+34	20	sign	II	n	T	1	0
+34	21	sign	F	s	T	1	0
+34	22	sign	y	i	T	1	0
+34	23	sign	s~	e	T	1	0
+34	24	sign	3.	r	T	1	0
+34	25	sign	h	o	T	1	0
+34	26	sign	x-	l	T	1	0
+34	27	sign	r	o	T	1	0
+34	28	sign	3.	r	T	1	0
+34	29	sign	rho	o	T	1	0
+34	30	sign	+		U	1	0
+35		clear		pochi di ze sono che come vede la S.V. non ze sono piu che uno di in mezo tra el mandare et advisa-		
+36		clear		mo la S.V. et havere la resposta dubito passara tanti di che poy non se havera tempo da		
+36	1	sign	c°		N	0	0
+36	2	sign	do		N	0	0
+36	3	sign	rho+	p	T	0	0
+37	1	sign	2.	t	T	1	0
+37	2	sign	s~	e	T	1	0
+37	3	sign	3.	r	T	1	0
+37	4	sign	x-	l	T	1	0
+37	5	sign	V	i	T	1	0
+37		stroke	/			
+37	6	sign	phi	f	T	1	0
+37	7	sign	.1.	a	T	1	0
+37	8	sign	3.	r	T	1	0
+37		stroke	/			
+37	9	sign	F	s	T	1	0
+37	10	sign	q-	u	T	1	0
+37	11	sign	F	s	T	1	0
+37	12	sign	r	o	T	1	0
+37		stroke	/			
+37	13	sign	rho+	p	T	1	0
+37	14	sign	3.	r	T	1	0
+37	15	sign	h	o	T	1	0
+37	16	sign	q-	u	T	1	0
+37	17	sign	xx	i	T	1	0
+37	18	sign	F	s	T	1	0
+37	19	sign	9-	i	T	1	0
+37	20	sign	h	o	T	1	0
+37	21	sign	II	n	T	1	0
+37	22	sign	s~	e	T	1	0
+37		stroke	/			
+37	23	sign	p	e	F	1	0
+37	24	sign	6	e	F	1	0
+37		clear		pur havendo tempo al manco septe di		
+37	25	sign	S	s	T	1	0
+37	26	sign	s	e	T	1	0
+38	1	sign	rho+	p	T	0	0
+38	2	sign	h	o	T	0	0
+38	3	sign	2.	t	T	0	0
+38	4	sign	s~	e	T	0	0
+38	5	sign	3.	r	T	0	0
+38	6	sign	.1.	a	T	0	0
+38		stroke	/			
+38	7	sign	rho+	p	T	0	0
+38	8	sign	3.	r	T	0	0
+38	9	sign	rho	o	T	0	0
+38	10	sign	q-	u	T	0	0
+38	11	sign	6	e	T	0	0
+38	12	sign	8	d	T	0	0
+38	13	sign	p	e	T	0	0
+38	14	sign	3.	r	T	0	0
+38	15	sign	p	e	T	0	0
+38		stroke	/			
+38	16	sign	6	e	F	0	0
+38	17	sign	s~	e	F	0	0
+38		clear		Siche la S.V. po respondere come li pare et piace pur voglio		
+39		clear		tutto per mio debito		
+39		stroke	/			
+39	1	sign	F	s	T	1	0
+39	2	sign	2.	t	T	1	0
+39	3	sign	.1.	a	T	1	0
+39	4	sign	2.	t	T	1	0
+39	5	sign	h	o	T	1	0
+39	6	sign	8	[et]	W	1	0
+39	7	sign	c	b	T	1	0
+39	8	sign	p	e	T	1	0
+39	9	sign	II	n	T	1	0
+39	10	sign	s~	e	T	1	0
+39	11	sign	8.	d	T	1	0
+39	12	sign	6	e	T	1	0
+39	13	sign	cl	l	T	1	0
+39	14	sign	.1.	a	T	1	0
+39	15	sign	Hp	[SV]	W	1	1
+39	16	sign	V	[et]	W	1	0
+39	17	sign	3.	r	T	1	0
+39	18	sign	p	e	T	1	0
+39	19	sign	T	m	T	1	0
+39	20	sign	h	o	T	1	0
+39	21	sign	q-	u	T	1	0
+39	22	sign	s~	e	T	1	0
+39	23	sign	3.	r	T	1	0
+39	24	sign	6	e	T	1	0
+39	25	sign	8	[et]	W	1	0
+39	26	sign	h	o	T	1	0
+39	27	sign	c	b	T	1	0
+39	28	sign	q-	u	T	1	0
+39	29	sign	xx	i	T	1	0
+39	30	sign	4	a	T	1	0
+39	31	sign	3.	r	T	1	0
+39	32	sign	p	e	T	1	0
+39		stroke	/			
+39	33	sign	.1.	a	T	1	0
+39	34	sign	8	d	T	1	0
+39		stroke	/			
+39	35	sign	F	s	T	1	0
+40	1	sign	ae	a	T	1	0
+40	2	sign	II	n	T	1	0
+40	3	sign	8	d	T	1	0
+40	4	sign	.1.	a	T	1	0
+40	5	sign	x-	l	T	1	0
+40	6	sign	rho	o	T	1	0
+40	7	sign	V	[et]	W	1	0
+40	8	sign	9	c	T	1	0
+40	9	sign	4	a	T	1	0
+40	10	sign	F	s	T	1	0
+40	11	sign	h	o	T	1	0
+40		stroke	/			
+40	12	sign	rho	p	P	1	0
+40	13	sign	rho	o	T	1	0
+40	14	sign	2.	t	T	1	0
+40	15	sign	s~	e	T	1	0
+40	16	sign	x-	ss	P	1	0
+40	17	sign	p	e	T	1	0
+40		stroke	/			
+40	18	sign	F	s	T	1	0
+40	19	sign	q-	u	T	1	0
+40	20	sign	9	c	T	1	0
+40	21	sign	9	c	T	1	0
+40	22	sign	s~	e	T	1	0
+40	23	sign	8	d	T	1	0
+40	24	sign	p	e	T	1	0
+40	25	sign	3.	r	T	1	0
+40	26	sign	6	e	T	1	0
+40		clear		stando sempre cum la febre in corpo per timore		
+41		clear		et dubio desso advisarne la S.V. Supplicandoli humilmente se digni respondere et bene et cum bono pensiero		
+42		clear		advisandola chio lassaria inanci		
+42	1	sign	9	c	T	1	0
+42	2	sign	.1.	a	T	1	0
+42	3	sign	E	d	P	1	0
+42	4	sign	p	e	T	1	0
+42	5	sign	3.	r	T	1	0
+42	6	sign	s~	e	T	1	0
+42	7	sign	oo		N	1	0
+42	8	sign	6	e	T	1	1
+42	9	sign	o:		N	1	0
+42	10	sign	9	c	T	1	0
+42	11	sign	V	i	T	1	0
+42	12	sign	p	e	T	1	0
+42	13	sign	x-	l	T	1	0
+42	14	sign	h	o	T	1	0
+42		stroke	/			
+42	15	sign	a	ch	P	1	0
+42	16	sign	c		G	1	0
+42	17	sign	i:	e	T	1	0
+42	18	sign	2.	t	T	1	0
+42	19	sign	h	o	T	1	0
+42	20	sign	9	c	T	1	0
+42	21	sign	.1.	a	T	1	0
+42	22	sign	x-	ss	P	1	0
+42	23	sign	p	e	T	1	0
+42	24	sign	q-	u	T	1	0
+42	25	sign	II	n	T	1	0
+42	26	sign	h	o	T	1	0
+42	27	sign	xx	i	T	1	0
+42	28	sign	T	m	T	1	0
+42	29	sign	rho+	p	T	1	0
+42	30	sign	6	e	T	1	0
+42	31	sign	3.	r	T	1	0
+43	1	sign	y	i	T	1	0
+43	2	sign	4	a	T	1	0
+43	3	sign	x-	l	T	1	0
+43	4	sign	6	e	T	1	0
+43	5	sign	8	d	T	1	0
+43	6	sign	p	e	T	1	0
+43	7	sign	ae	l	P	1	0
+43	8	sign	xx	i	T	1	0
+43	9	sign	rho	o	T	1	1
+43	10	sign	rho.	p	T	1	1
+43	11	sign	rho.	p	T	1	1
+43	12	sign	9-	i	T	1	1
+43	13	sign	9	c	T	1	1
+43	14	sign	V	i	T	1	1
+43		stroke	/			
+43	15	sign	xx	i	F	1	0
+43	16	sign	9-	i	F	1	0
+43	17	sign	4	a	F	1	0
+43	18	sign	.1.	a	F	1	0
+43	19	sign	h	o	F	1	0
+43	20	sign	rho	o	F	1	0
+43	21	sign	r	o	F	1	0
+43		clear		per cosa del mondo sel non recresesse la S.V. come per questo		
+44		clear		li comanda et repplica la quale ... me recomando.		
+44	1	sign	oo-		N	1	0
+44	2	sign	g.	x	T	1	0
+44	3	sign	T	m	T	1	0
+44	4	sign	p	e	T	1	0
+44	5	sign	8	d	T	1	0
+44	6	sign	9-	i	T	1	0
+44	7	sign	oo-		N	1	0
+44	8	sign	o:		N	1	0
+44	9	sign	rho	o	T	1	0
+44	10	sign	x-	l	T	1	0
+44	11	sign	.1.	a	T	1	0
+44	12	sign	II	n	T	1	0
+44	13	sign	xx	i	T	1	0
+44	14	sign	1	[1]	W	1	0
+44	15	sign	7	[7]	W	1	0
+44	16	sign	y	i	T	1	0
+44	17	sign	q-	u	T	1	0
+44	18	sign	x-	l	T	1	0
+44	19	sign	9-	i	T	1	0
+44	20	sign	xx	i	T	1	0
+44		clear		1452		
+45	1	sign	4	a	F	1	0
+45	2	sign	.1.	a	F	1	0
+45	3	sign	ae	a	F	1	0
+45	4	sign	xx	i	F	1	0
+45	5	sign	y	i	F	1	0
+45	6	sign	x-	l	F	1	0
+45	7	sign	q-	u	F	1	0
+45	8	sign	h	o	F	1	0
+45	9	sign	rho	o	F	1	0
+45	10	sign	r	o	F	1	0
+45		stroke	/			
+45	11	sign	o:		N	1	0
+45	12	sign	ae	a	T	1	0
+45	13	sign	II	n	T	1	0
+45	14	sign	a°		N	1	0
+45	15	sign	do		N	1	0
+45	16	sign	2.	t	T	1	0
+45	17	sign	rho	o	T	1	0
+45	18	sign	II	n	T	1	0
+45	19	sign	xx	i	T	1	0
+45	20	sign	do		N	1	0
+45	21	sign	q-	u	T	1	0
+45	22	sign	F	s	T	1	0

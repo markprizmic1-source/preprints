@@ -1,0 +1,20 @@
+cipher signs: 884
+  letters by the table value                            674  (76.2%)
+  letters or groups by a value set at that place         33  (3.7%)
+  second sign of a two-sign group (a c = ch)              5  (0.6%)
+  word signs                                             26  (2.9%)
+  nulls                                                 103  (11.7%)
+  padding (runs of vowel signs)                          30  (3.4%)
+  not read                                               13  (1.5%)
+signs that carry text: 751; read: 738; not read: 13
+read, of the signs that carry text: 98.3%
+read or explained (text, nulls, padding), of all signs: 871 (98.5%)
+doubtful readings among the signs read: 44; read without a doubt mark: 694 (92.4% of the signs that carry text)
+lines with cipher: 36
+signs in lines seen twice: 860 (97.3%)
+strokes between groups: 87
+labels: 76 (letter 45, null 26, word 4, none 1)
+table uses agree with the transcription: yes
+word signs: [1] 1, [7] 1, [SV] 4, [con] 3, [et] 7, [non] 2, [per] 8
+the label x-: i 4, l 32, ss 8
+labels per letter: a 4, b 2, c 2, d 2, e 6, f 1, g 1, h 2, i 6, l 2, m 1, n 2, o 3, p 2, qu 1, r 1, s 2, t 1, u 3, x 1

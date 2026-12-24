@@ -1,0 +1,77 @@
+label	description	table_value	class	uses
+II	two upright strokes with a bar	n	letter	45
+.1.	1 between two dots	a	letter	44
+x-	reversed c with a bar, x with a long arm, or x with a tail (three look-alike signs under one label; the value is set at each place)	l	letter	44
+8	8	d	letter	43
+h	h	o	letter	43
+3.	3 with a dot below	r	letter	39
+F	F	s	letter	37
+2.	2 with a dot below	t	letter	36
+p	p	e	letter	36
+rho	ring on a stem with a foot	o	letter	36
+9	9	c	letter	32
+6	6	e	letter	29
+q-	q with a barred tail	u	letter	25
+s~	s with a wavy top	e	letter	24
+9-	9 with a dot and a long bar	i	letter	23
+4	4	a	letter	18
+ae	alpha-like a with two dots	a	letter	17
+xx	curly x	i	letter	17
+y	y	i	letter	17
+r	r	o	letter	16
+s	s	e	letter	16
+do	d with a raised o		null	15
+o-	o with a stroke to the right	g	letter	13
+o:	o with dots above and below		null	13
+T	T	m	letter	12
+V	v- or y-like sign	i	letter	12
+rho+	the same with two crossbars	p	letter	11
+a°	a with a ring above		null	9
+oo	two joined rings with a tail		null	9
+c	Latin c; with a before it, the pair stands for ch	b	letter	8
+cl	c-l ligature	l	letter	8
+c°	c with a ring above		null	8
+rho.	the same with a dot above	p	letter	8
+G	large 9- or G-like sign	h	letter	7
+a	Latin a (in the pair a c)	a	letter	7
+m	m		null	7
+Lo	L with a raised o		null	6
++	crossed stroke (t-like cross)	b	letter	5
+op	o and p with a dot		null	5
+#	double cross		null	4
+%	p with a crossbar and two small rings	[per]	word	4
+4+	4 with an added stroke		null	4
+E	reversed E	[con]	word	4
+Hp	H with a loop	[SV]	word	4
+R	the same sign (second label)	[per]	word	4
+g	8-like g		null	4
+g~	g with a bar above		null	4
+n°	n-like sign with a ring	n	letter	4
+ql	q on a base line	u	letter	4
+7	7	i	letter	3
+9°	9 with a small ring	c	letter	3
+b	Latin b	qu	letter	3
+i:	i with dots above and below	e	letter	3
+oo-	the same with a long stroke		null	3
+8.	8 with a dot below	d	letter	2
+S	long s	s	letter	2
+e	e-like sign		null	2
+o	small plain o		null	2
+o.	o with a dot above		null	2
+phi	ring on a vertical stroke	f	letter	2
+r.	r with a dot above		null	2
+.	dot		null	1
+1	1	i	letter	1
+3	small reversed 3	e	letter	1
+4-	4 with a long bar		null	1
+?	sign under a blot		none	1
+a.	alpha-like a with a dot above		null	1
+c:	c with two dots above		null	1
+g.	8-like g with a dot	x	letter	1
+g°	g with a ring above		null	1
+lo	small l with a raised o		null	1
+o,	o with a tail below	h	letter	1
+p.	p with a dot		null	1
+px	p with a slanted cross stroke		null	1
+p°	p with a dot above		null	1
+q	q	u	letter	1

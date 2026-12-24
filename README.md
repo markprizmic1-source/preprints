@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (73)](#historical-cryptography-73) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (74)](#historical-cryptography-74) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (73)
+## Historical cryptography (74)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -101,6 +101,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-23 | The ministers' code of 1717: seven French despatches of 1717–1718 among the Blenheim intercepts, read with a key in the British decipherers' volume (British Library, Add MS 61574 and Add MS 32263; DECODE R8075, R8078, R8080, R8081, R8086, R8087, R8088) | [10.5281/zenodo.25575310](https://doi.org/10.5281/zenodo.25575310) | [`2026-12-23_The-ministers-code-of-1717-seven-French-despatches-among-the-Blenheim-intercepts-R8075-R8088`](2026-12-23_The-ministers-code-of-1717-seven-French-despatches-among-the-Blenheim-intercepts-R8075-R8088) |
 | 2026-12-23 | "El secreto alma del estado": a Spanish number key of the Vigenère kind and its two example sentences (Vienna, Haus-, Hof- und Staatsarchiv, Staatskanzlei, Interiora, Chiffrenschlüssel, Kt. 20, alt Fasz. ad 27, f. 3; DECODE R2223) | [10.5281/zenodo.25575338](https://doi.org/10.5281/zenodo.25575338) | [`2026-12-23_El-secreto-alma-del-estado-a-Spanish-number-key-of-the-Vigenere-kind-R2223`](2026-12-23_El-secreto-alma-del-estado-a-Spanish-number-key-of-the-Vigenere-kind-R2223) |
 | 2026-12-23 | A Milanese cipher letter of 1424 on Lodovico Michelotti and Giacomo di Vico, read in part with Gabbrielli’s key “Zaninus et Conradinus” (Archivio di Stato di Firenze, Dieci di Balìa, Responsive 7, c. 61; DECODE R3759) | [10.5281/zenodo.25584233](https://doi.org/10.5281/zenodo.25584233) | [`2026-12-23_A-Milanese-cipher-letter-of-1424-on-Lodovico-Michelotti-and-Giacomo-di-Vico-R3759`](2026-12-23_A-Milanese-cipher-letter-of-1424-on-Lodovico-Michelotti-and-Giacomo-di-Vico-R3759) |
+| 2026-12-23 | "Lassaria inanci cadere el cielo": a partly ciphered letter from Milan to Francesco Sforza, 17 July 1452, solved without a key (Archivio di Stato di Milano, Carteggio Sforzesco, cart. 1598, no. 62; DECODE R5536) | [10.5281/zenodo.25585215](https://doi.org/10.5281/zenodo.25585215) | [`2026-12-23_Lassaria-inanci-cadere-el-cielo-a-partly-ciphered-letter-from-Milan-to-Francesco-Sforza-17-July-1452-R5536`](2026-12-23_Lassaria-inanci-cadere-el-cielo-a-partly-ciphered-letter-from-Milan-to-Francesco-Sforza-17-July-1452-R5536) |
 
 ### On GitHub only (not on Zenodo)
 
