@@ -1,0 +1,57 @@
+# label, then the numbers of one manuscript line. [..] text in clear (abridged with ...); ~ number(s) lost in the gutter or under a stain; ? doubtful figure; u/ value known, word not settled; p/ word probable only; | word break seen by the editor
+A1 [... az Vegbeliektöl 16 8br] 102 304
+A2 101 10 17 21 20 100 10 11 11 18 56 1 11 13 20 25 50 21
+A3 20 13 1 30 6 10 32 10 9 21 27 11 [ugy lennem Kglmd ...]
+A7 [mindent el követnek] 13 10 100 11 56 28 56 19?
+B1 10 17 19 20 100 40 21 13 10 100 20 4 13 10 9 [de ... azt kell cselekednem az mit parancsolt]
+B3 [mar bizonyos leven az Fejedelem ö Naga is] 81 50
+B4 17 20 100 20 11 21 20 11 11 56 21 69 30 25 10
+B5 13 10 21 1 50 11 30 17 20 18 20 1 50 11
+B6 309 13 20 9 30 18 21 20 28 20 19 20 11
+B7 9 10 11 10 21 30 9 30 13 4 50 11 13 30 10 17 50?
+B8 18 10 17 15 20 17 20 13 2 40 11 21 20 13 10 ~
+B9 4 7 20 9 [elegge mondottam ...]
+B11 [amazok idejöttek] u/40 u/21 u/21 u/20 u/11 u/20 u/12 u/50 u/9
+B13 ~ u/13? u/2 u/21 u/40 u/21 u/100 u/10 u/6 [mint velni bizontalan leven csak nem javallom]
+B15 203 102 304 309 10 13 6 10 4 7 10 404 209
+B16 [Egyebirant] 100 30 21 20 4 8 20 21 40 9 15
+B17 40 17 21 6 12? 40 1 30 18 21 20 4 40 9 [Em-]
+B18 [lehet lelkem Ur] 9 20 17 40 12 21 9 20 11 11
+B19 40 21 1 10 19 10 17 100 10 13 21 13 10 100
+B20 9 10 11 10 13 10 u/21 u/20 u/30 u/21 u/20 u/13 u/30
+B21 [Az] 204 102 302 70 30 8 30 17 10 9 10 21 30 17
+B22 21 20 100 [volt] 21 50 17 19 20 30 [d] 9 27 11 4
+B23 10 21 10 21 2 40 13 32 50 13 2 21 30 40
+B24 17 50 11 [disponaltattek] 69 u/10 u/18 u/28 u/20 u/11 ~
+B25 9 30 21 21 20 28 20 19 30 6 30 18 9 27 11 4
+B26 8 10 18 10 13 9 30 | u/27 u/17 u/27 u/13 u/9 [ezekert] u/18 ~
+B27 u/8 u/20 u/11 u/10 u/21 u/13 u/10 u/9 8 20 17 40 100 19 20 25
+B28 20 17 20 14 20 21 28 30 21
+B29 [Mikent] 9 56 25 10 11 30 21 8 10 21 13 10 9 30 9 10
+B30 5 10 11 10 [kiert nevessen]
+C1 [Mig Kgld ... ha ide jönek leszen gondom reajok.]
+C3 36 54 21 20 32 20 13 28 40 11 21 [Diozegrül] 28
+C4 30 19 20 20 9 20 17 21 21 10 17 13 30 4 10
+C5 5 20 32 7 10 11 13 10 100 8 20 4 21 20 77 1
+C6 10 13 [igynek annyat mig en nalok volt ...]
+C12 [Hidgye Kgld] 17 20 21 8 20 1 30 21 30 40? 13 20 9
+C13 [hir nelkül valo] 101 203 1 10 9 27 11 4 10 18 10 28
+C14 10 11 [nagy scrupulusok ütödtek ...]
+C16 [igy itilnek] u/21 u/10 u/9 | 10 6 10 19 10 13 | 10 11 20
+C17 9 20 17 13 20 9 19 20 9 20 4 13 30 309 21 50
+C18 11 89 21 10 11
+C19 209 50 7 28 10 19 10 100 10 19 10 100 1 10 13 9 10
+C20 19 28 40 11 13 20 21 17 20 2 21 20 11 13 30 [de en igen jo lelekkel irom ...]
+C23 [vele] 20 11 9 27 28 20 18 21 18 40 8 20 13 10
+C24 100 32 40 28 20 11 40 100 [Primo miert] 99 1 10
+C25 11 10 13 9 6 17 20 19 4 20 11 9 40 4 13 30 9 [Secundo]
+C26 21 10 100 11 11 40 100 30 13 9 20 21 13 10 100
+C27 20 4 7 20 [Tertio] 8 30 21 u/30 u/21 30 21 13 10 100
+D1 u/20 u/14 u/20 [Quarto ez elöttis causalkodott] 1 10 9 10
+D2 18 10 6 19 30 13 10 20 11 20 21 27 11 21 u/14
+D3 20 9 20 17 20 25 211 13 20 9 u/10 u/18 33 u/13 209
+D4 [Quinto] 20 25 107 106 30 18 10 11 10 11 18 10 6
+D5 10 11 10 13 10 109 13 20 9 [ezen jo volna meg]
+D6 [vetni valamit. Hogy] 20 8 40 25 u/1 u/30 u/25 ~
+D7 u/20 u/13 u/21 56 1 8 20 4 20 21 13 10 100 8 ~
+D8 25 13 20 13 20 9 20 11 20 [17 9br 1677]

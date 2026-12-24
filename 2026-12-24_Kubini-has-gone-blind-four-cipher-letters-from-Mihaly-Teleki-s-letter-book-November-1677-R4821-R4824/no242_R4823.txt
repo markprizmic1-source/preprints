@@ -1,0 +1,3 @@
+# label, then the numbers of one manuscript line. [..] text in clear (abridged with ...); ~ number(s) lost in the gutter or under a stain; ? doubtful figure; u/ value known, word not settled; p/ word probable only; | word break seen by the editor
+1 [en felek] 107 212 9 20 11 56 19 28 10
+2 13 10 20 4 7 20 100 20 6 20 21

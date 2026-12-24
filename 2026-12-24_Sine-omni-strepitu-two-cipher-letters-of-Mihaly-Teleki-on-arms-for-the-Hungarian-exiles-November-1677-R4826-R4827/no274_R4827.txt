@@ -1,0 +1,25 @@
+# label, then the numbers of one manuscript line. [..] text in clear (abridged with ...); ~ number(s) lost in the gutter or under a stain; ? doubtful figure; u/ value known, word not settled; p/ word probable only; | word break seen by the editor
+# N: a number used for a name or a word, not identified. Line 0 stands at the foot of the page with no. 273 (DECODE R4826/R4827).
+0 272 339 64 u/382 ~
+1 u/406 u/381 u/390 u/379 u/75 [V.I.D.] 397 63 298 72 390
+2 ~ 364 314 73 341 62 383 74 248 62 60 100 61
+3 [nro 500] 86 77 ~ 70 97 71 62 68 64 71 75
+4 58 62 353 395 62 [nro 1000] 68 58 77 55 91
+5 64 90 74 67 64 70 397 64 298 72 60 82
+6 62 61 90 52 295 377 61 91 60 58 73 99 75
+7 295 62 100 75 [Hungarice] 79 100 73 71 60 [vocat]
+8 [haec a me ipso dabo, misserat Illmus Dnus Boham]
+9 [mihi 30 ducatos, ... illis curavi confici] 75 82
+10 77 91 230 62 18 13 291 62 86 77 71 96 70
+11 64 58 74 94 58 74 67 57 56 403 364 [pro] 339
+12 213 395 97 58 62 253 72 240 269 62 [haec omnia]
+13 [deberent ita] 250 73 94 100 58 234 64 63 82
+14 72 91 u/47 u/205 u/95 u/60 u/81 u/69 [illud] 272 339 369
+15 13 293 74 298 82 [evenire vel verteretur, nul-]
+16 [lum] 248 97 91 73 62 91 86 70 295 287 55 70
+17 291 61 N:426 [enim] 317 73 94 82 99 55 82 60
+18 u/395 u/58 u/62 u/353 u/94 u/54 u/91 u/63 [nec minimum]
+19 94 70 73 60 64 98 N:411 230 18 100 60 N:424
+20 [et haec poterant perfici ... ordine et sine omni]
+21 [strepitu,] 359 91 362 72 60 250 94 272 406
+22 18 314 [Summas ago gratias pro visitatione ... rogo ... quid novi habebit mecum communicare non dedignetur. Kövar 24 9br 1677. Cum his maneo.]

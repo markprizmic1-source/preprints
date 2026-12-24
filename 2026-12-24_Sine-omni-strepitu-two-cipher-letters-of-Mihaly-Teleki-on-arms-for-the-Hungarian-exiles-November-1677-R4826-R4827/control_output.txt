@@ -1,0 +1,1 @@
+no273_R4826.txt: reading -2.25; best of 2,000 shuffled keys -3.77, mean -5.53; 238 four-letter sequences

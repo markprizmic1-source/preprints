@@ -1,0 +1,117 @@
+
+== no221_R4821.txt key V
+1 <302>{v}{a}{l}{o}{e}{a}tavaszigv
+2 arakozik<109>temesvalije
+3 neigyulaivaradiegnitara
+4 omanyokatrendelvenzarte
+5 lyuly [mely parancsoluan az Passak ... valamely] 
+6 zugolodnikeszdjoszaga
+7 tzegyekeladgyakmasnak [de akkor] 
+11  [ne difficultallya] conjunctiote
+12 smegtelenengedgye
+13 segithese<109>got<81>tula
+14 ztizente<59>nek [mindeni bizonnyal vagy] 
+15 <103><303>bekelik<302><99>valvagy
+16 nemdetvaszly<309>telbocsatya
+17 szerdartisrendeltekmar
+18 <107>i<302>nlevoresioelselis
+19 volttractajok [hiszem Uk accomodalya] 
+20  [ugy Kglmd az dolgokat] hiteleket<302>n
+21 elneveszesik [mar a minapi gyülesben-] 
+22  [nel ...] bocsdleteket{r}{e}{n}{e}{r}{v}
+23 {a}{ny}{a}{k}harcsotkerulyekku
+24 inivakulvanhelyebe
+25 nbesenyeiuramrendelt
+26 etet<36>kimeneteliben
+27  [jubal,] <35>isdissudealyanek
+28  [mint lehet cselekedni, el valik #] 
+29 dereaseminilcsen
+30 zatva [nem is leszen ...] 
+31 <91>{b}{a}{i}uramekismo
+32 tnemhijak [Az urak ...] 
+cipher lines 28, numbers 440: 424 letters, 16 name or word codes (12 different), places lost 0
+letters in read words 405 of 424 = 95.5%; probable 0; with them 405 = 95.5%; not settled 19
+codes: 103 x1, 107 x1, 109 x2, 302 x4, 303 x1, 309 x1, 35 x1, 36 x1, 59 x1, 81 x1, 91 x1, 99 x1
+
+== no236_R4822.txt key F
+1 <101>ele~is [vadnak] 
+2 nyagyveteke~titkolni [ne ...] 
+3 a<aa><aaa><oo>sokeljarn~zebhaloval [Örömest ...] 
+4 <38>{d}{e}{t}kikelijeszt [kikrül valo ...] 
+5 <47><ooo>(r)(e)(m)(m)(e)~{a}<2>{a}nalhalni [kell ...] 
+6  [ugy ertem ...felöl] <46><50><oo><34><12>ivek{t}{g}{e}tizemb~reket
+7 masiklev~emet<42>irtam [Ha ...] 
+8  [Kglmd] küldgyeodane
+cipher lines 8, numbers 130: 116 letters, 14 name or word codes (13 different), places lost 6
+letters in read words 103 of 116 = 88.8%; probable 5; with them 108 = 93.1%; not settled 8
+codes: 101 x1, 12 x1, 2 x1, 34 x1, 38 x1, 42 x1, 46 x1, 47 x1, 50 x1, aa x1, aaa x1, oo x2, ooo x1
+
+== no242_R4823.txt key V
+1  [en felek] <107><212>kalöszve
+2 neadgyamagat
+cipher lines 2, numbers 20: 18 letters, 2 name or word codes (2 different), places lost 0
+letters in read words 18 of 18 = 100.0%; probable 0; with them 18 = 100.0%; not settled 0
+codes: 107 x1, 212 x1
+
+== no258_R4824.txt key V
+A1  [... az Vegbeliektöl 16 8br] <102><304>
+A2 <101>ertamellsöblnazut
+A3 anbigejektül [ugy lennem Kglmd ...] 
+A7  [mindent el követnek] nemlövösz
+B1 erszamotnemadnek [de ... azt kell cselekednem az mit parancsolt] 
+B3  [mar bizonyos leven az Fejedelem ö Naga is] <81>u
+B4 ramaltallöt<69>ize
+B5 netbulirasabul
+B6 <309>nakistavaszal
+B7 keletikindulnieru
+B8 serparancoltane~
+B9 dgyak [elegge mondottam ...] 
+B11  [amazok idejöttek] {o}{t}{t}{a}{l}{a}{ly}{u}{k}
+B13 ~{n}{c}{t}{o}{t}{m}{e}{g} [mint velni bizontalan leven csak nem javallom] 
+B15 <203><102><304><309>engedgye<404><209>
+B16  [Egyebirant] mitadhatokp
+B17 ortglyobistadok [Em-] 
+B18  [lehet lelkem Ur] karolytkall
+B19 otbeszermentnem
+B20 kelene{t}{a}{i}{t}{a}{n}{i}
+B21  [Az] <204><102><302><70>ihireketir
+B22 tam [volt] turszai [d] küld
+B23 etetconjunctio
+B24 rul [disponaltattek] <69>{e}{s}{v}{a}{l}~
+B25 kittavaszigisküld
+B26 hesenki{ü}{r}{ü}{n}{k} [ezekert] {s}~
+B27 {h}{a}{l}{e}{t}{n}{e}{k}haromszaz
+B28 aranyatvit
+B29  [Mikent] közelithetnekike
+B30 fele [kiert nevessen] 
+C1  [Mig Kgld ... ha ide jönek leszen gondom reajok.] 
+C3 <36><54>tajanvolt [Diozegrül] v
+C4 iszaakartternide
+C5 fajgyelnemhadta<77>b
+C6 en [igynek annyat mig en nalok volt ...] 
+C12  [Hidgye Kgld] rathabitionak
+C13  [hir nelkül valo] <101><203>beküldesev
+C14 el [nagy scrupulusok ütödtek ...] 
+C16  [igy itilnek] {t}{e}{k}egeszenela
+C17 karnakszakadni<309>tu
+C18 l<89>tel
+C19 <209>ugyveszemeszembenke
+C20 szvolnatractalni [de en igen jo lelekkel irom ...] 
+C23  [vele] alküvastsohane
+C24 mjovalom [Primo miert] <99>be
+C25 lenkgraszdalkodnik [Secundo] 
+C26 temllominkatnem
+C27 adgya [Tertio] hit{i}{t}itnem
+D1 {a}{ny}{a} [Quarto ez elöttis causalkodott] beke
+D2 segszinealatült{ny}
+D3 akaraz<211>nak{e}{s}<33>{n}<209>
+D4  [Quinto] az<107><106>iselelseg
+D5 elene<109>nak [ezen jo volna meg] 
+D6  [vetni valamit. Hogy] ahoz{b}{i}{z}~
+D7 {a}{n}{t}öbhadatnemh~
+D8 znanakala [17 9br 1677] 
+cipher lines 55, numbers 648: 616 letters, 32 name or word codes (22 different), places lost 6
+letters in read words 555 of 616 = 90.1%; probable 0; with them 555 = 90.1%; not settled 61
+codes: 101 x2, 102 x3, 106 x1, 107 x1, 109 x1, 203 x2, 204 x1, 209 x3, 211 x1, 302 x1, 304 x2, 309 x3, 33 x1, 36 x1, 404 x1, 54 x1, 69 x2, 70 x1, 77 x1, 81 x1, 89 x1, 99 x1
+
+TOTAL {'lines': 93, 'num': 1238, 'let': 1174, 'code': 64, 'firm': 1081, 'prob': 5, 'uns': 88, 'lost': 12}

@@ -1,0 +1,3 @@
+no221_R4821.txt: reading -2.81; best of 2,000 shuffled keys -4.18, mean -5.53; 369 four-letter sequences
+no236_R4822.txt: reading -2.67; best of 2,000 shuffled keys -3.77, mean -5.29; 73 four-letter sequences
+no258_R4824.txt: reading -2.49; best of 2,000 shuffled keys -4.46, mean -5.70; 498 four-letter sequences

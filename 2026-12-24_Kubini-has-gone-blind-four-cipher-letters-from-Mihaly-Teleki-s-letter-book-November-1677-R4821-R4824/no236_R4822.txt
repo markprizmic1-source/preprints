@@ -1,0 +1,9 @@
+# label, then the numbers of one manuscript line. [..] text in clear (abridged with ...); ~ number(s) lost in the gutter or under a stain; ? doubtful figure; u/ value known, word not settled; p/ word probable only; | word break seen by the editor
+1 101 100 20 100 ~ 200 28 [vadnak]
+2 24 500 16 5 100 30 100 19 100 ~ 30 200 30 19 300 20 23 200 [ne ...]
+3 500 aa aaa oo 28 300 19 100 20 6 500 27 23 ~ 33 100 10 18 500 20 300 5 500 20 [Örömest ...]
+4 38 u/13 u/100 u/30 19 200 19 100 20 200 6 100 29 30 [kikrül valo ...]
+5 47 ooo p/27 p/100 p/22 p/22 p/100 ~ u/500 2 u/500 23 500 20 18 500 20 23 200 [kell ...]
+6 [ugy ertem ...felöl] 46 50? oo 34 12? 200 5 100 19 u/30 u/15 u/100 30 200 33 100 22 10? ~ 27 100 19 100 30
+7 22 500 28 200 19 20 100 5 ~ 100 22 100 30 42 200 27 30 500 22 [Ha ...]
+8 [Kglmd] 19 8 20 13 16 100 300 13 500 23 100

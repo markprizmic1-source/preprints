@@ -1,0 +1,59 @@
+
+== no273_R4826.txt key V
+1.1 <102><204><304>ha
+1.2 szintinadtamvolnai
+1.3 svihetnekmarel
+1.5 idejenirtvolnaaz
+1.6 otlevömegnemkeszek
+1.7 helyebenmasokatadta
+1.8 mvolna
+2.0 ~{t}{a}{d}
+2.1 tizezermusketag~
+2.2 obis{c}egymsakanoto~
+2.3 ötszazkopiatcsake
+2.4 vitelibenlehesenr~
+2.5 ndesmodnefordu~
+2.6 onazenveszedelm~
+2.7 mre [Ezekert] magamtu~
+2.8 aomharmincsara
+2.9 nyat [hagyott nallam.] <91>azone~
+2.10 erbokortoltesth~
+2.11 zatamezeketmigk~
+2.12 zelvalanak [minden strepitus nelkül] 
+2.13 <304><102><101>kivihete
+2.14 volna [hidgye Kgld jol esett vol...] 
+2.15 velemvalobeszede [is bizonyos legyen ...] 
+cipher lines 23, numbers 290: 283 letters, 7 name or word codes (5 different), places lost 10
+letters in read words 279 of 283 = 98.6%; probable 0; with them 279 = 98.6%; not settled 4
+codes: 101 x1, 102 x2, 204 x1, 304 x2, 91 x1
+
+== no274_R4827.txt key L
+0 inper{382}~
+1 {vi}{381}{ta}{379}{m} [V.I.D.] tormenta
+2 ~renonpossumhastas
+3  [nro 500] gl~obosprom
+4 usquetis [nro 1000] pulve
+5 remprotormenti
+6 ssexmasasetunam
+7 masam [Hungarice] kanot [vocat] 
+8  [haec a me ipso dabo, misserat Illmus Dnus Boham] 
+9  [mihi 30 ducatos, ... illis curavi confici] mi
+10 lefasciculosglobo
+11 rumcumpulvere [pro] pe
+12 ditibushungaris [haec omnia] 
+13  [deberent ita] hincauferri
+14 ne{47}{205}{c}{t}{i}{69} [illud] inperi
+15 culummei [evenire vel verteretur, nul-] 
+16  [lum] habensegomalevo
+17 los<426> [enim] nunciavit
+18 {ti}{u}{s}{que}{c}{54}{e}{r} [nec minimum] 
+19 contra<411>faciat<424>
+20  [et haec poterant perfici ... ordine et sine omni] 
+21  [strepitu,] qu(a)eeranthicinvi
+22 cino [Summas ago gratias pro visitatione ... rogo ... quid novi habebit mecum communicare non dedignetur. Kövar 24 9br 1677. Cum his maneo.] 
+cipher lines 21, numbers 196: 252 letters, 3 name or word codes (3 different), places lost 3
+letters in read words 227 of 252 = 90.1%; probable 0; with them 227 = 90.1%; not settled 25
+key-L numbers with a settled value in place: 173 of 193 = 89.6%; different numbers 71; with a settled value 62, of which once only 24
+codes: 411 x1, 424 x1, 426 x1
+
+TOTAL {'lines': 44, 'num': 486, 'let': 535, 'code': 10, 'firm': 506, 'prob': 0, 'uns': 29, 'lost': 13}
