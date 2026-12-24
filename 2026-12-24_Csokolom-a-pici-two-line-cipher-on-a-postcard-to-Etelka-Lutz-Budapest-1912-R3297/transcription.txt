@@ -1,0 +1,4 @@
+# DECODE 3297 / HCPortal 1114, picture side, lower right. One label per sign, "|" = space, punctuation as written.
+# I = roman-one-like stroke with serifs; III = three strokes with serifs; 5b = the last sign (a 5 whose top stroke stands apart, or a different sign)
+3 o 2 o I o III , | a
+9 i c i x a 5 a 5b .

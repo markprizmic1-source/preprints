@@ -1,0 +1,7 @@
+word forms with frequency 5 or more: 645350
+line 1, ?o?o?o?: 422 forms; 70 end in -m; commonest: köszönöm, főnököm, folyosón, nyomozók, főnököd, mosolyog
+  frequency: köszönöm 309634  csókolom 617
+line 2, last two consonant signs different, c = c, nothing shared with cs k l m, frequency 50 or more: 344 word pairs; pici száját fits: True
+   with "pici": 170 ; of these ending in -át (his/her/your ..., object): pici saját, pici barát, pici nahát, pici száját, pici házát, pici haját, pici szavát, pici szagát, pici gatyát, pici hasát, pici javát, pici baját, pici bányát, pici vázát, pici vágyát, pici sarát, pici faszát, pici hazát, pici zaját, pici fáját, pici banyát, pici danát, pici várát, pici szárát, pici gyávát, pici báját, pici nyáját, pici szarát, pici faját, pici gyárát, pici gyászát, pici zsályát, pici farát
+line 2, last two consonant signs the same, c = c, nothing shared with cs k l m, frequency 50 or more: 14 word pairs; pici hátát fits: True
+   with "pici": 5 ; of these ending in -át (his/her/your ..., object): pici hátát

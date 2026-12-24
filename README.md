@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (104)](#historical-cryptography-104) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (106)](#historical-cryptography-106) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (104)
+## Historical cryptography (106)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -141,6 +141,8 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-24 | "Kubini has gone blind": four cipher letters from Mihály Teleki's letter book, November 1677 (nos. 221, 236, 242 and 258; DECODE R4821 to R4824; 405 of 424, 103 of 116, 18 of 18 and 555 of 616 letters in read words; two keys, the one of no. 236 solved from the text alone; nos. 221 and 258 partly glossed by an unknown pencil hand; one reader) | [10.5281/zenodo.25615167](https://doi.org/10.5281/zenodo.25615167) | [`2026-12-24_Kubini-has-gone-blind-four-cipher-letters-from-Mihaly-Teleki-s-letter-book-November-1677-R4821-R4824`](2026-12-24_Kubini-has-gone-blind-four-cipher-letters-from-Mihaly-Teleki-s-letter-book-November-1677-R4821-R4824) |
 | 2026-12-24 | "Pan Marszałek odjechał malkontent": a colonel's cipher on the Grand Marshal's written vote, 23 April 1663 (Archiwum Narodowe w Krakowie, Archiwum Sanguszków, teka 163/6; DECODE R7514) (158 of 158 signs, 31 of 31 cipher words; DECODE's date 1763 corrected to 1663; one reader) | [10.5281/zenodo.25615584](https://doi.org/10.5281/zenodo.25615584) | [`2026-12-24_Pan-Marszalek-odjechal-malkontent-a-colonel-s-cipher-on-Lubomirski-s-written-vote-23-April-1663-R7514`](2026-12-24_Pan-Marszalek-odjechal-malkontent-a-colonel-s-cipher-on-Lubomirski-s-written-vote-23-April-1663-R7514) |
 | 2026-12-24 | "Ślachcic polski ma doku[menta]": two cipher lines in a news letter to the Grand Marshal of Lithuania, 21 February 1748 (Archiwum Narodowe w Krakowie; DECODE R7466) (51 of 51 surviving signs; 8 of 10 cipher words whole, 2 cut by a burnt hole; one reader) | [10.5281/zenodo.25615597](https://doi.org/10.5281/zenodo.25615597) | [`2026-12-24_Slachcic-polski-ma-doku-a-Lubienski-cipher-to-the-Grand-Marshal-of-Lithuania-21-February-1748-R7466`](2026-12-24_Slachcic-polski-ma-doku-a-Lubienski-cipher-to-the-Grand-Marshal-of-Lithuania-21-February-1748-R7466) |
+| 2026-12-24 | "Hast du etwas über Krönig's Stelle gehört?": a postcard in Gabelsberger shorthand, Königsberg to Berlin-Wilmersdorf, 19 June 1911 (Schrödel collection; DECODE record 3282; a published shorthand system, so a reading and not the breaking of a cipher; 28 of 31 shorthand words read, 90.3%, 2 doubtful, 1 unread; one reader, no blind second reading) | DOI to follow | [`2026-12-24_Hast-du-etwas-ueber-Kroenigs-Stelle-gehoert-Gabelsberger-shorthand-postcard-Koenigsberg-1911-R3282`](2026-12-24_Hast-du-etwas-ueber-Kroenigs-Stelle-gehoert-Gabelsberger-shorthand-postcard-Koenigsberg-1911-R3282) |
+| 2026-12-24 | "Csókolom, a pici ...": a two-line cipher on a postcard to Etelka Lutz, Budapest, January 1912, with a proposed reading (Schrödel collection; DECODE record 3297; 17 signs; a proposal, not a proven solution: the card cannot confirm its own key and the last word has two candidates; the four values of line 1 were first proposed by hcsolve; one reader) | DOI to follow | [`2026-12-24_Csokolom-a-pici-two-line-cipher-on-a-postcard-to-Etelka-Lutz-Budapest-1912-R3297`](2026-12-24_Csokolom-a-pici-two-line-cipher-on-a-postcard-to-Etelka-Lutz-Budapest-1912-R3297) |
 
 ## Astronomy (2)
 
