@@ -19,3 +19,5 @@ for l in open('transcription.txt'):
         for x in l.rstrip('\n').split('\t')[1].split():
             if len(txt)<len(song): txt+=K[x.rstrip('!?')];cnt+=1
 print('signs under the song text',cnt);print(txt);print(song)
+
+print('differences from the song',[(i+1,a,b) for i,(a,b) in enumerate(zip(txt,song)) if a!=b])

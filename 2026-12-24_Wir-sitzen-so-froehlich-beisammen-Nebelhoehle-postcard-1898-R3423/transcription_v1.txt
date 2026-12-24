@@ -1,0 +1,9 @@
+# DECODE R3423 = HCPortal 1112, picture side, pencil. Signs named in key.tsv; no word division on the card.
+# ! = read but doubtful; ? = not read
+1	N = Y C = 1 2 1 9 C o G Y o' ( P = H
+2	n 1 = C q X' 1 9 D 9 A ( q n 1 9
+3	1! = 8! q 9 A 1 Y C o P = 1 n
+4	D 9 A N =' 9 K 1 9 = X 2. Y o ( 1 9
+5	- 1 2. =' ( P 1 A q C' 1 C = ( 9 1 9
+6	q D H A q n 1 = - 1 2. =' ( P
+7	1 C - Y = ( c6! C = 1 ( 1 Y 2 P = H X n? H? =? H?

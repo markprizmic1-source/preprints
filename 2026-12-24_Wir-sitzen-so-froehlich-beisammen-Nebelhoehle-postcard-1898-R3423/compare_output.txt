@@ -1,0 +1,69 @@
+## blind_final
+line 1 pos 12: agree, marked: G / S10!
+line 3 pos 1: DIFFER: 1! / S19 (usually A)
+line 3 pos 2: agree, marked: = / S02!
+line 3 pos 3: agree, marked: 8! / S20
+line 3 pos 13: agree, marked: 1 / S06!
+line 4 pos 10: agree, marked: = / S02!
+line 5 pos 7: agree, marked: 1 / S06!
+line 5 pos 11: agree, marked: 1 / S06!
+line 7 pos 7: agree, marked: c6! / S29
+line 7 pos 13: agree, marked: Y / S30!
+line 7 pos 19: agree, marked: n? / S15?
+line 7 pos 20: agree, marked: H? / S14!
+line 7 pos 21: agree, marked: =? / S02!
+line 7 pos 22: agree, marked: H? / S14!
+lines 7 7 signs ours 118 blind 118
+aligned 118 agree 117 differ 1 only ours 0 only blind 0
+of the agreements, blind types seen once (agree by construction): 10
+our type Y is split by the blind reader into ['S03', 'S30']
+our type 1 is split by the blind reader into ['S05', 'S06']
+our type A is split by the blind reader into ['S19', 'S27']
+our type 2. is split by the blind reader into ['S28', 'S24']
+match {'S01': 'N', 'S02': '=', 'S03': 'Y', 'S04': 'C', 'S05': '1', 'S07': '2', 'S06': '1', 'S08': '9', 'S09': 'o', 'S10': 'G', 'S11': "o'", 'S12': '(', 'S13': 'P', 'S14': 'H', 'S15': 'n', 'S16': 'q', 'S17': "X'", 'S18': 'D', 'S19': 'A', 'S20': '8', 'S21': "='", 'S22': 'K', 'S23': 'X', 'S28': '2.', 'S25': '-', 'S24': '2.', 'S26': "C'", 'S27': 'A', 'S29': 'c6', 'S30': 'Y'}
+signs read in ours 114 agree 113
+## blind_pass1
+line 1 pos 12: agree, marked: G / S10!
+line 3 pos 1: DIFFER: 1! / S19 (usually A)
+line 3 pos 2: agree, marked: = / S02!
+line 3 pos 3: agree, marked: 8! / S20
+line 4 pos 10: agree, marked: = / S02!
+line 5 pos 7: agree, marked: 1 / S06!
+line 7 pos 7: agree, marked: c6! / S29
+line 7 pos 19: agree, marked: n? / S15?
+line 7 pos 20: agree, marked: H? / S14!
+line 7 pos 21: agree, marked: =? / S02
+line 7 pos 22: agree, marked: H? / S14!
+lines 7 7 signs ours 118 blind 118
+aligned 118 agree 117 differ 1 only ours 0 only blind 0
+of the agreements, blind types seen once (agree by construction): 10
+our type Y is split by the blind reader into ['S03', 'S30']
+our type 1 is split by the blind reader into ['S05', 'S06']
+our type A is split by the blind reader into ['S19', 'S27']
+our type 2. is split by the blind reader into ['S28', 'S24']
+match {'S01': 'N', 'S02': '=', 'S03': 'Y', 'S04': 'C', 'S05': '1', 'S07': '2', 'S06': '1', 'S08': '9', 'S09': 'o', 'S10': 'G', 'S11': "o'", 'S12': '(', 'S13': 'P', 'S14': 'H', 'S15': 'n', 'S16': 'q', 'S17': "X'", 'S18': 'D', 'S19': 'A', 'S20': '8', 'S21': "='", 'S22': 'K', 'S23': 'X', 'S28': '2.', 'S25': '-', 'S24': '2.', 'S26': "C'", 'S27': 'A', 'S29': 'c6', 'S30': 'Y'}
+signs read in ours 114 agree 113
+## blind_pass2
+line 1 pos 12: agree, marked: G / S10!
+line 3 pos 1: DIFFER: 1! / S19 (usually A)
+line 3 pos 2: agree, marked: = / S02!
+line 3 pos 3: agree, marked: 8! / S20
+line 3 pos 13: agree, marked: 1 / S05!
+line 4 pos 10: agree, marked: = / S02!
+line 5 pos 7: agree, marked: 1 / S06!
+line 5 pos 11: agree, marked: 1 / S06!
+line 7 pos 7: agree, marked: c6! / S29
+line 7 pos 13: agree, marked: Y / S30!
+line 7 pos 19: DIFFER: n? / S16? (usually q)
+line 7 pos 20: agree, marked: H? / S14!
+line 7 pos 21: agree, marked: =? / S02
+line 7 pos 22: agree, marked: H? / S14!
+lines 7 7 signs ours 118 blind 118
+aligned 118 agree 116 differ 2 only ours 0 only blind 0
+of the agreements, blind types seen once (agree by construction): 10
+our type Y is split by the blind reader into ['S03', 'S30']
+our type 1 is split by the blind reader into ['S05', 'S06']
+our type A is split by the blind reader into ['S19', 'S27']
+our type 2. is split by the blind reader into ['S28', 'S24']
+match {'S01': 'N', 'S02': '=', 'S03': 'Y', 'S04': 'C', 'S05': '1', 'S07': '2', 'S06': '1', 'S08': '9', 'S09': 'o', 'S10': 'G', 'S11': "o'", 'S12': '(', 'S13': 'P', 'S14': 'H', 'S15': 'n', 'S16': 'q', 'S17': "X'", 'S18': 'D', 'S19': 'A', 'S20': '8', 'S21': "='", 'S22': 'K', 'S23': 'X', 'S28': '2.', 'S25': '-', 'S24': '2.', 'S26': "C'", 'S27': 'A', 'S29': 'c6', 'S30': 'Y'}
+signs read in ours 114 agree 113
