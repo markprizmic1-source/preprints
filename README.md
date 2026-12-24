@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (83)](#historical-cryptography-83) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (84)](#historical-cryptography-84) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (83)
+## Historical cryptography (84)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -111,6 +111,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-23 | "Starà più obstinado ad summa grossa": a ciphered postscript on the Emperor, Vienna and the price of his answer, read with the Milan chancery's key for Giovanni de Ulesis of 26 February 1455 (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 111; DECODE R5585; key: Cremona, ms. Albertoni 97 f. 59r; 233 of 234 text-bearing signs read, one lost in a hole; date, writer and matter inferred, not proved; print not searched; one reader) | [10.5281/zenodo.25590657](https://doi.org/10.5281/zenodo.25590657) | [`2026-12-23_Stara-piu-obstinado-ad-summa-grossa-a-ciphered-postscript-from-the-court-of-Emperor-Frederick-III-read-with-the-key-of-Giovanni-de-Ulesis-R5585`](2026-12-23_Stara-piu-obstinado-ad-summa-grossa-a-ciphered-postscript-from-the-court-of-Emperor-Frederick-III-read-with-the-key-of-Giovanni-de-Ulesis-R5585) |
 | 2026-12-23 | "Ha pigiato la brena con li denti": a cipher letter of an informant at Brescia, 21 March, on the young lord, "Madona" and a move against Bologna, read in part from the text alone (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 97; DECODE R5571; key found from the text: several signs to a letter, word signs and one null; 1,379 of 1,637 value-bearing signs in read words, 84.2%; a partial reading, five signs have two values chosen by sense; March 1467 is inferred, not proved; print not searched; one reader) | [10.5281/zenodo.25591159](https://doi.org/10.5281/zenodo.25591159) | [`2026-12-23_Ha-pigiato-la-brena-con-li-denti-a-cipher-letter-of-an-informant-at-Brescia-21-March-read-in-part-from-the-text-alone-R5571`](2026-12-23_Ha-pigiato-la-brena-con-li-denti-a-cipher-letter-of-an-informant-at-Brescia-21-March-read-in-part-from-the-text-alone-R5571) |
 | 2026-12-23 | "Farà el figliolo cardinale": the terms of a papal condotta in a cipher letter of the Sforza chancery, read in part from the text alone (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 60; DECODE R5534; key found from the text: several signs to a letter and two word signs; 854 of 959 signs in read words, 89.1%; a partial reading, "Papa" is a word sign read from the sense; Innocent VIII, Roberto Sanseverino and autumn 1485 are inferred, not proved; print not searched; one reader) | [10.5281/zenodo.25591165](https://doi.org/10.5281/zenodo.25591165) | [`2026-12-23_Fara-el-figliolo-cardinale-the-terms-of-a-papal-condotta-in-a-cipher-letter-of-the-Sforza-chancery-read-in-part-R5534`](2026-12-23_Fara-el-figliolo-cardinale-the-terms-of-a-papal-condotta-in-a-cipher-letter-of-the-Sforza-chancery-read-in-part-R5534) |
+| 2026-12-23 | "La recuperacione ... costa cinque milia ducati": a ciphered duplicate dispatch of 1 October 1494, read in part with the key sheet that lies two leaves after it (Archivio di Stato di Milano, Carteggio Sforzesco, cart. 1591 nos. 64 and 66; DECODE R5298, key DECODE R5300; about 547 cipher letters, 417 read without doubt and 57 with doubt, an estimate; what is to be recovered is written with a sign not identified, and the writer is not established; one reader) | [10.5281/zenodo.25591182](https://doi.org/10.5281/zenodo.25591182) | [`2026-12-23_La-recuperacione-costa-cinque-milia-ducati-a-ciphered-duplicate-dispatch-of-1-October-1494-read-in-part-with-its-key-sheet-R5298`](2026-12-23_La-recuperacione-costa-cinque-milia-ducati-a-ciphered-duplicate-dispatch-of-1-October-1494-read-in-part-with-its-key-sheet-R5298) |
 
 ### On GitHub only (not on Zenodo)
 
