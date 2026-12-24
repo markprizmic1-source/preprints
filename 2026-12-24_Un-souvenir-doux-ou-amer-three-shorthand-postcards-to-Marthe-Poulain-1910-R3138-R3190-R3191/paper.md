@@ -35,7 +35,7 @@ All three are addressed in the same longhand to "Mademoiselle Marthe Poulain, In
 
 **The date.** On the second card the arrival mark of Écaussinnes gives the year in full: 25 SEPT, 1910. The "19-20" in the mark of Hal, and the "20-21" in that of Braine-le-Comte, are hours. A pencilled 1920 on the first two cards and 1921 on the third seem to come from taking the hour for the year. The other two arrival marks are fainter. The first gives 22 SEPT and a year that I read as 1910, and the hour, 8, was perhaps taken for the day. On the third card the year rests on the hand, the address, the five-centime stamp, which is of the same type on all three, and a posting mark that ends in 0. Its day is not whole either: I see "8 OCTO" with room for a figure before it, and keep the catalogue's 18. The calendar agrees for the second card: 24 September 1910 was a Saturday, and the card excuses the writer for "dimanche".
 
-**Earlier work.** On 24 December 2026 HCPortal listed all three as "Not solved". No reading was found in its AI Decipherment Register, in the CypherSolver, *hcsolve* or Frąckiewicz repositories, on Zenodo or on the web.
+**Earlier work.** On 24 December 2026 HCPortal listed all three as "Not solved". No reading was found in its AI Decipherment Register, in the CypherSolver, *hcsolve* or Frąckiewicz repositories, on Zenodo, on Klaus Schmeh's blog (searched by name and place) or elsewhere on the web.
 
 # 2. The system
 

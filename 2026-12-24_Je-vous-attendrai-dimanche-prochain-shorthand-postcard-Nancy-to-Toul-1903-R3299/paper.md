@@ -21,7 +21,7 @@ A picture postcard in Tobias Schrödel's collection of cryptographic postcards c
 
 The picture is no. 10 of a series, *Environs de Nancy. La Chartreuse de Bosserville*. The shorthand stands to its right, headed by a word in shorthand and the date 7/3/03. The other side is addressed in longhand to "Monsieur Edmond", both names partly written over and the surname hard to read, "156e de ligne, 3e Compagnie, Toul", and has the marks of Nancy and Toul. The catalogue gives the surname as Rappou, and the place, in the name of the file, as Coul; the regiment and the postmark show that it is Toul.
 
-**Earlier work.** On 24 December 2026 HCPortal listed the card (no. 1116) as "Not solved". No reading was found in its AI Decipherment Register, in the CypherSolver, *hcsolve* or Frąckiewicz repositories, on Zenodo or on the web.
+**Earlier work.** On 24 December 2026 HCPortal listed the card (no. 1116) as "Not solved". No reading was found in its AI Decipherment Register, in the CypherSolver, *hcsolve* or Frąckiewicz repositories, on Zenodo, on Klaus Schmeh's blog (searched by name and place) or elsewhere on the web.
 
 # 2. The system
 
