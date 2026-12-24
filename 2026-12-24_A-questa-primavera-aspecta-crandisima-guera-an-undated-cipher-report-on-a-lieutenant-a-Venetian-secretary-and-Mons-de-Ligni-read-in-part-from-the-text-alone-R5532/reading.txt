@@ -1,0 +1,134 @@
+# R5532: word-divided reading v1, line for line with transcription.txt, 24 December 2026. A working reading, not an edition.
+# Spelling is the letter's (single consonants, c for g in several words). Spaces are the editor's word division.
+# {word} = written in clear in the letter (Latin code words, null words, clear Italian) or one of the sign-words {Bo} {DELTA} {CROSSO}; not counted either way.
+# [x] inside a word = letters supplied by the editor (not counted). [..n] = n letters that the key gives but that are not understood (counted as not read).
+# word(?) = doubtful word (counted as not read). A hyphen at a line end or start = the word runs over the line break.
+p1 L01 {Spectabilis tanquam frater honorande. Nunc} ho(?) [..7] novament[e] [..4]
+p1 L02 me haveti significat per Haniballe
+p1 L03 per frate Eustachio e [..4] [..4] io(?) meso(?) che
+p1 L04 [..3] [..4] [..3] qui h[o] areso(?) {quid} piacere
+p1 L05 incredibile de li avisi e [..4] ve ne re-
+p1 L06 -cratio e [..4] [..3] {et} [..5] pregandovi stre-
+p1 L07 -ctamente vogliati pore le cose in eeecuti-
+p1 L08 -one cum prestella per il desiderit che ho di c-
+p1 L09 -ntinuo de gratificarve e per [..1] [..1]ensare
+p1 L10 mai altro di e nocte e s[o]n i[n]nceg- {sicut}
+p1 L11 -nato havere quisti advisi sotoscripti
+p1 L12 quali [..1]er eser[e] di loc[o] bono e [..5] et(?)
+p1 L13 subito ve li h[o] [..1] {quid} volut[o] [..5] e per
+p1 L14 il presente [..11] e che so [..2] stat[o] al-
+p1 L15 -[..2] suspeso pensando che per esere stato pre-
+p1 L16 -s[o] n(?) Boc[..1]alino da(?) [..1] antua(?) [..5] [..3] [..1] fu tut(?)
+p1 L17 [..3] ad quest hora senza dubio deve esere {sicut}
+p1 L18 stato meso a la c[o]rda e dicto quello che l s[a]b-
+p1 L19 -ia e quell[o] [..1] che e(?) sbia(?) hau(?) [..2] e(?) [..3] molto piu adve-
+p1 L20 -rtentia a li aasi(?) che e ha [..1] ha ft(?) [..6] ad ques-
+p1 L21 -t hora pur per il desiderio che siat[e] [..1] n(?) serv-
+p1 L22 -ito [..1] i[n] tuto quello che per me si po fare mi e par-
+p1 L23 -s[o] havendo dicti avis[i] [..4] manda[r]e il pr-
+p1 L24 -esente meso subito e pregare di(?) li(?) [..3] p-
+p1 L25 -ervenire e havere bon recapito benche e [..1] mo(?)
+p1 L26 sia dubioso asai e pero [..2] [..7] scrive[r]e
+p1 L27 piu mozo ho potuto desidera[n]do pure che
+p1 L28 tali avisi [..1] pe[r]vecan [..3] [..1] ane(?) vostre
+p1 L29 [..7] e [..1] son cert[o] dicto Bocalino [..1]
+p1 L30 habia inteso asai la(?) ente(?) del [..7]
+p1 L31 [..9] e la sua [..5] e [..7] [..5]
+p1 L32 presta(?) itornata(?) del [..7] [..4] esend-
+p2 L01 -o [o]cni demostrati[o]ne de eli(?) havere ad stare
+p2 L02 i[n] tuto computati li pretati(?) {torquet} e sono tre-
+p2 L03 -cento ci[..2]qanta(?) {currit} quantu[n]che si faci
+p2 L04 voce di grandisimo numero de iente d a-
+p2 L05 -rme [e]l si afirza(?) da chi il sci(?) che chi volese
+p2 L06 vederle su la most[ra] e(?) si trovaria 400
+p2 L07 lance {fugit} in tuto di qua da li monti rese-
+p2 L08 -rvate quelle so[n] a la inpresa de {DELTA} {quid} {Bo}
+p2 L09 quantu[n]che ate[n]di ad eipedire M. Antoni[o]
+p2 L10 Maria {CROSSO} per mandarlo al {languet} per decla-
+p2 L11 -rarli il pericul[o] in che si trovan le co-
+p2 L12 -se di qu[a] [..6] li provede e [..5] ch a delibe-
+p2 L13 -rat mandare ava[n]ti M. Angelo su[o] secre-
+p2 L14 -tar[i]o in dilicentia per solicitare il {languet}
+p2 L15 voglia mandare subito {numerus} lance e [..1] bo[n]
+p2 L16 numero de {currit} el prefato {Bo} si scalda in
+p2 L17 queste provisi[..1]ne aer(?) ese(?) e(?) advisato d-
+p2 L18 -a Sa[n]ct[o] Brasca fratello de M. Herasmo e {et}
+p2 L19 de li andamen[t]i de {sentit} qual a di dui de que-
+p2 L20 -st[o] de(?) e lese una litera de dui folii ca-
+p2 L21 -richi che [..1] ece(?) esetire(?) molt[o] dicto {Bo} per
+p2 L22 co[n]tinersi in quelle li preparame[n]ti che
+p2 L23 si faco[n] la ad questa i[m]presa e hoc est ce[r]-
+p2 L24 -tum {sicut} el [..4] retira tute le sue ce[n]te
+p2 L25 a casa sua per havere aviso che Vesco[n]te
+p2 L26 v[o]le pasare cum {fero} [..1] da quel canto {quid} Mon. {.s.}
+p2 L27 de Ligni ie ve[n]ut[o] a(?) tutavia il stat[o] del [..1]
+p2 L28 fin qui resta in cveri(?) ad {intelligit} de Casal
+p2 L29 e [..1] havendosi pur rispecto al {.s.} marchese di
+p2 L30 Salullo Mo. {.s.} de Ligni ie stat[o] ambiguo
+p2 L31 il [m]archese e al p[resen]te de(?) stua(?) e li sta cum cram
+p2 L32 guardia {et} ne la rocha de Casale M. Defendo
+p2 L33 Suardo e {dice non li volere} [..1] uscire {per conservarla} al [..1]
+p3 L01 [..2] quella de la prudentia che {et} la e conside-
+p3 L02 -rara tutti li altri respecti e quest[a] apreso(?)
+p3 L03 iudicara quello che sii il bisocno el
+p3 L04 prefat[o] Hanibal in questa tera ha suplito
+p3 L05 a tuto quel che da fi(?) havea in comisio[n]e {et} per
+p3 L06 altre haveriti el particulare del tuto [..1]
+p3 L07 me ha lasato qui due litere directive ad fi(?)
+p3 L08 e(?) {sicut} mi e pars[o] mandarle e meso(?) o(?) in(?) mi(?) fraee(?)
+p3 L09 scio(?) quello si co[n]tencano {et} advisi
+p3 L10 a li tri del prese[n]te el secretario venet[o] [..1]
+p3 L11 la mauina(?) per tempo fu ad longisimo parla-
+p3 L12 -mento cum {Bo} {quid} in se[..1]ret[o] cum grad[e] ispu-ta-
+p3 L13 -tio[n]e {et} fu [a]ldito el [..1]refat[o] {Bo} dire per due
+p3 L14 fiae [..1] e fi(?) haveti cran torto ne l fine del par-
+p3 L15 -lare chiamo {sicut} [..4] M. Francesco darma(?) e pa-
+p3 L16 -rlaroo de certa c[o]nducta de sale la {resposta} fu che
+p3 L17 per hora il potese levare da Venetia oct[o] in
+p3 L18 dece burchi de sale {et} di bo[n] olco(?) se ha
+p3 L19 che s[o]pra dicto parlamento fu causato che l di-
+p3 L20 -ct[o] secretario protest[o] a {Bo} como a locotenente
+p3 L21 recie(?) etiam ad Mo. {.s.} de Lison che havendo {tedet}
+p3 L22 per il mezo del {rogat} che la manda Venetia a li di
+p3 L23 proiimi recercat[o] paso alla Illustrisima {.s.}
+p3 L24 pe(?) e [..1] per so(?) e [..2] prefata {.s.} e ge lo potea
+p3 L25 [n]egare [..2] dal {languet} e li sii prestat[o] adiuto
+p3 L26 corespo[n]de[n]te e similiter de potere re-
+p3 L27 -sistere al {DELTA} item che se li dii i Lecho cum la
+p3 L28 rivera del laco di como da quella banda e Valle-
+p3 L29 -telina secu[n]do e debita e esere deva
+p3 L30 da Ada {quid} el prefato {Bo} dice che n[o]vamente
+p3 L31 e refermata la lica tra {languet} e(?) e(?) {et} {temere} si
+p3 L32 ha cert[o] ella e esere vero quantunche la si tr(?)-
+p3 L33 -ami(?) e sili[m]iter ponga dicte dificul-
+p3 L34 -tate {nihil} si estima che la venuta [..2] de dicto
+p3 L35 secretario sia stat[a] potisime per {tacit}
+p3 L36 orare(?) li andame[n]ti de {fugit} e li ani[m]i de
+p3 L37 li populi il che si c[o]gnosce e si tolera
+p3 L38 per szdare(?) la voce che era de la discordia
+p3 L39 fuse fra {fugit} e {temere} e per la difere[n]tia e fra lor
+p3 L40 del transito del P[o] [..1]er Crem[o]na {quid} dicesi
+p3 L41 che l prefato secretario e(?) ha volut[o] conse[n]-
+p3 L42 -tire che {Bo} [..1]er crida facia publicare dicta
+p3 L43 [n]ova li[..1]ga dicendo e(?) havere co[..1]isio[n]e da
+p3 L44 {temere} e che [..7] che lui stia i[n] [..1] per segno di bon[a]
+p3 L45 i[n]tellicentia fra epsi questo e certisi-
+p3 L46 -mo che tuti quilli magnati sta[n] co[n] molt[..3]
+p3 L47 [..9] {et} {Bo} sta sera [..1] in facende c[u]-
+p3 L48 -m Mo. {.s.} de Coreuse(?) d(?) [..1] setario(?) de la guera e mi-
+p3 L49 -str[o] Angel[o] e Costantio secretarii so-
+p3 L50 -li[t]i i[n]tervene[re] e a le v[o]lte M. Laurentio Moza-
+p3 L51 -nica {et} dicesi ate[n]d[an]o a pr[o]visione e che l
+p3 L52 {Bo} ha dicto che a questa primavera aspecta cra-
+p3 L53 -ndisima guera a li tri de quest[o] [..5]
+p3 L54 se non tuto cento cinqua[n]ta {torquet} tra quali vi
+p3 L55 so[n]o quaranta bombaderi scocesi vale[n]-
+p3 L56 -ti {quid} dicesi che in dt(?) iran(?) a logiare da du-
+p3 L57 -cent[o] in trece[n]to lance de {fugit} {et} i[n]tend[o]
+p3 L58 spezano(?) le {timor} crse(?) che so i(?) in tuto per fam(?)-
+p3 L59 -lii(?) {levis} {fugit} {quid} di cert[o] si ha che i[n] tuto e son
+p3 L60 victualie per dece gioi(?) e s[e] [..3] [..1] fuse
+p3 L61 stat[o] il ricordo de Mateo dal Castellallo
+p3 L62 e haveria[n]o per uno {nihil} e per ric[o]rdo del
+p3 L63 prefat[o] si compror[n]o trecento porci qua-
+p3 L64 -li [..1] si atenda[n]o a vendere e minut[o] ma faco-

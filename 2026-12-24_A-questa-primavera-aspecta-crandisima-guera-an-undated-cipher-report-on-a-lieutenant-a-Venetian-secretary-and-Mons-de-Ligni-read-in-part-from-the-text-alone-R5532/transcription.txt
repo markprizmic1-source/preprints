@@ -1,0 +1,235 @@
+# R5532 (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598, no. 58): transcription v2 of the three DECODE images, 24 December 2026.
+# One cipher unit per token. Lines p1 L01-L32 = image 1 (pencil number 85), p2 L01-L33 = image 2, p3 L01-L32 = image 3, left page (86), p3 L33-L64 = image 3, right page (87).
+# {..} = a word written in clear in the letter (an underline joins the words of one clear passage); {..} alone = a clear word not read; [] = blot, hole or deletion.
+# The labels are explained in DATA_README.md. They name shapes, not values.
+p1 L01 {Spectabilis_tanquam_frater_honorande_Nunc} aP 2 ot g* m* dP mt aP s b g* r b* ia pp+ aP ff nt 2 o ta qt ba d d 7 o c t~
+p1 L02 la b aP 4 za rt x* y* gt Q ca dP ra ia aP pa tP gt nP lt 2 s aP mP ga dd+ or qa Q X ia dP ya za K 2 x* aP
+p1 L03 n^s ta Q= ft da lt aP y* b b bi qu ba za Q xa 4 gt pp+ aP 9* lt dd+ or dP 2 X s ta qu aP 2 dP ha la b ~ m* 88 Q 2
+p1 L04 aP qa ff Q= 2 m* x* ra dP aP ha m't ba mP fa ts pa qa mP Q lt or b qu m* 2 {quid} n^s aP gt lt pt b 2 Q= aP ta
+p1 L05 pa qt xa or dd+ do dP aP mt 2 dP bo ta p- dd+ Q fP pa za rt gt r a*P dP 7 m^s ts ca qt ff ta ia b da aP ta
+p1 L06 pt or lt y* dP ha Q 7 o lt dP bi n^s mP ~ ha 2 {et} 7 qu pt gt m* aP Lt da b lP za qt do m* ts dP 2 ca s or b Q
+p1 L07 xa ba nt yP x* ia ot s ta ff ha lP fP dP lt y* pa n^s m* 5* ta Q na b nP aP ha r* dd+ gt ia ta b b pt aP ts s dP 2
+p1 L08 ha qt x* nP bi o n^s or dd+ Q r* y* ta K za Lt b Q= aP pa fP ua dd+ qu dP do 2 ta or pa ba Q 88 aP g* m* p- dP pt mP
+p1 L09 m't aP s pa 2 ia ts ha do ta lP or aP nt ba pa sa dP nP X da aP bi x* 8 n^s ta Q= 2 99 lt aP dd+ ia qu za or b Q
+p1 L10 aP la nt dP 2 ot lt aP fP s Q or ha ua dP 9 m't m* pt y* ta aP 2 ta qu mP ia dP 2 qt pt ta lP aP {sicut}
+p1 L11 qt Q nt ba pp+ qa lt 2 ff ta or b aP ht rt gt ca s dP nt do ts pa qu aP dP r* Q ha 89 pp+ ca xa da gt n^s s dP aP 2
+p1 L12 t^s rt lt aP na dP Lt 2 ta Q= b ~ dd+ da Q x* do dP fP ha pt mP ya m* m't 2 pp+ 7 ff ta Q dP ~ pa 2 x ba q
+p1 L13 qu aP rt m^s gt s ha bi ta bo dP 4 ba Q {quid} 2 ff m* aP fP ts y* mP or b Q 2 ta 2 89 b Q x* ga dd+ aP da
+p1 L14 dP na n^s or b r* x* ia 2 ba Q dd+ la dP ba o ta ~ mP rt b Q or ha ta 88 2 qu m* i [] ca s aP nt y* Q ha nt bo
+p1 L15 7 o r* ts ca Q n^s ta qu aP m* ga ta ia 2 r* aP lt qt ua ha 88 Q Lt b or x* ~ dd+ Q= aP ta qu ba lt y* ha n^s da dd+ 2
+p1 L16 ca aP m't ot ya ha xa c t~ a X na dP m't aP ha do nt x Q lt ia s rt nt ct aP X r ha bi 2 Q= b y* aP m* sa ff t aP
+p1 L17 za na ta lt do ht rt x* r* aP s g* ha da X ca ta ia rP za Q do ff aP ya dP ha ua x* ts b b ~ dd+ Q= ta 2 {sicut}
+p1 L18 qu s nt ba Q m* o ta ~ ha X bo za ot pt mP da do aP nt 8* ua dP 2 xa y* ha fa ts ta K m* Q 88 fP ca mt
+p1 L19 dP lt 9* aP ht bi b K ba 88 99 r* m^s pa za qa nt bi [] P dd+ Q nt ia ha la m* na ba q ha n^s gt bi lt p- aP rt x*
+p1 L20 or s b ia y* dP nt aP za fP pa lt X ~ dP 2 88 99 qa nt Q G mP 4 lt T y* n* m* s t pa ia 2 aP lt do ht ts x* ca
+p1 L21 s qa pp+ or nt aP ga rt Q= Lt x* or dP Q bo ua ta qu gt p- b or dP ha q mP 88 qu dP nt ba qt r* ta or bi
+p1 L22 pa y* ha dP aP gt s ts 89 pp+ ht ts ta K m* 88 n^s aP x* da la ta ca Q dP Lt pp+ sa nt Q= x* aP o gt x Lt Q nt da
+p1 L23 2 r* mP qa za aP ts ta qt ua ha do dP nP y* gt 2 lt ff pa qu aP r u m Q= 2 yP X ia p- nt Q b dP na n^s da
+p1 L24 ta ca x* qt s dd+ la ta ~ ha qu aP bi mt pa s m* 8* ga da ta ra nt aP Q= ta p- dP mP bo gt ff lt 3 za n^s
+p1 L25 dd+ da ts ta qt aP dP da b 7 4 lt rt x* or dd+ ya ha ia mP da aP ta xa X n^s gt s m* 2 m^s ta ia 88 b aP 2* o pp+ aP
+p1 L26 ca dP lt do rt m^s pa m* r* ha lt ~ X gt 7 Lt x* Q= ha 2 dP b aP ga lt o* t Q= ca m* r* xa or dP aP bi ta Q ta
+p1 L27 ga dP ff 2 o ha xP mP qa ha Lt m* ba bi y* ha p- ta ca q dP ua ta or lt gt do ha n^s aP ff da ta 88
+p1 L28 s Q nt na pa lt rt gt ca pa [] n^s ta Q ts x* pt mP nt ia mP Lt fP b aP x za qt ta ff ha r* aP s da dd+ 2
+p1 L29 Lt Q= ta Q ba b or y*P nt aP 8 o ca ha ia 2 pt x* da y* mP p- dP aP xa ba pp+ ya ha pt lt fP pa qt ha c t~ 2 Q
+p1 L30 4 aP nt m^s gt za dP ia s x* ca m* za aP Q ~ X dP bo 2 za 2 ta qt Q ba b p- dd+ fP T 2 or b ff x* bo nt
+p1 L31 mP ua pp+ fP m* ca ta Q= b D ta Q na nt r* ts za yP lt aP ia qt s a x* Q u ta s lt da rt dP Q a za s s bo za
+p1 L32 n^s or x* ca ba za Q aP dP y* pp+ or qt nt ba X do x* na aP nt g l or ia 99 da ta Q n^s X or dP 2 x* ~ b ia p- mP
+p2 L01 ha pt ia dP p- x* la ha r* ba Q= lt y* pa mP ia ta Q do b 99 fP dP qa lt bi ta da x* za ua ca s nt or b aP
+p2 L02 gt mP tot xa ha yP Lt bi ba nt y* dP na gt n^s or ta s za s dP {torquet} 99 ca pp+ ia m* ba da ta
+p2 L03 xa x* qt Q y* ha pt dP mP t r t^s lt ia s nt {currit} aP 2 ht rt za qt s ff mP nP 4 ta ca pa sa lt pt dP
+p2 L04 ff pp+ nP ta ua dP aP lP da lt qt do pa ~ gt yP ha ia q rt la x* or pp+ p- ta dP b ia ba x* ua aP lt Q
+p2 L05 Q= o ta Q bo qu dP aP nt T pa or xP za p- lt pt g* gt dP na ca nP gt Q ot 88 xa qa gt bi ha bo ta ~ b
+p2 L06 ts aP dd+ a p- ta Q or fP x* r* bi fP nt yP m* qu ba Q Q 2 aP 99 Q ca dP s or ha ts lt da pa za 400
+p2 L07 fP nt ia xa ta Q {fugit} pa qt y* rt 89 ha do dP fa ts X ua lt bo gt yP m* qt s pa Q aP da ta Q ca b aP
+p2 L08 or bi lt ba x* ht rt x* K ta r* ha mP mP lt fP nt pa qt Lt Q= ta qu za do b aP DELTA {quid} 2 aP 2 Bo
+p2 L09 t^s bi nt qt s ts mP 88 ot lt 89 ta mP do dP X ua dd+ gt ga b Q ua dP Q= ta mS lt ia ba ha qt pa mP
+p2 L10 yP aP nt or gt Q X ot CROSSO aP n^s ta Q= yP lt qt do za or na ha nt fP {languet} Lt dd+ or ua ta xa na lt
+p2 L11 da nt or bo dP pa na n^s ta or gt nP rt fP mP dP ia 88 ca pa ba or ha ts lt qt mP na ta Q nP m*
+p2 L12 r* b aP do dP t^s bi Q ca ta Q= 99 r* x* na pa Lt Q= ha ts dd+ ua ta 8* ca ha p- mP 5* ta G 4 lt ua b fP dP ya b
+p2 L13 da Q y* aP mP la nt qt p- nt Q= ta za Q ts lt mP ba pa mS lt qt ra ta na ha r* bi mP qu ta xa or b
+p2 L14 s aP lt Q= [] m* pa ia do dP na gt pt ta mP y* gt lt Lt x* or ca ha fP dP nP pa s nt Q= ta dP fP {languet}
+p2 L15 ts ha Q lP fP pa za o lt ia do nt or ta qu ts mt gt ba ha {numerus} fP aP nt qt xa ta 9 m* m^s m* mP
+p2 L16 ia bi aP yP ta or Q ha ua b {currit} aP 2 ta bo ga Q= x* tP lt y* pp+ Bo qu dP ca xa nt na ua za gt mP
+p2 L17 t^s aP ts ta r* ba x* ga or ha ff gt qu i d [] mP qt dd+ lt b or g ta ~ b Q dd+ nt aP do ff pa r* X ba ha ua 2
+p2 L18 za ca nt mP pt s mP m^s da nt qu xa za tP or lt y* ta K ha do x* mS 4 b Q= nt ca yP m* Q b {et} ot aP
+p2 L19 ua x* na dP nt qt ua lt yP ta ia b [] dP do b aP {sentit} fa rt lt bo Q nt p- pa do ts gt ua ta t^s ts ta
+p2 L20 r* s mP p- ta mP x* fP b ~ dd+ rt ia lt aP na dP 89 ta da nt p- x* ua bi gt ft ha bo gt pa nP nt Q
+p2 L21 or dP xa g* pa 88 s a ta pt x* Q ta ca b mP s pa da ta la ha na ba mP do dP xa y* ha Bo n^s ta or aP
+p2 L22 xa m* mP y* dP ia b da r* pa gt qt fa bi ta K dd+ fP pa ga da ta Lt za or nt la ta mP ba dP 88 Q aP
+p2 L23 ca dP aP tP lt G ha na lt Q nt p- ht ts ta qu s nt pa mP Lt da x* r* nt 9 4 ha nP ta ca s pt b Q 2
+p2 L24 ba ff yP aP Q {sicut} x* na t or p or da ta ba dP or lt s ts 89 dd+ fP b ca ff ta pt ta mP s dd+ aP
+p2 L25 lt nP za r* lt ca ts nt ga ta or 4 lt rt ta or b za bi gt qu ha 88 mP ff dd+ qu xa ha mP s ta ot 2
+p2 L26 ts mP bo dd+ n^s nt ~ lt Q= ta nP ff yP aP {fero} yP p- nt fa ts ta fP xa lt qt ba ha Q {quid} la m* ia {.s.}
+p2 L27 do ta fP dP ra qt gt x* ts ta mP rt y* mP lt t aP nt bi dP X ot pa bo qu ba lt y* mP do ta na p-
+p2 L28 tP pa qt ht bi gt da b qu s nt dP ia pt mP bi ta or gt mP nt ua {intelligit} p- ta nP lt r* X fP
+p2 L29 8 o 4 lt ts b ia ua ha ca pa ga rt or da gt r* Lt ta xa ba ha nt na {.s.} la za or 88 qu x* ua pa 2
+p2 L30 ca lt fP ts K m* Q aP la ha mP {.s.} do dd+ na pa ra ia dP mP gt ta r* ba za s mP lt la m^s dP lP bi ha
+p2 L31 pa bo Q 2 nt or 88 qu x* ta za na ga mP mP y b do dd+ ca s ts Q lt 9 fP dP qu ba X nP rt yP pt da nt la
+p2 L32 lP bi za or do dP nt aP {et} qt x* bo nt Q= ha pt 4 lt do ta nP lt ca lt na ta mS do x* tP b ia ua m*
+p2 L33 qu ts nt Q= ua ha 7 {dice_non_li_volere} Q= 2 rt ca nP dP or ta aP {per_conservarla} lt na Q p-
+p3 L01 yP ha Q ht rt x* K nt p- b aP fP lt ga Q= ts do x* ia y* 2 aP dP nt 88 {et} na za ta xa pp+ qt qu dP do ta aP
+p3 L02 da lt or X ba ff # 89 dP bo pa Q nt fP y* da gt or x* ca n^s b 2 pt s aP gt 9* fa rt ta r* s mP za Lt da x* ~ ha
+p3 L03 dP aP rt p- dP xa lt Q da nt ht ff ta K m* 2 88 aP ca dP gt pa na m^s Q dP r* ha pt qt pp+ aP ta bo aP
+p3 L04 Lt da x* tP nt ba mP qa lt qt pa mt X na dP Q ia t^s rt b ca s za ba aP ta 5* za 4 lt qu bi n^s fP pa s ha
+p3 L05 nt aP s rt 89 ha t^s ts x* bo 88 do nt T dP 4 lt bi ta za dP ia Q nP ha la pa ~ gt ha mP dd+ {et} n^s b or
+p3 L06 lt bo s aP Q= ta qa za Q bi ta Q= dP ba pa x* fP ga lt or s dP aP pt ff na nt or ta do x* fP 2 ba rt 89 ha 9
+p3 L07 la b qa X na za ~ nt y* aP pp+ fa ts gt ua rt x* bo dP 89 ta Q= b do aP dP da dd+ nP s pa bi x* lt p- T gt
+p3 L08 99 {sicut} yP dP 2 ta ga nt or ca mP o za ia p- lt Q= bo ta 2 8 o 99 r* ha 2 mP m* dP ia yP pa tP Q= za 8* 99
+p3 L09 qu pt gt m* ht aP ff dd+ K ha r* dP xa m* mP y* ta qt pt za qt ha Q 2 aP ot {et} aP za p- bi Q dP ca gt 2 aP
+p3 L10 nt na dP Q ba or pa 2 ua x* fP ga Q= ta Q r* b mP s dd+ ta bo qu b xa da x* y* nt aP or gt ha rt b ia ta ba ba
+p3 L11 fP lt yP nt 2 ts gt qt za n^s ta Q= ba b yP Lt m* sa aP rt lt do fP Q ha ia lP pa ~ dP la pp+ Lt X or na nt aP
+p3 L12 o ta qt s ha pt ts yP 2 Bo {quid} dP q ia qu ta m^s Q= b s mP pt bi la ra da X mP ua aP pa ca ga rt Q ba nt 2
+p3 L13 y* gt pp+ mP ta {et} ft bi mP bo do gt ba ha ta fP lt or b tP lt y* mP Bo aP p- dP Q= ta ga b or p- rt x*
+p3 L14 sa dP Q lt b [] ta T pa qa nt bi b s gt pt da z mP y* ha da Q 2 s m* ia ta ot fP tP dP qt x* ua x* bo n^s za da 2
+p3 L15 fP lt or ta xa 4 gt X la pp+ {sicut} 2 Q= ha ia m mS sa da Q nt qt pt x* qu nP ha p- za da mP yP lt 9* n^s nt
+p3 L16 or fP nt Q= ha mP m* do ta nP aP x* da s nt pt mP ia p- rt nP s za ua ta ca lt fP x* bo za R.sta tP ts 88 aP Q
+p3 L17 Lt b or aP qa ha da X dP na n^s aP pp+ ba ta ~ b fP ta bi nt da ta ua 2 nt ff x* qt b y* pa za ha pt s mP dP ia
+p3 L18 do dd+ aP nP ta ya ff da pt g* gt ua ta r* lt Q fP b 2 {et} aP ot p- dP m^s ha mP m* bo mP pt pp+ aP r* ta qa lt
+p3 L19 2 88 ca mP Lt or lt aP 2 do pa xa ba m* n^s nt Q= bo za yP ta qt y* pp+ tP ts nP lt bi Q qu nt s ha 88 na ua dP
+p3 L20 xa ba mP ca ta aP nP Q= b y* lt or pa pp+ Lt da ha y* ta r* ba mP lt Bo 2 5o nt fP ha xa m* s ta ia b qt y* b
+p3 L21 da Q b pt pa mP 7 ta ba dP lt yP za p- o ha mP {.s.} do x* fP dP ca pp+ qt mP 2 88 4 lt bi ta ia p- ha {tedet}
+p3 L22 Lt x* Q= pa fP yP ta xP pp+ ua b bo {rogat} 88 na nt la lt ia do mP lt bi ta qt b ba dP za lt bo pa ua gt 2 Q
+p3 L23 n^s da Q ha gt pa yP gt da x* pt dd+ or nP za ba mP ga X ~ ha nt K za dP K ff ca s or pa ~ gt o lt {.s.} Q
+p3 L24 ga ta Q 2 b 5 n^s ta or qu ha Q mP dd+ ba lt ga da x* aP tP za ba X {.s.} Q 99 ra x* na pp+ ga ha 2 y* ta nt
+p3 L25 mP b ra X da x* 5 5 do lt fP Q {languet} 99 bo dP aP ca pa gt Lt da b r* y* nt s mP nt p- pa bi s ha 2
+p3 L26 pt ha 5* b r* ga m* ia do ta mP ba dd+ aP 9 qu gt la dP na pa y* ta Q= ua b ga ha s ta or x* da dd+ aP
+p3 L27 ca dP r* ba x* Q= ta lt fP DELTA Q pa s ta la 88 qu x na dP p- gt pa na ta nP qa ha xa rt la bo lt ot
+p3 L28 da dP ts ta Q= lt ua x* fP na za pt ha do pa 5o do nt t^s rt ta K lt ya za qt p- X 8 ff za K ta Q
+p3 L29 ba x* fP dP ia lt qu b ot nP ts mP ua ha b do dd+ mt pa 2 s mP lt b Q ta ~ x* or ta ua ta ff nt
+p3 L30 p- lt Q nt do za aP {quid} ta na ga Q= b sa lt s m* Bo do dP xa x* 88 ia mP bi X la b qt Q ba ta aP 2
+p3 L31 ta da x* ft dd+ or la lt y* nt fP za bo pa pt X ba da Q nt {languet} 2 ta b a {et} {temere} Q ca dP aP
+p3 L32 g* lt aP nP x* or s Q ta K X ot 99 ta ~ b Q= dd+ ts b da ha t^s bi X ia s rt qt xa qa x* fP lt ca dP Q y* or
+p3 L33 aP lt la pa 8 qu dP Q na gt dP aP mP ba b Q= n^s ha qt lP za ua pa xa s ta p- aP dP T gt nP ts fP
+p3 L34 y* X ba b Q aP {nihil} Q qu gt b r* s dP la za 88 fP lt ff ta qt ts Q [] s nt za p- do ta p- pa nP s ha
+p3 L35 ca Q x* xa da b ba za or dP pp+ r* dP lt qu s nt ba Q Lt ha Q 2 y* pa ~ gt la ta ga b Q= {tacit}
+p3 L36 ha or lt da x* bo gt nt ia p- X o dd+ mP y* dP Q Q do dd+ {fugit} 9* Q na gt za qt aP pa aP dP ua dd+
+p3 L37 na Q gt ga ha n^s ts bo dP gt bo aP 88 qu 2 pa pt mP ra ia ha ca nP ta 8* r* dP s aP pp+ fP ta da lt Q
+p3 L38 n^s b Q or ca xP p- nt Q= ta bo lt bi aP m* xa b 88 ta da lt ua aP x* fP nt do gt r* nP ha Q= ua dP Q X ot
+p3 L39 sa ts ~ b tP da lt {fugit} 8 {temere} 7 ga x* Q or fP nt p- dP T ta Q= b mP s gt X dd+ ft da za fP ha da
+p3 L40 do x* bo s or Q lt qt r* pa y* aP ha p- ta fP aP n^s mP lt b or xa da dd+ yP mP qt lt Q {quid} do pa nP b r* gt
+p3 L41 88 na Lt da ta sa nt ba m* ca x* pt or dd+ s za Q= dP ha Q 99 qa lt bi pp+ bo ts y* mP nP ha ia r* ta mP
+p3 L42 ba aP gt da b 88 Bo lt x* aP or xa Q= dP do nt ft za pt pa lt ga rt ya fP gt nP X or b p- dP pt s za
+p3 L43 aP mP ha bi nt bo gt [] lP lt do pa nP ta ia p- ha 99 4 lt ts b or x* pt m* B gt ~ dP mP m* dd+ ua za
+p3 L44 {temere} 7 88 ca Q y* gt r* dd+ qu s 88 fP ff dP ca ba pa za gt mP p- n^s ta or ca b ra qt pp+ p- gt m^s ha qt Q
+p3 L45 pa mP y ta K dP pt b qt s dP lt sa da nt b ga ca gt Q aP fa ts ta ca s [] ha x* xa ta or y pa ~ gt
+p3 L46 la ha 88 y* rt 89 dP ht bi gt K dP la lt lP ia nt ba pa qu s X G ha Q yP m* fP y* mP nt 89 aP pp+ mP
+p3 L47 s ot dP 2 7 lt b mP qu m* r* pa Q {et} Bo ca ba lt qu ta 5* X y* mP dP aP ia sa za xa b qt do x* nP
+p3 L48 la Q ha mP {.s.} do ta pt pp+ da x* ff qu ta p- [] r b y* aP lt Q= dP ha ua dd+ fP nt ra bi x* 5 za 8 la Q dP
+p3 L49 ca Q s or mP lt qt lP dd+ bo mP 9* nP m* mP r* aP ba lt ia s Q dP ha ca x* pt da b y* nt or pa gt ca ha d
+p3 L50 fP pa gt mP ba dd+ Q= ts x* ia b ot 7 lt fP x* bi mP bo ba b Q o 2 na nt rt da dd+ qt s pa m* yP ha xP lt
+p3 L51 qt dP xa lt {et} do gt nP ta r* pa X 89 ta ia p- mP mP pp+ za Lt or mP rt gt ca dP m* qt dd+ 7 88 Q bo
+p3 L52 Bo Q qa lt do dP nP ba ha 88 lt fa rt dd+ r* s nt ga or dP yP lt ff ta Q= X lt r* n^s ta xa y* Q nt pt Q= lt
+p3 L53 ia ua gt ~ pa o za lP aP ts x* 5* X ot Q aP lt fP dP ba or pa do ta ht ts x* r* y* Q mP nt # gt rt m
+p3 L54 ca ta qt pp+ ia tot nP ta qt s m* pt gt ia t^s bi nt mP ba lt {torquet} ba or lt Q ht aP rt X na dP ff pa
+p3 L55 qu aP ha mP t^s bi lt Q= nt qt s za m^s ha la mt nt Q Q do ta or gt qu nP m* pt b r* dP ts lt fP ta Q
+p3 L56 y* aP pa {quid} ua dP Q nP b r* pa 88 gt qt p- s Q dP da nt ia mP lt bo ha lP gt za or x* do nt p- ts
+p3 L57 pt ta qt ba mP pa ia y* or dd+ xa dd+ mP ba pp+ na lt ia xa dd+ p- ta {fugit} {et} Q dP mP ba ta ia ua
+p3 L58 qu ga ta aP rP lt qt m* na b {timor} pt or mP ~ ta 88 ca ha aP gt mP dP ia tot Lt x* da tP lt o
+p3 L59 na dP gt mP {levis} {fugit} {quid} aP p- dP nP ta or s mP r* gt 4 lt 88 gt tot 99 qu ha qt mP
+p3 L60 ff dP Q nP y ts za bo pa dd+ n^s b da ua ta Q nP dd+ ra gt ha Q mP pa 8 ca xP tP 99 [] sa rt ~ x 2
+p3 L61 r* y* nt ba mP pa bo Q da dP xa pp+ or do ha p- ta yP lt s Q ta m* ua za fP pt X Q ca ba b K lt K ha
+p3 L62 aP 99 4 lt rt b Q= dP nt mP pp+ n^s ta or bi qt ha 2 {nihil} 8 n^s ta Q= or dP xa mP da ua Q m* p- b bo
+p3 L63 Lt da x* ft lt ba mP qu dP pt ha la ga da m* or mP pp+ s da b nP x* qt y* ha Lt m* or pt pa fa ts lt Q
+p3 L64 na dP aP o mP qu dP za 89 b qt ua nt mP ha lt Q bi ta ia do ta Q= x* ta yP pa ia rt s la nt sa za G m*
+#
+# RECORD OF THE SECOND PASS (read by check.py; these are records of what was done, they cannot be recomputed from the files)
+# The CHANGE lines below give the label changes against the first-pass transcription: line | first pass | this file | basis (image = seen on the image at the second look; sense = changed from the sense of the decoded word only).
+# CHANGE p3 L02 | za lt da x* ~ | za Lt da x* ~ | image
+# CHANGE p3 L04 | mt Q na | mt X na | image
+# CHANGE p3 L04 | q lt qu | 4 lt qu | image
+# CHANGE p3 L04 | dP q ia | dP Q ia | image
+# CHANGE p3 L09 | p- t za | pt za | image
+# CHANGE p3 L14 | p- t da | pt da | image
+# CHANGE p3 L15 | xa Q gt X | xa 4 gt X | image
+# CHANGE p3 L16 | za p- s tP | za {R.sta} tP | image
+# CHANGE p3 L19 | ca mP lt or lt | ca mP Lt or lt | sense
+# CHANGE p3 L20 | 2 s o nt | 2 5o nt | image
+# CHANGE p3 L28 | pa s o do | pa 5o do | image
+# CHANGE p3 L20 | pp+ lt da ha | pp+ Lt da ha | sense
+# CHANGE p3 L11 | pp+ lt X or | pp+ Lt X or | sense
+# CHANGE p3 L22 | lt x* Q= pa | Lt x* Q= pa | sense
+# CHANGE p3 L23 | gt o* lt | gt o lt | image
+# CHANGE p3 L24 | b s n^s | b 5 n^s | image
+# CHANGE p3 L25 | x* s s do | x* 5 5 do | image
+# CHANGE p3 L27 | fP T Q | fP {Delta} Q | image
+# CHANGE p3 L28 | X 8* ff | X 8 ff | image
+# CHANGE p3 L33 | pa 8* qu | pa 8 qu | image
+# CHANGE p3 L31 | b a* {et} | b a {et} | image
+# CHANGE p3 L36 | X o* dd+ | X o dd+ | image
+# CHANGE p3 L36 | aP p aP dP ua do | aP pa aP dP ua dd+ | image
+# CHANGE p3 L38 | d o* gt | do gt | image
+# CHANGE p3 L38 | ha q ua | ha Q= ua | sense
+# CHANGE p3 L40 | r* g | r* gt | image
+# CHANGE p3 L41 | na lt da | na Lt da | image
+# CHANGE p3 L43 | bo g [] | bo gt [] | image
+# CHANGE p3 L43 | mP mP dd+ | mP m* dd+ | sense
+# CHANGE p3 L48 | x* 5* za 8* la X | x* 5 za 8 la Q dP | image
+# CHANGE p3 L49 | mP r aP ba | mP r* aP ba | sense
+# CHANGE p3 L51 | za lt or | za Lt or | sense
+# CHANGE p3 L51 | rt qt ca | rt gt ca | sense
+# CHANGE p3 L52 | nt qa or | nt ga or | sense
+# CHANGE p3 L52 | p- t Q= lt | pt Q= lt | sense
+# CHANGE p3 L54 | ot t | {tot} | image
+# CHANGE p3 L58 | ot t | {tot} | image
+# CHANGE p3 L59 | ot t | {tot} | image
+# CHANGE p3 L55 | m^s t bi | t^s bi | image
+# CHANGE p3 L63 | lt m* or pt | Lt m* or pt | sense
+# CHANGE p3 L16 | fP y* bo | fP x* bo | sense
+# CHANGE p3 L12 | pa ta ga rt | pa ca ga rt | sense
+# CHANGE p2 L01 | r b* a Q= | r* ba Q= | image
+# CHANGE p2 L02 | ot t | {tot} | image
+# CHANGE p2 L06 | 4 o o | {400} | image
+# CHANGE p2 L08 | ba yP ht rt x K ta r ha | ba x* ht rt x* K ta r* ha | image
+# CHANGE p2 L08 | aP T {quid} | aP {Delta} {quid} | image
+# CHANGE p2 L10 | x aP nt | yP aP nt | image
+# CHANGE p2 L10 | ot o+ aP | ot {cross-o} aP | image
+# CHANGE p2 L12 | na pa lt Q= ha | na pa Lt Q= ha | sense
+# CHANGE p2 L12 | G q lt | G 4 lt | image
+# CHANGE p2 L15 | mt qt ba | mt gt ba | sense
+# CHANGE p2 L16 | bo qa Q x* | bo ga Q= x* | sense
+# CHANGE p2 L17 | {quid} | qu i d | sense
+# CHANGE p2 L18 | b Q nt ca yP | b Q= nt ca yP | image
+# CHANGE p2 L22 | pa qa da ta lt za | pa ga da ta Lt za | sense
+# CHANGE p2 L23 | mP lt da x* | mP Lt da x* | sense
+# CHANGE p2 L23 | 9* Q ha | 9 4 ha | image
+# CHANGE p2 L26 | r i' nt ~ lt Q ta | n^s nt ~ lt Q= ta | image
+# CHANGE p2 L29 | r* lt ta xa | r* Lt ta xa | sense
+# CHANGE p1 L02 | gt g+ ca | gt Q ca | image
+# CHANGE p1 L02 | pa ts gt | pa tP gt | image
+# CHANGE p1 L02 | g u' dd+ | ga dd+ | image
+# CHANGE p1 L03 | x ca 4 | xa 4 | sense
+# CHANGE p1 L03 | aP g* lt | aP 9* lt | image
+# CHANGE p1 L04 | mP g+ lt | mP Q lt | image
+# CHANGE p1 L04 | qu i d n^s | {quid} n^s | image
+# CHANGE p1 L04 | ha m t ba | ha m't ba | image
+# CHANGE p1 L06 | b l 4 za | b lP za | image
+# CHANGE p1 L07 | o ts ta ff | ot s ta ff | image
+# CHANGE p1 L07 | ta B b pt | ta b b pt | image
+# CHANGE p1 L07 | ta q na | ta Q na | image
+# CHANGE p1 L08 | pa sP ua | pa fP ua | image
+# CHANGE p1 L08 | za lt b Q= | za Lt b Q= | sense
+# CHANGE p1 L08 | dd+ q r* | dd+ Q r* | image
+# CHANGE p1 L08 | ba q 88 | ba Q 88 | image
+# CHANGE p1 L09 | m t aP | m't aP | image
+# CHANGE p1 L09 | nt B a pa s a dP | nt ba pa sa dP | image
+# CHANGE p1 L09 | x* 8* n^s | x* 8 n^s | image
+# CHANGE p1 L10 | dP g* m t m* | dP 9 m't m* | image
+# CHANGE p1 L11 | ba 8P pp+ | ha 89 pp+ | image
+# CHANGE p1 L11 | da qt n^s | da gt n^s | image
+# CHANGE p1 L12 | m* m t 2 | m* m't 2 | image
+# CHANGE p1 L12 | ~ o* dd+ | ~ dd+ | image
+# CHANGE p1 L12 | lt 2 ta Q= | Lt 2 ta Q= | sense
+# CHANGE p1 L13 | m^s g ts ha | m^s gt s ha | image
+# CHANGE p1 L13 | qu i d | {quid} | image
+# CHANGE p1 L16 | aP mt ot | aP m't ot | image
+# CHANGE p1 L16 | m* t aP | m't aP | image
+# CHANGE p1 L17 | X a ta ia | X ca ta ia | image
+# CHANGE p1 L22 | g ts ts 89 | gt s ts 89 | image
+# CHANGE p1 L22 | c u Q dP | ca Q dP | sense
+# CHANGE p1 L22 | s a nt Q x* | sa nt Q= x* | image
+# CHANGE p1 L23 | 2 X ia | 2 yP X ia | image
+# CHANGE p1 L25 | xa ca X n^s g ts m* | xa X n^s gt s m* | image
+# RECUTS 19 image 4 sense 15 | groups of "t s" divided differently from the first pass (not listed singly; seen on the image: p2 L03, p2 L18, p3 L19, p3 L42)
+# NOTREVIEWED p1 19 21 24 26 27 28 29 30 31 32
+# NOTREVIEWED p2 4 11 13 14 16 19 20 22 29 32
+# NOTREVIEWED p3 10 13 22 26 29 34 37 39 46 50 51 52 56 57 58 59 60 61 62 63 64

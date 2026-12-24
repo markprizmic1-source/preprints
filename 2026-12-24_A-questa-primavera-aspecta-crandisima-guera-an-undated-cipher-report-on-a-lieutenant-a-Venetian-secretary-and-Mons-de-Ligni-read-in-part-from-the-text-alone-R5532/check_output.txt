@@ -1,0 +1,68 @@
+1. LINES
+   lines: 129 (image 1: 32; image 2: 33; image 3: 64); reading.txt has the same lines: True
+2. CIPHER UNITS AND THE KEY
+   cipher units: 4550; with a key value: 4531 (99.6%); of these nulls 623 (13.7% of all units), letters or word signs 3908
+      p1: 1203/1215 = 99.0%
+      p2: 1091/1094 = 99.7%
+      p3: 2237/2241 = 99.8%
+   unit types: 116; with a value: 102; without: 14 types, 19 units; blots or holes []: 12
+   key.json entries not found in the transcription: []
+   key table (value: units with the number of times each stands in the transcription)
+      null: aP(180) Q(166) mP(142) 2(96) ot(21) q(6) a(6) d(4) g(2)
+      a: lt(169) nt(133) za(90) X(48) l(1)  [441]
+      b: m^s(14) ya(10) mt(8)  [32]
+      c: pt(58) nP(50) xa(48) G(5) ct(1)  [162]
+      d: do(71) p-(59) ua(57)  [187]
+      e: ta(231) b(136) x*(108) dd+(65) 99(19) 7(15) 8(10) 9*(6) 9(6) x(6) 8*(5)  [607]
+      f: tP(16) sa(14) T(8) ft(7)  [45]
+      g: lP(15) ra(13)  [28]
+      h: qa(21) 4(20) g*(8)  [49]
+      i: dP(181) pa(109) gt(104) i(2)  [396]
+      l: fP(72) na(57) bo(51)  [180]
+      m: la(38) yP(33) o(24) o*(1)  [96]
+      n: ia(83) qt(77) m't(6)  [166]
+      o: ha(149) m*(67) pp+(41)  [257]
+      p: n^s(43) ga(35) Lt(34)  [112]
+      q: ht(15) t^s(12) fa(11)  [38]
+      r: or(116) da(90) Q=(68) 5*(6) 5(4) u(2)  [286]
+      s: ca(77) qu(60) r*(58) ~(34) r(6)  [235]
+      t: s(104) ba(90) y*(65) 89(15) y(4) c(3) #(2)  [283]
+      u: ts(63) bi(55) rt(51) ff(38)  [207]
+      z: xP(6) rP(2)  [8]
+      400: 400(1)
+      M.: mS(5)
+      an: z(1)
+      che: 88(42)
+      como: 5o(2)
+      ll: K(21)
+      resposta: R.sta(1)
+      tut: t(6)
+      tuto: tot(4)
+      {Bo}: Bo(10)
+      no value: t~(3) m(3) DELTA(2) b*(1) a*P(1) P(1) n*(1) 3(1) 2*(1) y*P(1) D(1) CROSSO(1) p(1) B(1)
+   the four common nulls: aP(180) Q(166) mP(142) 2(96) = 584 units; other null units: 39 in 5 types
+   commonest units: ta(231), dP(181), aP(180); the commonest null, aP, is number 3 among all units
+   single letters with a value: 20 (abcdefghilmnopqrstuz); unit types for them: 83 (4.2 a letter); types that stand ten times or more: 60 for 19 letters (3.2 a letter)
+   values that rest on fewer than ten units: 34 unit types, 143 units
+3. WORDS IN CLEAR
+   clear tokens: 63
+   null words: sicut 5, quid 9, nihil 2 (total 16)
+   code words: 14: fugit 5, languet 4, temere 3, torquet 2, currit 2, numerus 1, sentit 1, fero 1, intelligit 1, tedet 1, rogat 1, tacit 1, timor 1, levis 1 (total 25)
+   other clear: Spectabilis_tanquam_frater_honorande_Nunc 1, et 12, .s. 7, dice_non_li_volere 1, per_conservarla 1
+4. THE READING
+   plaintext letters: 4048; in words accepted as read: 3544 (87.5%); not read: 504
+      p1: 784/1033 = 75.9%; not read 249
+      p2: 902/985 = 91.6%; not read 83
+      p3: 1858/2030 = 91.5%; not read 172
+   not read = 88 stretches [..n] with 257 letters, and 76 doubtful words (?) with 247 letters
+   letters short of 90%: 100
+   letters supplied by the editor in [ ] (not counted): 135
+   lines with ten or more unread letters: 17: p1 L31 (26), p1 L32 (25), p1 L16 (22), p3 L48 (16), p1 L04 (15), p1 L19 (15), p3 L08 (15), p3 L58 (15), p1 L03 (14), p1 L01 (13), p1 L14 (13), p1 L20 (13), p1 L30 (13), p1 L06 (12), p2 L12 (11), p2 L21 (11), p3 L47 (10)
+   lines with no unread letter: 50 of 129
+5. DOES THE READING SPELL WHAT THE KEY GIVES?
+   lines on which the reading is letter for letter what the key gives (u = v; unread stretches and valueless signs match anything): 104 of 129
+   on the other 25 lines the reading departs from the key's letters by 34 letters in all: p1 L05 (1), p1 L12 (1), p1 L14 (2), p1 L16 (1), p1 L20 (2), p1 L21 (1), p1 L24 (1), p1 L26 (2), p1 L27 (2), p1 L29 (2), p2 L03 (2), p2 L13 (1), p2 L14 (2), p2 L16 (1), p2 L19 (2), p2 L24 (2), p2 L27 (1), p3 L26 (1), p3 L27 (1), p3 L34 (1), p3 L45 (1), p3 L48 (1), p3 L50 (1), p3 L51 (1), p3 L55 (1)
+6. RECORD OF THE SECOND PASS (as recorded in transcription.txt; not recomputable)
+   label changes after the first pass: 114 = 95 edits (70 seen on the image, 25 from the sense only) + 19 re-cuts (4 seen on the image, 15 from the sense only)
+   seen on the image: 74; from the sense only: 40
+   lines not looked at again on the image: 41 of 129 (p1: 10; p2: 10; p3: 21); looked at again in full or at their doubtful places: 88
