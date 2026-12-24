@@ -1,0 +1,9 @@
+key.tsv: 33 groups (22 keyed, 11 plain); not allowed by the rule: none
+keyed groups by step: k=0 (P-11) 15, k=-1 (P-110) 6, k=+1 (P+88) 1
+keyed groups where the rule leaves more than one page inside the book: 19 of 22
+1934: 21 of 23 groups read
+1935a: 6 of 7 groups read
+1935b: 11 of 11 groups read
+three texts: 38 of 41 groups read (93%)
+1933: 23 groups, not read
+1923: 15 groups, not read

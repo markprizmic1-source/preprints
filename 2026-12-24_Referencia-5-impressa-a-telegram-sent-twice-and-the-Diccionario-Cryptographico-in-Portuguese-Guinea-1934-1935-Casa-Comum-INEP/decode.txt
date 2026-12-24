@@ -1,0 +1,16 @@
+# key.tsv applied to transcriptions.txt. {entry of the book page.row}; [?group] = open.
+
+@1934 10428.198, 5 September 1934, Indígenas (Bolama) to Administração Bafatá; keyed form
+Encontram-se esta {bal (syllaba) 26.82} {Antas 15.08} {Fugido 108.00} s {bam (syllaba) 27.30} {ba (syllaba) 26.10} {din (syllaba) 78.54} {ca (syllaba) 34.81} {Queixar. Queixa 174.82} -se [?80718] [?98382] s ter-se apoderado {Bóla 31.70} {nha (syllaba) 150.66} {Cultivado 64.81} a e mandado {Aggredir. Aggressão 7.53} {bal (syllaba) 26.82} {Antas 15.08} {ind (syllaba) 121.76} {jal (syllaba) 128.65} residentes {nha (syllaba) 150.66} {bi (syllaba) 30.25} {jon (syllaba) 129.46} proibindo mesmos fossem {Queixar. Queixa 174.82} -se {Essa 94.48}
+
+@1935a 10430.089 image 3, 3 January 1935, confirmação 16/4/935, Indígenas to Administrador Bafatá, telegram no. 9; keyed form
+9 Lembro {Vossa excellencia 97.97} pedido Director [?66502] funcionario sua {Confiar. Confiança 56.96} assistir sempre {Pagamento 157.47} {Indigena 122.19} s Obras {cor (syllaba) 61.16} u {bal (syllaba) 26.82} afim evitar factos se deram ultimamente
+
+@1935b 10430.089 image 4, 5 January 1935, no. 33/4/935, the same resent as telegram no. 17, "Referencia 5 impressa"; plain form
+17 Referencia 5 impressa Lembro {Vossa excellencia 97.97} pedido Director {Incumbir. Incumbencia 121.70} chefe {Posto 167.63} assistir sempre termos {Código 49.77} {Trabalhar. Trabalho 202.37} {Pagamento 157.47} {Salario 186.45} s {Indigena 122.19} s {Ponte 166.33} {cor (syllaba) 61.16} {bal (syllaba) 26.82} fim evitar factos sucedidos ultimamente
+
+%1933 10427.065 image 2, 20 July 1933, confirmação 558/45/933, Indígenas (Bolama) to Administração Canchungo; not read
+159 Urgente 26172 11246 02240 74126 94119 99143 77166 do 15097 s 1515 s 5941 4654 rogo ?8162 89174 51186 02240 ou 2120 02249 56172 9521 2120 com 2264 28120 do 02249
+
+%1923 10415.037, 9 February 1923, Secretaria dos Negócios Indígenas to Administrador S. Domingos; not read
+8 Resposta seu 2 informo que dordem Sexa Governador 38220 00277 41390 57214 ponto 38220 00277 41390 82257 63280 21367 94375 66404 08234 34277 73277
