@@ -1,0 +1,44 @@
+# R5527 (ASMi, Carteggio Visconteo-Sforzesco, cart. 1598 no. 53), transcription v4 (23 December 2026, round 8).
+# The token lines of v3 with the round-8 edits listed at the very end (v2 to v3 edits kept above them). One reader; nothing saved from the images.
+# Word-code tokens, with the values now read on Albertoni 97 f. 4r:
+#   ET  = the closed box with a tail. Its label on f. 4r is "Si": read it as si / se (NOT et; v2 and the first draft had "et").
+#   NOI = the square box on a stem. Its label on f. 4r is "non": read it as non (NOT noi).
+#   SV = la S. V.; PHIO = ambasatori; ARMATA; LL = denari; QUE (four dots); COMO; ZHONG = per; q3 = che; co = con (written in clear).
+# The token names ET and NOI are kept so that the file can be compared with v2.
+# | and / are strokes written by the clerk. The decode and beam lines of v2 are not repeated here; they are out of date.
+
+L1	< C > phi u L -o E3 TT -o- > p| R PHIO | E2 pi^ 4| pi th qL | NOI q7 3- V. | o+ < C +/ R | a8 |= 2 u TT. / [faint clear word, erased?: qui..] co q3
+L2	ET o# phi C# E3 phi Y : / L q 9_ C q7 | p| o~ qL _|_ pi^ +/ -o K -o- E3 pi V. | < oT | ZHONG pi^ -o Yp o~ E2 ET # R 6 Y 3 C# | po | ZHONG pi q -c -o Yf q7 -c # V_ pi C | m ET |= -o
+L3	C+ C# co LL oT ZHONG NOI L C # -o- phi ARMATA | E3 Y | -c u o# q7 TT q a8 R | oT ZHONG QUE 4| pi pi^ | ET Kr C K? E3 phi -o- phi q PHIO | q SV | ZHONG L nk- -o a8 TT Y E3 C+ C# phi QUE 2 R ET C+ -o-
+L4	3 qL m o+ u -o- oT +/ Y Y | co b' C# phi -c q th / po oT NOI ET o# pi^ TT Y E3 phi V. | > T C E2 -o- phi C# : V_ -o 4| q7 q | Y th qL K -o- phi -o E3 R +/ p| TT phi q7 | q TT Y Kr Yb R
+L5	a8 |= R E2 pi^ | -o E3 TT C# 4| V. | _|_ V_ C o# q phi Y c? -| qL | |- phi q E3 phi q7 | C+ -o q7 | ZHONG K? u th Y oT ZHONG TT -o- 6 q | oT Yp u phi -o C pi |= +/ qL | Y 9? -o- phi q7 E3 _|_ th q a8 o#
+L6	C# | m phi qL -c pi^ pi L V. | phi -o- 2 q E3 < phi R 4| TT th C V_ -o o~ Y phi TT q nX | C- q7 +/ p| R |- E3 u SV | o+ q ? < C C pi # +/ pi^ p| -o |= V. a8 R Yf -o E3 q7 H Y
+L7	-o- L m phi V. | nk+ y? oT < -c R + p| -o L +/ p| Yf u -c TT q7 | co m V : COMO C QUE 2 -o K? co b' R 4| pi q phi y? nk- > -| q o# C# E3 b' pi^ co : K? p? q a8 q7
+L8	+/ p| y? q7 R | q pi < nk- b' nE |= a8 pi^ | = SV E3 Y 4| C# a8 pi q7 th -o- 3 Y | co -c pi^ 4| | pi q | < C+ y? y? o# Y phi b' q7 -o- 9? u -o- TT phi pi^ q + R | -| V_
+L9	L > qL | q 2 C +/ f? Yp -o- 4| C | b3c q3 f? f? | nk+ y? NOI 4| q7 q TT. E3 R qL | C o~ o~ C 4| T? u E3 ## q | < q 2 C +/ p| o# -o- 4| C | +/ L oT q3 pi +/ q7 QUE 2 -o C
+L10	4| R a8 pi^ | TT. E3 R q7 | TT phi C _|_ -| -o E3 pi^ C# C E3 R q7 | L y? oT ZHONG pi^ 4| E? R 6 | -o- 3 Y | d? -c -o q q7 # TT q 9? -o- oT K? C 9? -o K Y | ET -o- o+ C phi u phi -o- K C
+L11	TT y? nk+ | q b' q7 K -o- ET phi -o- -c -o- ? nk- nPi Yp -o q E3 -o- b' Y 9? C phi q7 R q < phi K -o E3 V. | L C+ q pi^ V TT -o- -o K -o- E3 pi -o | o # pi^ -o-
+L12	pi Y -o- -o K R | nk+ < Yp C# phi -o b' L V V_ | V_ | co Yp -o +/ p| C | < oT co pi -o # pi^ th E3 R -| y? Yp b' q |= C# a8 phi -o q phi K C th Y NOI o# pi^ TT phi C
+L13	3- y? qL | q -o |= pi C phi -o- | 8 qL | < co LL nE COMO T q # -o pi C# -o q7 4| R |- E3 V. | L +/ oT ZHONG |= R q7 p| pi^ L V_ | L a8 R E3 +/ -c phi -o- phi pi^ o# R 9?
+L14	q7 q TT Y | y? nk+ T u E2 -o- phi C# | Y LL | L # -o o~ q7 +/ p| V. _|_ E3 C 3- a8 pi^ | L y? nk- q phi K -o- +/ Y phi C# | q C+ pi^ th phi -o E3 Y q3 K -o b' qL
+L15	Yp C phi -o- | +/ p| TT th Y K -o o# q phi pi -o TT. q7 | < -c pi^ E3 o+ -o phi R K q7 | a8 -o- 2 C # -o phi pi # phi -o- 2 C SV q3 C pi |= +/ V. y? C+ q phi C -o
+L16	# R E3 pi^ th q7 K -o- phi -o V. | > y? -c phi Y phi pi^ 4| -o q |= TT -o pi^ < | < q V_ > -o | |= C -o- E3 -o | -o- phi q7 |- C phi u | phi q 9? pi^ | y? oT o# Y th R
+L17	TT. Yf R th pi V. SV C 2 R u -c pi^ th C+ V. co QUE 2 -o | co K R E3 o+ C# 6 q pi R | oT L Y # C phi -o- QUE 2 -o phi C | -c R th C# ## pi^ | oT K pi^ pi L pi V.
+L18	o# -o |= C+ phi u m3 # q7 4| pi u th Y | |- -o Yp q 9_ -o ZHONG phi E2 TT -o | -o E3 C q7 R ET b? -o b? q7 4| R |- E3 C 9_ -o | Yf q phi -o- o# q -c Y | b' th Y
+L19	+ C+ pi^ # -o | +/ p| C phi -o- 3 Y | o+ q pi qL -c u | q # Y phi pi -o | ZHONG q b' nX pi^ phi phi R | SV -o E3 TT -o- a8 phi Y | C# Yp -o E3 4| qL Y phi q7 C+ q7 QUE
+L20	C th pi^ b' -| q phi V. -o- -o a8 pi Y E3 C+ -o- phi C# | -o pi y? > o# C phi | phi Y th C# C+ Y 2 C SV nk+ L Yp phi -o K u q3 L < y? _|_ q7 # a8 : |-
+L21	-o = nk- E3 pi^ PHIO > ZHONG o# V. pi -o phi q -o |= TT C th u pi V C b? R +/ p| | q -c R K C# E2 -o nk- y? L o# u phi u 9_ -o K < C# _|_ V_ qL R
+L22	C# y? L nC = = > + box y? 3 9? +/ V = = C# ? /
+
+# Edits from v2:
+#   L2: after "V. | <" the sign is an o with T on top (et), not a reversed c; the thin stroke after it is a separator, not phi.
+#   L8: plain pi (legs apart, no dot) and the c sign (o with a tall stem, no bar), giving a l c u n o.
+#   L17: one-bar Y = f (conforto); the tall stem of the f after "mon" had been read as a separate sign and a separator (both removed);
+#        that f (stem above the bar) gives Monferrato; after "Monferrato |" the sign is an o with T on top (et).
+# Edits from v3 (round 8, 23 Dec 2026, image viewed at 2.3x to 4.6x in the browser pane only):
+#   L1 end: after the con sign and the slash come a faint (erased?) clear word "qui.." and, in heavy ink, "co q3" (con + che); v3 stopped at the slash.
+#   L3: "C#" after "ZHONG NOI L" split into "C #" (reversed c = a, double cross = u/v): "per non aver armata". The clerk joins the two;
+#       the joined form is also the e of row 2, so the sense decides here.
+#   L4 end: "q TT +/" -> "q TT Y Kr Yb R" (a, t, plain Y = e, reversed K = m, trident on a bar = p, R-like loop = o): "a tempo"; L5 begins "nuovo".
+#   L17: "C #" joined into "C#" (reversed c and a double stroke on one bar = e of row 2): "c o r e z o" = Corezo (Correggio).
+# New token names: Yb = Y (trident) standing on a bar (p, row 2). Kr = reversed K (m, row 2; already used in L3).

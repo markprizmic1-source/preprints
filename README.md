@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (75)](#historical-cryptography-75) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (76)](#historical-cryptography-76) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (75)
+## Historical cryptography (76)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -103,6 +103,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-23 | A Milanese cipher letter of 1424 on Lodovico Michelotti and Giacomo di Vico, read in part with Gabbrielli’s key “Zaninus et Conradinus” (Archivio di Stato di Firenze, Dieci di Balìa, Responsive 7, c. 61; DECODE R3759) | [10.5281/zenodo.25584233](https://doi.org/10.5281/zenodo.25584233) | [`2026-12-23_A-Milanese-cipher-letter-of-1424-on-Lodovico-Michelotti-and-Giacomo-di-Vico-R3759`](2026-12-23_A-Milanese-cipher-letter-of-1424-on-Lodovico-Michelotti-and-Giacomo-di-Vico-R3759) |
 | 2026-12-23 | "Lassaria inanci cadere el cielo": a partly ciphered letter from Milan to Francesco Sforza, 17 July 1452, solved without a key (Archivio di Stato di Milano, Carteggio Sforzesco, cart. 1598, no. 62; DECODE R5536) | [10.5281/zenodo.25585215](https://doi.org/10.5281/zenodo.25585215) | [`2026-12-23_Lassaria-inanci-cadere-el-cielo-a-partly-ciphered-letter-from-Milan-to-Francesco-Sforza-17-July-1452-R5536`](2026-12-23_Lassaria-inanci-cadere-el-cielo-a-partly-ciphered-letter-from-Milan-to-Francesco-Sforza-17-July-1452-R5536) |
 | 2026-12-23 | "Non siano messi im prexone": Sigismondo Pandolfo Malatesta's cipher letter from Rimini, 23 January 1461, and its postscript, identified and read with their key (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 nos. 96 and 94; DECODE R5570 and R5568; the gist was known from Soranzo 1911, the text and the key were not) | [10.5281/zenodo.25585402](https://doi.org/10.5281/zenodo.25585402) | [`2026-12-23_Non-siano-messi-im-prexone-Sigismondo-Pandolfo-Malatesta-s-cipher-letter-from-Rimini-23-January-1461-R5570`](2026-12-23_Non-siano-messi-im-prexone-Sigismondo-Pandolfo-Malatesta-s-cipher-letter-from-Rimini-23-January-1461-R5570) |
+| 2026-12-23 | "A tempo nuovo": a cipher letter to Francesco Sforza in the Milan chancery's key "with Cosimo de' Medici", read in large part and dated to the winter of 1452–53 (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 53; DECODE R5527; a partial reading: 85.4% of the signs stand in runs that give words, 14.6% are unread; one reader; printed sources for 1452–53 not all seen) | [10.5281/zenodo.25586538](https://doi.org/10.5281/zenodo.25586538) | [`2026-12-23_A-tempo-nuovo-a-cipher-letter-to-Francesco-Sforza-in-the-key-with-Cosimo-de-Medici-winter-1452-53-R5527`](2026-12-23_A-tempo-nuovo-a-cipher-letter-to-Francesco-Sforza-in-the-key-with-Cosimo-de-Medici-winter-1452-53-R5527) |
 
 ### On GitHub only (not on Zenodo)
 
@@ -110,7 +111,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 |---|---|---|
 | 2026-12-12 | Thirteen cipher letters of Alonso Sánchez, Venice 1522: an edition (Real Academia de la Historia, Salazar y Castro 9/23 to 9/26; draft: readings by one reader, not yet checked by a second; no DOI) | [`2026-12-12_Thirteen-cipher-letters-of-Alonso-Sanchez-Venice-1522-an-edition`](2026-12-12_Thirteen-cipher-letters-of-Alonso-Sanchez-Venice-1522-an-edition) |
 | 2026-12-22 | A cipher letter to the Duke of Milan on "le cose de Arimino": the key "cum Magnifico domino Roberto de Malatestis" of 27 January 1465 and a partial reading (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 93; DECODE record 5567; draft: key identified and confirmed, lines 1 to 12 read, the rest in part, no transcription or data file yet; no DOI; superseded by the full reading, [10.5281/zenodo.25554192](https://doi.org/10.5281/zenodo.25554192)) | [`2026-12-22_DRAFT-A-cipher-letter-on-le-cose-de-Arimino-and-the-Malatesta-key-of-1465-R5567`](2026-12-22_DRAFT-A-cipher-letter-on-le-cose-de-Arimino-and-the-Malatesta-key-of-1465-R5567) |
-| 2026-12-23 | A cipher letter of Cosimo de' Medici(?) to Francesco Sforza, read in part with the key "Zifra cum Cosma de Medicis" (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 53; DECODE record 5527; draft, second version of 23 December: key identified, most of the letter read in sentences after two word signs were corrected to "si" and "non", several runs still open; one reader; no DOI) | [`2026-12-23_DRAFT-A-cipher-letter-of-Cosimo-de-Medici-to-Francesco-Sforza-read-in-part-R5527`](2026-12-23_DRAFT-A-cipher-letter-of-Cosimo-de-Medici-to-Francesco-Sforza-read-in-part-R5527) |
+| 2026-12-23 | A cipher letter of Cosimo de' Medici(?) to Francesco Sforza, read in part with the key "Zifra cum Cosma de Medicis" (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 53; DECODE record 5527; earlier draft, kept for the record and SUPERSEDED by the working paper of 23 December above, DOI 10.5281/zenodo.25586538: this draft dated the letter to 1447-48 and read "Corauzo" where the paper reads "Corezo", Correggio, and dates it to the winter of 1452-53; no DOI) | [`2026-12-23_DRAFT-A-cipher-letter-of-Cosimo-de-Medici-to-Francesco-Sforza-read-in-part-R5527`](2026-12-23_DRAFT-A-cipher-letter-of-Cosimo-de-Medici-to-Francesco-Sforza-read-in-part-R5527) |
 
 ## Astronomy (2)
 

@@ -1,0 +1,10 @@
+lines: 22; signs: 1160
+every listed run found exactly once in its line: yes
+line 22 (filler): 18 signs; lines 1-21: 1142 signs
+in runs not read: 167 (14.6%); in runs that give words: 975 (85.4%)
+of those, in runs read with a doubt mark: 35; read without one: 940 (82.3% of lines 1-21)
+unread runs: 21 in 11 lines
+lines with no unread run: 10 of 21 (L1, L2, L3, L13, L14, L15, L17, L19, L20, L21)
+unread signs by line: L4 3/61, L5 3/62, L6 5/60, L7 33/56, L8 32/54, L9 9/57, L10 12/60, L11 36/52, L12 6/55, L16 23/53, L18 5/53
+word signs: si/se 9, non 5, la S. V. 7, ambasatori 3, armata 1, denari 3, que 7, como 2, per 12, che 6, pace 2, con, in clear 12, con, the cipher sign 5
+distinct sign labels: 92
