@@ -1,0 +1,17 @@
+L2 purperche la S.V. sapiachileavisoquelacheeecarl[..]
+L3 alantilachestaapesaroelqualemedicecheeequiperalcunidinari
+L4 cheldebehaveredalcavaleroursinodiquaeiacertaprom[..]
+L5 esaeteandatodal[?]perumaverecert[?]ratadepegoreetperun
+L6 osalvocondutoelchee[?][..]afatoo {oltra questo dice che'l gli ha facto una littera} 
+L7  {che va al}  [Re d'Aragona] cheglinefaciaunoaltropercheemiaditoesso [Papa] chee
+L8  [Sigismondo] esoldatodel [Re Renato] etcheldeberompere [Veneti] on[..]eelditocarlo
+L9 cheandandodal [Papa] chelsignorenapolioneelpregocheev
+L10 oleseten[?]taresel [Papa] svolevaacordoconesoetchequandoel [Papa] 
+L11 volesechenapolioneeltoriavolontieraconpagarep
+L12 aregiamiglearadeducatietchelviehaditoal [Papa] elquae[?][?]i
+L13 arispostocheomninovoletaglacozoetilcontatoet
+L14 nondinarietcosidonchetutaviafapraticaremachel [Papa] nonvol
+L15 eacordoverunoetdicechenapolioneetearcivescho
+L16 voselamentanodel [Papa] etde la S.V. alc[?]e {Jo scrivo alla V. Ex. ...} 
+signs 426 lost/hidden 9 not read 7 read 410 of which doubtful 17 read % 96.2
+labels with two values: {'ɔ.c': {'en', 'em'}, 'ɔ–̤': {'od', 'et'}, 'ɔ^ı': {'os', 'et'}}
