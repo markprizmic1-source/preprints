@@ -1,0 +1,13 @@
+key.tsv: 89 groups; the rule gives another page or row for: none
+57459: 17 groups; 17 read as they stand, 0 through the correction telegram, 0 completed from the book, 0 open
+169124: 7 groups; 7 read as they stand, 0 through the correction telegram, 0 completed from the book, 0 open
+57271: 16 groups; 15 read as they stand, 0 through the correction telegram, 1 completed from the book, 0 open
+168974: 51 groups; 50 read as they stand, 1 through the correction telegram, 0 completed from the book, 0 open
+57282: 12 groups; 11 read as they stand, 0 through the correction telegram, 0 completed from the book, 1 open
+168411: 5 groups; 5 read as they stand, 0 through the correction telegram, 0 completed from the book, 0 open
+five telegrams: 102 of 103 groups read (99%)
+with the correction telegram 168411: 107 of 108 (99%); read as they stand 105, through the correction telegram 1, completed from the book 1, open 1
+different groups read: 89 (all in key.tsv: True)
+repeats in the uncounted correction telegram 168440: 19 groups, 19 in key.tsv
+groups with label 503 or more: 17 (4 of them places)
+minute 136284: 28 glossed groups, 27 agree with the rule and the book

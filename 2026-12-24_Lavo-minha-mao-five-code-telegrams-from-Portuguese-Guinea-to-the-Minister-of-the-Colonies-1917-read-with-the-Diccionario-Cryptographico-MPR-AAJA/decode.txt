@@ -1,0 +1,24 @@
+# key.tsv applied to transcriptions.txt. {entry of the book page.row}; * = read with the figure of the correction telegram; [?group] = open.
+
+@57459 Bolama no. 68, 7 January 1917 (CX221/0013), signed Coronel Coelho
+{Urgentissimo 206.88} {Mandar 139.95} telegrama {Eu 97.09} {Assumir 22.55} {Governo 112.06} {Interino 125.87} ponto {Facto 100.97} {Não 149.03} {Ter 199.45} {Vindo 211.31} {Já 128.48} {cau (syllaba) 43.13} {zou (syllaba) 214.84} {Transtorno 203.50} ponto cheguei ontem e {Não é possivel 167.44} {Começar 51.84} {Trabalhar. Trabalho 202.37}
+
+@169124 Bolama no. 3, day 12, 14.30 h (CX236/0053), Governador
+3 urgente peco V Exa {Auctorisar. Auctorisação 24.16} {Urgente 206.87} {Ida 117.50} {Secretario geral 188.50} por julgar {Essencial 94.56} ponto peco V Exa resposta imediata por {Paquete 158.40} estar vespera {Partida 159.53}
+
+@57271 Bolama no. 7, 17 March 1917 (CX219/0011), Governador
+7 primeiro oficial secretaria esta provincia nao quer trocar com o de Loanda ponto {Rendimento 180.83} circunscricao {B (lettra) 26.09} {ram (syllaba) 176.24} {es (syllaba) 90.56} {Um conto de réis 59.64} e {Trezentos 204.28} {Escudo 92.01} s alem vencimentos {Orçamento 155.81} ponto e bom {Clima 49.08} ponto {Auctorisar. Auctorisação 24.16} sobre {Secretario geral 188.50} chegou {Tarde 198.09} ponto concedi-lhe {Licença 135.07} {Registado 179.93} peco V Exa {Resposta 182.37} {Urgente 206.87} meu telegrama pedindo seis mil escudos ocupacao ilha Canhabaque
+
+@168974 Bolama no. 10, 20 March 1917 (CX235/0027), four sheets, Governador
+10 facto nao {Obrigar 153.02} {Gentio 110.64} canhambaque {Pagar. Paga 157.49} {Imposto 119.94} resultara outras ilhas bijagoz {Não 149.03} {Pagar. Paga 157.49} ao e {Depois 69.73} ainda outras regioes {Recusar. Recusa 179.02} / ao {Pagar. Paga 157.49} {Imposto 119.94} s ponto por mim pouco {Importar 119.82} d aqui {Dois 81.35} {Tres 204.20} mezes {Sahir 186.27}* quem vier {Soffrer. Soffrimento 193.33} consequencias ponto {Peor 162.02} e {Perder. Perda 162.25} excellente resultado {Dominio 81.59} completo {Guiné 226.05} ponto se {Minha 145.05} missao e {Pacificar. Pacificação 157.23} tambem {Não 149.03} {Devo 76.99} {Castigar. Castigo 42.62} funcionarios {Commetter 52.49} {Faltar. Falta 101.56} ponto {Operar. Operação 155.21} tao pouca importancia fallaria della V Exa se {Orçamento 155.81} tivesse verba {Operar. Operação 155.21} {Militar 144.76} como {Orçamento 155.81} 1915 a 1916 ponto {Pena 161.46} pequenas cousas administracao provincias {Depender 69.64} resolucoes {Governo 112.06} {Central 44.44} dificilmente {Póde 165.37} {Apreciar. Apreço 17.49} efeitos falta {Iniciativa 123.78} governadores ponto peco V Exa veja em {Ridiculo 183.76} {pru (syllaba) 173.08} {ri (syllaba) 183.64} {dos (syllaba) 81.78} {Guerreiro 113.70} ponto vejo influencia {Nefasto 149.96} {Governadôr 111.96} {Sequeira 190.07} ponto lavo {Minha 145.05} {Mão 140.65} ponto peco V Exa urgente resposta meu telegrama 112 sobre {Juiz 129.80} {Municipal 148.33} {Bissau 220.06}
+
+@57282 Bolama, cable no. 253, 13 April 1917 (CX219/0022), Governador
+{Suppondo 196.54} V Exa tenha {Difficuldade 77.96} nomar {Me 142.14} para [?6255?] (..) {Governo 112.06} {Macau 228.50} ou {Effectivo 82.96} {Guiné 226.05} ultima {Analysar. Analyse 13.52} ponto peco {Resposta 182.37} {Esta 94.61} {Via 210.45}
+
+@168411 correction telegram from Bolama (CX230/0059): "No 43/17 Ministro Colonias lisez apres 135ieme"
+indiquei {Retirar. Retiro 182.75} {Já 128.48} {Lisboa 227.94} {Via 210.45} dakar {Visto 212.20} so
+
+%168440 correction telegram from Bolama, day 23, stamped Lisbon March 1917 (CX230/0088): "9ieme texte lisez"; it repeats part of the telegram of 20 March
+resultara outras ilhas bijagos {Não 149.03} {Pagar. Paga 157.49} ao e {Depois 69.73} ainda outras regioes {Recusar. Recusa 179.02} / ao {Pagar. Paga 157.49} {Imposto 119.94} s ponto por mim pouco {Importar 119.82} d aqui {Dois 81.35} {Tres 204.20} mezes {Sahir 186.27} quem vier {Soffrer. Soffrimento 193.33} consequencias ponto {Peor 162.02} e {Perder. Perda 162.25} excellente resultado {Dominio 81.59} completo {Guiné 226.05} ponto se {Minha 145.05} missao stop nous repetons 14ieme {Pagar. Paga 157.49} ao 20ieme {Recusar. Recusa 179.02} / ao 22ieme {Imposto 119.94} / s
+
+%169170 service telegram from Bolama, stamped Lisbon 22 March 1917 (CX236/0099): "No 177/20 ... Ministro Colonias lisez depuis 19ieme ... bijagos ????? 49423"; too faint to add anything
