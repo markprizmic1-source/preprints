@@ -1,0 +1,61 @@
+# Reading, line for line. Spaces = my word division. {..} = signs with a value but no accepted word (unread).
+# [x] = one sign too many or wrong inside a word that is read (a slip of the clerk or of my eye).
+# CAPITALS = word signs (CHE, NON, PER, ET, VE = the addressee, "Vostra Excellentia"); LL = one sign for ll; ? = sign without a value.
+R5550 L01 cum dicti CHE vengono da questa impresa
+R5550 L02 de zenoa {eellsqua?r} CHE {afigo} ET {domea}
+R5550 L03 {rdono} correro quale vene sempre di
+R5550 L04 PER {uaa} diligentia in principio {cecual}
+R5550 L05 tra novitate pero io tengo per certo
+R5550 L06 CHE {porte} non {oui} partiti per f[i]are no
+R5550 L07 vitate di la macime per haverni tanti
+R5550 L08 altri indicii CHE ho scripto {?etaleu}
+R5550 L09 da praticha CHE eLLi NON li fano dubio PER CHE
+R5550 L10 NON reesca CHE la sia mo asceptata da lo
+R5550 L11 re e NON ne so altro se NON CHE temo CHE esend
+R5550 L12 o eLL stati nel venire da madama de {e}urb
+R5550 L13 ona co{LL}unicarli tuto eLLi gli {da} habi
+R5550 L14 no tirata CHE in tale {e} caso pochi di qua
+R5550 L15 li contradiriano sforzeromi i
+R5550 L16 nt[a]ndere queLLo ne seguira ET avisaro n{l} vo
+R5550 L17 lando ma VE per cosa del mondo in fare
+R5550 L18 le provisione CHE li parerano necesarie
+R5550 L19 {CHE} nomini me CHE io saria disfacto se que
+R5550 L20 sta praticha de esere segura CHE eLLi hano havu
+R5550 L21 to a dire el saria forza CHE eLLi haves{reo} guad
+R5550 L22 egnat{ci} miser obie{?}o o el governatore
+R5550 L23 a mio iudicio tuta vo[c]lta {CHE} ne so altro
+R5550 L24 ma penso ben CHE niuna altra cosa havese po
+R5550 L25 tuto fare cambiare lo oratore regio de
+R5550 L26 venire a VE da zenoa CHE se era invitato
+R5550 L27 se {CHE} qualche novo part[r]to {ds} CHE li fo dato
+R5550 P2L1 speranza pero VE provedera ET {iara} stare
+R5550 P2L2 advertito CHE in ogni modo se costoro n
+R5550 P2L3 on cambieno {u} natura etiam CHE l part
+R5550 P2L4 ito {digiacese} CHE doverano esre piu presti in
+R5550 P2L5 questo CHE in le altre cose macime a questi
+R5550 P2L6 tempi d inverno
+R5546 L1 io temo CHE le cose de questo re CHE l
+R5546 L2 habino ad esere questo ano si felice CHE que
+R5546 L3 LL del pasato el rivoltare de baroni d bertagn
+R5546 L4 fa CHE l zogo vinto ritornar CHE perdut[r]o {poccl}
+R5546 L5 e u[i]n altra nova CHE monsignore de libreto {sg}
+R5546 L6 {asarto} in {s}rtagna il CHE se sra CHE se {aeqma} s
+R5546 L7 ra de gran momento
+R5492 L01 {a} de la audiencia mi a {qcoco}
+R5492 L02 e {re} proceduta da {dgrsn}
+R5492 L03 {q} piacere per queste {cn}
+R5492 L04 {n} CHE {a} de le qu[u]ale sono cer
+R5492 L05 {a}to CHE per questi signori
+R5492 L06 sta dieta ne sono dicte
+R5492 L07 qLLe molte {oas} per e contra VE {l}
+R5492 L08 {ddo} del re de franza CHE {gorto}
+R5492 L09 e li {te} e de la presa de nantes fu {el}
+R5492 L10 {simo} secundo mi e dicto {debon}
+R5492 L11 {nco} CHE publicamente disi CHE VE have
+R5492 L12 va facto l homagi{?} al re de franza et
+R5492 L13 CHE li dava {dusrr} ducati
+R5492 L14 et obligata si mandar di qua {trosr?}
+R5492 L15 ad ogni sua richiesta in mo[c]o CHE {s}
+R5492 L16 potria dir quanta indignati
+R5492 L17 one et molestia ne {sii} presa
+R5492 L18 per uesta natione

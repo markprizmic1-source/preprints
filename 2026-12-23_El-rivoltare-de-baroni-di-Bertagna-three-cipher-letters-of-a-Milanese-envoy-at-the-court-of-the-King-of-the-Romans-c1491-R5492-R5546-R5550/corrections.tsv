@@ -1,0 +1,47 @@
+record	line	first_pass	corrected	basis
+R5550	L18	m/ f x/ o r/	m/ f r/ o r/	image
+R5550	L18	R/ x/ x 7	R/ x/ r 7	image
+R5550	L19	r n/ x/ t^c Q	r n/ r/ t^c Q	sense
+R5550	L20	H r x H d/	H r x h1 d/	sense
+R5550	L20	n/ m/ H D f f/	n/ m/ h1 D f f/	sense
+R5550	L20	r h D n/	r h1 D n/	sense
+R5550	L21	r/ h d/ f Q	r/ h1 d/ f Q	sense
+R5550	L24	m// 4 q/ n/ R/	m// 3 q/ n/ R/	sense
+R5550	L24	o D h D f/	o D h1 D f/	sense
+R5550	L27	+ f d/ ii y x H Q	+ f d/ ii Y x h1 Q	sense
+R5550	P2L1	6 8 Q 9 P m// T	6 8+ Q 9 P m// T	sense
+R5550	P2L3	P m/ 6 n/ -c	p m/ 6 n/ -c	sense
+R5550	P2L4	f 8 P Q o h/	f 8+ P Q o h/	sense
+R5550	P2L5	D y h/ w Q	D Y h/ w Q	sense
+R5550	P2L5	6 Q P o 6/ H	6 Q p o 6/ H	sense
+R5546	L1	R/ y P Q -c	R/ Y p Q -c	image
+R5546	L2	H d/ 3 r/ n/	h1 d/ 3 r/ n/	sense
+R5546	L3	y Q y 7 D o	y Q Y 7 D o	image
+R5546	L3	m/ 4/ y w r	m/ 4/ Y w r	image
+R5546	L3	y Q 4 D w m/	y Q 3 D w m/	sense
+R5546	L4	R/ 8 Q w y f	R/ 8+ Q w y f	image
+R5546	L5	n/ d/ y h/ P	n/ d/ Y h/ P	image
+R5492	L01	d/ 6/ y Q y D	d/ b/ y Q Y D	image
+R5492	L02	4/ 8 w PP	4/ 8+ w PP	image
+R5492	L02	h/ D x d/ 6 9 y 8 I o	h/ D X d/ 6 9 y 8 I o	image
+R5492	L03	+ 7 p 6/ r/	+ 7 p b/ r/	image
+R5492	L03	Q 8 4/ PP I	Q 8+ 4/ PP I	image
+R5492	L05	R/ 8 Q o+o w	R/ 8+ Q o+o w	sense
+R5492	L07	m// y h/ 6 4/	m// Y h/ 6 4/	sense
+R5492	L08	Q y w 6 4/	Q Y w 6 4/	sense
+R5492	L08	n/ R/ d/ R/ 8 m/	n/ R d/ R/ 8 m/	sense
+R5492	L09	Q y 9 4/ y b^o D 7	Q y 9 4/ Y b^o D 7	sense
+R5492	L11	o+o 4 x/ r -c	o+o 3 x/ r -c	sense
+R5492	L12	m/ y H 6/ m//	m/ Y h1 6/ m//	sense
+R5492	L12	n/ R/ d/ Q h/	n/ R d/ Q h/	sense
+R5492	L13	X f/ x/ p D	X f/ x p D	sense
+R5492	L14	m/ 4 y r/ 6 s	m/ 3 Y r/ 6 s	sense
+R5492	L15	x H r Q o	x h1 r Q o	sense
+R5492	L16	8 m/ H p w	8+ m/ H p w	sense
+R5492	L18	8 Q I PP	8+ Q I PP	sense
+R5550	L07	q/ w H D f/	q/ w h1 D f/	sense
+R5550	L26	ii R/ o+o q/ n/ 6 m/ D	ii R o+o q/ n/ 6 m/ D	sense
+R5492	L05	PP x 4 r/	PP r 4 r/	sense
+R5492	L06	PP P 4/ 4	PP p 4/ 4	image
+R5492	L04	d/ y 4/ 4 6	d/ Y 4/ 4 6	image
+R5492	L11	R/ T h D f	R/ T h1 D f	sense

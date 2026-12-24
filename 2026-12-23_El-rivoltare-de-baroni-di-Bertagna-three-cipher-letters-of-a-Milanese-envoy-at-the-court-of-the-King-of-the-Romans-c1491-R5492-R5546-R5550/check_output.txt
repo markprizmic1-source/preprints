@@ -1,0 +1,7 @@
+decode equals reading on every line: True
+R5550: signs 1055, nulls 59, value-bearing 996, in read words 916 (92.0%), of these slips 4 (strict 91.6%), unread 80, without value 3
+R5546: signs 248, nulls 35, value-bearing 213, in read words 194 (91.1%), of these slips 2 (strict 90.1%), unread 19, without value 0
+R5492: signs 487, nulls 82, value-bearing 405, in read words 342 (84.4%), of these slips 2 (strict 84.0%), unread 63, without value 2
+all: signs 1790, nulls 176, value-bearing 1614, in read words 1452 (90.0%), of these slips 8 (strict 89.5%), unread 162
+sign forms: 62 | lines: 58
+corrected labels: 46 | from the image: 14 | from the sense only: 32
