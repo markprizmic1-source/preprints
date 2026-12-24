@@ -1,0 +1,7 @@
+cipher signs: 412 in lines 4-17; sign labels: 119
+labels without a value: 18 (18 signs)
+labels by source: - 18, C 3, K 59, L 39
+hand reading: 72 words; signs in sure words 132 (32.0%); in probable words 92 (22.3%); together 224 (54.4%)
+  of the probable signs, 37 are in words that need a sign changed (marked P*)
+mechanical cut (rule A): 340 signs (82.5%) fall in list words; 202 (49.0%) in words of 5 letters or more
+all checks passed

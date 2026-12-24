@@ -1,0 +1,122 @@
+# Sign values used for R3762. sign: my label. values: allowed values, | between alternatives. source: K = Gabbrielli's key 4 (DECODE R5690), read by me;
+#   L = found or chosen in this letter (not, or not in this form, in my reading of the key); C = code word, value from context; - = no value. uses: occurrences in lines 4-17.
+sign	values	source	uses
++6		-	1
+-.	o	K	6
+-;	sa	K	4
+-o	bit	K	2
+-o-		-	1
+-u	ra	K	3
+.L.	ce	L	5
+.i.	ru	K	1
+/	t	L	6
+1	t	L	1
+10	por	K	1
+2+	m	L	1
+2p	bis	K	2
+3	u|i	K	8
+4	ad	K	3
+6	o	L	1
+6b	re	L	8
+6b°	re	L	1
+7	e	K	7
+8	quam	K	2
+9	n|u|c	K	21
+99	h	K	3
+=	sus	L	3
+BOY	tu|te|tur	K	10
+Bz	ni|le	L	2
+Delta	ma	K	3
+H	ca	K	3
+Hf	cri	L	1
+Ibeam	bus	K	1
+L	t	L	3
+LXVIIJ	tur	K	2
+Q	e	K	1
+Q9	m	K	11
+Q9°		-	1
+S	a|fi	L	3
+Sla	papa|pape|papam	K	1
+Sx		-	1
+S°	ti	K	10
+X4	su|si	L	12
+X4s		-	1
+XL	mus	L	13
+XLf		-	1
+XOY		-	1
+XX	qua	L	1
+XXB		-	1
+XXom	est	K	1
+a	a	L	4
+a.	nus	K	1
+aa	na	L	1
+aa°	for	K	1
+arc	bes	L	1
+b3	le	K	8
+beta	rit	K	2
+blot	par	L	1
+box	b	K	1
+c	c	L	2
+cc	pa	K	2
+ciot	ne	K	3
+cul	de	K	12
+d8	o|u	L	19
+dd	ua	L	1
+div	sa	L	2
+div6		-	1
+dla	dictus|dicti|dicto|dictum	K	3
+dlaf	dominus|domini|domino|dominum	C	3
+dlal	sanctissimus|sanctissimi|sanctissimo	C	2
+dv	u	K	1
+e	e	L	4
+f	da	K	1
+f-	res	L	2
+ff	pe	K	1
+fiz		-	1
+flag	florentini|florentinos|florentinis|florentinorum	K	2
+flak	noster|nostri|nostris|nostro|nostre|nostrum	C	5
+fuf		-	1
+f°	ui	K	4
+g+	po	K	3
+g-	g	K	6
+gul		-	1
+h	i	K	10
+hec	ten	K	3
+i	i	L	1
+ib	uel	L	1
+iii	a	K	9
+in	in	L	1
+inf		-	1
+inf.	ter	L	3
+k	re|i	K	7
+kn	pere	L	1
+lam		-	1
+liij	con	L	1
+ll	r	K	6
+lu	lu	K	3
+m3		-	1
+n	n	L	1
+n.	que	K	5
+o	et	K	6
+o+	cer	L	2
+o-	am	L	1
+oo	d	K	11
+ooo	re	L	1
+p-	ci	L	1
+pf	ex	L	1
+phi	m	K	1
+pp	a	K	3
+ppp	be|a	K	5
+ps	s	K	24
+rc	p	K	1
+rc-	per	K	4
+sel	pro	K	2
+si		-	1
+ter	no	K	3
+ti		-	1
+u	f	K	1
+w	q	K	1
+x/	cum|se	L	2
+xxp		-	1
+y	es|in	K	6
+÷	o	L	1
