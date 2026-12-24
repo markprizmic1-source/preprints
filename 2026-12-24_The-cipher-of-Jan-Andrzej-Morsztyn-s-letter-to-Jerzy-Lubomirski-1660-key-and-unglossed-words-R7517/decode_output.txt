@@ -1,0 +1,14 @@
+P1.1 {Powiadał mi} KRÓLOWA {że go przestrzegał} [45o] {, że wielka dzieie się} f a c ti a prze ci w ko
+P1.2 [37o] · · {Co umiałbym ia rozmaicie tłumaczyć ... Generaliter zawsze}
+P1.3 c no · · ta ma · {Nieprzyiaciół, kiedy nie iest ad mores saeculi: a particulariter}
+P1.4 · [24o] y [77-] y [76-] [21o] y [84o] y [64-] y [15o] y [63-]
+P1.5 [85o] a c h ę t ni {WMMM Panu czynią Conclusią. Remedia na to-}
+P3.1 {by bydź mogły. Naprzod} di s si mu la re cu m [77-] · {tantisper}
+P3.2 {asz} ma g nu m co n si li u m {doydzie, którym wszytkie rzeczy}
+P3.3 {gruntownie solidabuntur, alias} o n mu si pa r te s [64-] se q
+P3.4 u i {nas pomieszać, y mieć bez pochyby} po sobie kro la {Czego potym nikt na świecie nie utrzyma. Druga Napisać List iakiszkolwiek choć z no-}
+P3.5 {winami do} · · · [63-] · {, bo tego bardzo pragnie, y mówił ze mną} [85o] {, że lubo nic takiego nie masz, przecię tego dla Ludzi życzy. Iezli WMMM Pan}
+P3.6 {nie uczynisz} sobie g wa l tu ni e s lu bu i ę y za KRÓLOWA bo to {będzie}
+P3.7 {Nieprzyiaciel} k to i e y za mi s li prze r wi {Iako Wierny Sługa WMMM Pana ...}
+115 {'read': 89, 'name code, not read': 15, 'null': 11}
+Counter({'77-': 2, '64-': 2, '63-': 2, '85o': 2, '45o': 1, '37o': 1, '24o': 1, '76-': 1, '21o': 1, '84o': 1, '15o': 1})

@@ -1,0 +1,40 @@
+groups 115 nulls 11 name codes unread 15 read 89
+distinct unread name codes ['15o', '21o', '24o', '37o', '45o', '63-', '64-', '76-', '77-', '84o', '85o']
+words 52 read 37 unread 15 read and glossed at the time 19 read, no gloss 18
+P1.1 KRÓLOWA = Krolowa -
+P1.1 factia = factia -
+P1.1 przeciwko = przeciwko -
+P1.3 cnota = cnota -
+P1.3 ma = ma -
+P1.4 y = y -
+P1.4 y = y -
+P1.4 y = y -
+P1.4 y = y -
+P1.4 y = y -
+P1.4 y = y -
+P1.5 a = a g
+P1.5 chętni = chętni g
+P3.1 dissimulare = dissimulare -
+P3.1 cum = cum -
+P3.2 magnum = magnum g
+P3.2 consilium = consilium g
+P3.3 on = on g
+P3.3 musi = musi g
+P3.3 partes = partes g
+P3.3 sequi = sequi -
+P3.4 po = po -
+P3.4 sobie = sobie -
+P3.4 krola = krola -
+P3.6 sobie = sobie -
+P3.6 gwaltu = gwałtu g
+P3.6 nie = nie g
+P3.6 slubuię = ślubuię g
+P3.6 y = y g
+P3.6 za = za g
+P3.6 KRÓLOWA = Krolową g
+P3.6 bo = bo g
+P3.6 to = to g
+P3.7 kto = kto g
+P3.7 iey = iey g
+P3.7 zamisli = zamysły g
+P3.7 przerwi = przerwie g

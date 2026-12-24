@@ -1,0 +1,15 @@
+# DECODE R7517, ASang teka 247/13 (first item), Jan Andrzej Morsztyn to Jerzy Lubomirski. Image P1 = first page, P3 = second written page.
+# One token = one pair of digits with its mark: 57" = two dots above, 08- = bar above, 25o = ring above, no mark = plain.
+# {..} clear text around the run (shortened); G: = the faint gloss of the time written over/under the pairs, as far as it can be seen.
+P1.1 | {Powiadał mi} 25o {że go przestrzegał} 45o {, że wielka dzieie się} 55 22 25 21- 48 90" 22" 70 42"
+P1.2 | 37o 20 13 {Co umiałbym ia rozmaicie tłumaczyć ... Generaliter zawsze}
+P1.3 | 51 71" 02 15 19- 57" 20 {Nieprzyiaciół, kiedy nie iest ad mores saeculi: a particulariter}
+P1.4 | 07 24o 46 77- 72 76- 21o 98 84o 72 64- 46 15o 98 63-
+P1.5 | 85o 74 77 31 28 42 70" {WMMM Panu czynią Conclusią. Remedia na to-}
+P3.1 | {by bydź mogły. Naprzod} 32" 41 08- 61" 52" 96" 24" 35 77- 18 {tantisper}
+P3.2 | {asz} 57" 30 72" 35 23" 62 08- 54" 43 87 {doydzie, którym wszytkie rzeczy}
+P3.3 | {gruntownie solidabuntur, alias} 37 88 61" 08- 79" 40 20- 41 64- 07- 39
+P3.4 | 69 32 {nas pomieszać, y mieć bez pochyby} 82" 16- 47" 52" {Czego potym nikt na świecie nie utrzyma. Druga Napisać List iakiszkolwiek choć z no-}
+P3.5 | {winami do} 12 21 09 63- 12 {, bo tego bardzo pragnie, y mówił ze mną} 85o {, że lubo nic takiego nie masz, przecię tego dla Ludzi życzy. Iezli WMMM Pan}
+P3.6 | {nie uczynisz} 16- 30 36- 34 23- 70" 27 41 56" 07" 58 54 72 48- 25o 06" 22- {będzie}
+P3.7 | {Nieprzyiaciel} 33 22- 32 53 46 48- 59" 67 54" 90" 40 38- {Iako Wierny Sługa WMMM Pana ...}
