@@ -1,0 +1,11 @@
+| no. 1 | 113 | 89 (78.8%) | 17 | 7 | 106 (93.8%) |
+| no. 3 | 130 | 104 (80.0%) | 17 | 9 | 121 (93.1%) |
+| no. 4 | 240 | 178 (74.2%) | 46 | 16 | 224 (93.3%) |
+| no. 5 | 201 | 182 (90.5%) | 14 | 5 | 196 (97.5%) |
+| no. 6 | 240 | 172 (71.7%) | 51 | 17 | 223 (92.9%) |
+| no. 7 | 151 | 135 (89.4%) | 12 | 4 | 147 (97.4%) |
+| all six | 1075 | 860 (80.0%) | 157 | 58 | 1017 (94.6%) |
+longhand groups inside the text, not counted: 43
+without small words: 713 of 771 (92.5%)
+table rows missing from paper.md: none
+context marks in the printed text: 157 of 157

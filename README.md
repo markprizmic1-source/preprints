@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (98)](#historical-cryptography-98) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (99)](#historical-cryptography-99) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (98)
+## Historical cryptography (99)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -135,6 +135,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-24 | "O inimigo concentra-se em Orense": five code telegrams to the Portuguese Minister of the Interior, June 1911, read with the Diccionario Cryptographico of 1890 and a recovered page rule (Museu da Presidência da República, Arquivo António José de Almeida, CX213, records 56784, 56790, 56791, 56795, 56799; the book was identified by joaocpst-code, the page rule of June 1911 is new; 113 of 118 code groups read, 96%; one reader; five groups open, four of them probable slips of the senders; the rule is empirical and its three stretches of page numbers are unexplained; the persons named are not identified elsewhere; print not searched; no DOI) | [`2026-12-24_O-inimigo-concentra-se-em-Orense-five-code-telegrams-of-June-1911-read-with-the-Diccionario-Cryptographico-MPR-CX213`](2026-12-24_O-inimigo-concentra-se-em-Orense-five-code-telegrams-of-June-1911-read-with-the-Diccionario-Cryptographico-MPR-CX213) |
 | 2026-12-24 | "Sine omni strepitu": two cipher letters of Mihály Teleki on arms for the Hungarian exiles, November 1677, one in Hungarian and one in Latin, read against each other (Teleki letter book, nos. 273 and 274; DECODE R4826 and R4827; 279 of 283 and 227 of 252 letters in read words; an unknown pencil hand had glossed part of both; one reader) | [10.5281/zenodo.25615165](https://doi.org/10.5281/zenodo.25615165) | [`2026-12-24_Sine-omni-strepitu-two-cipher-letters-of-Mihaly-Teleki-on-arms-for-the-Hungarian-exiles-November-1677-R4826-R4827`](2026-12-24_Sine-omni-strepitu-two-cipher-letters-of-Mihaly-Teleki-on-arms-for-the-Hungarian-exiles-November-1677-R4826-R4827) |
 | 2026-12-24 | "Kubini has gone blind": four cipher letters from Mihály Teleki's letter book, November 1677 (nos. 221, 236, 242 and 258; DECODE R4821 to R4824; 405 of 424, 103 of 116, 18 of 18 and 555 of 616 letters in read words; two keys, the one of no. 236 solved from the text alone; nos. 221 and 258 partly glossed by an unknown pencil hand; one reader) | [10.5281/zenodo.25615167](https://doi.org/10.5281/zenodo.25615167) | [`2026-12-24_Kubini-has-gone-blind-four-cipher-letters-from-Mihaly-Teleki-s-letter-book-November-1677-R4821-R4824`](2026-12-24_Kubini-has-gone-blind-four-cipher-letters-from-Mihaly-Teleki-s-letter-book-November-1677-R4821-R4824) |
+| 2026-12-24 | "Voilà mon fils": shorthand notes on six postcards of the Monument à la République, Paris, read for the first time (DECODE records 3477 to 3482; companion to the paper on records 3483 to 3487; French shorthand in the published Prévost-Delaunay system, so a reading and not the breaking of a cipher; 1,017 of 1,075 shorthand groups, 94.6%, of which 860 firm and 157 from the context, 58 not read; one reader, no blind second reading; no printed source found; no DOI yet) | [`2026-12-24_Voila-mon-fils-shorthand-notes-on-six-postcards-of-the-Monument-a-la-Republique-R3477-R3482`](2026-12-24_Voila-mon-fils-shorthand-notes-on-six-postcards-of-the-Monument-a-la-Republique-R3477-R3482) |
 
 ## Astronomy (2)
 
