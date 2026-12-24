@@ -1,0 +1,9 @@
+00	Nancy
+H	Mon | cher | Edmond
+01	[f/v + blot] | {en} | main | votre | lettre | dont
+02	je | vous | remercie | c'est
+03	compris | je | vous | attendrai
+04	dimanche | prochain | {au} | {revoir}
+05	sans | rien | de | {nouveau}
+06	bien | à | vous
+07	Maurice

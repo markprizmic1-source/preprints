@@ -1,0 +1,14 @@
+H	Mademoiselle | et | bien | aimée | Marthe
+01	J'ai | bien | reçu | votre | charmante | carte | vue | et | vous
+02	en | remercie | je | regrette | de n'avoir | {ce} | {mois}
+03	dimanche | à | Écaussinnes | {ayant} | du | monde | chez | moi
+04	et | ne | pouvant | m'absenter | j'espère | bien | que
+05	le | dimanche | suivant | j'aurai | le | plaisir | de vous | voir
+06	j'espère | ainsi | que | je | n'aurai | plus | cette | fois
+07	à | vous | rappeler | de | m'écrire | et | que
+08	je | recevrai | de vos | nouvelles | dans | le | courant | de la
+09	semaine | prochaine
+10	{Recevez} | dans | l'attente | Mademoiselle | et | bien | {gentille} | Marthe
+11	l'expression | de mes | sentiments | les | plus | respectueux
+12	votre | tout | dévoué
+13	{à} | dimanche

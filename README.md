@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (100)](#historical-cryptography-100) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (102)](#historical-cryptography-102) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (100)
+## Historical cryptography (102)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -124,6 +124,8 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-24 | "I would not fear for you from these": the cipher words in János Kemény's letter from Tatar captivity to Simon Kemény, 11 June 1658 (Romanian National Archives, Cluj, Kemény XIX/1628; DECODE R4933) (89 of 92 cipher words, 96.7%: 82 sure, 7 probable, 3 doubtful; the key is not new: printed with examples by Szilágyi in 1882; one reader; the clear text is not edited; the 1980 edition and Révay 1974 were not seen) | [10.5281/zenodo.25615151](https://doi.org/10.5281/zenodo.25615151) | [`2026-12-24_I-would-not-fear-for-you-from-these-Janos-Kemeny-to-Simon-Kemeny-from-captivity-1658-R4933`](2026-12-24_I-would-not-fear-for-you-from-these-Janos-Kemeny-to-Simon-Kemeny-from-captivity-1658-R4933) |
 | 2026-12-24 | "Your sorrowful letter of the 9th": Zsigmond Rákóczi's part-cipher letter to his envoys in Poland, 9 October 1648, with its key, its date and its printed answer (Romanian National Archives, Cluj, Keresdi Bethlen 15-05; DECODE R4941) (481 of 485 cipher letters, 99.2%; not a first decipherment: the record holds one in another hand; key printed by Szilágyi in 1882 and recovered by CypherSolver from a sister letter; new are the counted text and the link to the envoys' printed answer; one reader) | [10.5281/zenodo.25615153](https://doi.org/10.5281/zenodo.25615153) | [`2026-12-24_Your-sorrowful-letter-of-the-9th-Zsigmond-Rakoczi-to-his-envoys-in-Poland-1648-R4941`](2026-12-24_Your-sorrowful-letter-of-the-9th-Zsigmond-Rakoczi-to-his-envoys-in-Poland-1648-R4941) |
 | 2026-12-24 | "Voilà mon fils": shorthand notes on six postcards of the Monument à la République, Paris, read for the first time (DECODE records 3477 to 3482; companion to the paper on records 3483 to 3487; French shorthand in the published Prévost-Delaunay system, so a reading and not the breaking of a cipher; 1,017 of 1,075 shorthand groups, 94.6%, of which 860 firm and 157 from the context, 58 not read; one reader, no blind second reading; no printed source found) | [10.5281/zenodo.25615218](https://doi.org/10.5281/zenodo.25615218) | [`2026-12-24_Voila-mon-fils-shorthand-notes-on-six-postcards-of-the-Monument-a-la-Republique-R3477-R3482`](2026-12-24_Voila-mon-fils-shorthand-notes-on-six-postcards-of-the-Monument-a-la-Republique-R3477-R3482) |
+| 2026-12-24 | "Un souvenir doux ou amer": three shorthand postcards to the schoolteacher Marthe Poulain, Hainaut, September and October 1910, read for the first time (DECODE records 3138, 3190 and 3191; French shorthand in the published Prévost-Delaunay system, so a reading and not the breaking of a cipher; 474 of 487 shorthand groups, 97.3%, of which 390 firm and 84 doubtful, 13 not read; the third card's sense is not secure throughout; the postmarks give 1910, not 1919 and 1920; one reader, no blind second reading) | DOI to follow | [`2026-12-24_Un-souvenir-doux-ou-amer-three-shorthand-postcards-to-Marthe-Poulain-1910-R3138-R3190-R3191`](2026-12-24_Un-souvenir-doux-ou-amer-three-shorthand-postcards-to-Marthe-Poulain-1910-R3138-R3190-R3191) |
+| 2026-12-24 | "Je vous attendrai dimanche prochain": a shorthand postcard from Nancy to a soldier at Toul, 7 March 1903, read for the first time (DECODE record 3299; French shorthand in the published system of Aimé Paris, so a reading and not the breaking of a cipher; 29 of 30 shorthand groups, 96.7%, of which 25 firm and 4 doubtful, 1 not read; one reader, no blind second reading) | DOI to follow | [`2026-12-24_Je-vous-attendrai-dimanche-prochain-shorthand-postcard-Nancy-to-Toul-1903-R3299`](2026-12-24_Je-vous-attendrai-dimanche-prochain-shorthand-postcard-Nancy-to-Toul-1903-R3299) |
 
 ### On GitHub only (not on Zenodo)
 

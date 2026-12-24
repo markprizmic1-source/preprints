@@ -1,0 +1,7 @@
+R3138: groups 130, firm 105 (80.8%), doubtful 24, not read 1, read 129 (99.2%)
+R3138 without the P.S.: groups 91, firm 78 (85.7%), doubtful 12, not read 1, read 90 (98.9%)
+R3190: groups 88, firm 82 (93.2%), doubtful 6, not read 0, read 88 (100.0%)
+R3191: groups 269, firm 203 (75.5%), doubtful 54, not read 12, read 257 (95.5%)
+all three: groups 487, firm 390 (80.1%), doubtful 84, not read 13, read 474 (97.3%)
+24 September 1910: Saturday
+paper.md agrees with the readings

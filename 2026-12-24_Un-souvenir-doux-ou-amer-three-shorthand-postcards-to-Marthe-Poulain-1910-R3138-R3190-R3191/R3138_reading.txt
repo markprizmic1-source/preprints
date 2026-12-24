@@ -1,0 +1,16 @@
+00	Braine | le | Comte | septembre
+H	Mademoiselle | Marthe
+01	{sera} | {un} | souvenir | doux | ou | amer | {égard}
+02	vous | seule | Marthe | en | décidera | je me | résigne | à | l'attente
+03	et | bien | Mademoiselle | Marthe | vous | m'avez | cependant | promis | de
+04	m'écrire | et | j'attends | en | vain | pourquoi | {du} | vous | {éternisez}
+05	vous | allons | Marthe | un | bon | mouvement | je | serai
+06	{très} | heureux | {de vous} | lire | {vivement} | à | présent | quand
+07	et | où | je | pourrai | {car} | vous | rencontrer | car
+08	je m'attends | mais | ravi | à | {votre} | coin | vous | me | [per..r]
+09	mon | style | décousu | j'attends | votre | {missive} | par | {y}
+10	et | dans | l'attente | je | reste | Mademoiselle | Marthe | votre | tout | dévoué
+P1	quand | pourrai | je | {du} | {empli} | {ces} | {bien}
+P2	{comme} | {du} | {tellement} | et | {commandez} | moi | à | {carte}
+P3	par | ce | doux | mot | moi | chère | Marthe
+P4	que | tu | {ne m'as} | pas | écrit | Marthe | je | {connais} | une | chose | ce | que | tu | {n'aimes} | pas | beaucoup | n'est-ce pas
