@@ -1,0 +1,18 @@
+P1a1 32 31 kivankozikrakocsifeiedelemembere | kivankozik rakoczi fejedelem embere
+P1a2 23 23 pompavalhanemcsaktitkon | pompaval hanem csak titkon
+P1a3 17 17 arnotokmoldvafeli | arnotok moldva feli
+P1a4 18 18 ioionazazembertitk | jojon az az ember titk
+P1b1 23 23 szembeiuttatafovezirrel | szembe juttat a fo vezirrel
+P1b2 34 34 titkonannalinsinuallyamagatelsoben | titkon annal insinuallya magat elsoben
+P1c 12 12 arnotdolgais | arnot dolga is
+P2a 29 29 talisqualiscorespondentiaknak | talis qualis corespondentiaknak
+P2b1 28 28 szegedetvagyaradotmegszalana | szegedet vagy aradot megszalana
+P2b2 26 26 munitiovalsegiteneivagysem | munitioval segitene i vagy sem
+P2b3 34 34 olytitkosmodalitasthogyanemetmegne | oly titkos modalitast hogy a nemet megne
+P2b4 12 12 tudgyaigenis | tudgya igenis
+P3a 7 7 omeraga | omer aga
+P3b 33 32 nakmegirtukinterimisimunkalodgyik | nak megirtuk interim is munkalodgyik
+P3c 16 16 leaveziredgyikun | le a vezir edgyikun
+P3d 20 20 kotconstantinapolban | kot constantinapolban
+signs 364 explained 362 99.5 blots/marks 2
+[('q', 44), ('t', 38), ('n', 35), ('B', 29), ('a', 29), ('d', 27), ('N', 19), ('s', 18), ('c', 18), ('i', 18), ('F', 15), ('m', 13), ('b', 10), ('D', 8), ('M', 8), ('A', 8), ('x', 8), ('p', 5), ('e', 4), ('w', 4), ('g', 3), ('y', 2), ('9', 1)] 23

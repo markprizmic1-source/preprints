@@ -1,0 +1,13 @@
+1 39 39 emberimodonsemmiremensegarurunkeletehez 
+2 6 6 dolgot 
+3 45 44 inhoccasumitelbiztatnakhamegisbiztatnaklattya <> inhoccasumivelbiztatnakhamegisbiztatnaklattya
+4 26 26 iofundamentomotlassonhozza 
+5 93 92 testamentombannismeghadtalegyenmindensegitsegelbattyamuramdeazallapatokmintlesznekistentudgya <> testamentombannismeghhadtalegyenmindensegitsegelbattyamuramdeazallapatokmintleszekistentudgya
+6 49 49 igenconsideratekelczelekednibattyamuramaffectusat 
+7 80 79 inhoccasuhogytobspenztkuldhessdnkmostninczmodhanemonnatmarinformatiottevenbiztat <> inhoccasuhogytobspenztkuldhessunkmostninczmodhanemonnatmarinformatiottevenbiztat
+8 28 27 plenipotentiatiamegkuldottem <> plenipotentiatimmegkuldottem
+9 33 33 okossagarahozzamvaloioakarattyara 
+10 16 16 nememlekezhettem 
+11 47 47 plenipotentiaraigirhethatvanvagytzazezertallers 
+12 23 23 rebusconfectismegleszen 
+cipher letters 485 agree 481 99.2%
