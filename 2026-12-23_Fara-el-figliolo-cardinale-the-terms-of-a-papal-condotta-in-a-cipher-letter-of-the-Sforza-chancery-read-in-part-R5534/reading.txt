@@ -1,0 +1,30 @@
+# Reading of R5534, line for line. Spaces = my word division. {...} = words written in clear in the letter.
+# <...> = cipher signs that have values but give no accepted word (unread). [x] = one sign too many or wrong inside a word that is read.
+# PAPA = the word sign written like "qui"; PER = a word sign; ? = a sign without a value.
+L01 <i??>heri sera gionsero qua mesre rainero e arimin[n] et ugo
+L02 lino da bologna venuti <iautiduilai> <mer> per <euiaso> {ho potuto in-}
+L03 {-tendere hano reportato e refferito} al PAPA che <i?d> dicono non vole PER <eu?>
+L04 <ere> {quelli loro} che diano licencia al mene che l <tadrire> no in
+L05 loco {alchuno & cosi essendo deinde} <actati> con l <?meeso> {li ha resposto}
+L06 che <i> lui he in liberta e <i> che le conten[i] <co> venire a ser
+L07 vire lo {qui ma voleva} che l PAPA li lasese d[p] provisione
+L08 ad minus nonanta millia ducati l anno e lo conduce <ne> p[p]r dui
+L09 anni e in tandem <uarehlmacieno> concluso <oedmar> li ducati se[a]
+L10 nta milia l anno e la conduta per dui anni e <in> vole d[p] [b]resenti pr
+L11 ima se [u]arti [l]a li logiamenti ducati trenta milia et gion
+L12 to a cesena vole <hienu> siano dati dece milia et con que
+L13 sti {par prometta} le condursi {suso} la impre[a]a con set<?>ecento
+L14 homene d armi e [c]alestreri cento a cavalo {& del tributo se ne}
+L15 {venete} al PAPA {Item par che'l dicto} mesere rainero {li habi dato}
+L16 speran[a]a che diportandosi viril[r]mente {como sempre ha}
+L17 <u?ce> l PAPA fara el figliolo cardinale {& dara} a lui et
+L18 a li e altri <aoil> [t]iglioli stato PER {modo} se haverano
+L19 a contentare {et con questo} concl[f]usione sonno venuti di qua
+L20 et mesere <oaieno> con lo compagno sopraesedeno a ravena
+P2L1 insinno che per uno ca[i]alaro haverano l ultima resolu
+P2L2 tione dal PAPA sopra le [b]rdict<?>e co[l]e {alle qual par per quanto}
+P2L3 {sento} dicto PAPA se a[l]erisca {assay}
+P2L4 {Similiter s'e sento} che l PAPA deli[c]erata <re> una bol<?>a de [u]ri
+P2L5 vatione del regno contra lo {piu et imponere} gravisime
+P2L6 censure contra qualu[d]cha li [b]restase favore <en>
+P2L7 aiut<p> {De quello ne succedera ne avisaro la Ill.ma S. V.}

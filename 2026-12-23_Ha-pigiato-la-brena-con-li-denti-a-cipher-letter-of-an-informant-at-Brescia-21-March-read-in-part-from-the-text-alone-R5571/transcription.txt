@@ -1,0 +1,38 @@
+# R5571 second transcription, 1.75x, thirds of a line, 23 Dec 2026 late. New labels: 7 plain (e), F footed 7 (o), Z zigzag (u/v). '.' a lone dot. Others as v1.
+L01 10 7o q 7 -. iT ] Z Z 6 F - % K 7~ 3 6 % ~ T // = 9 7o = F = P 7o LL L~ o+o E 3 7~ - // = # P 9 // | 7 10 % Z LL
+L02 6 // A % o+o // oo - LL 10 7o ] 7o | K . LL iT % 6 // 2 9 Lo % | // iT 7o o+o -- =3 // 10 % 10 % Z K 6 P 9 q % 6 // 3 // | LL
+L03 2o # 7 q ] ) q % 6 // % 2 q E ) % = A F Z // o+o ||| | ] K 7o ) - // % 6 // % Z LL 3 = 6 7 2 9 6 // - Z % | 7 = 6 ]
+L04 A E 8 Lo F 9 K iT 7 A ] q = A 7 A =3 P P = A P ~ B 9 % q 2 - 6 // 6 7 = Z 6 7o 3 7 iT q
+L05 7 ]. 6 F Z ] 3 % q -. 8 = iT 6 7o [ 7 | 7o = 3 6 q = o+o // 7o L~ [ B 3 % q 2 LL 2 9 6 7 = 6 F A q 7 Z % L~
+L06 [ F Lo ] - 2 7 q P ~ Lo -. Z 7 % B K 7 6 iT q LL 3 7 o+o 3 % q -. T F = = 2 6 ] iT Z q % 2 =3 o+o F
+L07 iT % = [ F oo - o+o iT 7o 9 -. A LL 8 - F 3 iT q // Z P 6 // Lo % | // iT 7o ] ]. 7 q 6 F q 7 iT 7o q A = 6 //
+L08 M // [ 7 - | 7 = 6 7 2 - zz 7 = 3 % = A 7o A 7 [ LL oo 7 7 - Z 7 q F | % - Z // 2 9 iT Lo K A 7 B 3
+L09 // T 7 = - ] iT 7o 3 ] 3 7o = F | -. 3 % 6 7 6 q % = 3 Z // Lo 7 2 - |o # // 2 ] 8 // = | 7o Lo - B oo - iT 7o 3 %
+L10 3 7 -. 6 q // T Z // 3 ] % - % ) q = 6 LL = A 7 [ // 7o 2 - % - % ) q = = T 7 = // Z 7o Lo ] = 6 P % 10 % -
+L11 % A Z o+o 9 % 2 9 - // 2 7o |. K - LL B ~ A P | 7 = F ~ 2 F = 7o 2 = 3 -. q 7 iT 7o 3 // // L~ Lo % Z 7 = // q ]
+L12 ~ B ] - 8 // ) - // 7o Lo F ] 3 F # E = 7 % |. ] 6 // o+o 7o 3 F 2 ooo 10 % K 7 q -. |. // 9 // % 6 F - % T q 7
+L13 = % 2 9 =3 - // A 7 = 6 LL E - Z 7o q -. # // K ] q E -. 3 Z 7o L~ 7o [ Z =3 9 Z 7 // K = ) 7 L~ A 7o % =
+L14 iT F q % o+o 8 // = | F ] - 3 7 = 6 E o+o ) - // 7 A E - ] Z 7 Lo F 3 // 7 -. 3 % LL P = 8 - % ] 7o q 6 7 2
+L15 ) - // = 7 A ] 8 - 7 o+o iT q 7 A ] Z % = F 7 3 ? 7 q # ] E - 6 Z 6 F % - ) F Z 7 q = 7o A 7 - 3 6 -. 6
+L16 F B 3 7 6 =3 q 7o K % = 7o | -. - 2 9 6 7 = 6 // Z 7 A E = A 7o 3 ] 2 - F 3 2 7o = K 6 // 2 - 7 3 ] q E 8 % iT
+L17 o+o F |. 7o ] 10 % iT # q = A P M % iT 6 LL 3 F // = // ooo = // % 3 2 P iT 6 % q -. = 7o P = 6 7 | 2 7o =3 ]. //
+L18 q iT % 8 - 7o 3 iT q // Z = P K E [ ] 7 // -. % # LL 3 = q ] 8 - 7o # Z F - 7 M % q 7 oooo ~ 6 % =
+L19 6 7 Z ] = 6 E ooo = 6 7 ] - 8 -. 7~ = P A LL A // iT F o+o - ~ 3 7 3 -. ] E = 7 Z ] q F B - A -.
+L20 ooo Lo B A // = -. q LL 2 3 iT q // Z ] 7o V = # P [ LL 2 A = 2 7o iT 10 // A LL = -. q // ||| 8 - F
+L21 Z 7o ) - // -. 8 % q 7 3 F = 7o # = q LL E 7~ // = LL 7o = 7 iT 10 // A P ] 7 o+o - q 7o | 2 % q -. 2 9 6
+L22 q = L~ // - % = F 2 8 3 =3 6 7o ~ 2 -. q 7 K LL q LL 3 P | // - 7 -. | 7o - 6 LL ~ | 7o - 6 P q -. 3 F
+L23 = # ] iT 10 // [ LL iT P 3 LL M = ~ % -. ) Z q = 3 7 10 = A % - iT % = 6 7o A 7 - % ~ B 3 7 # 7o iT //
+L24 8 ] q -. o+o - 3 ] M % 2 q F Z // 3 LL 7o = - 6 // 2 - 8 % = 6 = q // ] -. 3 % // 2 - 3 F 3 2 % Z -. = ) 3 7
+L25 = 6 ] A -. q | 7 2 - 3 E M = # 7 = LL oo ] 8 - Lo 7 o+o 9 F = 7o 8 7~ q % A 7 - 2 % LL 3 P 2 - o+o |||
+L26 2 9 M F q 6 % = 7o | = A 7o L~ = % - -. ) # 7 q % 2 - 8 3 =3 6 7o 2 9 8 7o q | -. 2 LL Z % - // 10 7o |
+L27 LL = LL =3 -. - iT K = LL A P ) 7o = F o+o - 3 7 M % 2 7 = 3 7 q 7o A ] % = A -. q ] 2 9 6 q % T 7o -
+L28 7~ ) = -. = A LL = 3 =3 6 -. = 6 P = A ] Lo oo 2 - 2 9 8 -. # F q 7 A 7 - -ooo- o+o ) - // 3 F = 7o
+L29 P = LL | // iT P 3 LL | // 2 - 8 3 6 7o -. = iT F q % 10 % ooo - o+o q -. 3 F = 7 LL L~ 3 // ~ o+o oooo
+L30 8 % iT F = =3 6 F A 7 3 ] q E // = M LL = [ E - -. 8 7 q | = 3 7o -. ||| A 7 8 3 6 7 iT 7o 3 ] ~ 3
+L31 7 2 F A % q ] Z E q 7o // Z A // iT // F M // = o+o 9 ] Z E A 7 q % ooo - o+o ] M E iT 6 7o =3 //
+L32 F 3 6 -. q 7 9 # - = K // 3 7o 2 - // L~ A ] = [ 7o -. - iT # = % iT 7o 3 -. iT ] q o+o % Z 7 = 7
+L33 = # // 3 -. q 7 2 - K # // Z 7o ) Lo // = 6 P M % q 7 ] - 3 P | LL - X 7 ||| -. | // A 7 8 Lo F
+L34 % iT -. A ] q % A 7 A // // = E // ~ o+o ~ 2 7o q 7 3 6 // 8 % q ] iT F 3 % 2 // Z ) q -. 6 % % - % L~
+L35 // ]. F oo - | 7 10 % |. q F | // 3 9 7o A 7 | -. L~ A % q Z // -. % - |. q ] 3 E = 6 ] 8 - F ) - //
+L36 # 2 // L~ T = A % 6 F -. A F | % = A - q E 2 | 7 9 - // F 8 -. q = LL = - % Z ] = // q ] M %
+L37 ]. 7 = [ F Z Z LL -ooo- 10 % 3 2 7 q % = Z. = T q // L =3 // ] L L // | % q 6 // LL

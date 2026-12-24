@@ -1,0 +1,39 @@
+# R5571 reading, line for line. Letters are the key's values (u = u/v). Spaces = my word division.
+# <...> = signs with a value that give no accepted word (unread). <> = one sign without a value. [x] = one sign read against its key value (slip).
+L01 ho re<a>ceuuto la uosta <non> <binsono> <a> io in[t]eso li auisi me haui
+L02 ti da[t]i <r> li ho [c]omuicati con l amico <i> <> i ha hauuti gratisimi
+L03 <que> regratia pregandoui <i> che me uogliati auisa[r]e conti[n]uamente
+L04 de qulo sucedera de di in di <non> <i> sar per ti tenuto secr
+L05 ecto ue sara facto demonstra[t]ion <di> sar pi contento <dreuan>
+L06 <dolelperi> <non> <laueaiuetcrisei> sara bon <nptecurapio>
+L07 <candorli> cosa di qulo scriui ti l amico e certo recordati
+L08 fidelmente <per> pensando de dire el uero ma lui conclude <is>
+L09 i ben le cose sono <masate> tran[q]uile per pui <pe> fin mo <llirl> cosa
+L10 se atribuise a la gratia de dio <per> a la gran beniuolentia ha <l>
+L11 <aduisa> con li populi <i> non dimeno non pono pnsare cosi in l auenire
+L12 non <i> e l figliolo e <soueneapetiio> sopra ha uera pigiato la bre
+L13 na con li denti e l uora uiuere a suo mod <usue> iungendo an
+L14 cora <i> fin mo el sente <i> gli e de le <uelosie> asai in qula [c]orte <p>
+L15 gli ne de qule i credeuano es <> er <ue> e l tuto al gouerno del stat
+L16 o <i> se trouano malcontenti uedendo se <plosponuti> per esere fac
+L17 io <poe> ha cura di facti soi <nirni> aspictarano in tempo ci
+L18 rca qulo scriu<niuedeei> a auisare qulo <u> uole fare <> non tan
+L19 te <uenternte> e l fa oni di dico il non se sa <eene> uero il da
+L20 r l <i> dinari <p> scriue <ounuidipda> pochi dinari che qulo
+L21 uoglia fare sono uarie oinione chi die e il rompara cont
+L22 ra milano <p> qusto non pare uirisimile a molti <non> molti raso
+L23 <nu> e chi dici si fa <non> <aagura> se ha da l canto de la <non> <i> se uoci
+L24 fera il se fa prouision <lti> per fantarie asai per <sospauan> g<s>e
+L25 nte d arme per se fa uenir e qulle i sono fora del paisi per i che
+L26 confortano madona a la guera per qusto conforma piu a li hom
+L27 ini alcuni digono il se fa pensero de andare contra bol
+L28 ogna ad instantia de l <r> per con fauore de l <> <i> gli sono
+L29 inimicisimi per qusto ancora ha <r> li rasone <insi> <non> <i> <>
+L30 fa conto de sere in fin de la <fermasoa> che de quste cose non s
+L31 e po dare uero iudicio fin <i> se uedera <r> li efecto <i>
+L32 o stare su l auiso per indendo alcuna cosa cer[t]a ue ne
+L33 auisare <peruui> uogliati fare el simil <> e che a mi de qulo
+L34 acadera de di in [d]i <non> <i> non poresti fare cosa piu grata a la <m>
+L35 <icorl> me ha promisso de mandarui <a> al presente qulo gli
+L36 <upinbadato> a domand[a]re <p> meglio fara <in> la uenire fa
+L37 cendo uui <> ha spera<nun> brixie xxi martii
