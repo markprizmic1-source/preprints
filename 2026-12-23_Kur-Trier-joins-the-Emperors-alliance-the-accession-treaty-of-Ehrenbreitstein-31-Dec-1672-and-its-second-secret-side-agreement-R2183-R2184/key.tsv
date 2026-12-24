@@ -1,0 +1,98 @@
+# Key of DECODE R2183 and R2184. Base: the key of R2180 (Prizmic 2026, doi 10.5281/zenodo.25113297). Additions of 23 Dec 2026 are marked "new".
+# kind<TAB>sign<TAB>value<TAB>status<TAB>basis
+syllable row	a	b + a e i o u (figures 1-5)	R2180	
+syllable row	b	c + a e i o u (figures 1-5)	R2180	
+syllable row	c	d + a e i o u (figures 1-5)	R2180	
+syllable row	d	f + a e i o u (figures 1-5)	R2180	
+syllable row	f	g + a e i o u (figures 1-5)	R2180	
+syllable row	g	h + a e i o u (figures 1-5)	R2180	
+syllable row	h	j + a e i o u (figures 1-5)	new	
+syllable row	j	k + a e i o u (figures 1-5)	new	
+syllable row	k	l + a e i o u (figures 1-5)	R2180	
+syllable row	l	m + a e i o u (figures 1-5)	R2180	
+syllable row	m	n + a e i o u (figures 1-5)	R2180	
+syllable row	n	p + a e i o u (figures 1-5)	R2180	
+syllable row	p	qu + a e i o u (figures 1-5)	R2180	
+syllable row	q	r + a e i o u (figures 1-5)	R2180	
+syllable row	r	s + a e i o u (figures 1-5)	R2180	
+syllable row	s	t + a e i o u (figures 1-5)	R2180	
+syllable row	t	v + a e i o u (figures 1-5)	R2180	
+syllable row	u	w + a e i o u (figures 1-5)	new	
+syllable row	W	z + a e i o u (figures 1-5)	new	
+letter	11	a	R2180	
+letter	12	b	R2180	
+letter	13	c	R2180	
+letter	14	d	not used here	
+letter	15	e	R2180	
+letter	16	q	not used here	
+letter	17	r	R2180	
+letter	18	s	R2180	
+letter	21	f	R2180	
+letter	22	g	R2180	
+letter	23	h	not used here	
+letter	24	i	R2180	
+letter	25	k	new	
+letter	26	t	R2180	
+letter	27	u	R2180	
+letter	28	w	not used here	
+letter	31	l	R2180	
+letter	32	m	R2180	
+letter	33	n	R2180	
+letter	34	o	R2180	
+letter	35	p	R2180	
+letter	36	x	new	
+letter	37	y	new	
+letter	38	z	new	
+letter sign	~	s	R2180	
+letter sign	h	ch	R2180	
+letter sign	tt	ss	new	
+letter sign	n	es	R2180	
+letter sign	ob	in	R2180	
+letter sign	tz	tz	new	
+letter sign	qx	d	new	
+letter sign	T	t	new	
+word sign	oy	und	from context	everywhere
+word sign	ib	Ihr	from context	"Ihre Churfuerstl. Gnad.", "dass Ihrige"
+word sign	ot	sein	from context	"gehalten sein", "seine Churfuerstl. Gnad."
+word sign	oc	May.	from context	"allerhoechstgedachte Ihre ..."
+word sign	ub	kayser	from context	"kayserl:"; read as the Emperor in the R2180 paper
+word sign	71	Churfuerst	from context	"71 l: Gnad:", "71 l: Durchl: zu 59", Latin "curet 71"
+word sign	at	Stadt	from context	"Stadt und Stift"
+word sign	ell	werd	from context	verb stem, many places
+word sign	oll	woll	from context	verb stem
+word sign	ut	soll	from context	verb stem
+word sign	eff	unter	from context	"Unterhalt", "unterschrieben"
+word sign	aa	General	from context	"General Gubernatorn", "General Staaden"
+word sign	ag	lass	from context	verb stem
+word sign	42	aber	from context	"aber"
+word sign	43	all	from context	"allen", "allerhoechst"
+word sign	41	als	from context	"als", "also"
+word sign	ul	nicht	from context	"nicht ratificirt"
+word sign	rr	hab	from context	verb stem; "kraft rr nden Gewalts"
+word sign	it	welch	from context	"welchen Fals"
+word sign	uk	Niederland	from context	"der verainigten uk en"
+word sign	ah	mehr	from context	"ein mehrers", "mit mehrerm"
+word sign	45	auf	from context	"aufgerichtet", "darauf"
+word sign	46	aus	from context	"ausgewexelt", "daraus"; least sure
+word sign	44	ander	from context	"gegen einander", "Anderter"
+word sign	69	Chur	from context	dockets; "69 ex ischer seiten"
+word sign	ex	Trier	from context	"Stadt und Stift ex", "Dombcapitel zu ex"
+word sign	kk	geschehen	from context	"So geschehen zu Ehrenbreitstein"
+word sign	as3	zwischen	from context	"zwischen Ihro und ..."; dockets
+word sign	59	Brandenburg	from context	the treaty of Berlin named in the text
+word sign	68	Cron	from context	"die 68 er"
+word sign	er	Spanien	from context	"die 68 er"; guessed as Spain in the R2180 paper
+word sign	uf	land	from context	"Vatterland", "ausser Lands"
+word sign	eq	heilig	from context	"Heilig Roemisch Reich"; once
+word sign	iq	roemisch	from context	same
+word sign	iff	reich	from context	same
+word sign	ett	wenig	from context	"weniger nicht"; least sure
+word sign	ed	Krieg	from context	"Kriegs Brauch"
+word sign	61	Braunschweig	from context	the treaty of 22 Sept. 1672 named in the text
+word sign	64	Freiherr	from context	"Freiherr von Leyen", "Freiherr de Goesse"
+word sign	ec	koenig	from context	"Rex Daniae"; "ec lichen General Gubernatorn"
+word sign	F	fuerst	from context	"Chur- und F en"; once
+word sign	VV	fried	from context	"Friedens Conservation"
+word sign	ux	tractat	from context	"sothaner Tractat"
+word sign	ak	moeg	from context	"vermoeg"; once
+word sign	Lam	{paragraph}	from context	opening mark of a paragraph; no reading (R2180 has "Iam")

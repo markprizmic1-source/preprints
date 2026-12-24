@@ -1,0 +1,8 @@
+R2183: pages 8, lines 239, signs 3125 (letters 1602, syllables 1165, word signs 312, marked numbers 17), without a value 29, doubtful 62, sign types 167, struck 3
+R2184: pages 8, lines 253, signs 3219 (letters 1629, syllables 1310, word signs 221, marked numbers 13), without a value 46, doubtful 38, sign types 178, struck 10
+both: pages 16, lines 492, signs 6344, without a value 75, with a value 6269 = 98.8%, doubtful 100, sign types 196
+end marks 19, 20, 30, 39, 40 among the signs without a value: 42
+word signs in the key: 45; new letter and syllable signs: 12
+labels corrected after the first pass: 7; seen on the image 2, from the sense 5
+reading_R2183.txt: 968 words, 19 places not read, 15 doubtful words
+reading_R2184.txt: 959 words, 40 places not read, 15 doubtful words

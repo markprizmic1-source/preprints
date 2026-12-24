@@ -1,0 +1,513 @@
+# DECODE R2183: transcription in reading order (leaf order by catchwords), first pass except where a page header says second pass.
+# Tokens as in the key file; ? = doubtful reading; * = number marked with a double-crossed stroke; (x) = struck out.
+## f. 60r
+p1l01 [39] ANDER te r ne be n re ce ss ZWISCHEN
+p1l02 IHR e r MAY. . UND CHUR TRIER vo m <31> <10> be r <72>
+p1l03 {PARAGRAPH} na ch de m IHR e CHURFUERST l : g na d : zu
+p1l04 TRIER in a n no <68> mi t do ma li ge m KOENIG
+p1l05 li ch e n GENERAL gu be r na to r n de r SPANIEN
+p1l06 e n NIEDERLAND e n se no r MEHR? [73] si ch e r
+p1l07 TRACTAT da hi n AUF ge ri ch te t da ss di e CRON
+p1l08 SPANIEN a n SEIN e CHURFUERST l : g na d : zu ve r si
+p1l09 ch e ru n g de ro STADT UND s ti f t
+p1l10 TRIER ge ge n de n be wi l li g te n
+p1l11 f re y e n pa ss re pa ss UND so n s te n
+p1l12 <2> ta u se n d ma n he r ge be n UND UNTER
+p1l13 ha l te n SOLL , so t ha ne r TRACTAT ABER bi ss
+p1l14 da he n? vo n de r CRON SPANIEN NICHT ra ti fi ci
+p1l15 r t , UNTER de ss e n ABER IHR e MAY. ve r
+p1l16 MOEG e in es UNTER he u ti ge m da to ZWISCHEN IHR o
+p1l17 UND CHUR BRANDENBURG e in s so da n SEIN e r [6]? CHURFUERST l :
+p1l18 g na d : zu TRIER ANDER n t ha i l s be
+p1l19 t he di g te n ne be n re ce ss zu
+p1l20 ge sa g t UND ve r s p ro ch e n da ss
+p1l21 si e zu be fu r de ru n g de ss ge ma i
+p1l22 ne n in te r es se a n SEIN e CHURFUERST l : g na d :
+p1l23 di e se <2> ta u se n d ma n UND da
+p1l24 r fu r de n no ti ge n UNTER ha l t he
+p1l25 r ge be n WOLL n ; ALS ko m me n UND LASS
+p1l26 n SEIN e CHURFUERST l : g na d : wo l GESCHEHEN , da
+p1l27 ss wa n IHR e MAY. du r ch de ro ho ch
+p1l28 s t ve r mo ge n de o f fi ci a
+p1l29 di e CRON SPANIEN zu ge ne h m b ha l tu
+p1l30 n g UND ra ti fi ca ti o n o b ge me l
+p1l31 te n TRACTAT s mi t hi n zu he r ge bu
+p1l32 n g di e se r <2> ta u se n d ma n
+## f. 60v
+p2Ll01 o de r de ne n da r zu AUS ge wo r
+p2Ll02 f fe ne r we r b UND UNTER ha l t s ge
+p2Ll03 l de r zu m t ha i l o de r zu
+p2Ll04 ma h l WERD n di s po ni re n ko n
+p2Ll05 ne n wa r zu IHR e CHURFUERST l : g na d : da
+p2Ll06 ss IHR i ge a u ch be s te n f le i
+p2Ll07 ss t hu e n UND mi t IHR e r MAY. . hi e
+p2Ll08 r AUS co r re s po n di re n WERD n
+p2Ll09 WELCH? s IHR e r MAY. zu gu te m mo m me n
+p2Ll10 UND a n he i m b ge LASS n di e se l
+p2Ll11 be a u ch IHR e r ge s ta l t de ss la
+p2Ll12 s t s so si e di s s fa l s u be r
+p2Ll13 si ch ge no h m be n na ch mo g
+p2Ll14 li ch ke i t u be r ho? be n WERD n
+p2Ll15 da ABER e i ni ge e? e? ma n s ch a?
+p2Ll16 f t in di e STADT TRIER ve r le g
+p2Ll17 t WERD n so l te , WOLL n IHR e MAY. .
+p2Ll18 be y de r CRON SPANIEN da r a n SEIN da ss
+p2Ll19 ZWISCHEN de ro se l be n UND de n KAYSER l :
+p2Ll20 r? e? r? n mi t za h lu n g da ss
+p2Ll21 mo na t li ch e n so l d t s UND ve
+p2Ll22 r p le gu n g e in e g le i ch
+p2Ll23 he i t o b se r vi r t so da n
+p2Ll24 mi t de ne n de ss co m ma n do p?
+p2Ll25 li ch te n UND u b ri ge n ha l be
+p2Ll26 r ALS o ge ha l te n WERD wi e es
+p2Ll27 in de m ne be n re ce ss g ge n
+p2Ll28 de r KAYSER l : r? e? r? ve r g li ch e n
+p2Ll29 wo r de n s? [4]? [19]? .
+p2Ll30 i m fa l {PARAGRAPH} di e ra ti fi ca ti
+p2Ll31 o n de ss TRACTAT s mi t SPANIEN UND di e
+## f. 63r
+p4Rl01 da r in be du n ge ne [ff] hi l f
+p4Rl02 wi e o be n e r we h ne t e r
+p4Rl03 fo l ge t UND IHR e r MAY. . a b ge s ta t
+p4Rl04 te t WERD n so l te be ha l te n si ch
+p4Rl05 IHR e MAY.? CHURFUERST l : g na d : be vo r da ss
+p4Rl06 di e IHR e r MAY. . in de m ne be n
+p4Rl07 re ce ss zu be hu e f UND de? za h
+p4Rl08 lu n g o b ge me l te r <2> ma n re
+p4Rl09 se r vi r te ha l b s ch e i d t
+p4Rl10 de r AUS e r LAND s vo n de r TRIER i
+p4Rl11 s ch e n ga r ni so n e in b ri n
+p4Rl12 ge n de r co n t ri bu ti o ne n
+p4Rl13 SEIN e CHURFUERST l : g na d : in e u m ca? su
+p4Rl14 m wi e vo n de n u be r re s t
+p4Rl15 di e se r ha? l b s ch e i d t in
+p4Rl16 de m ne be n re ce ss ge me l de t
+p4Rl17 UND ve r g li ch e n wo r de [330]
+p4Rl18 ge LASS n WERD n SOLL ; so l te n a u ch
+p4Rl19 IHR e MAY. ve r la n ge n UND be li e
+p4Rl20 be n da ss vo n vo r o b ge me l te
+p4Rl21 <2> ta u se [330] d ma n , zu de re
+p4Rl22 n he r ge b UND u be r LASS u n
+p4Rl23 g si e si ch ve r bu n de n , IHR e
+p4Rl24 CHURFUERST l : g na d : a i ni ge a n we? r
+p4Rl25 be n ko n? te n WELCH e n fa l s SOLL n
+p4Rl26 IHR e r CHURFUERST l : g na d : AUF je de n ko
+p4Rl27 p f <10> re i ch s t ha le r zu ge
+p4Rl28 t ha n WERD n je do ch da ss in ze
+p4Rl29 i? te n hi e r zu di e re so? lu
+p4Rl30 ti o n ge no h me n UND ku n d ge
+## f. 63v
+p5l01 ma ch t WERD UND zu de r we r bu n
+p5l02 g no ti g UND s ch le u ni ge n a
+p5l03 n s ta l t ma ch e n zu ko n ne n
+p5l04 in de ss e n a u ch UND bi ss di e se zu
+p5l05 sa m be n ge b ra ch t WERD n IHR e
+p5l06 MAY. g le i ch wo l di e <2> ma [330]
+p5l07 he r ge be n [20] [19] .
+p5l08 wo be y da n ALL r ho ch s t ge da ch
+p5l09 te IHR e MAY. g le i ch fa l s u be
+p5l10 r ne h me n be y de r CRON SPANIEN ALL
+p5l11 na ch t ru c k li ch e o f fi ci
+p5l12 a a n zu we n de n AUF de n u n
+p5l13 ve r o f te n fa l [l]? o b ge me
+p5l14 l te STADT UND s ti f t TRIER o c ca
+p5l15 si o ne di e se r bu n d nu s o
+p5l16 de r AUS a i ni ge r ge ge n SEIN e
+p5l17 CHURFUERST l : g na d : ge fa s te te r ja lo
+p5l18 si e vo n a i ni ge r wi d ri
+p5l19 ge r pa r t he y so l te a n
+p5l20 ge g ri f fe n WERD n da ss ALS da
+p5l21 n di e CRON SPANIEN de m e r tz s ti f
+p5l22 t TRIER g le i ch IHR e MAY. . UND de
+p5l23 ro co n fo e de ri r te a u ch zu
+p5l24 t hu n u be r no h me n k? e?
+p5l25 ra f ti g li ch a s si s ti re n
+p5l26 zu de m e n de a u ch in de r
+p5l27 STADT lu tz e m bu r g e in e s ta
+p5l28 r c ke UND a n se he n li ch e
+p5l29 ga r ni so n ha l te n wa r AUS
+p5l30 AUF m no t h fa l e in s le u
+## f. 61r
+p2Rl01 ni ge r su c cu r s zu HAB? n UND in di e
+p2Rl02 STADT TRIER hi n e in ge wo r f fe n WERD n
+p2Rl03 ko n te WENIG e r NICHT IHR e m [bb]? n GENERAL de r
+p2Rl04 r? e n NIEDERLAND e n IHR e na ch t ru c k li
+p2Rl05 ch e [xx] s si s ti n y? zu ALL n ze i te
+p2Rl06 n zu be wi r c? te n a n be fe h
+p2Rl07 le n mo g te n [20]? [19]? .
+p2Rl08 o b {PARAGRAPH} a u ch ALL r ho ch s in? ge
+p2Rl09 da ch te IHR e MAY. in ge me? l te m ne
+p2Rl10 be n re ce ss , ge ge n IHR e CHURFUERST l : g
+p2Rl11 na d : u be r o b ge da ch te ss? <2> ta
+p2Rl12 n UND de re? n UNTER ha l t zu he r ge
+p2Rl13 bu n g a in ni ge r mo na t li ch e
+p2Rl14 r su b si di e n a d <6> ta u se d
+p2Rl15 t re i ch s ta le r si ch ve r bu n
+p2Rl16 de n de ro KAYSER l : he r r be vo l [l]?
+p2Rl17 ma ch ti g te r ABER de fe c tu m ma n
+p2Rl18 da ti e t []]] i s vo r ge ke h r t
+p2Rl19 UND da r u m e in so l ch e r o b
+p2Rl20 li ga ti o n o de r zu sa g na h
+p2Rl21 me n s IHR e r MAY. NICHT e in wi l li ge n
+p2Rl22 zu ko n ne n si ch be di n ge n
+p2Rl23 so HAB? n da n no ch zu de ro se l
+p2Rl24 be n SEIN e CHURFUERST l : g na d : da ss gu
+p2Rl25 te s ve r t ra u n UND n NICHT [all]
+p2Rl26 so wo l di e GENERAL s? ta a de n de r
+p2Rl27 ve r a i ni ge? te n NIEDERLAND e n ALS a
+p2Rl28 u? ch IHR e CHURFUERST l : du r ch l : zu BRANDENBURG a i
+p2Rl29 ni ge su b si di e n a n IHR e CHURFUERST l :
+p2Rl30 g na d : zu ge be n si ch a l be ra
+p2Rl31 i t ve r a n LASS t si e ABER u m b
+## f. 61v
+p3Ll01 ve r s ch i de ne r e r he b li ch
+p3Ll02 e r u r sa ch e n wi l le n
+p3Ll03 ve r la n ge n da ss di e se l be
+p3Ll04 UNTER IHR e r MAY. na h me n UND AUS de re
+p3Ll05 n ha n de n UND AUS de ro se l be n
+p3Ll06 re s pe c ti ve ve r s p ro ch e n
+p3Ll07 UND a b ge fu h r t WERD n IHR e MAY. .
+p3Ll08 WERD n zu [xx]? le n a i ni g be de n
+p3Ll09 c ke n NICHT ma ch e n NICHT nu r be y
+p3Ll10 o b be ru r te m IHR e r se i t
+p3Ll11 ge t ha ne n ve r s p re ch e n
+p3Ll12 de r su b si di e n UND ALS o be y
+p3Ll13 o b ge da ch te n ne be n re ce ss
+p3Ll14 ALL r di n g s be fu r de r t zu
+p3Ll15 LASS n so n de r n da du r ch IHR e
+p3Ll16 r MAY. . ho ch s t gu l ti ge in te r
+p3Ll17 po si ti o n be y ho ch ge da ch te
+p3Ll18 n GENERAL s ta a de n vo r SEIN e CHURFUERST l :
+p3Ll19 g na d : e in MEHR e r s a n su b si
+p3Ll20 di e n ko n te lo? ss ge wi r c ke t
+p3Ll21 UND a b ge fo r de r t WERD n de ro se
+p3Ll22 l be n WELCH s e be n me ss i g zu gu
+p3Ll23 te m ge de y e n zu LASS n [20] [19] .
+p3Ll24 so l te ABER u be r ve r HAB e n vo n
+p3Ll25 he? ss? ge da ch te n he r re n GENERAL s ta a
+p3Ll26 de n o de r IHR e r CHURFUERST l : du r ch l : zu
+p3Ll27 BRANDENBURG mi t a b fu h ru n g de r mo na
+p3Ll28 t li ch e r su b si di e n NICHT be y
+p3Ll29 ge ha l te n WERD n mu ss e n SEIN e
+p3Ll30 CHURFUERST l : g na d : ALS da n zu vo r n
+p3Ll31 GESCHEHEN LASS n da ss IHR e MAY. di e se s IHR?
+## f. 62r
+p3Rl01 e ve n tu a li te r ge t ha ne n
+p3Rl02 ve r s p re ch e n s quo? a d su b
+p3Rl03 si di a e r LASS n se y e n hi n
+p3Rl04 ge ge n WOLL n SEIN e CHURFUERST l : g na d : WELCH
+p3Rl05 e n fa l s a u ch a n di e je ni
+p3Rl06 ge o b li ga ti o ne s wa r zu
+p3Rl07 SEIN e du r ch o b ge me l te n ne
+p3Rl08 be n re ce ss p f li ch t ba r ge
+p3Rl09 ma ch t e be n me ss i g NICHT ge ha
+p3Rl10 l te n SEIN da e n t ga ge n di e se
+p3Rl11 su b si di a ve r s p ro ch e ne r
+p3Rl12 ma ss e n a b ge fu h r t WERD n so l
+p3Rl13 te n HAB n IHR e CHURFUERST l : g na d : na ch
+p3Rl14 zu? ge be n da ss we ge n de ss co m mi
+p3Rl15 ss b? ro d t s vo r di e <2> KAYSER l :
+p3Rl16 r e r we l ch es u n a n ge se he n
+p3Rl17 de r KAYSER l : he r r be vo l ma ch ti g
+p3Rl18 te r be ha r li ch da r AUF be s ta n
+p3Rl19 de n , IHR e CHURFUERST l : g na d : u be r si ch zu
+p3Rl20 ne h me n be de n c ke n s ge t ra ge
+p3Rl21 n vo n ge me l te n su b si di e n
+p3Rl22 mo na t li ch e in ta u se d re i ch
+p3Rl23 s ta le r ge no h me n UND zu ve r s
+p3Rl24 ch a f fe n g? so ta ne n co m mi s
+p3Rl25 b ro d t s ve r we n de t WERD n SOLL? n
+p3Rl26  na? zu de ss e n u r ku n d HAB n UNTER
+p3Rl27 ho ch s t ge da ch te IHR e r MAY. . UND CHURFUERST l :
+p3Rl28 g na d : hi e r zu be vo l ma ch ti g
+p3Rl29 te di e se n z we y te n ne be n
+p3Rl30 re ce ss k ra f t HAB n de n ge
+p3Rl31 wa l te n a i ge n ha n di g UNTER
+## f. 62v
+p4Ll01 s ch ri e be n ve r si ge l t UND
+p4Ll02 ge ge n e in ANDER AUS ge we x e l t
+p4Ll03 a u ch ve r s p ro ch e n IHR e r
+p4Ll04 ALL r UND? g ne di g s te n he r
+p4Ll05 re n p ri n ci pa le n ra ti fi ca
+p4Ll06 ti o ne s in ne r ha l b <6> wo ch e
+p4Ll07 n a da to di e se s we ni ge r a u ch
+p4Ll08 NICHT CHUR TRIER i s ch e r se i te n wa n s
+p4Ll09 vo r de ri s t vo n IHR e r MAY. ve r
+p4Ll10 la n g t UND no ti g be fu n de n
+p4Ll11 WERD n so l te vo n e in e m ho ch wu
+p4Ll12 r di ge n do m b ca pi te l zu TRIER de
+p4Ll13 n co n se n s hi e r u be r be
+p4Ll14 y zu b ri n ge n so GESCHEHEN zu e h
+p4Ll15 re n b re i t s te i n de n <31>
+p4Ll16 de ce m b ri s <72> = jo? ha n
+p4Ll17 vo n go es se n = wo l f f?
+p4Ll18 ri de ri ch [xx]? vo n le? y? e n =
+p4Ll19 a n t ho n so h le r n [20] [19]
+p4Ll20 [39] [20]
+p4Ld1 ANDER te [170] ne be n re
+p4Ld2 ce ss ZWISCHEN CHUR TRIER UND
+p4Ld3 IHR MAY. UND CHUR TRIER [20]
+
+# DECODE R2184: transcription in reading order (leaf order by catchwords), first pass except where a page header says second pass.
+# Tokens as in the key file; ? = doubtful reading; * = number marked with a double-crossed stroke; (x) = struck out.
+## f. 64r
+q1l01 {PARAGRAPH} zu wi ss e n ALS di e MAY. . UND IHR e
+q1l02 CHURFUERST l : du r ch l : zu BRANDENBURG re? i f li ch
+q1l03 be y si ch e r wo ge n UND be t ra
+q1l04 ch te t in wa ss ge fa h r be y ge
+q1l05 ge n we r ti ge n ge s ch wi n
+q1l06 de n le u f te n da ss HEILIG ROEMISCH REICH
+q1l07 g li e b te s va t te r LAND te u t
+q1l08 s ch e r na ti o n ge ra t he n
+q1l09 da he ro zu de re n be s t mo g li
+q1l10 ch s te r a b we n du n g UND u m
+q1l11 b ve r [xx]? r? n da r AUS zu be so r
+q1l12 ge n s te he n de n u n he i l
+q1l13 vo r zu ko m me n si ch be mu ss i
+q1l14 ge t UND no ti g be fu n de n di
+q1l15 e vo r di e se m ZWISCHEN i h ne n
+q1l16 AUF ge ri ch te te fo e de ra zu e r
+q1l17 ne we r n na ch ge ge n we r ti ge
+q1l18 n ze i te n e in zu ri ch te n UND
+q1l19 si ch da r AUF UNTER m da to be r li n
+q1l20 de n <15> ju ni i je tz la u f fe n
+q1l21 de n ja h r s e n ge r UNTER e in
+q1l22 ANDER zu ve r bi n de n UND WENIG e in
+q1l23 zi g UND ALL in zu de m z we c k
+q1l24 UND a n de wi e de r a r ti cu lu s
+q1l25 te r ti u s so ta ne n do ma le n
+q1l26 AUF ge ri ch te te n fo e de ri s mi t
+q1l27 MEHR re r m be sa g t UND da r in ne
+q1l28 n e r we h ne t we? l ch es wi e
+q1l29 a u ch di e a r ti cu li se c re ti
+q1l30 i m u b ri ge n vo l ge n de n
+q1l31 in ha l t s SEIN d t [19] [39] [20] .
+## f. 64v
+q2Ll01 p ri mo ma? ne a t co n s ta n [xx]?
+q2Ll02 e t in vi o la bi li s in te r
+q2Ll03 u t ra m que pa r te m a mi ci
+q2Ll04 ti a e ne x u s a l te r a l te ri
+q2Ll05 u s co m mo da [xx]? e t ca e te ra [xx]?
+q2Ll06 vi | a r ti cu li TRACTAT s in te r MAY. e t CHUR BRANDENBURG
+q2Ll07 co n c lu si p ro u t e t se c re
+q2Ll08 ti hi c in se r ti su n t y de m qui
+q2Ll09 mi s si fu e ru n t e x ce l [xx]? mo?
+q2Ll10 do mi no le ga to cu m e x pe di ti o
+q2Ll11 ne su a e MAY. de da to <13> ju li i a n no
+q2Ll12 p ro x i me e la p so , qui o b b
+q2Ll13 re vi ta te m te m po ri s mo do no n
+q2Ll14 li? po tu e ru n t in ci f ra po ni
+q2Ll15 e t fa ci le e ru n t e x
+q2Ll16 di c to t ra n s mi s so e x e m p la ri
+q2Ll17 hu c re fe r re
+q2Ll18 u l ti mu s a r ti cu lu s se c re tu s
+q2Ll19 es t ta li s qui hi c in se r tu s es t
+q2Ll20 {PARAGRAPH} o c ta vo cu re t CHURFUERST u t se re
+q2Ll21 ni s tu s KOENIG da ni a e , do mu s [bi]?
+q2Ll22 ha ss i ca ca ss e l le na a li i que
+q2Ll23 hu i c fo e de ri p ro x i me a c
+q2Ll24 ce da n t .
+q2Ll25 co n c lu sa fu e ru n t ha e c
+q2Ll26 o m ni a in te r p ra e me mo ra to
+q2Ll27 s su a e MAY. e t se re ni ta ti s su
+q2Ll28 a e e le c to ra li s p le ni po te n
+q2Ll29 ti a ri o s vi go re fa cu l ta ti s a
+q2Ll30 c ma n da to ru m a su i s p ri n
+q2Ll31 ci pa li bu s i p si s co n ce ss
+q2Ll32 o ru m e t re ci p ro ce co m mu
+q2Ll33 ta to ru m su b ra ti fi ca ti o ne
+q2Ll34 su a e MAY. . e t se re ni ta ti s e le
+## f. 67r
+q4Rl01 c to ra li s qua s u t ri u s que
+q4Rl02 pa r ti s p le ni po te n ti a ri i
+q4Rl03 in t ra s pa ti u m qui n que he b
+q4Rl04 do ma da ru m a da ta hu ju s co m pu
+q4Rl05 ta n da ru m e x? t ra de n da s?
+q4Rl06 e t co m mu ta n da s p ro mi t
+q4Rl07 tu n t in quo ru m fi de m p ra e
+q4Rl08 se n s ho c in s t ru me n tu m
+q4Rl09 a p ra e no mi na ti s do mi ni
+q4Rl10 s p le ni po te n ti a ri i s
+q4Rl11 su b si g na tu m e t si gi l
+q4Rl12 li s mu ni tu m es t a c tu m
+q4Rl13 be r li ni <25?> ju ni i [40]? <72> [20]
+q4Rl14 [39] [20] [19] [40]? .
+q4Rl15 UND da n hi e r u be r ALL r ho ch
+q4Rl16 s t ge da ch te IHR e MAY. na ch a n
+q4Rl17 la ss vo r in se ri r te n fo e de
+q4Rl18 ri s a r t . <9> . IHR e CHURFUERST l : g na d :
+q4Rl19 zu TRIER ALS di e vo r hi n mi t
+q4Rl20 de ro se l be n in de r da r in
+q4Rl21 ve r me l te r p ro vi si o na l
+q4Rl22 [xx]? s te he n wi e a u ch IHR e CHURFUERST l :
+q4Rl23 du r ch l : zu BRANDENBURG zu de ss e n a
+q4Rl24 c ce ss i o n mi t in vi ti re
+q4Rl25 n LASS n wa r zu di e se l be
+q4Rl26 ALL n re i f li ch e n u m b
+q4Rl27 s te n de n na ch si ch u m b
+q4Rl28 so wi l li ge r ve r a n LASS t
+q4Rl29 ALS WENIG e r NICHT si e IHR o je de r
+q4Rl30 ze i t di e ge ma? i ne REICH? s wo
+q4Rl31 l fa r t h UND de ss e n so t he
+q4Rl32 u r e r ha l te ne FRIED e n s co
+## f. 67v
+q5l01 n se r va ti o n mi t a n ge le
+q5l02 ge n SEIN LASS n UND je ha r te r a l
+q5l03 be ra i t s si e UND IHR e r tz s ti f
+q5l04 t ga n tz o h n ve r s ch u l
+q5l05 de te r di n ge n vo n ge ge n we
+q5l06 r ti ge n KRIEG s p re ss u re n ge
+q5l07 ge n be ru r te n REICH? s FRIED? e n ge
+q5l08 t ru c k t wo r de n . da he ro
+q5l09 a u ch zu de ss e n so u la gi r
+q5l10 re t t = UND co n se r vi ru n g
+q5l11 vo r ANDER n de r hi l f UND a s
+q5l12 si s te n tz wo l vo n no t he n
+q5l13 ALS o HAB n ho ch s t ge da ch te CHURFUERST l :
+q5l14 g na d : AUF di e vo n ALL r ho ch s
+q5l15 t ge da ch te r IHR e r MAY. . UND CHURFUERST l : du
+q5l16 r ch l : zu BRANDENBURG hi e r u be r a
+q5l17 n he ro be s ch e he ne a b o
+q5l18 r d nu n g de s ( ti tu l ) he r
+q5l19 re n FREIHERR de go es se mi t de m se
+q5l20 l be n k ra f t da r zu HAB n
+q5l21 de n UND in o ri gi na li u be r
+q5l22 ge be ne n ge wa l t s du r ch de
+q5l23 ro g le i ch me ss i ge be vo l
+q5l24 ma ch ti g te de pu ti r te ( ti tu l )
+q5l25 he r re n wo l f f ri de ri ch
+q5l26 FREIHERR vo n le y e n UND a n t ho n
+q5l27 so h le r k ra f t g le i ch
+q5l28 fa l s be y ge b ra ch t UND e x
+q5l29 t ra di r te r vo l ma ch te n hi e
+q5l30 r AUS t ra c ti re n UND co n fe ri
+q5l31 re n LASS n , se l bi ge si ch a u
+q5cw ch mi
+## f. 65r
+q2Rl01 ch mi t e MAY. ANDER fo l ge n de r ge s
+q2Rl02 ta l t ve r a i ni ge t UND ve r g li
+q2Rl03 ch e n [20] [39] .
+q2Rl04 e r s t li ch da ss SEIN e CHURFUERST l : g na d :
+q2Rl05 zu TRIER vo r si ch UND IHR e su c ce ss o
+q2Rl06 re n a m e r tz s ti f t hi e mi t
+q2Rl07 in o b be ru r te s fo e du s mi t e
+q2Rl08 in zu t re t te n UND da ss e l b in SEIN
+q2Rl09 e m be g ri f de r ge s ta l t in
+q2Rl10 k? ha l t di e se s a n ne h me n
+q2Rl11 ALS wa? n? si e vo n a n fa n g be y
+q2Rl12 de ss e n a b ha n d lu n g wu r
+q2Rl13 c k li ch in te r ve ni i r t UND co
+q2Rl14 n cu r ri r t he t te n [20] , [39] [19]
+q2Rl15 se cu n do , g le i ch da n si e a l
+q2Rl16 l da ss je ni ge p ra e s ti re n WOLL
+q2Rl17 n wa ss IHR o vi go re p ra e di c
+q2Rl18 to ru m a r ti cu lo ru m fo e de
+q2Rl19 ri s in we l ch es si e je tz t ge
+q2Rl20 me l te r ma ss e n mi t e in t
+q2Rl21 re t te n zu t hu e n o de r
+q2Rl22 zu LASS n o b li ge t [20]
+q2Rl23 hi n ge ge n a u ch d ri t te n s
+q2Rl24 ALL r UND ho ch s t ge me l te IHR e
+q2Rl25 MAY. UND CHURFUERST l : du r ch l : zu BRANDENBURG in
+q2Rl26 so ta ne s fo e du s SEIN e CHURFUERST l : g
+q2Rl27 na d : g le i ch me ss i g AUF
+q2Rl28 ne h me n UND ve r s p re ch e n
+q2Rl29 so wo l vo r si ch UND de ro su c
+q2Rl30 ce ss o re n ALS di e je ni ge be
+q2Rl31 ne fi ci a ge ni e ss e n zu LASS
+q2Rl32 n we l ch e r zu ALL r se i te
+## f. 65v
+q3Ll01 n ge ge n e in ANDER s ti pu li r t
+q3Ll02 UND zu ge sa g t wo r de n [20] .
+q3Ll03 {PARAGRAPH} da ss pu n tu m ABER be la n ge
+q3Ll04 n d wo mi t SEIN e CHURFUERST l : g na d :
+q3Ll05 zu di e se r co n fo e de ra ti o
+q3Ll06 n zu co n cu r ri re n HAB n si ch
+q3Ll07 di e se l be da hi n e r k le r t
+q3Ll08 da ss si e <2> ta u se n d ma n zu
+q3Ll09 fu es UND <4> vi e r hu n de r t
+q3Ll10 p fe r d t ha l te n UND he r ge be
+q3Ll11 n WOLL n [20] [19] .
+q3Ll12 i m fa l [l]? so n s te n di e se vo
+q3Ll13 n CHUR TRIER zu o b ge me l te m
+q3Ll14 fo e de re e in ge wi l li g te ma [330]
+q3Ll15 s ch a f t fu r te r in s fe l d
+q3Ll16 t ge he n UND mi t ANDER n co [330]
+q3Ll17 ju n gi r t s te he n wu r de ,
+q3Ll18 i s t ve r g li ch e n da ss se?
+q3Ll19 l bi ge UNTER IHR e r MAY. . ho he r GENERAL i
+q3Ll20 te t co m ma n do SEIN UND mi t se l
+q3Ll21 bi ge r IHR e r ma n s ch a f t es
+q3Ll22 g le i ch de n KAYSER li ch e n ge ha
+q3Ll23 l te n WERD n SOLL je do ch da ss
+q3Ll24 de n je ni ge n o f fi ci e
+q3Ll25 r n de ss e n co m ma n do IHR e
+q3Ll26 CHURFUERST l : g na d : di e se r e r UNTER
+q3Ll27 ge be n WERD n di e ju ri s di c ti
+q3Ll28 o n u be r di e se l be na ch
+q3Ll29 KRIEG s b ra u ch ge LASS n se l bi
+q3Ll30 ge r a u ch wa n wa ss wi ch ti ge s
+q3Ll31 vo r fi e le da r u be r ma n GENERAL
+q3Ll32 KRIEG s ra t? ha l te n wu r de | je de s
+## f. 66r
+q3Rl01 ma l mi t da r zu ge zo ge n UND i
+q3Rl02 h me da r be y SEIN vo tu m zu ge be
+q3Rl03 n ve r s ta t te t so n s te n es
+q3Rl04 a u ch hi e be y ANDER s t NICHT da n mi
+q3Rl05 t ANDER n CHUR UND FUERST e n so di e se m
+q3Rl06 fo e de ri a c ce di re n mo g te n
+q3Rl07 ge ha l te n WERD [20] [19] .
+q3Rl08 [all] i m u b ri ge n a u ch be y le
+q3Rl09 tz? r? e r we h nu n g we ge n de ss
+q3Rl10 UNTER m <22> <7> b ri s ne g s t hi n zu
+q3Rl11 BRAUNSCHWEIG ge s ch lo ss e ne n fo e de ri s da
+q3Rl12 r fu r ge ha l te n wo r de n da ss es
+q3Rl13 gu e t UND de m ge ma i ne n we se n
+q3Rl14 vo r t ra g li ch SEIN wu r de wa n IHR
+q3Rl15 e CHURFUERST l : g na d : in se l bi ge mi t
+q3Rl16 e in t re t te n t he te n si e a
+q3Rl17 u ch si ch wi l li g da r zu e r k
+q3Rl18 le re t WELCH a c ce ss i o n ALS [xx]? de
+q3Rl19 ge s ta l t NICHT na ch [xx]? [xx]? [xx]? [xx]? [xx]?
+q3Rl20 te r bu n d nu s ALS mi t sa m b t
+q3Rl21 li ch e n zu t hu e n UND be li e
+q3Rl22 be n de re n da r in s te he n de
+q3Rl23 r ho he r co n fo e de ri r te n
+q3Rl24 be wi r c ke t WERD n SOLL? n ; ALS HAB n
+q3Rl25 ALL r UND ho ch s t ge da ch t IHR e MAY.
+q3Rl26 UND CHURFUERST l : du r ch l : zu BRANDENBURG u be r no
+q3Rl27 h me n be y IHR e n u b ri ge n
+q3Rl28 in be sa g te m fo e de re be g ri
+q3Rl29 f fe ne n bu n d s g no ss e n
+q3Rl30 IHR e o f fi ci a da hi n zu in te
+q3Rl31 r po ni re n da ss vo n de ne n
+q3Rl32 u be r so ta ne CHUR TRIER i s ch e
+q3Rl33 a c ce ss i o n de r co n se n
+## f. 66v
+q4Ll01 su s e hi s t be y ge b ra ch t
+q4Ll02 UND da r AUF se l bi ge mi t SEIN e r
+q4Ll03 CHURFUERST l : g na d : a b ge ha n d le t
+q4Ll04 WERD n mo ge . de ss e n zu u r
+q4Ll05 ku n d UND s te te r fe? s t ha l tu n g HAB
+q4Ll06 n ALL r se i t s KAYSER l : UND CHURFUERST l : hi r
+q4Ll07 zu s pe ci a li te r be vo l ma ch ti
+q4Ll08 g te he r re n de pu ta ti di e se , CHUR
+q4Ll09 TRIER i s ch e n a c ce ss i o n s re
+q4Ll10 ce ss a i ge n ha n di g UNTER s ch
+q4Ll11 ri e be n UND ge si g le t a u ch ve r
+q4Ll12 s p ro ch e n in ne r ha l b <6> wo ch
+q4Ll13 e n IHR e r ALL r UND g ne di g s te n
+q4Ll14 he r re n p ri n ci pa le n UND co m
+q4Ll15 mi t te n te n ra ti fi ca ti o n UND
+q4Ll16 ge ne h b ha l tu n g be y zu b
+q4Ll17 ri n ge n . so GESCHEHEN zu e h re n
+q4Ll18 b re i t s te i n de n <31?> <10> b
+q4Ll19 ri s [20] [19] <72> [39] [30]? [19] = jo ha
+q4Ll20 n FREIHERR vo n go es se = wo l f
+q4Ll21 f ri de ri ch FREIHERR vo n le y e n =
+q4Ll22 = a n t ho n so h le r [20] [39]
+q4Ld1 {PARAGRAPH} CHUR TRIER a c ce ss i
+q4Ld2 o n s t ra c ta t
+q4Ld3 zu de m fo e de re ZWISCHEN
+q4Ld4 IHR e r MAY. UND CHUR BRANDENBURG [20]
+q4Ld5 [39]

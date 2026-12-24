@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (79)](#historical-cryptography-79) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (80)](#historical-cryptography-80) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (79)
+## Historical cryptography (80)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -107,6 +107,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-23 | "Per aprire el paso": an informer's note on Pisa, Venice and a bastion under Bibola, written half in a cipher of digits (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 80; DECODE R5554; key found from the note: seven single signs and twelve two-digit signs; 233 of 235 cipher signs read, 10 of 61 cipher words doubtful; the clear words only partly read; dated by inference to 1498, most likely October; one reader) | [10.5281/zenodo.25588132](https://doi.org/10.5281/zenodo.25588132) | [`2026-12-23_Per-aprire-el-paso-an-informers-note-on-Pisa-Venice-and-a-bastion-under-Bibola-in-a-cipher-of-digits-1498-R5554`](2026-12-23_Per-aprire-el-paso-an-informers-note-on-Pisa-Venice-and-a-bastion-under-Bibola-in-a-cipher-of-digits-1498-R5554) |
 | 2026-12-23 | "El rivoltare de' baroni di Bertagna": three cipher letters of a Milanese envoy at the court of the King of the Romans, about 1491, read from the text alone (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 nos. 18, 72 and 76; DECODE R5492, R5546, R5550; key found from the text: several signs to a letter, word signs and nulls; 1,452 of 1,614 value-bearing signs in read words, 90.0%; a partial reading, 32 of 46 corrected sign labels rest on the sense alone; date and writer inferred, not proved; one reader) | [10.5281/zenodo.25589288](https://doi.org/10.5281/zenodo.25589288) | [`2026-12-23_El-rivoltare-de-baroni-di-Bertagna-three-cipher-letters-of-a-Milanese-envoy-at-the-court-of-the-King-of-the-Romans-c1491-R5492-R5546-R5550`](2026-12-23_El-rivoltare-de-baroni-di-Bertagna-three-cipher-letters-of-a-Milanese-envoy-at-the-court-of-the-King-of-the-Romans-c1491-R5492-R5546-R5550) |
 | 2026-12-23 | "Vole Taglacozo et il contato, et non dinari": a ciphered postscript of Francesco da Cusano on the Pope, the Orsini and Sigismondo Malatesta (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 10; DECODE R5484; key: Cremona, ms. Albertoni 97 f. 39r, "Zifra cum Francisco de Cusano"; 410 of 426 cipher signs read, 17 with doubt, an upper bound; dated by inference to 1457 – mid-1458; the informer's surname and one name sign not settled; one reader) | [10.5281/zenodo.25589842](https://doi.org/10.5281/zenodo.25589842) | [`2026-12-23_Vole-Taglacozo-et-il-contato-a-ciphered-postscript-of-Francesco-da-Cusano-on-the-Pope-the-Orsini-and-Sigismondo-Malatesta-1457-58-R5484`](2026-12-23_Vole-Taglacozo-et-il-contato-a-ciphered-postscript-of-Francesco-da-Cusano-on-the-Pope-the-Orsini-and-Sigismondo-Malatesta-1457-58-R5484) |
+| 2026-12-23 | Kur-Trier joins the Emperor's alliance: the accession treaty of Ehrenbreitstein, 31 December 1672, and its second secret side agreement, read from two cipher copies in the Vienna key box (Vienna, HHStA, Staatskanzlei Interiora, Chiffrenschlüssel, Kt. 20, Fasc. 27, ff. 60-67; DECODE R2183, R2184; key: the syllable cipher of R2180, extended for German; 6,269 of 6,344 cipher signs take a value, 100 with doubt; a first pass, one page of sixteen read twice; word signs read from context; print and the original treaties not checked, the accession itself is a known event; one reader) | [10.5281/zenodo.25590408](https://doi.org/10.5281/zenodo.25590408) | [`2026-12-23_Kur-Trier-joins-the-Emperors-alliance-the-accession-treaty-of-Ehrenbreitstein-31-Dec-1672-and-its-second-secret-side-agreement-R2183-R2184`](2026-12-23_Kur-Trier-joins-the-Emperors-alliance-the-accession-treaty-of-Ehrenbreitstein-31-Dec-1672-and-its-second-secret-side-agreement-R2183-R2184) |
 
 ### On GitHub only (not on Zenodo)
 

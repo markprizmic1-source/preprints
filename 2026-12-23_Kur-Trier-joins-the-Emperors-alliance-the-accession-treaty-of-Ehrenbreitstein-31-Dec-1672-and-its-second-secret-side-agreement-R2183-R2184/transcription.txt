@@ -1,0 +1,513 @@
+# DECODE R2183: transcription in reading order (leaf order by catchwords), first pass except where a page header says second pass.
+# Tokens as in the key file; ? = doubtful reading; * = number marked with a double-crossed stroke; (x) = struck out.
+## f. 60r
+p1l01 39 44 s2 17 m2 a2 33 q2 b2 tt as3
+p1l02 ib 15 17 oc . oy 69 ex t4 32 31* 10* a2 17 72*
+p1l03 Lam m1 h c2 32 ib 15 71 31 : 22 m1 14 : W5
+p1l04 ex ob 11 33 m4 68* l3 26 c4 l1 k3 f2 32 ec
+p1l05 k3 h 15 33 aa f5 a2 17 m1 s4 17 33 c2 17 er
+p1l06 15 33 uk 15 33 r2 m4 17 ah? 73 r3 h 15 17
+p1l07 ux c1 g3 33 45 f2 q3 h s2 26 c1 tt c3 15 68
+p1l08 er 11 33 ot 15 71 31 : 22 m1 14 : W5 t2 17 r3
+p1l09 h 15 q5 33 22 c2 q4 at oy 18 s3 21 26
+p1l10 ex f2 f2 33 c2 33 a2 u3 31 k3 22 s2 33
+p1l11 21 q2 37 15 33 n1 tt q2 n1 tt oy r4 33 ~ s2 33
+p1l12 2* s1 27 r2 33 qx l1 33 g2 17 f2 a2 33 oy eff
+p1l13 g1 31 s2 33 ut , r4 26 g1 m2 17 ux 42 a3 tt
+p1l14 c1 g2 33? t4 33 c2 17 68 er ul q1 s3 d3 b3
+p1l15 17 26 , eff c2 tt 15 33 42 ib 15 oc t2 17
+p1l16 ak 15 ob n eff g2 27 s3 f2 32 c1 s4 as3 ib 34
+p1l17 oy 69 59 15 ob ~ r4 c1 33 ot 15 17 6? 71 31 :
+p1l18 22 m1 14 : W5 ex 44 33 26 g1 24 31 ~ a2
+p1l19 26 g2 c3 22 s2 33 m2 a2 33 q2 b2 tt W5
+p1l20 f2 r1 22 26 oy t2 17 18 35 q4 h 15 33 c1 tt
+p1l21 r3 15 W5 a2 d5 17 c2 q5 33 22 c2 tt f2 l1 24
+p1l22 m2 33 ob s2 17 n r2 11 33 ot 15 71 31 : 22 m1 14 :
+p1l23 c3 15 r2 2* s1 27 r2 33 qx l1 33 oy c1
+p1l24 17 d5 17 c2 33 m4 s3 f2 33 eff g1 31 26 g2
+p1l25 17 f2 a2 33 oll 33 ; 41 j4 32 l2 33 oy ag
+p1l26 33 ot 15 71 31 : 22 m1 14 : u4 31 kk , c1
+p1l27 tt u1 33 ib 15 oc c5 17 h c2 q4 g4 h
+p1l28 18 26 t2 17 l4 f2 33 c2 34 21 d3 b3 11
+p1l29 c3 15 68 er W5 f2 m2 23 32 12 g1 31 s5
+p1l30 33 22 oy q1 s3 d3 b1 s3 34 33 34 12 f2 l2 31
+p1l31 s2 33 ux ~ l3 26 g3 33 W5 g2 17 f2 a5
+p1l32 33 22 c3 15 r2 17 2* s1 27 r2 33 qx l1 33
+## f. 60v
+p2Ll01 34 c2 17 c2 m2 33 c1 17 W5 46 f2 u4 17
+p2Ll02 21 d2 m2 17 u2 17 12 oy eff g1 31 26 ~ f2
+p2Ll03 31 c2 17 W5 32 26 g1 24 31 34 c2 17 W5
+p2Ll04 l1 23 31 ell 33 c3 ~ n4 m3 q2 33 j4 33
+p2Ll05 m2 33 u1 17 W5 ib 15 71 31 : 22 m1 14 : c1
+p2Ll06 tt ib 24 f2 11 27 h a2 ~ s2 33 21 k2 24
+p2Ll07 tt 26 g5 15 33 oy l3 26 ib 15 17 oc . g3 15
+p2Ll08 17 46 b4 17 q2 ~ n4 33 c3 q2 33 ell 33
+p2Ll09 it? ~ ib 15 17 oc W5 f5 s2 32 l4 32 l2 33
+p2Ll10 oy 11 33 g2 24 32 12 f2 ag 33 c3 15 r2 31
+p2Ll11 a2 11 27 h ib 15 17 f2 18 s1 31 26 c2 tt k1
+p2Ll12 18 26 ~ r4 r3 15 c3 ~ ~ d1 31 ~ 27 a2 17
+p2Ll13 r3 h f2 m4 23 32 a2 33 m1 h l4 22
+p2Ll14 k3 h j2 24 26 27 a2 17 g4? a2 33 ell 33
+p2Ll15 c1 42 15 24 m3 f2 15? 15? l1 33 18 h 11?
+p2Ll16 21 26 ob c3 15 at ex t2 17 k2 22
+p2Ll17 26 ell 33 r4 31 s2 , oll 33 ib 15 oc .
+p2Ll18 a2 37 c2 17 68 er c1 17 11 33 ot c1 tt
+p2Ll19 as3 c2 q4 r2 31 a2 33 oy c2 33 ub 31 :
+p2Ll20 17? 15? 17? 33 l3 26 w1 23 k5 33 22 c1 tt
+p2Ll21 l4 m1 26 k3 h 15 33 r4 31 14 26 ~ oy t2
+p2Ll22 17 35 k2 f5 33 22 15 ob 15 22 k2 24 h
+p2Ll23 g2 24 26 34 12 r2 17 t3 17 26 r4 c1 33
+p2Ll24 l3 26 c2 m2 33 c2 tt b4 32 l1 33 c4 35?
+p2Ll25 k3 h s2 33 oy 27 12 q3 f2 33 g1 31 a2
+p2Ll26 17 41 34 f2 g1 31 s2 33 ell u3 15 n
+p2Ll27 ob c2 32 m2 a2 33 q2 b2 tt 22 f2 33
+p2Ll28 c2 17 ub 31 : 17? 15? 17? t2 17 22 k3 h 15 33
+p2Ll29 u4 17 c2 33 18? 4? 19? .
+p2Ll30 24 32 d1 31 Lam c3 15 q1 s3 d3 b1 s3
+p2Ll31 34 33 c2 tt ux ~ l3 26 er oy c3 15
+## f. 63r
+p4Rl01 c1 17 ob a2 c5 33 f2 m2 ff g3 31 21
+p4Rl02 u3 15 34 a2 33 15 17 u2 23 m2 26 15 17
+p4Rl03 d4 31 f2 26 oy ib 15 17 oc . 11 12 f2 18 s1 26
+p4Rl04 s2 26 ell 33 r4 31 s2 a2 g1 31 s2 33 r3 h
+p4Rl05 ib 15 oc? 71 31 : 22 m1 14 : a2 t4 17 c1 tt
+p4Rl06 c3 15 ib 15 17 oc . ob c2 32 m2 a2 33
+p4Rl07 q2 b2 tt W5 a2 g5 15 21 oy c2? W1 23
+p4Rl08 k5 33 22 34 12 f2 l2 31 s2 17 2* l1 33 q2
+p4Rl09 r2 17 t3 17 s2 g1 31 12 18 h 15 24 14 26
+p4Rl10 c2 17 46 15 17 uf ~ t4 33 c2 17 ex 24
+p4Rl11 18 h 15 33 f1 17 m3 r4 33 15 ob 12 q3 33
+p4Rl12 f2 33 c2 17 b4 33 26 q3 a5 s3 34 m2 33
+p4Rl13 ot 15 71 31 : 22 m1 14 : ob 15 27 32 b1? r5
+p4Rl14 32 u3 15 t4 33 c2 33 27 a2 17 q2 ~ 26
+p4Rl15 c3 15 r2 17 g1? 31 12 18 h 15 24 14 26 ob
+p4Rl16 c2 32 m2 a2 33 q2 b2 tt f2 l2 31 c2 26
+p4Rl17 oy t2 17 22 k3 h 15 33 u4 17 c2 330
+p4Rl18 f2 ag 33 ell 33 ut ; r4 31 s2 33 11 27 h
+p4Rl19 ib 15 oc t2 17 k1 33 f2 33 oy a2 k3 15
+p4Rl20 a2 33 c1 tt t4 33 t4 17 34 12 f2 l2 31 s2
+p4Rl21 2* s1 27 r2 330 qx l1 33 , W5 c2 q2
+p4Rl22 33 g2 17 f2 12 oy 27 a2 17 ag 27 33
+p4Rl23 22 r3 15 r3 h t2 17 a5 33 c2 33 , ib 15
+p4Rl24 71 31 : 22 m1 14 : 11 24 m3 f2 11 33 u2? 17
+p4Rl25 a2 33 j4 33? s2 33 it 15 33 d1 31 ~ ut 33
+p4Rl26 ib 15 17 71 31 : 22 m1 14 : 45 h2 c2 33 j4
+p4Rl27 35 21 10* q2 24 h ~ 26 g1 k2 17 W5 f2
+p4Rl28 26 g1 33 ell 33 h2 c4 h c1 tt ob W2
+p4Rl29 24? s2 33 g3 15 17 W5 c3 15 q2 r4? k5
+p4Rl30 s3 34 33 f2 m4 23 l2 33 oy j5 33 qx f2
+## f. 63v
+p5l01 l1 h 26 ell oy W5 c2 17 u2 17 a5 33
+p5l02 22 m4 s3 22 oy 18 h k2 27 m3 f2 33 11
+p5l03 33 18 s1 31 26 l1 h 15 33 W5 j4 33 m2 33
+p5l04 ob c2 tt 15 33 11 27 h oy a3 tt c3 15 r2 W5
+p5l05 r1 32 a2 33 f2 12 q1 h 26 ell 33 ib 15
+p5l06 oc 22 k2 24 h u4 31 c3 15 2* l1 330
+p5l07 g2 17 f2 a2 33 20 19 .
+p5l08 u4 a2 37 c1 33 43 17 g4 h ~ 26 f2 c1 h
+p5l09 s2 ib 15 oc 22 k2 24 h d1 31 ~ 27 a2
+p5l10 17 m2 23 l2 33 a2 37 c2 17 68 er 43
+p5l11 m1 h 26 q5 13 25 k3 h 15 34 21 d3 b3
+p5l12 11 11 33 W5 u2 33 c2 33 45 c2 33 27 33
+p5l13 t2 17 34 21 s2 33 d1 31 l? 34 12 f2 l2
+p5l14 31 s2 at oy 18 s3 21 26 ex 34 13 b1
+p5l15 r3 34 m2 c3 15 r2 17 a5 33 qx m5 ~ 34
+p5l16 c2 17 46 11 24 m3 f2 17 f2 f2 33 ot 15
+p5l17 71 31 : 22 m1 14 : f2 d1 ~ s2 s2 17 h1 k4
+p5l18 r3 15 t4 33 11 24 m3 f2 17 u3 14 q3
+p5l19 f2 17 n1 17 26 g2 37 r4 31 s2 11 33
+p5l20 f2 22 q3 21 d2 33 ell 33 c1 tt 41 c1
+p5l21 33 c3 15 68 er c2 32 15 17 tz 18 s3 21
+p5l22 26 ex 22 k2 24 h ib 15 oc . oy c2
+p5l23 q4 b4 33 d4 15 c2 q3 17 s2 11 27 h W5
+p5l24 26 g5 33 27 a2 17 m4 23 l2 33 25? 15?
+p5l25 q1 21 s3 22 k3 h 11 18 r3 ~ s3 q2 33
+p5l26 W5 c2 32 15 33 c2 11 27 h ob c2 17
+p5l27 at k5 tz 15 32 a5 17 22 15 ob 15 18 s1
+p5l28 17 13 j2 oy 11 33 r2 g2 33 k3 h 15
+p5l29 f1 17 m3 r4 33 g1 31 s2 33 u1 17 46
+p5l30 45 32 m4 26 23 d1 31 15 ob 18 k2 27
+## f. 61r
+p2Rl01 m3 f2 17 r5 13 b5 17 ~ W5 rr? 33 oy ob c3 15
+p2Rl02 at ex g3 33 15 ob f2 u4 17 21 d2 33 ell 33
+p2Rl03 j4 33 s2 ett 15 17 ul ib 15 32 bb? 33 aa c2 17
+p2Rl04 17? 15 33 uk 15 33 ib 15 m1 h 26 q5 13 25 k3
+p2Rl05 h 15 xx ~ r3 ~ s3 33 37? W5 43 33 W2 24 s2
+p2Rl06 33 W5 a2 u3 17 13? s2 33 11 33 a2 d2 23
+p2Rl07 k2 33 l4 22 s2 33 20? 19? .
+p2Rl08 34 12 Lam (ott) 11 27 h 43 17 g4 h ~ ob? f2
+p2Rl09 c1 h s2 ib 15 oc ob f2 l2? 31 s2 32 m2
+p2Rl10 a2 33 q2 b2 tt , f2 f2 33 ib 15 71 31 : 22
+p2Rl11 m1 14 : 27 a2 17 34 12 f2 c1 h s2 tt? 2* s1
+p2Rl12 33 oy c2 q2? 33 eff g1 31 26 W5 g2 17 f2
+p2Rl13 a5 33 22 11 ob m3 f2 17 l4 m1 26 k3 h 15
+p2Rl14 17 r5 12 r3 c3 15 33 11 14 6* s1 27 r2 qx
+p2Rl15 26 q2 24 h ~ s1 k2 17 r3 h t2 17 a5 33
+p2Rl16 c2 33 c2 q4 ub 31 : g2 17 17 a2 t4 31 l?
+p2Rl17 l1 h s3 22 s2 17 42 c2 d2 13 s5 32 l1 33
+p2Rl18 c1 s3 15 26 ]] 24 ~ t4 17 f2 j2 23 17 26
+p2Rl19 oy c1 17 27 32 15 ob r4 31 h 15 17 34 12
+p2Rl20 k3 f1 s3 34 33 34 c2 17 W5 r1 22 m1 23
+p2Rl21 l2 33 ~ ib 15 17 oc ul 15 ob u3 31 k3 f2 33
+p2Rl22 W5 j4 33 m2 33 r3 h a2 c3 33 f2 33
+p2Rl23 r4 rr? 33 c1 33 m4 h W5 c2 q4 r2 31
+p2Rl24 a2 33 ot 15 71 31 : 22 m1 14 : c1 tt f5
+p2Rl25 s2 ~ t2 17 26 q1 27 33 oy (ett) 33 ul all
+p2Rl26 r4 u4 31 c3 15 aa 18? s1 11 c2 33 c2 17
+p2Rl27 t2 17 11 24 m3 f2? s2 33 uk 15 33 41 11
+p2Rl28 27? h ib 15 71 31 : c5 17 h 31 : W5 59 11 24
+p2Rl29 m3 f2 r5 12 r3 c3 15 33 11 33 ib 15 71 31 :
+p2Rl30 22 m1 14 : W5 f2 a2 33 r3 h 11 31 a2 q1
+p2Rl31 24 26 t2 17 11 33 ag 26 r3 15 42 27 32 12
+## f. 61v
+p3Ll01 t2 17 18 h 24 c2 m2 17 15 17 g2 12 k3 h
+p3Ll02 15 17 27 17 r1 h 15 33 u3 31 k2 33
+p3Ll03 t2 17 k1 33 f2 33 c1 tt c3 15 r2 31 a2
+p3Ll04 eff ib 15 17 oc m1 23 l2 33 oy 46 c2 q2
+p3Ll05 33 g1 33 c2 33 oy 46 c2 q4 r2 31 a2 33
+p3Ll06 q2 ~ n2 13 s3 t2 t2 17 18 35 q4 h 15 33
+p3Ll07 oy 11 12 f2 d5 23 17 26 ell 33 ib 15 oc .
+p3Ll08 ell 33 W5 xx? k2 33 11 24 m3 22 a2 c2 33
+p3Ll09 13 j2 33 ul l1 h 15 33 (22) ul m5 17 a2 37
+p3Ll10 34 12 a2 q5 17 s2 32 ib 15 17 r2 24 26
+p3Ll11 f2 26 g1 m2 33 t2 17 18 35 q2 h 15 33
+p3Ll12 c2 17 r5 12 r3 c3 15 33 oy 41 34 a2 37
+p3Ll13 34 12 f2 c1 h s2 33 m2 a2 33 q2 b2 tt
+p3Ll14 43 17 c3 33 22 ~ a2 d5 17 c2 17 26 W5
+p3Ll15 ag 33 r4 33 c2 17 33 c1 c5 17 h ib 15
+p3Ll16 17 oc . g4 h ~ 26 f5 31 s3 f2 ob s2 17
+p3Ll17 n4 r3 s3 34 33 a2 37 g4 h f2 c1 h s2
+p3Ll18 33 aa 18 s1 11 c2 33 t4 17 ot 15 71 31 :
+p3Ll19 22 m1 14 : 15 ob ah 15 17 ~ 11 33 r5 12 r3
+p3Ll20 c3 15 33 j4 33 s2 k4? tt f2 u3 17 13 j2 26
+p3Ll21 oy 11 12 f2 d4 17 c2 17 26 ell 33 c2 q4 r2
+p3Ll22 31 a2 33 it ~ 15 a2 33 l2 tt 24 22 W5 f5
+p3Ll23 s2 32 f2 c2 37 15 33 W5 ag 33 20 19 .
+p3Ll24 r4 31 s2 42 27 a2 17 t2 17 rr 15 33 t4 33
+p3Ll25 g2? tt? f2 c1 h s2 33 g2 17 q2 33 aa 18 s1 11
+p3Ll26 c2 33 34 c2 17 ib 15 17 71 31 : c5 17 h 31 : W5
+p3Ll27 59 l3 26 11 12 d5 23 q5 33 22 c2 17 l4 m1
+p3Ll28 26 k3 h 15 17 r5 12 r3 c3 15 33 ul a2 37
+p3Ll29 f2 g1 31 s2 33 ell 33 l5 tt 15 33 ot 15
+p3Ll30 71 31 : 22 m1 14 : 41 c1 33 W5 t4 17 33
+p3Ll31 kk ag 33 c1 tt ib 15 oc c3 15 r2 ~ ib?
+## f. 62r
+p3Rl01 15 t2 33 s5 11 k3 s2 17 f2 26 g1 m2 33
+p3Rl02 t2 17 18 35 q2 h 15 33 ~ p4? 11 14 r5 12
+p3Rl03 r3 c3 11 15 17 ag 33 r2 37 15 33 g3 33
+p3Rl04 f2 f2 33 oll 33 ot 15 71 31 : 22 m1 14 : it
+p3Rl05 15 33 d1 31 ~ 11 27 h 11 33 c3 15 h2 m3
+p3Rl06 f2 34 12 k3 f1 s3 34 m2 ~ u1 17 W5
+p3Rl07 ot 15 c5 17 h 34 12 f2 l2 31 s2 33 m2
+p3Rl08 a2 33 q2 b2 tt 35 21 k3 h 26 a1 17 f2
+p3Rl09 l1 h 26 15 a2 33 l2 tt 24 22 ul f2 g1
+p3Rl10 31 s2 33 ot c1 15 33 26 f1 f2 33 c3 15 r2
+p3Rl11 r5 12 r3 c3 11 t2 17 18 35 q4 h 15 m2 17
+p3Rl12 l1 tt 15 33 11 12 f2 d5 23 17 26 ell 33 r4 31
+p3Rl13 s2 33 rr 33 ib 15 71 31 : 22 m1 14 : m1 h
+p3Rl14 W5? f2 a2 33 c1 tt u2 f2 33 c2 tt b4 32 l3
+p3Rl15 tt 12? q4 14 26 ~ t4 17 c3 15 2* ub 31 :
+p3Rl16 17 15 17 u2 31 h n 27 33 11 33 f2 r2 g2 33
+p3Rl17 c2 17 ub 31 : g2 17 17 a2 t4 31 l1 h s3 22
+p3Rl18 s2 17 a2 g1 17 k3 h c1 17 45 a2 18 s1 33
+p3Rl19 c2 33 , ib 15 71 31 : 22 m1 14 : 27 a2 17 r3 h W5
+p3Rl20 m2 23 l2 33 a2 c2 33 13 j2 33 ~ f2 26 q1 f2
+p3Rl21 33 t4 33 f2 l2 31 s2 33 r5 12 r3 c3 15 33
+p3Rl22 l4 m1 26 k3 h 15 ob s1 27 r2 qx q2 24 h
+p3Rl23 18 s1 k2 17 f2 m4 23 l2 33 oy W5 t2 17 18
+p3Rl24 h 11 21 d2 33 22? r4 s1 m2 33 b4 32 l3 18
+p3Rl25 12 q4 14 26 ~ t2 17 u2 33 c2 26 ell 33 ut? 33
+p3Rl26 { m1? W5 c2 tt 15 33 27 17 j5 33 qx rr 33 eff
+p3Rl27 g4 h ~ 26 f2 c1 h s2 ib 15 17 oc . oy 71 31 :
+p3Rl28 22 m1 14 : g3 15 17 W5 a2 t4 31 l1 h s3 22
+p3Rl29 s2 c3 15 r2 33 38 u2 37 s2 33 m2 a2 33
+p3Rl30 q2 b2 tt 25 q1 21 26 rr 33 c2 33 f2
+p3Rl31 u1 31 s2 33 11 24 f2 33 g1 33 c3 22 eff
+## f. 62v
+p4Ll01 18 h q3 15 a2 33 t2 17 r3 f2 31 26 oy
+p4Ll02 f2 f2 33 15 ob 44 46 f2 u2 36 15 31 26
+p4Ll03 11 27 h t2 17 18 35 q4 h 15 33 ib 15 17
+p4Ll04 43 17 oy? 22 m2 c3 22 ~ s2 33 g2 17
+p4Ll05 q2 33 35 q3 33 b3 n1 k2 33 q1 s3 d3 b1
+p4Ll06 s3 34 m2 ~ ob m2 17 g1 31 12 6* u4 h 15
+p4Ll07 33 11 c1 s4 c3 15 r2 ~ u2 m3 f2 17 11 27 h
+p4Ll08 ul 69 ex 24 ~ h 15 17 r2 24 s2 33 u1 33 ~
+p4Ll09 t4 17 c2 q3 ~ 26 t4 33 ib 15 17 oc t2 17
+p4Ll10 k1 33 22 26 oy m4 s3 22 a2 d5 33 c2 33
+p4Ll11 ell 33 r4 31 s2 t4 33 15 ob 15 32 g4 h u5
+p4Ll12 17 c3 f2 33 c4 32 12 b1 n3 s2 31 W5 ex c2
+p4Ll13 33 b4 33 r2 33 ~ g3 15 17 27 a2 17 a2
+p4Ll14 37 W5 12 q3 33 f2 33 r4 kk W5 15 23
+p4Ll15 q2 33 12 q2 24 26 18 s2 24 33 c2 33 31*
+p4Ll16 c2 b2 32 12 q3 ~ 72* = h4? g1 33
+p4Ll17 t4 33 f4 n r2 33 == u4 31 21 21?
+p4Ll18 q3 c2 q3 h xx? t4 33 k2? 37? 15 33 ==
+p4Ll19 11 33 26 g4 33 r4 23 k2 17 33 20 19
+p4Ll20 39 20
+p4Ld1 44 s2 170 m2 a2 33 q2
+p4Ld2 b2 tt as3 69 ex oy
+p4Ld3 ib oc oy 69 ex 20
+
+# DECODE R2184: transcription in reading order (leaf order by catchwords), first pass except where a page header says second pass.
+# Tokens as in the key file; ? = doubtful reading; * = number marked with a double-crossed stroke; (x) = struck out.
+## f. 64r
+q1l01 Lam W5 u3 tt 15 33 41 c3 15 oc . oy ib 15
+q1l02 71 31 : c5 17 h 31 : W5 59 q2? 24 21 k3 h
+q1l03 a2 37 r3 h 15 17 u4 f2 33 oy a2 26 q1
+q1l04 h s2 26 ob u1 tt f2 d1 23 17 a2 37 f2
+q1l05 f2 33 u2 17 s3 f2 33 f2 18 h u3 33
+q1l06 c2 33 k2 27 21 s2 33 c1 tt eq iq iff
+q1l07 22 k3 15 12 s2 ~ t1 26 s2 17 uf s2 27 26
+q1l08 18 h 15 17 m1 s3 34 33 f2 q1 26 g2 33
+q1l09 c1 g2 q4 W5 c2 q2 33 a2 ~ 26 l4 22 k3
+q1l10 h ~ s2 17 11 12 u2 33 c5 33 22 oy 27 32
+q1l11 12 t2 17 xx? 17? 33 c1 17 46 W5 a2 r4 17
+q1l12 f2 33 18 s2 g2 33 c2 33 27 33 g2 24 31
+q1l13 t4 17 W5 j4 32 l2 33 r3 h a2 l5 tt 24
+q1l14 f2 26 oy m4 s3 22 a2 d5 33 c2 33 c3
+q1l15 15 t4 17 c3 15 r2 32 as3 24 23 m2 33
+q1l16 45 f2 q3 h s2 s2 d4 15 c2 q1 W5 15 17
+q1l17 m2 u2 17 33 m1 h f2 f2 33 u2 17 s3 f2
+q1l18 33 W2 24 s2 33 15 ob W5 q3 h s2 33 oy
+q1l19 r3 h c1 17 45 eff 32 c1 s4 a2 17 k3 33
+q1l20 c2 33 15* h5 m3 24 h2 tz k1 27 21 d2 33
+q1l21 c2 33 h1 23 17 ~ 15 33 f2 17 eff 15 ob
+q1l22 44 W5 t2 17 a3 33 c2 33 oy ett 15 ob
+q1l23 W3 22 oy 43 ob W5 c2 32 38 u2 13 25
+q1l24 oy 11 33 c2 u3 15 c2 17 11 17 s3 b5 k5 ~
+q1l25 s2 17 s3 27 ~ r4 s1 m2 33 c4 l1 k2 33
+q1l26 45 f2 q3 h s2 s2 33 d4 15 c2 q3 ~ l3 26
+q1l27 ah q2 17 32 a2 r1 22 26 oy c1 17 ob m2
+q1l28 33 15 17 u2 23 m2 26 u2? 31 h n u3 15
+q1l29 11 27 h c3 15 11 17 s3 b5 k3 r2 13 q2 s3
+q1l30 24 32 27 12 q3 f2 33 t4 31 f2 33 c2 33
+q1l31 ob g1 31 26 ~ ot 14 26 19 39 20 .
+## f. 64v
+q2Ll01 35 q3 l4 l1? m2 11 26 b4 33 18 s1 33 xx?
+q2Ll02 15 26 ob t3 34 k1 a3 k3 ~ ob s2 17
+q2Ll03 27 26 q1 32 p2 n1 17 s2 32 11 l3 b3
+q2Ll04 s3 11 15 m2 36 27 ~ 11 31 s2 17 11 31 s2 q3
+q2Ll05 27 ~ b4 32 l4 c1 xx? 15 26 b1 15 s2 q1 xx?
+q2Ll06 t3 | 11 17 s3 b5 k3 ux ~ ob s2 17 oc 15 26 69 59
+q2Ll07 b4 33 13 k5 r3 35 q4 27 26 15 26 r2 13 q2
+q2Ll08 s3 g3 13 ob r2 17 s3 r5 33 26 37 c2 32 p3
+q2Ll09 l3 ~ r3 d5 15 q5 33 26 15 36 b2 31 xx? l4?
+q2Ll10 c4 l3 m4 k2 f1 s4 b5 32 15 36 n2 c3 s3 34
+q2Ll11 m2 r5 11 15 oc c2 c1 s4 13* h5 k3 24 11 33 m4
+q2Ll12 35 q4 36 24 l2 15 k1 35 r4 , p3 34 12 12
+q2Ll13 q2 t3 s1 s2 32 s2 32 n4 q3 ~ l4 c4 m4 33
+q2Ll14 k3? n4 s5 15 q5 33 26 ob b3 21 q1 n4 m3
+q2Ll15 (ob) (b3) (11) 15 26 d1 b3 k2 15 q5 33 26 15 36
+q2Ll16 c3 13 s4 26 q1 33 ~ l3 ~ r4 15 36 15 32 35 k1 q3
+q2Ll17 g5 13 q2 d2 17 q2
+q2Ll18 27 31 s3 l5 ~ 11 17 s3 b5 k5 ~ r2 13 q2 s5 ~
+q2Ll19 n 26 s1 k3 ~ p3 g3 13 ob r2 17 s5 ~ n 26
+q2Ll20 Lam 34 13 s1 t4 b5 q2 26 71 27 26 r2 q2
+q2Ll21 m3 ~ s5 ~ ec c1 m3 11 15 , c4 l5 ~ bi?
+q2Ll22 g1 tt 24 b1 b1 tt 15 31 k2 m1 11 k3 24 p2
+q2Ll23 g5 24 13 d4 15 c2 q3 35 q4 36 24 l2 11 13
+q2Ll24 b2 c1 33 26 .
+q2Ll25 b4 33 13 k5 r1 d5 15 q5 33 26 g1 15 13
+q2Ll26 34 32 m3 11 ob s2 17 35 q1 15 l2 l4 q1 s4
+q2Ll27 ~ r5 11 15 oc 15 26 r2 q2 m3 s1 s3 ~ r5
+q2Ll28 11 15 15 k2 13 s4 q1 k3 ~ 35 k2 m3 n4 s2 33
+q2Ll29 s3 11 q3 34 ~ t3 f4 q2 d1 b5 31 s1 s3 ~ 11
+q2Ll30 13 l1 33 c1 s4 q5 32 11 r5 24 ~ 35 q3 33
+q2Ll31 b3 n1 k3 a5 ~ 24 35 r3 ~ b4 33 b2 tt
+q2Ll32 34 q5 32 15 26 q2 b3 35 q4 b2 b4 32 l5
+q2Ll33 s1 s4 q5 32 r5 12 q1 s3 d3 b1 s3 34 m2
+q2Ll34 r5 11 15 oc . 15 26 r2 q2 m3 s1 s3 ~ 15 k2
+## f. 67r
+q4Rl01 13 s4 q1 k3 ~ p1 ~ 27 26 q3 27 ~ p2
+q4Rl02 n1 17 s3 ~ 35 k2 m3 n4 s2 33 s3 11 q3 24
+q4Rl03 ob 26 q1 18 n1 s3 27 32 p3 33 p2 g2 12
+q4Rl04 c4 l1 c1 q5 32 11 c1 s1 g5 h5 ~ b4 32 n5
+q4Rl05 s1 33 c1 q5 32 15 36? 26 q1 c2 33 c1 18?
+q4Rl06 15 26 b4 32 l5 s1 33 c1 ~ 35 q4 l3 26
+q4Rl07 s5 33 26 ob p4 q5 32 d3 c2 32 35 q1 15
+q4Rl08 r2 33 ~ g4 13 ob 18 26 q5 l2 33 s5 32
+q4Rl09 11 35 q1 15 m4 l3 m1 s3 ~ c4 l3 m3
+q4Rl10 ~ 35 k2 m3 n4 s2 33 s3 11 q3 24 ~
+q4Rl11 r5 12 r3 22 m1 s5 32 15 26 r3 f3 31
+q4Rl12 k3 ~ l5 (m1) m3 s5 32 n 26 11 13 s5 32
+q4Rl13 a2 17 k3 m3 25?* h5 m3 24 40? 72* 20
+q4Rl14 39 20 19 40? .
+q4Rl15 oy c1 33 g3 15 17 27 a2 17 43 17 g4 h
+q4Rl16 18 26 f2 c1 h s2 ib 15 oc m1 h 11 33
+q4Rl17 k1 tt t4 17 ob r2 q3 17 s2 33 d4 15 c2
+q4Rl18 q3 ~ 11 17 26 . 9* . ib 15 71 31 : 22 m1 14 :
+q4Rl19 W5 ex 41 c3 15 t4 17 g3 33 l3 26
+q4Rl20 c2 q4 r2 31 a2 33 ob c2 17 c1 17 ob
+q4Rl21 t2 17 l2 31 s2 17 35 q4 t3 r3 34 m1 31
+q4Rl22 xx? 18 s2 g2 33 u3 15 11 27 h ib 15 71 31 :
+q4Rl23 c5 17 h 31 : W5 59 W5 c2 tt 15 33 11
+q4Rl24 13 b2 tt 24 34 33 l3 26 ob t3 s3 q2
+q4Rl25 33 ag 33 u1 17 W5 c3 15 r2 31 a2
+q4Rl26 43 33 q2 24 21 k3 h 15 33 27 32 12
+q4Rl27 18 s2 33 c2 33 m1 h r3 h 27 32 12
+q4Rl28 r4 u3 31 k3 f2 17 t2 17 11 33 ag 26
+q4Rl29 41 ett 15 17 ul r3 15 ib 34 h2 c2 17
+q4Rl30 W2 24 26 c3 15 f2 l1? 24 m2 iff? ~ u4
+q4Rl31 31 d1 17 26 23 oy c2 tt 15 33 r4 26 g2
+q4Rl32 27 17 15 17 g1 31 s2 m2 VV 15 33 ~ b4
+## f. 67v
+q5l01 33 r2 17 t1 s3 34 33 l3 26 11 33 f2 k2
+q5l02 f2 33 ot ag 33 oy h2 g1 17 s2 17 11 31
+q5l03 a2 q1 24 26 ~ r3 15 oy ib 15 17 tz 18 s3 21
+q5l04 26 f1 33 tz 34 23 33 t2 17 18 h 27 31
+q5l05 c2 s2 17 c3 33 f2 33 t4 33 f2 f2 33 u2
+q5l06 17 s3 f2 33 ed ~ 35 q2 tt 27 q2 33 f2
+q5l07 f2 33 a2 q5 17 s2 33 iff? ~ VV? 15 33 f2
+q5l08 26 q5 13 25 26 u4 17 c2 33 . c1 g2 q4
+q5l09 11 27 h W5 c2 tt 15 33 r4 27 k1 f3 17
+q5l10 q2 26 26 = oy b4 33 r2 17 t3 q5 33 22
+q5l11 t4 17 44 33 c2 17 g3 31 21 oy 11 18
+q5l12 r3 ~ s2 33 tz u4 31 t4 33 m4 26 g2 33
+q5l13 41 34 rr 33 g4 h ~ 26 f2 c1 h s2 71 31 :
+q5l14 22 m1 14 : 45 c3 15 t4 33 43 17 g4 h ~
+q5l15 26 f2 c1 h s2 17 ib 15 17 oc . oy 71 31 : c5
+q5l16 17 h 31 : W5 59 g3 15 17 27 a2 17 11
+q5l17 33 g2 q4 a2 18 h 15 g2 m2 11 12 34
+q5l18 17 14 m5 33 22 c2 ~ |: s3 s5 31 :| g2 17
+q5l19 q2 33 64 c2 f4 n r2 l3 26 c2 32 r2
+q5l20 31 a2 33 25 q1 21 26 c1 17 W5 rr 33
+q5l21 c2 33 oy ob 34 q3 f3 m1 k3 27 a2 17
+q5l22 f2 a2 m2 33 f2 u1 31 26 ~ c5 17 h c2
+q5l23 q4 22 k2 24 h l2 tt 24 f2 a2 t4 31
+q5l24 l1 h s3 22 s2 c2 n5 s3 17 s2 |: s3 s5 31 :|
+q5l25 g2 17 q2 33 u4 31 21 21 q3 c2 q3 h
+q5l26 64 t4 33 k2 37 15 33 oy 11 33 26 g4 33
+q5l27 r4 23 k2 17 25 q1 21 26 22 k2 24 h
+q5l28 d1 31 ~ a2 37 f2 12 q1 h 26 oy 15 36
+q5l29 26 q1 c3 17 s2 17 t4 31 l1 h s2 33 g3 15
+q5l30 17 46 26 q1 13 s3 q2 33 oy b4 33 d2 q3
+q5l31 q2 33 ag 33 , r2 31 a3 f2 r3 h 11 27
+q5cw h l3
+## f. 65r
+q2Rl01 h l3 26 15 oc 44 d4 31 f2 33 c2 17 f2 18
+q2Rl02 s1 31 26 t2 17 11 24 m3 f2 26 oy t2 17 22 k3
+q2Rl03 h 15 33 20 39 .
+q2Rl04 15 17 ~ 26 k3 h c1 tt ot 15 71 31 : 22 m1 14 :
+q2Rl05 W5 ex t4 17 r3 h oy ib 15 r5 13 b2 tt 34
+q2Rl06 q2 33 11 32 15 17 tz 18 s3 21 26 g3 15 l3 26
+q2Rl07 ob 34 12 a2 q5 17 s2 ~ d4 15 c5 ~ l3 26 15
+q2Rl08 ob W5 26 q2 26 s2 33 oy c1 tt 15 31 12 ob ot
+q2Rl09 15 32 a2 22 q3 21 c2 17 f2 18 s1 31 26 ob
+q2Rl10 25? g1 31 26 c3 15 r2 ~ 11 33 m2 23 l2 33
+q2Rl11 41 u1? 33? r3 15 t4 33 11 33 d1 33 22 a2 37
+q2Rl12 c2 tt 15 33 11 12 g1 33 14 k5 33 22 u5 17
+q2Rl13 13 25 k3 h ob s2 17 t2 m3 24 17 26 oy b4
+q2Rl14 33 b5 17 q3 17 26 g2 26 s2 33 20 , 39 19
+q2Rl15 r2 b5 33 c4 , 22 k2 24 h c1 33 r3 15 11 31
+q2Rl16 31 c1 tt h2 m3 f2 35 q1 15 ~ s3 q2 33 oll
+q2Rl17 33 u1 tt ib 34 t3 f4 q2 35 q1 15 c3 13
+q2Rl18 s4 q5 32 11 17 s3 b5 k4 q5 32 d4 15 c2
+q2Rl19 q3 ~ ob u2 31 h n r3 15 h2 tz 26 f2
+q2Rl20 l2 31 s2 17 l1 tt 15 33 l3 26 15 ob 26
+q2Rl21 q2 26 s2 33 W5 26 g5 15 33 34 c2 17
+q2Rl22 W5 ag 33 34 12 k3 f2 (17) 26 20
+q2Rl23 g3 33 f2 f2 33 11 27 h 14 q3 26 s2 33 ~
+q2Rl24 43 17 oy g4 h ~ 26 f2 l2 31 s2 ib 15
+q2Rl25 oc oy 71 31 : c5 17 h 31 : W5 59 ob
+q2Rl26 r4 s1 m2 ~ d4 15 c5 ~ ot 15 71 31 : 22
+q2Rl27 m1 14 : 22 k2 24 h l2 tt 24 22 45
+q2Rl28 m2 23 l2 33 oy t2 17 18 35 q2 h 15 33
+q2Rl29 r4 u4 31 t4 17 r3 h oy c2 q4 r5 13
+q2Rl30 b2 tt 34 q2 33 41 c3 15 h2 m3 f2 a2
+q2Rl31 m2 d3 b3 11 f2 m3 15 tt 15 33 W5 ag
+q2Rl32 33 u2 31 h 15 17 W5 43 17 r2 24 s2
+## f. 65v
+q3Ll01 33 f2 f2 33 15 ob 44 18 s3 n5 k3 17 T
+q3Ll02 oy W5 f2 r1 22 26 u4 17 c2 33 20 .
+q3Ll03 Lam c1 tt n5 33 s5 32 42 a2 k1 33 f2
+q3Ll04 33 qx u4 l3 26 ot 15 71 31 : 22 m1 14 :
+q3Ll05 W5 c3 15 r2 17 b4 33 d4 15 c2 q1 s3 34
+q3Ll06 33 W5 b4 33 b5 17 q3 q2 33 rr 33 r3 h
+q3Ll07 c3 15 r2 31 a2 c1 g3 33 15 17 25 k2 17 26
+q3Ll08 c1 tt r3 15 2* s1 27 r2 33 qx l1 33 W5
+q3Ll09 d5 n oy 4* (g2u) t3 15 17 g5 33 c2 17 26
+q3Ll10 35 d2 17 14 26 g1 31 s2 33 oy g2 17 f2 a2
+q3Ll11 33 oll 33 20 19 .
+q3Ll12 24 32 d1 31 l? r4 33 ~ s2 33 c3 15 r2 t4
+q3Ll13 33 69 (19) ex W5 34 12 f2 l2 31 s2 32
+q3Ll14 d4 15 c2 q2 15 ob f2 u3 31 k3 22 s2 l1 330
+q3Ll15 18 h 11 21 26 d5 17 s2 17 ob ~ d2 31 14
+q3Ll16 26 f2 g2 33 oy l3 26 44 33 b4 330
+q3Ll17 h5 33 f3 17 26 18 s2 g2 33 u5 17 c2 ,
+q3Ll18 24 ~ 26 t2 17 22 k3 h 15 33 c1 tt r2?
+q3Ll19 31 a3 f2 eff ib 15 17 oc . g4 g2 17 aa 24
+q3Ll20 s2 26 b4 32 l1 33 c4 ot oy l3 26 r2 31
+q3Ll21 a3 f2 17 ib 15 17 l1 33 18 h 11 21 26 n
+q3Ll22 22 k2 24 h c2 33 ub k3 h 15 33 f2 g1
+q3Ll23 31 s2 33 ell 33 ut h2 c4 h c1 tt (c3)
+q3Ll24 (15) c2 33 h2 m3 f2 33 34 21 d3 b3 15
+q3Ll25 17 33 c2 tt 15 33 b4 32 l1 33 c4 ib 15
+q3Ll26 71 31 : 22 m1 14 : c3 15 r2 17 15 17 eff
+q3Ll27 f2 a2 33 ell 33 c3 15 h5 q3 ~ c3 13 s3
+q3Ll28 34 33 27 a2 17 c3 15 r2 31 a2 m1 h
+q3Ll29 ed ~ 12 q1 27 h f2 ag 33 r2 31 a3
+q3Ll30 f2 17 11 27 h u1 33 u1 tt u3 h s3 f2 ~
+q3Ll31 t4 17 d3 15 k2 c1 17 27 a2 17 l1 33 aa
+q3Ll32 ed ~ q1 26? g1 31 s2 33 u5 17 c2 | h2 c2 ~
+## f. 66r
+q3Rl01 l1 31 l3 26 c1 17 W5 f2 W4 f2 33 oy 24
+q3Rl02 23 l2 c1 17 a2 37 ot t4 s5 32 W5 f2 a2
+q3Rl03 33 t2 17 18 s1 26 s2 26 r4 33 ~ s2 33 n
+q3Rl04 11 27 h g3 15 a2 37 44 ~ 26 ul c1 33 l3
+q3Rl05 26 44 33 69 oy F 15 33 r4 c3 15 r2 32
+q3Rl06 d4 15 c2 q3 11 13 b2 c3 q2 33 l4 22 s2 33
+q3Rl07 f2 g1 31 s2 33 ell 20 19 .
+q3Rl08 all 24 32 27 12 q3 f2 33 11 27 h a2 37 k2
+q3Rl09 tz? 17? 15 17 u2 23 m5 33 22 u2 f2 33 c2 tt
+q3Rl10 eff 32 22* 7* 12 q3 ~ m2 22 ~ 26 g3 33 W5
+q3Rl11 61 f2 18 h k4 tt 15 m2 33 d4 15 c2 q3 ~ c1
+q3Rl12 17 d5 17 f2 g1 31 s2 33 u4 17 c2 33 c1 tt n
+q3Rl13 f5 15 26 oy c2 32 f2 l1 24 m2 33 u2 r2 33
+q3Rl14 t4 17 26 q1 22 k3 h ot u5 17 c2 u1 33 ib
+q3Rl15 15 71 31 : 22 m1 14 : ob r2 31 a3 f2 l3 26
+q3Rl16 15 ob 26 q2 26 s2 33 26 g2 s2 33 r3 15 11
+q3Rl17 27 h r3 h u3 31 k3 22 c1 17 W5 15 17 25
+q3Rl18 k2 q2 26 it 11 13 b2 tt 24 34 33 41 xx? c2
+q3Rl19 f2 18 s1 31 26 ul m1 h xx? xx? xx? xx? xx?
+q3Rl20 s2 17 a5 33 qx m5 ~ 41 l3 26 r1 32 12 26
+q3Rl21 k3 h 15 33 W5 26 g5 15 33 oy a2 k3 15
+q3Rl22 a2 33 c2 q2 33 c1 17 ob 18 s2 g2 33 c2
+q3Rl23 17 g4 g2 17 b4 33 d4 15 c2 q3 17 s2 33
+q3Rl24 a2 u3 17 13 j2 26 ell 33 ut? 33 ; 41 rr 33
+q3Rl25 43 17 oy g4 h ~ 26 f2 c1 h 26 ib 15 oc
+q3Rl26 oy 71 31 : c5 17 h 31 : W5 59 27 a2 17 m4
+q3Rl27 23 l2 33 a2 37 ib 15 33 27 12 q3 f2 33
+q3Rl28 ob a2 r1 22 s2 32 d4 15 c2 q2 a2 22 q3
+q3Rl29 21 d2 m2 33 a5 33 qx ~ 22 m4 tt 15 33
+q3Rl30 ib 15 34 21 d3 b3 11 c1 g3 33 W5 ob s2
+q3Rl31 17 n4 m3 q2 33 c1 tt t4 33 c2 m2 33
+q3Rl32 27 a2 17 r4 s1 m2 69 ex 24 ~ h 15
+q3Rl33 11 13 b2 tt 24 34 33 c2 17 b4 33 r2 33
+## f. 66v
+q4Ll01 r5 ~ 15 g3 ~ 26 a2 37 f2 12 q1 h 26
+q4Ll02 oy c1 17 45 r2 31 a3 f2 l3 26 ot 15 17
+q4Ll03 71 31 : 22 m1 14 : 11 12 f2 g1 33 14 k2 26
+q4Ll04 ell 33 l4 f2 . c2 tt 15 33 W5 27 17
+q4Ll05 j5 33 qx oy 18 s2 s2 17 d2? ~ 26 g1 31 s5 33 22 rr
+q4Ll06 33 43 17 r2 24 26 ~ ub 31 : oy 71 31 : g3 17
+q4Ll07 W5 18 n2 b3 11 k3 s2 17 a2 t4 31 l1 h s3
+q4Ll08 22 s2 g2 17 q2 33 c2 n5 s1 s3 c3 15 r2 , (33) 69
+q4Ll09 ex 24 ~ h 15 33 11 13 b2 tt 24 34 33 ~ q2
+q4Ll10 b2 tt 11 24 f2 33 g1 33 c3 22 eff 18 h
+q4Ll11 q3 15 a2 33 oy f2 r3 22 k2 26 11 27 h t2 17
+q4Ll12 18 35 q4 h 15 33 ob m2 17 g1 31 12 6* u4 h
+q4Ll13 15 33 ib 15 17 43 17 oy 22 m2 c3 22 ~ s2 33
+q4Ll14 g2 17 q2 33 35 q3 33 b3 n1 k2 33 oy b4 32
+q4Ll15 l3 26 s2 33 s2 33 q1 s3 d3 b1 s3 34 33 oy
+q4Ll16 f2 m2 23 12 g1 31 s5 33 22 a2 37 W5 12
+q4Ll17 q3 33 f2 33 . r4 kk W5 15 23 q2 33
+q4Ll18 12 q2 24 26 18 s2 24 33 c2 33 31?* 10* 12
+q4Ll19 q3 ~ 20 19 72* 39 30? 19 = h4 g1
+q4Ll20 33 64 t4 33 f4 n r2 == u4 31 21
+q4Ll21 21 q3 c2 q3 h 64 t4 33 k2 37 15 33 ==
+q4Ll22 == 11 33 26 g4 33 r4 23 k2 17 20 39
+q4Ld1 Lam 69 ex 11 13 b2 tt 24
+q4Ld2 34 33 ~ 26 q1 13 s1 26
+q4Ld3 W5 c2 32 d4 15 c2 q2 as3
+q4Ld4 ib 15 17 oc oy 69 59 20
+q4Ld5 39
