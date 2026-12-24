@@ -1,0 +1,9 @@
+lines: 21; paragraphs: 6
+cipher words: 61; clear passages: 30
+cipher signs: 235; not read: 2; read: 233 (99.1%)
+cipher words whose reading is exactly what the key gives: 61 of 61
+cipher words marked doubtful: 10; without a doubt mark: 51 (83.6%)
+clear passages marked doubtful or partly unread: 17 of 30
+signs in the key: 19 (single 7, two-digit 12); all used: True; signs used but not in the key: none
+uses: d=e 41, 5=a 37, 36=o 20, 32=n 17, 49=r 17, 59=t 14, b=d 14, 63=u 13, 18=i 13, 41=p 10, 0=c 8, 54=s 7, 23=l 7, 3=f 3, 19=h 3, 2=b 3, 27=m 3, 8=g 2, 45=q 1
+plain letters with more than one sign: none

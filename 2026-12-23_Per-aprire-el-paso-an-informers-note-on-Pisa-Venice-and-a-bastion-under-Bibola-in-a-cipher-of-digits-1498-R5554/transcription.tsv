@@ -1,0 +1,92 @@
+line	para	kind	tokens	reading	doubt	note
+1	1	clear		Am.	1	abbreviation; perhaps "Amico"
+1	1	cipher	d	e	0	between two points; "è"
+1	1	cipher	63 d 32 63 59 36	uenuto	0	
+1	1	cipher	b 5	da	0	
+1	1	cipher	41 18 54 5	pisa	0	
+1	1	clear		e dice che'l	0	
+1	1	cipher	41 49 36 63 d b 18 59 36 49 d	proueditore	0	
+2	1	clear		gli ha dito che'l	0	
+2	1	cipher	49 18 59 36 49 32 5	ritorna	0	
+2	1	cipher	5	a	0	a struck-out group follows
+2	1	cipher	41 18 54 5	pisa	0	
+2	1	cipher	5	a	0	
+2	1	cipher	b d 54 d 54 d 59 36	deseseto	1	the seventeenth? ends in o
+3	1	cipher	b d	de	0	a struck-out group follows
+3	1	cipher	45 63 d 59 36	queto	1	a small sign is written above after d; I take the word for "questo"
+3	1	clear		et che'l	0	
+3	1	cipher	23 18	li	0	
+3	1	clear		dam	1	"dan(o)"?
+3	1	cipher	54 d 59 d 0 d 32 59 36	setecento	0	a struck-out group follows (cavali, begun too early)
+4	1	cipher	3 5 32 59 18	fanti	0	
+4	1	cipher	d	e	0	between two points
+4	1	cipher	0 5 63 5 23 18	cauali	0	
+4	1	cipher	b 63 0 d 32 59 36	ducento	0	
+4	1	clear		et de victuaglia bastanza	1	second word unsure
+5	1	cipher	41 d 49	per	0	
+5	1	cipher	5 41 49 18 49 d	aprire	0	
+5	1	clear		el paso	0	
+5	1	cipher	b d	de	0	
+5	1	cipher	63 d 32 18 49 d	uenire	0	
+5	1	cipher	b 5	da	0	
+5	1	cipher	23 d	le	0	
+5	1	cipher	59 d 49 d	tere	0	
+5	1	clear		del	0	
+6	1	cipher	b 63 0 5	duca	0	
+6	1	cipher	3 d 49 5 49 5	ferara	0	
+6	1	clear		in qua liberamente, et cossì ha ordinato.	0	
+7	2	clear		Se aspecta la conclusion	1	last word unsure
+7	2	cipher	b 5	da	0	
+7	2	cipher	63 d 32 d 0 19 5	uenecha	1	Venice; the sign before 5 is the 19 of "che" (line 11), so the word is spelled with h; I do not see 18 (i) here
+7	2	clear		del Capitaniato	0	
+7	2	cipher	41 d 49	per	0	
+8	2	cipher	41 5 59 49 d	patre	1	sense not clear
+9	3	clear		Como sia el vero la ordine per fare	1	"la ordine" unsure
+9	3	cipher	63 32 36	uno	0	a struck-out sign follows
+9	3	cipher	2 5 54 18 36 32 36	basiono	1	a mark is written above after 54; "bastiono"
+10	3	clear		soto	0	
+10	3	cipher	2 18 2 36 23 5	bibola	0	
+10	3	clear		in uno loco dove per dire	1	
+10	3	cipher	5 23 5	ala	1	
+10	3	cipher	32 X 3 5 49 5	n?fara	1	one or two signs not read; an insertion mark above
+10	3	cipher	41 d 49	per	0	
+11	3	cipher	0 19 d	che	0	
+11	3	cipher	23 d	le	0	
+11	3	cipher	8 d 32 59 d	gente	0	
+11	3	clear		de vostra S.	0	
+11	3	cipher	32 36 32	non	0	
+11	3	cipher	41 5 54 5 32 36	pasano	0	
+11	3	clear		et li	0	
+12	3	clear		[…] sta in bon proposito et […]	1	most of the line not read
+13	3	clear		bon partito per amore […]	1	
+14	4	clear		per freza et per essere mal pratico non poso scrivere più	1	"freza" unsure
+15	4	clear		la S. V. nota qui de poco.	1	
+16	5	clear		Am.	1	
+16	5	cipher	27 d	me	0	
+16	5	cipher	5	a	0	
+16	5	cipher	b 18 59 36	dito	0	
+16	5	clear		[…]	1	two short words not read
+16	5	cipher	b d	de	0	
+16	5	clear		venir	0	
+16	5	cipher	b d	de	0	a clear word is struck out after it
+16	5	cipher	41 5 49 27 5	parma	0	written above the struck word
+17	5	cipher	63 32 36	uno	0	
+17	5	clear		che vene	0	
+17	5	cipher	b 5	da	0	
+17	5	cipher	63 d 32 d 0 19 5	uenecha	1	as in line 7
+17	5	clear		che porta la conclusion	1	last word unsure
+18	5	clear		del mar.	1	or "del tuto"
+18	5	cipher	d	e	1	between two points; perhaps a clear "d."
+18	5	cipher	d	e	0	
+18	5	cipher	36 27 36	omo	0	
+18	5	cipher	b d	de	0	
+18	5	cipher	d 59 5	eta	0	
+18	5	clear		[…]	1	two clear words not read (a number?)
+18	5	cipher	5 32 18	ani	0	
+18	5	cipher	X 5 8 49 36	?agro	1	first sign looks like 23 (l); "magro" would be 27
+19	5	cipher	5	a	0	
+19	5	clear		le brazali, zipone e calze bianche, bareta rossa	1	"brazali" unsure
+19	5	cipher	5	a	0	
+20	5	cipher	0 5 63 5 23 36	caualo	0	
+20	5	clear		anche per una mula.	1	"anche" unsure
+21	6	clear		Ho bisogno de cavalari et de dinari. A V. S. me raco.	0	

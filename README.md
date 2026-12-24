@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (76)](#historical-cryptography-76) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (77)](#historical-cryptography-77) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (76)
+## Historical cryptography (77)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -104,6 +104,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-23 | "Lassaria inanci cadere el cielo": a partly ciphered letter from Milan to Francesco Sforza, 17 July 1452, solved without a key (Archivio di Stato di Milano, Carteggio Sforzesco, cart. 1598, no. 62; DECODE R5536) | [10.5281/zenodo.25585215](https://doi.org/10.5281/zenodo.25585215) | [`2026-12-23_Lassaria-inanci-cadere-el-cielo-a-partly-ciphered-letter-from-Milan-to-Francesco-Sforza-17-July-1452-R5536`](2026-12-23_Lassaria-inanci-cadere-el-cielo-a-partly-ciphered-letter-from-Milan-to-Francesco-Sforza-17-July-1452-R5536) |
 | 2026-12-23 | "Non siano messi im prexone": Sigismondo Pandolfo Malatesta's cipher letter from Rimini, 23 January 1461, and its postscript, identified and read with their key (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 nos. 96 and 94; DECODE R5570 and R5568; the gist was known from Soranzo 1911, the text and the key were not) | [10.5281/zenodo.25585402](https://doi.org/10.5281/zenodo.25585402) | [`2026-12-23_Non-siano-messi-im-prexone-Sigismondo-Pandolfo-Malatesta-s-cipher-letter-from-Rimini-23-January-1461-R5570`](2026-12-23_Non-siano-messi-im-prexone-Sigismondo-Pandolfo-Malatesta-s-cipher-letter-from-Rimini-23-January-1461-R5570) |
 | 2026-12-23 | "A tempo nuovo": a cipher letter to Francesco Sforza in the Milan chancery's key "with Cosimo de' Medici", read in large part and dated to the winter of 1452–53 (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 53; DECODE R5527; a partial reading: 85.4% of the signs stand in runs that give words, 14.6% are unread; one reader; printed sources for 1452–53 not all seen) | [10.5281/zenodo.25586538](https://doi.org/10.5281/zenodo.25586538) | [`2026-12-23_A-tempo-nuovo-a-cipher-letter-to-Francesco-Sforza-in-the-key-with-Cosimo-de-Medici-winter-1452-53-R5527`](2026-12-23_A-tempo-nuovo-a-cipher-letter-to-Francesco-Sforza-in-the-key-with-Cosimo-de-Medici-winter-1452-53-R5527) |
+| 2026-12-23 | "Per aprire el paso": an informer's note on Pisa, Venice and a bastion under Bibola, written half in a cipher of digits (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 80; DECODE R5554; key found from the note: seven single signs and twelve two-digit signs; 233 of 235 cipher signs read, 10 of 61 cipher words doubtful; the clear words only partly read; dated by inference to 1498, most likely October; one reader) | [10.5281/zenodo.25588132](https://doi.org/10.5281/zenodo.25588132) | [`2026-12-23_Per-aprire-el-paso-an-informers-note-on-Pisa-Venice-and-a-bastion-under-Bibola-in-a-cipher-of-digits-1498-R5554`](2026-12-23_Per-aprire-el-paso-an-informers-note-on-Pisa-Venice-and-a-bastion-under-Bibola-in-a-cipher-of-digits-1498-R5554) |
 
 ### On GitHub only (not on Zenodo)
 
