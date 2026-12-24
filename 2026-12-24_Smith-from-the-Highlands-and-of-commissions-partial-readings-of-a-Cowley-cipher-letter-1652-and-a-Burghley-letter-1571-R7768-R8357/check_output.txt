@@ -1,0 +1,27 @@
+== R7768 (Cowley, Paris, 28 Dec 1652) and R7769
+code numbers in the two letters: 23 | in R7768: 22
+read: 13 of 22 = 59%
+conflicts in SMITH + the HILANDS: []
+numbers used twice inside the reading: ['57']
+with the Massonet candidate: conflicts [] | would be 19 of 22 = 86%
+numbers shared by the candidate and the read words: ['102', '52']
+
+== R8357 (Burghley to Walsingham, 2 Sept 1571)
+item 2: 13 signs, read as OFCOMMISSIONS
+conflicts on the signs as printed by Digges: []
+conflicts on the signs as copied in Harley 260: [('box', 'C', 'S'), ('r', 'S', 'I')]
+items read: 1 of 2
+
+== Known plaintext: Digges p. 245 against Read 1925 i. 238
+signs aligned: 25 | conflicts: [('4', 'O', 'D')]
+  sign 5 in the alignment = F ; in item 2 of R8357 = F
+  sign 8 in the alignment = S ; in item 2 of R8357 = S
+  sign 4 in the alignment = D/O ; in item 2 of R8357 = O
+
+== Group shares (items counted as read)
+  R7768: 13 of 22
+  R7769: 0 of 1
+  R8356: 0 of 3
+  R8357: 1 of 2
+  R8358: 0 of 11
+  all five: 14 of 39 = 36%

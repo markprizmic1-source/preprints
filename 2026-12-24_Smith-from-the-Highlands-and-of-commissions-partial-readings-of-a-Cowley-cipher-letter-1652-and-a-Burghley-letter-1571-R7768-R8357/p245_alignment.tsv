@@ -1,0 +1,27 @@
+# Digges 1655 p. 245 (Walsingham to Smith, Sept 1572): "establish things in such [signs]"; plaintext from Read 1925 i. 238 (the deciphered draft): "establish such things in Scotland as the French shall have no footing there"
+position	sign	plain
+1	8	S
+2	Hbar	C
+3	4	O
+4	3	T
+5	Lbar	L
+6	cup	A
+7	omega	N
+8	4	D
+9	6	E
+10	v	A
+11	pi	S
+12	3	T
+13	m	H
+14	6	E
+15	5	F
+16	c	R
+17	6	E
+18	omega	N
+19	d	C
+20	m	H
+end1	3	T
+end2	m	H
+end3	6	E
+end4	open	R
+end5	6	E
