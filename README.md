@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (85)](#historical-cryptography-85) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (86)](#historical-cryptography-86) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (85)
+## Historical cryptography (86)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -122,6 +122,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-22 | A cipher letter to the Duke of Milan on "le cose de Arimino": the key "cum Magnifico domino Roberto de Malatestis" of 27 January 1465 and a partial reading (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 93; DECODE record 5567; draft: key identified and confirmed, lines 1 to 12 read, the rest in part, no transcription or data file yet; no DOI; superseded by the full reading, [10.5281/zenodo.25554192](https://doi.org/10.5281/zenodo.25554192)) | [`2026-12-22_DRAFT-A-cipher-letter-on-le-cose-de-Arimino-and-the-Malatesta-key-of-1465-R5567`](2026-12-22_DRAFT-A-cipher-letter-on-le-cose-de-Arimino-and-the-Malatesta-key-of-1465-R5567) |
 | 2026-12-23 | A cipher letter of Cosimo de' Medici(?) to Francesco Sforza, read in part with the key "Zifra cum Cosma de Medicis" (Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 53; DECODE record 5527; earlier draft, kept for the record and SUPERSEDED by the working paper of 23 December above, DOI 10.5281/zenodo.25586538: this draft dated the letter to 1447-48 and read "Corauzo" where the paper reads "Corezo", Correggio, and dates it to the winter of 1452-53; no DOI) | [`2026-12-23_DRAFT-A-cipher-letter-of-Cosimo-de-Medici-to-Francesco-Sforza-read-in-part-R5527`](2026-12-23_DRAFT-A-cipher-letter-of-Cosimo-de-Medici-to-Francesco-Sforza-read-in-part-R5527) |
 | 2026-12-23 | Working note: a Milanese cipher letter of 24 May 1424 on an illness of the Pope, read in part with Gabbrielli's key "Zaninus et Conradinus" (Archivio di Stato di Firenze, Dieci di Balìa, Responsive 7, c. 70; DECODE record 3762; partial reading: 224 of 412 cipher signs, 54.4%, of which 132 in sure words; the subject is not checked against print; sister letter of R3759, DOI 10.5281/zenodo.25584233; no DOI) | [`2026-12-23_WORKING-NOTE-A-Milanese-cipher-letter-of-24-May-1424-on-an-illness-of-the-Pope-read-in-part-R3762`](2026-12-23_WORKING-NOTE-A-Milanese-cipher-letter-of-24-May-1424-on-an-illness-of-the-Pope-read-in-part-R3762) |
+| 2026-12-24 | "O inimigo concentra-se em Orense": five code telegrams to the Portuguese Minister of the Interior, June 1911, read with the Diccionario Cryptographico of 1890 and a recovered page rule (Museu da Presidência da República, Arquivo António José de Almeida, CX213, records 56784, 56790, 56791, 56795, 56799; the book was identified by joaocpst-code, the page rule of June 1911 is new; 113 of 118 code groups read, 96%; one reader; five groups open, four of them probable slips of the senders; the rule is empirical and its three stretches of page numbers are unexplained; the persons named are not identified elsewhere; print not searched; no DOI) | [`2026-12-24_O-inimigo-concentra-se-em-Orense-five-code-telegrams-of-June-1911-read-with-the-Diccionario-Cryptographico-MPR-CX213`](2026-12-24_O-inimigo-concentra-se-em-Orense-five-code-telegrams-of-June-1911-read-with-the-Diccionario-Cryptographico-MPR-CX213) |
 
 ## Astronomy (2)
 
