@@ -8,12 +8,12 @@ R3261	1	6	l-k, diphthong I	like	read
 R3261	1	7	th-s logogram, dot	this	read
 R3261	1	8	v, diphthong U, full stop	view	read
 R3261	1	9	I sign	I	read
-R3261	2	1	m, light dot above its end	am	doubtful
-R3261	2	2	open s circle, rising stroke, tick on the left, dot on the right (1889 dictionary: sorry has these parts with a straight r; the curve here is nearer s-l)	sorry	doubtful
+R3261	2	1	"m with a light dot above it (a short vowel before m); the dot is at the end, where print has it at the beginning; only ""am"" fits between I and sorry"	am	read
+R3261	2	2	s circle, rising r, tick (short o) at its top, dot (y) at its foot: vowel places as in the writer's card and worn; bow 0.15 of the chord (r of darling 0.13, l of darling 0.17, l of like 0.22), slope 50 degrees (certain r 48 to 61, certain l 64 and 71)	sorry	read
 R3261	2	3	dot	the	read
 R3261	2	4	k, rising r, d/t, dot (1889 dictionary, p. 36, joins r and d in one curved stroke; the parts are the same)	card	read
-R3261	2	5	s circle above the line (table: has, as; on the line: is, his)	is / has	doubtful
-R3261	2	6	d-r, heavy mark above, dot; followed by the wavy DASH, which is punctuation	dirty	doubtful
+R3261	2	5	"s circle above the line, at the same height as in the certain ""it is the best"" of line 3"	is	read
+R3261	2	6	t or d (this writer hardly shades), rising r, heavy mark at the top between them, dot (y) lower right; no final t (printed in dirty); Graham 1890 lists for t-r and d-r: tarry, dairy, dowry, towery, none better in sense	dirty	doubtful
 R3261	2	7	sh-p, hyphen ticks, w-r-n with heavy dash (aw), semicolon	shop-worn	read
 R3261	3	1	short tick	but	read
 R3261	3	2	t logogram	it	read
@@ -24,10 +24,10 @@ R3261	3	6	pr-k-r-bl, dash and U sign	procurable	read
 R3261	3	7	n logogram	in	read
 R3261	3	8	th-s logogram, dot	this	read
 R3261	3	9	t-n, diphthong OW, full stop	town	read
-R3261	4	1	long heavy m with large final loop (47 dictionary words of the type m/mp + s, st, ses viewed; none fits)	-	unread
-R3261	4	2	s circle	-	unread
-R3261	4	3	dot, light f curve	-	unread
-R3261	4	4	v curve on the line (table: have), no sense in context	-	unread
+R3261	4	1	long arch with large final loop, the heaviest stroke on the card: old w stroke + s (Graham 1890: always = Ways), or mp/mb + loop (47 such words viewed, none fits); the shape does not decide between m and w	always	doubtful
+R3261	4	2	"s circle on the line, lower than the two circles for ""is"""	as / has	doubtful
+R3261	4	3	dot (e) before a light f/v curve turned up at its end (Graham 1890: ever = Vee); even and heaven have a final hook	ever	doubtful
+R3261	4	4	v curve on the line: have, or ever (American dictionary of 1901)	-	unread
 R3261	4	5	narrow loop inside a v/f curve, vowel dot (e) before it, final n hook (Stephen, 1889 dictionary p. 295, fits about as well)	seven	doubtful
-R3261	5	1	ch/j-m, vowels before and after m, two capital strokes (a name)	Jimmy	doubtful
-R3261	5	2	same consonants and vowel places, two capital strokes	Jimmy	doubtful
+R3261	5	1	ch/j-m, small dash (not a dot) above the end of m, one dot below m	-	unread
+R3261	5	2	ch/j-m, dot above the end of m, one dot below m	Jimmy	doubtful

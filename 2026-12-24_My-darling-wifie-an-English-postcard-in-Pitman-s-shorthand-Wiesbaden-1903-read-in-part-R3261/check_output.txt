@@ -1,6 +1,6 @@
 R3261 1 My darling wifie Do you like this view I
-R3261 2 [am] [sorry] the card [is / has] [dirty] shop-worn
+R3261 2 am sorry the card is [dirty] shop-worn
 R3261 3 but it is the best procurable in this town
-R3261 4 [...] [...] [...] [...] [seven]
-R3261 5 [Jimmy] [Jimmy]
-R3261 groups 32 {'read': 21, 'doubtful': 7, 'unread': 4} firm 65.6% with doubtful 87.5%
+R3261 4 [always] [as / has] [ever] [...] [seven]
+R3261 5 [...] [Jimmy]
+R3261 groups 32 {'read': 24, 'doubtful': 6, 'unread': 2} firm 75.0% with doubtful 93.8%
