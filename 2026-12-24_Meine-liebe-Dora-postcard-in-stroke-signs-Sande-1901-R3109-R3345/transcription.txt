@@ -1,0 +1,5 @@
+# DECODE R3109 and R3345 (two scans of one card) = HCPortal 897 and 1181, picture side; signs named in key.tsv; "/" = word space; "." "," = points and commas on the card; ! = doubtful (blot, or d/s height)
+1	LmRR Lm dot LmR Lm / O dot Lm arR Lm / D! bsl barI Im . / D Lm dot LmR Lm / O dot Lm arR Lm / K Im barI T Lm / H Lm tent T Lm / LmR Im CH LmRR dot! TT Im hkL / Lm barI H Im O T Lm LmR! ,
+2	arch bsl F tentdd barI / barI Lm CH T / H Lm barI archc O dot CH / D Im LmR K . / H bsl FF Lm LmR T O dot CH / arch dot barI St / D tent / Lm dot LmR Lm
+3	hkL tentdd LmR St dot hkL Lm / Im LmR T arch bsl barI T / V bsl LmR / H Lm barI barI! LmR / barI Im arR Lm / Lm barI H Im O T Lm LmR .
+4	arR barI dot Lm F / F bsl O hkL T / S bsl LmR LmR T Im hkL . / Lm S / hkL barI . / tent . / K . / D dot CH / barI Lm CH T / H Lm barI archc O dot CH / D Lm dot LmR / D dot CH / S bsl / tent! LmR Lm LmR D O dot CH / O dot Lm arR Lm LmR D Lm barI / C Im barI O . / hkL tent T Lm / LmR Im CH T .

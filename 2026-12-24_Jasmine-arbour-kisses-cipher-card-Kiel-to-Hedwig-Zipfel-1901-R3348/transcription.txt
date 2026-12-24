@@ -1,0 +1,15 @@
+# DECODE R3348 = HCPortal 1185, picture side. One token per sign: the arms seen, clockwise from N. "." = word point, "?" = question mark, " = quotation mark.
+# | = word break supplied by me (none on the card).
+# N NE E SE SW W NW ; two arms joined with +. Trailing ! = doubtful sign (blot or damaged corner).
+A1	N+W SW N+E N+NW SW . N+SW N+E SW NE SW .
+A2	N+E N+NW N+NW N+E NW NE+NW E+SE . NW SW N+SE SW+E SW NE+NW NE+NW E+SE SW .
+A3	N+NE SW NE+W SE+NW SW N+NW NE+NW NW SW+E E+SE SW . NE NE+W N SW+E E+SE .
+A4	N+W N+E E+SE . SE . SW N+W NE+SE W N N+NW NW . SE . N+SW . NE NE+W . N+NE N NE+NW E+SE . SE . N+W N+E NE+W .
+A5	N+NW N+E E N+NE E+SE . SW N+E N+NW SW . N+SE N+SW SW N+E N+NW SW . NE+NW NE+E N+NW SE SW NE+W N+NW . SE . NW NE+W NE+E SW NE+NW E+SE SW . NE+NW NE+E N+NW N+NW E+SE N NW NE+NW W NE+W SW SW+E SE SW
+A6	SE N+E SW . SW NE+NW . SE+NW E+NW N+E NE+NW E N+NE SW N+NW . SW+E N+NW NE+NW . SE+NW E+NW SW N+E . NE SW N+E SE SW N+NW . N+NW SW+E NE+W . NW SW NE SW N+NW . N+SE N N+NW N+NW . NE SW NE+W SW N+E
+A7	E+SE SW E+SE . N+NE SW SW+E E+SE SW . NE+E SE SW NE+W . N+W NE+E NE+W NW SW N+NW . N+SE NE+E N+W N+W SW . N+E E N+NE . NE NE+W N+E SW W N+SW N+E E N+NE . SE+NW SW+E . SE N+E NE+W .
+R	W N+E N+NW SE SW NE+NW E+SE . SE . SW+E N+NW NE+NW . NE SW N+E SE SW . N+NW N+E E N+NE . N SW+E E N+NE .
+T	SW N+E N+NW SE+NW N+E NW . N+E N+NW . SW+E N+NW NE+NW SW NE+W SW NE+W . N NE+W E+SE ? N+NW N E N+NE . SE . N+W SW N+SW NE+E SE N+E SW . " E+NW N+E NE+W . NE+NW N+E N+NW SE . E+W SW NE+W NW N+NW SW+E SW NW E+SE . SW+E . N+SW SW SW+E E+SE SW . E+NW N+E SW . E+NW N+E SW NE+W " . SE . NE .
+L	NE+E! . N+W SW N+E N+NW . N+SW N+E SW NE N+SW N+E N+NW NW . E+NW N+E SW . E+NW N+E NE+W SE . SE N+E NE+W . SE SW N+NW N+NW . SE+NW SW+E . N+W SW+E E+SE N+NE SW ? N+W N+E NE+W . NW N N+NW SE+NW . E+NW NE+E N+SW N+SW N+E NW .
+P	SE N NE+NW . N+E NE+NW E+SE . SE N+E SW . N+NE SW SE NE+E . N+W N+E E+SE .
+B	N+E N+NE NE+W SW N+W . N+NE SW+E NW NE+E . NE+SE W N+SW SE+NW . NE+SE W SE+NW N+SW . NE+SE SW+E W W | N+E SW E+SE SE+NW E+SE . N NE SW NE+W . SW+E N+NW SE+NW N SW N+NE N+SW N+E E N+NE SW . N+E N! NE+NW N+W N+E N+NW N+SW N SW+E NE SW N+NW N+SE SW+E SW NE+NW NE+NW SW . E+W . SE . SE . SW . N+NE . N+SW . NE .

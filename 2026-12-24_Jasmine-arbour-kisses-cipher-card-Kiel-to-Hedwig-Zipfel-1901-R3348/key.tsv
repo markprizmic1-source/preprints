@@ -1,0 +1,29 @@
+arms	letter
+N	a
+NE	b
+E	c
+SE	d
+SW	e
+W	f
+NW	g
+N+NE	h
+N+E	i (also j)
+N+SE	k
+N+SW	l
+N+W	m
+N+NW	n
+NE+E	o
+NE+SE	p
+NE+SW	q (not on this card)
+NE+W	r
+NE+NW	s
+E+SE	t
+E+SW	u
+E+W	v
+E+NW	w
+SE+SW	x (not on this card)
+SE+W	y (not on this card)
+SE+NW	z
+SW+W	not used
+SW+NW	not used
+W+NW	not used

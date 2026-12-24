@@ -1,0 +1,16 @@
+A1 meine liebe 
+A2 innigst gekuesste 
+A3 herzensgute braut 
+A4 mit d empfang d l br hast d mir 
+A5 nicht eine kleine sondern d groeste sonntagsfreude
+A6 die es zwischen uns zwei beiden nur geben kann berei
+A7 tet heute oder morgen komme ich brieflich zu dir 
+R findest d uns beide nich auch 
+T einzig in unserer art? nach d melodie  " wir sind vergnuegt u leute wie wier "  d b 
+L o mein liebling wie wird dir denn zu muthe? mir ganz wollig 
+P das ist die hedo mit 
+B ihrem hugo pflz pfzl puff ietzt aber unzaehliche iasminlaubenkuesse v d d e h l b 
+
+signs 406 doubtful 2 letters used 22 abcdefghiklmnoprstuvwz
+groups 94 of which single-letter abbreviations 18
+[('e', 67), ('i', 45), ('n', 37), ('d', 25), ('r', 24), ('s', 21), ('t', 21), ('u', 21)]

@@ -1,0 +1,6 @@
+1 meine liebe dora. deine liebe karte heute nachmittag erhalten,
+2 wofür recht herzlich dank. hoffentlich wirst du eine
+3 günstige antwort von herrn rabe erhalten.
+4 brief folgt sonntag. es gr. u. k. dich recht herzlich dein dich so unendlich liebender carl. gute nacht.
+signs 198 doubtful 5 sign types 26 words 41
+[('Lm', 33), ('LmR', 19), ('barI', 18), ('dot', 17), ('T', 13), ('Im', 12), ('O', 11), ('CH', 10), ('D', 9), ('bsl', 8), ('H', 7), ('hkL', 7), ('arR', 5), ('tent', 5), ('K', 3), ('arch', 3), ('F', 3), ('S', 3), ('LmRR', 2), ('tentdd', 2), ('archc', 2), ('St', 2), ('TT', 1), ('FF', 1), ('V', 1), ('C', 1)]
