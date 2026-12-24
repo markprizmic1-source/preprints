@@ -1,0 +1,10 @@
+lines with cipher: 23
+letters read without doubt: 417
+letters read with doubt: 57
+letters not read (estimate): 73
+total (estimate): 547
+read, with the doubtful: 474 (86.7%)
+read, without the doubtful: 417 (76.2%)
+word signs and nulls identified: 16 {'che': 9, 'null': 5, 'perche': 1, '7': 1}
+signs not identified: 11 {'SRE': 3, 'B': 2, 'F': 1, 'UL': 1, 'HO': 1, 'STAR': 2, 'A': 1}
+key table: 21 letters, 42 distinct groups, pattern checked

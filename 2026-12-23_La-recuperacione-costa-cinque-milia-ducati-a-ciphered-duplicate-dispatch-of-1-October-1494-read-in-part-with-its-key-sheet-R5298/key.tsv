@@ -1,0 +1,24 @@
+# Alphabet of the key sheet DECODE R5300 (ASMi, Carteggio Sforzesco, cart. 1591, no. 66), as read from the sheet.
+# plain	group_row1	group_row2
+a	ai	mu
+b	ah	mt
+c	a	m
+d	bi	nu
+e	bh	nt
+f	b	n
+g	ci	ou
+h	ch	ot
+i	c	o
+l	di	pu
+m	dh	pt
+n	d	p
+o	ei	qu
+p	eh	qt
+q	e	q
+r	fi	ru
+s	fh	rt
+t	f	r
+u	gi	su
+x	gh	st
+z	g	s
+# word signs used in the letter: 7 with raised o = perche; 8 with raised o = che; 7 = Fiorentini. Nulls: a q with a crossed tail; a z-form.

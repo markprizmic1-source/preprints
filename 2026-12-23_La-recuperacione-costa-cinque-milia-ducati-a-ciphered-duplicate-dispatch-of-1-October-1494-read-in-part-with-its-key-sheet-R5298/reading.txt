@@ -1,0 +1,29 @@
+# R5298 reading v1 (23 Dec 2026). One line per line of the document.
+# plain words = cipher letters read; a word ending in ? = read with doubt; each . = one letter not read (an estimate of how many);
+# [X] = a word sign, a null or an unidentified sign; {...} = words written in clear in the document; (...) = damage.
+p1L02	{quello mi occurreva} circa il facto de [SRE] [che] de.. {...}
+p1L03	{poi per le lettere de 25 de quella ricevute in questa hora ... La}
+p1L04	{deliberatione facta} de [SRE] in? tanto? del nuncio de [B] .
+p1L05	..... la [F] potente [che] cu.mque? [null] .. in intelli
+p1L06	gentia [che] [null] firmeza de animo {&c} {...}
+p1L07	{facto significare &c sono certo la Ex. V. havera facto cum effecto}
+p1L08	l.n.do? il venire [che] .. [null] a? persona de
+p1L09	[UL] si faza lo effecto? de la restitucione
+p1L10	{cum quelle demonstrano (hole) &c convengono} ma quando
+p1L11	venesse .. in tal? caso? (hole) ...... lo? credo [che]
+p1L12	[null] questa restitucione {sia cosa da considerare}
+p1L13	molto? per? me? maturamente [perche] se poter
+p1L14	ia fare tale {meramamente?} questa conosc. [che] io
+p1L15	qual mi sono (blot) posto in lo loco [che] si .
+p1L16	vede col [HO] [STAR] per questo {maximamente}
+p1L17	me trovaria in termini [che] non saria fo
+p1L18	rse in faculta de [7] ..... ne? mia? {de remediar.. Li}
+p1L19	mai piu {significare alla Ex. V.} [che] la recuperaci
+p1L20	one de [SRE] costa cinque milia ducati qual
+p1L21	precio {sia assentato?} da li oratori francesi
+p1L21a	e questo ............
+p1L22	[STAR] io lo? .. pacato [A] [null] {remettendo la V. Ex.} ....
+p1L23	.... in forma {...} {non si mancheria?} la min?
+p2L01	la [B] a? su? .... molto carico .. le ..........
+p2L02	in ..... quel mi trovo non me si provedendo
+p2L03	{humilmente? Primo octobris 1494. Duplicata}
