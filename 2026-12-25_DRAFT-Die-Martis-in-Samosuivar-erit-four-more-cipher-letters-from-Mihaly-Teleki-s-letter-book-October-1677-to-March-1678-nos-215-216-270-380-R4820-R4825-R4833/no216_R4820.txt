@@ -1,0 +1,9 @@
+# Teleki letter book no. 216 (DECODE R4820), key V. ~ numbers lost in the gutter at the line end (not counted). Other marks as in no270_R4825.txt
+A [..] 100 20 17 20 25 100 20 7 ~
+B 17 40 9 20 25 9 30 9 9 30 20 9 20 17 ~
+C 20 9 100 10 13 30 9 30 100 10 8 10 21 ~
+D 10 9 10 18 20 25 9 30 9 9 30 20 9 ~
+E 17 13 20 9 100 10 13 13 30 [Kld] u/1 u/40 ~
+F u/20 u/3 u/20 u/21 u/20 u/18 u/9 u/30 u/9 u/30 56 9 10 21 ~
+G 40 7 20 25 u/18 u/10 u/1 u/10 u/18 u/9 u/1 u/10 u/13 u/1 u/10 ~
+H u/3 u/20 u/21 u/20 u/21 u/40 u/21 [..]

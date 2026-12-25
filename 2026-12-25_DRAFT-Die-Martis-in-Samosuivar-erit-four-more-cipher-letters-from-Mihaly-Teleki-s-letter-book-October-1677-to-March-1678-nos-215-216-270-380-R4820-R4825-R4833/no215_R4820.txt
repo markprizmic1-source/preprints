@@ -1,0 +1,12 @@
+# Teleki letter book no. 215 (DECODE R4820), key L. Marks as in no270_R4825.txt; ~ a number lost
+3 [.. Illmus Dnus] N:424 93 82 91 75 99 64
+4 66? 80 61 81 72 377 302 61 58 u/51? ~ 55 100 ~ 64
+5 91 64 80 60 91 86 71 [etiam et reliqui] 16 73 381
+6 77 82 100 64 81 [ibi] 6 71 75 311 26 62 [hic]
+7 u/15 u/219 16 73 95 u/72? 58 383 u/73? N:429 [Illmo Reverendo]
+8 253 95 [ac ego] 379 353 73 60 91 73 403 73
+9 91 369 62 [.. Quam] u/288 u/222 341 64
+10 390 [omnes .. est] u/201 300 311 62 253
+11 73 240 369 62 58 60 379 16 73 261 73 241?
+12 73 60 13 N:432 359 [revertar] 68 77 58 62 62? 64
+13 82 97 99 75 [Illmus Dnus Boham & Clar. Dn. aliique Dni Officiales humanissime salutant. 16 8br 1677]

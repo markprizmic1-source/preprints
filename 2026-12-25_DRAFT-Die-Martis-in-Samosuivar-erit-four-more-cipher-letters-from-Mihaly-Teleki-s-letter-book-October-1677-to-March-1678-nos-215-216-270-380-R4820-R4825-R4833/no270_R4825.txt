@@ -1,0 +1,11 @@
+# Teleki letter book no. 270 (DECODE R4825), key V. Label, then the numbers of one manuscript line. [..] text in clear, read quickly; ? doubtful figure; u/ value known, word not settled; N: number used as a name, word or null
+P6.1 [.. ment volna ..] N:303 N:203 N:64 9 20 17 40 12 1 50 19 56
+P6.2 17 100 10 14 5 10 11 10 u/6? N:64 9 20 21 [vott volna magok melle; En ugy hiszem ..]
+P7.1 21 5 10 11 20 21 20 9 28 40 11 13 20 [Jobb]
+P7.2 [lott volna] N:101 N:404 20 25 21 100 50 13 30
+P7.3 20 11 13 30 [..]
+P7.4 [..] N:203 u/30?
+P7.5 u/13 u/10 u/100 u/21 1 10 13 1 10 19 20 11 40 21 20
+P7.6 9 28 40 11 13 20 9 10 28 10 18 37 11
+P7.7 10 28 10 13 100 40 18 21 1 10 13 10
+P7.8 9 56 25 37 [..dirigaltatik..]
