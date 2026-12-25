@@ -11,9 +11,9 @@
    TEXT B           certain  834  doubtful  77  unread 177  total 1088  read 76.7%
    C1_scan089       certain  297  doubtful  24  unread   1  total  322  read 92.2%
    C2_scan090       certain  372  doubtful  23  unread   1  total  396  read 93.9%
-   C3_scan085       certain  301  doubtful  37  unread  42  total  380  read 79.2%
-   TEXT C           certain  970  doubtful  84  unread  44  total 1098  read 88.3%
-   ALL              certain 2651 (79.1%)  doubtful 290 (8.7%)  unread 409 (12.2%)  total 3350
+   C3_scan085       certain  324  doubtful  40  unread  19  total  383  read 84.6%
+   TEXT C           certain  993  doubtful  87  unread  21  total 1101  read 90.2%
+   ALL              certain 2674 (79.7%)  doubtful 293 (8.7%)  unread 386 (11.5%)  total 3353
    unread words in the first lines of scans 264 (1-5), 265 (1-7), 271 (1-9): [38, 51, 69] = 158
 2. First and second reading of texts A and B
    certain words of the first reading: 1601 {'stood': 1571, 'now doubtful': 5, 'changed': 25}

@@ -1,10 +1,10 @@
-# scan 85 (second leaf of the convention; listed as blank in the CypherSolver index): treaty, end of art. 3 to art. 6 and signatures
+# scan 85 (second leaf of the convention): treaty, end of art. 3 to art. 6 and signatures. Third look, 25 Dec: weak words checked against the print
 1 larisation des Etats Ecclesiastiques à leur bienseance pour les indemniser des
 2 Etats & bien fonds qu'ils se trouveroient perdre au delà du Rhin, & à la branche
-3 de Hesse Cassel? la dignité Electorale [..]
+3 de Hesse Cassel la dignité Electorale [..]
 4 Art. 4.
-5 S. M. le Roi de Prusse s'engage à conserver les villes de Hambourg [..]
-6 [..] & [..] dans leur integrité? & leur? independance? actuelle.
+5 S. M. le Roi de Prusse s'engage à conserver les villes de Hambourg Breme?
+6 [..] & Lubeck? dans leur integrité & leur independance actuelle.
 7 Art. 5.
 8 Si lors de la pacification future le retablissement de la maison d'Orange
 9 dans ses charges & dignités en Hollande est jugé inadmissible, S. M. P.
@@ -19,17 +19,17 @@
 18 l'etendue des provinces Unies, du pays dit de la Generalité & des Colo-
 19 nies Hollandoises, si mieux n'aime la dite Republ. Batave laisser
 20 les dits biens immeubles au Prince de Nassau Orange pour en disposer
-21 dans? un delai [..] convenu? de? gré [..] [..] [..] par arbitres?
-22 [..] [..] [..] & pour effectuer le dit arrangement [..] la Republ. Franc. s'en-
-23 gage [..] d'employer? tous ses efforts pour operer en faveur du? dit? Prince
-24 [..] [..] [..] & de? ses? heritiers? males [..] [..] [..] [..] des Eve-
+21 dans un delai qui? sera? convenu de gré à? gré? ou reglé? par arbitres
+22 que? les? parties? choisiront? & pour effectuer le dit arrangement [..] la Republ. Franc. s'en-
+23 gage à? employer tous ses efforts pour operer en faveur du dit Prince
+24 de? Nassau? Orange? & de ses heritiers males [..] [..] Secularisation? des Eve-
 25 chés? de Wurzbourg & de Bamberg aux quels sera attachée la dignité Elect: &
-26 [..] de faire stipuler la reversion [..] [..] [..] en faveur de
-27 [..] [..] [..] faute? de? heritiers? males [..] [..] [..] [..] [..]
+26 &? de faire stipuler la reversion des? dits? Evechés? en faveur de
+27 la? Maison? de? Brandebourg? faute? de? heritiers? males [..] [..] [..] [..] [..]
 28 Art. 6.
 29 La presente convention secrete sera ratifiée & par les Parties contractantes &
-30 les ratifications en seront? echangées? [..] dans? l'espace de six semaines
+30 les ratifications en seront echangées à? Berlin? dans l'espace de six semaines
 31 ou plutot s'il se peut. En foi de quoi la dite convention a eté signée & scellée
-32 par? les? Plenipotentiaires sus? mentionnés Fait à Berlin? le 5.? Aout? [..] [..]
+32 par les Plenipotentiaires sus mentionnés Fait à Berlin le 5. Aout? [..] [..]
 33 [..] Thermidor? an? 4. [..] [..] [..] Chretien? Henri? Curt? Comte? de?
 34 Haugwitz? [..] [..] Antoine Bernard Caillard

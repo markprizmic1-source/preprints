@@ -3,7 +3,7 @@ title: "Hidden ink under a cipher: the sympathetic-ink texts on the Hereditary P
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v2, 25 December 2026 (v1: 24 December 2026)
+  Working paper v3, 25 December 2026 (v1: 24 December 2026; v2: 25 December 2026)
 lang: en
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
@@ -18,13 +18,13 @@ header-includes:
 
 # Summary
 
-DECODE record R2236 and file A32-630 of the Koninklijk Huisarchief (The Hague) hold copies of secret letters of early 1797. They went from the Hereditary Prince Willem Frederik in Berlin, later King Willem I, to his parents in exile in England. Around the rows of cipher numbers the leaves carry French writing in sympathetic ink, now pale brown. Version 1 of this note recovered scattered words from it. Version 2 gives running texts.
+DECODE record R2236 and file A32-630 of the Koninklijk Huisarchief (The Hague) hold copies of secret letters of early 1797. They went from the Hereditary Prince Willem Frederik in Berlin, later King Willem I, to his parents in exile in England. Around the rows of cipher numbers the leaves carry French writing in sympathetic ink, now pale brown. Version 1 of this note recovered scattered words from it. Version 2 gave running texts. Version 3 keeps those texts, adds a check of the last treaty page against print, and reports why the faintest lines cannot be read from these scans.
 
-Eleven pages hold three texts, about 3,350 words. Of these, 2,651 (79%) are read with confidence, 290 (9%) are doubtful and 409 (12%) are unread.
+Eleven pages hold three texts, about 3,350 words. Of these, 2,674 (79.7%) are read with confidence, 293 (8.7%) are doubtful and 386 (11.5%) are unread. For the two unprinted texts, A and B, the figure is 1,681 of 2,252 (75%).
 
 - **A. *Résumé d'une Conversation avec une personne tres à même de savoir les aff:*** Someone close to the Prussian cabinet explains Prussia's policy towards Russia and France, and the writer answers back. The leaf is headed 20 March 1797. 73% read with confidence.
 - **B. *Considerations sur l'état actuel des affaires.*** A plea for Russia and Prussia to bring about a general peace, broadly on the state of possession before the war. It closes with the date 22 March. 77% read with confidence.
-- **C. *Copie de la Convention Secrette.*** The secret convention between Prussia and France signed at Berlin on 5 August 1796. This text is known in print; here it is only identified. 88% read with confidence.
+- **C. *Copie de la Convention Secrette.*** The secret convention between Prussia and France signed at Berlin on 5 August 1796. This text is known in print; here it is only identified. 90% read with confidence.
 
 The ink was read from the archive's public scans, cleaned with a small neural network trained on legible pages in the same hand. In a blind test on a page as faint as these, all 252 words marked as certain stood, in the same order, in the clear copy made by the Prince's mother.
 
@@ -36,6 +36,16 @@ The rows of numbers are still unread. No claim to be the first reading is made: 
 2. **The backs carry writing too.** Version 1 said the pale writing was on the fronts, and put the whole at about 1,300 words, 7% of them read. Four backs (scans 90, 265, 271, 273) and a stray leaf (scan 85) are also written on. The whole is about 3,350 words.
 3. **Elgin was not impressed.** Version 1 quoted the letter of 28 March as saying that the *Mémoire* "a fait fortune chez Elgin". The copy says "n'a **pas** fait fortune".
 4. **Some "confirmed" words were wrong.** Of the 47 words of four letters or more that version 1 gave in full, 35 recur at about the same place in the new reading, and 12 do not. (A search on a wrong page finds 11 by chance.) *Senat* is *Status* (ante bellum), *l'origine* is *l'orage*, and *promesse* is *promettoit*. The words of version 1 should no longer be used.
+
+# New in version 3
+
+1. **Texts A and B are unchanged.** A third look at their doubtful and unread words gave nothing that could be marked certain.
+2. **The treaty page, scan 85.** Its weak words were checked one by one against De Clercq's print. 23 more words are certain and 23 fewer are unread.
+3. **Both sides of a leaf mix.** Four leaves carry hidden ink on both sides (scans 264/265, 269/270 left, 270 right/271, 272/273). Each side's pale ink shows through on the other at 20 to 38% of its strength. The two scans of each leaf were aligned to about half a pixel and the two sides separated. This removes the ghost lines between the rows. It does not make the faint lines readable.
+4. **The faintest lines hold no signal.** In the first lines of scans 264, 265 and 271 the scan shows only paper noise where the ink should be, so the cleaned image there is partly the network's guess. These lines hold 158 of the 365 unread words of A and B.
+5. **No larger images exist online.** Every size the archive serves is made from the same file.
+
+About 80% is the limit of these scans. More needs ultraviolet photographs or a second copy of the texts (section 10).
 
 # 2. The leaves
 
@@ -347,7 +357,7 @@ The moment is even(?) favourable. If, in accepting the declaration(?) made by Pr
 
 # 7. Text C and how the three texts belong together
 
-**The treaty.** Text C is the whole secret convention of Berlin, 5 August 1796, from the preamble to the signatures of Haugwitz and Caillard. It is printed by De Clercq (*Recueil des traités de la France*, I, pp. 281-283) and Martens. The copy names the King of Prussia first, where De Clercq's text names the Republic first. Of its 522 certain words of four letters or more, 454 (87%) stand near the expected place in the print; near a wrong place, 61 to 74 do. This is no independent check, since the print was at hand. The transcription is in the data file. It is probably the copy announced at the end of the letter of 2 May 1797: "Ci-joint la copie de la Convention Eventuelle" (scan 303).
+**The treaty.** Text C is the whole secret convention of Berlin, 5 August 1796, from the preamble to the signatures of Haugwitz and Caillard. It is printed by De Clercq (*Recueil des traités de la France*, I, pp. 281-283) and Martens. The copy names the King of Prussia first, where De Clercq's text names the Republic first. Of its 535 certain words of four letters or more, 464 (87%) stand near the expected place in the print; near a wrong place, 62 to 80 do. This is no independent check, since the print was at hand. The transcription is in the data file. It is probably the copy announced at the end of the letter of 2 May 1797: "Ci-joint la copie de la Convention Eventuelle" (scan 303).
 
 **The setting.** By article 5, if the House of Orange could not be restored in Holland, the Prince of Orange would renounce the stadholderate, and France would work to obtain Würzburg and Bamberg for him. The convention had been kept secret from the family until March 1797. On the 10th the Prince reported that the King had revealed it to the Emperor Paul in a letter, that Paul was extremely angry at the disclosure, and that Haugwitz had denied its existence to the ministers of the courts concerned (Colenbrander, *Gedenkstukken* II, no. 776). On the 17th he wrote of "la publicité que Paul a donnée a la communication que le Roi de Prusse lui en a faite" (scan 258). Text A gives the view from inside Berlin of why that disclosure misfired. Text B urges Paul to take up a Prussian declaration all the same.
 
@@ -376,9 +386,10 @@ The Countess of Lichtenau was the King's favourite. Wilhelmina took her name out
 **Searched, 25 December 2026.** No printed copy or earlier reading of A or B was found in:
 
 - Colenbrander, *Gedenkstukken* II (full text); Bailleu, *Preussen und Frankreich*, I; the Dropmore papers, III.
-- CypherSolver at commit cada13bb5 (16:03 UTC), with its issues for R2236 and the contents of its 250 latest pull requests. It lists both records as open.
+- CypherSolver at commit cada13bb5 (16:03 UTC), with its issues for R2236 and the contents of its 250 latest pull requests, and again at 88df5c025 (19:15 UTC). It lists both records as open.
 - The public repositories KubaFracek/historical-cipher-decipherment-lab (e73ef63) and cipher-lab (0af298e9b), which have no work on these leaves.
-- Zenodo (18:16 UTC, 18 queries): only version 1 of this note.
+- Zenodo (18:16 UTC, 18 queries; 19:14 UTC, 10 queries): only earlier versions of this note.
+- The web, for the titles and opening words of A and B: nothing. Naber's volume III is not online.
 
 **Not seen.** These should be checked before anyone calls the reading new:
 
@@ -388,9 +399,10 @@ The Countess of Lichtenau was the King's favourite. Wilhelmina took her name out
 
 # 10. What would complete the reading
 
-1. **Ultraviolet or multispectral photographs** of the eleven pages. Of the 365 unread words of A and B, 158 are in the first lines of scans 264, 265 and 271, where the ink is at the limit of the present scans. Retraining the network lowered its error on test pages by only 1 to 2%.
-2. **A second reader** for texts A and B.
-3. **The key in KHA A35-199** for the numbers of *Copie No. 1*, a Dutch letter in another code. None of its 317 numbers is read. The archive's catalogue describes this item as the Prince's drafts for encipherment, with a cipher key on the cover. It has not been scanned.
+1. **Ultraviolet or multispectral photographs** of the eleven pages. Of the 365 unread words of A and B, 158 are in the first lines of scans 264, 265 and 271, where the ink is at the limit of the present scans. Retraining the network lowered its error on test pages by only 1 to 2%. Separating the two sides of the leaves did not help there either.
+2. **A second copy of A or B.** With one, every doubtful and unread word could be checked, as was done for the treaty. Places to look: Naber's volume III, and the despatches of Lord Elgin from Berlin in March 1797 (The National Archives, Kew, FO 64), since Elgin saw the *Mémoire*.
+3. **A second reader** for texts A and B.
+4. **The key in KHA A35-199** for the numbers of *Copie No. 1*, a Dutch letter in another code. None of its 317 numbers is read. The archive's catalogue describes this item as the Prince's drafts for encipherment, with a cipher key on the cover. It has not been scanned.
 
 # Sources and credits
 

@@ -1,0 +1,31 @@
+1. Words by page (transcriptions/)
+   A1_scan264       certain  233  doubtful  50  unread  70  total  353  read 66.0%
+   A2_scan265       certain  275  doubtful  49  unread 105  total  429  read 64.1%
+   A3_scan272       certain  227  doubtful  25  unread  11  total  263  read 86.3%
+   A4_scan273       certain  112  doubtful   5  unread   2  total  119  read 94.1%
+   TEXT A           certain  847  doubtful 129  unread 188  total 1164  read 72.8%
+   B1_scan269       certain  260  doubtful  18  unread  17  total  295  read 88.1%
+   B2_scan270left   certain  236  doubtful  26  unread  24  total  286  read 82.5%
+   B3_scan270right  certain  297  doubtful  26  unread  60  total  383  read 77.5%
+   B4_scan271       certain   41  doubtful   7  unread  76  total  124  read 33.1%
+   TEXT B           certain  834  doubtful  77  unread 177  total 1088  read 76.7%
+   C1_scan089       certain  297  doubtful  24  unread   1  total  322  read 92.2%
+   C2_scan090       certain  372  doubtful  23  unread   1  total  396  read 93.9%
+   C3_scan085       certain  301  doubtful  37  unread  42  total  380  read 79.2%
+   TEXT C           certain  970  doubtful  84  unread  44  total 1098  read 88.3%
+   ALL              certain 2651 (79.1%)  doubtful 290 (8.7%)  unread 409 (12.2%)  total 3350
+   unread words in the first lines of scans 264 (1-5), 265 (1-7), 271 (1-9): [38, 51, 69] = 158
+2. First and second reading of texts A and B
+   certain words of the first reading: 1601 {'stood': 1571, 'now doubtful': 5, 'changed': 25}
+3. Test pages against Wilhelmina's clear copies (tests/)
+   261 (17 March), faded  certain 252: same 252 (100%), other spelling 0, different 0 | doubtful 26: same 20, other form 4, different 2
+   304 (2 May), faded     certain 218: same 206 (94%), other spelling 6, different 6 | doubtful 39: same 24, other form 5, different 10
+   307 (6 May)            certain 268: same 244 (91%), other spelling 7, different 17
+   289 (21 April)         certain 175: same 149 (85%), other spelling 6, different 20
+   301 (29 April)         certain  90: same 52 (58%), other spelling 3, different 35
+   chance: reading_scan261_faded.txt against copy_scan302.txt: 24 of 252 = 10%
+   chance: reading_scan261_faded.txt against copy_scans286-287.txt: 23 of 252 = 9%
+   chance: reading_scan304_faded.txt against copy_scan258.txt: 16 of 218 = 7%
+   chance: reading_scan304_faded.txt against copy_scans286-287.txt: 16 of 218 = 7%
+4. The "confirmed" words of version 1 (4+ letters, spelled in full) looked for in the new reading
+   35 of 47 recur at about the same place (loose match); on a wrong page 11. Not found: place, etre, comme, peut, pour, lorigine, tout, comme, senat, quil, forme, promesse

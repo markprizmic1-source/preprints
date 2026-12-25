@@ -1,8 +1,8 @@
-# Data for "Hidden ink under a cipher" (R2236, working paper v2, 25 December 2026)
+# Data for "Hidden ink under a cipher" (R2236, working paper v3, 25 December 2026)
 
-The paper is `paper.md` (PDF: `Prizmic_2026_R2236_hidden_ink_working_note_v2.pdf`). Version 2 replaces the readings of version 1.
+The paper is `paper.md` (PDF: `Prizmic_2026_R2236_hidden_ink_working_note_v3.pdf`). Version 2 replaced the readings of version 1. Version 3 changes one transcription, `transcriptions/C3_scan085.txt` (weak words checked against the print), and adds `code/pale.py`. Texts A and B are as in version 2.
 
-Zenodo: [10.5281/zenodo.25638622](https://doi.org/10.5281/zenodo.25638622) (version 2), [10.5281/zenodo.25616403](https://doi.org/10.5281/zenodo.25616403) (version 1). The folder `version1/` keeps the files of version 1 as they were.
+Zenodo: [10.5281/zenodo.25639136](https://doi.org/10.5281/zenodo.25639136) (version 3), [10.5281/zenodo.25638622](https://doi.org/10.5281/zenodo.25638622) (version 2), [10.5281/zenodo.25616403](https://doi.org/10.5281/zenodo.25616403) (version 1). The folders `version1/` and `version2/` keep what the later versions replaced.
 
 ## Files
 
@@ -12,7 +12,7 @@ Zenodo: [10.5281/zenodo.25638622](https://doi.org/10.5281/zenodo.25638622) (vers
 - `first_reading/`: the first reading of texts A and B, for comparison.
 - `tests/`: five other pages in hidden ink (`reading_*`) and Wilhelmina's clear copies of the same passages (`copy_*`). Scan 261 was read strictly blind; section 4 of the paper gives the conditions for each page. The header lines are as written at the time. `version1_confirmed_words.tsv` is the word list of version 1.
 - `check.py`, `check_output.txt`: recount of every figure in the paper that can be recounted from these files (`python3 check.py`).
-- `treaty_check.py`: text C against the printed treaty. It needs the OCR text of De Clercq, vol. I (archive.org, item `recueil-des-traites-de-la-france`, file `bpt6k95781s`), given as its argument. Result: 454 of 522 words near the expected place, 61 to 74 near a wrong place.
+- `treaty_check.py`: text C against the printed treaty. It needs the OCR text of De Clercq, vol. I (archive.org, item `recueil-des-traites-de-la-france`, file `bpt6k95781s`), given as its argument. Result: 464 of 535 words near the expected place, 62 to 80 near a wrong place.
 - `code/`: the image cleaning, as it was run. Python 3 with numpy, OpenCV, Pillow and PyTorch; start the scripts from inside `code/`.
 
 The transcriptions and the test readings were made by one reader, an AI assistant. They need a second reader.
@@ -28,7 +28,8 @@ No archive images and no trained network weights are included. The scans are pub
 3. `synth.py` (test pages with the archive's own JPEG compression), `train4.py`: the second network, `j1.pt`.
 4. `infer.py`, `final2.py`: cleaned pages; the second reading used the mean of the two networks.
 5. `lines.py`, `mid.py`, `thirds.py`, `z3.py`: line views, with the raw scan beside the cleaned one.
-6. `blindtest.py` (fading and cleaning a test page), `screen.py` (pages listed as blank, as scanned and mirrored).
+6. `pale.py A B` (after step 4): removes from page A the pale ink of its other side B, for the four leaves written in hidden ink on both sides; writes `out/A_u.npy`. It did not make the faint lines readable.
+7. `blindtest.py` (fading and cleaning a test page), `screen.py` (pages listed as blank, as scanned and mirrored).
 
 ## Licence and credit
 
