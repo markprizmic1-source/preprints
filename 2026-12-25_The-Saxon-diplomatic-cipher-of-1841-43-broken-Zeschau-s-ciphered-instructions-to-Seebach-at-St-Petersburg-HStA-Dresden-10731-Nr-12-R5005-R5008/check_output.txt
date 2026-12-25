@@ -1,0 +1,7 @@
+key values 152 {'A': 107, 'C': 4, 'B': 41}
+R5005: groups 1309, types 190, off-form 15; value graded A 1104, B 122, C 26, none 57; A+B 1226 of 1309 = 93.7%
+R5006: groups 241, types 97, off-form 1; value graded A 191, B 41, C 3, none 6; A+B 232 of 241 = 96.3%
+R5007: groups 350, types 105, off-form 1; value graded A 301, B 31, C 7, none 11; A+B 332 of 350 = 94.9%
+R5008: groups 98, types 49, off-form 0; value graded A 90, B 4, C 3, none 1; A+B 94 of 98 = 95.9%
+all: A 1686, B 198, C 39, none 75 of 1998; A+B = 94.3%
+types in the four letters 211 ; types with a value 152
