@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (117)](#historical-cryptography-117) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (118)](#historical-cryptography-118) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (117)
+## Historical cryptography (118)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -154,6 +154,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-24 | "Ach! wären Jahr zurück": a New Year greeting printed in cipher for Landgrave Carl of Hesse-Kassel (Hessisches Staatsarchiv Marburg, 4 d Nr. 1220; DECODE R4603, HCPortal 520) (v2: the six German lines were first read by B. Meadows, 22 Dec 2026, [10.5281/zenodo.25543111](https://doi.org/10.5281/zenodo.25543111); new here is the closing line, "Omnis enim mutatio periculosa"; line 2 of v1 corrected; 56 words, 2 letters doubtful; nine alphabets; one reader) | [10.5281/zenodo.25620817](https://doi.org/10.5281/zenodo.25620817) | [`2026-12-24_Ach-waeren-Jahr-zurueck-a-New-Year-greeting-printed-in-cipher-for-Landgrave-Carl-of-Hesse-Kassel-R4603`](2026-12-24_Ach-waeren-Jahr-zurueck-a-New-Year-greeting-printed-in-cipher-for-Landgrave-Carl-of-Hesse-Kassel-R4603) |
 | 2026-12-25 | Juan Manuel to Charles V, Rome, 19 May 1522 (Real Academia de la Historia, Salazar A-24, ff. 92–94; DECODE 9521): the cipher passage that has no decipherment among the published images (not a first decipherment: read in 1522; 151 of 171 tokens of the passage read, 88.3%) | [10.5281/zenodo.25639604](https://doi.org/10.5281/zenodo.25639604) | [`2026-12-25_Juan-Manuel-to-Charles-V-Rome-19-May-1522-the-cipher-passage-that-has-no-decipherment-among-the-published-images-R9521`](2026-12-25_Juan-Manuel-to-Charles-V-Rome-19-May-1522-the-cipher-passage-that-has-no-decipherment-among-the-published-images-R9521) |
 | 2026-12-25 | Juan Manuel to Charles V, Rome, 6 June 1522 (Real Academia de la Historia, Salazar A-24, ff. 147–150; DECODE 9526): the two pages of cipher that have no decipherment among the published images (not a first decipherment: read in 1522; 724 of 772 tokens of that part read, 93.8%) | [10.5281/zenodo.25639726](https://doi.org/10.5281/zenodo.25639726) | [`2026-12-25_Juan-Manuel-to-Charles-V-Rome-6-June-1522-the-two-pages-of-cipher-that-have-no-decipherment-among-the-published-images-R9526`](2026-12-25_Juan-Manuel-to-Charles-V-Rome-6-June-1522-the-two-pages-of-cipher-that-have-no-decipherment-among-the-published-images-R9526) |
+| 2026-12-25 | "Ten klucz niech się zostanie": a cipher letter on a prince's altered manifesto, with its key and the decipherment made at the time (Kraków, Archiwum Sanguszków, ASang 85/3; DECODE R7460–R7465) (an edition, not a first decipherment: the key and a decipherment of the time lie in the same file; 1,123 of 1,130 signs transcribed without a mark of doubt, 99.4%) | [10.5281/zenodo.25639761](https://doi.org/10.5281/zenodo.25639761) | [`2026-12-25_Ten-klucz-niech-sie-zostanie-a-cipher-letter-with-its-key-and-the-decipherment-made-at-the-time-ASang-85-3-R7462`](2026-12-25_Ten-klucz-niech-sie-zostanie-a-cipher-letter-with-its-key-and-the-decipherment-made-at-the-time-ASang-85-3-R7462) |
 
 ## Astronomy (2)
 

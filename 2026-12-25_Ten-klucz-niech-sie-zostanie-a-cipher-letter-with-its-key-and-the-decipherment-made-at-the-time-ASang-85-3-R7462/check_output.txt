@@ -1,0 +1,9 @@
+key letters: 27
+lines: 50 | page 1: 27 lines, 648 signs | page 2: 23 lines, 482 signs
+signs: 1130 | marked doubtful or of unusual form: 7 | not so marked: 1123 (99.4%)
+word pieces on the lines: 246 | with a marked sign: 7
+struck-out or blotted places: 4
+different key letters used: 27 of 27 | not used: []
+commonest: i 115, e 103, a 100, o 76, z 75, n 66, y 64, c 54
+rarest: q 1, f 3, x 9, ą 11, h 12, g 14, u 17, ł 18
+collation places: 23 {'A': 8, 'B': 9, 'C': 4, 'U': 2}

@@ -1,0 +1,70 @@
+# DECODE R7462. Krakow, Archiwum Narodowe, Archiwum Sanguszkow, ASang 85/3 no. 3 (pencil ff. 5 and 7).
+# Second transcription, 25 Dec 2026, line by line at about 1.6x in the browser pane (one reader). Supersedes v1/v2.
+# Each cipher sign is written as the letter the key (R7460/R7461) gives it. Spaces = word spaces as on the leaf.
+# {x} = a place struck out or blotted by the writer (not counted). A letter followed by * = sign doubtful or of unusual form (see notes).
+P1.01 powiedał mi pan karnieski
+P1.02 ze po odebraney wiadomosci
+P1.03 iz xięzna nie chcąc odebrac przy
+P1.04 słaney pensyi od xięcia tysiąc
+P1.05 pięcset czewonych złotych dała
+P1.06 tę przyczynę na coz mi ma xiąze
+P1.07 przysełac pensyą kiedy w mani
+P1.08 fescie swoim wyraził y nadto wy
+P1.09 pdacił nie odbiorę iey* bo chcę
+P1.10 całą fortune odebrac nie pen
+P1.11 syą owoz mieli ten manifest
+P1.12 ktory sam xiąze w aktach try
+P1.13 bunalskich przed swiętami
+P1.14 zanisł poprawic aze ta {x} po
+P1.15 prawa nastąpiła po wydanych
+P1.16 dla nas dwoch extraktach {x}
+P1.17 o ktorych znac nie wiedziano
+P1.18 strasznie* się zaląkł regent
+P1.19 trybunalski gdy mu karnie
+P1.20 ski powiedział ze u nas dwa
+P1.21 extrakty sam czytał trzeba by
+P1.22 iednak dowiedziec się o tym za czym
+P1.23 doiedz pan do lublina y czyli
+P1.24 sam czyli przez dederka czyli
+P1.25 przez kogo innego zrb que
+P1.26 rendę y iezeli iest odmienio
+P1.27 no co inaczy nie tak iak w tey
+P2.01 kopiy czyli extrakcie cos
+P2.02 cie przysłali nam dawniey
+P2.03 kaz p*an wyxąc extraktem m* pie
+P2.04 częcią y przysly umyslnym
+P2.05 zmiłuy się bo nam tego
+P2.06 szalwierstwa koniecznie po
+P2.07 trzeba dostac tylko ten
+P2.08 karnieski nie {x} potrzebnie
+P2.09 przestrzegł y mowił ze zaraz
+P2.10 po tey iego przes*rodze po
+P2.11 biegł do pisarza radzic się
+P2.12 y do kodnia
+P2.13 teę* klucz niech się zosta
+P2.14 nie ę*a dalszy czas do pisa
+P2.15 nia między nami ia u siebie
+P2.16 taki drugi zostawuie nikt
+P2.17 go nie doydzie bo do tego
+P2.18 przypadku tylko teraz przeze
+P2.19 mnie zrobiony y u {x} nikogo
+P2.20 nie bedzie tylko u mnie y
+P2.21 u waspana prosze go
+P2.22 tylko zachowac y iak co ciekawe
+P2.23 go będzie yim wyrazic
+# Notes on single signs
+# P1.05 czewonych: no r; the t of pięcset is written over a blot.
+# P1.09 pdacił: the second sign is the circle with a dot (d), not 6 (ł); the sense wants wypłacił. iey*: the last sign is heavily written over; y is the reading.
+# P1.10 fortune: last sign is e, not ę. The e of odebrac is written over another sign.
+# P1.12 sam: the s has a long bar that looks like a deletion at low zoom; it is the s sign.
+# P1.13 swiętami: a, not e.
+# P1.14 zanisł: so written.
+# P1.18 strasznie*: the last sign looks like a plain Latin e or c, not the key's e.
+# P1.25 zrb: three signs, no o.
+# P2.03 p*: the p of pan is crossed with an X (written over, or cancelled and meant); wyxąc: the third sign is the key's x (lambda), where i is wanted; m*: the sign before pie has the form of m (2), where z is wanted.
+# P2.10 przes*rodze: one heavy, written-over sign stands where s and t are wanted.
+# P2.13 teę*, P2.14 ę*a: the sign has the form of ę (no cross-stroke or tail), where n is wanted (ten, na).
+# P2.16 zostawuie, P2.20 bedzie, P2.21 prosze: e, not ę.
+# P2.19 mnie: the i has a lambda-like form.
+# P2.23 yim: three clear signs y, i, m.
+# Pencil, later hand: "o" over sign 2 and "w" over sign 3 of P1.01; folio numbers 5 and 7; shelfmark 85/3.
