@@ -3,7 +3,7 @@ title: "\"Not with any pomp, but only in secret\": the cipher passages of János
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v1, 24 December 2026
+  Working paper v2, 24 December 2026
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -20,7 +20,9 @@ The passages carry the secret part of the letter. The grand vizier's answer is t
 
 There is outside support. Rákóczi's answer to "your letter written on 6 March", printed by Thaly in 1874, sums it up in the same sense: the vizier wishes "our man to be sent up in secret", and it goes on to the affair of Omer Aga, who is named in the last cipher passage.
 
-I have found no earlier decipherment. **One printed source remains unchecked: I have not seen the text of Benda's edition of Pápai's diaries (1963), only its table of contents, which does not list this letter.**
+I have found no earlier modern decipherment. B. Láng's catalogue of Hungarian cipher letters (2015) describes one letter of this file as written in a different method, "made of signs", and says that it is not solved; that is almost certainly this letter. **One printed source remains unchecked: I have not seen the text of Benda's edition of Pápai's diaries (1963), only its table of contents, which does not list this letter.**
+
+*Version 2 adds Láng's entry (section 2) and changes the limits to match. The key, the text and the counts are those of version 1.*
 
 # 1. The letter
 
@@ -31,6 +33,7 @@ The cipher stands in six blocks inside clear sentences: three on the first page,
 # 2. Earlier work
 
 - The CypherSolver repository (D. Bourdeau and contributors) read eleven other letters of Pápai with his numeric envoy key (DECODE R580 and R581) and separated R731 from them as a different cipher. Its attempt on R731 of 21 September 2026 was closed unread: a tested solver found no Hungarian. Its notes say that the dot groups had been merged into one token and suggest that they might carry letters. That suggestion was right.
+- **Láng's catalogue.** B. Láng's study of cipher use in early modern Hungary lists Pápai's letters of 1710 in this file as one entry (C.Rak.230–260, p. 322). The letters in number cipher have the solution written above the numbers. In one, which he cites as fol. 17–18, Pápai "uses another method, made of signs. This is not solved" (my translation). He notes that two letters of the file are printed, nos. 16 and 17 of Benda's edition. R731 is the only letter in drawn signs that CypherSolver found among Pápai's letters in DECODE, so I take Láng's note to mean this one. **The match is not proved:** CypherSolver gives R731 as pp. 31–33 of the file, and I have not reconciled that with Láng's folio numbers.
 - No reading was found on 24 December 2026 in that repository's issues and pull requests, in J. Frąckiewicz's cipher repository, on Zenodo or on the web.
 - Thaly's edition of Rákóczi's letter books (three volumes, 1873–1874) prints the prince's reply (section 5), not Pápai's letter. I searched the scanned text of these three volumes only, not the later volumes of the series.
 - Márki's biography of Rákóczi reports a similar exchange about Szeged and Arad from another letter, by Gáspár Pápai, of 3 June 1710.
@@ -96,7 +99,8 @@ I came to the reply only after the key and the reading were finished. It is thus
 - One reader made the transcription and the reading, and the final comparison was made with the words in view. There is no blind second reading.
 - *Juttat a fő vezírrel* could also be divided *juttatá fő vezírrel* ("brought before the grand vizier").
 - Who "he" is in passages 2 and 5 follows from the clear text, which I read as the pasha of Belgrade; the full letter should be edited to settle this.
-- Benda 1963 should be consulted before this is called a first decipherment.
+- Láng's note shows that the sign letter of this file was unsolved to his knowledge in 2015. Benda's notes and his text of the diary of 1710 should still be consulted before this is called a first modern decipherment.
+- "First" could in any case mean only first in modern times: the letter was read in 1710 (section 5).
 
 # 7. Data
 
@@ -109,7 +113,8 @@ The images were consulted through the DECODE database. The separation of this le
 # References
 
 - K. Benda (ed.), *Pápai János törökországi naplói* (Budapest: Szépirodalmi, 1963). Contents seen at <https://www.antikvarium.hu/konyv/papai-janos-papai-janos-torokorszagi-naploi-291743-0>.
-- CypherSolver, `targets/papai1710` and `targets/papai1706`, <https://github.com/dbourdeau/cyphersolver>, commit f363a9c, 24 December 2026.
+- CypherSolver, `targets/papai1710` and `targets/papai1706`, <https://github.com/dbourdeau/cyphersolver>, commit 520ad61, 25 December 2026 UTC.
 - DECODE record 731, <https://de-crypt.org/decrypt-web/RecordsView/731>.
+- B. Láng, *Titkosírás a kora újkori Magyarországon* (Budapest, 2015), catalogue entry C.Rak.230–260, p. 322; read in the text deposited as his doctoral work for the Hungarian Academy of Sciences, <https://real-d.mtak.hu/922/7/dc_758_13_doktori_mu.pdf>.
 - S. Márki, *II. Rákóczi Ferencz*, vol. 3 (Budapest, 1910), <https://mek.oszk.hu/05800/05832/>.
 - K. Thaly (ed.), *II. Rákóczi Ferencz fejedelem leveleskönyvei*, vol. 3 (1710–1712), Archivum Rákóczianum I/3 (Budapest, 1874), <https://real-eod.mtak.hu/6913/>.

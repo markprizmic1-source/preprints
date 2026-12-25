@@ -1,6 +1,6 @@
 # Data for the cipher passages of Pápai's letter to Rákóczi, 6 March 1710 (DECODE R731)
 
-Working paper v1, 24 December 2026, Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029). Licence of these files: CC BY 4.0.
+Working paper v2, 24 December 2026, Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029). Licence of these files: CC BY 4.0.
 
 | file | content |
 |---|---|
