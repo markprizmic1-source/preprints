@@ -1,0 +1,84 @@
+#line	group	status(R read, P probable, U unread)	value in the reading
+L1	17	R	le Protecteur
+L1	26:	R	a
+L1	70.	R	(null)
+L1	28^	R	a
+L1	40^	R	s
+L1	65-	R	seur
+L1	x	R	e
+L2	(	P	l' (sign read as L)
+L2	15^	P	argent (A-B word column of the key is lost; guess from context)
+L2	12=	R	qu'il
+L2	97:	P	doubte
+L2	30'	U	ent (key value; does not fit)
+L2	45.	U	vo (key value; does not fit)
+L2	51.	P	vostre
+L2	32'	U	en (key value; does not fit)
+L3	75:	P	des
+L3	88v	P	le
+L3	34'	P	es
+L3	31^	R	(null)
+L3	24:	U	?
+L3	34:	U	M ?
+L3	22t	P	mais (mark unsettled)
+L3	75v	R	il
+L3	45'	P	fa[it]
+L3	11.	R	tout
+L3	35'	R	es
+L3	66:	R	chose
+L4	ф	R	s
+L4	9^	R	avec
+L4	89-	R	tant
+L4	73:	R	de
+L4	7v	R	longue[ur]
+L4	7-	R	que
+L4	8v	R	l'on
+L4	6`	R	ne
+L4	50.	R	voit
+L4	57v	R	jamais
+L4	8	P	(null; bare 6.7.8 in the Nuls column)
+L4	6v	P	loing
+L4	57'	U	? (cell unreadable in the key, between femme and fin)
+L5	30:	P	d'
+L5	62.	P	un
+L5	13^	U	?
+L5	75v	R	il
+L5	87:	R	dict (two dots, reread)
+L5	8-	R	que
+L5	17.	R	tr
+L5	34'	R	es
+L5	27:	R	a
+L5	ð	R	s
+L5	65-	R	seur
+L6	a	R	e
+L6	31v	R	ment
+L6	75v	R	il
+L6	32.	R	veut (key writes vent/veut alike)
+L6	46'	R	faire
+L6	99^	U	?
+L7	97`	P	quantite
+L7	35^	P	d'
+L7	71`	R	pour
+L7	99^	U	?
+L7	85v	R	la
+L7	57`	R	paix
+L7	73:	R	de
+L7	80	R	France
+L7	8'	R	est
+L7	51^	R	au
+L7	35v	R	mesme
+L8	9'	R	estat
+L8	44-	R	rien
+L8	12-	R	qu'il
+L8	3`	P	n'a
+L9	44^	P	y
+L9	20:	P	e
+L9	76.	P	(null?)
+L9	2-	U	? (no such cell)
+L9	29`	R	(null)
+L9	70.	R	(null)
+L9	4	U	?
+L9	20`	R	nouvelle
+L9	45:	R	s
+L9	74.	P	de (or null)
+L10	49	R	l'armee navale

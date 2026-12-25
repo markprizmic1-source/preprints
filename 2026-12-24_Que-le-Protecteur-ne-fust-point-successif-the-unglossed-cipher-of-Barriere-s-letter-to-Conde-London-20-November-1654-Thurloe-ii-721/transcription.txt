@@ -1,0 +1,29 @@
+# Barriere to Conde, London, 20 Nov 1654 NS, printed with its cipher in Birch, Thurloe State Papers ii (1742) pp. 721-722.
+# Read 24 Dec 2026 from the archive.org page images (collectionofstat02thur leaves 729-730), marks included. Single reader.
+# number+mark: ^ circumflex, : two dots, ' acute, v hacek, ` grave, - bar, . one dot, " double acute, 0 none. <...> clear text.
+# The printed gloss below each cipher line belongs to the cipher line after it. P24's gloss is printed at the top of p. 722, above it: 'enemies, que s'ils en resent ... Il le le'.
+P1	<touchant> 85v 57- 23- 80 12 82' <qui certainement a este fort> 8^ <a qui est encore> 61 x
+P2	30. 47' 20: 52` 68^ 72: 75' 22' 28^ 93` 86^ 56: 52' ll 10' 68: 36^ 88^ <en lestat ou sont les affaires>
+P3	o 70- 12. 34' 66: 40^ 26^ 68: ⊙ d 61 <ni ayant rien> 75: 88- 78^ 44^ 71` 89v 79' 31v
+P4	88v 61 13 16 8' 53^ 61 47` 45` 20- 7- 59v 6` 96: a 53v 8- 17 7` 72: 25v f 32- 88v 18v 77`
+P5	9- 59v 63 12- 90v 41^ 73: c 14^ x 93 a 31v <qui festet> 47` 20 26: 91: 9^ 16 6` 65' 40^ d 53`
+P6	80- 29- 58- 70- 21: <et qui ne vouloit point quil eust une> 91 d 43- 92- 28^ f 73- 9v a
+P7	<mais croy que peu a peu il la fera> 68: 39^ 74: 58- e ll <en lui faisant voir que si> 89v
+P8	61 8' 88v 18" 75v 89` 59- 22- 27^ 14^ a <et quapres cela il voudroit scavoir les raisons pourquoy elle a rompue les deux derniers>
+P9	61 40^ <de son> 61^ x <qui est un crime> 51^
+P10	86` 69: 36" m <et par consequent ou il va de> 85v 37. 20: <ces raisons la> 23- 25v 7` 47- 27:
+P11	ф 59- 42^ 32- 32v 86v 55` x 72: b 14 a 14- <sestet> 58- 51` 31- 36^ 72 <lui> 10v <ces incertitudes font que> 40 <ne veut pas ce>
+P12	90' d 92- 39^ <de> 22. 44 <ne sachant pas encor> 89v
+P13	7- c 76: 81 88v u 70` p 44` 92- 22- 13' 75v 6' 47' 53` 34' 80- 72: 22. 39^ 9- 89^ 61 7` 75-
+P14	58- 51 32- <ce qui ne ce fera que le 19 de> 15^ 44: 45: 88^ 37` 86v 85` d 8v 74 99: ⊙
+P15	42v o 40^ <ce quil va a craindre cest que le> 27^ 84 6 45 o 55 21 89v 85v 22^ 70` 70-
+P16	97` 37` 7- 45' ф 59- 86^ 57` 9^ 8- 86^ 80 40 <est fort persuade que cela ne se fera pas il est vrai quon croit que>
+P17	49 14- 8' 56^ 89v x 26: 85v 37v 25v 82: 92- 39^ 23- 7` a 28^
+P18	10- 83" 77 <le bruit est tout commun que si> 11' 31- c 53: 42v 21^ 71- 21' 44: 73: 85' 32:
+P19	59- 11' 85v 88- 7- 22- 22v 37` 16v 87: 12- 6^ d 77: 84- 90v 26^ 91v 82: a 32- d 88^ 75v 40`
+P20	83' r 30' 38. 20: 70: 49. 62. 74` 84- 6- 90- 92- 37v 85v <dans peu de temps nous en ferons esclaircis je vis hier> 17 <pour lui>
+P21	46' 16: u 79` 32: 31v 72: 85v 52` 74: 24 84- 52- 69: 21' 92-
+P22	12' 84- 53- 85 a 43- 87- <je lui dis que jen avois eu> 44` 6' a <il avot long temps mais que ma maladie mavoit empesche de maquiter de ce devoir il ny a sorte de compliments ni de civilites au monde quil ne me fit> 71` 22 <et me dit> 40v 88v 66^ c 90v 66
+P23	ф 84- 91^ 7- 23 7^ ll 47' 5 77 12' 9- 94^ x 18^ 7^ 80^ 38v 40 73: 65: 71: 89v 16: 21' 39^ <de vos>
+P24	19 d 8- 71- 75v 21^ 45: 58- ф d 60 p 99: 62. 65^ 26: 75v 88v 75v <finit en me priant de mandre>
+P25	28^ 24 12- 88v 89- 48- <asseurent>

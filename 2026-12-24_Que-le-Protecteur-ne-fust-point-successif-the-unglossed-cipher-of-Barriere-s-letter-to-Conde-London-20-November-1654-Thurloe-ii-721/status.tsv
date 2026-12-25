@@ -1,0 +1,27 @@
+# One status per cipher group, in the order of T1654_transcription.txt. R = read (value from the key, word fits the sentence, or confirmed by the printed gloss); P = probable (value from the gloss or sense only, or the key gives a near value); U = unread.
+#line	statuses	reading (cipher words in CAPS, [?] unread, {} probable)
+P1	R R R R R R P R R	touchant LA PAIX ENTRE FRANCE ET ANGLETERRE qui certainement a esté fort {AVANCÉE} à qui est encore PENDANTE
+P2	U P P R R R R U R R U U U U P P P R	[? {? ?}] PAR BEAUCOUP DE GENS [?] À PRÉSENT [? ? ? ?] {ESTRE CHANGÉE} CAR en l'estat où sont les affaires
+P3	U R R R R R R R R R R R R R R R R R R	[?] SI TOUTES CHOSES S'Y CHANGENT FORT ni ayant rien D'ESTABLY POUR LE GOUVERNEMENT
+P4	R R R R R R R R P R R R R R R R R R R R R R R R R R	LE PARLEMENT ET LE PROTECTEUR ESTANT FORT OPPOSÉS {SI} QUOYQUE JE NE DOUBTE POINT QUE LE PROTECTEUR NE DEMEURE LE MAISTRE PUIS
+P5	R R R R R R R R R R R R R R R R P P R R R R R R	QUE JE SÇAY QU'IL L'EST DE L'ARMÉE PRÉSENTEMENT qui s'estoit OPPOSÉE À {CE QUE} LE PROTECTEUR NE FUST POINT
+P6	R R R R R P P R R R R R R R	SUCCESSIF et qui ne vouloit point qu'il eust une {AU-TO}RITÉ ABSOLUE
+P7	R R R R R R R	mais croy que peu à peu il la fera CHANGER DE SENT[IMENT] en lui faisant voir que si LE
+P8	R R R R R R R R R R R	PARLEMENT EST LE MAISTRE IL CASSERA L'ARMÉE et qu'après cela il voudroit sçavoir les raisons pourquoy elle a rompu les deux derniers
+P9	R R U U R	PARLEMENTS de son [? ?] qui est un crime AU
+P10	R R R R R R R R R R R R	PREMIER CHEF et par consequent où il va de LA VIE ces raisons-là RAMÈNERONT A-
+P11	R R R R R R R R R R R R R R R R R R R R	-SSEUREMENT (with the A of P10: ASSEURÉMENT) LA PARTIE DE L'ARMÉE QUI s'estoit SÉPARÉE DE lui {LUY} ces incertitudes font que L'AMBASSADEUR D'ESPAGNE ne veut pas ce
+P12	R R R R R R R	HASTER de TRAITER ne sachant pas encor LE
+P13	R R R R R P R R P R R R R R R R R P R R R R R R R R	QUEL DESSEIN {LE P}O{R}TE{ROIT} ET IL NE FAUT POINT L'ES{TAT} DE TRAITER QUE LE PARLEMENT NE SOIT
+P14	R R R P P P R R R R R R R R R	SÉPARÉ ce qui ne se fera que le 19 de {MARS} CAR ON LA PROLONGE D'UN
+P15	R R R R R R R R R P R R R R R	MOIS ce qu'il va à craindre c'est que le ROY D'ESPAGNE NE FAISANT {UNE} LE PROPOSI-
+P16	R R R R R R R R R R R R R	-TION OU QUE L'ON FASSE LA PAIX AVECQUE LA FRANCE L'AMBASSADEUR D'ESPAGNE est fort persuadé que cela ne se fera pas. Il est vrai qu'on croit que
+P17	R R R R R R R R R R R R R R R R R	L'ARMÉE NAVALE QUI EST ALLÉE À LA MER MÉDITERRANÉE
+P18	R P P R R P R R R R R R R R R	QUELQUE {GRAND DESSEIN} le bruit est tout commun que si ELLE {RENCONTRE} MONSIEUR DE GUI-
+P19	R R R R R R R R R R R R R R R R R R R R R R R R R	-SE ELLE L'ATTAQUERA MAIS ON M'A DICT QU'IL AIT DESSEIN SUR LES ISLES D'HIÈRES CAR ILS ONT
+P20	R P R R R R R R R R P P P R R R	{GRANDE} ENVIE D'AVOIR UN PORT SUR {CETTE} MER LÀ dans peu de temps nous en serons esclaircis. Je vis hier LE PROTECTEUR pour lui
+P21	R R R R R R R R R R R R R R R R	FAIRE COMPLIMENT DE LA PART DE V.A. SUR SA CHEUTE
+P22	R R R R R R R R R R R R R R R R R R	ET SUR SA GUÉRISON. Je lui dis que j'en avois eu ORDRE il y avoit long temps ... qu'il ne me fit POUR V.A. et me dit MILLE BELLES CHOSES
+P23	R R R R R R P R R R R R R R R R R R P R R R R R R R	SUR CE QUE V.A. AVOIT [?] FAICT À ARRAS ET QUE CESTE ACTION AVOIT PLUS MIS {[40] L'AMBASSADEUR D'ESPAGNE?} DE CRAINTE DANS LE COEUR de vos
+P24	R R R R R P P P P P P R R R R R R R R	ENNEMIS QUE S'IL {? ? se s t pe}R DU UNE BATTAILLE. IL finit, en me priant de mander
+P25	R R R R U U	À V.A. QU'IL LE [? ?] asseurent

@@ -1,0 +1,14 @@
+# R8399, BL Add MS 4200 f. 102, Barriere to Conde, 6 July 1655 (copy, English hand, French text).
+# Read 24 Dec 2026 from the DECODE image in the browser pane (not saved). Single reader.
+# = double bar (the key writes the bar this way too); t = a t-shaped mark, unsettled.
+# number+mark: ^ circumflex, : two dots, ' acute, v hacek, ` grave, - bar, . one dot, 0 no mark. ?? = mark not settled. <...> clear text.
+L1	17 26: 70. 28^ 40^ 65- x <quil envoyeroit cette>
+L2	<semaine> ( 15^ 12= 97: ; 30' 45. 51. 32' <a ces gens>
+L3	75: 88v 34' 31^ 24: 34: 22t 75v 45' 11. 35' 66:
+L4	ф 9^ 89- 73: 7v 7- 8v 6` 50. 57v 8 6v 57'
+L5	30: 62. 13^ 75v 87: 8- 17. 34' 27: ð 65-
+L6	a 31v 75v 32. 46' 99^ <il a eu mal assez bon>
+L7	97` 35^ 71` 99^ 85v 57` 73: 80 8' 51^ 35v
+L8	9' <& pour moy je crois quil ne resouldra> 44- 12- 3`
+L9	44^ 20: 76. 2- 29` 70. 4 20` 45: 74.
+L10	49

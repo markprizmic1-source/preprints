@@ -1,0 +1,5 @@
+whole letter: 399 groups; read 355 (89.0%), probable 33 (8.3%), unread 11 (2.8%)
+lines with no gloss (P1 P2 P18 P19 P20): 83 groups; read 64 (77.1%), probable 13 (15.7%), unread 6 (7.2%)
+lines with a gloss: 316 groups; read 291 (92.1%), probable 20 (6.3%), unread 5 (1.6%)
+cipher lines: 25; mark corrections listed: 6
+key rows: 556

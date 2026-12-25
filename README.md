@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (111)](#historical-cryptography-111) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (113)](#historical-cryptography-113) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (111)
+## Historical cryptography (113)
 
 | Date | Title | DOI | Folder |
 |---|---|---|---|
@@ -148,6 +148,8 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 2026-12-24 | "That place with no name on it": a shorthand postcard from South Coventry, Connecticut, 1906 (Schrödel collection; DECODE record 3298; English, most probably in Graham's Standard Phonography, a published shorthand system, so a reading and not the breaking of a cipher; 58 of 66 outlines firm, 87.9%, 5 doubtful, 3 unread; one reader, no second reading; no DOI) | [`2026-12-24_That-place-with-no-name-on-it-a-shorthand-postcard-from-South-Coventry-Connecticut-1906-R3298`](2026-12-24_That-place-with-no-name-on-it-a-shorthand-postcard-from-South-Coventry-Connecticut-1906-R3298) |
 | 2026-12-24 | "Charlie is attending Supreme Court this morning": a shorthand postcard from Topeka, 1939 (Schrödel collection; DECODE record 3260; English, in Pitman's published shorthand, so a reading and not the breaking of a cipher; a partial reading: 30 of 43 outlines firm, 69.8%, 7 doubtful, 6 unread; one reader, no second reading; no DOI) | [`2026-12-24_Charlie-is-attending-Supreme-Court-this-morning-a-shorthand-postcard-from-Topeka-1939-R3260`](2026-12-24_Charlie-is-attending-Supreme-Court-this-morning-a-shorthand-postcard-from-Topeka-1939-R3260) |
 | 2026-12-24 | Smith from the Highlands, and "of commissions": partial readings of a royalist cipher letter in Abraham Cowley's hand (Paris, 28 Dec 1652; BL Harley MS 7003 f. 314; DECODE record 7768) and of Burghley's letter to Walsingham of 2 Sept 1571 (BL Harley MS 260 f. 143v; DECODE record 8357) (partial and probable, not proven: 13 of 22 code numbers of the Cowley letter, about 80% likely right; one of two items of the Burghley letter, about 60%; no key found; 14 of 39 items in five related records; one reader) | [10.5281/zenodo.25615790](https://doi.org/10.5281/zenodo.25615790) | [`2026-12-24_Smith-from-the-Highlands-and-of-commissions-partial-readings-of-a-Cowley-cipher-letter-1652-and-a-Burghley-letter-1571-R7768-R8357`](2026-12-24_Smith-from-the-Highlands-and-of-commissions-partial-readings-of-a-Cowley-cipher-letter-1652-and-a-Burghley-letter-1571-R7768-R8357) |
+| 2026-12-24 | "Que le Protecteur ne fust point successif": the unglossed cipher of Barrière's letter to the Prince of Condé, London, 20 November 1654 (Birch, *Thurloe State Papers* ii, pp. 721–722; key BL Add MS 4200 f. 108, DECODE records 8405–8406) (355 of 399 cipher groups read, 89.0%; on the five unglossed lines 64 of 83; not a first decipherment: a decipherment of the time is printed under most lines; new are the key, the unglossed lines and the gloss-pairing rule; one reader) | [10.5281/zenodo.25617043](https://doi.org/10.5281/zenodo.25617043) | [`2026-12-24_Que-le-Protecteur-ne-fust-point-successif-the-unglossed-cipher-of-Barriere-s-letter-to-Conde-London-20-November-1654-Thurloe-ii-721`](2026-12-24_Que-le-Protecteur-ne-fust-point-successif-the-unglossed-cipher-of-Barriere-s-letter-to-Conde-London-20-November-1654-Thurloe-ii-721) |
+| 2026-12-24 | DRAFT. "Rien qu'il n'aye nouvelles de l'armée navale": a partial reading of Barrière's cipher letter to the Prince of Condé, London, 6 July 1655 (BL Add MS 4200 f. 102; DECODE record 8399) (draft: 52 of 83 cipher groups read, 62.7%, 20 probable; the rest needs the A–B word column of the key, hidden in the binding; no DOI) | no DOI | [`2026-12-24_DRAFT-Rien-qu-il-n-aye-nouvelles-de-l-armee-navale-Barriere-to-Conde-6-July-1655-read-in-part-R8399`](2026-12-24_DRAFT-Rien-qu-il-n-aye-nouvelles-de-l-armee-navale-Barriere-to-Conde-6-July-1655-read-in-part-R8399) |
 
 ## Astronomy (2)
 

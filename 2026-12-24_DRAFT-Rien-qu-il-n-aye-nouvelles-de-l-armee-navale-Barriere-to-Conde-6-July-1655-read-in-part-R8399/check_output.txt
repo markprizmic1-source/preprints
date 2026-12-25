@@ -1,0 +1,4 @@
+R 52 62.7%
+P 20 24.1%
+U 11 13.3%
+groups 83 read or probable 72 86.7%

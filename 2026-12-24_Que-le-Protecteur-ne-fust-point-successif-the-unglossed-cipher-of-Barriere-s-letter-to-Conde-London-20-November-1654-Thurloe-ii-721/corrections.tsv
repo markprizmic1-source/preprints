@@ -1,0 +1,7 @@
+#line	printed group	read as	value	why
+P1	57-	57`	paix	the bar gives "satis"; the grave gives "paix", which the sentence needs ("touchant la paix entre France et Angleterre")
+P1	23-	23'	entre	the bar gives "ra"; the acute gives "entre"
+P1	12	12'	et	bare 12 is Mazarin; the acute gives "et"
+P1	82'	82	Angleterre	bare 82 is Angleterre; acute 82 ("gloire") does not fit
+P1	61	61`	pendant	bare 61 is the Parliament; the grave gives "pendant" ("à qui est encore pendante")
+P18	85'	85'	gu	the key cell is read "grace" in key.tsv; the sense (MONSIEUR DE GUI-SE) gives "gu", the next cell of the series
