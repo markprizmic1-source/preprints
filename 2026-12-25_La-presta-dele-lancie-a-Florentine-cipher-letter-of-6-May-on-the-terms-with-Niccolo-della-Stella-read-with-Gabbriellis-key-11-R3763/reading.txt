@@ -1,0 +1,23 @@
+# DECODE 3763: the cipher runs, line by line, by Gabbrielli's key 11.
+# {..} clear text beside the cipher (only where read); [..] a cipher word not settled, signs as read, ? = sign not settled;
+# letters in ( ) are supplied. Word division, capitals and punctuation are editorial. Line numbers count the lines of the leaf;
+# 35-40 are counted from an overview and not checked line by line.
+1   non possevano meglo dire, si
+2   a' Dieci, si a ser Bernardo, si a me {ma non furono chosi chonsiderate chome} sarieno
+3   state se fusono [?] state mandate da Nicholo de la Stella. Ma c esse deto [?]
+4   [ni] [s??ee?iao] [cta] e a tuti, tanto che no cie e s'e lasato a dire nie(n)te.
+6   {chome} sa ser Bernardo. Si sarebe volentieri atachato meco ne la presen-
+7   za de' chonpangni, [p?u?ndo] [dic???o]: legiete un poco la letera mia, che fara,
+8   che dira.
+10  [punt?n] io me?no ne cred?a
+11  {... che ongni chosa} e no chon efeti nesuno {furono dalla parte ...}
+13  m'a chomandato Bartolomeo Ridolfi
+14  che st?te fermo a domandare [le?rata], vi tocha Nicholo da [e??ri] di-
+15  liberati, promese fate
+16  [??] la presta dele lancie, fanti, i chapitoli chome d'achordo ci rimase,
+17  che no ve ne [s???no], che certo [dis?negi], se non pocho
+35  io vo?rei
+36  entrase, e [es] smo(n)te qualche luogo e li distese tanto
+37  ci dee tuto. Credo che Nicholo non domire?e [?]
+39  No so se disen-
+40  gni loro anderano si apunto.

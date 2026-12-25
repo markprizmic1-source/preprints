@@ -1,0 +1,8 @@
+cipher lines: 19
+cipher words: 154; read: 139 = 90.3%; open: 15
+signs: 640; in read words: 573 = 89.5%; signs not settled: 26
+read words with one sign not settled: 5 ['10:me?no', '10:necred?a', '14:st?te', '35:vo?rei', '37:domire?e']
+without the two judgement calls ['necred?a', 'st?te']: 137 = 89.0%
+words seen only below 2x: 66
+open words: ['3:?', '3:?', '4:ni', '4:s??ee?iao', '4:cta', '7:p?u?ndo', '7:dic???o', '10:punt?n', '14:le?rata', '14:e??ri', '16:??', '17:s???no', '17:dis?negi', '36:es', '37:?']
+key rows: 20
