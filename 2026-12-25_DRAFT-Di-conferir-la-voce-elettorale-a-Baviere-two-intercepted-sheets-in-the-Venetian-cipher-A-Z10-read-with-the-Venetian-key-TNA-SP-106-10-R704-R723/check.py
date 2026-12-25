@@ -34,11 +34,12 @@ for l in open('r723_transcription.txt'):
     if l[0]=='#' or not l.strip(): continue
     lines+=1
     for g in l.split()[1:]:
-        if g=='=': continue
+        if g=='=' or g.startswith('{'): continue
         n+=1
         if g=='[..]': nr+=1; continue
         if '?' in g: d+=1
         if g.rstrip('?') in K: inkey+=1
-print('R723: lines',lines,'groups',n,'; with a value in the Z10 key',inkey,f'({inkey/n:.1%}); doubtful readings',d,'; not read',nr,'; sign not on the key sheet',n-inkey-nr)
-print('both sheets: groups',len(T)+n,'; with a Z10 value',len(T)+inkey,f'({(len(T)+inkey)/(len(T)+n):.1%})')
+print('R723: lines',lines,'groups',n,'; with a value in the Z10 key',inkey,f'({inkey/n:.1%}); doubtful readings',d,'; lost at a torn edge',nr,'; sign not on the key sheet',n-inkey-nr)
+print('R723: read without doubt',inkey-d,f'({(inkey-d)/n:.1%})')
+print('both sheets: groups',len(T)+n,'; with a Z10 value',len(T)+inkey,f'({(len(T)+inkey)/(len(T)+n):.1%})','; doubtful',len(doubt)+d)
 print('key table entries',len(K))

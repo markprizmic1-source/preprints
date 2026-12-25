@@ -1,16 +1,16 @@
-# DECODE R723 = TNA SP 106/10 f. 199. One sheet in the Venetian cipher A = Z10, with the English codebreaker's glosses (not transcribed here). First-pass transcription, 25 Dec 2026, at about 1.2x.
-# Line 0 = the unnumbered line at the head; then the sheet's numbers 1-13. ? = doubtful; PL = a sign like "ph" that stands where "pli" is wanted (not on the key sheet); [..] = not read; "=" = the double-barred sign in line 0
-0 [..] Z19 m13 n25 b31 m33 b14 g52 Z19 b41 = g44 Z16 g42 m62 Z6 b32 m32 b34 g51 g63 g57 m27
+# DECODE R723 = TNA SP 106/10 f. 199. One sheet in the Venetian cipher A = Z10, with the English codebreaker's glosses (not transcribed here). Transcription v3, 25 Dec 2026: every line now read at least twice (third pass at about 1.5x on lines 3, 5-7, 9-10 and at about 3x on the doubtful groups).
+# Line 0 = the unnumbered line at the head; then the sheet's numbers 1-13. ? = doubtful; PL = a sign like "ph" that stands where "pli" is wanted (not on the key sheet); [..] = lost at a torn edge; "=" = the double-barred sign in line 0; {8a} = a figure 8 with a raised a, written in clear
+0 n11? Z19 m13 n25 b31 m33 b14 g52 Z19 b41 = g44 Z16 g42 m62 Z6 b32 m32 b34 g51 g63 g57 m27
 1 n20 b5 Z11 n24 m27 n43 Z19 m23 n42 b43 g54 g41 b1 b41 n21 b42 n23 g51 g61 g42 g28 m32 [..]
-2 b33? Z10 m63 Z17 Z11 n22 g56 b32 PL m21 m13 m38 n24 Z8 Z12 Z6 m33 g61 b33 Z12 m33 b34 g51 g20
+2 b23? Z10 m63 Z17 Z11 n22 g56 b32 PL m21 m13 m38 n24 Z8 Z12 Z6 m33 g61 b33 Z12 m33 b34 g51 g20
 3 g56 n8 Z10 m17 m65 n3 Z10 m33 n21 Z1 b4 b44 g44 Z10 m12 g61 Z6 n43 b43 b5 Z12 n22 m9 Z10 m30 m33
-4 n8 Z12 n22 g62 b43 g54 Z10 n23 g62 Z11 n22 Z10 m14 n22 n3 Z12 m14 b32 Z11 n52 g50 g49 b43 g57
-5 g54 m34 m33 b49 b3 Z16 g61 b20 b45 PL b32 n43 m33 m12 g54 m34? m14 Z8 b42 g61 n24 n22 g62 Z6
+4 n8 Z12 n22 g62 b43 g54 Z10 n23 g62 Z11 n22 Z10 m14 n22 n2 Z12 m14 b32 Z11 n52 g50 g49 b43 g57
+5 g54 m34 m33 b49 b3 Z16 g61 b20 b45 PL b32 n43 m33 m12 g54 m14 Z8 b42 g61? n24 n22 g62 Z6
 6 b43 m18 m57 g56 b46 Z10 n24 Z6 g41 b33 b44 g45 n23 b38 m33 m29 m42 b33 Z6 g41 n44 m12
 7 Z16 g42 n24 b31 g42 Z10 m1 n43 Z16 b32 g20 g17 Z6 g62 b1 b41 m29 m9 b59 Z16 g56 n22 Z6
-8 b4 n4 n43 b43 m27 n59 b42 [..] Z11 g56 Z10 b1 b32 Z11 n51 b46 Z10 m34 Z6 g51 Z11 n21 Z6 g56 [..]
-9 b43 g54 n11 g64 m33 n24 n21 Z8 b20 Z12 b4 g62 Z6 b43 g26 g44 b26 Z16 m4 Z11 b48 Z16 m42 n13? n41
-10 b20 g52 Z11 n32 b33 n21 Z11 m63 g64 g41 g52 n21 m56 b1 g41 n23 g61 n24 m63 Z10 b2 Z11 b41 Z11 m34 b43 m31
-11 g17 b46 m29 b42 Z6 n41 Z6 m57 m10 Z10 m11 Z11 n24 Z8 g56 b46 g48? n20 g41 g44 Z6 m11 b41 m33 b26 g51
-12 b33 n22 Z6 g42 Z12 b4 Z8 m34 g20 m31 Z6 b29 g41 b44 b32 g41 m56 m11 n24 g43 m14? m41 m12 Z11 n34?
-13 b43 m29 g54 Z11 n11 m29 n8 m27 g24 m63 Z12 n23 m37 [..] n43 b43 Z19 m1? [..] b42 m56 n22 Z11 n13? b38 g44?
+8 b4 n4 n43 b43 m27 n59 b42 n1? Z11 g56 Z10 b1 b32 Z11 n51 b46 Z10 m34 Z6 g51 Z11 n21 Z6 g56 b6?
+9 b43 g54 n11 g64 m33 n24 n21 Z8 b20 Z12 b4 g62 Z6 b43 g26 g44 b26 Z16 m4 Z11 b48 Z16 m42 n13 n41
+10 b20 g52 Z11 n32 b33 n21 Z11 m63 g64 g41 g52 n21? m56 b1 g41 n23 g61 n24 m63 Z10 b2 Z11 b41 Z11 m34 b43 m31
+11 g17 b46 m29 b42 Z6 n41 Z6 m57 m10 Z10 m11 Z11 n24 Z8 g56? b46 g34? n20 g41 g44 Z6 m11 b41 m33 b26 g51
+12 b33 n22 Z6 g42 Z12 b4 Z8 m34 g20 m31 Z6 b29 g41 b44 b32 g41 m56 m11 n24 g43 m14 m41 m12 Z11 m34?
+13 b43 m29 g54 Z11 n11 m29 n8 m27 g24 m63 Z12 n23 m37 {8a} n43 b43 Z19 m1? b42 g56 n22 Z11 n13 b38 g44 [..]
