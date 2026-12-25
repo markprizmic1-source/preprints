@@ -1,120 +1,403 @@
 ---
-title: "Hidden ink under a cipher: the sympathetic-ink texts on the Hereditary Prince's *Copie* leaves of 1797 (KHA A32-630; DECODE R2236). A partial reading and a working note"
-author: "Mark Vladimir Prizmic (Independent Researcher, Anaheim, CA; ORCID 0009-0005-7729-3029)"
-date: "24 December 2026 (working note, version 1)"
+title: "Hidden ink under a cipher: the sympathetic-ink texts on the Hereditary Prince's *Copie* leaves of 1797 (KHA A32-630; DECODE R2236). Transcription, translation and working note"
+author: "Mark Vladimir Prizmic"
+date: |
+  ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
+  Working paper v2, 25 December 2026 (v1: 24 December 2026)
 lang: en
+mainfont: DejaVu Serif
+monofont: DejaVu Sans Mono
+fontsize: 10pt
+geometry: margin=2.2cm
+linkcolor: blue
+urlcolor: blue
+header-includes:
+  - \usepackage{etoolbox}
+  - \makeatletter\preto{\@verbatim}{\topsep=3pt \partopsep=2pt \fontsize{7.4}{9.7}\selectfont}\makeatother
 ---
 
 # Summary
 
-DECODE record R2236 ("non-decrypted") holds copies of cipher letters from the Hereditary Prince Willem Frederik (later King Willem I) at Berlin to his parents in exile, early 1797. The same leaves are in the Koninklijk Huisarchief, The Hague, file A32-630, and are online at the Royal Collections. Between and below the rows of cipher numbers, five leaves carry French writing in sympathetic (lemon-juice) ink, now pale brown. This note reports:
+DECODE record R2236 and file A32-630 of the Koninklijk Huisarchief (The Hague) hold copies of secret letters of early 1797. They went from the Hereditary Prince Willem Frederik in Berlin, later King Willem I, to his parents in exile in England. Around the rows of cipher numbers the leaves carry French writing in sympathetic ink, now pale brown. Version 1 of this note recovered scattered words from it. Version 2 gives running texts.
 
-1. **What can be read so far.** Fifteen independent blind readings of enhanced strips (three per leaf) give **125 word occurrences confirmed by at least two readers**, against **29.6** expected by chance. That is a net of about **95 words**, roughly **7%** of an estimated 1,300. A blank-paper control read the same way gave **0** words.
-2. **One leaf identified.** The pale text of scan 89 follows, in subject and order, a passage of Count Haugwitz's memorandum of 30 January 1797 printed by Bailleu (1881): the Corps germanique, the integrity of the Empire, and the House of Orange to be restored "dans ses charges" in Holland. The wording is close but not identical, so the leaf carries a version or paraphrase of the printed text.
-3. **The Dutch code of *Copie No. 1*.** It is a word list (numbers 22-391) with a separate table of endings or letters (numbers 1-21). No word values are yet secure.
-4. **Where the rest probably is.** The Royal Collections' catalogue describes KHA **A35-199**, the Hereditary Prince's drafts of letters to be put into cipher, 1797-1798, with a key to the cipher code. It is not online. Ultraviolet or multispectral images of the A32-630 leaves would serve the pale ink.
+Eleven pages hold three texts, about 3,350 words. Of these, 2,651 (79%) are read with confidence, 290 (9%) are doubtful and 409 (12%) are unread.
 
-All counts can be recomputed with `check.py` from the data files in this folder.
+- **A. *Résumé d'une Conversation avec une personne tres à même de savoir les aff:*** Someone close to the Prussian cabinet explains Prussia's policy towards Russia and France, and the writer answers back. The leaf is headed 20 March 1797. 73% read with confidence.
+- **B. *Considerations sur l'état actuel des affaires.*** A plea for Russia and Prussia to bring about a general peace, broadly on the state of possession before the war. It closes with the date 22 March. 77% read with confidence.
+- **C. *Copie de la Convention Secrette.*** The secret convention between Prussia and France signed at Berlin on 5 August 1796. This text is known in print; here it is only identified. 88% read with confidence.
 
-# 1. The record
+The ink was read from the archive's public scans, cleaned with a small neural network trained on legible pages in the same hand. In a blind test on a page as faint as these, all 252 words marked as certain stood, in the same order, in the clear copy made by the Prince's mother.
 
-DECODE R2236 is catalogued as Koninklijk Huisarchief, A31 Prins Willem V, inv. nr. 337 (four images of photocopies). The identification with A32-630 ("Anciens déchiffrements sur les premières années de notre séjour en Angleterre 1795-1797") and the finding that the faint 1797 texts in that file are sympathetic ink are due to the CypherSolver project (targets `wilhelmina1795` and `r2236`, github.com/dbourdeau/cyphersolver). The leaves used here are Royal Collections images 177591 (scan 89, "Copia Copiae"), 177766 (scan 264, "Copia copie No. 2 (a), 20 Mars 1797"), 177771 and 177772 (scans 269-270, "Copie No. 1"), and 177774 (scan 272, "Copie No. 2 (b)"). No archive images are reproduced in this note.
+The rows of numbers are still unread. No claim to be the first reading is made: three printed works that may bear on these leaves have not been seen (section 9).
 
-# 2. The pale writing is on the fronts
+# 1. Corrections to version 1
 
-On all five fronts the enhanced images show lines of pale cursive between the dark rows. The right-hand page of scan 270 is a full page of it with no numbers.
+1. **Scan 89 is the treaty itself.** Version 1 called it a version or paraphrase of Count Haugwitz's memorandum of 30 January 1797 (Bailleu 1881, no. 87). It is the text of the convention of 5 August 1796, which that memorandum echoes.
+2. **The backs carry writing too.** Version 1 said the pale writing was on the fronts, and put the whole at about 1,300 words, 7% of them read. Four backs (scans 90, 265, 271, 273) and a stray leaf (scan 85) are also written on. The whole is about 3,350 words.
+3. **Elgin was not impressed.** Version 1 quoted the letter of 28 March as saying that the *Mémoire* "a fait fortune chez Elgin". The copy says "n'a **pas** fait fortune".
+4. **Some "confirmed" words were wrong.** Of the 47 words of four letters or more that version 1 gave in full, 35 recur at about the same place in the new reading, and 12 do not. (A search on a wrong page finds 11 by chance.) *Senat* is *Status* (ante bellum), *l'origine* is *l'orage*, and *promesse* is *promettoit*. The words of version 1 should no longer be used.
 
-- **It is not show-through from the backs.** The ratio of right-leaning to left-leaning stroke energy is 1.24-1.51 on the five fronts and 0.73-1.05 on the backs.
-- **Scan 269 checked in detail.** With the dark ink of both sides masked out, its front gives 1.30, while the mirrored back gives 0.95.
-- **The file says the same.** Headings in the same file (June 1796) say the numbers there are only a cover and the text is in lemon juice.
+# 2. The leaves
 
-# 3. Method of reading
+| Text | Scan | Royal Collections image | Visible heading or contents |
+|---------|------|---------------|-----------------------------------------------|
+| A, p. 1 | 264 | 177766 | "Copia copie No. 2 (a), 20 Mars 1797"; rows of numbers |
+| A, p. 2 | 265 | 177767 | back of 264; no visible writing |
+| A, p. 3 | 272 | 177774 | "Copie No. 2 (b)"; rows of numbers |
+| A, p. 4 | 273 | 177775 | back of 272; no visible writing |
+| B, p. 1 | 269 | 177771 | "Copie No. 1"; Dutch words and numbers |
+| B, pp. 2-3 | 270 | 177772 | double page; two lines of Dutch and numbers |
+| B, p. 4 | 271 | 177773 | back; no visible writing |
+| C, p. 1 | 89 | 177591 | "Copia Copiae"; rows of numbers |
+| C, p. 2 | 90 | 177592 | back of 89; no visible writing |
+| C, p. 3 | 85 | 177587 | no visible writing; lies four scans before 89 |
 
-**Images.** The best available images are the Royal Collections' own originals (JPEG, about 4,500 x 2,800 px for a spread). Their colour is compressed in 8 x 8 blocks, so only brightness carries the ink.
+The order of the pages follows from the text. Page 2 of A ends with the catchword "qu'on", and page 3 begins with it. Page 2 of C breaks off at "la Secu-", and scan 85 goes on with "larisation des Etats". The leaves of C lie among letters of March 1796, a year too early.
 
-**Filters.** Two filters were used:
+That R2236 shows leaves of A32-630, and that the pale 1797 writing in this file is sympathetic ink, was established by the CypherSolver project. That project also showed that the numbers in the French letters from January 1797 onwards are a cover for the ink text.
 
-- **Band-pass:** a blue-weighted grey level, a Gaussian 2 px minus 9 px band-pass, and a notch against the vertical laid lines (`filter_bandpass.py`).
-- **Masked:** the same after masking and in-painting the dark visible ink (`filter_masked.py`).
+# 3. How the ink was read
 
-A third, line-smoothed filter (`filter_linesmooth.py`) proved worse. Each leaf was cut into strips, one per gap between dark rows or overlapping windows on blank areas, in left and right halves (`make_strips.py`).
+**Images.** The archive's original JPEG files were used (about 2,250 by 2,780 pixels a page). Only their brightness carries the ink, because the format stores colour too coarsely.
 
-**Blind reading.** Each leaf was read independently by three readers who saw only the strips: no other reading, no printed text, no context beyond "French, 1797". Each reader recorded only words seen letter by letter, as C (certain) or P (probable), with unread letters as [?].
+**Preparation.** The paper background was flattened and the dark visible ink masked. On five pages (265, 269, 270 left, 273, 90) the two sides of the leaf were aligned to about half a pixel, and the ink showing through from the other side was subtracted.
 
-**Counting.** A word occurrence counts as confirmed when at least two readers give compatible spellings on the same strip line, plus or minus one (`blindread.py`). The chance level comes from the same procedure with the readers' line numbers shifted 5-9 lines against each other.
+**Cleaning.** A small neural network (0.6 million weights) separates pen strokes from paper texture. It learned from 19 scans of legible writing in the same hand and file, faded by computer and laid over real unwritten paper and number pages. A twentieth scan was held back for checking. A second version of the network was trained further on pages compressed in the way the archive's files are, and the two outputs were averaged. The network marks strokes. It has no knowledge of letters, words or French.
 
-**Control.** One reader was given strips cut from a blank area of a back page and processed identically (`readings/s_x_reading_A.tsv`).
+**Reading.** One reader read every page line by line from the cleaned image, with the raw scan beside it. Texts A and B were read twice. Of the 1,601 words marked as certain the first time, 1,571 stood the second time, 5 became doubtful and 25 were changed. Text C was read once, with the printed treaty at hand after the place names had led to it.
 
-# 4. Results
+**Signs.** `[..]` is one unread word, counted by eye. `?` after a word means doubtful. Line numbers follow the leaf. Spelling is the writer's, and accents are not always visible.
 
-| Leaf | Words read by each reader | Confirmed | Expected by chance | Confirmed, 4+ letters (chance) |
-|---|---|---|---|---|
-| Scan 89 | 34, 49, 42 | 23 | 3.1 | 13 (0.0) |
-| Scan 269 | 54, 60, 39 | 38 | 5.7 | 22 (1.0) |
-| Scan 270, right page | 43, 67, 51 | 29 | 11.7 | 8 (2.3) |
-| Scan 272 | 80, 35, 55 | 28 | 7.9 | 11 (0.9) |
-| Scan 264 | 16, 25, 21 | 7 | 1.2 | 0 (0.3) |
-| **Total** | | **125** | **29.6** | **54 (4.5)** |
+# 4. How far the reading can be trusted
 
-The blank-paper control gave **0** words. The fourth, line-smoothed reading added little (5-18 words per leaf) and is kept apart (`readings_linesmoothed/`).
+**Pages with a clear copy.** The Prince's mother, Wilhelmina, wrote out many of these letters, and her copies are in the same file. Five other pages in hidden ink were read and compared with them. None was used for training. Two were first faded further by computer, to bring them to the level of the pages of A and B. The level is the depth of the ink divided by the unevenness of the paper: it averages 1.89 on those eight pages (1.57 to 2.22).
 
-**Confirmed words of four letters or more, by leaf** (strip line in brackets; full table in `confirmed_words.tsv`):
+| Test page | Level | Blind? | Words marked certain | Same word, same place | Same word, other spelling | Different |
+|----------------------------|-------|-------------|----------|-------------|-----------|----------|
+| 261 (17 March), faded | 1.77 | yes | 252 | **252 (100%)** | 0 | 0 |
+| 304 (2 May), faded | 1.86 | not fully^1^ | 218 | 206 (94%) | 6 | 6 |
+| 307 (6 May), as scanned | 2.18 | not fully^2^ | 268 | 244 (91%) | 7 | 17 |
+| 289 (21 April), as scanned | 2.68 | yes | 175 | 149 (85%) | 6 | 20 |
+| 301 (29 April), as scanned | 3.26 | yes | 90 | 52 (58%) | 3 | 35 |
 
-- **Scan 89:** corps (3), Coalition (3), l'Empire (4), leur (4), intégrité (4), avec (5), Gouvernement (5), l'attachent (6), maison (7), d'Orange (7), Hollande (8), convenir (9), propos[?] (10).
-- **Scan 269:** place (5), pour (10), révolutionnaire (12), tr[?]chant (12), répondre (12), fortune (13), auroit (14), être (14), comme (14), peut (14), générale (15), nation (16), pour (17), gouvernement (17), Louis (18) with "XVI" read as certain by all three readers, même (20), France (20), plus (21), l'origine (22), pendant (22), tout (22), montrer (22).
-- **Scan 270, right page:** comme (8), propos[?]r (12), conform[?] (13), communiqu[?] (13), Senat (14), faire (16), pour (17), Quant (18).
-- **Scan 272:** pour (3, 4, 15), Citoyen (4), publi[?] (4), comp[?] (8), forme (12), promesse (12), entraîner (16), prob[?] (16), l'atta[?] (16).
-- **Scan 264:** only short words are confirmed. The strongest pale line is the first, under the visible heading.
+^1^ The reading was locked before the copy was consulted, but the copy had been on screen the evening before, and its opening words were known from CypherSolver's index. ^2^ The page was read before its copy was known, but the reading was written down after a small overview picture of the copy had been seen. For scans 289, 301 and 307 almost everything read was counted as certain; doubtful words were not marked separately.
 
-The total of about 1,300 words is an estimate (about 135 pale lines at about 10 words), not a count.
+- **Most differences are hers.** Her copies are not word for word, and the last two paraphrase most. At least three differences on scan 289 are real misreadings: "cela que" for "Casu quo", "dire au Comte" for "desir de Haugwitz", and probably "communiqué" for "accordé".
+- **Chance is low.** A test reading compared with her copy of a different letter gives 7 to 10% instead of 94 to 100%.
+- **Doubtful words** were marked on the two faded pages, as in texts A and B. On scan 261, 20 of 26 were right and 4 more were the right word in another form. On scan 304 the figures are 24 and 5 of 39.
 
-# 5. Scan 89 and Haugwitz's memorandum of 30 January 1797
+**Empty pages.** The network was also run on the 51 other pages that CypherSolver's index lists as blank, and on scan 198, each as scanned and mirrored. Writing on the page itself reads the right way round; ink from the other side reads mirrored. Only two pages carry hidden writing of their own: scan 85 (text C) and scan 307 (section 8).
 
-Bailleu, *Preussen und Frankreich von 1795 bis 1807*, vol. I (Leipzig 1881), no. 87, pp. 112-115, prints a memorandum by Count Haugwitz (Berlin, 30 January 1797), meant for the Russian court, on Prussia's relations with France since the Peace of Basel and the convention of 5 August 1796. One passage reads:
+**Limits.** All readings are by one reader. The added fading imitates paper texture, not stains, creases or uneven ink. The level is measured on strokes the network found, so the faintest lines lie outside it; most of those stayed unread. Texts A and B need a second reader.
 
-> le Roi, en sa qualité de membre du Corps germanique, n'avait d'autres vœux que de voir la constitution et le territoire de l'Empire maintenus dans toute leur intégrité: que les liens étroits qui attachent S. M. à la maison d'Orange lui inspirent également le vif désir de voir cette maison rétablie dans ses charges et dignités en Hollande.
+# 5. Text A: *Résumé d'une Conversation*
 
-The blind readings of scan 89 give, in the same order: *corps*, *Coalition*, *l'Empire*, *leur intégrité*, *Gouvernement*, *qui l'attachent*, *la maison d'Orange*, *Hollande*. The pale lines continue "…qui ne pouvoit être rétablie dans ses charges &…", a wording that differs from the print. The leaf therefore carries a version or paraphrase of this passage, not a copy of the printed text.
+**Scan 264**
 
-Two copies in the same file bear on this:
+```
+T  Résumé d'une Conversation avec une personne tres à même de savoir les aff:
+1  [..] [..] [..] [..] [..] [..] [..] [..] [..] [..] [..] dans?
+2  [..] [..] que? [..] [..] [..] [..], n'y? veut? rien, ne demande rien, n'a
+3  besoin de personne, [..] [..] [..] [..] [..] tranquille?, veut rester en Paix? [..] [..] [..]
+4  [..] de? la? [..] à? l'Europe? depuis la paix [..] sa? [..], lorsqu'on la croit? de nouveau
+5  [..] dans? ces circonstances? [..] [..] [..] [..] par? [..] [..] [..] [..]
+6  dans la meilleure harmonie & dans la? plus? parfaite? intimité avec la Russie surtout depuis le
+7  nouveau Regne. [..] [..] fait? pour? [..] tout? ce? qu'elle? pouvoit & notamment [..] [..] [..]
+8  des confidences, qui auroient dû prouver sa bonne foi & sa candeur, mais qui contre
+9  toute raison & [..] [..] ont produit un effet contraire, dû tant? à la Bizarrerie,
+10 à la singularité & à l'incoherence des idées de l'Empereur, qui se cabre tres souvent sur?
+11 [..] [..] chose?, qu'il ne seroit? pas [..] [..] jours?, & avec le quel? il est [..]
+12 [..] [..] [..] mais qu'il faut abandonner à ses reflexions & attendre [..] [..] [..]
+13 [..] [..] à? la [..] verité & à la raison?. Ce qui est d'autant plus à esperer? que?
+14 [..] ayant adopté pour lui même le systeme d'inaction & de Paix il doit se rappro-
+15 cher de son voisin qui a les mêmes vues & les? mêmes projets. — Que le role de la
+16 Prusse est & reste passif, de ne faire aucune demarche, de n'aller au devant de
+17 personne & d'attendre dans cette position qu'on la recherche. Qu'Elle? ne? pouvoit? for-?
+18 mer de liaison intime avec aucune Cour, sans inconveniens? [..] [..]. Qu'El-
+19 le n'a aucune convention particuliere ni secrete avec? les? François?, dont Elle abhorre? les
+20 principes? [..], qu'Elle n'en attend rien, qu'Elle n'en veut rien, qu'Elle n'aspire? ni? à
+21 s'aggrandir, & qu'Elle ne songe qu'à rester imperturbablement dans? sa? [..]
+22 [..] etant le seul parti qui lui convienne. Questionné? [..] ensuite? à propos de
+23 la Russie, [..] [..] [..] du contenu des Ouvertures qu'on lui a données.
+```
 
-- **Wilhelmina's précis of the despatch of 23 March 1797** (A32-630, scans 274-275; Royal Collections 177776-177777) says the rest of her son's despatch concerned a *Mémoire*. As far as she could read it, it repeated what had been said on "la situation de l'Europe, les avantages & les moyens de faire rentrer la Prusse dans la Coalition".
-- **Her copy of the despatch of 28 March** (scan 276; 177778) says the *Mémoire* sent by the last post "a fait fortune chez Elgin". Elgin called it "les principes & le système du Cabinet de Berlin tout pur" and thought Haugwitz had passed it on.
+**Scan 265**
 
-No printed source was found for the other leaves. Bailleu vol. I, the Dropmore papers vol. III (HMC 1899), Hardenberg's *Denkwürdigkeiten* vols 1 and 5, and Colenbrander's *Gedenkstukken* II were searched for their fragments.
+```
+1  [..] [..] [..] [..] [..] [..] [..] [..] [..] [..]
+2  [..] que pouvoit [..] [..] [..] jamais [..] [..] comme? [..]
+3  [..] les engagemens bien connus? [..] [..] dans? ces? circonstances? actuelles?,
+4  [..] [..] [..] [..] [..] [..] [..] [..] [..] [..]
+5  [..] [..] [..] [..] [..] [..] [..] [..] [..]
+6  [..] & par? des? communications? [..] [..] [..] avoit [..] [..]
+7  [..] [..] des? [..] [..] [..] qui? ont? [..] cette nature qu'on
+8  connoit de mauvais desseins [..]. Que les hypotheses & les cas supposés étoient
+9  tous purement imaginaires?, [..] [..] [..] [..] [..] [..] n'existoient pas & que
+10 par consequent on? ne fournissoit aucun sujet de crainte ni de defiance.
+11 Il falloit donc? avoir bien de l'humeur & peu? de bonne foi pour en faire
+12 un? pretexte?. Qu'au reste comme on pouvoit? [..] [..] [..] [..] [..] on l'es-?
+13 [..] [..] resteroit? tranquille & qu'on? laisseroit passer la bourasque & que pour
+14 ne point compromettre ni mettre en jeu l'amour propre de Paul & de son Mi-
+15 nistere on n'appuyeroit pas trop & on ne releveroit pas tout ce qu'il y avoit
+16 de deraisonnable dans leurs procedés, afin de laisser la liberté de revenir d'eux
+17 mêmes sur leurs principes?. Que jusqu'à present on n'avoit pas repondu aux
+18 dernieres notifications, que cela ne pressoit nullement. — Reiteration qu'on
+19 vouloit etre egalement bien avec toutes les Puissances, que l'Interet interieur? [..] [..]
+20 [..] [..] tout? [..] [..] n'avoit? point d'autre objet? [..] [..] [..] [..] [..]
+21 [..] les plus grands? [..] [..] [..] [..] [..] la conversation alloit
+22 finir, & j'ai cru devoir relever sa derniere phrase & dire que si la Prusse
+23 [..] [..] [..] avec toutes les Puissances avec les quelles elle trouvoit à? se?
+24 lier en amitié la pretention me sembloit un peu forte & le but impossible à
+25 atteindre. Que dans la situation où la [..] [..] [..] étoit reduite, que
+26 par les principes & les opinions sur les Gouvernemens toute autre nation
+27 n'avoit que le choix d'etre son Complice ou son ennemi, & qu'etre l'ami d'une
+28 [..] [..] c'est? se declarer l'Ennemi du monde entier & de tous? les Gouver-
+29 nemens [..], que la Prusse rangeant sur la même ligne la France & les au-
+30 tres? Puissances?, admettant ainsi? [..] [..] [..] [..] [..] Gouvernement? [..] [..]
+31 [..] sur? les? bases? morales?, sociales & politiques de tout? bon? Gouvernement
+32 [..] paix? & tout ce? qu'on? desireroit? s'y? trouveroit? contredit? & toutes les [..]
+33 toutes les Cours devoient non seulement etre revoltées d'une semblable as-
+34 sociation, mais [..] [..] [..] [..] former la plus legitime Opposition ?
+```
 
-# 6. The code of *Copie No. 1*
+**Scan 272**
 
-*Copie No. 1* (scans 269-270) is a Dutch letter with clear Dutch words between runs of code numbers. Its figures, from CypherSolver's transcription (included here under its MIT licence):
+```
+1  qu'on n'etoit point lié, qu'on n'avoit aucune intimité, & qu'on etoit en Paix?
+2  & dans les relations, suites necessaires de cet etat de Paix entre deux Peuples [..]
+3  [..] [..] nations. — On? [..] fait? [..] demander? pourquoi n'ayant pas l'avantage [..]
+4  les? profits à retirer d'une Intimité, s'en donner le blame & la honte à
+5  la? face de l'Europe ? Et pourquoi permettre que le Ministre des Affaires Etran-
+6  geres passe aux yeux du Public pour etre le commis du Citoyen Caillard, pour-?
+7  quoi? se? preter? à l'affectation? avec la quelle ce François affiche l'intimité avec? ce?
+8  Ministre ? pourquoi ces conferences [..] dans tous les lieux publics ? [..]
+9  Par ces manieres on donne des presomptions?, on alimente la mefiance [..] [..] On? con-?
+10 vint? qu'en effet le ministre avoit tort, mais c'etoit une suite de sa facilité
+11 dont chaque membre du Corps Diplomatique pouvoit abuser avec la même in-
+12 discretion?, qu'il seroit plus prudent à Mr. de H.? d'etre moins accessible &
+13 moins causeur &c. — Ici finit la conversation, dont je crois qu'on peut
+14 inferer, qu'on s'est trompé infiniment? sur? l'effet qu'on se promettoit des ouvertures
+15 données & de la confidence? faite? à la Russie, avec la quelle il semble qu'on
+16 veuille pourtant rester bons amis. Pour cela on repondra d'une maniere per-
+17 sonnellement très amicale pour l'Empereur, mais evasive & dilatoire sur le fond
+18 de? la question, pour entrainer & prolonger l'indecision & attendre par là des
+19 evenemens & des circonstances le Parti au quel on devra se determiner. On
+20 se justifiera? [..], on exposera en detail son systeme & sa position, on
+```
 
-- **317 numbers, 154 distinct**, 94 of them seen once, values up to 391.
-- **Numbers 1-21 make up 115 of the 317 (36%).**
-- **Of the 20 coded stretches that follow clear words, none begins with a number 1-21.**
-- **The same tail recurs on the same stem.** 155 occurs three times, each time followed by 7; 371 occurs three times, twice followed by 12. Longer runs occur twice: "155 7 204 3 9 7", "390 217 8 5 2", "42 9 7 62 147 300", "220 43 19 8".
+**Scan 273**
 
-Two independent attempts agree on the design: a word list (22-391) plus a separate table of endings or letters (1-21), attached to the word before. The common short Dutch words are left in clear.
+```
+1  niera les liaisons intimes avec la France autres que celles eventuelles dont
+2  on a dejà parlé, sur les quelles on cherchera à faire prendre le change. On
+3  dira qu'on veut la Paix Generale & qu'on y cooperera communicativement
+4  avec la Russie, avec la quelle on cherchera à? rester? dans l'intimité la plus grande
+5  tant? par inclination que par interest & pour le bonheur de l'Europe. On repro-?
+6  chera? peutetre la conduite anterieure de la Cour de Vienne & de l'Angleterre [..]
+7  On prouvera que c'est aux procedés [..] de ces Cours, qu'on doit la ruine de
+8  la Coalition, & l'obligation où la Prusse a été pour sa sureté particuliere de
+9  faire sa paix & à neutraliser la basse Allemagne. —
+```
 
-Several designs are rejected:
+## English
 
-- Euler's letter-position system: values up to 21 after a stem would need implausibly long entries.
-- A flat one-part code.
-- A plain syllable code.
-- The small numbers as a simple alphabet.
+*Legible parts only. A question mark in brackets marks a doubtful word.*
 
-No word value passes a two-place test. The clear words give only about ten usable slots, and the repeats lie inside coded stretches.
+Summary of a conversation with a person very well placed to know the affairs.
 
-# 7. What would complete the reading
+[...] asks for nothing, needs no one, [...] calm(?), wishes to remain at peace(?) [...] in the best harmony and the(?) most(?) perfect(?) intimacy with Russia, above all since the new reign. [...] all(?) that it could, and notably [...] confidences that ought to have proved its good faith and candour, but which, against all reason and [...], had the opposite effect, due as much(?) to the bizarreness, the singularity and the incoherence of the ideas of the Emperor, who very often balks at(?) [...] but who must be left to his own reflections [...]. Which is all the more to be hoped(?) since(?) [...], having himself adopted the system of inaction and of peace, he must draw closer to his neighbour, who has the same views and the(?) same(?) plans.
 
-1. **KHA A35-199** (Royal Collections catalogue page 39448): "Minuten van brieven om in cijfer te zetten van Prins Willem aan zijn moeder Prinses Wilhelmina van Pruisen", 1795, 1797-1798, 1800-1801. According to the catalogue the cover holds a key to the cipher code ("het alfabet en een groot aantal persoonsnamen en geografische aanduidingen"). The drafts run from 23 January to 30 December 1797 and from 6 January to 24 September 1798. For 17 October 1797 both an enciphered and a deciphered draft exist. No scans are online; a request has been made.
-2. **Ultraviolet or multispectral images** of the five A32-630 leaves.
-3. **For the hidden texts**, the Prussian files of early 1797 and Elgin's despatches from Berlin (The National Archives, FO 64), if the *Mémoire* was circulated.
+That Prussia's role is and remains passive: to take no step, to go to meet no one, and to wait in that position to be sought out. That it(?) could(?) not(?) form(?) a close connection with any Court without drawbacks(?) [...]. That it has no convention, private or secret, with(?) the(?) French(?), whose principles(?) it abhors(?); that it expects nothing from them, wants nothing from them, does not(?) aspire(?) to aggrandise itself, and thinks only of remaining imperturbably in(?) its(?) [...], that being the only course that suits it. Questioned(?) [...] about Russia, [...] of the content of the overtures that have been made to it.
+
+[...] That the hypotheses and supposed cases were all purely imaginary(?), [...] did not exist, and that consequently no(?) ground was given for fear or mistrust. One must therefore(?) have been in a very bad humour and of little(?) good faith to make a(?) pretext(?) of it. [...] would stay(?) calm and let the squall pass; and, so as not to compromise or bring into play the self-esteem of Paul and his Ministry, they would not press too hard, nor point out everything that was unreasonable in their conduct, so as to leave them free to come back of their own accord on their principles(?). That until now no answer had been given to the last notifications; that there was no hurry at all. Repeated that they wished to be equally well with all the Powers [...].
+
+[...] the conversation was about to end, and I thought I should take up his last phrase and say that if Prussia [...] with all the Powers with which it found [...] to ally itself in friendship, the claim seemed to me a little strong and the goal impossible to reach. That in the situation to which the [...] was reduced, which by its principles and opinions on governments left every other nation only the choice of being its accomplice or its enemy, and that to be the friend of a [...] was(?) to declare oneself the enemy of the whole world and of all(?) governments [...]; that Prussia, in placing France on the same line as the other(?) Powers(?) [...]; all the Courts should not only be revolted by such an association, but [...] form the most legitimate opposition?
+
+That they were not bound, that they had no intimacy, and that they were at peace(?) and in the relations that necessarily follow from that state of peace between two peoples [...]. Why(?), not having the advantage [...] the(?) profits to be drawn from an intimacy, take on the blame and the shame of it in the(?) face of Europe? And why allow the Minister of Foreign Affairs to pass in the eyes of the public for the clerk of Citizen Caillard [the French envoy]; why(?) lend(?) himself to the show(?) with which this Frenchman flaunts his intimacy with(?) this(?) Minister? Why these [...] conferences in all the public places? [...] By these manners one gives rise to presumptions(?), one feeds mistrust. [...] It(?) was(?) agreed(?) that the minister was indeed wrong, but that it came of his easy-going nature, which every member of the Diplomatic Corps could abuse with the same indiscretion(?); that it would be wiser of Mr. de H.(?) to be less accessible and less talkative, etc.
+
+Here ends the conversation, from which I think one may infer that they were infinitely(?) mistaken about(?) the effect they promised themselves from the overtures made and the confidence(?) shown(?) to Russia, with which it seems they nevertheless wish to stay good friends. To that end the answer will be personally very friendly towards the Emperor, but evasive and dilatory on the substance of(?) the question, so as to drag things out, prolong the indecision, and wait for events and circumstances to show the course to be taken. They will justify(?) themselves, set out their system and their position in detail, and deny close connections with France other than the contingent ones already spoken of, on which they will try to put people off the scent. They will say that they want the general Peace, and will cooperate in it in consultation with Russia, with which they will seek to remain(?) in the greatest intimacy, as much(?) by inclination as by interest, and for the happiness of Europe. They will perhaps reproach(?) the Courts of Vienna and England with their earlier conduct. They will prove that it is to the conduct [...] of these Courts that the ruin of the Coalition is owed, and the necessity Prussia was under, for its own safety, of making its peace and neutralising Lower Germany.
+
+# 6. Text B: *Considerations sur l'état actuel des affaires*
+
+**Scan 269**
+
+```
+T  Considerations sur l'état actuel des affaires
+1  Plus? [..] de? tant? [..] [..] & [..] qui pour-
+2  suivent? partout les Souverains? & [..] [..] qu'une? [..]
+3  [..] même [..] d'abord? [..] prevoir? [..] [..] [..] des
+4  la guerre, qui ont devasté tant de pays & ruiné tant? d'individus?, de voir retablir
+5  ou plutot une Paix solide & equitable, qui garantisse pour l'avenir l'autorité? des
+6  Gouvernemens legitimes & les possessions? tant des particuliers? que des Souverains tou-
+7  jours en butte au sort incertain des armes ou à? la frenesie epidemique des princi-
+8  pes revolutionnaires, dont la France? elle même ne sauroit plus ni regir ni arres-
+9  ter le cours, & qui cependant ne bouleversent aucun Etat, sans oter en même tems
+10 leur appui aux autres & sans ruiner tous ceux, qui se trouvent interessés dans les fonds
+11 de maniere que l'Angleterre par ex.? etoit une fois atteinte de la contagion
+12 revolutionnaire, que les François tachent d'y repandre, il n'y auroit pas seulement
+13 une infinité de fortunes ruinées dans tous les Etats du Continent, mais il n'y au-
+14 roit peutetre pas un seul Pays, qui tiendroit contre le torrent irresistible d'une
+15 revolution generale, à la quelle la nature des principes seducteurs prepare les
+16 nations mêmes dont la France fait profession ouverte de vouloir conserver & main-
+17 tenir les Gouvernemens etablis, & dont les Souverains ne soupçonnent pas même leur
+18 chute, que Louis XVI. previt? la sienne il y a dix ans. — Plus ces verités sont
+19 evidentes? [..], plus le danger [..] [..] [..] est urgent par les projets
+20 même de la France contre l'Angleterre, plus enfin les calamités presentes de la
+21 guerre sont terribles, & plus il paroit digne d'un grand Monarque de conjurer
+22 l'orage pendant qu'il en est tems encore, & de se montrer le Pacificateur des
+```
+
+**Scan 270, left page**
+
+```
+1  Nations, [..] [..] [..] par son? credit? & par sa sagesse le calme & la
+2  prosperité au [..] [..] tous les hommes?. [..] [..] [..] cependant, cette
+3  Paix ne? sauroit? [..] par? [..] [..] des [..] [..] & de la con-
+4  tinuation de la guerre, puisque les Puissances belligerantes paroissent trop balan-
+5  cées? en forces & avoir des Vues trop opposées, des principes trop contraires, pour
+6  qu'elles se pretent mutuellement à des arrangemens equitables. Le salut de
+7  l'Europe, le retablissement du bon ordre [..] [..] entre les mains de
+8  deux grandes Puissances liées d'une? mutuelle? amitié? & fortement interessées à
+9  prevenir une Catastrophe terrible qui a? dejà ruiné grande partie de l'Eu-
+10 rope & qui menace? tout le reste de sa contagion fatale?.
+11 Les Monarques de la Russie & de la Prusse en? se? tendant? la main ne sau-
+12 roient manquer de pacifier les Puissances actuellement en guerre?, dès qu'ils
+13 voudront se preter à ramener les esprits aigris au calme & à la reflexion,
+14 dès? qu'ils voudront tracer les conditions equitables d'une Paix generale, les faire
+15 gouter par les Puissances interessées & les appuyer par les moyens qui sont
+16 en leur pouvoir. Comme en toute occasion de mesintelligence on
+17 [..] oublier? tout ressentiment possible du passé, pour ne s'occuper que de
+18 [..] [..] [..] [..] [..] l'Union? & de la concorde, ces? Puissances [..]
+19 [..] voir? que leur attachement exclusif aux Interets communs de l'Europe
+20 ne leur fera desirer autre chose que la declaration? prononcée & mutuelle de
+21 vouloir cooperer à la Pacification generale? [..] de? n'avoir pris aucun engage-
+22 ment anterieur qui puisse empecher d'en former? la base sur les regles de
+23 l'equité & du bonheur general. & la Prusse ayant dejà declaré, que la
+```
+
+**Scan 270, right page**
+
+```
+1  [..] [..] [..] [..] [..] [..] 1796 [..] [..] [..] adopter ces prin-
+2  cipes, l'Empereur de Russie ne sauroit mieux s'assurer la gloire d'avoir
+3  [..] [..] [..] [..] [..] donner? l'exemple? éclatant de la modera-
+4  tion & de la sagesse, en? [..] toutes ses demarches pour retablir l'u-
+5  nanimité? [..] [..] entre les Cabinets de l'Europe, qui tous également convain-
+6  cus du besoin qu'ils ont les uns des autres, paroissent aspirer aux mêmes
+7  [..] semblables? [..] [..] [..] [..] de leur reunion. [..] D'ailleurs?
+8  l'instant est même? favorable. Si en acceptant la declaration? faite par la Prus-
+9  se, il autorise son ministre à Berlin de traiter en consequence avec le
+10 Ministere Prussien pour fixer les Bases de la Paix & proposer? les moyens
+11 propres à les faire accepter. Cette Base on croit pouvoir d'abord? la devi-
+12 ner [..] puisque? l'on connoit la justice & la sagesse du grand Prince, qui va [..]
+13 la proposer. L'on sait que ce Monarque n'aime ni l'envahissement de
+14 l'Empire germanique, ni infraction quelconque aux droits acquis des Sou-
+15 verains. Il n'y a gueres que le Status ante bellum, qui pourra leur paroitre
+16 raisonnable, sauf quelques modifications moins importantes, de dedommage-
+17 mens à donner ou d'echanges à faire. Les moyens dependront de la sa-
+18 gesse des deux Monarques & des arrangemens à prendre pour les finances, opera-
+19 tions militaires, que l'on jugera à propos de faire. Quant au manque de Nume-
+20 raire par le que l'on pourroit etre contrarié dans ces Vues salutaires, il est plus
+21 que probable, que l'Angleterre informée qu'on agit sur les mêmes bases que? Elle?
+22 [..] [..] à la France, ne [..] pas de soutenir les desseins? genereux?
+23 des deux Monarques par des Subsides analogues à ceux que? [..] [..] les
+24 operations de l'Empereur. Le [..] [..] [..] [..] trop long? & trop [..]
+25 [..] pour [..] former? une froideur, une defiance à cause du passé, [..] [..] [..]
+26 [..] [..] generale. & l'Empereur Romain ainsi que le Roi de Prusse
+27 ne doivent? avoir aucun ombrage? l'un de l'autre. Des [..] [..]
+28 [..] [..] peuvent? travailler? par [..] [..] [..] [..] [..] [..]
+29 [..] [..] [..] [..] [..] [..] s'aggrandir par des pertes?
+30 & par [..] toujours une reunion de Puissances, protectrice du bon ordre?, des?
+31 proprietés? & des Gouvernemens etablis [..] envisagée comme une
+```
+
+**Scan 271**
+
+```
+1  [..] [..] [..] [..] [..] [..] [..] [..]
+2  [..] [..] [..] [..] [..] [..] [..]
+3  [..] [..] [..] [..] [..] [..] [..] [..]
+4  [..] [..] [..] [..] [..] [..] totalement? [..]
+5  [..] [..] [..] [..] [..] [..] [..] [..]
+6  [..] [..] [..] [..] [..] [..] [..] [..]
+7  [..] [..] [..] [..] [..] [..] [..] [..]
+8  [..] [..] [..] [..] à ces operations avec celerité? [..] [..] trop [..]
+9  [..] [..] trop? [..] [..] La tranquillité? [..] [..] [..] [..]
+10 [..] [..] [..] l'epidemie revolutionnaire autorise à tout craindre. Et
+11 que? seroit-ce?, si? l'une ou l'autre [..] precipité la chute d'autres Puis-
+12 sances [..] avant que l'on eut arreté le torrent destructeur des ar-
+13 mées & des principes de la [..] [..] ! — Ce 22. Mars —
+```
+
+## English
+
+*Legible parts only.*
+
+Considerations on the present state of affairs.
+
+[...] the war, which has laid waste so many countries and ruined so(?) many(?) individuals(?), to see restored, or rather, a solid and equitable Peace that will guarantee for the future the authority(?) of legitimate governments and the(?) possessions(?) of private persons(?) as well as of sovereigns, always exposed to the uncertain fate of arms or to(?) the epidemic frenzy of revolutionary principles, whose course France(?) itself can no longer govern or stop, and which nevertheless overturn no state without at the same time taking away their support from the others and ruining all those who have an interest in the funds. So that if England, for example(?), were once struck by the revolutionary contagion that the French are trying to spread there, there would not only be countless fortunes ruined in all the states of the Continent; there would perhaps not be a single country that could hold against the irresistible torrent of a general revolution, for which the nature of the seductive principles is preparing even the nations whose established governments France openly professes to wish to preserve and maintain, and whose sovereigns no more suspect their fall than Louis XVI foresaw(?) his own ten years ago.
+
+The more these truths are evident(?) [...], the more the danger [...] is urgent because of France's plans against England, and the more terrible the present calamities of the war, the more it appears worthy of a great Monarch to avert the storm while there is still time and to show himself the peacemaker of the nations, [...] by his(?) credit(?) and his wisdom calm and prosperity [...] all men(?). [...] however, this Peace [...] of the continuation of the war, since the belligerent Powers seem too evenly balanced(?) in strength, with views too opposed and principles too contrary, to lend themselves to equitable arrangements. The salvation of Europe and the restoration of good order [...] in the hands of two great Powers bound by(?) a mutual(?) friendship(?) and strongly interested in preventing a terrible catastrophe, which has(?) already ruined a great part of Europe and threatens(?) all the rest with its fatal(?) contagion.
+
+The Monarchs of Russia and Prussia, in(?) giving(?) each(?) other their hand, could not fail to pacify the Powers now at war(?), as soon as they are willing to bring embittered minds back to calm and reflection, to draw up the equitable conditions of a general Peace, to have them accepted by the interested Powers, and to support them by the means in their power. As on every occasion of misunderstanding one [...] to(?) forget(?) all resentment for the past, so as to attend only to [...] union(?) and concord, these(?) Powers [...] that their exclusive attachment to the common interests of Europe will make them desire nothing but the spoken and mutual declaration(?) of being willing to cooperate in the general(?) Pacification, [...] of(?) having taken no earlier engagement that could prevent them from founding(?) it on the rules of equity and of the general happiness. And Prussia having already declared that the [...] 1796 [...] adopt these principles, the Emperor of Russia could not better assure himself of the glory of having [...] given(?) the shining example(?) of moderation and wisdom, by(?) [...] all his steps to re-establish unanimity(?) between the Cabinets of Europe, which, all equally convinced of the need they have of one another, appear to aspire to the same [...].
+
+The moment is even(?) favourable. If, in accepting the declaration(?) made by Prussia, he authorises his minister at Berlin to treat accordingly with the Prussian Ministry, to settle the bases of the Peace and propose(?) the means of having them accepted. That basis, one thinks one can guess it beforehand(?) [...], since(?) one knows the justice and wisdom of the great Prince who is going to propose it. It is known that this Monarch likes neither the invasion of the Germanic Empire nor any infringement of the acquired rights of sovereigns. There is hardly anything but the *status ante bellum* that can seem reasonable to them, save some less important changes, compensations to be given or exchanges to be made. The means will depend on the wisdom of the two Monarchs and on the arrangements to be made for the finances and for the military operations that are judged fit. As for the lack of cash, by which one might be thwarted in these salutary views, it is more than probable that England, informed that one is acting on the same bases that(?) it(?) [...] to France, will not [...] to support the generous(?) designs(?) of the two Monarchs with subsidies like those that(?) [...] the Emperor's operations. [...] a coolness, a mistrust because of the past [...] general. And the Roman Emperor as well as the King of Prussia should(?) take no umbrage(?) at one another. [...] always a union of Powers, protector of good order(?), of(?) property(?) and of established governments [...] regarded as a
+
+[...] to these operations with speed(?) [...]. The revolutionary epidemic gives grounds to fear everything. And what(?) would(?) it(?) be(?) if(?) one or the other [...] hastened the fall of other Powers [...] before the destructive torrent of the armies and of the principles of the [...] had been stopped! This 22 March.
+
+# 7. Text C and how the three texts belong together
+
+**The treaty.** Text C is the whole secret convention of Berlin, 5 August 1796, from the preamble to the signatures of Haugwitz and Caillard. It is printed by De Clercq (*Recueil des traités de la France*, I, pp. 281-283) and Martens. The copy names the King of Prussia first, where De Clercq's text names the Republic first. Of its 522 certain words of four letters or more, 454 (87%) stand near the expected place in the print; near a wrong place, 61 to 74 do. This is no independent check, since the print was at hand. The transcription is in the data file. It is probably the copy announced at the end of the letter of 2 May 1797: "Ci-joint la copie de la Convention Eventuelle" (scan 303).
+
+**The setting.** By article 5, if the House of Orange could not be restored in Holland, the Prince of Orange would renounce the stadholderate, and France would work to obtain Würzburg and Bamberg for him. The convention had been kept secret from the family until March 1797. On the 10th the Prince reported that the King had revealed it to the Emperor Paul in a letter, that Paul was extremely angry at the disclosure, and that Haugwitz had denied its existence to the ministers of the courts concerned (Colenbrander, *Gedenkstukken* II, no. 776). On the 17th he wrote of "la publicité que Paul a donnée a la communication que le Roi de Prusse lui en a faite" (scan 258). Text A gives the view from inside Berlin of why that disclosure misfired. Text B urges Paul to take up a Prussian declaration all the same.
+
+**Who wrote A and B?** The texts do not say. The writer of A took part in the conversation. He does not name the other speaker, who speaks of the Prussian foreign minister as a third person. Two later letters may concern B:
+
+- **23 March.** Wilhelmina's summary says that the rest of the despatch was about "le Mémoire qu'on lui a supédité". As far as she could read it, it repeated what had been said a thousand times on "la situation de l'Europe, les avantages & les moyens de faire rentrer la Prusse dans la Coalition" (scan 275).
+- **28 March.** The *Mémoire* "n'a pas fait fortune chez Elgin", the British envoy. He called it the principles of the Berlin cabinet "tout pur" and thought Haugwitz had passed it on (scan 276).
+
+B fits the date, the subject and Elgin's remark. It fits less well with "faire rentrer la Prusse dans la Coalition", since it asks for a peace imposed by two Powers. That B is this *Mémoire* is likely, not proved.
+
+# 8. The letter of 6 May 1797: what a clear copy leaves out
+
+Scan 306 is a sheet of numbers dated Schönhausen, 6 May 1797, with hidden ink between the rows. The ink runs on over the back, scan 307, which the index lists as blank. Wilhelmina's clear copy is scans 308-309, and Colenbrander quotes one sentence of it in print (II, p. 942, note 2), so the letter is not new. That sentence, "De Russie il n'y a rien de nouveau; l'Empereur persiste dans ses sentimens, mais persistant en même tems dans son inaction ils sont infructueux", stands at the end of scan 307 as read here. But her copy is not word for word:
+
+| Hidden ink (scan 306) | Wilhelmina's copy (scan 308) |
+|---|---|
+| "le Roi a ecrit hier à la Comtesse de Lichtenau que l'Angleterre lui demandoit sa mediation" | "le Roi a écrit içi hier, à une personne qui l'aproche souvent, que l'Angleterre lui demandoit sa médiation" |
+| "Haugw: est resté(?) tete à tete à Charlottenbourg avec la Lichtenau, ce qui feroit supposer que c'etoit pour y parler le Roi" | "Haugvitz s'est rendu imédiatement à Charlottenbourg, à ce que j'ai lieu de croire pour y parler le Roi" |
+
+The Countess of Lichtenau was the King's favourite. Wilhelmina took her name out of the political news. Further down she kept it, in the gossip that the Countess wished to marry an Englishman. The hidden originals can therefore say more than the clear copies and are worth reading even where a copy exists. Both pages are transcribed in the data file; scan 306 was read with her copy known.
+
+# 9. Earlier work, and what has not been checked
+
+**Known before.** The family's use of lemon ink is well known. The Royal Collections describe it for Willem I's private archive and note that such letters are becoming harder to read. K. de Leeuw treats the family's secret writing in his article of 1995. The CypherSolver project identified the leaves, showed that the pale writing is ink, indexed the file, and transcribed the numbers of *Copie No. 1*.
+
+**Searched, 25 December 2026.** No printed copy or earlier reading of A or B was found in:
+
+- Colenbrander, *Gedenkstukken* II (full text); Bailleu, *Preussen und Frankreich*, I; the Dropmore papers, III.
+- CypherSolver at commit cada13bb5 (16:03 UTC), with its issues for R2236 and the contents of its 250 latest pull requests. It lists both records as open.
+- The public repositories KubaFracek/historical-cipher-decipherment-lab (e73ef63) and cipher-lab (0af298e9b), which have no work on these leaves.
+- Zenodo (18:16 UTC, 18 queries): only version 1 of this note.
+
+**Not seen.** These should be checked before anyone calls the reading new:
+
+- J. W. A. Naber (ed.), *Correspondentie van de stadhouderlijke familie 1777-1820*, III: 1795-1799 (The Hague 1933), which covers these months.
+- K. de Leeuw, "Een lexicaal geheimschrift van Wilhelmina van Pruisen op Hampton Court", *De Achttiende Eeuw* 27 (1995), 97-126.
+- L. A. Struik, *Oranje in ballingschap 1795-1813* (Amsterdam 2006).
+
+# 10. What would complete the reading
+
+1. **Ultraviolet or multispectral photographs** of the eleven pages. Of the 365 unread words of A and B, 158 are in the first lines of scans 264, 265 and 271, where the ink is at the limit of the present scans. Retraining the network lowered its error on test pages by only 1 to 2%.
+2. **A second reader** for texts A and B.
+3. **The key in KHA A35-199** for the numbers of *Copie No. 1*, a Dutch letter in another code. None of its 317 numbers is read. The archive's catalogue describes this item as the Prince's drafts for encipherment, with a cipher key on the cover. It has not been scanned.
 
 # Sources and credits
 
-- Koninklijke Verzamelingen, Den Haag: Koninklijk Huisarchief A32-630 (scans used under the Royal Collections' terms for non-commercial research); catalogue records A35-199, A35-727, A35-864-865, A42-58.
+- Koninklijke Verzamelingen, Den Haag: Koninklijk Huisarchief, A32-630, scans used under the Royal Collections' terms for non-commercial research. No archive images are reproduced here. "Het privéarchief van Koning Willem I", koninklijkeverzamelingen.nl.
 - DECODE database of historical ciphers, record R2236.
-- CypherSolver (github.com/dbourdeau/cyphersolver), targets `wilhelmina1795`, `r2236`, `hereditary1796`: identification of R2236 with A32-630, the sympathetic-ink finding, the page index, and the *Copie No. 1* transcription (MIT licence).
-- P. Bailleu (ed.), *Preussen und Frankreich von 1795 bis 1807. Diplomatische Correspondenzen*, vol. I (Leipzig 1881), no. 87.
-- Historical Manuscripts Commission, *Report on the Manuscripts of J. B. Fortescue, Esq., preserved at Dropmore*, vol. III (London 1899).
-- L. von Ranke (ed.), *Denkwürdigkeiten des Staatskanzlers Fürsten von Hardenberg*, vols 1 and 5 (Leipzig 1877).
-- H. T. Colenbrander (ed.), *Gedenkstukken der algemeene geschiedenis van Nederland van 1795 tot 1840*, vol. II (The Hague 1906).
+- CypherSolver (github.com/dbourdeau/cyphersolver), targets `wilhelmina1795` and `r2236`.
+- De Clercq (ed.), *Recueil des traités de la France*, I (Paris 1864 and later), pp. 281-283; G. F. de Martens, *Recueil des principaux traités*.
+- P. Bailleu (ed.), *Preussen und Frankreich von 1795 bis 1807*, I (Leipzig 1881).
+- H. T. Colenbrander (ed.), *Gedenkstukken der algemeene geschiedenis van Nederland van 1795 tot 1840*, II (The Hague 1906).
+- Historical Manuscripts Commission, *Report on the Manuscripts of J. B. Fortescue, Esq., preserved at Dropmore*, III (London 1899).

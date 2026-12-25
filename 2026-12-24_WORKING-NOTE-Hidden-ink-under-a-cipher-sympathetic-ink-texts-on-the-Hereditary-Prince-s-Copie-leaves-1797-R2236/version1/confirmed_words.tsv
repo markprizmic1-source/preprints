@@ -1,0 +1,126 @@
+scan	strip_line	readers	readings
+89	3	3	A:les | B:Les | C:les
+89	3	3	A:corps | B:corps | C:corps
+89	3	3	A:de | B:de | C:de
+89	3	3	A:la | B:la | C:la
+89	3	3	A:Coalition | B:[?]alition[?] | C:[?]o[?]lition
+89	4	2	A:l'Empire | C:l'Empire
+89	4	3	A:leur | B:leur | C:leur
+89	4	3	A:integrité | B:intégrité | C:integrite
+89	5	3	A:avec | B:avec | C:avec
+89	5	3	A:Gouvernement | B:Gouvernement | C:Gouvernement
+89	6	3	A:que | B:que | C:que
+89	6	3	A:les | B:les | C:les
+89	6	3	A:qui | B:qui | C:qui
+89	6	2	A:l'attachent | B:l'attachent
+89	7	3	A:la | B:La | C:la
+89	7	3	A:qui | B:qui | C:qui
+89	7	2	B:maison | C:[M]aison
+89	7	2	B:d'Orange | C:d'Orange
+89	8	3	A:[H]ollande | B:Hollande | C:Hollande
+89	9	2	B:convenir | C:convenir
+89	10	2	A:lui | B:lui
+89	10	2	A:propr[?] | B:propos[?]
+89	17	2	A:a | C:a
+269	5	2	A:place | B:pl[?]ce
+269	5	2	A:une | B:une
+269	7	2	B:par | C:par
+269	9	2	B:est | C:est
+269	10	2	B:pour[?] | C:pour
+269	12	3	A:revolutionnaire | B:révolutionnaire | C:revolutionnaire
+269	12	2	A:tr[?]chant | B:tr[?]chant
+269	12	3	A:repondr[?] | B:répand[?] | C:repondre
+269	12	2	A:pas | C:pas
+269	13	3	A:de | B:de | C:de
+269	13	3	A:fortune | B:fortune[?] | C:fortune[?]
+269	13	3	A:et | B:et | C:et
+269	14	2	A:[?]roit | C:auroit
+269	14	3	A:être | B:être | C:etre
+269	14	2	A:comme | C:comme
+269	14	2	B:peut | C:peut
+269	15	3	A:que | B:que | C:que
+269	15	3	A:la | B:la | C:la
+269	15	2	B:générale | C:generale
+269	16	3	A:nation | B:nation | C:nation
+269	17	3	A:pour | B:pour | C:pour
+269	17	2	B:gouvernement | C:gouvernement[?]
+269	18	3	A:que | B:que | C:que
+269	18	3	A:Lou[?]s | B:Louis | C:Louis
+269	18	3	A:XVI | B:XVI | C:XVI
+269	19	2	B:est | C:est
+269	20	2	A:même | B:même
+269	20	2	A:de | C:de
+269	20	3	A:la | B:la | C:la
+269	20	3	A:Fran[?] | B:France | C:France
+269	21	3	A:de | B:de | C:de
+269	21	3	A:plus | B:plus | C:plus
+269	21	2	A:la | B:la
+269	22	2	A:l'origine | B:l'orig[?]
+269	22	3	A:pendant | B:pendant | C:pendant
+269	22	3	A:qu'il | B:qu'il | C:qu'il
+269	22	3	A:tout | B:tout | C:tout
+269	22	2	B:montrer | C:montr[?]
+270 (right)	3	3	A:la | B:la | C:la
+270 (right)	3	2	B:de | C:de
+270 (right)	6	2	A:la | B:la
+270 (right)	7	3	A:par | B:par | C:par
+270 (right)	7	2	B:M. | C:M.
+270 (right)	8	3	A:Comm[?] | B:comme | C:communiqu[?]
+270 (right)	8	3	A:le | B:le | C:le
+270 (right)	10	2	A:la | B:la
+270 (right)	11	2	B:de | C:de
+270 (right)	12	3	A:propos[?] | B:propos[?]r | C:propo[?]
+270 (right)	12	2	A:ne | B:ne
+270 (right)	13	3	A:conf[?] | B:conform[?] | C:Con[?]t
+270 (right)	13	2	B:comman[?] | C:communiqu[?]
+270 (right)	13	2	B:en | C:en
+270 (right)	14	3	A:que | B:que | C:que
+270 (right)	14	2	A:le | C:le
+270 (right)	14	3	A:Senat | B:S[?]nat | C:Senat
+270 (right)	15	3	A:de | B:de | C:de
+270 (right)	15	2	A:la | B:la
+270 (right)	16	2	A:faire | C:faire
+270 (right)	16	2	B:Le | C:le
+270 (right)	17	2	A:pour | B:pour
+270 (right)	17	2	B:par | C:par
+270 (right)	18	3	A:que | B:que | C:que
+270 (right)	18	2	B:Quant | C:Quant
+270 (right)	19	2	B:on | C:on
+270 (right)	20	2	A:qu'il | B:qu'il
+270 (right)	28	2	B:de | C:de
+270 (right)	29	2	B:que | C:que
+272	0	3	A:les | B:les | C:les
+272	0	2	A:et | C:et
+272	2	3	A:a | B:à | C:à
+272	3	2	A:de | C:de
+272	3	3	A:pour | B:pour | C:pour
+272	4	2	A:et | C:et
+272	4	3	A:pour | B:pour | C:pour
+272	4	3	A:Ci[?]oyen | B:Citoyen | C:citoyen
+272	4	2	B:publi[?] | C:publi[?]
+272	6	2	A:à | C:à
+272	6	2	A:en | C:en
+272	8	2	B:comp[?] | C:comm[?]
+272	9	2	A:de | C:de
+272	9	3	A:et | B:et | C:et
+272	12	2	A:form[?] | C:forme
+272	12	2	A:de | C:de
+272	12	3	A:prom[?]ss[?] | B:prom[?] | C:promesse
+272	12	2	A:et | C:et
+272	12	2	A:la | B:la
+272	15	3	A:pour | B:pour | C:pour
+272	16	2	A:entra[?]ner | C:entraîner
+272	16	3	A:le | B:le | C:le
+272	16	3	A:prob[?] | B:prob[?] | C:prob[?]
+272	16	2	A:le | C:le
+272	16	2	A:le | C:le
+272	16	3	A:par | B:par | C:par
+272	16	3	A:en | B:en | C:en
+272	16	2	B:l'atta[?] | C:attach[?]
+264	0	2	B:le | C:le
+264	8	3	A:la | B:la | C:la
+264	13	3	A:en | B:en | C:en
+264	14	2	A:des | B:des
+264	15	2	A:que | C:que
+264	15	2	B:par | C:par
+264	21	3	A:les | B:les | C:les
