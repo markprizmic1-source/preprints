@@ -1,0 +1,17 @@
+words 125 letters 541 matched 507 share 93.7%
+C-1 10 of 10 100%
+C0 41 of 51 80%
+C1 44 of 45 98%
+C2 45 of 48 94%
+C3 43 of 46 93%
+C4 46 of 48 96%
+C5 40 of 42 95%
+C6 44 of 44 100%
+C7 47 of 47 100%
+C8 46 of 46 100%
+C9 51 of 53 96%
+C10 39 of 45 87%
+C11 11 of 16 69%
+words fully matched 106 of 125
+unstruck lines C1-C9: 406 of 419, 96.9%
+struck lines C10-C11: 50 of 61, 82%

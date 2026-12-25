@@ -1,0 +1,126 @@
+line	word	letters	matched	note
+C-1	on	2	2	o1 n2; struck signs at end of the clear line
+C-1	faict	5	5	word sign (three bars)
+C-1	ses	3	3	s2 e2 s1
+C0	journees	8	6	j o2 u1 r1 n1 + two signs under the strike (ee, s)
+C0	ou	2	2	o3 u2
+C0	fera	4	0	one crossed f sign, probably a word sign; not confirmed elsewhere
+C0	si	2	2	s1 j
+C0	petites	7	7	p e1 t1 i t2 e2 s2 (cipher spells one t less than the slip)
+C0	journees	8	8	j o2 u1 r1 n1 ee s1
+C0	a	1	1	a2
+C0	vostre	6	6	word sign
+C0	advis	5	2	a3 . . s1; middle under the strike
+C0	quoy	4	4	q u2 o1 y
+C0	se	2	2	"s1 e3 (slip: ""si""; my earlier ""qu'il"" was a guess and is not in the cipher)"
+C0	va	2	1	. a1
+C1	tousjours	9	9	t1 o1 u3 s1 j o2 u1 r1 s1
+C1	a	1	1	a3
+C1	temps	5	5	t1 e1 m1 p s2
+C1	de	2	2	word sign (j with cross)
+C1	luy	3	3	l u1 y
+C1	faire	5	5	word sign (z)
+C1	prendre	7	7	p r2 e2 n2 d1 r2 e1
+C1	tel	3	3	t2 e2 l
+C1	chemyn	6	5	c h e3 m y n2; the m sign doubtful here
+C1	quon	4	4	q u2 o3 n1
+C2	vouldra	7	7	u2 o1 u1 l d1 r2 a3
+C2	sans	4	4	s2 a1 n2 s1
+C2	que	3	3	word sign (pi)
+C2	led	3	3	l e2 d2
+C2	duc	3	3	word sign (3-shape)
+C2	sen	3	3	s2 e1 n1
+C2	puisse	6	6	p u1 i ss e3
+C2	appercevoir	11	9	a1 p ? r2 c e2 v o i r; two signs doubtful
+C2	daultant	8	7	d1 a1 u2 [l at the crop edge] t1 a3 n2 t2
+C3	quil	4	4	word sign qui + l
+C3	aura	4	4	a3 u r1 a1
+C3	occasion	8	5	o2 ? ? a2 s1 j o1 n2; the cc signs clash with f and t
+C3	de	2	2	word sign
+C3	croyre	6	6	c r o1 i r2 e1
+C3	ayant	5	5	a1 y a2 n2 t2
+C3	veu	3	3	"u1 e1 u2 (slip read as ""bien"" before the alignment)"
+C3	que	3	3	word sign
+C3	vostredicte	11	11	word sign + d2 + e2
+C4	armee	5	5	a2 r2 m2 ee
+C4	a	1	1	a2
+C4	passe	5	5	"p a3 ss e2 (slip read as ""avance"" before the alignment)"
+C4	bolongne	8	8	b o2 l o3 n g n1 e3
+C4	et	2	2	word sign (ladder)
+C4	sen	3	3	s1 e2 n1
+C4	venir	5	3	u2 . n2 . t2?; middle signs doubtful
+C4	par	3	3	word sign
+C4	la	2	2	l a3
+C4	romaigne	8	8	r2 o2 m2 a1 i g n2 e3
+C4	quelle	6	6	que + ll + e2
+C5	doibve	6	6	d1 o1 i b u2 e2
+C5	aller	5	4	a1 ll r2; no sign for the e
+C5	droict	6	6	d1 r1 o1 i c t1
+C5	a	1	1	a2
+C5	la	2	2	l a1
+C5	marque	6	5	m? a2 r2 que; the m sign seen once
+C5	et	2	2	ladder
+C5	a	1	1	a2
+C5	la	2	2	l a1
+C5	bruzzo	6	6	b r1 u3 z z o1 (one blotted sign between)
+C5	comme	5	5	c o2 mm e2
+C6	le	2	2	l e3
+C6	commun	6	6	c o3 mm u2 n1
+C6	bruict	6	6	b r1 u2 i c t1
+C6	est	3	3	e3 s1 t1
+C6	de	2	2	ladder with foot
+C6	faire	5	5	word sign
+C6	le	2	2	l e2
+C6	mesme	5	5	m2 e3 s1 m1 e2
+C6	chemin	6	6	c h e1 m2 i n1
+C6	que	3	3	word sign
+C6	feit	4	4	f e2 j t1
+C7	monsieur	8	8	word sign
+C7	lautrec	7	7	l a1 u2 t1 r2 e2 c
+C7	et	2	2	ladder
+C7	toutesfois	10	10	t2 o1 u2 t1 e2 s1 f o2 i s1
+C7	il	2	2	j l
+C7	y	1	1	y
+C7	a	1	1	a1
+C7	ung	3	3	"u1 n1 g (slip read as ""bien"" before the alignment)"
+C7	endroict	8	8	e3 n2 d1 r2 o2 i c t1
+C7	par	3	3	word sign
+C7	ou	2	2	o2 u1
+C8	lon	3	3	l o3 n1
+C8	peult	5	5	p e3 u3 l t1
+C8	sil	3	3	s1 i l
+C8	est	3	3	word sign
+C8	ainsi	5	5	a1 j n1 s1 i
+C8	advise	6	6	a1 d1 v i s1 e3
+C8	faire	5	5	word sign
+C8	tourner	7	7	t2 o1 u2 r2 n2 e1 r2
+C8	tout	4	4	t1 o2 u1 t1
+C8	court	5	5	c o2 u1 r1 t1
+C9	vostredicte	11	11	word sign + d2
+C9	armee	5	4	a2 r1 m2 + one sign for -ee
+C9	et	2	2	ladder
+C9	entrer	6	6	e1 n2 t1 r1 e3 r2
+C9	au	2	2	a3 u1
+C9	cueur	5	5	c u2 e2 u r2
+C9	des	3	2	de sign + s1; one more sign before it not explained
+C9	pays	4	4	p a1 y s1
+C9	du	2	2	d1 u1
+C9	dict	4	4	d2
+C9	duc	3	3	word sign
+C9	par	3	3	word sign
+C9	cas	3	3	c a1 s1
+C10	trocaro	7	5	t1 r ? c a1 r1 o1; struck, two signs doubtful
+C10	qui	3	3	word sign
+C10	est	3	3	word sign
+C10	le	2	2	l e3
+C10	chemyn	6	6	c h e3 m2 y n1
+C10	que	3	3	q o3? e3
+C10	feit	4	4	f e3 i t1
+C10	monsieur	8	8	word sign
+C10	de	2	0	not seen under the strike
+C10	bourbon	7	5	b o2 u r2 [blot] b o2 n; two signs doubtful
+C11	quant	5	3	q u1 a1 . .; struck
+C11	il	2	2	i l
+C11	alla	4	2	a3 ll .; struck
+C11	a	1	0	not placed
+C11	rome	4	4	r1 o3 m2 e3
