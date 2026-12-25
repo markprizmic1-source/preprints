@@ -1,0 +1,19 @@
+cipher lines: 11
+tokens: 171
+code groups: 101
+single signs: 70
+nulls: 12
+clear words: 35
+groups read: 90
+signs read: 61
+groups unsure: 2
+signs unsure: 9
+groups context only: 7
+groups open: 2
+groups read by source: {'K': 16, 'T': 71, 'G': 2, 'D': 1}
+read: 151 of 171 = 88.3%
+not counted as read: 20 = 11 unsure + 7 context only + 2 open
+open: ['slim', 'zog'] | context only: ['bic', 'hep', 'ned', 'cil', 'nex', 'cos', 'big'] | unsure: ['G', 'R', 'F', 'ler', 'cuq', 'L', 'C', 'E', 'R', 'C', 'A']
+different code groups: 55
+f. 92r groups valued from the alignment: 53; agree with a published table: 43; in neither table: 9 ['bet', 'gef', 'xap', 'xar', 'rex', 'nuc', 'tet', 'pch', 'kuh']; differ: 1 ['vim']
+single-sign labels: 20

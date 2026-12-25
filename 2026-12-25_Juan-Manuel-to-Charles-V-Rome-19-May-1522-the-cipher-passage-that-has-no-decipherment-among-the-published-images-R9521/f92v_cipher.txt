@@ -1,0 +1,15 @@
+# R9521, f. 92v, cipher block (page lines 11-22). One reader, one pass, crops at about 1.7x.
+# Tokens separated by spaces. {..} = words in clear on the page. ~ = null / paragraph sign (not counted).
+# ?token = sign or group whose reading is unsure. Sign labels are ours (see alphabet.tsv).
+11 ~ lex gig dim N reb R kef S M A D I C H O S ?slim ?G gap gap sad bad
+12 zan G O hef njn Z E R qid gat sof zog le C O ma C H A R sag S zil
+13 sof vin ror S ~ Y yip ~ {me dieron unos traslados autorizados}
+14 {que ellos llaman sumtos que dizen que valen tanto como bulas} ~
+15 ~ boz lex sa gap bad ka N kah sof gat S vin ror S gap ka S H I
+16 Z E sad R ~ {y luego enbie a Napoles las dichas escrituras} ~
+17 ~ ma dug ram gap qib Jap pec O A kef S bic S gap ka hep
+18 dim N mus ned Y gap zac G E mus sad R bay ~ gat cil nex suf
+19 xir P I S A ler gap kef rib yol qid le kef ?R E ?F I R boz ~ Jut le
+20 gap qib Jap len A mus S tas S suf A M A R var mus S suf A
+21 cos ~ kah ?ler ?cuq O ?L bol sad ram kef gap bas le kon pec R
+22 ?C ?E ?R ?C ?A {dello para quando} qib Jap big ~ {de Roma a xix de mayo de xxij}
