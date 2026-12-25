@@ -1,0 +1,10 @@
+1 ki a=w d=r e=d f=n g=s h=k i=h k=t l=e p=b q=i r=c s=a u=l x=z y=u
+2 ph e=v f=a i=n k=b l=t m=u n=r p=e q=c v=o w=m x=i y=d z=l
+3a mw c=g d=e f=i g=s m=u o=n p=o q=w r=t
+3b kh b=n d=e e=i h=s k=h m=b n=m p=g s=c t=w u=r w=o y=d z=t
+4 fo a=t d=n f=a g=u h=l k=f m=d n=r o=e p=g r=i t=w u=c v=s w=h x=o
+5 zn b=c c=z d=e e=g f=r g=u i=o k=d m=a n=t p=s v=i x=h z=n
+6 ay a=h b=e d=b f=l h=t i=u k=a l=s m=r o=y p=d r=o t=n u=z v=i x=c z=f
+7a oz a=m i=n p=e v=o x=i y=s
+7b yn a=t d=i f=c g=e h=a i=p n=s o=u q=m u=r v=l w=o
+segments 9 | words 56 | text letters 266 | indicator letters 18 | letters whose sign occurs once in its segment 53

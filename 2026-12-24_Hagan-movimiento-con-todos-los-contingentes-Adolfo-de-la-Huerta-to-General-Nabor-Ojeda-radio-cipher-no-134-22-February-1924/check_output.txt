@@ -1,0 +1,5 @@
+es y hagan movimiento sobre santa exico con todos los coontingentes con qu ? cuenta la expresada plaza de santa lucrecia
+groups 100 | different 36 | after folding the tens 23
+index of coincidence 0.033, folded 0.067
+pairs with both members present 13 | same letter in all: True
+groups in sure words 86 | probable opening 3 | place after "sobre" 10 | open 1
