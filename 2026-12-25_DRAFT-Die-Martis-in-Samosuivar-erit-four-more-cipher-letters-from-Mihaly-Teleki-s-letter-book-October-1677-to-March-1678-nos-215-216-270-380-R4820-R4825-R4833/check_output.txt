@@ -1,17 +1,17 @@
 
 == no215_R4820.txt key L
 3  [.. Illmus Dnus] <424>diemar
-4 t?isinsamosu{?}~va~r
+4 (t?)isinsamosu{?}~va~r
 5 eritego [etiam et reliqui] consi
 6 liari [ibi] _omne_s [hic] 
 7 {?}{du?}conc{n}usu{n}<429> [Illmo Reverendo] 
 8 huc [ac ego] sequentenven
 9 eris [.. Quam] {?}{?}por
-10 ta [omnes .. est] {?}mineshu
+10 ta [omnes .. est] {?}{mi}{ne}{s}hu
 11 ngarisutseconiunga
-12 ntcu<432>qu(a)e [revertar] plussr
+12 ntcu<432>qu(a)e [revertar] plus(s)r
 13 ibam [Illmus Dnus Boham & Clar. Dn. aliique Dni Officiales humanissime salutant. 16 8br 1677] 
-cipher lines 11; numbers 101; name or word codes 3; letter or syllable numbers 98; not settled 8; settled 90 of 98 = 91.8%; places lost 2
+cipher lines 11; numbers 101; name or word codes 3; letter or syllable numbers 98; not settled 8; settled 90 of 98 = 91.8%; in read words 83 of 98 = 84.7%; places lost 2
 
 == no216_R4820.txt key V
 A  [..] marazmagy~
@@ -22,7 +22,7 @@ E rnakmenni [Kld] {b}{o}~
 F {a}{cs}{a}{t}{a}{s}{k}{i}{k}{i}öket~
 G ogyaz{s}{e}{b}{e}{s}{k}{b}{e}{n}{b}{e}~
 H {cs}{a}{t}{a}{t}{o}{t} [..] 
-cipher lines 8; numbers 95; name or word codes 0; letter or syllable numbers 95; not settled 30; settled 65 of 95 = 68.4%; places lost 7
+cipher lines 8; numbers 95; name or word codes 0; letter or syllable numbers 95; not settled 30; settled 65 of 95 = 68.4%; in read words 65 of 95 = 68.4%; places lost 7
 
 == no270_R4825.txt key V
 P6.1  [.. ment volna ..] <303><203><64>karolybuszö
@@ -35,17 +35,17 @@ P7.5 {n}{e}{m}{t}benbeszalota
 P7.6 kvolnakevesül
 P7.7 evenmostbene
 P7.8 közü [..dirigaltatik..] 
-cipher lines 10; numbers 97; name or word codes 7; letter or syllable numbers 90; not settled 6; settled 84 of 90 = 93.3%; places lost 0
+cipher lines 10; numbers 97; name or word codes 7; letter or syllable numbers 90; not settled 6; settled 84 of 90 = 93.3%; in read words 84 of 90 = 93.3%; places lost 0
 
 == no380_R4833.txt key P
 3  [.. ad Dnum] <156>habui
 4 contentiones [et ..] 
-6  [..] {?}iread{?}stra [et ..] 
+6  [..] {?}{i}{r}{e}adcastra [et ..] 
 9  [de his omnibus per Dnum] <152><155> [informabit. Rogo ..] 
 10  [promovere & quam citissime] cohortes{?}
-11 ste{?} [Periculum in mora. de omnibus per] <152>
+11 {s}{te}{?} [Periculum in mora. de omnibus per] <152>
 13  [informabit .. fieri] inhi
-14 sparti{bu?}sfie{?}s [..] 
-cipher lines 8; numbers 54; name or word codes 4; letter or syllable numbers 50; not settled 6; settled 44 of 50 = 88.0%; places lost 0
+14 spartibus{f}{i}{e}{?}{s} [..] 
+cipher lines 8; numbers 54; name or word codes 4; letter or syllable numbers 50; not settled 4; settled 46 of 50 = 92.0%; in read words 37 of 50 = 74.0%; places lost 0
 
-ALL FOUR: settled 283 of 333 = 85.0%
+ALL FOUR: settled 285 of 333 = 85.6%; in read words 269 of 333 = 80.8%

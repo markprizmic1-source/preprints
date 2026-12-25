@@ -3,7 +3,7 @@ title: "\"Die Martis in Samosuivar erit\": four more cipher letters from Mihály
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Draft working note v1, 25 December 2026
+  Draft working note v2, 25 December 2026
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -16,7 +16,9 @@ urlcolor: blue
 
 The letter book of Mihály Teleki at Cluj holds copies of his outgoing letters, some with passages in number cipher. Two earlier working papers read six letters of November 1677 with two keys, called V and L. This note adds four letters that I have not found in print or in any other reading: no. 215, in Latin, to the French agent Forval, 16 October 1677; no. 216, in Hungarian, of the same days; no. 270, in Hungarian, to Pál Vesselényi, 23 November 1677; and no. 380, in Latin, of early 1678. Nos. 215, 216 and 270 are read with the two keys already published, with additions. No. 380 is in a small key of its own, which is set out here.
 
-**Counted by number: 90 of 98 letter numbers of no. 215 have a settled value in their place (91.8%), 65 of 95 of no. 216 (68.4%), 84 of 90 of no. 270 (93.3%) and 44 of 50 of no. 380 (88.0%).** No. 216 is a partial reading. This is a first pass by one reader. No second reader has checked the numbers, and the clear text of the letters was read quickly and is not edited here.
+**Counted by number: 90 of 98 letter numbers of no. 215 have a settled value in their place (91.8%), 65 of 95 of no. 216 (68.4%), 84 of 90 of no. 270 (93.3%) and 46 of 50 of no. 380 (92.0%). By the stricter count of numbers that stand in read words the figures are 83 of 98 (84.7%), 65 of 95 (68.4%), 84 of 90 (93.3%) and 37 of 50 (74.0%).** Nos. 216 and 380 are partial readings. This is a first pass by one reader. No second reader has checked the numbers, and the clear text of the letters was read quickly and is not edited here.
+
+**Changes in version 2** (same day). (1) Key P: the syllable numbers of no. 380 fit one table, which gives 36 = *ca* and so *ad castra* (section 3). (2) Key L: 92 = d is withdrawn, since only 93 occurs; *mi* 300 is marked as resting on its place in the table only. (3) The stricter count is added beside the count of version 1. (4) A probable reading is added for a passage of no. 274 that Prizmic 2026c left open (section 4). None of these was checked on the images again.
 
 # 1. The document
 
@@ -48,7 +50,7 @@ Searched on 25 December 2026, before the reading (19:06 to 19:16 UTC) and again 
 
 **Key L** (no. 215) is the Forval key of Prizmic 2026c: two or three numbers for a letter, falling from a = 100, and three-figure numbers for syllables in alphabetical order. No. 215 adds:
 
-d 92, 93 · i 80 (a third number) · co 16 · iu 261 · mi 300 · mo 302 · ne 311 · se 379 · si 381 · ga 241 beside 240
+d 93 · i 80 (a third number) · co 16 · iu 261 · mo 302 · ne 311 · se 379 · si 381 · ga 241 beside 240 (doubtful figure) · mi 300 (from its place between *me* 298 and *mo* 302 only: its one word, 201-*mi-ne-s*, is not read)
 
 379 and 381 were listed as not placed in Prizmic 2026c; as *se* and *si* they fall in their alphabetical place between *sa* 377 and *su* 383. The numbers 6 and 26 stand inside *omnes* and look like nulls. 66 stands where the *t* of *Martis* is wanted (doubtful figure). Not placed: 15, 51, 201, 219, 222, 288. **424 is the Prince of Transylvania**: Gergely gives that value in a note to a letter of Reverend of 29 March 1678 (vol. VIII), and it fits here. 429 and 432 are names not identified.
 
@@ -56,9 +58,11 @@ d 92, 93 · i 80 (a third number) · co 16 · iu 261 · mi 300 · mo 302 · ne 3
 
 a 1 · b 2 · d 4 · e 5 · f 6 · h 8 · i 9 · n 13 · o 14 · p 16 · r 17 · s 18 · t 19 · u 20
 
-co 39 · ho 59 · te 117 · ti 118 · bu 35 (probable)
+bu 35 · ca 36 · co 39 · ho 59 · te 117 · ti 118
 
-Not placed: 26, 36, 80, 107. Names: 152, 155, 156. The key was found from *habui* and *contentiones* and confirmed by *cohortes* and *in his partibus*. With 50 letter numbers the evidence is thin: of the 18 settled values, 11 stand once or twice only (8 of them once), and for those the word and the alphabetical order are the only support. Key L does not fit this letter.
+**The syllables fit one table: five to a consonant, beginning *ba* 31.** Then *bu* is 35, the c row is 36 to 40 with *co* 39, d begins at 41, f at 46, g at 51 and h at 56, with *ho* 59. Three words (*contentiones*, *cohortes*, *partibus*) fix *bu*, *co* and *ho*, and all three agree with the table. It gives **36 = *ca***, so that "ad 36-s-t-r-a" is *ad castra*. The t row begins at 116 (*te* 117, *ti* 118), which leaves eleven rows between h and t; the consonants between them fill nine at most, so 80 and 107 cannot be placed by counting. In the letter row 15 stands between o 14 and p 16, where the Hungarian order has ö, and there is no room for q.
+
+Not placed: 26, 80, 107. 26 stands twice before a verb stem (26-*ire*, 26-*ste*-107) and looks like a prefix. Names: 152, 155, 156. The key was found from *habui* and *contentiones* and confirmed by *cohortes* and *in his partibus*. With 50 letter numbers the evidence is thin: of the 20 settled values, most stand once or twice only, and for those the word and the alphabetical order are the only support. Key L does not fit this letter.
 
 # 4. The readings
 
@@ -74,16 +78,19 @@ Sense: someone should have gone toward Károly and Böszörmény and taken ⟨64
 
 **No. 216, October 1677 (partial).** "[…] mar az Magy[a]rok az kik ki akar[n]ak meni kimehet[n]ek, es az kik ki ak[a]rnak menni [Kld] …" (now those Hungarians who want to go out can go out, and those who want to go out …). The first four and a half lines are firm, with *öket* and *ogy az* further on. The last 30 numbers give letters but no settled words.
 
-**No. 380, early 1678.** "[… ad Dnum] ⟨156⟩ habui contentiones [et …] ⟨26⟩ire ad ⟨36⟩stra [… de his omnibus per Dnum] ⟨152⟩ ⟨155⟩ [informabit. Rogo … promovere & quam citissime] cohortes ⟨26⟩ste⟨107⟩. [Periculum in mora. De omnibus per] ⟨152⟩ [informabit … fieri] in his partibus fie⟨80⟩s […]"
+**No. 380, early 1678.** "[… ad Dnum] ⟨156⟩ habui contentiones [et …] ⟨26⟩ire ad castra [… de his omnibus per Dnum] ⟨152⟩ ⟨155⟩ [informabit. Rogo … promovere & quam citissime] cohortes ⟨26⟩ste⟨107⟩. [Periculum in mora. De omnibus per] ⟨152⟩ [informabit … fieri] in his partibus fie⟨80⟩s […]"
 
-Sense: he has had disputes with ⟨156⟩; something about going to the camp (*ad castra* would fit); ⟨152⟩ will report; he asks that troops (*cohortes*) come as fast as possible, since there is danger in delay.
+Sense: he has had disputes with ⟨156⟩; someone is to go to the camp (*ad castra*; the verb, 26-*ire*, is not read); ⟨152⟩ will report; he asks that troops (*cohortes*) come as fast as possible, since there is danger in delay.
+
+**A note on no. 274** (Prizmic 2026c). That paper could not place 379, 381 and 382 and left the passage "*in per* 382 … 406 381 390 379 75 *V. I. D.*" unread. With *se* 379 and *si* 381 from no. 215 it gives *in-pe-r*-382-[a number lost]-*vi-si-ta-se-m*. 382 stands between *si* 381 and *su* 383, where *so* belongs. The passage is then probably ***in perso[na] visitassem V. I. D.***, "I would have visited your lordship in person"; the letter ends with thanks "pro visitatione". Probable only: 382 = *so* rests on its place in the table, and the page was not looked at again.
 
 The decoded text, line by line, is in `check_output.txt`.
 
 # 5. Limits
 
 - One reader and one pass over the numbers. Only no. 380 was looked at a second time, at overview size, on 25 December; the numbers agreed.
-- The counts are of numbers with a settled value in their place. That is a looser measure than the "letters in read words" of the two earlier papers. By words, no. 380 is weaker than 88%: four of its words hold an unplaced number.
+- Two counts are given. "Settled" means that the number has a settled value in its place. "In read words" is stricter and is closer to the measure of the two earlier papers: the number must also stand in a word that is read, on a figure that is not doubtful, and must not be a supposed null. By it no. 215 falls to 83 of 98 (the supposed nulls 6 and 26, the three numbers of 201-*mi-ne-s*, and 66 and 62 where *Martis* and *scribam* want another figure) and no. 380 to 37 of 50 (three words that hold an unplaced number).
+- The changes of version 2 were made from the transcriptions and the tables, without a new look at the images.
 - The clear text between the cipher runs carries half the sense and is not edited. The Latin and the Hungarian have not been checked by a specialist.
 - The addressee of no. 216 and the heading of no. 380 are not read.
 - The print check was by phrase search in two volumes of one edition.
