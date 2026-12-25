@@ -1,0 +1,4 @@
+record  runs  words  firm  tentative  unread  firm%  firm+tent%  runs_fully_firm
+R9764    39    255   246          7       2   96.5       99.2  35/39
+R9843     4     24    23          1       0   95.8      100.0  3/4
+R9842    35    389   361         14      14   92.8       96.4  19/35

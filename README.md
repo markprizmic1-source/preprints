@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (134)](#historical-cryptography-134) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (135)](#historical-cryptography-135) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (134)
+## Historical cryptography (135)
 
 134 papers and notes, 127 of them on Zenodo. They are grouped by where the correspondence belongs, and inside each group by the date of the document. The Zenodo records are also gathered in one collection (link below).
 
@@ -97,6 +97,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | 1523 | “The lesser evil, to avoid the greater”: the Duke of Sessa's ciphered letter of 16 September 1523 on the eve of the conclave (Real Academia de la Historia, Salazar A-29, ff. 86-89) — version 2 | Decipherment | [10.5281/zenodo.25196630](https://doi.org/10.5281/zenodo.25196630) | [`2026-12-14_The-lesser-evil-to-avoid-the-greater-the-Duke-of-Sessa-s-ciphered-lett`](2026-12-14_The-lesser-evil-to-avoid-the-greater-the-Duke-of-Sessa-s-ciphered-lett) | 2026-12-14 |
 | 1523 | A chancery decipherer at work: period glosses in the duplicate of the Duke of Sessa's cipher letter of 16 July 1523 (Real Academia de la Historia, Salazar A-28, ff. 313–332) | Edition | [10.5281/zenodo.25233283](https://doi.org/10.5281/zenodo.25233283) | [`2026-12-15_A-chancery-decipherer-at-work-period-glosses-in-the-duplica`](2026-12-15_A-chancery-decipherer-at-work-period-glosses-in-the-duplicate-of-the-Duke-of-Sessa-s-ciphe) | 2026-12-15 |
 | 1523 | Paying for the defence of Italy: the cipher passages of the Duke of Sessa's dispatches to Charles V of 11 June and 16 July 1523 (Real Academia de la Historia, Salazar A-28) | Decipherment | [10.5281/zenodo.25233281](https://doi.org/10.5281/zenodo.25233281) | [`2026-12-15_Paying-for-the-defence-of-Italy-the-cipher-passages-of-the-`](2026-12-15_Paying-for-the-defence-of-Italy-the-cipher-passages-of-the-Duke-of-Sessa-s-dispatches-to-C) | 2026-12-15 |
+| 1523 | "Le quedaría solo el nombre de Pontífice": the cipher passages of three more dispatches of the Duke of Sessa to Charles V, Rome, 28 July, 20 November and 30 November 1523 (Real Academia de la Historia, Salazar A-28 and A-29; DECODE R9764, R9694, R9842 and R9843) (draft; not claimed as a first: the cipher is Kolosova's "Cifra 1", and whether her thesis edits these letters is not settled; 246 of 255, 361 of 389 and 23 of 24 cipher words read by the author's own marking; transcriptions and key not included; one reader; no DOI) | Known key, partial | GitHub only | [`2026-12-25_DRAFT-Le-quedaria-solo-el-nombre-de-Pontifice-three-Sessa-dispatches-28-July-20-and-30-November-1523-R9764-R9694-R9842-R9843`](2026-12-25_DRAFT-Le-quedaria-solo-el-nombre-de-Pontifice-three-Sessa-dispatches-28-July-20-and-30-November-1523-R9764-R9694-R9842-R9843/) | 2026-12-25 |
 | 1549 | Simon Renard's Ciphered Report of 12 July 1549 on a Plot against the Castle of Nice: Key and Full Edition (Estense, Campori K, sfasc. IV, cc. 131–132) | Key rebuilt | [10.5281/zenodo.24120070](https://doi.org/10.5281/zenodo.24120070) | [`2026-11-10_Simon-Renard-s-Ciphered-Report-of-12-July-1549-on-a-Plot-against-the-C`](2026-11-10_Simon-Renard-s-Ciphered-Report-of-12-July-1549-on-a-Plot-against-the-C) | 2026-11-10 |
 | 1610 | Philip III's Ciphered Orders to the Count of Añover, May–June 1610: Pinda, 400,000 Ducats and Jülich-Cleves on the Eve of Henri IV's Death | Decipherment | [10.5281/zenodo.24233438](https://doi.org/10.5281/zenodo.24233438) | [`2026-11-14_Philip-III-s-Ciphered-Orders-to-the-Count-of-Anover-MayJune-1610-Pinda`](2026-11-14_Philip-III-s-Ciphered-Orders-to-the-Count-of-Anover-MayJune-1610-Pinda) | 2026-11-14 |
 | 1677 | Four letters of the Marqués de los Balbases to Baltasar de Fuenmayor (Nijmegen, 1677 to 1678): a corrected key and complete readings | Decipherment | [10.5281/zenodo.25113299](https://doi.org/10.5281/zenodo.25113299) | [`2026-12-12_Four-letters-of-the-Marques-de-los-Balbases-to-Baltasar-de-Fuenmayor-N`](2026-12-12_Four-letters-of-the-Marques-de-los-Balbases-to-Baltasar-de-Fuenmayor-N) | 2026-12-12 |
