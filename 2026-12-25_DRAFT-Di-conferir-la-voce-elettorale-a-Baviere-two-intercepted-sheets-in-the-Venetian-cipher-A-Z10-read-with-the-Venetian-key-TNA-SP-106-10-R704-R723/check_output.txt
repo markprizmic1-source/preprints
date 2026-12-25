@@ -1,0 +1,23 @@
+R704: lines 44 groups 693 distinct 141
+groups whose reading is marked doubtful 12
+groups with a value in the Z10 key 693 (100.0%); of them read without doubt 681 (98.3%)
+groups whose key entry I read with doubt from the published figure 2
+legible glosses of the English codebreaker 638 ; equal to the Venetian key 548 (85.9%)
+   his al | key in | g56 x 17
+   his el | key il | g57 x 10
+   his dal | key del | m56 x 8
+   his co | key cro | m24 x 5
+   his que | key et | g20 x 5
+   his t | key d | Z9 x 4
+   his quel | key quest | n10 x 3
+   his gli | key esse | g17 x 3
+   his gui | key nostr | g28 x 2
+   his ci | key cri | m23 x 2
+   his sig | key nostr | g28 x 1
+   his quand | key per | b46 x 1
+   his a | key Signor | n40 x 1
+   his por | key po | b4 x 1
+groups inside a phrase read with sense 610 of 693 (88.0%)
+R723: lines 14 groups 342 ; with a value in the Z10 key 334 (97.7%); doubtful readings 9 ; not read 6 ; sign not on the key sheet 2
+both sheets: groups 1035 ; with a Z10 value 1027 (99.2%)
+key table entries 295

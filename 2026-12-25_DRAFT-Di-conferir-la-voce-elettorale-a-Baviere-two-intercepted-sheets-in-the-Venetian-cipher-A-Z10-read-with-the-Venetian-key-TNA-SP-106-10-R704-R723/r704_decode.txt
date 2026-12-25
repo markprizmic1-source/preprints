@@ -1,0 +1,45 @@
+# R704 decode v3: tr_v3.txt read with the Venetian key A = Z10 (key_z10.tsv). (?) after a syllable = my reading of the group is doubtful.
+ 1  le lettere nostr de c(?) come sa n qui a li ga te bi po
+ 2  r stra no per in fo l ma bu one l in ti e ro del
+ 3  se gu n to quest la con do ta del Signor con ta come ma n
+ 4  s fe l et ma tre con la di sti n ti one o(?) po r tu
+ 5  na con vi a n se r vu r se ne co sti con mo cro l
+ 6  se na to che be ne n do in te il pa r ti co le re
+ 7  del esse bi stri one del cro te ci r altr la va l te li
+ 8  na et grand(?) nostr an be de risp? n ti gno mo da to pa r te
+ 9  cro l so lo fi re n de r ti in stru to di quant
+10  o pa s sa de stri(?) con mu ni ca r l esse to del ne
+11  go ti a to nel re sto a cro te sti Signor et chi tant o
+12  più che essendo se sui? la sti pu la ti one de capit o li du
+13  fu l ga to in fra l esse r ci to d esse con te che
+14  va ve ni r se ne a nostr se r vi i con al e ste(?)
+15  mente di che mo l stri gli ha ve an o ve r to et fa te
+16  va n di ve r se le fa te con i po r stru no ri n fi(?)
+17  r zo del le ge n ti ne ce sa ri n sti mi a
+18  mo che ne sia po r ta to il pro pri o cro sti il mo
+19  do di far lo ti ri ma ne ra e s pre s so stra sti
+20  vo r mente dal u fi ci o che pa sa mo con quest o amb
+21  u to n a gi(?) u n to in co pi a et il nostr fi
+22  ne sco pri ra i te n te n de r al far con stra(?) r che sti(?)
+23  di va r si one ve ru na o gi a tu ra ma che zi
+24  di con fi r ma ti one et di in vi go ri mente si i
+25  per gna(?) r la con do cra che habbia an fa du quel capit an io
+26  a hi se r vi ti i in te n de mo da sco ma so le
+27  ci ta r si da Spagnoli la con gre ge ti one de sti na
+28  ta so pra il ne go ti o del le no ze del in fa
+29  n te con il a d in gi l te re ma che in e fe
+30  to non si r che si te n gi so lo pe n tre n te
+31  il ne go bi o et ca mi na n do quest o no vo in ba(?)
+34  di ne con che in cro r te ce sa re a si pe n
+35  sa al i spe di cri one d amb a quel a ma e sta chi a
+36  ro si sco r ge il fi ne li qual s a d ri za no ta li
+37  a pa re n ze et quant o con va n ga di sce r ne r nel(?)
+38  le tu o na a pe re n za lo ro il ve le no del
+39  esse n za che te n go no et gu a r da r se ne
+40  che po tra i e al le n ca si one ca de re con chi
+41  ti pa re se in di ce sa re di te ne r fe r ma
+42  l in ve sti tu ra del pa la ti ne to in ba vi e
+43  ra vi e ne u l ti ma mente con pro ba ta da
+44  cri a che quel a ma e sta s in te n
+45  de have r ne di no vo a si cu ra to il po
+46  n ti fi ce

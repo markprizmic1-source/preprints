@@ -1,0 +1,15 @@
+# R723 decode v1: r723_tr_v1.txt read with the Venetian key A = Z10 (key_z10.tsv). (?) = doubtful reading of the group; pli* = the sign not on the key sheet.
+ 0 [..] s ci tu ra di pro me s sa = lo e le ge r re de ro ma ni il che
+ 1 nel pu n to che vi s cri ve si mo la pa sa ta se ti ma na le nostr de [..]
+ 2 ri(?) a gi u n te in re pli* cra ci capit to l o r di na ri o di ro ma et
+ 3 in quel a an gu sti a di ta m po so lo a ce na r vi si pu o te alcun a cosa di
+ 4 quel o te ne si mo a ti ne n te a co te sti o co re n ze hora havendo si il
+ 5 mo do di più pi e na mente su pli* re vi di ce mo do(?) co l se na to te ne r
+ 6 si ancor dal in per a to r la ri so lu ti one di con fe ri r la vo ce
+ 7 e le to ra le a ba vi e re et esse r ne pa sa con alcun princip e in te r
+ 8 po sto vi si che Spagnoli se [..] n in a pa re n za per a do r ma n ta r in [..]
+ 9 si mo stra no di to ta l mente o po ne r si non lo far e bo n però e fe stri(?) va
+10 mente me n tre ri ta n gi no la me ta del pa la ti na to gi a pe n sa n do si da
+11 esse per con se r va r dal altr a ca n to l in per have(?) nel la lo r ca sa di far ma
+12 ri te r le o po l do et da r gli la so re la del ca to li co(?) fa ce n tro(?)
+13 si con mo n stra con quel che ho gi o ti come [..] vi si s ba(?) [..] se del te n stri(?) one lo(?)

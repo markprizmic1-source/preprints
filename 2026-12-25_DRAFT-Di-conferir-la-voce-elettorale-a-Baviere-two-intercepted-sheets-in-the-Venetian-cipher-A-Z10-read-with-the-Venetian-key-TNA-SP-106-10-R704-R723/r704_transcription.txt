@@ -1,0 +1,49 @@
+# DECODE R704 = TNA SP 106/10 ff. 186-187. Transcription v3 (as v2; ll. 34-46 and spots of 7-8, 11-13, 23-25 re-read at about 1.6x; l. 37 last group read n20) (lines 1-12, 17-22 and spots of 25-27, 40-42 re-read at 2x; l. 17 n24 is struck out on the sheet and dropped; l. 42 n22 is corrected to n42 on the sheet), 25 Dec 2026, from the two images viewed in the browser pane (about 1.1x).
+# One line per numbered line of the sheet (heading "B."). token=gloss ; gloss is the codebreaker's interlinear syllable ("" = none; ~x = struck through; x/y = corrected x to y; ? = my doubt on the reading).
+# P2 (f. with lines 1-16)
+1 g42=le b10= g28=sig m32=de Z15?= m37= b41=sa Z11=n b23=~? Z10=a g43=li m61=ga n22=~te m3=bi b4=po
+2 Z6=r n11=stra g64=no b46=quand g56=al m44=fo Z8=l g51=ma m5=bu b38=one Z8=l g56=al n23=ti Z16=e b34=ro m56=dal
+3 b42=se m65=gu Z11=n n24=to n10=quel g41=la m29=con m34=do n21=ta m56=dal n40=a m29=con n21=ta m37= g51=ma Z11=n
+4 Z19=s m42=fe Z8=l g20= g51=ma n32=tre m29=con g41=la m33=di n3=sti Z11=n n23=ti b38=one Z12?= b4=por Z6= n25=tu
+5 g61=na m29=con n43=vi Z10=a Z11=n b42=se Z6=r n45=vu Z6=r b42=se g62=ne m14=co n3=sti m29=con g54=mo m24=co Z8=l
+6 b42=se g61=na n24=to m27=che m2=be g62=ne Z11=n m34=do g56=al n22=te g57=el b1=pa Z6=r n23=ti m14=co g42=la b32=re
+7 m56=dal g17=gli m3=bi n13=strion? b38= m56=dal m24=~? n22=te m13=ci Z6=r m10=~nel g41=la n41=va Z8=l n22=te g43=li
+8 g61=na g20= g40?=le g28=dign m17= m2=be m32=de n17= Z11=n n23=ti g4= g54=mo m31=da n24=to b1=pa Z6=r n22=te
+9 m24=cro/co Z8=l b44=so g44=lo m43=fi b32=re Z11=n m32=de Z6=r n23=ti g56=al n15=stro? n24=to m33=di n9=
+10 Z12=o b1=pa Z19=s b41=sa m32=de n13?=ti m29=com g55=mu g63=ni m11=ca Z6=r Z8=l g17= n24=to m56=dal g62=ne
+11 m64=go n23=ti Z10=a n24=to n20=nel b32=re n4=sto Z10=a m24=cro/co n22=te n3=sti n40= g20= m28= n63= Z12=o
+12 b49= m27=che g18= b42=se n28=in g41=la n3=sti b5=pu g41=la n23=ti b38=one m32=de m38=dri? Z12= g43=li m35=du
+13 m45=fu Z8=l m61=ga n24=to g56=al m51=fra? Z8=l g17=gli Z6=r m13=ci n24=to Z9=t g17=gli m29=con n22=te m27=che
+14 n41=va n42=ve g63=ni Z6=r b42=se g62=ne Z10=a g28=gui b42=se Z6=r n43=vi Z2=i m29=con m8= Z16=e n2?=
+15 b20=mente m33=di m27=che g54=mo Z8=l n13= b29= g21=ha n42=ve m17= Z12=o n42=ve Z6=r n24=to g20= m41=fa n22=te
+16 n41=va Z11=n m33=di n42=ve Z6=r b42=se g42=le m41=fa n22=te m29=con Z2=i b4=po Z6=r n15=tu? g64=no b33=ri Z11=n m43?=fi
+# P1 left (lines 17-31)
+17 Z6=r n54=zo m56=dal g42=le m62=ge Z11=n n23=ti g62=ne m12=ce b41=sa b33=ri Z11=n n3=sti g53=mi Z10=a
+18 g54=mo m27=che g62=ne n30= b4=po Z6=r n21=ta n24=to g57=el b14=pro b13=pri Z12=o m24=cro/co n3=sti g57=el g54=mo
+19 m34=do m33=di b26= g44=lo n23=ti b33=ri g51=ma g62=ne b31=ra Z16=e Z19=s b12=pre Z19=s b44=so n11=stra n3=sti
+20 n44=vo Z6=r b20=mente m57=del Z17=v m43=ffi m13=ci Z12=o m27=che b1=pa b41=sa g54=mo m29=con n10=quel Z12=o m16=ha
+21 Z17=v n24=to Z11=n Z10=a m63?=gi Z17=v Z11=n n24=to g56=al m14=co b3=pe Z10=a g20=que g57=el g28=gui m43=fi
+22 g62=ne b54=~? b13=pri b31=ra Z2=i n22=te Z11=n n22=te Z11=n m32=de Z6=r m8= b26= m29=con n11?=stra Z6=r m27=che n3?=
+23 m33=di n41=va Z6=r b43=si b38=one n42=ve b35=ru g61=na Z12=o m63=gi Z10=a n25=tu b31=ra g51=ma m27=che n53=zi
+24 m33=di m29=con m43=fi Z6=r g51=ma n23=ti b38=one g20=que m33=di g56=al n43=vi m64=go b33=ri b20=mente b43=si Z2=i
+25 b46= g1?= Z6=r g41=la m29=con m34=do m21=ca m27=che g47=em m17= m41=fa m35=du n8= m38= m17= g34=io
+26 Z10=a g23=gli b42=se Z6=r n43=vi n23=ti Z2=i g56=al n22=te Z11=n m32=de g54=mo m31=da b54=~? g51=ma b44=so g42=le
+27 m13=ci n21=ta Z6=r b43=si m31=da n59=dal g41=la m29=con g12=gre m62=ge n23=ti b38=one m32=de n3=sti g61=na
+28 n21=ta b44=so b11=pra g57=el g62=ne m64=go n23=ti Z12=o m56=dal g42=le g64=no n52=ze m56=dal g56=al m41=fa
+29 Z11=n n22=te m29=con g57=el Z10=a Z9=t g56=al m63=gi Z8=l n22=te b32=re g51=ma m27=che g56=al Z16=e m42=fe
+30 n24=to g26=gna b43=si Z6=r m27=che b43=se n22=te Z11=n m63=gi b44=so g44=lo b2=pe Z11=n n32=tre Z11=n n22=te
+31 g57=el g62=ne m64=go m3=ci Z12=o g20=que m11=ca g53=mi g61=na Z11=n m34=do n10=quel Z12=o g64=no n44=vo g56=al m1?=c
+# P1 right (lines labelled 34-46)
+34 m33=di g62=ne m29=con m27=che g56=al m24=co Z6=r n22=te m12=ce b41=sa b32=re Z10=a b43=si b2=pe Z11=n
+35 b41=sa m8= Z2=i b62=spe m33=di m23=ci b38=one Z9=t m16= Z10=a n8=stri? Z10=a g51=ma Z16=e n1=sta m28= Z10=a
+36 b34=ro b43=si b54=~? Z6=r m62=ge g57=el m43=fi g62=ne b9=ston? Z19=s Z10=a Z9=t b33=ri n51=za g64=no n21=ta g43=li
+37 Z10=a b1=pa b32=re Z11=n n52=ze g20=que n9=ston? Z12=o m29=con n41=va Z11=n m61=ga m33=di b52=~? Z6=r g62=ne Z6=r n20?=
+38 g42=le n25=tu Z12=o g61=na Z10=a b2=pe b32=re Z11=n n51=za g44=lo b34=ro g57=el n42=ve g42=le g64=no m56=del
+39 g17= Z11=n n51=za m27=che n22=te Z11=n m64=go g64=no g20=que m65=gu Z10=a Z6=r m31=da Z6=r b42=se g62=ne
+40 m27=che b4=po n31=tra Z2=i Z16=e m8= g42=le Z11=n m11=ca b43=si b38=one m11=ca m32=de b32=re m29=con m28=
+41 n23=ti b1=pa b32=re b42=se g56=al m33=di m12=ce b41=sa b32=re m33=di n22=te g62=ne Z6=r m42=fe Z6=r g51=ma
+42 Z8=l g56=al n42=te/corr.n42 n3=sti n25=tu b31=ra m56=del b1=pa g41=la n23=ti g62=na n24=to g56=al m1=ba n43=vi Z16=e
+43 b31=ra n43=vi Z16=e g62=ne Z17=v Z8=l n23=ti g51=ma b20=mente m29=con b14=pro m1=ba n21=ta m31=da
+44 m23=ci Z10=a m27=che n8= Z10=a g51=ma Z16=e n1=sta Z19=d g56=al n22=te Z11=n
+45 m32=de g48= Z6=r g62=ne m33=di g64=no n44=vo Z10=a b43=si m15=cu b31=ra n24=to g57=el b4=po
+46 Z11=n n23=ti m43=fi m12=ce
