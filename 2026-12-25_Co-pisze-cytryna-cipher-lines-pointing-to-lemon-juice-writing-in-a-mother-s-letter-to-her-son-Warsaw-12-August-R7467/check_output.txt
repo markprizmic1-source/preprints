@@ -1,0 +1,35 @@
+L1.01 A 69 -> ?u
+L1.02 36 f 88 -> zar
+L1.02b 45 k w -> pod
+L1.03 h r 9 -> tym
+L1.04 4 k -> co
+L1.05 45 b 7 36 a -> piszę
+L1.06 4 r h 88 r 18 2 -> cytryną
+L1.07 f 8 f 45 b x f 18 8 -> aeapisane
+L1.08 36 18 f h -> znat
+L2.09 w 36 b 8 x 36 -> dziesz
+L2.10 w k g 88 8 -> dobre
+L2.11 88 f w r -> rady
+L2.12 23? h k 88 8? -> ktore
+L2.13 4 b -> ci
+L2.14 g f 88 w 36 k -> bardzo
+L2.15 36 r 4 36 a -> zyczę
+L2.16 x 14? 69 -> słu
+L3.17 4 6 f 4 -> chac
+L3.18 G k 36 8 36 -> mozez
+L3.19 69 1 f 4 -> ufac
+L3.20 x 8 y 4 69 -> sercu
+L3.21 h f 23 -> tak
+L3.22 23 k 4 6 f b 2 4 r -> kochaiący
+L3.23 18 f n -> nas
+L3.24 G f h 23 b -> matki
+L4.25 8 e e 8 -> elle
+L4.26 18 8 -> ne
+L4.27 4 6 8 88 4 6? 8 -> cherche
+L4.28 o 69 8 -> que
+L4.29 p k h y 8 -> votre
+L4.30 g? b 8 18 -> bien
+groups 31 | read 19 | probable or part-read 11 | open 1
+signs 137 | in read groups 89 | in probable groups 46 | in open groups 2
+different signs 30 | with a value 29 | sure 18
+read or probable: 30 of 31 groups = 97%; read only: 61%

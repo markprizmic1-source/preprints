@@ -1,0 +1,31 @@
+sign	value	status	seen in
+f	a	sure	bardzo, rady, tak, kochaiacy, pisane
+g	b	sure	bardzo, dobre, bien
+4	c	sure	co, cytryna, zycze, cherche, kochaiacy
+w	d	sure	dobre, bardzo, rady
+8	e	sure	dobre, ktore, elle, ne, que, votre, bien
+1	f	probable	ufac (once)
+6	h	sure	kochaiacy, cherche
+b	i	sure	pisze, bien, dziesz, ci
+23	k	sure	tak, kochaiacy, ktore
+e	l	probable	elle (one word)
+14	l-stroke	probable	slu-chac (once)
+G	m	probable	matki, mozez
+18	n	sure	cytryna, ne, bien
+k	o	sure	co, dobre, bardzo, votre
+45	p	sure	pisze, pisane, pod
+o	q	probable	que (once)
+88	r	sure	bardzo, dobre, cytryna, cherche
+y	r	probable	votre, sercu (second sign for r)
+x	s	sure	dziesz, pisane, sercu
+7	s	probable	pisze (once)
+n	s	probable	nas (once; the same value in Beling's key)
+h	t	sure	cytryna, tak, ktore, votre
+69	u	sure	que, sercu
+p	v	probable	votre (once)
+r	y	sure	cytryna, zycze, rady, kochaiacy
+36	z	sure	bardzo, zycze, pisze, dziesz
+a	e-nasal	probable	pisze, zycze (first person)
+2	a-nasal	sure	cytryna, kochaiacy
+A	?	open	first sign (t would give "Tu")
+9	m	probable	tym (plain 9; m is the value of this sign in Beling's key)

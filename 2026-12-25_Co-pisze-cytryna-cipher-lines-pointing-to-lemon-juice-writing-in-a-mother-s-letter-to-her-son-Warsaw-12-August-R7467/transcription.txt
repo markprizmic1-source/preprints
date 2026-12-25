@@ -1,0 +1,41 @@
+# DECODE R7467, AN Krakow "Krakow_UNK_2", pp. 1211-1213. Image P2 (double page), left page, after the French lines.
+# Version 2, 25 Dec 2026: second transcription, every group seen again at about 4.5x in the browser pane (one reader, two sittings).
+# One line = one group between the writer's slashes. Tokens separated by spaces. A dot the writer put after a number is not copied.
+# Two-digit units (one letter each): 14 18 23 36 45 69 88. Other digits stand alone (4 6 = c h; she writes "4.6." or "46").
+# f = the crossed sign (three shapes: small heavy cross, t-like with a triangle top, tall with a loop; one value).
+# g = 9 with a looped tail (b); G = the ornate form with a double bowl (m); 9 = plain 9 with a straight tail, standing alone (once; m).
+# A = the large first sign of the passage. ? after a token = doubtful sign. [ ] = editorial.
+# L1-L3 = the three cipher lines; L4 = the small line added under a ruled stroke.
+# Changes from version 1: g, G and 9 separated; L2.16 "1 4" taken as the unit 14; L3.22 "24" split into 2 and 4; L2.13 second sign confirmed as b;
+#   L1.02b middle sign confirmed as k; L3.18 a struck sign noted; L3.17 crossed sign confirmed.
+L1.01 A 69
+L1.02 36 f 88             [a dot after 88]
+L1.02b 45 k w             [written above; replaces a struck group "f 3 0"]
+L1.03 h r 9
+L1.04 4 k
+L1.05 45 b 7 36 a
+L1.06 4 r h 88 r 18 2
+L1.07 f 8 f 45 b x f 18 8 [first sign: small heavy cross with a blot]
+L1.08 36 18 f h           [a colon after h]
+L2.09 w 36 b 8 x 36
+L2.10 w k g 88 8
+L2.11 88 f w r
+L2.12 23? h k 88 8?       [first sign written over; the first 8 written over]
+L2.13 4 b
+L2.14 g f 88 w 36 k
+L2.15 36 r 4 36 a
+L2.16 x 14? 69            [the 4 has a curl on top; a colon after]
+L3.17 4 6 f 4             [grey blot over f and the last 4]
+L3.18 G k 36 8 36         [a struck or written-over sign between 8 and 36]
+L3.19 69 1 f 4
+L3.20 x 8 y 4 69
+L3.21 h f 23
+L3.22 23 k 4 6 f b 2 4 r
+L3.23 18 f n
+L3.24 G f h 23 b
+L4.25 8 e e 8
+L4.26 18 8
+L4.27 4 6 8 88 4 6? 8
+L4.28 o 69 8
+L4.29 p k h y 8
+L4.30 g? b 8 18           [more follows under an ink blot]
