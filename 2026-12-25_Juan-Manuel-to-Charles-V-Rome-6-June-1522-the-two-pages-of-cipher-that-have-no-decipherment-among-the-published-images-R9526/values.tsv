@@ -1,0 +1,142 @@
+# code group	value	source	note
+# T = Tomokiyo 2025 (Juan Manuel table); K = CypherSolver KS4 (Sessa key); S = our working key for the Sessa letters of 1523;
+# G = this letter, ff. 147r-147v l. 5 aligned with the chancery decipherment f. 150r; C = context only (NOT counted as read)
+bas	vuestra magestad	T	
+boc	ver	T	
+bog	veni	T	
+bol	vi	T	
+boz	yo	T	
+bun	visorey	T	
+cas	tiene	T	
+cih	su	T	
+cir	tanto	T	
+cob	si	T	
+cor	tener	T	
+cot	todo	T	
+cut	toda	T	
+den	Sena	T	
+det	segun	T	
+dim	se	T	
+doh	saca	T	Tomokiyo: sara
+fa	quiere	T	
+fal	recebi	T	
+gaf	publica	T	
+gap	que	T	
+geg	pudo / pudie	T	Tomokiyo: pudo
+ha	pero	T	
+hag	porque	T	
+hef	por	T	
+hin	poco	T	
+hug	puede	T	
+jap	papa	T	
+jem	ordinari	T	
+jez	para	T	
+jim	os	T	
+jir	paga	T	
+jom	otro	T	
+jum	otra	T	
+ka	le	T	
+kah	mas	T	
+kef	lo	T	
+keg	Luca	T	
+keh	mal	T	
+kuf	luego	T	
+lal	Napoles	T	
+le	me	T	
+ler	no	T	
+li	mi	T	
+lo	mil	T	
+ma	he	T	
+min	Italia	T	
+mus	la	T	
+nab	fue	T	
+naf	Genova	T	
+net	halla	T	
+nin	ha	T	
+nuf	gente	T	
+pic	escrive	T	
+pob	espanol	T	
+pof	exercito	T	
+pus	Florencia	T	
+puz	frances	T	
+qal	enbia	T	
+qat	esto	T	
+qes	es	T	
+qet	esta	T	
+qib	el	T	
+qid	en	T	
+qob	ello	T	
+qus	este	T	
+ram	do	T	
+rap	Duque de Milan	T	
+ric	digo	T	
+rol	dinero	T	
+ror	ducado	T	
+ruc	dicho	T	
+sad	da	T	
+se	crehe	T	Tomokiyo: crehe
+seg	della	T	
+sof	de	T	
+suf	del	T	
+tac	con	T	
+tas	cosa	T	
+var	como	T	
+vim	cierta	T	
+xag	bien	T	
+ya	aleman	T	
+yer	alli	T	
+yul	aquel	T	
+zan	al	T	
+zom	ahunque	T	
+zum	ay	T	
+bad	va	G	f. 147v l. 4 vayan
+bay	ia/ya	G	f. 147r l. 22 devria; l. 24 ya
+coh	santidad	G	f. 147v l. 4 su santidad
+dos	servicio	G	f. 147r l. 3 servicio
+dus	servi	G	f. 147r l. 4 serviran; f. 147v l. 3 servido
+fe	quisie	G	f. 147r l. 10 quisiera
+gab	procura	G	f. 147r l. 24 procurar
+jul	opinion	G	f. 147r l. 21 opinion
+kit	mesmo	G	f. 147r l. 22 assimesmo
+kiz	menester	G	f. 147v l. 1 menester
+nuc	galera	G	f. 147v l. 4 galeras
+pel	hasta	G	f. 147r l. 16 hasta
+vuc	causa	G	f. 147r l. 7 causa; l. 13 causas
+yip	assi	G	f. 147r l. 5, l. 8 assi
+zul	agora	G	f. 147r l. 13 agora (also written zil)
+beq	una	K	
+bla	ir	K	
+cer	ten	K	KS4: ten
+fad	rey	K	
+fed	rey de Francia	K	
+fif	reyno	K	
+gel	qual	K	
+guf	puede	K	
+gul	quando	K	
+mon	justo	K	
+pam	falta	K	
+poz	Francia	K	
+rin	derecho	K	
+sis	despues	K	
+ye	algun	K	
+ban	ciudad	S	van in the 1523 key
+car	tiene / tenga	S	tenga? in the 1523 key
+fop	remedia	S	KS4 fup = remedio
+fu	quien	S	
+gom	quarenta	S	Tomokiyo has gum = quarenta
+hem	pone	S	
+hog	pueda	S	
+kor	menos	S	
+mod	infante	S	Infante [Ferdinand] in the 1523 letters; here mil [mod]s espanoles
+nod	gasto	S	
+zim	aun	S	
+gem	que [which]	C	tiene pensado [gem] gente quiere tener
+gif	pues	C	three places; guf (puede) is a different group
+hiq	preso	C	que alli fue [hiq]; straight-tailed q, not hig = posible
+hit	primero	C	paired with despues
+huc	plaze	C	venir con seguridad a su [huc]r
+jax	persona	C	las [jax]s que v. m. diputare; una [jax] de v. m.
+jun	una	C	en cada [jun] de estas
+koh	manera	C	DECODE 9521 has kuh = manera from its chancery page (Prizmic 2026c); here the group reads koh
+med	tal	C	que assi mesmo son [med]es
+rep	embaxador	C	los [rep]es de v. m.; las personas y [rep]es dichos

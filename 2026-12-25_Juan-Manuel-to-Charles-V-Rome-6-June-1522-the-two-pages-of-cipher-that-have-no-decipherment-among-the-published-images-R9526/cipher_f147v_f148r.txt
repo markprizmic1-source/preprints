@@ -1,0 +1,51 @@
+# DECODE 9526 (RAH Salazar A-24), f. 147v line 5 (end) to line 25, and f. 148r lines 1-26: the cipher with no decipherment among the DECODE images.
+# One reader; second pass at about 1.6 times the size of the images, except f. 148r lines 7-8.
+# abc = code group as read; =x = single sign read as the letter x; a final ? marks an unsure reading;
+# / = the barred stop sign; N = null or filler sign; {word} = word written in clear ({x?} = clear word not read).
+147v.5 =a cih
+147v.6 huc =r / N qet =s nuc =s ler dim net =r =o =n qid kef naf =y =a? =u? =n mus =s
+147v.7 nuf? =s? =q? nab hag ler fe =r =o =n net =r dim qid qob / ler dim mus buc / ha
+147v.8 hef mus =s soc =s gap ka =s nin =n =p =u qat jum =s =v =e =z qes
+147v.9 =y zul ka =s hem =n / dim =r bay boz sof jul gap bas =d =i =e dim =c =a =r
+147v.10 =g =o seg =s =a juz gap yer nab hiq / gap gul sof =t =e =r li =n =a =r =e
+147v.11 sof dus =r jim? {no} {creo} {que} {hara} {falta} {y} {es} {muy} {suficiente?} {hombre?} {para}
+147v.12 {ello} {y} {el} {lo} {hara} {de} {buena} {voluntad} {y} {terna} {causa} {para} {ello}
+147v.13 / hag qib fed ler kef nin sof =r qes =c =a =t =a =r / =y gif hef ler
+147v.14 ka =a boc =r qes =c =a =t =a ram qib fad ram =n =h =e =r =n =a =n ram
+147v.15 dim =o =b =l =i =g =o =a dus =r zan fed kah mon dim =r =a gap cob =r bad
+147v.16 =a bas pam =n ram ka qib fed cob qid ram qib pob N N N N N
+147v.17 N pic? =n le sof naf gap =a vuc suf =s =a =c =o suf =a ban ler
+147v.18 nin =n =a bol ram seg rol jez mus nuf gap nin cob ram nin =r
+147v.19 =t =o keh =o qid qes =p =e =c =i zan det kef nin =z qid sof lal gap
+147v.20 zim pel zul ler nin =n qal ram suf rol suf sof =p =o cob =t =o
+147v.21 sof =s =a =n dim boc? cob ler ci lo ror =s / boz ma =b =u =s =c =a ram
+147v.22 koh sof qal =r ye jim kah zom =s =o =n hin =s =y kuf qes =p =e =r =o
+147v.23 qal =r qib =r qat / =y qid kef sof kah gab =r =a mus =p =r =e dim =n
+147v.24 =c bay suf bun sof yul fif =y qal =r =a =r =e =c =a =u ram zan pof N N
+147v.25 N N N N N {Esta} {cibdad} {e} {tierra} {ha} {estado} {dias} {ha} {e} {agora} {esta} {para} {alterarse?} {cada} {dia} {por} {las} {diferencias} {e} {por} {x?} {govierno?} {que} {ay}
+148r.1 {en} {ella} / =y gul qib jap ler =o bol =e dim fal ram sof bas jum
+148r.2 {buena} {amistad} / cob ler =a =v =e =l? =a =s jim cer ram pel
+148r.3 zul qid dos sof coh ler dim tac gap =g =e kef hog jir =r / N N
+148r.4 N N N N sof se =r qes gap bas cas =p qid =s =a ram gem
+148r.5 nuf fa cor sof qet gap zul dim jir qid min / hag qib fed
+148r.6 gaf {continuament} / cih bog sad qid min / =y sof =s =p =e =d bla
+148r.7 mus nuf dim =r bay tac =b =i sad =r =a kef =s puz qes =a bog =r
+148r.8 / =y =s jim =t =e =n =e =r? =a? qes tas =i? =n tac hef =t =a =b =l jez fu
+148r.9 cas jom =s =n? =?? =i? cob ler nod =s var cas bas / =f =i =g =u =r =a
+148r.10 dim le gap bas ler guf qes =c =u =s =a =r sof jir =r gom lo mod =s
+148r.11 pob qes / =y gap qib bao nin =g =a gap mus jir sof qat =s dim =a
+148r.12 vim =y jem =a var bao =y rip qid min / =y gap mus nuf ya =a
+148r.13 dim sof =v =e jir =r hit hef qib rap gif cir ka =t =o =c =a / =y sis
+148r.14 hef pus keg =y den =y naf / =y sof cut =s mus =s jum =s =b =o =l
+148r.15 =s =a =s gap dim geg =i? =r =e doh =r rol jez qat / kef gap ler dim
+148r.16 hug nin =z =e =r cob =n ye =a =s? =e =g =u =r =i sad =d / sof cot kef gel
+148r.17 sof =v qid cor =c =a =r =g =o =y =c =u =y sad ram kef rep qes sof bas
+148r.18 =y mus =s jax =s gap bas =d =i =p =u =t =a =r =e gap qus =n tac qib rap
+148r.19 =y pus =y naf / hag qid =c =a sad jun sof qet =s dim =r =a kiz beq
+148r.20 jax sof bas / =y =s =o =y sof jul gap tac qib rip dim car ye =a ran =a?
+148r.21 koh hag qib car kor =r qes =p =e =t =o =a poz =y kah =r qes =p =e =t =o
+148r.22 zan mad suf gap cas gif qes his suf mad / =y =a kef =s jom =s
+148r.23 gap yip kit =s =o =n med qes dim sof =v =e nin =z =e =r =a =n sad =r par
+148r.24 rin hag zum xag gap =e le =n sad =r qid mus =f =a =c =u? =l =t =a =d
+148r.25 sof qat =s / cot kef gel guf =n fop =r var ric mus =s jax =s
+148r.26 =y rep qes ruc =s / N N {de} {Roma} {vi} {de} {Junio} {de} {xxii}

@@ -1,0 +1,24 @@
+transcription lines: 47 | lines with cipher: 45
+tokens: 772
+code groups: 442
+single signs: 330
+nulls: 22
+stop signs: 28
+clear words read: 55
+clear words unsure: 5
+groups read: 409
+signs read: 315
+groups unsure: 4
+signs unsure: 15
+groups context only: 16
+groups open: 13
+groups read by source: {'G': 23, 'K': 23, 'S': 12, 'T': 351}
+read: 724 of 772 = 93.8%
+not counted as read: 48 = 19 unsure + 16 context only + 13 open
+read or valued from context: 740 of 772 = 95.9%
+open: {'buc': 1, 'soc': 1, 'juz': 1, 'ci': 1, 'bao': 2, 'rip': 2, 'ran': 1, 'mad': 2, 'his': 1, 'par': 1} | different: 10
+context only: {'huc': 1, 'hiq': 1, 'gif': 3, 'koh': 2, 'gem': 1, 'hit': 1, 'rep': 2, 'jax': 3, 'jun': 1, 'med': 1} | different: 10
+unsure groups: ['nuf?', 'jim?', 'pic?', 'boc?']
+different code groups: 149
+values used, by source: {'C': 10, 'G': 15, 'K': 15, 'S': 11, 'T': 88} | total 139
+words in the chancery text as read (without the heading): 343
