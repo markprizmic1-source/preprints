@@ -1,0 +1,18 @@
+# R5545 (ASMi, Carteggio Visconteo-Sforzesco, cart. 1598 no. 71): sign table of reading v1, 25 December 2026
+# One token per label of the transcription: label=value.
+#   label  = the sign as named in transcription.txt (labels are described at the head of that file)
+#   value  = the value of that sign on the key sheet DECODE R5330; [..] is a word sign or a name sign
+#   ~      = the label is part of the sign before it, or is not on the leaf (not counted as a sign)
+#   0      = a null
+#   ?      = the value is on the sheet, but the word it makes is not settled ("unsure")
+# The name sign at the end of line 10 is not in transcription.txt (v2); it was added on the reading pass.
+1: ã=el 4o=[CONTE_DURBINO] ñ=m a=ep b-=ar rz=e #=h bu=ab m=i BB=ap dE=oc #=h b+=au dU=og o-o=l yn=i be=ad a-=ep bi=as pi=s b-=ar a-=ep oo=iu 7=~ gA=ul v=t -1=r ±=a a°=et ñ=m DD=on pi=s v=t -1=r pi=a gI=un ba=ag yn=r BB=an ‡=d au=eg ã=el dd3=os n=i be=ad ã=el r+=s h=u dd3=os v=t bb°=at uu=o
+2: a°=et r=c yn=r ao=ed ii=o -o+=[che] -o=[qua] h=n ‡=d dA=ob am=en au=eg ofo=l n=i bo=ac be=ad as=es pi=s ã=el bo=ac dd=om d'=od ctop=it be=ad a-=ep bi=as r+=s b-=ar #=e t:=l h=u cto=ig oo=l cti=im a°=et ax=er n=i be=ad ã=el ao=ed cp=if c=ic gA=ul v=t T=a bi=as pi=s ‡=~ ±=a yn=i gI=un o-=d ao=ed ga=ub ctop=it
+3: ii=o -o+=[che] d=[S.V.]? be=~ t:=[non] h=u am=en T=g TT=a be=ad L=h b+=au a-=er au=ef bo=ac v=t uu=o t-=[que] o=~ pi=s v=t bi=as 7=p as=es ±=a oo=in ‡=d b-=ar h=n ii=o a°=et pi=s ã=el bi=as cto=ig h=n d=or n=i b+=au dd3=os v=t -1=r bb=an DD=on r=c yn=r as=es o7=c yn=e t-=[que] o=~ pi=s v=t au=eg am=en v=t as=es h=n? #=e?
+4: 7=p a-=er o-o=l b+=au m=i be=ad am=em bb=an ‡=d b-=ar h=n au=ed? ã=el yn=e? B=al v=t -1=r #=e r-=c DD=on gI=un TT=a -o=[qua] h=n v=t ctop=it be=ad ai=ef bb=an v=t yn=i dz=op a-=er t:=l b+=au n=i be=ad ai=ef b-=ar r=c? yn=i? #=e? b+=au a-=er #=e ã=el ñ=m d'=od d'=od ai=ef bpi=ar #=e
+5: gI=un bo=ac dd=om o'=p ba=ag h=n n=i TT=a BB=ap yn=r as=es pi=s uu=o be=ad t-=[que] o=~ pi=s v=t ar=eu dd3=os v=t -1=r au=eg am=en v=t w=e t-=[que] o=~ pi=s v=t uu=o p-=[CONTE_JACOPO] dU=og? v=t? au=eg? h=n? ct=ir? bo=ac n=i uu=o -o+=[che] oto=l? h=u? d=ol? TT=a? o=0 oo=in v=t am=en ‡=d uu=o -o+=[che] B=al r-=c gI=un
+6: ctp=i? yn=d? t-=[que] o=~ pi=s v=t #=e -o=[qua] ‡=d -1=r a-=e? ctx=in? bo=ac? as=es o7=c #=e n=i? -o+=[che] pi=s v=t bb=an dz=op a-=er t-=[que] o=~ r+=s ^=t ae=ec bi=as v=t ã=el #=e h7=[come] #=e ã=el 7=p b-=ar ñ=m as=es bb=an uu=o -o+=[che] +=f uu=o B=al ^=t yn=r ar=eu d=ol v=t ai=e? B=al? cto=ig? oo=in?
+7: n=i? d'=od? ã=el ctx=s cto=ig h=n d=or ñ=m #=e a-=er B=al s=x bb=an ‡=d yn=r ii=o a°=et v=t b-=ar ^=t ba=ag oo=l n=i bo=ac? DD=on? v=t? #=e? ‡=d? h=u au=eg h=n b-=ar n=i bb=an d+=ou d=ol gI=un v=t a-=er n=i ‡=d B=al r-=c bb=an v=t d'=od yn=e -o=[qua] ñ=m be=ad c=ic DD=on uu=o -o+=[che]
+8: t:=[non] h=u d''=og o-o=l n=i DD=on ii=o as=es pi=s a-=er ae=ec d=ol pp=[PAPA] h=n ae=ec d=ol 4o=[CONTE_DURBINO] a°=et n=i b'=am pi=s au=eg o-o=l oo=iu 7=~ d=ol as=es r+=s a-=er d'=od DD=on b-=ar yn=e gI=un bo=ac ctop=it BB=ap a-=er gI=un uu=o a°=et t-=[que] o=~ pi=s v=t dz=op a-=er -o+=[che] ‡=d B=al r-=c bb=an v=t
+9: d'=od ã=el o-o=l bi=as cp=if bo=ac v=t BB=ap dE=oc L=h #=e pi=s? cti=im? bi=as? v=t cti=im be=ad ã=el au=eg am=en v=t ao=ed as=es pi=s uu=o pp=[PAPA] a°=et 4o=[CONTE_DURBINO] oo=in v=t am=en ‡=d uu=o bb=an r-=c d'=or TT=a -o+=[che] pi=s ã=el 7=p yn=r ai=ef bb°=at dd3=os cto=ig h=n d=or ñ=m #=e a-=er
+10: B=al r+=e s=x bb=an o-=d yn=r ii=o L=h b+=au as=es pi=s yn=e ã=el ñ=m d'=od d'=od as=es h=u n=i b-=ar yn=e B=al b'=am ba=ag n=i d=or a-=ep b-=ar v=t ao=ed ã=el bo=ac dd=om 7=p ba=ag h=n yn=i be=ad ã=el p-=[CONTE_JACOPO]

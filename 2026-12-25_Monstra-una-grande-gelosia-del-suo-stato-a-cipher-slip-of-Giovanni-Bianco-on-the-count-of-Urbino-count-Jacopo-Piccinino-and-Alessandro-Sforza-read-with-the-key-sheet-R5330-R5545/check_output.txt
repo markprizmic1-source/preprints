@@ -1,0 +1,33 @@
+line labels signs unsure stream
+1 52 51 0 el [CONTE_DURBINO] meparehabiapochauogliadepassarepiuultraetmonstraunagrandegelosiadelsuostato
+2 55 54 0 etcredo [che]  [qua] ndobenegliacadesselacomoditadepassareluiglimeteriadeledificultaassaiundedubit
+3 59 56 3 o [che]  [S.V.]?  [non] uengaadhauerefacto [que] staspesaindarnoetselasignoriauostranoncresce [que] stegentesn?e?
+4 52 52 5 perlauiademandarned?ele?altreconuna [qua] ntitadefantioperlauiadefarc?i?e?auereelmododefare
+5 55 53 9 unacompagniaapressoad [que] steuostregente [que] sto [CONTE_JACOPO] og?t?eg?n?ir?acio [che] l?u?ol?a?intendo [che] alcun
+6 54 52 10 i?d? [que] ste [qua] dre?in?ac?escei? [che] stanoper [que] stecastele [come] eelparmesano [che] foaltreuolte?al?ig?in?
+7 54 54 7 i?od?elsignormeeralxandroettartagliac?on?t?e?d?uegnarianouolunteridalcantode [qua] madicono [che] 
+8 53 51 0  [non] uoglionoesserecol [PAPA] necol [CONTE_DURBINO] etiamsegliuolesserodonareunacitaperunoet [que] stoper [che] dalcant
+9 51 51 3 odellasifactapoches?im?as?timadelegentedesso [PAPA] et [CONTE_DURBINO] intendoancora [che] selprefatosignormeer
+10 40 40 0 alexandrohauesseelmododesuiarealamagiorepartedelacompagniadel [CONTE_JACOPO] 
+
+labels 525; signs 514; unsure 37; read 477 of 514 = 92.8%
+nulls 1; word and name signs 31: [CONTE_DURBINO] x3, [CONTE_JACOPO] x2, [PAPA] x2, [S.V.] x1, [che] x9, [come] x1, [non] x2, [qua] x4, [que] x7
+labels in use 88; different values 74
+labels that carry more than one value (one label for signs the key keeps apart): 16
+  yn (20): d e i r
+  pi (20): a s
+  h (20): n u
+  a- (17): e ep er
+  # (16): e h
+  d (11): [S.V.] ol or
+  au (10): ed ef eg
+  d' (10): od or
+  oo (8): in iu l
+  am (8): em en
+  BB (5): an ap
+  r+ (5): e s
+  ai (5): e ef
+  t: (4): [non] l
+  T (2): a g
+  ctx (2): in s
+signs under such labels: 163 of 514

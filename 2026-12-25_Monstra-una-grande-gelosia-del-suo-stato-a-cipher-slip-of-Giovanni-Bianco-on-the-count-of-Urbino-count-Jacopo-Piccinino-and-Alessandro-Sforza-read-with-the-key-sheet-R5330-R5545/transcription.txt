@@ -1,0 +1,26 @@
+# R5545 (ASMi, Carteggio Visconteo-Sforzesco, cart. 1598 no. 71, "Jo. Blanchus"), transcription v2, 25 December 2026
+# Made from the DECODE image (1861 x 1238 px) in strips at 2.5x, four strips a line, before the key was found.
+# 10 cipher lines, 524 labels, 88 forms. One label = one base letter with its mark or attached letter.
+# The image is small (a text line is about 30 px high), so marks above letters are the least sure part. One reader; not checked by a second.
+# After the last sign the text goes on in clear: "... vostra S. e sapientissima et sa quello ha ad fare ..."
+#
+# Labels
+#  a family: a plain | ã arc above | a- dash after | a° raised o | am raised wavy m | au a + two minims | ai a + one minim | ao | ae | as a + long s | ar raised small r or v | ax struck through
+#  b family: b- | b+ crossed dash | bi b + dash + minim | bo be ba bu | bb | bb° | BB bb under a bar | B single b with a bar or cross over it | b' tick above | bpi raised pi
+#  d family: d round d alone | d' tick | d'' two ticks | dA dE dU raised letter | d+ | dd | DD dd under a bar | dd3 | dz
+#  g: gA gI = g under a bar with raised a or a tall i | ga
+#  ct group (c + t ligature): ct | cto raised o | ctop raised o and end loop | ctp end loop | cti tick above | ctx blotted | cp c + loop | c
+#  small signs: v | pi | w (w-shaped pi) | uu two minims on a bar | ii two minims | # double-crossed pair | ‡ upright with two bars | TT T with two bars | T | -1 dash + upright | + | ± | ^ caret | 7 | h7
+#  o group: o | oo lying 8 | o-o dumbbell | -o | -o+ | o- | o7 | o' | oto | ofo
+#  others: h h with a tail | n two-hump wave | m three-hump wave | ñ wave under an arc | yn r-shape with a long tail and wave | r | r- | r+ | rz | t- | t: | L square L | 4o | pp | p- | s long s
+#
+1: ã 4o ñ a b- rz # bu m BB dE # b+ dU o-o yn be a- bi pi b- a- oo 7 gA v -1 ± a° ñ DD pi v -1 pi gI ba yn BB ‡ au ã dd3 n be ã r+ h dd3 v bb° uu
+2: a° r yn ao ii -o+ -o h ‡ dA am au ofo n bo be as pi ã bo dd d' ctop be a- bi r+ b- # t: h cto oo cti a° ax n be ã ao cp c gA v T bi pi ‡ ± yn gI o- ao ga ctop
+3: ii -o+ d be t: h am T TT be L b+ a- au bo v uu t- o pi v bi 7 as ± oo ‡ b- h ii a° pi ã bi cto h d n b+ dd3 v -1 bb DD r yn as o7 yn t- o pi v au am v as h #
+4: 7 a- o-o b+ m be am bb ‡ b- h au ã yn B v -1 # r- DD gI TT -o h v ctop be ai bb v yn dz a- t: b+ n be ai b- r yn # b+ a- # ã ñ d' d' ai bpi #
+5: gI bo dd o' ba h n TT BB yn as pi uu be t- o pi v ar dd3 v -1 au am v w t- o pi v uu p- dU v au h ct bo n uu -o+ oto h d TT o oo v am ‡ uu -o+ B r- gI
+6: ctp yn t- o pi v # -o ‡ -1 a- ctx bo as o7 # n -o+ pi v bb dz a- t- o r+ ^ ae bi v ã # h7 # ã 7 b- ñ as bb uu -o+ + uu B ^ yn ar d v ai B cto oo
+7: n d' ã ctx cto h d ñ # a- B s bb ‡ yn ii a° v b- ^ ba oo n bo DD v # ‡ h au h b- n bb d+ d gI v a- n ‡ B r- bb v d' yn -o ñ be c DD uu -o+
+8: t: h d'' o-o n DD ii as pi a- ae d pp h ae d 4o a° n b' pi au o-o oo 7 d as r+ a- d' DD b- yn gI bo ctop BB a- gI uu a° t- o pi v dz a- -o+ ‡ B r- bb v
+9: d' ã o-o bi cp bo v BB dE L # pi cti bi v cti be ã au am v ao as pi uu pp a° 4o oo v am ‡ uu bb r- d' TT -o+ pi ã 7 yn ai bb° dd3 cto h d ñ # a-
+10: B r+ s bb o- yn ii L b+ as pi yn ã ñ d' d' as h n b- yn B b' ba n d a- b- v ao ã bo dd 7 ba h yn be ã
