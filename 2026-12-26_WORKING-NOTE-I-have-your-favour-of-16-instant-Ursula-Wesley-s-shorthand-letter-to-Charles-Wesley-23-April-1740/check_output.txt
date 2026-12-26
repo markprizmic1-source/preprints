@@ -1,0 +1,4 @@
+front {'signs': 118, 'two agree': 53, 'two firm': 24, 'longhand or figures': 8}
+back {'signs': 113, 'two agree': 52, 'two firm': 20, 'longhand or figures': 2}
+both {'signs': 231, 'two agree': 105, 'two firm': 44, 'longhand or figures': 10}
+two firm 19%, two agree 45%

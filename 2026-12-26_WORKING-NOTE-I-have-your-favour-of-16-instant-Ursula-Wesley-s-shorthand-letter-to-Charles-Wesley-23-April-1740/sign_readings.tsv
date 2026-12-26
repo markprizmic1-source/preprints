@@ -1,0 +1,733 @@
+leaf	line	x	reading_no	shape	value	status
+front	L1	577	1	L (upright + foot to right)	I	tentative
+front	L1	705	1	small h-shape; above it a V with short left arm and long hairline right arm	have (h-a-v)	tentative
+front	L1	785	1	heavy comma-like blob with faint long tail down-left, in fold damage	you / your	tentative
+front	L1	877	1	"7": short flat top, slanted stem	not	tentative
+front	L1	975	1	upright "7" with long top (f); above-left a mark like "u" + "v" + long hairline to right	f-a-[..]	tentative
+front	L1	1155	1	numerals "16"	16	firm
+front	L1	1335	1	horizontal stroke crossed by a loop on a long slanted stem (like the rho-on-stem of 3.1), with an arc and "7" above right	[ ]	unread
+front	L1	1490	1	"7" with tittle at right end of top, cross-bar on stem, foot curling left	from	tentative
+front	L1	1630	1	"/\" (thin up, heavy down), second smaller peak, long hairline to right	[ ]	unread
+front	L1	1770	1	heavy "\" with tittle upper right	me	firm
+front	L1	1905	1	L	I / by	tentative
+front	L1	2020	1	open c-like loop running into a heavy "8"/yogh with closed lower loop and short tail right	[ ]	unread
+front	L1	2155	1	longhand "Jo" (long J, small o)	Jo	firm
+front	L1	2295	1	heavy short hook + small loop with tail below ("4"+rho)	[ ]	unread
+front	L1	2430	1	heavy "u" then small peak	[ ]	unread
+front	L1	2525	1	flat top stroke then large bowl down-left ("5" without upright), tittle upper right at 2580	because?	tentative
+front	L1	2655	1	thin "/"	that	tentative
+front	L1	2715	1	two tittles on the base line	I / stop	tentative
+front	L1	2775	1	closed triangle/"a"-like shape, blotted	[ ]	unread
+front	L1	2855	1	heavy short "\" joined to tall h/K-like form, set high	[ ]	unread
+front	L1	2932	1	heavy upright "1"	but	tentative
+front	L1	3017	1	small h-shape with L/V mark above	have	tentative
+front	L2	265	1	"7" flat top, slanted stem, hairline off the stem	not	tentative
+front	L2	390	1	small ring with thick tail curving down-right	his	tentative
+front	L2	522	1	tall thin "/" and a separate heavy "\" set against its upper-middle right	time / them	tentative
+front	L2	670	1	horizontal dash	and	firm
+front	L2	782	1	delta: loop at lower left, thin ascender leaning right, small cross-tick	we	tentative
+front	L2	900	1	heavy short "\" + thin up-right arm with tiny cross at end (V)	v[..] (ever / very?)	tentative
+front	L2	1022	1	h-shape with tittle upper right	he	tentative
+front	L2	1120	1	d-like: open loop lower left, tall straight heavy stem	at	tentative
+front	L2	1180	1	heavy "4"-hook with long thin tail down-left	g.. (God / go / give)	tentative
+front	L2	1312	1	heavy "\" with tittle upper right	me	firm
+front	L2	1422	1	lightning/5-shape: short hook, zig, long tail	because?	tentative
+front	L2	1542	1	h-shape with tittle upper right	he	tentative
+front	L2	1642	1	h-shape with a detached "?"-like hook above	had	tentative
+front	L2	1742	1	"U" cup	l.. (Lord / will / all)	tentative
+front	L2	1827	1	heavy short "\" then long curved tail down-left ending in a small hook	you	tentative
+front	L2	1922	1	heavy "\" with tittle upper right	me	firm
+front	L2	2087	1	thin lead-in up from lower left, heavy flat top, heavy downstroke at right; at upper right "v--" (hook + long hairline)	[G]	unread
+front	L2	2220	1	dash, with a heavy descender from its right end	and (or not)	tentative
+front	L2	2310	1	"w"/omega-like double cup	now	tentative
+front	L2	2400	1	tittle, low	I / stop	tentative
+front	L2	2480	1	thin "/"	that	tentative
+front	L2	2520	1	tittle at lower right of 2.21	I	tentative
+front	L2	2630	1	longhand "Mr" (superscript r)	Mr	firm
+front	L2	2795	1	longhand name: looped T (or F), i, tall l (or t), z/y	Til[z?] (Tilly? Fitz?)	tentative
+front	L2	2945	1	heavy downstroke with small hook at top right	or?	tentative
+front	L2	2987	1	superscript "uu"/w-like pair above 2.25, at the tear	[ ]	unread
+front	L3	275	1	ring at top of a long slanted stem (rho)	s.. (these / st..)	tentative
+front	L3	410	1	heavy y with long tail	you	firm
+front	L3	492	1	thin "/"	that	firm
+front	L3	622	1	heavy "1" with dash at upper right	been (b-e-n)	tentative
+front	L3	782	1	heavy slanted "7" with a detached dot under the stem; at upper right a squiggle (stroke, cup, heavy y-like tail)	[G']	unread
+front	L3	905	1	tittle, high, before 3.7	[ ]	unread
+front	L3	945	1	d-like: thin open loop, tall straight heavy stem	at	tentative
+front	L3	1012	1	h-shape, no tittle	have	tentative
+front	L3	1130	1	thin slanted stem up, heavy flat top to right (Gamma)	care?	tentative
+front	L3	1202	1	long thin slash with small heavy hook at top right	or	tentative
+front	L3	1287	1	delta with "v--" (longhand-style r) at upper right	were? (we + r)	tentative
+front	L3	1470	1	"2"	to	firm
+front	L3	1580	1	"9" with tittle above, on a heavy stem	our?	tentative
+front	L3	1615	1	short slash right of the stem of 3.13	[ ]	unread
+front	L3	1637	1	small circle at the foot	with? / he?	tentative
+front	L3	1725	1	small h-shape with tittle upper right	he	tentative
+front	L3	1832	1	small h-shape (tittle upper left) with small circle at upper right	hath?	tentative
+front	L3	1990	1	heavy "1" with dash at upper right	been	tentative
+front	L3	2112	1	dash	and	firm
+front	L3	2177	1	thin "/"	that	firm
+front	L3	2320	1	c-like top, zigzag, long tail with cross-tick	[ ]	unread
+front	L3	2400	1	tittle, mid	I / stop	tentative
+front	L3	2527	1	"?"-hook over a cup, joined by a bar to a "7" with hooked foot	[ ]	unread
+front	L3	2662	1	long "/" with small hook at top	so / that	tentative
+front	L3	2750	1	h-shape with tittle at mid/lower right	he?	tentative
+front	L3	2900	1	reversed-c curl with small circle at upper right	death? (d-e-th)	tentative
+front	L3	2980	1	long "/"	that	firm
+front	L3	3047	1	"2"	to	firm
+front	L4	290	1	faint longhand "m"-minims with superscript hook	Mr	tentative
+front	L4	460	1	longhand looped "J" with long descender, then a heavy point	J.	tentative
+front	L4	860	1	struck-through longhand word, about 10-11 letters, ruled through	[deleted]	unread
+front	L4	1242	1	"4"-like form with heavy right upright, short bar at upper right	g-[a/e]-n (again? gone?)	tentative
+front	L4	1372	1	"2" with rounded hooked top	to	tentative
+front	L4	1440	1	closed "9" head with long straight tail	our	tentative
+front	L4	1500	1	heavy tittle, high	[ ]	unread
+front	L4	1547	1	two short upright strokes, tittle under the first	[ ]	unread
+front	L4	1675	1	"?": hook over a dot	hope	tentative
+front	L4	1787	1	L	I / by	tentative
+front	L4	1910	1	hook + crossed strokes on the tear	[ ]	unread
+front	L4	2052	1	long dash with short down-hook at right end	not / and	tentative
+front	L4	2162	1	tittle, then "^" (thin left leg, heavy right leg, joined at apex)	a	tentative
+front	L4	2277	1	smudged peak with tittle	[ ]	unread
+front	L4	2417	1	reversed-c curl (as in 3.26)	do	tentative
+front	L4	2492	1	two small h-like forms, tittle after	[ ]	unread
+front	L4	2570	1	heavy tittle	I / stop	tentative
+front	L4	2620	1	"/" with heavy head	that	tentative
+front	L4	2690	1	L with long foot	I / by	tentative
+front	L4	2990	1	remnants on a projecting tab: heavy "7", smudge, slash with hook	[ ]	unread
+front	S1	305	1	gamma-like: two arms crossing into a lower loop	thy?	tentative
+front	S1	455	1	thin lead-in stroke, then omega-like double cup	now	tentative
+front	S1	640	1	"2"	to	tentative
+front	S1	710	1	tittle	I / stop	tentative
+front	S1	730	1	superscript "kn"/H-like mark	[ ]	unread
+front	S2	320	1	lead-in, then stacked zigzags with blot	[ ]	unread
+front	S2	462	1	5/lightning form with long tail	because?	tentative
+front	S2	610	1	reversed-c curl	do?	tentative
+front	S2	685	1	5/lightning form with long tail, tittle upper right	[ ]	unread
+front	S3	305	1	short hooked stroke, tittle after (370)	[ ]	unread
+front	S3	347	1	small cup set between the lines	[ ]	unread
+front	S3	497	1	blot followed by two linked small loops	good	tentative
+front	S3	650	1	"7" with hairline to the right from the stem	[G]	unread
+front	S4	307	1	"/" with tittle at right	that I	tentative
+front	S4	437	1	heavy "\" with tittle upper right	me	firm
+front	S4	590	1	cup with long line rising to upper right	there	tentative
+front	S4	715	1	ring with heavy tail, then large crossed strokes, at the tear	[ ]	unread
+front	S5	295	1	heavy small oval	[ ]	unread
+front	S5	335	1	three points in a triangle	(full stop)	tentative
+front	S5	385	1	heavy "1"	but / 1	tentative
+front	S5	437	1	open circle	with / 0	tentative
+front	S5	502	1	small arc, raised	[ ]	unread
+front	S5	635	1	longhand "Bro" with flourished B	Bro[ther]	firm
+front	S6	257	1	delta, curved stem	we	tentative
+front	S6	332	1	small h with tail to right, raised	have	tentative
+front	S6	442	1	heavy y, long tail	you	firm
+front	S6	610	1	"rc"-like letters with a large looped superscript d	rec'd?	tentative
+front	S6	755	1	long slash with cross-tick, at the tear	[ ]	unread
+front	S7	270	1	tall open arc "("	if	tentative
+front	S7	317	1	small cup above right of S7.1	[ ]	unread
+front	S7	430	1	small ring with long horizontal tail to right	p..	tentative
+front	S7	630	1	longhand "Mrs" (superscript rs)	Mrs	firm
+front	S7	760	1	longhand capital, looped, at the tear	B[..]?	tentative
+front	S8	280	1	heavy "/"	that	tentative
+front	S8	405	1	lead-in + heavy hooked downstroke, V with long arm at upper right	[G]	unread
+front	S8	640	1	heavily blotted and ruled-through writing	[deleted]	unread
+front	S9	290	1	filled ring on thin slanted stem	s..	tentative
+front	S9	420	1	flat top, heavy stem, thin arm up-right	[G]	unread
+front	S9	562	1	heavy "\" with tittle upper right	me	firm
+front	S9	715	1	f ("7" with long top) with a small bar-and-hook at mid right, at the tear	f-i-n[d]?	tentative
+front	S10	1260	1	tops of strokes at the bottom edge	[ ]	unread
+front	L1	572	2	upright stroke with flat foot to the right, L-form	I	tentative
+front	L1	665	2	h-form (stroke, short link, short drop) with an open V, long right arm, set above	have	firm
+front	L1	780	2	thick short left arm and long left-slanting stem in the crease, small branch near the foot	your	tentative
+front	L1	905	2	7-form with slanting stem; above right a joined pair of angles with a long tail	f–v(?)r	tentative
+front	L1	1050	2	7-form with near-upright stem	f / of	tentative
+front	L1	1160	2	figures 1 and 6	16	firm
+front	L1	1335	2	bar and descending stem crossing in a loop to the right; above it a dip-and-hook stroke	Ap(ri)l	tentative
+front	L1	1500	2	bar to the right, stem down, small loop curling left at the foot, faint cross-hair	?	unread
+front	L1	1610	2	entry upstroke, thick down, link right, short drop, very long rising tail	?	unread
+front	L1	1785	2	thick back-slanting stroke with a dot above right	me	firm
+front	L1	1905	2	upright stroke, long flat foot	in	tentative
+front	L1	2040	2	rise, thick fall, joined to a stem with loop at foot left	?	unread
+front	L1	2180	2	tall J with open head loop, long slanting stem, joined small o	Jo	firm
+front	L1	2300	2	rounded cup ending in a stem with loop to the right	us	tentative
+front	L1	2430	2	thick drop, small foot, rise, thin back-slanting fall	?	unread
+front	L1	2530	2	bar turning down into a left-curving hook, dot above right	nd+vowel	unread
+front	L1	2675	2	long forward slope with a dot at its foot, right	to	tentative
+front	L1	2820	2	triangular loop; above right a thick drop linked to an R-like or n+7 group, thick stroke below	?	unread
+front	L1	2935	2	thick short upright	but	firm
+front	L1	3010	2	h-form with an open V, long right arm, above	have	firm
+front	L2	280	2	7-form with a hairline branch rising from near the foot	from	tentative
+front	L2	390	2	small closed loop, heavy S-like tail falling right	those	tentative
+front	L2	515	2	forward slope, then a thick back-slanting stroke starting beside its lower middle	time	tentative
+front	L2	670	2	long level bar	and	firm
+front	L2	790	2	loop at left, stem up, arch to the right; crease and stain below	?	unread
+front	L2	915	2	thick drop and rising arm with blob; above right a crossed loop with bar	?	unread
+front	L2	1020	2	h-form with a dot above right	he	firm
+front	L2	1125	2	upright-slanting stem crossing a loop at foot left	we	tentative
+front	L2	1190	2	small cup, link, long left-falling stem (4-form)	g	unread
+front	L2	1310	2	thick back-slanting stroke with a dot above right	me	firm
+front	L2	1435	2	slope down, link right, slope down (N-form, open)	?	unread
+front	L2	1550	2	h-form with a dot above right	he	firm
+front	L2	1650	2	h-form with a hooked right-hand curve above	had	firm
+front	L2	1740	2	narrow cup, open above	l	unread
+front	L2	1830	2	thick back-slope, link, long left-curving fall with a knob	?	unread
+front	L2	1940	2	thick back-slanting stroke with a dot to the right at middle height	my	tentative
+front	L2	2090	2	rise, thick bar, 7-stem; above right a small thick drop with long tail	a–?(e)r	unread
+front	L2	2300	2	slanting 7-form, then a drop linked to a cup, dot at right low	nt–rl–.	tentative
+front	L2	2485	2	long forward slope with a dot at its foot, right	to	tentative
+front	L2	2645	2	three-stroke M with superscript r	Mr	firm
+front	L2	2820	2	large F, i with dot, t, z	Fitz	firm
+front	L2	2985	2	short hooked C-like stem; above right two linked drops with a tail	?	unread
+front	L3	275	2	slanting stem with small closed loop at the head, right	these	tentative
+front	L3	400	2	two-armed y, left arm thick	you	firm
+front	L3	495	2	long forward slope	that	tentative
+front	L3	610	2	upright with entry stroke, then a level bar to the right near its upper part	been	tentative
+front	L3	790	2	7-form with a point at the foot; above right an upright and an arched hook	?	unread
+front	L3	965	2	dot at upper left, then stem crossing a loop at foot left	we	tentative
+front	L3	1020	2	h-form, no dot	have	tentative
+front	L3	1120	2	thin slope up, then thick bar right	were	tentative
+front	L3	1210	2	long curved slope with a small r at the head	tr–	unread
+front	L3	1315	2	stem crossing a loop at foot left; above right a thick drop with long tail	?	unread
+front	L3	1470	2	small flag, slanting drop, flat foot	to	tentative
+front	L3	1595	2	tall open loop on a short stem, then a short slope and a small o low right	qu–t–th	unread
+front	L3	1730	2	h-form with a dot above right	he	firm
+front	L3	1840	2	h-form with a small closed ring above	hath	firm
+front	L3	1975	2	upright with entry stroke, then a level bar to the right at middle height	been	tentative
+front	L3	2125	2	level bar	and	firm
+front	L3	2180	2	long forward slope	that	tentative
+front	L3	2325	2	C-curve linked to a zigzag, dot at lower right	?	unread
+front	L3	2525	2	right-hand curve above; below it a drop, long bar, and hooked stem	?	unread
+front	L3	2675	2	shallow left-curving slope with hooked head	do	tentative
+front	L3	2750	2	drop, rise, drop, cup, dot at right low	?	unread
+front	L3	2895	2	hooked right-hand curve with a small ring above right	doth	tentative
+front	L3	2975	2	long forward slope	that	tentative
+front	L3	3045	2	small flag, slanting drop, short flat foot	to	tentative
+front	L4	300	2	three-stroke m with superscript r	Mr	firm
+front	L4	450	2	tall J with head loop, then a point	J.	firm
+front	L4	565	2	upright	but	tentative
+front	L4	680	2	looped scribble over earlier signs	?	unread
+front	L4	840	2	looped scribble over earlier signs, in the crease	?	unread
+front	L4	1040	2	looped scribble over earlier signs, superscript drop with tail	?	unread
+front	L4	1220	2	end of the scribble over an h-form with a dot above right	he	tentative
+front	L4	1410	2	right-hand curve with foot, linked to a small cup and falling stem, dot above right	?	unread
+front	L4	1525	2	forward slope with a dot at its foot	to	tentative
+front	L4	1555	2	short forward slope	the / that	tentative
+front	L4	1685	2	broad right-hand curve with a dot below	do	tentative
+front	L4	1785	2	upright, flat foot on the tear	I	tentative
+front	L4	1890	2	right-hand curve, foot lost	?	unread
+front	L4	1955	2	short crossed strokes	?	unread
+front	L4	2050	2	long bar turning down, foot lost	not	unread
+front	L4	2165	2	sharp caret	a	firm
+front	L4	2290	2	faint curve and drop	?	unread
+front	L4	2415	2	right-hand curve	d	unread
+front	L4	2495	2	h-form linked to a hook, dot above right	?	unread
+front	L4	2640	2	forward slope, then an angle with long right arm, above right	t–v	unread
+front	L4	2920	2	7-form	not	unread
+front	L4	2975	2	top of a lost sign	?	unread
+front	L4	3070	2	slope at the corner	?	unread
+front	S1	295	2	y with a curled foot to the right	your	tentative
+front	S1	475	2	slope up, drop, cup ending in an open loop, dot at right low	?	unread
+front	S1	675	2	2-form with a low foot; above right two linked drops	?	unread
+front	S2	320	2	h-form over a second sign, crossed by a blot	?	unread
+front	S2	460	2	small cup, link, long left-falling stem (4-form)	God	tentative
+front	S2	670	2	right-hand curve, then a cup and zigzag falling left, dot above right	?	unread
+front	S3	325	2	h-form with a narrow cup above, dot at right low	hall	unread
+front	S3	500	2	blotted ring group ending in a small o	?	unread
+front	S3	650	2	7-form with a branch rising from the stem to the right	from	tentative
+front	S4	310	2	forward slope with a dot at its foot, right	to	tentative
+front	S4	445	2	back-slanting stroke with a dot above right	me	firm
+front	S4	560	2	broad cup rising into a long right arm	let	tentative
+front	S4	690	2	small tilde-form	it	tentative
+front	S4	730	2	long forward slope with a branch to the right	?	unread
+front	S5	285	2	narrow closed ring	with	tentative
+front	S5	340	2	three points in a triangle	(full stop)	tentative
+front	S5	390	2	upright	but	tentative
+front	S5	480	2	small ring with a hooked right-hand curve above right	?	unread
+front	S5	630	2	large B, r, o	Bro	firm
+front	S5	765	2	short slope at the edge	?	unread
+front	S6	300	2	loop at left, stem up, arch to the right; above right two linked angles with a tail	?	unread
+front	S6	435	2	small thick back-slope and long forward slope	you	tentative
+front	S6	605	2	drop, link, C-curve; above right a large arch ending in a loop	?	unread
+front	S6	755	2	forward slope and traces at the edge	?	unread
+front	S7	285	2	C-curve with a small cup above right	?	unread
+front	S7	425	2	small loop running into a level bar	?	unread
+front	S7	645	2	three-stroke M with superscript rs	Mrs	firm
+front	S7	765	2	large open loop, then a separate falling stem	?	unread
+front	S8	285	2	thick forward slope	that	tentative
+front	S8	395	2	entry stroke and curved upright; above right an angle with long right arm	?	unread
+front	S8	640	2	three or more signs struck through and blotted	?	unread
+front	S9	300	2	slanting stem with a blotted loop at the head	these	tentative
+front	S9	440	2	7-form with a branch rising from the foot	from	tentative
+front	S9	565	2	back-slanting stroke with a dot above right	me	firm
+front	S9	690	2	7-form, stem nearly upright	not	tentative
+front	S9	755	2	thin bar and drop with an inner trace	?	unread
+front	S10	345	2	top of a slanting stroke	?	unread
+front	L1	575	3	L	I	firm
+front	L1	690	3	h with L raised over it	have	firm
+front	L1	775	3	blot, long slash, tick at foot; crossed by the tear	your	tentative
+front	L1	930	3	7 with raised L-step-hairline	favour	tentative
+front	L1	1035	3	7, upright stem	of	tentative
+front	L1	1165	3	16	16	firm
+front	L1	1335	3	bar through looped s with long tail; slanting 7 raised	instant	firm
+front	L1	1500	3	bar joined to delta	?	unread
+front	L1	1640	3	hairline, down, step, down, hairline	?	unread
+front	L1	1785	3	backslash with dot upper right	me	firm
+front	L1	1900	3	L	I	firm
+front	L1	2030	3	hairline, m, delta, all joined	am + ?	tentative
+front	L1	2185	3	Jo	Jo	firm
+front	L1	2305	3	L or cup with looped s	us	tentative
+front	L1	2425	3	v-form, hairline, hook, diagonal	?	unread
+front	L1	2520	3	bar with round d, dot far upper right	end	tentative
+front	L1	2660	3	slash with dot at foot right	to	firm
+front	L1	2810	3	letter like c closed by a bar; raised v-form, stroke, k, b	?	unread
+front	L1	2935	3	heavy upright	but	firm
+front	L1	3015	3	h with L raised over it	have	firm
+front	L2	270	3	7 with long hairline from the stem	for	tentative
+front	L2	385	3	loop with heavy tail to the right	some	tentative
+front	L2	515	3	slash with m against its middle	time	firm
+front	L2	665	3	bar	and	firm
+front	L2	775	3	delta, in the tear	?	unread
+front	L2	920	3	v-form with looped s raised	?	unread
+front	L2	1030	3	h with dot upper right	he	firm
+front	L2	1160	3	delta; hooked cup with slash	?	unread
+front	L2	1310	3	backslash with dot upper right	me	firm
+front	L2	1430	3	slash, bar, slash	?	unread
+front	L2	1550	3	h with dot upper right	he	firm
+front	L2	1665	3	h with round d raised over it	had	firm
+front	L2	1790	3	cup; 7 beginning at its upper right, long curved tail	left	tentative
+front	L2	1935	3	backslash with dot upper right	me	firm
+front	L2	2085	3	hairline joined to 7; hooked v with hairline raised	after	tentative
+front	L2	2270	3	7 joined to L-step-hairline on the line	fever	tentative
+front	L2	2485	3	slash with dot at foot right	to	firm
+front	L2	2640	3	Mr	Mr	firm
+front	L2	2815	3	Fitz	Fitz	firm
+front	L2	2990	3	thick stem with hook at top right; L-step-hairline raised	?	unread
+front	L3	280	3	looped s with long slanting tail	?	unread
+front	L3	400	3	y	you	firm
+front	L3	495	3	slash	that	tentative
+front	L3	605	3	hooked upright; bar at its upper right	been	tentative
+front	L3	785	3	7; raised group of three strokes over the tear	?	unread
+front	L3	970	3	dot, delta, h-form raised	?	unread
+front	L3	1120	3	long hairline joined to bar	an	tentative
+front	L3	1290	3	hairline, m, delta, hooked v raised	?	unread
+front	L3	1465	3	L with hooked top	I	tentative
+front	L3	1600	3	tall oval over a stem; slash; small o	?	unread
+front	L3	1735	3	h with dot upper right	he	firm
+front	L3	1840	3	h with o raised over it	hath	firm
+front	L3	1990	3	hooked upright; bar at its middle right	been	firm
+front	L3	2115	3	bar	and	firm
+front	L3	2170	3	slash	that	tentative
+front	L3	2310	3	angular chain ending in r-hairline	?	unread
+front	L3	2520	3	round k or d over v-form, bar, stem	?	unread
+front	L3	2660	3	long slash with hook at top	?	unread
+front	L3	2740	3	h or L-step with v-form	?	unread
+front	L3	2895	3	round d with o upper right	death	tentative
+front	L3	2980	3	long slash	that	tentative
+front	L3	3035	3	L with hooked top	I	tentative
+front	L4	300	3	Mr	Mr	firm
+front	L4	440	3	J and stop	J.	firm
+front	L4	565	3	heavy upright	but	tentative
+front	L4	910	3	chain of loops over raised strokes	?	unread
+front	L4	1400	3	hooked stem; loop with tail	?	unread
+front	L4	1520	3	dot, slash, dot	to	tentative
+front	L4	1555	3	stroke	?	unread
+front	L4	1680	3	round k with dot under	?	unread
+front	L4	1785	3	L, foot broken	I	tentative
+front	L4	1905	3	round k or d with r-like stroke	?	unread
+front	L4	2050	3	bar with short tail	?	unread
+front	L4	2165	3	hairline and downstroke	?	unread
+front	L4	2290	3	traces	?	unread
+front	L4	2415	3	round k	?	unread
+front	L4	2495	3	L-step, hook, dot right	?	unread
+front	L4	2625	3	slash	that	tentative
+front	L4	2680	3	L	I	firm
+front	L4	2920	3	7	?	unread
+front	L4	3055	3	slash and traces on the torn edge	?	unread
+front	S1	300	3	y with open curl at foot	your	tentative
+front	S1	460	3	hairline, cup, tall oval	?	unread
+front	S1	690	3	round k over foot; raised L-step-n	?	unread
+front	S2	330	3	slash, hooked v, bar, blot	?	unread
+front	S2	465	3	cup with slash	?	unread
+front	S2	660	3	round k; angular chain; dot	?	unread
+front	S3	330	3	h with o raised over it	hath	firm
+front	S3	490	3	blotted loops	?	unread
+front	S3	660	3	7 with hairline	from	tentative
+front	S4	310	3	slash with dot at foot right	to	firm
+front	S4	440	3	backslash with dot upper right	me	firm
+front	S4	580	3	cup with long upstroke	let	tentative
+front	S4	680	3	short hairline joined to m	am	tentative
+front	S4	720	3	slash with branch	?	unread
+front	S5	305	3	oval with dot upper right	the	tentative
+front	S5	340	3	short backslash with dot upper right	me	tentative
+front	S5	390	3	upright	but	tentative
+front	S5	470	3	oval with round d upper right	?	unread
+front	S5	640	3	Bro	Bro	firm
+front	S5	765	3	slash	?	unread
+front	S6	290	3	delta with L-step-hairline raised	?	unread
+front	S6	445	3	dot and slash	?	unread
+front	S6	600	3	v-form joined to c-form; round loop raised	?	unread
+front	S6	740	3	slash, traces	?	unread
+front	S7	285	3	large c with cup raised	?	unread
+front	S7	430	3	loop with bar to the right	pray	tentative
+front	S7	645	3	Mrs	Mrs	firm
+front	S7	760	3	initial cut at the edge	B?	tentative
+front	S8	290	3	heavy slash	that	tentative
+front	S8	395	3	hooked upright; L with hairline raised	?	unread
+front	S8	670	3	struck out, blotted	?	unread
+front	S9	290	3	looped s, loop filled, long tail	?	unread
+front	S9	430	3	7 with hairline	from	tentative
+front	S9	560	3	backslash with dot upper right	me	firm
+front	S9	700	3	7, upright stem	of	tentative
+front	S9	760	3	bar, broken at edge	and	tentative
+front	S10	345	3	top of one stroke	?	unread
+back	B1	120	1	short horizontal dash	and	firm
+back	B1	190	1	y with long tail	you	firm
+back	B1	240	1	thick slanted downstroke, blob at foot, tittle upper right	be	tentative
+back	B1	310	1	long thin "/" with tittle at lower/mid right	to	tentative
+back	B1	395	1	thick slanted downstroke, blob at foot, no tittle	but	tentative
+back	B1	445	1	thick crescent with thin line rising up-right from its top	[ ]	unread
+back	B1	510	1	hooked top at right, long slanted stem, bar to the left at one-third, small tick right at two-thirds	[ ]	unread
+back	B1	660	1	upright stem with tick rising right from near the foot; tittle high to the right	we	tentative
+back	B1	740	1	round C with small end flourish; "u" curve above right	call	tentative
+back	B1	820	1	closed "a" bowl with long horizontal tail ending in a dot	after	tentative
+back	B1	975	1	longhand M with superscript r	Mr	firm
+back	B1	1225	1	longhand name: K, e, long s (descends), tall letter with blob at mid height (t or l), e, then two short c- or l-like letters with a tail	Keſtecc / Keſlecc (?Kestell, ?Kessell)	tentative
+back	B1	1515	1	loop at lower left, tall stem, right leg (like "d" joined to "h"), then a short dash at mid right	[ ]	unread
+back	B1	1630	1	thick V	[ ]	unread
+back	B1	1715	1	slanted stroke, foot bar to the right ending in a small loop	[ ]	unread
+back	B1	1810	1	dash, smudged	and	firm
+back	B1	1935	1	on a fold: small loop on top, arrow-like middle, lower stroke with blob	[ ]	unread
+back	B1	2025	1	thick hook (flat top, curving down-left), raised above the line	-nd / end	tentative
+back	B1	2130	1	y with a small superscript (u- or ur-like)	your	tentative
+back	B1	2255	1	thick J-like stem, thin hook left at foot, small nub right at mid	[ ]	unread
+back	B1	2310	1	h: thin ascender, thick bump	have / hath	tentative
+back	B1	2435	1	thick "\" wedge with tittle upper right	me	tentative
+back	B1	2540	1	slanted oval o	with	tentative
+back	B1	2635	1	2-like, thick head	to	tentative
+back	B1	2720	1	c with long tail to the right	on	tentative
+back	B1	2790	1	thick upright stroke	but	tentative
+back	B1	2895	1	thin "/" with thick "u" curve at its upper right	tell	tentative
+back	B1	3010	1	faint: slanted stroke, short bar, down hook (4- or h-like)	[ ]	unread
+back	B1	3105	1	on a tear: tall slanted stroke with small base	[ ]	unread
+back	B1	3175	1	faint inverted-T shape	[ ]	unread
+back	B1	3290	1	thick angular h with mid bar and base	have / hath	tentative
+back	B1	3400	1	thin slanted stroke, blob at foot, top lost	[ ]	unread
+back	B1	3490	1	thick 6	us	tentative
+back	B1	3620	1	thin "/" (top lost in tear) with small tick lower right	to	tentative
+back	B1	3720	1	4-like with smear, at torn edge	[ ]	unread
+back	B1	3840	1	top bar over a thick h-like blob	[ ]	unread
+back	B1	3955	1	faint fragments at the edge (one or two signs)	[ ]	unread
+back	B2	355	1	stem with tick rising from the foot; tittle high right	we	tentative
+back	B2	450	1	thin "/" with thick "u" at upper right	tell	tentative
+back	B2	607	1	longhand squiggle with superscript	Mr	tentative
+back	B2	735	1	longhand capital: long slanted stem, looped top, mid tick; period	J.	tentative
+back	B2	905	1	longhand capital: two thin strokes at left, heavy right stem with crossbar; period	A. or H.	tentative
+back	B2	1070	1	4-like: slanted stroke, bar, down stroke	[ ]	unread
+back	B2	1160	1	thick c with tail right	on	tentative
+back	B2	1275	1	thick h/4-like sign with small L-shaped mark above right	her	tentative
+back	B2	1395	1	thick upright stroke with hook (flat top, curving down) at upper right	b + nd (band / bend)	tentative
+back	B2	1490	1	thin "/"	the	tentative
+back	B2	1575	1	large 2	to	tentative
+back	B2	1700	1	large 3 followed by a dot	3-sign (grace / -ing)	tentative
+back	B2	1960	1	cursive group: long lead-in stroke, c- or o-like, thick hump, r- or z-like, y-like with curved descender	[ ]	unread
+back	B2	2210	1	thin "/" with tittle lower right	to	tentative
+back	B2	2290	1	loop at foot with ascender curving right (delta-like)	made / we	tentative
+back	B2	2400	1	thick blob, z-like stroke, small o at lower right	[ ]	unread
+back	B2	2540	1	very large thin loop (arc over, loop at lower left), then a tittle with thin tail at upper right	[ ]	unread
+back	B2	2670	1	7	not	firm
+back	B2	2810	1	3 with flat top, thick lower half	-thing / -ing	tentative
+back	B2	2905	1	thick c with short tail	of	tentative
+back	B2	2980	1	narrow caret	a	tentative
+back	B2	3045	1	tall thick stroke with flag at top right	so	tentative
+back	B2	3135	1	thick h with thick "u" above right	her	tentative
+back	B2	3240	1	thin rising flourish ending in a hanging c-curl	[ ]	unread
+back	B2	3325	1	9 with descender	our	tentative
+back	B2	3405	1	small bar and long thin slanted stroke (7)	not	tentative
+back	B2	3575	1	thick h with thick L-shaped mark above right	her	tentative
+back	B3	165	1	angular L with thin tail	by	tentative
+back	B3	270	1	clear h	have / hath	tentative
+back	B3	315	1	short stroke low right of no. 2	[ ]	unread
+back	B3	390	1	dash	and	firm
+back	B3	565	1	thick "\" with tittle upper right	me	tentative
+back	B3	685	1	thin dash	and	firm
+back	B3	760	1	flattened loop joined to a bar and a long descender	pray	tentative
+back	B3	905	1	round C with "u" above right	call	tentative
+back	B3	987	1	narrow caret	a	tentative
+back	B3	1070	1	"a" bowl with upturned tail	after	tentative
+back	B3	1155	1	"/" with tittle touching at mid right	to	tentative
+back	B3	1255	1	d-like loop and stem, bar to the right, long thin descender	[ ]	unread
+back	B3	1400	1	thick y	you	firm
+back	B3	1505	1	longhand-e-like form with lead-in bar and long base	[ ]	unread
+back	B3	1620	1	small h	have / hath	tentative
+back	B3	1690	1	large 7, bar starting at the h	not	tentative
+back	B3	1865	1	"/" with thick tittle lower right	to	tentative
+back	B3	1945	1	on a stain: small z-like blob, then h/4-like with a tick above	[ ]	unread
+back	B3	2115	1	wavy 3 with thin lead-in	3-sign (-ing / grace)	tentative
+back	B3	2210	1	long thick "/"	the	tentative
+back	B3	2305	1	tall thin long-s, top hook right, foot hook left	so	tentative
+back	B3	2370	1	slanted oval with bar across the top and a tick right	[ ]	unread
+back	B3	2440	1	very large thin "("	(	tentative
+back	B3	2500	1	7 with small tick at right	from	tentative
+back	B3	2625	1	3 with flat top	-thing / -ing	tentative
+back	B3	2755	1	small thick h with thin angular mark above right	her	tentative
+back	B3	2895	1	7	not	firm
+back	B3	2980	1	y	you	firm
+back	B3	3060	1	short thin tick, high	[ ]	unread
+back	B3	3130	1	thick short stroke joined to a thin tau-like stroke	[ ]	unread
+back	B3	3200	1	blob at left joined by a thin line to a large arc (large-loop family)	[ ]	unread
+back	B3	3360	1	thin slanted stem with thick bar to the right at the top; small mark after	[ ]	unread
+back	B3	3505	1	h with thin tall ascender	have / hath	tentative
+back	B3	3585	1	long bar with thick descender (7/T)	not	tentative
+back	B3	3725	1	very large ")"	)	tentative
+back	B3	3800	1	upright stroke	but	tentative
+back	B3	3860	1	thin "/" with small bar at top left	not	tentative
+back	B3	3905	1	caret	a	tentative
+back	B3	3965	1	at the edge: top bar with loop below (D-like)	[ ]	unread
+back	B4	245	1	very large thin loop (arc over, loop at lower left)	[ ]	unread
+back	B4	325	1	7	not	firm
+back	B4	445	1	7 joined to a 4-like stroke	[ ]	unread
+back	B4	545	1	short thin tick, high	[ ]	unread
+back	B4	615	1	"/" with tittle lower right	to	tentative
+back	B4	740	1	thin slanted stem, loop and hook at the top	[ ]	unread
+back	B4	860	1	heavy blot: "\" with tittle, crossed by a thin stroke	[ ]	unread
+back	B4	1045	1	o followed by a tall looped letter with cross tick; small n-shaped mark and dot written above	of	tentative
+back	B4	1190	1	7 with thin tick at lower right	from	tentative
+back	B4	1295	1	thick "\" with tittle upper right	me	tentative
+back	B4	1415	1	thin "/" with low cross tick	[ ]	unread
+back	B4	1475	1	small blobs (c-like, with marks above and below)	[ ]	unread
+back	B4	1585	1	7, upright	not	tentative
+back	B4	1715	1	thin "/" with thick v/u mark above right	tell	tentative
+back	B4	1790	1	3	3-sign (-ing / grace)	tentative
+back	B4	1870	1	y	you	firm
+back	B4	1960	1	open cup joined to a bar and thin descender	pray	tentative
+back	B4	2085	1	4/h-like with small v-shaped mark above right and thin tail	her	tentative
+back	B1	125	2	short horizontal stroke	and	firm
+back	B1	200	2	short upright, then long slant beginning at its upper right and just touching it	you	tentative
+back	B1	255	2	slant with thick hook to left at foot (closed or blotted); dot at upper right	we (+ dot)	tentative
+back	B1	325	2	long thin slant, dot at lower right	to	tentative
+back	B1	415	2	slant with blotted hook to left at foot	we	tentative
+back	B1	505	2	angle open to right with long upper arm; then short bar joined to long looped slant at its lower right	h(?)ns: hence	tentative
+back	B1	650	2	thick downstroke, sharp foot, thin uptick; dot upper right	re or we	tentative
+back	B1	735	2	open C with shallow cup directly above	-	unread
+back	B1	825	2	tall closed loop on a long level tail to right	con-	tentative
+back	B1	985	2	longhand m with small raised v-shaped r	Mr	firm
+back	B1	1230	2	longhand: k e l, long s, e, then two short open curves without loops	Kelse[..]	tentative
+back	B1	1505	2	loop at left, stem through it, arch down to right; dot at lower right	-	unread
+back	B1	1620	2	thick downstroke, pointed foot, rising thin stroke	or	tentative
+back	B1	1695	2	slant, level foot, small arch to right	-	unread
+back	B1	1800	2	long level stroke, right end in a stain	and	tentative
+back	B1	1960	2	smeared crossed sign on the fold, long level hook turning back at top right	-	unread
+back	B1	2135	2	Y with, above right, a v-shape running into a down-hook	y(e)r?	tentative
+back	B1	2250	2	slant with open hook to left at foot	we	tentative
+back	B1	2310	2	slant, sharp turn, hump to right	have	firm
+back	B1	2425	2	thick back-slant, dot above right	me	firm
+back	B1	2530	2	large oval	with	tentative
+back	B1	2620	2	blot-topped short z joined to a second z	-	unread
+back	B1	2705	2	open C with long level foot	on	firm
+back	B1	2790	2	plain thick upright	but	tentative
+back	B1	2915	2	slant, U-cup at upper right	tell	firm
+back	B1	2995	2	slant, sharp turn, small hump; paper lost above right	h(er?)	tentative
+back	B1	3100	2	lower part of a sign like h, top lost at tear	-	unread
+back	B1	3180	2	upright with level foot, half lost	-	unread
+back	B1	3290	2	long curved top stroke, level foot with lump	-	unread
+back	B1	3415	2	broken slant in abraded paper	-	unread
+back	B1	3485	2	upright with small closed curl at foot right	be	tentative
+back	B1	3615	2	thin slant, dot at lower right	to	firm
+back	B1	3715	2	h-shape, heavily blotted stroke rising to upper right	her	tentative
+back	B1	3835	2	broken bar and slant, then heavy hump	-	unread
+back	B1	3945	2	upright and hump in stained paper, remnant at right edge	-	unread
+back	B2	345	2	thick downstroke, sharp foot, uptick; dot upper right	re or we	tentative
+back	B2	475	2	slant, U-cup at upper right	tell	firm
+back	B2	610	2	longhand m, lumpy, with small raised v-shaped r	Mr	firm
+back	B2	740	2	looped tall longhand capital with descender and light cross-tick; point	J.	tentative
+back	B2	890	2	two tall strokes, first looped, light tick across second; point	H.	tentative
+back	B2	1070	2	h-shape whose hump ends in a further small foot	-	unread
+back	B2	1150	2	short upright with long level foot	in	firm
+back	B2	1270	2	heavy h-shape; thin angle with level foot above it	-	unread
+back	B2	1390	2	thick upright; hook turning back to left at upper right	b(e)d or b(e)nd	tentative
+back	B2	1500	2	thin slant	the or that	tentative
+back	B2	1595	2	long slant with short cross-bar, thick level foot	thou / though / thought	tentative
+back	B2	1690	2	large round-topped 3; dot at lower right	-	unread
+back	B2	1920	2	long rising bar joined to small c, then large c and a peaked stroke	-	unread
+back	B2	2060	2	small z joined to T-shaped sign with curved stem	-	unread
+back	B2	2185	2	slant, round dot at foot right	to	firm
+back	B2	2255	2	closed loop at foot left, stem curving over to right	we	tentative
+back	B2	2385	2	thick back-stroke, slant, two prongs, then small oval	-	unread
+back	B2	2530	2	large hook over and round to a loop at foot; v-shaped r at upper right	dear	firm
+back	B2	2665	2	level bar, near-vertical stem	f-	tentative
+back	B2	2790	2	3 with angular top	-	unread
+back	B2	2885	2	short curved upright with level foot	in	tentative
+back	B2	2975	2	narrow inverted V	a	firm
+back	B2	3040	2	tall stroke hooked to right at top	so	tentative
+back	B2	3125	2	h-shape, v-shaped r at upper right	her	firm
+back	B2	3225	2	long arched line crossing the top of a c	-	unread
+back	B2	3310	2	closed head with long tail, smudged	our	tentative
+back	B2	3405	2	faint short bar and separate long slant	not	tentative
+back	B2	3565	2	h-shape, large v-shaped r at upper right	her	firm
+back	B3	155	2	short upright with long level foot	in	firm
+back	B3	290	2	h-shape with separate short upright at foot right	-	unread
+back	B3	385	2	short level stroke	and	firm
+back	B3	560	2	thick back-slant, dot at upper right	me	firm
+back	B3	690	2	thin level stroke	and	firm
+back	B3	760	2	flat loop, bar, long slant from its end	pray	tentative
+back	B3	895	2	open c with hooked foot; cup at upper right	-	unread
+back	B3	980	2	narrow inverted V	a	firm
+back	B3	1065	2	longhand a with exit stroke	after	tentative
+back	B3	1165	2	slant, dot at lower right	to	tentative
+back	B3	1265	2	loop, stem through it, bar, short zigzag ending in long slant	-	unread
+back	B3	1395	2	Y with long tail	you	firm
+back	B3	1510	2	small loop at top, short bar left, thick level foot	sn-	tentative
+back	B3	1615	2	slant with small hump	have	tentative
+back	B3	1705	2	long level bar, thick stem just inside its right end	-	unread
+back	B3	1865	2	slant, round dot at foot right	to	firm
+back	B3	1905	2	small smudged curl	-	unread
+back	B3	1965	2	slant and foot with blotted loop; short stroke above	be	tentative
+back	B3	2125	2	zigzag with long tail and thin lead-in	-	unread
+back	B3	2215	2	long slant	that	tentative
+back	B3	2305	2	tall stroke hooked to right at top	so	tentative
+back	B3	2355	2	small hook crossing itself to a loop at foot, tail right	e	tentative
+back	B3	2505	2	bar, stem, thin uptick from foot	from	tentative
+back	B3	2635	2	large 3 with blotted middle	-	unread
+back	B3	2755	2	h-shape (hump detached); thin angle with level foot above	-	unread
+back	B3	2895	2	level bar, long slant	not	firm
+back	B3	2985	2	Y with long tail	you	firm
+back	B3	3110	2	h-shape joined to T-shape; separate slant above left	-	unread
+back	B3	3195	2	large hook over, blotted loop at foot	-	unread
+back	B3	3310	2	thin slant up, thick bar right from its top; dot to right	-	unread
+back	B3	3480	2	slant with small hump	have	tentative
+back	B3	3565	2	long level bar, stem just inside its right end	-	unread
+back	B3	3750	2	plain thick upright	but	tentative
+back	B3	3835	2	slant	the or that	tentative
+back	B3	3905	2	inverted V with heavy right leg	a	firm
+back	B3	3965	2	heavy arch curling in at foot	-	unread
+back	B4	250	2	large hook over and round to a loop at foot	-	unread
+back	B4	330	2	level bar, long slant	not	firm
+back	B4	465	2	large z joined to T-shape with curved stem; slant above right	-	unread
+back	B4	625	2	slant, dot at lower right	to	tentative
+back	B4	740	2	long lead-in to small loop, arch, downstroke	pray	tentative
+back	B4	825	2	long hooked f-shape, crossed by blot	-	unread
+back	B4	885	2	thick back-slant, dot at upper right	me	tentative
+back	B4	1010	2	narrow oval with small spur	with	tentative
+back	B4	1090	2	long looped slant with uptick near foot; arch and loop with dot above	-	unread
+back	B4	1190	2	bar, stem, thin uptick from foot	from	firm
+back	B4	1295	2	thick back-slant, dot at upper right	me	firm
+back	B4	1435	2	slant with small tick; cup and second blot to right	tr-l	tentative
+back	B4	1575	2	bar, curved near-vertical stem	f-	tentative
+back	B4	1700	2	slant; heavy blotted v-shape at upper right	t(e)r: there / their	tentative
+back	B4	1800	2	round 3	-	unread
+back	B4	1865	2	Y with long tail	you	firm
+back	B4	1945	2	open hook, stem, long bar, thin slant from its end	-	unread
+back	B4	2055	2	h-shape, v-shaped r at upper right	her	firm
+back	B1	127	3	short flat bar	and	firm
+back	B1	192	3	Y, long left tail	you	firm
+back	B1	247	3	stem, blotted loop at left foot, dot upper right	-	unread
+back	B1	325	3	slash, separate dot low right	to	firm
+back	B1	405	3	stem, small loop at left foot	-	unread
+back	B1	460	3	angle open right with long upper arm	-	unread
+back	B1	515	3	bar crossed by looped long s	-ns?	unread
+back	B1	640	3	stem with foot flick up right, dot high right	we	tentative
+back	B1	738	3	thin-closed C with cup above	-al	tentative
+back	B1	825	3	flat loop with long base line	-	unread
+back	B1	970	3	longhand m, raised r	Mr	firm
+back	B1	1225	3	longhand	Kelsece / Kelsell?	tentative
+back	B1	1495	3	stem, left foot loop, joined h arch, dot at right	-	unread
+back	B1	1623	3	round-based V	-	unread
+back	B1	1698	3	L with small loop at right	-	unread
+back	B1	1800	3	flat bar in a stain	and	tentative
+back	B1	1942	3	smudged stacked marks on a fold	-	unread
+back	B1	2015	3	raised bar with hook closing below	-	unread
+back	B1	2115	3	Y, with raised V + hooked stroke	your	tentative
+back	B1	2255	3	stem, open loop at left foot	-	unread
+back	B1	2308	3	h, long upper arm	-	unread
+back	B1	2425	3	heavy backslash, dot upper right	me	firm
+back	B1	2530	3	large ring	with	tentative
+back	B1	2625	3	two stacked zigzags	-	unread
+back	B1	2705	3	curved L on the line	I	tentative
+back	B1	2790	3	upright stroke	but	firm
+back	B1	2900	3	slash, cup in upper right place	tell	firm
+back	B1	3003	3	h, raised stroke cut by the tear	her	tentative
+back	B1	3105	3	h, torn	-	unread
+back	B1	3185	3	L with bar, on patch edge	-	unread
+back	B1	3298	3	h with raised looped stroke	-	unread
+back	B1	3410	3	faint upright	but	tentative
+back	B1	3490	3	6 shape	be	tentative
+back	B1	3620	3	slash, tick low right	to	tentative
+back	B1	3725	3	h with blot rising right	-	unread
+back	B1	3837	3	barred slash over h arch	-	unread
+back	B1	3955	3	h, raised mark at torn edge	-	unread
+back	B2	335	3	stem with foot flick, dot high right	we	tentative
+back	B2	457	3	slash, cup in upper right place	tell	firm
+back	B2	607	3	longhand m, raised r	Mr	firm
+back	B2	733	3	longhand capital, looped, point	J.	firm
+back	B2	880	3	longhand capital, two staves, point	H.	firm
+back	B2	1062	3	h with second foot flick	-	unread
+back	B2	1150	3	L on the line	I	tentative
+back	B2	1245	3	h, raised L	have	tentative
+back	B2	1400	3	upright, raised open-left curve	-	unread
+back	B2	1500	3	slash	that	firm
+back	B2	1600	3	slash with two cross bars	thought	tentative
+back	B2	1705	3	3 with long tail, point after	(3)	unread
+back	B2	1950	3	long compound: bar, c, n, z, T with tail	-	unread
+back	B2	2185	3	slash, heavy dot low right	to	firm
+back	B2	2265	3	closed loop at foot, stem curving right	see	tentative
+back	B2	2380	3	zigzag, h-like foot, small ring	-	unread
+back	B2	2510	3	large open curve ending in loop	-	unread
+back	B2	2662	3	7, bar flat, stem upright	f	tentative
+back	B2	2788	3	3	(3)	unread
+back	B2	2888	3	L on the line	I	tentative
+back	B2	2975	3	1 with long left arm	a	tentative
+back	B2	3030	3	raised long s	-	unread
+back	B2	3125	3	h, raised round V	her	tentative
+back	B2	3300	3	bar over c, then q shape	-	unread
+back	B2	3420	3	bar, slanting stem	not	tentative
+back	B2	3570	3	h, raised hooked V with hairline	her	firm
+back	B3	150	3	L on the line	I	tentative
+back	B3	290	3	h, separate short upright low right	-	unread
+back	B3	390	3	flat bar	and	firm
+back	B3	560	3	heavy backslash, dot upper right	me	firm
+back	B3	685	3	thin flat bar	and	firm
+back	B3	765	3	flat loop, then slanting tail	-	unread
+back	B3	880	3	C with foot mark, cup above	-al	tentative
+back	B3	985	3	1 with left arm	a	tentative
+back	B3	1065	3	longhand a shape	after	tentative
+back	B3	1158	3	slash, heavy dot low right	to	firm
+back	B3	1270	3	stem, left foot loop, arm, long hooked tail	-	unread
+back	B3	1400	3	Y	you	firm
+back	B3	1512	3	small loop on L base, tick at left	-	unread
+back	B3	1620	3	h, dot-like foot	-	unread
+back	B3	1705	3	long bar with stem, bar passing it	-	unread
+back	B3	1860	3	slash, heavy dot low right	to	firm
+back	B3	1945	3	small z, L, small ring; raised tick	-	unread
+back	B3	2130	3	3 with fine left arm and long straight tail	-	unread
+back	B3	2215	3	slash	that	firm
+back	B3	2305	3	long s curve	so	tentative
+back	B3	2360	3	2 with loop at foot	-	unread
+back	B3	2490	3	7 with fine tick at foot	for	tentative
+back	B3	2625	3	3	(3)	unread
+back	B3	2750	3	h, raised L	have	tentative
+back	B3	2890	3	bar, slanting stem	not	firm
+back	B3	2985	3	Y, with slash in upper right place	yet	firm
+back	B3	3120	3	h, T-like second part with tail	-	unread
+back	B3	3200	3	large open curve, loop at foot, dot	-	unread
+back	B3	3310	3	slant and heavy bar, dot upper right	-	unread
+back	B3	3545	3	h; long bar with stem	-	unread
+back	B3	3755	3	upright	but	firm
+back	B3	3835	3	slash	that	firm
+back	B3	3905	3	1 with left arm	a	tentative
+back	B3	3970	3	hooked curve at edge	-	unread
+back	B4	245	3	large open curve, loop at foot	-	unread
+back	B4	330	3	bar, slanting stem	not	tentative
+back	B4	450	3	zigzag then T; raised tick at x 550	-	unread
+back	B4	615	3	slash, dot low right	to	firm
+back	B4	735	3	arched line over small loop	-	unread
+back	B4	855	3	blot on a long thin s, dot high right	-	unread
+back	B4	1010	3	ring, long looped s; above it an m-like mark and point	-	unread
+back	B4	1180	3	7 with long hairline from foot	from	tentative
+back	B4	1300	3	heavy backslash, dot upper right	me	firm
+back	B4	1445	3	slash with bar; small v over a mark	-	unread
+back	B4	1572	3	7, bar flat, stem upright	f	tentative
+back	B4	1675	3	slash, heavy raised r	ter-/tear	tentative
+back	B4	1790	3	3	(3)	unread
+back	B4	1850	3	Y	you	firm
+back	B4	1950	3	loop, stem, bar with stem	-	unread
+back	B4	2030	3	h, raised hooked V with long hairline	her	firm
