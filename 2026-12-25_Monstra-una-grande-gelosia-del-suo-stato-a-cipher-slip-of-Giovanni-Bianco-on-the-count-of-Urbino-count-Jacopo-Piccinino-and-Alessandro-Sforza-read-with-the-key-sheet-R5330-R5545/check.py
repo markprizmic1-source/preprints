@@ -1,34 +1,34 @@
 #!/usr/bin/env python3
-"""Recount R5545 from signs.txt. Usage: python3 check.py [signs.txt]
-Prints, per line: labels, signs, unsure signs, and the letter stream the key gives.
-A sign = a label whose value is not '~'. Unsure = value marked '?'. Null = value '0'."""
-import sys, collections
-f = sys.argv[1] if len(sys.argv) > 1 else "signs.txt"
-L = S = U = N = 0
-forms = collections.Counter(); vals = collections.Counter(); names = collections.Counter()
-pairs = collections.defaultdict(set)
-print("line labels signs unsure stream")
-for ln in open(f, encoding="utf-8"):
-    if ln.startswith("#") or ":" not in ln: continue
-    lab, body = ln.split(":", 1)
-    l = s = u = 0; out = []
-    for tok in body.split():
-        label, val = tok.rsplit("=", 1)
-        l += 1
-        if val == "~": continue
-        s += 1
-        uns = val.endswith("?")
-        if uns: val = val[:-1]; u += 1
-        forms[label] += 1; vals[val] += 1; pairs[label].add(val)
-        if val == "0": N += 1; continue
-        if val.startswith("["): names[val] += 1; out.append(" " + val + ("?" if uns else "") + " ")
-        else: out.append(val + ("?" if uns else ""))
-    L += l; S += s; U += u
-    print(lab, l, s, u, "".join(out))
-print(f"\nlabels {L}; signs {S}; unsure {U}; read {S-U} of {S} = {100*(S-U)/S:.1f}%")
-print(f"nulls {N}; word and name signs {sum(names.values())}: " + ", ".join(f"{k} x{v}" for k, v in sorted(names.items())))
-print(f"labels in use {len(forms)}; different values {len(vals)}")
-multi = {k: sorted(v) for k, v in pairs.items() if len(v) > 1}
-print(f"labels that carry more than one value (one label for signs the key keeps apart): {len(multi)}")
-for k in sorted(multi, key=lambda k: -forms[k]): print(f"  {k} ({forms[k]}): {' '.join(multi[k])}")
-print(f"signs under such labels: {sum(forms[k] for k in multi)} of {S}")
+"""Recount R5545 from transcription.txt (v3) and key.tsv. Usage: python3 check.py
+Prints, per line: signs, unsure signs, and the letter stream the key gives.
+'label=value' = shape not separable on the image, value from the sense; '?' = unsure; the label 'o' is a null (not counted)."""
+import collections
+key = {}
+for l in open("key.tsv", encoding="utf8"):
+    l = l.rstrip("\n")
+    if l:
+        k, v = l.split("\t"); key[k] = v
+AMB = {"y~": {"i", "r"}, "a—": {"ep", "er"}, "a^m": {"em", "en"}, "▮": {"r"}}
+tot = uns = amb = nul = 0
+forms = collections.Counter(); ambc = collections.Counter(); names = collections.Counter()
+print("line signs unsure stream")
+for l in open("transcription.txt", encoding="utf8"):
+    if l.startswith("#") or ":" not in l: continue
+    n, toks = l.split(":", 1); out = []; c = u = 0
+    for t in toks.split():
+        q = t.endswith("?"); t = t.rstrip("?")
+        if "=" in t:
+            lab, val = t.split("="); assert val in AMB[lab], (lab, val); amb += 1; ambc[lab] += 1
+        else:
+            lab = t; val = key[lab]
+        forms[lab] += 1
+        if lab == "o": nul += 1; out.append("·"); continue
+        if val.strip() != val: names[val.strip()] += 1
+        c += 1; u += q; out.append(("[" + val.strip() + "?]") if q else val)
+    tot += c; uns += u
+    print(n, c, u, "".join(out))
+print(f"\nsigns {tot}; unsure {uns}; read {tot-uns} of {tot} = {100*(tot-uns)/tot:.1f}%")
+print(f"forms {len(forms)} (with the null); nulls {nul}")
+print(f"signs whose value is taken from the sense because the shape is not separable: {amb} " + str(dict(ambc)))
+print(f"read with the shape itself deciding the value: {tot-uns-(amb-ambc['▮'])} of {tot} (the blotted sign is among the unsure)")
+print(f"word and name signs {sum(names.values())}: " + ", ".join(f"{k} x{v}" for k, v in sorted(names.items())))

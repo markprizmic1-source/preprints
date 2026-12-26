@@ -1,26 +1,24 @@
-# R5545 (ASMi, Carteggio Visconteo-Sforzesco, cart. 1598 no. 71, "Jo. Blanchus"), transcription v2, 25 December 2026
-# Made from the DECODE image (1861 x 1238 px) in strips at 2.5x, four strips a line, before the key was found.
-# 10 cipher lines, 524 labels, 88 forms. One label = one base letter with its mark or attached letter.
-# The image is small (a text line is about 30 px high), so marks above letters are the least sure part. One reader; not checked by a second.
-# After the last sign the text goes on in clear: "... vostra S. e sapientissima et sa quello ha ad fare ..."
-#
-# Labels
-#  a family: a plain | ã arc above | a- dash after | a° raised o | am raised wavy m | au a + two minims | ai a + one minim | ao | ae | as a + long s | ar raised small r or v | ax struck through
-#  b family: b- | b+ crossed dash | bi b + dash + minim | bo be ba bu | bb | bb° | BB bb under a bar | B single b with a bar or cross over it | b' tick above | bpi raised pi
-#  d family: d round d alone | d' tick | d'' two ticks | dA dE dU raised letter | d+ | dd | DD dd under a bar | dd3 | dz
-#  g: gA gI = g under a bar with raised a or a tall i | ga
-#  ct group (c + t ligature): ct | cto raised o | ctop raised o and end loop | ctp end loop | cti tick above | ctx blotted | cp c + loop | c
-#  small signs: v | pi | w (w-shaped pi) | uu two minims on a bar | ii two minims | # double-crossed pair | ‡ upright with two bars | TT T with two bars | T | -1 dash + upright | + | ± | ^ caret | 7 | h7
-#  o group: o | oo lying 8 | o-o dumbbell | -o | -o+ | o- | o7 | o' | oto | ofo
-#  others: h h with a tail | n two-hump wave | m three-hump wave | ñ wave under an arc | yn r-shape with a long tail and wave | r | r- | r+ | rz | t- | t: | L square L | 4o | pp | p- | s long s
-#
-1: ã 4o ñ a b- rz # bu m BB dE # b+ dU o-o yn be a- bi pi b- a- oo 7 gA v -1 ± a° ñ DD pi v -1 pi gI ba yn BB ‡ au ã dd3 n be ã r+ h dd3 v bb° uu
-2: a° r yn ao ii -o+ -o h ‡ dA am au ofo n bo be as pi ã bo dd d' ctop be a- bi r+ b- # t: h cto oo cti a° ax n be ã ao cp c gA v T bi pi ‡ ± yn gI o- ao ga ctop
-3: ii -o+ d be t: h am T TT be L b+ a- au bo v uu t- o pi v bi 7 as ± oo ‡ b- h ii a° pi ã bi cto h d n b+ dd3 v -1 bb DD r yn as o7 yn t- o pi v au am v as h #
-4: 7 a- o-o b+ m be am bb ‡ b- h au ã yn B v -1 # r- DD gI TT -o h v ctop be ai bb v yn dz a- t: b+ n be ai b- r yn # b+ a- # ã ñ d' d' ai bpi #
-5: gI bo dd o' ba h n TT BB yn as pi uu be t- o pi v ar dd3 v -1 au am v w t- o pi v uu p- dU v au h ct bo n uu -o+ oto h d TT o oo v am ‡ uu -o+ B r- gI
-6: ctp yn t- o pi v # -o ‡ -1 a- ctx bo as o7 # n -o+ pi v bb dz a- t- o r+ ^ ae bi v ã # h7 # ã 7 b- ñ as bb uu -o+ + uu B ^ yn ar d v ai B cto oo
-7: n d' ã ctx cto h d ñ # a- B s bb ‡ yn ii a° v b- ^ ba oo n bo DD v # ‡ h au h b- n bb d+ d gI v a- n ‡ B r- bb v d' yn -o ñ be c DD uu -o+
-8: t: h d'' o-o n DD ii as pi a- ae d pp h ae d 4o a° n b' pi au o-o oo 7 d as r+ a- d' DD b- yn gI bo ctop BB a- gI uu a° t- o pi v dz a- -o+ ‡ B r- bb v
-9: d' ã o-o bi cp bo v BB dE L # pi cti bi v cti be ã au am v ao as pi uu pp a° 4o oo v am ‡ uu bb r- d' TT -o+ pi ã 7 yn ai bb° dd3 cto h d ñ # a-
-10: B r+ s bb o- yn ii L b+ as pi yn ã ñ d' d' as h n b- yn B b' ba n d a- b- v ao ã bo dd 7 ba h yn be ã
+# R5545 (ASMi, Carteggio Visconteo-Sforzesco, cart. 1598 no. 71, "Jo. Blanchus"): transcription v3, 25 December 2026
+# Made from the DECODE image (1861 x 1238 px) with the key sheet R5330 open beside it: three strips a line at 2.2x, doubtful places at 5.5x.
+# Each label names a cell of the R5330 table; key.tsv gives label -> value. 10 lines, 512 signs (the lone "o" in line 5 is a null and is not counted), 92 forms.
+# "label=value": the shape cannot be told apart from its neighbour on this image and the value is taken from the sense (41 signs):
+#   y~  slanted stroke with a wave: the table's second i-form and its third r-form look alike here (13 signs)
+#   a—  a with a dash: ep and er (19);  a^m  a with a wave above: em and en (8);  ▮ a blotted sign (1)
+# "?" after a label: unsure (6 signs).
+# Labels in words: T, TT (T with two bars), ± (upright on a double base), ππ = a; >- (hook with dash), o7 = c; ‡ (upright with two bars), o- = d;
+#   # (two bars, two uprights), ɔe (reversed c with a loop), o~ = e; + = f; T. = g; ╫ (one bar, two uprights), Ŀ (L with two bars) = h; m (small wave) = i;
+#   ŀ: (sideways T with dots), o-o, oto = l; ≋ (wave under tildes) = m; ϟ (squat zigzag) = n; ‖, ⊔⊔ (two minims on a bar) = o; 6, 7 = p; ⊣ = r;
+#   ɔτ, ɔ⊥ (reversed c with T or with a cross) = s; ∧, ∨ = t; ђ (tall, round bowl) = u; ∫ = x.
+#   b family = a + consonant, a family = e + consonant, d family = o + consonant, c/ct family = i + consonant, g family = u + consonant (see key.tsv).
+#   ƀ, ƀƀ = b, bb with a bar through; b1 = b with dash and upright; bı = b with a minim; DD = dd under a bar; d^x, g^x, ct^x = raised letter; â = a under an arc.
+#   Words and names: -o⊣ che, ŀ:⊣ non, ŀo que, -o qua, ŀ7 come, 40 Conte d'Urbino, p— Conte Jacopo, pp Papa, δc Signoria Vostra.
+1: â 40 ≋ a—=ep b— ɔe ╫ bu m ƀƀ d^e ╫ b+ d'' o-o y~=i be a—=ep b1 ɔτ b— a—=ep ct7 g^a ∨ ⊣ ± a° ≋ DD ɔτ ∨ ⊣ ππ g^i ba y~=r bb ‡ au â dd3 m be â ɔ⊥ ђ dd3 ∨ bb° ⊔⊔
+2: a° >- y~=r ao ‖ -o⊣ -o ϟ ‡ d^a a^m=en au oto m bo be a∫ ɔτ â bo dd d^i ct°l be a—=ep b1 ɔ⊥ b— # ŀ: ђ ct° o-o ct^i a° a—=er m be â ao cl c g^a ∨ T b1 ɔτ ± y~=i g^i o- ao ga ct°l
+3: ‖ -o⊣ δc ŀ:⊣ ђ a^m=en T. TT be Ŀ b+ a—=er aı bo ∨ ⊔⊔ ŀo ɔτ ∨ b1 7 a∫ ± ∞ ‡ b— ϟ ‖ a° ɔτ â b1 ct° ϟ d' m b+ dd3 ∨ ⊣ bb DD >- y~=r a∫ o7 ɔe ŀo ɔτ ∨ au a^m=en ∨ a∫ ђ #
+4: 7 a—=er o-o b+ m be a^m=em bb ‡ b— ϟ ao â ɔe ƀ ∨ ⊣ # >- DD g^i TT -o ϟ ∨ ct°l be aı bb ∨ y~=i d3 a—=er ŀ: b+ m be aı b— ɔe ╫ b+ a—=er # â ≋ d^i d^i aı b— #
+5: g^i bo dd 6 ba ϟ m TT ƀƀ y~=r a∫ ɔτ ⊔⊔ be ŀo ɔτ ∨ a^r dd3 ∨ ⊣ au a^m=en ∨ o~ ŀo ɔτ ∨ ⊔⊔ p— d'' ∨ au ϟ c+ bo m ⊔⊔ -o⊣ oto ђ d'? TT o ∞ ∨ a^m=en ‡ ⊔⊔ -o⊣ ƀ >- g^i
+6: ctl ɔe ŀo ɔτ ∨ c# -o ‡ ⊣ a—=er ct ▮=r? bo a∫ o7 ╫ m -o⊣ ɔτ ∨ bb d3 a—=er ŀo ɔ⊥ ∧ ae b1 ∨ â # ŀ7 # â 7 b— ≋ a∫ bb ⊔⊔ -o⊣ + ⊔⊔ ƀ ∧ y~=r a^r d ∨ aı b' ct° o-o
+7: m d^i â ɔ⊥ ct° ϟ d' ≋ c# a—=er ƀ ∫ bb ‡ y~=r ‖ a° ∨ b— ∧ ba o-o m bo? DD? ∨? #? ђ au ϟ b— m bb d+ d g^i ∨ a—=er m ‡ ƀ >- bb ∨ d^i ɔe -o ≋ be c DD ⊔⊔ -o⊣
+8: ŀ:⊣ ђ d'' o-o m DD ‖ a∫ ɔτ a—=er ae d pp ϟ ae d 40 a° m b' ɔτ au o-o ct7 d a∫ ɔ⊥ a—=er d^i DD b— ɔe g^i bo ct°l ƀƀ a—=er g^i ⊔⊔ a° ŀo ɔτ ∨ d3 a—=er -o⊣ ‡ ƀ >- bb ∨
+9: d^i â o-o bı cl bo ∨ ƀƀ d^e Ŀ c# ɔτ ct^i b1 ∨ ct^i be â au a^m=en ∨ ao a∫ ɔτ ⊔⊔ pp a° 40 ∞ ∨ a^m=en ‡ ⊔⊔ bb >- d' TT -o⊣ ɔτ â 7 y~=r aı bb° dd3 ct° ϟ d' ≋ c# a—=er
+10: ƀ ɔe ∫ bb o- y~=r ‖ Ŀ b+ a∫ ɔτ ɔe â ≋ d^i d^i a∫ ђ m b— y~=i ƀ b' ba m d' a—=ep b— ∨ ao â bo dd 7 ba ϟ y~=i be â p—
