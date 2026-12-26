@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (144)](#historical-cryptography-144) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (146)](#historical-cryptography-146) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,9 +24,9 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (144)
+## Historical cryptography (146)
 
-140 papers and notes, 131 of them on Zenodo. They are grouped by where the correspondence belongs, and inside each group by the date of the document. The Zenodo records are also gathered in one collection (link below).
+142 papers and notes, 131 of them on Zenodo. They are grouped by where the correspondence belongs, and inside each group by the date of the document. The Zenodo records are also gathered in one collection (link below).
 
 **Type** says how the text was reached, as the paper itself states it: *Key rebuilt* (the key was worked out here, from the text or from a decipherment of the time); *Known key* (read with a key that survives or that someone else published); *Edition* (the letter was deciphered at the time or printed, and is edited here); *Shorthand* (a published shorthand system, read); *Analysis* (not solved); *Decipherment* (the title does not say which). *Partial* marks a reading the paper calls partial, provisional or a draft. The type is not a claim of priority: each paper states its own earlier work.
 
@@ -186,6 +186,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 
 | Document | Title | Type | DOI | Folder | Posted |
 |---|---|---|---|---|---|
+| 16th c. | "Pavel" and "Bless, father": a proposed reading of the two Glagolitic notes in the Piskarev Isaac the Syrian (Russian State Library, f. 228, no. 59, ff. 453r and 487r; CypherSolver catalogue 3735; 15 of 15 signs given a value, 11 on more than the expected words; probable, not proved; not checked by a palaeographer) | Decipherment | GitHub only | [`2026-12-26_Pavel-and-Bless-father-a-proposed-reading-of-the-two-Glagolitic-notes-in-the-Piskarev-Isaac-the-Syrian-RSL-f228-no59`](2026-12-26_Pavel-and-Bless-father-a-proposed-reading-of-the-two-Glagolitic-notes-in-the-Piskarev-Isaac-the-Syrian-RSL-f228-no59) | 2026-12-26 |
 | 1737 | An independent solution of Vice-Chancellor A. I. Ostermann's cipher rescript to I. P. Kalushkin, Russian resident in Persia, 17 April 1737 (GKUAO GAAO, f. 394, op. 1 dop., d. 11, l. 21) | Key rebuilt | [10.5281/zenodo.24234135](https://doi.org/10.5281/zenodo.24234135) | [`2026-11-14_An-independent-solution-of-Vice-Chancellor-A-I-Ostermann-s-cipher-resc`](2026-11-14_An-independent-solution-of-Vice-Chancellor-A-I-Ostermann-s-cipher-resc) | 2026-11-14 |
 | 1888 | Russian Foreign Ministry and Naval Ciphers at the New York Consulate-General, 1888–1897 | Decipherment | [10.5281/zenodo.24233422](https://doi.org/10.5281/zenodo.24233422) | [`2026-11-14_Russian-Foreign-Ministry-and-Naval-Ciphers-at-the-New-York-Consulate-G`](2026-11-14_Russian-Foreign-Ministry-and-Naval-Ciphers-at-the-New-York-Consulate-G) | 2026-11-14 |
 | 1920 | “Proshu nemedlenno nachat' zakupku knig”: Chicherin's SALAMBO radiogram no. 11116 to Kopp of 18 December 1920 on books for the Narkomindel library (CAW-WBH I.301.8.660 part 6; CypherSolver 6717) | Known key | [10.5281/zenodo.25670873](https://doi.org/10.5281/zenodo.25670873) | [`2026-12-26_Proshu-nemedlenno-nachat-zakupku-knig-Chicherin-s-SALAMBO-radiogram-no-11116-to-Kopp-of-18-December-1920-on-books-for-the-Narkomindel-library`](2026-12-26_Proshu-nemedlenno-nachat-zakupku-knig-Chicherin-s-SALAMBO-radiogram-no-11116-to-Kopp-of-18-December-1920-on-books-for-the-Narkomindel-library) | 2026-12-26 |
@@ -237,6 +238,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 |---|---|---|---|---|---|
 | 1897 | Elgar's Dorabella cipher (14 July 1897): thirty hypothesis tests with shuffled and enciphered controls, a slip-tolerance loophole, and an excess of opposed neighbouring arcs | Analysis | [10.5281/zenodo.24234145](https://doi.org/10.5281/zenodo.24234145) | [`2026-11-14_Elgar-s-Dorabella-cipher-14-July-1897-thirty-hypothesis-tests-with-shu`](2026-11-14_Elgar-s-Dorabella-cipher-14-July-1897-thirty-hypothesis-tests-with-shu) | 2026-11-14 |
 | 1907 | Three diplomatic ciphers partly read: D. A. Sturdza's coded telegram to Alexandru Beldiman (29 September 1907), Leopoldo O'Donnell's cipher letters to Espartero (October 1839), and a sign cipher of 1698 in the Dresden Chiffren packet (working paper: partial results) | Decipherment, partial | [10.5281/zenodo.25132015](https://doi.org/10.5281/zenodo.25132015) | [`2026-12-13_Three-diplomatic-ciphers-partly-read-D-A-Sturdza-s-coded-telegram-t`](2026-12-13_Three-diplomatic-ciphers-partly-read-D-A-Sturdza-s-coded-telegram-t) | 2026-12-13 |
+| 1947 | "Names and address in code": an enciphered Etzel (Irgun) intelligence slip of 28 July 1947, read with its key (Jabotinsky Institute in Israel, IL-JI-ARC-111070; CypherSolver catalogue 11461; one Hebrew alphabet with every fourth letter a dummy; 33 of 33 real letters read; the key found from a list in clear in the same file) | Key rebuilt | GitHub only | [`2026-12-26_Names-and-address-in-code-an-enciphered-Etzel-intelligence-slip-of-28-July-1947-read-with-its-key-IL-JI-ARC-111070`](2026-12-26_Names-and-address-in-code-an-enciphered-Etzel-intelligence-slip-of-28-July-1947-read-with-its-key-IL-JI-ARC-111070) | 2026-12-26 |
 
 *Adding a paper: put its row in the group it belongs to, in order of the document's date, and raise the count in the heading and in the contents line.*
 

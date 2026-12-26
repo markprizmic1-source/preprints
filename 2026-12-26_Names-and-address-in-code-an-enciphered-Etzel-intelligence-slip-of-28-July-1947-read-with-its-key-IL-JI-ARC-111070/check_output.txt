@@ -1,0 +1,10 @@
+crib words 14, letters 51, conflicts 0; key letters 16, one-to-one True
+letters missing from the crib key: ז ח כ ל ס פ
+test words 29: letters 134, right 104, wrong 0, not in crib key 30, whole words 8
+of these typed 12: letters 49, right 40, wrong 0, not in crib key 9, whole words 5
+all words 43: letters 185, conflicts 0, key letters 22, one-to-one True
+plain  א ב ג ד ה ו ז ח ט י כ ל מ נ ס ע פ צ ק ר ש ת
+cipher ל נ ח פ י ש כ מ ז א ר ג ס ו ב צ ק ה ת ט ד ע
+mismatched letters if the dummy is every k-th letter: {2: 185, 3: 140, 4: 0, 5: 87, 6: 132, 'none': 195}
+slip of p. 27: words 9, cipher letters 38, dummies 5, real letters 33, read 33
+best of 100,000 shuffled crib keys, whole test words: 2

@@ -1,0 +1,14 @@
+Russian word forms: 286158
+first sign п, third sign в: павел
+first sign п, third sign м: памела
+first sign п, third sign н: панель
+first sign п, third sign т: пател, патель
+first sign н, third sign в: навел, навела
+first sign н, third sign г: нагель
+first sign н, third sign д: надел, надела
+first sign н, third sign п: напел, напела
+first sign н, third sign с: насел
+first sign н, third sign ш: нашел
+бл(с)ви: third sign в, fourth и; f.487r would read павел
+блг(с)в: third sign г, fourth в; f.487r would read пагел
+signs 15 ; by letter form 9 ; by recurrence 2 ; by the expected word only 4
