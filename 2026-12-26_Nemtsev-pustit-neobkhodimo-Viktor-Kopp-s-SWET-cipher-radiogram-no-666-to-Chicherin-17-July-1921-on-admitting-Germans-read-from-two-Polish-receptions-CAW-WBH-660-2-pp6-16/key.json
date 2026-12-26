@@ -1,0 +1,30 @@
+{
+ "system": "SWET",
+ "order_code": "071",
+ "width": 20,
+ "transmit_order_zero_based": [
+  18,
+  1,
+  13,
+  2,
+  14,
+  15,
+  16,
+  8,
+  11,
+  5,
+  9,
+  19,
+  6,
+  7,
+  10,
+  12,
+  3,
+  17,
+  4,
+  0
+ ],
+ "fill": 2,
+ "cells": 538,
+ "source": "Order 071 as held in CypherSolver targets/krestinsky1921no499/key.json (recovered there, credited to Oranchak, 21 Dec 2026). Applied unchanged."
+}

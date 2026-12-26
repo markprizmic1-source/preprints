@@ -1,0 +1,14 @@
+Copy A (p. 16): opener 2064? + 85 body groups (counters removed)
+Copy B (p. 6): 110 body groups (counters removed; no opener)
+Collated body: 112 groups; A = B 60; A only 1; A/B differ; adopted digit by digit 23; B only 26; restored 2
+Restored groups: 18 (0393? -> 03703), 89 (70965 -> 47096)
+Early indicator digits 1561100108: code 031, size 538
+Late indicator groups 09048 19171: code 071, size 538
+Digits after removing indicators: 540 = 538 cells + 2 fill; pairs 269
+Words: 72
+Literal, received digits only (strict): 60/72 = 83.3%
+Literal, with the two restored groups: 66/72 = 91.7%
+Holes with restorations: девять, один, от, шестого, имя, мне
+Holes on received digits only: ваш, девять, четыре, девять, один, июля, от, шестого, имя, мне, уже, самые
+Control: order 071 scores 166.5; 2000 shuffled orders 21.9 +/- 22.9 (max 96.4); z = 6.3; shuffles at or above: 0
+Collated decryption: вашнртритридевятьдробьчетыредвадевятьдежеятьотоднчетыреиюлянемцевпуститьнеобходимочтомноюмотивировановособомдокладеннышестоиотдевятогоиюляивдокладенаинялитвинованрстошестнадцатьотодиндваиюля.вопросотомкогоименнопрошупредоставитьрешитьмнопосоглашениюсломоносовым.неправильноенаправлениеделачерезнаркомпутьоб"ясняетсямеждуведомственнымитрениямиздесьпротивчегомноюужепринятысамыеенергичныемеры.
