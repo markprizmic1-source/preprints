@@ -1,0 +1,7 @@
+transcription: 132 groups, 654 letters received (declared 689; 35 cells lost)
+second pass changed 4 groups: naph?->napts, ivavv->ivave, cnhln->cnlne, cdosg->cdozg
+decryption: 689 cells in 24 rows of 29; matches decryption.txt
+cells: 540 as the key gives them (78.4%); 85 letters changed; 36 lost cells filled; 28 not read
+commonest changes (received->read): o->v 7, v->o 7, s->h 5, n->m 5, e->c 4, u->n 3, n->h 3, n->i 2
+words: 105; whole from the key 38 (36.2%); identified with letters in brackets 63; identified in all 101 (96.2%); not read 4
+control: 69 decryptions in the model; key 0.2504; 1000 shuffled orders mean -0.6239, sd 0.0503, best -0.4814; z = 17.4; shuffles at or above the key: 0
