@@ -1,0 +1,5 @@
+groups on the sheet: 103 | letters received: 512 | grid: 19 full rows of 26 and 18 letters
+words (name markers x left out): 79 | as received: 45 | corrected: 33 | unread: 1 | name markers: 4
+words read: 78 of 79 (98.7%)
+letters of the decryption equal to the reading: 466 of 511 (91.2%)
+control, 200 shuffled column orders: mean 35.3, max 87, reaching 466: 0 of 200

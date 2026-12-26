@@ -1,0 +1,10 @@
+{
+ "system": "SALAMBO: single columnar transposition, ragged, Russian in Latin letters",
+ "indicator": "35512 (spoken 'piat odin dva' = 512; footer written 35572)",
+ "key_number": 35,
+ "width": 26,
+ "cells": 512,
+ "columns_in_sending_order_from_1": [7,5,14,2,4,9,17,23,13,21,16,8,10,11,18,19,6,12,15,20,1,22,3,24,25,26],
+ "rule": "Write the clear text in rows of 26; send the columns whole, top to bottom, in the sending order. The first (cells mod 26) columns have one letter more.",
+ "source_of_key": "Recovered by others: CypherSolver (github.com/dbourdeau/cyphersolver) targets/chicherin1920no7950 (indicator 35526) and targets/kopp1920no764/key.json (indicator 35770; Jacob Houtrouw, issue #3670). Not recovered in this paper."
+}
