@@ -1,0 +1,15 @@
+line signs sign-doubt word-odd code text
+L1 43 1 0 2 [OL] siparti hieri e pocho poi [rof] con li conpagni? e sara con
+L2 36 1 0 5 [ll] ad proibire [bion] e uedere se puo trarre li [K] [hier] [Ser] non dubi
+L3 48 0 0 1 tate per che a buona commissione fara forsi con [bram] qual che cosa
+L4 44 1 2 3 du sarzana [P] [Qui] [nam] sequute quanto ui abbiamo scitto e note male
+L5 47 0 0 5 [huc] con [gel] benche ci busongna [ut] principale con [OL] quasi dice che [ll] anno
+L6 50 0 1 4 gua tuotto [mb] da [Ser] non ci e auiso [ful] sara rimosso e laltro uiene [8/] e nostro
+L7 43 2 0 4 [ef] [Aron] scrriuo e a [mast] aprite la lettera e uederete che [ram] uanno bene
+
+cipher signs 311; sign-level doubts 5; word-level oddities 3
+read without sign doubt: 306 of 311 = 98.4%
+read without any flag:   303 of 311 = 97.4%
+with the code words as units: 303 of 335 = 90.4%
+sign types used 34; code words/signs 24 (21 different): [OL] [rof] [ll] [bion] [K] [hier] [Ser] [bram] [P] [Qui] [nam] [huc] [gel] [ut] [OL] [ll] [mb] [Ser] [ful] [8/] [ef] [Aron] [mast] [ram]
+sign-type counts: a1:23 a2:12 b1:6 bb1:1 c1:20 d1:7 e1:27 e2:15 f1:2 g1:3 h1:7 i1:15 i2:12 i3:1 l1:9 m1:3 mm1:1 n1:23 nn1:2 o1:18 o2:16 p1:10 q1:4 r1:21 rr1:1 s1:3 s2:11 ss1:2 t1:12 tt1:3 u1:9 u2:10 x1:1 z1:1
