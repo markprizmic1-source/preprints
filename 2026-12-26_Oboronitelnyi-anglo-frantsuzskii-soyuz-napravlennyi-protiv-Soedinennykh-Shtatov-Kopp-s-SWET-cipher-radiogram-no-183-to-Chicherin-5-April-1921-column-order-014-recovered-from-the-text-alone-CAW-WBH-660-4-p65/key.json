@@ -1,0 +1,53 @@
+{
+ "system": "SWET 1921 (fixed dinome table + columnar transposition)",
+ "table": "CypherSolver targets/swet1921/key.tsv (frozen, unchanged; swet1921 team)",
+ "order_code": "014",
+ "order_source": "recovered here from ciphertext (cat. 6455, no. 183); indicator late pair 30728 15774 -> 014 / 668",
+ "width": 29,
+ "order": [
+  10,
+  22,
+  14,
+  1,
+  7,
+  18,
+  26,
+  2,
+  19,
+  27,
+  21,
+  0,
+  16,
+  8,
+  13,
+  17,
+  28,
+  5,
+  24,
+  9,
+  11,
+  12,
+  20,
+  3,
+  23,
+  4,
+  6,
+  25,
+  15
+ ],
+ "order_convention": "order[k] = plain column written in the k-th transmitted block (same convention as swet1921/wires.json)",
+ "payload_digits": 668,
+ "fill": 2,
+ "indicators": {
+  "a": "314",
+  "c": "668",
+  "e": "668",
+  "b": "014"
+ },
+ "framing": "opener 80462; digit 3 of body groups 1-10 and the two groups before the last are indicators; counters 00025 (typed 00250), 00050 (typed 0050), 00075, 00100, 00125 removed; the run 31521..50706 resent after 00050 kept once (both receptions carry the repeat)",
+ "witnesses": [
+  "CAW I.301.8.660/4 p. 65 (typed, Moscow intercept, 8 Apr 09.55)",
+  "CAW I.301.8.660/1 pp. 66-67 (handwritten Polish reception nr 74; lacks 07024..45822)"
+ ],
+ "collation": "18 variant groups; where the typed resend and the handwritten copy agree (71231, 41571, 66401) that reading is taken; otherwise the variant giving the better trigram score under the fixed order (choices in NOTES)"
+}

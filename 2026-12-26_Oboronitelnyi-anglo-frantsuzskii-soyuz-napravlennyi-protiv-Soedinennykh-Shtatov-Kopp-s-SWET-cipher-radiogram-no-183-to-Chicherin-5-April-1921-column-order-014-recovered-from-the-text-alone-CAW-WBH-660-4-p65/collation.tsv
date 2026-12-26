@@ -1,0 +1,19 @@
+body_group	typed	handwritten	taken	reason
+2	00110	00510	00110	indicator digit only
+7	83413	86413	83413	better trigram score under the fixed order
+9	33855	33835	33835	better trigram score under the fixed order
+21	34124	50175	50175	better trigram score under the fixed order
+24	03437	03427	03427	better trigram score under the fixed order
+40	71131	71231	71231	typed resend agrees with handwritten
+43	41771	41571	41571	typed resend agrees with handwritten
+48	63401	66401	66401	typed resend agrees with handwritten
+63	53766	56766	56766	better trigram score under the fixed order
+66	36954	63954	63954	better trigram score under the fixed order
+81	19501	19315	19315	better trigram score under the fixed order
+82	07659	97659	97659	better trigram score under the fixed order
+103	18087	17077	18087	better trigram score under the fixed order
+105	14105	24105	14105	better trigram score under the fixed order
+107	86112	96112	86112	better trigram score under the fixed order
+108	36639	34639	34639	better trigram score under the fixed order
+109	99458	89458	99458	better trigram score under the fixed order
+124	41661	41361	41661	better trigram score under the fixed order

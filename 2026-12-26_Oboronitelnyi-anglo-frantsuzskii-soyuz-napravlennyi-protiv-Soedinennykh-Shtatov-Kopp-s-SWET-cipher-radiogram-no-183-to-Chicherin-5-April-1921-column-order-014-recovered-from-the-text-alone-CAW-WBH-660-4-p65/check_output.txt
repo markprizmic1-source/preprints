@@ -1,0 +1,11 @@
+typed: resend of 18 groups after the first 0050 removed
+typed: opener 80462 body groups 138 payload digits 670 indicators {'a': '314', 'c': '668', 'e': '668', 'b': '014'}
+handwritten: body groups 128
+collation: variant groups 18 ; collated body equals transcription_collated.txt
+typed: order 014 width 29, 670 digits, fill 2, score 0.9755
+collated: order 014 width 29, 670 digits, fill 2, score 1.0809
+reading (collated):
+изкруговаусамтаимеюследующиесведения?вбытнобаьбрианаврондонепередконференциеиимбылзаключеноборонительныианглофранцузсыисоюзнаправленныилиротивсоединенныхштатовобгоняющиханглиювморскихвооружениях.подоговоруфранцияполучаетсвободныерукивгерманииаанглиявроссииипереднеиазии.уступкаллоидджвирджабриануповопросуоконтрибуциизапятаясогласиефранциинаподписаниерусскоанглиискоготорговогодоговораиееполитикапоотношениюкврангелюсчитаютсяфактамиподтверждающимисообщение.прод.след.
+words: 66 literal, 5 restored, 1 holes, 72 in all: 91.7% literal, 98.6% with restored
+fixed order, 999 shuffled bodies: 0 score >= 1.0809; best 0.0855
+full search on 20 shuffled bodies (search_controls.tsv, 4-gram score of solver/sa4.c): best 0.0313; the real typed copy reaches 1.1511
