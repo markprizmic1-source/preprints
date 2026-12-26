@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (147)](#historical-cryptography-147) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (148)](#historical-cryptography-148) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,9 +24,9 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (147)
+## Historical cryptography (148)
 
-142 papers and notes, 131 of them on Zenodo. They are grouped by where the correspondence belongs, and inside each group by the date of the document. The Zenodo records are also gathered in one collection (link below).
+144 papers and notes, 135 of them on Zenodo. They are grouped by where the correspondence belongs, and inside each group by the date of the document. The Zenodo records are also gathered in one collection (link below).
 
 **Type** says how the text was reached, as the paper itself states it: *Key rebuilt* (the key was worked out here, from the text or from a decipherment of the time); *Known key* (read with a key that survives or that someone else published); *Edition* (the letter was deciphered at the time or printed, and is edited here); *Shorthand* (a published shorthand system, read); *Analysis* (not solved); *Decipherment* (the title does not say which). *Partial* marks a reading the paper calls partial, provisional or a draft. The type is not a claim of priority: each paper states its own earlier work.
 
@@ -239,6 +239,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 |---|---|---|---|---|---|
 | 1897 | Elgar's Dorabella cipher (14 July 1897): thirty hypothesis tests with shuffled and enciphered controls, a slip-tolerance loophole, and an excess of opposed neighbouring arcs | Analysis | [10.5281/zenodo.24234145](https://doi.org/10.5281/zenodo.24234145) | [`2026-11-14_Elgar-s-Dorabella-cipher-14-July-1897-thirty-hypothesis-tests-with-shu`](2026-11-14_Elgar-s-Dorabella-cipher-14-July-1897-thirty-hypothesis-tests-with-shu) | 2026-11-14 |
 | 1907 | Three diplomatic ciphers partly read: D. A. Sturdza's coded telegram to Alexandru Beldiman (29 September 1907), Leopoldo O'Donnell's cipher letters to Espartero (October 1839), and a sign cipher of 1698 in the Dresden Chiffren packet (working paper: partial results) | Decipherment, partial | [10.5281/zenodo.25132015](https://doi.org/10.5281/zenodo.25132015) | [`2026-12-13_Three-diplomatic-ciphers-partly-read-D-A-Sturdza-s-coded-telegram-t`](2026-12-13_Three-diplomatic-ciphers-partly-read-D-A-Sturdza-s-coded-telegram-t) | 2026-12-13 |
+| 1922 | "Which of them should direct?" The Kozani telegram of 22 March 1922 in the Greek code "Διοικητικόν 1922", read with a partly rebuilt key and checked against its clear text of the time (Philatelic and Postal Museum, Athens, Ε19-84; CypherSolver catalogue 11879; not a first decipherment: the clear text of 1922 survives as Ε19-86; 34 of 37 code groups agreed with it, 91.9%; structure of the code and row order by Andrew Beling, CypherSolver `dioikitikon1925`) | Key rebuilt, partial | [10.5281/zenodo.25671333](https://doi.org/10.5281/zenodo.25671333) | [`2026-12-26_Which-of-them-should-direct-the-Kozani-telegram-of-22-March-1922-in-the-Greek-code-Dioikitikon-1922-read-with-a-partly-rebuilt-key-E19-84`](2026-12-26_Which-of-them-should-direct-the-Kozani-telegram-of-22-March-1922-in-the-Greek-code-Dioikitikon-1922-read-with-a-partly-rebuilt-key-E19-84) | 2026-12-26 |
 | 1947 | "Names and address in code": an enciphered Etzel (Irgun) intelligence slip of 28 July 1947, read with its key (Jabotinsky Institute in Israel, IL-JI-ARC-111070; CypherSolver catalogue 11461; one Hebrew alphabet with every fourth letter a dummy; 33 of 33 real letters read; the key found from a list in clear in the same file) | Key rebuilt | [10.5281/zenodo.25671125](https://doi.org/10.5281/zenodo.25671125) | [`2026-12-26_Names-and-address-in-code-an-enciphered-Etzel-intelligence-slip-of-28-July-1947-read-with-its-key-IL-JI-ARC-111070`](2026-12-26_Names-and-address-in-code-an-enciphered-Etzel-intelligence-slip-of-28-July-1947-read-with-its-key-IL-JI-ARC-111070) | 2026-12-26 |
 
 *Adding a paper: put its row in the group it belongs to, in order of the document's date, and raise the count in the heading and in the contents line.*

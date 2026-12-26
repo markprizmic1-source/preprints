@@ -1,0 +1,11 @@
+groups 37 | different 31
+ before the clear text: firm 25
+ before the clear text: probable 11
+ before the clear text: open 1
+ agree with the clear text 34 = 91.9% | wrong ['1370', '1370'] | open ['051']
+labels fixed 23 | pages 21 | tables of forms 2
+ groups of the telegram without a label in the key: []
+row test, telegram Ε19-84: 16 words | same place 15 | within one 16
+ best of 100000 shuffles within one: 9; shuffles reaching 16: 0
+row test, telegram Ε17-166: 20 groups | 7 crib words, same row 7 | best of 100000 shuffles 5
+fifth digits: {'1': ['67851 διεύθυνσις'], '3': ['09283 ὑποβιβασθέντος', '23343 τάξεως', '49903 ὁριστικοῦ', '67823 διευθυντοῦ', '84673 ἀφίξεως', '90383 ἀδείας'], '5': ['21115 τηλεγραφητήν', '34405 (Καμβασι)νόν', '67855 διεύθυνσιν', '88735 ἀποφυγήν'], '8': ['16228 προστριβῶν'], '9': ['84569 βαθμοῦ']}
