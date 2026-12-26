@@ -1,0 +1,22 @@
+# RIA MS 23 Q 6 (cat. 1243), p. 50, col. b, last three lines: the note of Semus after Domhnall's colophon.
+# One row per word, in manuscript order. Columns: kind | manuscript letters | reading | how | status
+# kind: C = cipher word, P = word written plainly. Insular g is written g; the stroke over "tin" is shown as (stroke).
+# status: firm | p85 | p80 | open | unread (P words: firm | probable | unread)
+C | gug | gug | ft = u | open
+C | btin(stroke) | a tinn | b = a; stroke = n | p80
+C | mp | mo | p = o | firm
+C | dscirc | deirc | sc = e | firm
+P | re | ré | plain | firm
+C | hbngstriftg | haistriug | hb = a; ng = i; ft = u | firm
+P | as in | as in | plain | firm
+C | ggggg | cúige | five g under one bar | p85
+C | sp | so | p = o | firm
+P | fa | fa | plain | firm
+C | cbisc | Caisc | b = a | firm
+P | misi | misi | plain | firm
+P | Sem(us) | Semus | plain, abbreviated | firm
+P | in thi ar caid | in thí ar caid | plain | unread
+P | [et] ni leigf(ed) ucum fisig | ocus ní leigfed ucum fisig | plain | firm
+P | dia l(stroke)sa | Dia liumsa | plain, abbreviated | probable
+P | Dabi | Dabí | plain | firm
+P | iund | iund | plain | unread

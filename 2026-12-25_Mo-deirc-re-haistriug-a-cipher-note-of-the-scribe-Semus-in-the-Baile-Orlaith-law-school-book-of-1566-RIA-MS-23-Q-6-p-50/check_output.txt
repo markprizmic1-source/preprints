@@ -1,0 +1,9 @@
+cipher words 8 cipher letters 38
+  open : 1 words, 3 letters (7.9%): gug = gug
+  p80  : 1 words, 4 letters (10.5%): btin(stroke) = a tinn
+  firm : 5 words, 26 letters (68.4%): mp = mo, dscirc = deirc, hbngstriftg = haistriug, sp = so, cbisc = Caisc
+  p85  : 1 words, 5 letters (13.2%): ggggg = cúige
+letters in words read firmly: 26 of 38 = 68.4%
+letters in words read firmly or as probable: 35 of 38 = 92.1%
+letters given a value by the two systems alone: 33 of 38 = 86.8%
+reading: gug a tinn mo deirc ré haistriug as in cúige so fa Caisc
