@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (138)](#historical-cryptography-138) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (141)](#historical-cryptography-141) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -24,7 +24,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (140)
+## Historical cryptography (141)
 
 140 papers and notes, 131 of them on Zenodo. They are grouped by where the correspondence belongs, and inside each group by the date of the document. The Zenodo records are also gathered in one collection (link below).
 
@@ -188,6 +188,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 |---|---|---|---|---|---|
 | 1737 | An independent solution of Vice-Chancellor A. I. Ostermann's cipher rescript to I. P. Kalushkin, Russian resident in Persia, 17 April 1737 (GKUAO GAAO, f. 394, op. 1 dop., d. 11, l. 21) | Key rebuilt | [10.5281/zenodo.24234135](https://doi.org/10.5281/zenodo.24234135) | [`2026-11-14_An-independent-solution-of-Vice-Chancellor-A-I-Ostermann-s-cipher-resc`](2026-11-14_An-independent-solution-of-Vice-Chancellor-A-I-Ostermann-s-cipher-resc) | 2026-11-14 |
 | 1888 | Russian Foreign Ministry and Naval Ciphers at the New York Consulate-General, 1888–1897 | Decipherment | [10.5281/zenodo.24233422](https://doi.org/10.5281/zenodo.24233422) | [`2026-11-14_Russian-Foreign-Ministry-and-Naval-Ciphers-at-the-New-York-Consulate-G`](2026-11-14_Russian-Foreign-Ministry-and-Naval-Ciphers-at-the-New-York-Consulate-G) | 2026-11-14 |
+| 1921 | "Въезд в Россию Эдварду Штейнеру не разрешен": the Soviet SWET cipher radiogram no. 114 from Moscow (Karakhan) to Viktor Kopp in Berlin, 13 April 1921, read with a known column order (CAW-WBH I.301.8.660/3, p. 123; CypherSolver catalogue 9197) — 49 of 53 words exact (92.5%); table by C. Vander Galien, Order 071 by D. Oranchak and CypherSolver `krestinsky1921no499`; not a first break of the cipher | Known key | GitHub only | [`2026-12-26_Vezd-v-Rossiyu-Eduardu-Shteineru-ne-razreshen-the-Soviet-SWET-cipher-radiogram-no-114-Moscow-to-Kopp-13-April-1921-read-with-a-known-column-order-CAW-WBH-660-3-p123`](2026-12-26_Vezd-v-Rossiyu-Eduardu-Shteineru-ne-razreshen-the-Soviet-SWET-cipher-radiogram-no-114-Moscow-to-Kopp-13-April-1921-read-with-a-known-column-order-CAW-WBH-660-3-p123) | 2026-12-26 |
 
 ### The Americas, Africa and colonial administrations (19th and 20th centuries)
 
