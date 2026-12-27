@@ -1,0 +1,46 @@
+code	value	block	status	basis
+10	a	syllable	sure	Abraham; anarquía; "10 nombrarlo"
+11	ab	syllable	sure	Abraham (question); next to 10 a
+21	al	syllable	sure	alma
+24	an	syllable	sure	vendrían
+95	bra	syllable	sure	Abraham
+110	c	syllable	sure	conflicto
+135	con	syllable	sure	conveniente; conflicto (two places)
+193	dri	syllable	sure	vendrían
+227	ente	syllable	sure	conveniente; the question has this word in clear
+268	fli	syllable	sure	conflicto
+270	flu	syllable	sure	influir (question); two after 268 fli
+307	gon	syllable	sure	González
+341	ha	syllable	sure	Abraham; ha sido (two places)
+368	in	syllable	sure	influir (question)
+374	ir	syllable	sure	influir (question)
+416	le	syllable	sure	González
+450	m	syllable	sure	Abraham
+451	m	syllable	sure	Abraham (question); second number for m, next to 450
+455	ma	syllable	sure	alma
+487	ni	syllable	sure	conveniente; next to 488 no
+488	no	syllable	sure	no; next to 487 ni
+501	nar	syllable	sure	anarquía
+564	pas	syllable	probable	tropas
+602	qui	syllable	sure	anarquía
+606	ra	syllable	sure	Abraham (question); next to 607 re
+607	re	syllable	sure	resistiría; revoltosas (two places)
+638	ría	syllable	sure	resistiría
+661	sas	syllable	probable	revoltosas; two before 663 sis
+663	sis	syllable	sure	resistiría
+686	ti	syllable	sure	resistiría; next to 687 to
+687	to	syllable	sure	conflicto; next to 686 ti
+697	to	syllable	probable	revoltosas; 687 is to elsewhere; both copies have 697, so a slip in coding or a second value
+729	tro	syllable	probable	tropas
+780	ve	syllable	sure	conveniente
+791	vol	syllable	probable	revoltosas
+794	ven	syllable	sure	vendrían
+835	z	syllable	sure	González; next to 836 za
+836	za	syllable	sure	González; next to 835 z
+1990	federal	word	probable	fuerza federal
+2037	fuerza	word	probable	fuerza federal; number (singular/plural) open
+2089	gobernador	word	sure	a nombrarlo gobernador
+2325	legislatura	word	probable	se resistiría a nombrarlo gobernador; article not sent
+2505	nombramiento	word	sure	De la Barra's question has the word in clear
+2991	revolución	word	sure	el alma de la revolución
+3092	sido	word	sure	él ha sido el alma

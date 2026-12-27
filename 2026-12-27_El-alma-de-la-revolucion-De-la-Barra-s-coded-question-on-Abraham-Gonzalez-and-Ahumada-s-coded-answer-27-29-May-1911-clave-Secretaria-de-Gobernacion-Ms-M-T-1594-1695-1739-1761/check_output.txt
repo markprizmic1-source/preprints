@@ -1,0 +1,9 @@
+groups 56 distinct 45 key values 45
+words 23 sure 18 probable 5
+question Q: 11 groups, 5 already valued from the answer A, 6 new
+all syllables: 37 of 37 neighbouring pairs in alphabetical order (initial letter for syllables); best of 100000 shuffles 27, 0 reach it
+sure syllables: 32 of 32 neighbouring pairs in alphabetical order (initial letter for syllables); best of 100000 shuffles 24, 0 reach it
+words: 6 of 6 neighbouring pairs in alphabetical order (initial letter for syllables); best of 100000 shuffles 6, 17 reach it
+transcription.txt and words.tsv give the same groups in the same order
+A 20 code words, 15 sure, 45 groups
+Q 3 code words, 3 sure, 11 groups
