@@ -1,0 +1,16 @@
+{
+ "system": "ROSSIA-type single columnar transposition of Russian in Latin letters",
+ "indicator": "66185",
+ "cells": 185,
+ "width": 20,
+ "order_sent_zero_based": [3, 13, 9, 14, 16, 10, 17, 1, 4, 7, 18, 6, 8, 15, 5, 11, 2, 12, 19, 0],
+ "order_source": "CypherSolver, targets/chicherin1919no1586/key.json (dispatch 1586, 16 December 1919, indicator 42300), used unchanged",
+ "rule": "Write the clear text in rows of 20; send the columns whole, top to bottom, in the listed order. Columns 0-4 have 10 cells, the others 9.",
+ "frame": {
+  "first_column": "Groups 1-2 ('rilt 08') stand for the first sent column (plain column 3, 10 cells). Used as r, i, ?, l, t and five unknown cells: r i l t fit rows 0, 1, 3, 4; row 2 needs a.",
+  "lost_group_after": 18,
+  "lost_group_note": "One group of 5 letters is missing in both copies after group 18 (iiied); placement tested at every boundary (check.py)."
+ },
+ "copy_choice": {"8": "T", "21": "T", "25": "T", "27": "T", "29": "T", "32": "T", "34": "T", "13": "T"},
+ "copy_choice_note": "Groups not listed are the same in both copies or follow W."
+}

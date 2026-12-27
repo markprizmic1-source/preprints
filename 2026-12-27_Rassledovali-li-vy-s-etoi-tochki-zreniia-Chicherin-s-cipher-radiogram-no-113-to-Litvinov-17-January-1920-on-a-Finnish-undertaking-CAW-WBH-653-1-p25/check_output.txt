@@ -1,0 +1,21 @@
+Deciphered grid (? = no received letter; letters as chosen in key.json):
+  uverenylivychtozap?e
+  dpriiatiemfinnovne?k
+  ryv?etsiaprovokaeiia
+  vpolneligarantirovan
+  ochtozaetimstoiatnas
+  his?opzdesimeiutsiap
+  odo?ren?iasassledova
+  lil?vys?lvitechkizre
+  nii?otv?ttcncmedlenn
+  ost?p
+
+Reading: uvereny li vy chto za p[r]edpriiatiem finnov ne [s]kryv[a]etsia provoka[c]iia vpolne li garantirovano chto za etim stoiat nashi s[t]op zdes imeiutsia podo[z]ren[i]ia [r]assledovali l[i] vy s [eto]i tochki zrenii[a] otv[e]tt[e] n[e]medlenno st[o]p
+
+words 32; exact 20 (62.5%); touching a lost cell 9; ceiling 23 (71.9%)
+cells 185; received 174; received and equal to the reading 168 (90.8%); corrected 6
+
+score (mean natural-log 4-gram probability): -2.319
+lost group: best after iiied (-2.319); next after rvopl (-2.475), iaaav (-2.521)
+999 random orders: best -3.903, mean -4.486, sd 0.187, z 11.6, at or above 0
+999 shuffled streams: best -3.928, mean -4.516, sd 0.192, z 11.4, at or above 0

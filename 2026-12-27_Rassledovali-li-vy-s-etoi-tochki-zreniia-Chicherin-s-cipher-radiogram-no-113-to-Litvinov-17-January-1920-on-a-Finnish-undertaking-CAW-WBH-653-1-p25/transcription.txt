@@ -1,0 +1,43 @@
+# CAW-WBH I.301.8.653, part 1, PDF p. 25 (Wilno teletype relay no. 3206, 18/1 21:20, of station 6's reception) = W
+# CAW-WBH I.301.8.653, part 2, PDF p. 83 (station 6 typescript, "przesłano Hughesem dnia 18/1") = T
+# Heading (both): ex de ptg nr 76 w 56 17/1 23.52 litwinoff copenhague = number onehundred fortysix stop 66185
+# Closing (both): 66185 = 17 january 1920 nr 113 = tschitscherin (W: "navary ... no 11.-")
+# '-' = group missing in that copy; one group (5 letters) is missing in both after iiied.
+# group  W       T
+1	rilt	rilt
+2	08	08
+3	tnoto	tnoto
+4	iscmv	iscmv
+5	mpais	mpais
+6	avtoo	avtoo
+7	kiiul	kiiul
+8	jeano	heane
+9	otsdi	otsdi
+10	lyfrr	lyfrr
+11	misic	misic
+12	peivn	peivn
+13	-	iozev
+14	pypci	pypci
+15	diise	diise
+16	ienoo	ienoo
+17	rvopl	rvopl
+18	iiied	iiied
+19	iaaav	iaaav
+20	rnyts	rnyts
+21	lazus	lazns
+22	vieag	vieag
+23	teilt	teilt
+24	zvara	zvara
+25	tekdu	tekdn
+26	atezp	atezp
+27	oytci	eytci
+28	oasma	oasma
+29	tnorv	tnerv
+30	ohsol	ohsol
+31	ithnv	ithnv
+32	ntoso	ntese
+33	cekan	cekan
+34	spaon	spaen
+35	udrvo	udrve
+36	holno	holno
+# T's typewriter prints o as a filled dot (tn●t●, avt●●, ●tsdi, i●zev, ien●●, rv●pl, ●asma, ●hs●l, h●ln●); given here as o. Real differences W/T: jeano/heane, lazus/lazns, tekdu/tekdn, oytci/eytci, tnorv/tnerv, ntoso/ntese, spaon/spaen, udrvo/udrve; group 13 only in T.
