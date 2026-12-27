@@ -1,0 +1,5 @@
+# A: NARA RG 59 M316, frame 041-1064 (American reception), opening block as transcribed (opener + groups to 42335, counter 00025 kept).
+# A has a gap of about 45 groups after 34540 and blotted digits; its other readings used are in collation.tsv.
+15793 15925 99241 36190 22181 25796 36090 82522 46819 60464 21296 81270 91105
+53849 26112 24576 98868 73986 63407 09090 22498 22706 73686 64442 08565 00025
+25686 52051 87479 99146 50955 50581 02755 96792 42335

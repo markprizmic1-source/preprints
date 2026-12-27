@@ -1,0 +1,12 @@
+A (NARA, opening block): 35 groups incl. opener and counter; P1: 111 groups; P2: 143 groups, 137 body groups after counters
+collation points: 28 {'no majority: P2 (only complete copy)': 20, 'A (P2 omits the group)': 1, 'majority (two copies agree)': 5, 'P2 group defective; other copy kept': 2}
+positions where the text departs from P2: [10, 36, 41, 60, 109]
+collated body: 137 groups; equals the rule applied to the earlier text and P2
+indicators (collated): {'a': '077', 'c': '662', 'e': '662', 'b': '077'} ; stream digits 665 payload 662 fill 3
+order 077 width 23: two-copy text score 0.6698; three-copy text score 1.1339
+reading:
+ganzgeheim.?rtraulich.anradek.unterberufungaufdichverbreitetgeiergeruechtedassbrandlervonradekfuenftausendmarkerhaltenundkonstruiertpolitischeauklagengegenbrandlerthdieseintriganten?nde?chtbeweisedassaktionmitmoskauergeldernorganisiertwurde.indieserzeitwosieausserdiesemnichtsproduzierenmussicherklaerendassdieberufunggeiersaufradeaeeineschamloseluegeisng.wennbismorgenkeintelegrammerhaltenmitdementierungvongeiersgeruechtenwerdeichindeinemnameneintelegrammbrandleruebergeben.fortfoigt
+words: 80; literal 73 (91.2%); one-pair repairs 5 (97.5% with them); unread 2
+fixed order, 999 shuffled bodies: 0 reach 1.1339; best -0.4187
+999 random width-23 orders on the collated text: 0 reach 1.1339; best -0.3611
+shuffled bodies with free choice at the 17 two-copy points (199 runs): best -0.2521 against 1.1339
