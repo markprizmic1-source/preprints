@@ -26,7 +26,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 
 ## Historical cryptography (157)
 
-156 papers and notes, 145 of them on Zenodo. They are grouped by where the correspondence belongs, and inside each group by the date of the document. The Zenodo records are also gathered in one collection (link below).
+157 papers and notes, 145 of them on Zenodo. They are grouped by where the correspondence belongs, and inside each group by the date of the document. The Zenodo records are also gathered in one collection (link below).
 
 **Type** says how the text was reached, as the paper itself states it: *Key rebuilt* (the key was worked out here, from the text or from a decipherment of the time); *Known key* (read with a key that survives or that someone else published); *Edition* (the letter was deciphered at the time or printed, and is edited here); *Shorthand* (a published shorthand system, read); *Analysis* (not solved); *Decipherment* (the title does not say which). *Partial* marks a reading the paper calls partial, provisional or a draft. The type is not a claim of priority: each paper states its own earlier work.
 
