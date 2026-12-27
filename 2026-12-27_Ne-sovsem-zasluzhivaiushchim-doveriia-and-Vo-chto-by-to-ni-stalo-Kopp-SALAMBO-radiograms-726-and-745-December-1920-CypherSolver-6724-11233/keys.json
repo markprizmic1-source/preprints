@@ -1,0 +1,138 @@
+{
+ "726": {
+  "catalogue": 6724,
+  "indicator": "90583",
+  "cells": 583,
+  "width": 23,
+  "order_zero_based": [
+   3,
+   0,
+   6,
+   18,
+   1,
+   7,
+   10,
+   17,
+   11,
+   4,
+   13,
+   16,
+   12,
+   19,
+   21,
+   14,
+   22,
+   2,
+   5,
+   8,
+   9,
+   15,
+   20
+  ],
+  "order_note": "k-th entry = grid column (0-based) whose letters are sent k-th; ragged fill, the first cells%width columns are one row longer",
+  "lost_groups": [
+   [
+    25,
+    5
+   ]
+  ],
+  "A": "transcription_726_A.txt",
+  "B": "alignB_726.txt",
+  "tokens": "words_726_tokens.txt",
+  "sheet_supports": [
+   [
+    4,
+    2,
+    5,
+    "c"
+   ],
+   [
+    5,
+    4,
+    2,
+    "c"
+   ],
+   [
+    9,
+    4,
+    3,
+    "c"
+   ],
+   [
+    9,
+    6,
+    5,
+    "c"
+   ],
+   [
+    11,
+    2,
+    1,
+    "c"
+   ],
+   [
+    2,
+    4,
+    1,
+    "i"
+   ],
+   [
+    8,
+    1,
+    5,
+    "d"
+   ],
+   [
+    18,
+    5,
+    3,
+    "n"
+   ]
+  ],
+  "order_credit": "Identical to CypherSolver targets/kopp1920/frozen/key.json (key 90, Kopp no. 673, catalogue 6645, read by Craig Vander Galien; MIT licence). Found again here from the ciphertext alone."
+ },
+ "745": {
+  "catalogue": 11233,
+  "indicator": "close 8760 (cells 598 as received + 10 lost)",
+  "cells": 608,
+  "width": 20,
+  "order_zero_based": [
+   8,
+   16,
+   13,
+   5,
+   14,
+   18,
+   4,
+   9,
+   11,
+   1,
+   10,
+   15,
+   17,
+   3,
+   6,
+   7,
+   12,
+   19,
+   0,
+   2
+  ],
+  "order_note": "as above",
+  "lost_groups": [
+   [
+    480,
+    5
+   ],
+   [
+    550,
+    5
+   ]
+  ],
+  "A": "transcription_745_A.txt",
+  "B": "alignB_745.txt",
+  "tokens": "words_745_tokens.txt",
+  "sheet_supports": [],
+  "order_credit": "Recovered here from the ciphertext alone; no match in CypherSolver's key files (commit 9f16294)."
+ }
+}

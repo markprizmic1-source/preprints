@@ -1,0 +1,10 @@
+== no. 726 (catalogue 6724): 116 groups, 578 letters transcribed + 5 lost = 583 cells, width 23
+   transcriptions A/B disagree at 99 letters; groups of unequal length (A kept): 6
+   words 96: as received 61 (63.5%), corrected 32, unread 3; read incl. corrected 96.9%
+   letters in unread stretches: 14
+   score -0.470; 1000 random orders: mean -1.990 sd 0.088 max -1.650 (z=17.4, 0/1000 reach it); 1000 shuffled texts max -1.670
+== no. 745 (catalogue 11233): 120 groups, 598 letters transcribed + 10 lost = 608 cells, width 20
+   transcriptions A/B disagree at 64 letters; groups of unequal length (A kept): 5
+   words 89: as received 43 (48.3%), corrected 43, unread 3; read incl. corrected 96.6%
+   letters in unread stretches: 30
+   score -0.391; 1000 random orders: mean -1.912 sd 0.086 max -1.648 (z=17.7, 0/1000 reach it); 1000 shuffled texts max -1.681
