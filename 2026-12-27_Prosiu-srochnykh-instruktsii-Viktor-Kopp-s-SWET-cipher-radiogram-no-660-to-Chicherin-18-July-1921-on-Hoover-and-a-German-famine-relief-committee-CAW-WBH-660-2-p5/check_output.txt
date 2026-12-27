@@ -1,0 +1,13 @@
+order 031 = swet1921 wires ['240', '285', '604', '650']
+sheet: 209 groups, 7 counters 00025-00175, opener 4608?; groups between counters [25, 25, 23, 23, 49, 25, 25, 7]
+repeated stretch: copy 1 = sheet groups 92-118, copy 2 = 119-146
+frame: 181 groups = 157 as on the sheet + 19 with figure changes + 5 lost (masked)
+frame sources: {'sheet': 146, 'lost': 5, 'copy 2': 8, 'copy 1': 22}
+figure changes: {'Morse': 17, 'overstrike': 1, 'non-Morse': 7}
+sheet groups not used: 25 (all in the repeated stretch: True)
+indicators: early 031/882, late 882/031; payload 885 = 882 + fill 3 (last group 77000)
+decoded 441 pairs; 25 with a masked figure, 0 on an open cell
+letter-model score: final frame 0.758; same frame without the 25 figure changes 0.636; and also without the block reorder 0.491
+control 1: 0/999 shuffles of the 176 frame groups reach 0.758 (max 0.075, mean -0.115)
+control 2: 0/999 random 27-column orders reach it (max 0.071)
+words 92: L 34 (37.0%), M 28 (L+M 67.4%), R 27 (L+M+R 96.7%), G 3 (3.3%)

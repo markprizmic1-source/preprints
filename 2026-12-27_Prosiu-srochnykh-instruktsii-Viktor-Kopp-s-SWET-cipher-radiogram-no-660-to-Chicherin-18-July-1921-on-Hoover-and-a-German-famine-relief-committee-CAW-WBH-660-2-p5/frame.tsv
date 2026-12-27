@@ -1,0 +1,182 @@
+frame_index	sheet_index	sheet_group	frame_group	source	figure_changes	note
+0	1	09160	09160	sheet		
+1	2	23566	23566	sheet		
+2	3	10061	10061	sheet		
+3	4	57478	57478	sheet		
+4	5	97104	97104	sheet		
+5	6	33104	33104	sheet		
+6	7	10623	10623	sheet		
+7	8	08318	08318	sheet		
+8	9	16926	16926	sheet		
+9	10	17287	17287	sheet		
+10	11	49952	49951	sheet	5:2>1 Morse	
+11	12	20963	10943	sheet	1:2>1 overstrike; 4:6>4 non-Morse	first figure overstruck on the sheet
+12	13	96067	78167	sheet	1:9>7 non-Morse; 2:6>8 non-Morse; 3:0>1 Morse	
+13	14	19361	19461	sheet	3:3>4 Morse	
+14	15	04313	04313	sheet		
+15	16	08438	08438	sheet		
+16	17	11514	11514	sheet		
+17	18	19828	19828	sheet		
+18	19	86685	86685	sheet		
+19	20	41441	41441	sheet		
+20	21	34916	34915	sheet	5:6>5 Morse	
+21	22	73144	73144	sheet		
+22	23	42377	42377	sheet		
+23	24	30094	30094	sheet		
+24	25	19543	19543	sheet		
+25	26	14906	14906	sheet		
+26	27	19283	19284	sheet	5:3>4 Morse	
+27	28	39918	39918	sheet		
+28	29	44489	44489	sheet		
+29	30	15350	15350	sheet		
+30	31	87991	87991	sheet		
+31	32	62090	62090	sheet		
+32	33	02390	02390	sheet		
+33	34	50079	50079	sheet		
+34	35	18912	18912	sheet		
+35	36	18289	18289	sheet		
+36	37	85033	85033	sheet		
+37	38	70716	70716	sheet		
+38	39	63240	63240	sheet		
+39	40	33154	33154	sheet		
+40	41	00717	00717	sheet		
+41	42	36809	37310	sheet	2:6>7 Morse; 3:8>3 non-Morse; 4:0>1 Morse; 5:9>0 Morse	
+42	43	94841	94741	sheet	3:8>7 Morse	
+43	44	68847	68847	sheet		
+44	45	85489	85489	sheet		
+45	46	90281	90281	sheet		
+46	47	41053	41053	sheet		
+47	48	76087	76087	sheet		
+48	49	63334	63334	sheet		
+49	50	89135	89135	sheet		
+50	51	41455	41455	sheet		
+51	52	62951	62951	sheet		
+52	53	30038	30038	sheet		
+53	54	13411	13411	sheet		
+54	55	39580	39580	sheet		
+55	56	94007	94007	sheet		
+56	57	50230	50230	sheet		
+57	58	81716	81716	sheet		
+58	59	02416	02416	sheet		
+59	60	07261	07261	sheet		
+60			?????	lost		group lost in reception; masked
+61			?????	lost		group lost in reception; masked
+62	61	68531	68531	sheet		
+63	62	47010	47010	sheet		
+64	63	65790	65790	sheet		
+65	64	99980	99980	sheet		
+66	65	52091	52091	sheet		
+67	66	34441	34441	sheet		
+68	67	45834	45834	sheet		
+69	68	31563	31563	sheet		
+70	69	21536	21536	sheet		
+71	70	20531	20531	sheet		
+72	71	04096	04096	sheet		
+73	72	40850	40850	sheet		
+74	73	10504	10504	sheet		
+75	74	09629	09629	sheet		
+76	75	58403	58403	sheet		
+77	76	39312	39312	sheet		
+78	77	81994	81994	sheet		
+79	78	24012	24012	sheet		
+80	79	70445	70445	sheet		
+81	80	46048	46048	sheet		
+82	81	21272	21272	sheet		
+83	82	29192	29192	sheet		
+84	83	31198	31188	sheet	4:9>8 Morse	
+85	84	53110	53110	sheet		
+86	85	03933	02933	sheet	2:3>2 Morse	
+87	86	53534	53534	sheet		
+88	87	17100	17100	sheet		
+89	88	42992	42992	sheet		
+90	89	32317	32317	sheet		
+91	90	50293	40293	sheet	1:5>4 Morse	
+92	91	82605	82205	sheet	3:6>2 non-Morse	
+93			?????	lost		group lost in reception; masked
+94	119	47319	47419	copy 2, first group of the restart	3:3>4 Morse	placed in the gap left by copy 1 (see section 3)
+95	92	50230	50230	copy 1 (same in copy 2)		
+96	93	44520	44520	copy 1 (same in copy 2)		
+97	94	19598	19598	copy 1 (same in copy 2)		
+98	95	46192	36192	copy 1	1:4>3 Morse	
+99			?????	lost		group lost in reception; masked
+100			?????	lost		group lost in reception; masked
+101	124	66695	66695	copy 2		
+102	96	28019	28019	copy 1		
+103	97	21203	21203	copy 1		
+104	98	80832	80832	copy 1		
+105	127	10306	10306	copy 2		
+106	100	64167	64167	copy 1		
+107	101	99572	99572	copy 1 (same in copy 2)		
+108	130	55853	55853	copy 2		
+109	103	41159	41159	copy 1 (same in copy 2)		
+110	104	88713	88713	copy 1		
+111	105	80587	80587	copy 1 (same in copy 2)		
+112	106	54810	54810	copy 1 (same in copy 2)		
+113	107	56165	56165	copy 1		
+114	108	28691	28691	copy 1 (same in copy 2)		
+115	109	30139	30139	copy 1 (same in copy 2)		
+116	110	99176	99176	copy 1 (same in copy 2)		
+117	111	31829	31829	copy 1 (same in copy 2)		
+118	112	62153	62153	copy 1 (same in copy 2)		
+119	113	45549	45549	copy 1 (same in copy 2)		
+120	114	22675	32675	copy 1	1:2>3 Morse	
+121	115	03086	03082	copy 1	5:6>2 non-Morse	
+122	143	34147	34147	copy 2		
+123	144	25499	25499	copy 2		
+124	145	18204	18204	copy 2		
+125	146	84080	84080	copy 2 (same in copy 1)		
+126	147	62690	62690	sheet		
+127	148	60602	60602	sheet		
+128	149	63901	63901	sheet		
+129	150	83994	83994	sheet		
+130	151	68025	68025	sheet		
+131	152	31413	31413	sheet		
+132	153	85088	85088	sheet		
+133	154	31121	31121	sheet		
+134	155	91045	91045	sheet		
+135	156	61409	61409	sheet		
+136	157	17330	17330	sheet		
+137	158	78114	78114	sheet		
+138	159	44149	44149	sheet		
+139	160	14484	14484	sheet		
+140	165	87684	87684	sheet, block reorder		sheet groups 161-164 and 165-168 typed in swapped order
+141	166	64108	64108	sheet, block reorder		sheet groups 161-164 and 165-168 typed in swapped order
+142	167	09863	09863	sheet, block reorder		sheet groups 161-164 and 165-168 typed in swapped order
+143	168	52491	52491	sheet, block reorder		sheet groups 161-164 and 165-168 typed in swapped order
+144	161	28132	28132	sheet, block reorder		sheet groups 161-164 and 165-168 typed in swapped order
+145	162	74727	74727	sheet, block reorder		sheet groups 161-164 and 165-168 typed in swapped order
+146	163	88892	88892	sheet, block reorder		sheet groups 161-164 and 165-168 typed in swapped order
+147	164	48010	48010	sheet, block reorder		sheet groups 161-164 and 165-168 typed in swapped order
+148	169	02356	02356	sheet		
+149	170	08526	08526	sheet		
+150	171	81100	81100	sheet		
+151	172	83855	83855	sheet		
+152	173	27301	27301	sheet		
+153	174	90724	90724	sheet		
+154	175	63633	63633	sheet		
+155	176	11328	11328	sheet		
+156	177	62420	62420	sheet		
+157	178	49601	49601	sheet		
+158	179	84151	84151	sheet		
+159	180	32111	32111	sheet		
+160	181	83411	83411	sheet		
+161	182	10780	10780	sheet		
+162	183	10711	10711	sheet		
+163	184	63202	63202	sheet		
+164	185	60402	60401	sheet	5:2>1 Morse	
+165	186	36833	36833	sheet		
+166	187	31146	31146	sheet		
+167	188	09910	09910	sheet		
+168	189	01630	01630	sheet		
+169	190	81254	81254	sheet		
+170	191	09542	09542	sheet		
+171	192	34914	34814	sheet	3:9>8 Morse	
+172	193	87870	87870	sheet		
+173	194	66826	66826	sheet		
+174	195	07189	07189	sheet		
+175	196	90921	90921	sheet		
+176	197	88151	88951	sheet	3:1>9 non-Morse	
+177	198	48040	48040	sheet		
+178	199	33452	33452	sheet		
+179	200	19101	19101	sheet		
+180	201	77000	77000	sheet		

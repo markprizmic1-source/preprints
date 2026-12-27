@@ -1,0 +1,6 @@
+{"cipher": "SWET 1921 (CypherSolver targets/swet1921/key.tsv, unchanged)",
+ "order_code": "031",
+ "order": [4,19,23,14,24,2,3,6,12,15,17,5,9,0,25,11,18,1,22,7,8,13,21,10,16,20,26],
+ "length": 882,
+ "fill": 3,
+ "notes": "Order 031 is the 27-column order of swet1921 wires 285, 604, 240 and 650 (wires.json, later031.txt). The frame (frame.tsv) is built from the sheet transcription; check.py rebuilds it and asserts it equals frame.json."}
