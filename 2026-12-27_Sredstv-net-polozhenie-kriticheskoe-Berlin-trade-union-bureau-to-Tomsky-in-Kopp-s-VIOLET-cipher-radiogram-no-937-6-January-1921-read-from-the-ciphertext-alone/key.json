@@ -1,0 +1,31 @@
+{
+ "width": 23,
+ "cells": 635,
+ "plain_column_for_each_wire_block_zero_based": [
+  12,
+  1,
+  11,
+  13,
+  16,
+  2,
+  22,
+  3,
+  21,
+  5,
+  6,
+  7,
+  9,
+  14,
+  17,
+  18,
+  0,
+  10,
+  4,
+  20,
+  8,
+  15,
+  19
+ ],
+ "gaps_inserted_before_cipher_offset": [],
+ "convention": "Plaintext is written in rows of the given width; the wire sends the columns one after another; the i-th block of the wire fills plaintext column o[i] top to bottom (long columns first are those with index < cells mod width)."
+}

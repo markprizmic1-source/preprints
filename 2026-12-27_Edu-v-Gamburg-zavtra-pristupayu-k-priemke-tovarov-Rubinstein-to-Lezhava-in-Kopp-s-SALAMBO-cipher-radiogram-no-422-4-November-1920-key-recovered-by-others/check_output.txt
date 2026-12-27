@@ -1,0 +1,2 @@
+422: words 29, exact 9 (31.0%), identified 25 (86.2%), not read 4; cells 251, changed/filled 25
+   key score 0.176; 1000 shuffled orders mean -1.049 sd 0.101 max -0.751; z = 12.2
