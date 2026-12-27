@@ -1,0 +1,7 @@
+bhntdlng -> antoi pairs ['bh', 'dl', 'ng'] agrees
+dlndlch -> onoch pairs ['dl', 'dl'] agrees
+cipher words 2 | clear cipher letters 15 | pairs 5 | letters in pairs 10 | plain letters 5
+vowel letters in the cipher words 0
+use of each pair {'bh': 1, 'dl': 3, 'ng': 1}
+damaged letters read from outline 1
+shuffles of the letters inside each word: 200000; with 5 or more pairs: 58 (0.029%); giving both readings: 0
