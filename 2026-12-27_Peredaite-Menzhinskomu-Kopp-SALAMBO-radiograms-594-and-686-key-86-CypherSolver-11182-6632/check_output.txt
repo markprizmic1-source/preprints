@@ -1,0 +1,30 @@
+groups on the sheet: 57 | letters as read by eye: 281 | marked lost: 2
+letters changed from the eye transcription: 35 (of which lost letters filled: 2 ) | groups touched: 25
+words: 43 | read: 38 (88.4%) | of these letter-perfect from the eye transcription: 15 | names as received: 4 | unread: 1 | read + names: 42 (97.7%)
+control 1: eye transcription agrees with the final plaintext in 248/283 cells under the key; 1000 random orders: mean 24.0, max 79
+letter model: 104 texts, 65499 letters
+control 2 (eye transcription): score 21.4; 1000 random orders mean -184.2 sd 23.4 max -109.8; z = 8.8; at or above: 0
+control 2 (corrected): score 83.5; 1000 random orders mean -191.9 sd 24.0 max -125.2; z = 11.5; at or above: 0
+short columns: 171 choices; best (17, 18) (score 83.5), next 59.0
+no. 594 (24 groups, 118 letters) under key 86: score 17.9; 1000 random orders mean -80.9 sd 14.3 max -39.7; z = 6.9; at or above: 0
+no. 594 decrypted vs no. 686 text (first 118 cells): 104/118 agree; random orders for 594: mean 8.8, max 33
+corrected cells of no. 686 within the first 118: 12; no. 594 has the corrected letter in 9, the eye letter in 0, another letter in 3
+no. 594 plaintext: peredaitexmenjinskv muxehtoxbaumnnxixme eroviehxknotmanxirx poloshixnamipropnsc eugvxrossidxpodfami leiamitfingerxixkof manx
+look-alike changes: 33 {'ce': 7, 'ci': 3, 'os': 3, 'ao': 3, 'mn': 2, 'mw': 2, 'gq': 1, 'xz': 1, 'lt': 1, 'nu': 1, 'as': 1, 'il': 1, 'rv': 1, 'ct': 1, 'sx': 1, 'vw': 1, 'mu': 1, 'fp': 1, 'jy': 1}
+
+plaintext (corrected), rows of 19:
+peredaitexmenjinsko
+muxchtoxbaumenxixme
+erovichxknotmanxizx
+polqshixnamipropusc
+enyvxrossiwxpodfami
+liiamixlimgerxixkof
+manxabzacsleduwscee
+ponemeckidvoetochie
+genossenxsinowjewxi
+opicxbucharinxbitte
+umtelegraphischemit
+teilungobsiemitmein
+erreisezueuchzwecks
+besprechungeinverst
+andenseidxthomasx

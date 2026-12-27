@@ -1,0 +1,11 @@
+{
+ "message": "Kopp no. 686 (repeat of no. 594), Berlin to Moscow, 8 December 1920; CypherSolver catalogue 6632 (and 11182)",
+ "system": "SALAMBO: single columnar transposition, ragged last row",
+ "indicator": "86283 (spoken 'vosem schest dva vosem tri'; also at the close)",
+ "key_number": "86",
+ "cells": 283,
+ "width": 19,
+ "wire_block_for_each_plain_column_zero_based": [9,0,6,5,13,15,16,7,1,10,2,11,3,12,18,17,14,8,4],
+ "convention": "Plaintext written in rows of 19; the first 283 mod 19 = 17 columns are 15 letters long, the last two 14. The ciphertext is the columns, read in the order of their wire block numbers (block 0 first).",
+ "lost_letters": "two 4-letter groups on the sheet: 'nsim' (group 31) and 'omil' (group 35); each completed to 5 letters (see corrections.tsv)"
+}
