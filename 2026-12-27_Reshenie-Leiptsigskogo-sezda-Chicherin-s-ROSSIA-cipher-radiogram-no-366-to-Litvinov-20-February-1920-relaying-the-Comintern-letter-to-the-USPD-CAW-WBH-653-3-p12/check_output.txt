@@ -1,0 +1,58 @@
+Model: interpolated letter 4-grams from 261857 letters of CypherSolver Russian readings and decryptions (/home/claude/repos/cyphersolver)
+Transcription: 107 groups, 538 signs (4 unread)
+
+1. Order = CypherSolver rossia1920/keys.json entry 6243 (dispatch 279, ROSSIA 7805 = key 7), width 23: identical
+
+2. Frame rebuilt: 529 cells, 9 unknown; changes [[28, 6], [247, 1], [80, 1], [362, 1], [525, 3], [461, 1], [469, -1], [242, 1], [246, -1]] plus one lost letter before 18
+   score of the frame: -1.030
+
+3a. 999 random width-23 orders, same frame: best -1.629, mean -1.731, sd 0.036; real is z = 19.7; exceedances 0
+3b. 999 letter-shuffled streams, same order and frame: best -1.650, mean -1.752, sd 0.031; real is z = 23.2; exceedances 0
+3c. same order with no stream changes at all: -1.719
+
+4. Words: 76 (36 exact, 40 corrected, 0 unread; separators "x" not counted)
+   exact share 36/76 = 47.4%; received letters kept in the reading 465/526 = 88.4%
+
+5. Same greedy refit (up to 9 changes, no lost-letter insertion, steps of 2) from the bare transcription:
+   order of 6243: -1.404 with changes [[246, 2], [82, 6], [432, 1], [480, -1], [516, 5], [508, 3], [520, 1]]
+   random order 1: -1.591
+   random order 2: -1.670
+   random order 3: -1.657
+   random order 4: -1.626
+   random order 5: -1.621
+   random order 6: -1.566
+   random order 7: -1.579
+   random order 8: -1.637
+   random order 9: -1.614
+   random order 10: -1.576
+   random order 11: -1.620
+   random order 12: -1.657
+   random order 13: -1.612
+   random order 14: -1.631
+   random order 15: -1.577
+   random order 16: -1.639
+   random order 17: -1.631
+   random order 18: -1.658
+   random order 19: -1.570
+   random order 20: -1.654
+   random order 21: -1.628
+   random order 22: -1.586
+   random order 23: -1.598
+   random order 24: -1.595
+   random order 25: -1.639
+   random order 26: -1.586
+   random order 27: -1.639
+   random order 28: -1.598
+   random order 29: -1.578
+   random order 30: -1.557
+   random order 31: -1.609
+   random order 32: -1.586
+   random order 33: -1.560
+   random order 34: -1.642
+   random order 35: -1.635
+   random order 36: -1.558
+   random order 37: -1.611
+   random order 38: -1.631
+   random order 39: -1.593
+   random order 40: -1.563
+   40 random orders, each refitted: best -1.557, mean -1.610, sd 0.032; order of 6243 z = 6.5
