@@ -1,0 +1,5 @@
+received letters 334; tape 334 cells = indicator length 334; unknown cells 0; width 21
+letter-model score 0.0638; 1000 shuffled column orders: mean -1.0039, sd 0.0796, best -0.7567; z = 13.4; shuffles at or above: 0
+letter-shuffled control (same order, letters of the tape shuffled): score -0.8917
+words 54: 21 whole from the key (38.9%); 28 with corrected or filled letters; identified 49 (90.7%); 5 not read
+cells: 280 as the key gives them, 40 corrected or filled, 14 not read (of 334)

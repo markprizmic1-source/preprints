@@ -1,0 +1,33 @@
+{
+ "system": "single columnar transposition, ragged last row (fill the plain text across rows of the width; send whole columns top to bottom in sending order; the first (cells mod width) columns are one letter longer)",
+ "width": 21,
+ "cells": 334,
+ "indicator": "VIOLET, spoken \"piat nul tri tri tchetyre\" in the header; close 50334 (key 50, 334 cells)",
+ "send_order_plain_columns": [
+  8,
+  12,
+  6,
+  19,
+  7,
+  5,
+  15,
+  11,
+  0,
+  2,
+  4,
+  14,
+  16,
+  13,
+  1,
+  17,
+  9,
+  18,
+  20,
+  3,
+  10
+ ],
+ "send_order_plain_columns_note": "zero-based plain-text column sent 1st, 2nd, ...",
+ "tape": "itqohairroooteinotpgioiontieotsvesajwamgmpezepbboaioetesuhcopjenoteiisepmbasolinqikaqeaooraltoarntlrorliobiiompmltovlameanaweiadeqtogiioisenseapidabanpogoriuiiltvaexhluttkiiahnrakegiongosameoganeasieirogohzpigiohnphaiepiohkoviqoiairikpolmnddarxoaeoitvtsaxlehdtvaiievsodjeiedomsjoriopausodtaslontjeneoddoaesausopseisjiikkonoiramkatpmat",
+ "tape_note": "received letters in order with ? for each lost cell; lost cells placed by the fit (491: 5 + 5 + 5 cells, see paper)",
+ "found": "ciphertext only (simulated annealing over column orders with movable 5-letter gaps); no held key used"
+}

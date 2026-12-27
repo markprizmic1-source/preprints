@@ -1,0 +1,5 @@
+received letters 747; tape 762 cells = indicator length 762; unknown cells 15; width 25
+letter-model score 0.3624; 1000 shuffled column orders: mean -1.0102, sd 0.0547, best -0.7920; z = 25.1; shuffles at or above: 0
+letter-shuffled control (same order, letters of the tape shuffled): score -0.9775
+words 124: 62 whole from the key (50.0%); 55 with corrected or filled letters; identified 117 (94.4%); 7 not read
+cells: 651 as the key gives them, 78 corrected or filled, 33 not read (of 762)
