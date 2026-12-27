@@ -1,0 +1,6 @@
+groups: 200 | letters (with ? for lost or doubtful letters): 999 | unknown letters: 1
+grid: width 35, 28 full rows and a last row of 19
+words (separators x left out): 138 | as received: 80 | corrected: 56 | unread: 2 | separators: 17
+words read: 136 of 138 (98.6%)
+letters of read words equal to the decryption: 882 of 957 (92.2%)
+control, 1000 random column orders: mean 71.8, max 152, at or above 882: 0

@@ -1,0 +1,6 @@
+groups: 85 | letters (with ? for lost or doubtful letters): 425 | unknown letters: 6
+grid: width 19, 22 full rows and a last row of 7
+words (separators x left out): 65 | as received: 26 | corrected: 31 | unread: 8 | separators: 4
+words read: 57 of 65 (87.7%)
+letters of read words equal to the decryption: 298 of 351 (84.9%)
+control, 1000 random column orders: mean 26.8, max 82, at or above 298: 0
