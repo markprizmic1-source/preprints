@@ -1,0 +1,11 @@
+{"catalogue": 9157,
+ "message": "Moscow SWET cipher radiogram no. 316, Moscow relay 102, count 164, to Polpred Kopp, Berlin; closing '7 juli 1921 nr 4092 tchitcherin ar'",
+ "witness": "CAW-WBH I.301.8.660/2 PDF pp. 105-106 (single reception); transcription by D. Oranchak, doranchak/misc-crypto-mysteries, cyphersolver-6254-radiogram/swet_open/transcripts/9157.txt (commit dbacf13), checked against the scan; not copied here",
+ "system": "SWET; table = CypherSolver targets/swet1921/key.tsv (recovered by Craig Vander Galien), used unchanged",
+ "order_code": "071 (late indicator; the early indicator reads 041)", "width": 20,
+ "order": [18,1,13,2,14,15,16,8,11,5,9,19,6,7,10,12,3,17,4,0],
+ "order_source": "CypherSolver targets/krestinsky1921no499/key.json (order 071); the same order is 'new 071 (9193+9081)' in D. Oranchak's swet_open/new_orders.tsv",
+ "indicators": {"early": ["041","710"], "late": ["710","071"]},
+ "length": 710, "fill": 0,
+ "framing": "opener 84204; counter blocks seen 24, 10, 25, 25, 34; 146 body groups needed: 15 groups lost in the block after 00025 (placed after body group 26, i.e. after 10290 50448), 13 lost in the last block (after 65608; counter 00125 lost with them); the 4-digit field 3534 padded with one unknown digit",
+ "share": "245 of 355 letter pairs fully known (69.0%); 262/355 (73.8%) with 17 restored pairs"}
