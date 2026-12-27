@@ -1,0 +1,9 @@
+copy A: 177 groups, 170 body groups after opener and counters; copy P: 166 groups, 160 body groups
+A-only groups (lost on P): 9 ; differing points: 12 ; body groups: 168
+legible disagreements: 6 ; taken from P: ['90:99628'] ; from A: ['4:56912', '40:06632', '52:93409', '95:67869', '150:51871']
+indicators: early 059 / 816, late 816 / 059; stream 820 digits, payload 816, fill 4
+score with the CypherSolver table alone: 1.118; with 27/30/75 and the proposed 62/93: 1.149
+words: 85; literal 77 (90.6%); one-pair repairs 8; literal without the two proposed pairs 75 (88.2%)
+999 random orders: best -0.476
+999 shuffled bodies (order fixed): best -0.568
+99 shuffled bodies with the 6 disagreement points free: best -0.635

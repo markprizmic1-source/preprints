@@ -1,0 +1,39 @@
+{
+ "message": "Berlin SWET radiogram no. 291 (Thomas, via Kopp, to Chicherin), 23 April 1921",
+ "table": "CypherSolver targets/swet1921_latin/key.tsv (unchanged); pairs 27=ph, 30=im, 75=su from CypherSolver targets/swet1921_latin/extended_key.tsv; pairs 62=fi and 93=x proposed in this paper",
+ "order_code": "059",
+ "width": 23,
+ "order": [
+  0,
+  19,
+  2,
+  10,
+  11,
+  14,
+  22,
+  7,
+  17,
+  12,
+  20,
+  5,
+  8,
+  13,
+  16,
+  18,
+  21,
+  3,
+  4,
+  1,
+  9,
+  15,
+  6
+ ],
+ "order_source": "CypherSolver targets/swet1921/pool.tsv, code 059 (source label M42-0869_02); also used for Berlin nos. 181 and 382 in CypherSolver and for no. 219 (catalogue 9087) by D. Oranchak",
+ "payload_digits": 816,
+ "fill": 4,
+ "indicators": "early 059 / 816, late 816 / 059",
+ "proposed_pairs": {
+  "62": "fi",
+  "93": "x"
+ }
+}
