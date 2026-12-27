@@ -1,0 +1,4 @@
+received letters: 373; cells 390; width 20; lost cells placed: 15
+words (x separators not counted): 64 {'repaired': 20, 'separator': 0, 'exact': 27, 'unread': 6, 'restored': 8, 'glyph': 3}
+exact 42.2% | exact+glyph 46.9% | +restored 59.4% | read in some form 90.6%
+control (wiki-only model): key order 0.208; 1000 shuffled orders -0.414 +/- 0.035, best -0.289; z = 17.9; 0 of 1000 reach it

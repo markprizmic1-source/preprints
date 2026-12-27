@@ -1,0 +1,36 @@
+{
+ "catalogue": 9204,
+ "indicator": "spoken \"vosem sem tri deviat nol\" = 87390: key number 87, 390 cells",
+ "width": 20,
+ "cells": 390,
+ "plain_column_for_each_wire_block_in_sending_order_zero_based": [
+  8,
+  16,
+  13,
+  5,
+  14,
+  18,
+  4,
+  9,
+  11,
+  1,
+  10,
+  15,
+  17,
+  3,
+  6,
+  7,
+  12,
+  19,
+  0,
+  2
+ ],
+ "rule": "Write the plaintext in rows of the width; the first (cells mod width) columns are one longer; send the columns whole, in the listed order.",
+ "lost_cells": [
+  {
+   "before_received_letter": 375,
+   "count": 15
+  }
+ ],
+ "source": "new; recovered from the ciphertext alone in this work"
+}

@@ -1,0 +1,42 @@
+{
+ "catalogue": 6646,
+ "indicator": "spoken \"deviat sem schest dva sem\", closing figures 97627: key number 97, 627 cells",
+ "width": 18,
+ "cells": 627,
+ "plain_column_for_each_wire_block_in_sending_order_zero_based": [
+  12,
+  14,
+  5,
+  1,
+  6,
+  8,
+  10,
+  17,
+  0,
+  2,
+  4,
+  7,
+  3,
+  11,
+  9,
+  13,
+  15,
+  16
+ ],
+ "rule": "Write the plaintext in rows of the width; the first (cells mod width) columns are one longer; send the columns whole, in the listed order.",
+ "lost_cells": [
+  {
+   "before_received_letter": 587,
+   "count": 15
+  },
+  {
+   "before_received_letter": 405,
+   "count": 5
+  },
+  {
+   "before_received_letter": 510,
+   "count": 5
+  }
+ ],
+ "source": "new; recovered from the ciphertext alone in this work"
+}
