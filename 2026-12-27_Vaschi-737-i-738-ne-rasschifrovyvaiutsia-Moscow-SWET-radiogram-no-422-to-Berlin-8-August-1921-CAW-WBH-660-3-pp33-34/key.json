@@ -1,0 +1,6 @@
+{"target": "SWET radiogram no. 422, Moscow to Polpred Berlin, 8 August 1921 (CypherSolver catalogue 9042)",
+ "table": "German/French SWET table, CypherSolver targets/swet1921_latin/key.tsv (frozen; credit Craig Vander Galien) + extended_key.tsv cells 35=c, 98=y",
+ "order_code": "082", "width": 19, "order": [5,0,2,6,17,18,3,10,11,14,9,15,1,7,8,13,16,12,4],
+ "order_source": "CypherSolver targets/swet1921/pool.tsv (source M42-0954)",
+ "convention": "the payload is written down column order[0] first, then order[1] ...; column c holds row positions c, c+19, c+38 ... (CypherSolver invert())",
+ "length": 226, "fill": 4, "indicators": {"early": "082/226", "late": "226/082 (halves switched)"}}

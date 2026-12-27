@@ -1,0 +1,10 @@
+opener 71357 (odd: German/French table) | body groups 50 | counters removed 1
+indicators: early a=082 c=226; late e=082 b=226
+stream 230 digits = 226 + 4 fill
+decoded (extended cells): te le g ra m m sch e st de v i a t sch e [17] be [09] re f f s s p a ni sch ru de le g i r te n un le se r li ch . bi t te w ie de r h o le n . n r t r i ch le t i re de v i a t a b z a c v a sch i se m t r i se m i se m t r i v o se m ne ra s sch i f r o v y v a i u t si a
+words 25: literal 21 (84.0%); frozen table only 19 (76.0%); one-figure repairs 4
+with the four one-figure repairs: telegrammschestdeviatschestbetreffsspanischendelegirtenunleserlich.bittewiederholen.nrtrichetiredeviatabzacvaschisemtrisemisemtrivosemnerasschifrovyvaiutsia
+score of the reading (Order 082): 0.822
+999 shuffled bodies under Order 082: best -0.608; at or above the reading: 0
+999 random 19-column orders: best -0.658; at or above: 0
+rank of 082 among the 44 pool orders: 1 | next best 053 -0.947

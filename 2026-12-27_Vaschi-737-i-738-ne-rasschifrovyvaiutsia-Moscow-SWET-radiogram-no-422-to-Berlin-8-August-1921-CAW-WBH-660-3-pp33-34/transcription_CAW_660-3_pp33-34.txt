@@ -1,0 +1,8 @@
+# cat. 9042 · Moscow (nr 132 w65, 8/8) to Polpred Berlin, SWET radiogram 422, 8 Aug 1921 · CAW-WBH I.301.8.660/3 PDF p. 34 (rows 1-5) and p. 33 top row (7 groups ending 70000, "8 august 1921") · pencil; 24475 has an uncertain figure (overwritten)
+# v2 (26 Dec 2026, 23:3x UTC): re-read at full resolution — p.33 first group is 90851 (first figure is this writer's 9, earlier misread 20851); 24?75 is 24475 (the 4 is written above the struck third figure). 92264, 03778, 95965, 92732 re-checked: as written.
+# v3 (27 Dec 2026, ~01:25 UTC): row 5 first group is 09581 (the fourth figure is an 8, as in the 8 of 84509 beside it), earlier misread 09551.
+# The sheet repeats the run 40257 37126 26522 72708 13619 57565 at the start of line 2; the repeat is dropped here (kept once).
+71357 94662 14520 25124 76652 56207 40257 37126 26522 72708 13619 57565
+01380 73926 85519 92264 87558 25634 24475 28578 41200 04580 33706 68652 03778
+00025 77535 72007 92732 20277 36699 69321 44989 95965 35092 09581 84509 55612 91335 67271 36692 44868 17743 89551 13734
+90851 22262 22264 53551 37502 34186 70000
