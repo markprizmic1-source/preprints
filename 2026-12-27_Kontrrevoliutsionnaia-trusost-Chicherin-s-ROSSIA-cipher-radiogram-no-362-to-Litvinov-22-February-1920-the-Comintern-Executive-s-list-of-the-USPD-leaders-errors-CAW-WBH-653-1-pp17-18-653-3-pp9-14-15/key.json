@@ -1,0 +1,201 @@
+{
+  "message": "Chicherin to Litvinov, ROSSIA dispatch no. 362, series 248, 22 February 1920 (CypherSolver catalogue 6220)",
+  "indicator": "16875 = key 16, 875 cells = 25 columns x 35 rows",
+  "order": {
+    "width": 25,
+    "readout_order_zero_based": [
+      5,
+      22,
+      1,
+      12,
+      14,
+      6,
+      8,
+      4,
+      7,
+      15,
+      19,
+      3,
+      13,
+      18,
+      24,
+      9,
+      16,
+      0,
+      23,
+      20,
+      2,
+      11,
+      21,
+      17,
+      10
+    ],
+    "meaning": "transmitted block k (35 letters) holds plain column readout_order_zero_based[k]",
+    "source": "CypherSolver targets/rossia1920/keys.json, entry 6608 (key 16, width 25); used unchanged"
+  },
+  "frame": {
+    "meaning": "block k, row r takes stream letter 35*k + r + (a if r < s else b). A stream letter already used by another cell is not reused: that cell is a lost letter ('?').",
+    "blocks": [
+      [
+        0,
+        35,
+        0
+      ],
+      [
+        0,
+        35,
+        0
+      ],
+      [
+        0,
+        35,
+        0
+      ],
+      [
+        0,
+        35,
+        0
+      ],
+      [
+        0,
+        35,
+        0
+      ],
+      [
+        0,
+        35,
+        0
+      ],
+      [
+        0,
+        35,
+        0
+      ],
+      [
+        0,
+        35,
+        0
+      ],
+      [
+        0,
+        12,
+        1
+      ],
+      [
+        1,
+        35,
+        1
+      ],
+      [
+        1,
+        35,
+        1
+      ],
+      [
+        1,
+        35,
+        1
+      ],
+      [
+        1,
+        35,
+        1
+      ],
+      [
+        1,
+        29,
+        -1
+      ],
+      [
+        -1,
+        35,
+        -1
+      ],
+      [
+        -1,
+        35,
+        -1
+      ],
+      [
+        -1,
+        35,
+        -1
+      ],
+      [
+        -1,
+        35,
+        -1
+      ],
+      [
+        -1,
+        35,
+        -1
+      ],
+      [
+        -1,
+        35,
+        -1
+      ],
+      [
+        -1,
+        35,
+        -1
+      ],
+      [
+        -1,
+        35,
+        -1
+      ],
+      [
+        -1,
+        35,
+        -1
+      ],
+      [
+        -1,
+        34,
+        -2
+      ],
+      [
+        -2,
+        35,
+        -2
+      ]
+    ],
+    "columns_of_each_entry": "[a, s, b]"
+  },
+  "lookalike_pairs": {
+    "pairs": [
+      "gq",
+      "nu",
+      "ov",
+      "rv",
+      "ce",
+      "is",
+      "ao",
+      "mn",
+      "mu",
+      "kx",
+      "kt",
+      "jy",
+      "lt",
+      "oq",
+      "rz"
+    ],
+    "derivation": "letter pairs on which two independent readings of the same copies disagree three times or more (S10 and K: first and second reading; Lwow: this reading and J. Krajcovic's)"
+  },
+  "rereads": {
+    "attested": {
+      "imenii": "K, group 'esi_i' letter 4: best reading i (second blind re-read, rereads_1.tsv row 58)"
+    },
+    "alternate": {
+      "merami": "S10, group 'vim_n' letter 4: best i, alternatives r, u (rereads_1.tsv row 42)",
+      "net": "S10, group '_neuu' letter 1: best r, alternatives v, n (rereads_1.tsv row 54)"
+    }
+  },
+  "rossia_pairs": {
+    "file": "rossia_sub_pairs.json",
+    "threshold": 20,
+    "derivation": "letter substitutions between the received text ('raw') and the reading ('latin') in CypherSolver targets/*/alignment.tsv (108 files, other ROSSIA and Chicherin readings, not this message); pairs with at least 20 of 2,184 substitutions"
+  }
+}

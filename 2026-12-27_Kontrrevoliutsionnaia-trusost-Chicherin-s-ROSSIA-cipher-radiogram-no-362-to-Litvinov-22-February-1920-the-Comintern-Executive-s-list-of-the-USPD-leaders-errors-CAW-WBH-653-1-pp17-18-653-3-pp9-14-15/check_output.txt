@@ -1,0 +1,65 @@
+## 1. Copies
+letters: Lwow 868, Station 10 883, Krakow 797; majority text 873 letters (grid 875); 18 Lwow letters outvoted, 5 letters added from S10+K
+S10: first and second (blind) reading agree on 801/883 aligned letters = 90.7%
+K: first and second (blind) reading agree on 731/785 aligned letters = 93.1%
+
+## 2. Frame
+lost cells (stream letter already used): [(13, 29), (13, 30), (23, 34)]; stream letters left over: [(292, 'a')]
+grid (? = lost):
+  kolebliuscmmsiamejduotkry
+  tynsoelalpaedatelkstvomik
+  ommunizmomstoppeivoeostib
+  katrcbovatqetobyrevoliuci
+  onnyiavanqardpredoaritelq
+  nopriobrelbolqshinstvonar
+  odapvisuscestvovaniinaemn
+  ogorabstvavtoroeoshibkavo
+  obrajatqetosopvotioleuiee
+  ksploatatorovmojetbitqpod
+  avlcncbczmascliaiterrorat
+  retieoshibkaoplakivatqqra
+  jdanskuiuvoinuprotivekspl
+  oatatorvlkotoraiavytekaet
+  neizecjuoiztolitikiverhov
+  eetvertueoshibkaskryvatqe
+  todiktaturaproletariataoz
+  nqcaetrazbitqvdrebezgives
+  qgosudarstvennyiburjuazny
+  iapparatpiatoelishqslepge
+  nevidiatncizbejnostikrizt
+  sairazruhipreodoletqkotor
+  ycmydoljnyrevoliucionnymi
+  meaamistoppugatqjeeiuestv
+  konlraevoliueionnhiatroho
+  stqshestoevrednyitaedrazs
+  udokpoddcrjivatqburjuazuu
+  lulojqsvobodypeeatinerazi
+  asniatqneobhodimostqekspr
+  opriaeiitipogpafii?bumaqi
+  tojeosvobodesobrnn?iisove
+  stisldqmoeunezavisincevuc
+  taqitaciizancmedlenmycreo
+  oliueiontyemeryzahvatkrur
+  tyhimeniiprogoljc?esledue
+
+## 3. Count
+literal (the letters of the majority text)                      69/117 = 59.0%
++ attested (every wrong letter stands in some copy)             84/117 = 71.8%
++ look-alike (a copy has a letter readers confuse with it)      95/117 = 81.2%
++ re-read alternative                                           96/117 = 82.1%
++ common ROSSIA slip (other telegrams)                         102/117 = 87.2%
+restored (needs a correction with no support): 13; unread: 2; words: 117
+restored: ['kolebliuscihsia', 'socialpredatelqstvom', 'bytq', 'eksploatatorov', 'neizbejno', 'kontrrevoliucionnaia', 'predrassudok', 'burjuaznuiu', 'i', 'sobranii', 'sedqmoe', 'revoliucionnye', 'krupnyh']
+unread: ['[massovogo?]', '[prodoljenie?]']
+letters of the grid equal to the reading: 786/875 = 89.8%
+
+## 4. Controls on the wrong letters
+all 69 wrong letters: 37 in look-alike pairs; shuffled 10,000x mean 6.4, max 17, >= observed 0
+32 wrong letters identical in every copy: 13 in look-alike pairs; shuffled mean 2.4, max 9, >= observed 0
+Morse one-element slips among all wrong letters: 18; shuffled mean 16.4, >= observed 3684/10000 (no excess)
+ROSSIA slip tier: 22 pairs add 6 words; 2,000 random sets of 22 pairs add mean 0.78, max 4, >= 6: 0
+
+## 5. Language model
+order and frame: -3.092; same order, no frame: -4.863
+999 random orders, same frame: best -4.792, mean -5.045 (sd 0.081); z = 24.0
+999 shuffled streams, same order and frame: best -4.875, mean -5.078 (sd 0.071); z = 27.8

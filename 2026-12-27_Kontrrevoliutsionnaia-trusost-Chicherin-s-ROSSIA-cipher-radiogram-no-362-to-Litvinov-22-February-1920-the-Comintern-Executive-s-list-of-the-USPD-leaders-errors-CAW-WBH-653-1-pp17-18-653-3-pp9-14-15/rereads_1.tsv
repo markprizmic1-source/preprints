@@ -1,0 +1,58 @@
+copy	group	masked_group	letter_pos	best_reading	plausible_alternatives	confidence	note
+L	169	m_sqa	2	a	o	high	group reads masqa; closed oval with joined stem
+S10	171	m_sqa	2	a	o	medium	group reads iasqa: letter 1 is a single 1-shaped stroke (this writer's i), not m; letter 2 is a closed oval joined by an upstroke to s
+L	148	me_er	3	t		high	meter; tall stem with clear crossbar
+S10	150	me_er	3	t		high	meter; tall stem with crossbar
+K	144	me_ez	3	t	k	medium	tall slanted stem with a looped join at x-height into the e; same form as the t in K tutsi (letter 4) but can look like k; group looks meke(r/z)
+L	36	i_zov	2	l		high	ilzov; tall closed loop
+S10	36	i_zov	2	l	k,h	medium	tall loop then a short hump at x-height that is probably the cap stroke of z; l+cap together resemble k; letter 1 is 1-shaped i
+K	35	i_zov	2	l		high	ilzov; tall loop
+L	104	ec_re	3	v	o,u	medium	rounded glyph open at top with a right-hand top hook like this writer's v (ilzov, ravtv), not the closed o of this hand; group looks ecvre (row 13 col 7, grid count 103)
+S10	107	el_ze	3	v	u,w	medium	found as elvre (row 14 col 4, grid count 108); u-shaped with a top-right hook like v in zivlo; letter 4 looks like r, not z
+L	169	ma_qa	3	s		high	masqa
+S10	171	ma_qa	3	s		medium	iasqa; s with a pointed top and a bowl at the bottom
+L	162	j_veo	2	k	h	high	jkveo; tall loop stem with an arm and a leg
+S10	164	j_veo	2	k	n,h	medium	short, x-height k (kra-like), same as the k's in kknut on this page; no tall ascender, so can be taken for n
+K	157	j_vev	2	k	h	high	jkvev; tall loop with an arm loop and a leg
+L	51	ivaj_	5	o		high	ivajo
+S10	51	iraj_	5	o		high	irajo
+K	50	viaj_	5	o		high	viajo
+L	71	tiil_	5	i		high	tiili found at row 10 col 7 (grid count 79; the group-71 slot holds meeye); i has a dot
+S10	73	tiil_	5	i		high	tiili; i has a dot
+K	73	tiil_	5	i	h	medium	descender of meeye from the line above crosses here; after the l comes a short stroke with a dot to its right, but the join can look like the hump of h
+L	122	arj_n	4	o		high	closed o; group looks arjou (letter 5 looks like u)
+S10	124	arj_n	4	o		high	arjon
+K	118	arj_n	4	o		high	closed oval; group looks arjou/ayon
+L	45	ziu_o	4	l		high	ziulo
+S10	45	ziv_o	4	l		high	zivlo
+K	44	ziu_o	4	l		high	ziulo
+L	52	nest_	5	e		high	neste
+S10	52	nest_	5	e		high	neste (letter 4 looks k-like, not checked)
+K	51	nest_	5	e		high	neste
+L	150	sait_	5	t	l	medium	saitt; two tall strokes share one crossbar, so the second could be read as l
+S10	152	sait_	5	t		high	saitt; both t's have their own crossbar
+K	146	sait_	5	t	l,d	medium	two tall slanted stems with a crossing lead-in stroke near the baseline; in this hand t, l and d are alike
+L	59	_tart	1	u	n	high	u with breve; note letter 2 has a tall loop like d (group looks udart)
+S10	61	_tart	1	u	a	medium	two downstrokes joined at the bottom, with a lead-in upstroke that makes the first one look closed (a-like); no breve
+K	61	_tart	1	u	n	high	u with breve; letter 2 looks d-like here too
+L	102	_rivo	1	t		high	found as trivo (row 13 col 5, grid count 101); clear crossbar
+S10	105	_rigo	1	t		high	trigo; crossbar plus a looped lead-in that gives an A-like shape; next group irigo
+K	100	iri_ii	4	t	d,l	low	group looks rriti(i)?; tall slanted stem with a small join at bottom left; t and d look alike in this hand; letter 1 looks like r/v, not i
+L	145	vim_n	4	a	o	medium	group reads viuau: letter 3 has only 2 minims (u/n, not m), letter 4 is an oval with a stem, letter 5 u
+S10	147	vim_n	4	i	r,u	low	strokes read v-i-m-?-n; letter 4 is one tall slanted stroke like this writer's 1-shaped i; could also be the first minim of a u if the n strokes are grouped differently
+K	141	vim_-	4	-		high	the copyist wrote vim - - ? : dashes for illegible letters; there is no letter glyph
+L	167	_utsi	1	t	l	medium	tutsi; the crossbar comes from a diagonal lead-in from the lower left; breve over u
+S10	169	_utsi	1	t		high	tutsi; crossbar near the top
+K	162	_utsi	1	t	l	medium	tall slanted stem crossed by a long baseline lead-in (this writer's t form); breve over u
+L	132	_nzpq	1	z		high	zuzpq
+S10	134	_uzpq	1	z		high	zuzpy/q
+K	128	_uzpq	1	z	r,v	medium	small z: top hook, then a loop, then a baseline tail; smaller than the z in K ziulo; ink blot above letter 3
+L	83	_siui	1	e		high	esiui; looped e
+S10	85	_siui	1	e		high	esiui
+K	85	_siui	1	e		high	looped e
+L	133	_ueuu	1	v	r	medium	round-bottomed downstroke rising to a top hook (v); the r of this hand (rteee) has a straight stem and a shoulder
+S10	135	_neuu	1	r	v,n	medium	straight stem plus a top shoulder with no second downstroke, like the r in rteee on this page and unlike the round-bottomed v in vnbet; group looks rneuu
+K	129	_ueuu	1	v	r	medium	hooked lead-in, downstroke, then a rise; v and r are close in this hand
+L	83	esi_i	4	u	i,n	medium	after s: a dotted minim, then two minims under a breve (u), then a dotted i; grouping of minims slightly uncertain
+S10	85	esi_i	4	u	n	medium	u with breve after a dotted i
+K	85	esi_i	4	i	u	low	minims after s look like undotted, dotted, dotted, i.e. more like esuii; letter 4 is a dotted minim but could be the second half of a u

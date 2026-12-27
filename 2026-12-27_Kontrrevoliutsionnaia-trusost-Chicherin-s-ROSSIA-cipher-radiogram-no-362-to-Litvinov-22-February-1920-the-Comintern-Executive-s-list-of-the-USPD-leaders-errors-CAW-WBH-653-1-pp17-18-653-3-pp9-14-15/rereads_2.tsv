@@ -1,0 +1,28 @@
+copy	group	masked_group	letter_pos	best_reading	plausible_alternatives	confidence	note
+L	3	_okoe	1	c	e	high	group reads cokoe; letter 1 is a small open curve with no closed eye, clearly unlike the looped e at the end of the same group
+S10	3	_okoc	1	e	c	medium	group reads eokuc (letter 4 looks like a u, open-topped with two strokes; transcription had o); letter 1 has a lead-in at the baseline that rises to a fairly large closed loop and comes down round, like this writer's e in esvet; the final letter has only an open hook head (c). This hand's c can carry a small looped head (cf. eacco), so c is possible
+K	3	_koc	1	c	e	high	letter 1 is an open c with a small head. NOTE: between c and k there is a small closed bowl crossed by a long stroke rising up to the right. The stroke may be the descender of g in 'eights' on the line above running into it, so the group may be 5 letters, c?koc (c-o-k-o-c, or c-b-k-o-c), not ckoc
+L	5	izoi_	5	a	o	high	group reads izoia; closed bowl with stem and an exit stroke, a typical a
+S10	5	izai_	5	d	l (with the oval read as e)	medium	group reads izaid; after the dotted i comes a narrow slanted oval joined to a tall ascender that comes down to the baseline and hooks. Reads as d (bowl plus stem); could be taken as e+l (izaiel), but that would make six letters
+K	5	izoni_	6	a	o	high	group reads izonia; closed bowl with stem and an exit stroke into a comma
+L	12	itys_	5	o		high	group reads ityso; small closed round o
+S10	12	itys_	5	o		high	group reads ityso; closed oval, no stem
+K	12	itys_	5	o		high	group reads ityso; closed oval with a short exit
+L	56	_amva	1	u	n	high	group reads uamva; letter 1 has a breve over it (this writer's u marker), two downstrokes joined at the bottom
+S10	58	_amva	1	u	n	medium	group reads uamva; lead-in hook at top left, downstroke with a rounded bottom, up and down again: the same form as the u of utart in this hand. This writer's n (neste) starts with a downstroke and an arch on top
+K	57	_anva	1	u	n	medium	group reads uanva; the strokes alone look like an n (pointed joins), but there is a clear breve above, which this writer uses to mark u (cf. utart, uteor, kabuh)
+L	89	dapd_	5	p		high	group reads dapdp; long descender with a closed bowl at x-height
+S10	91	dapd_	5	p		high	group reads dapdp; descender with a closed bowl
+K	92	dapd_	5	p		high	group reads dapdp (K group 90 by plain count); long descender with a bowl at top right
+L	96	ari_i	4	t	l	medium	group reads ariti; tall unlooped stem rising above the dotted i with a short cross near the top; this writer's l is looped
+S10	99	rri_i	4	t		high	group reads rriti (S10 group 99, the group after ariti); tall stem with a clear crossbar
+K	99	ari_i	4	t	l	medium	group reads ariti (K group 97 by plain count); a tall single slanted stroke crossed at mid-height by the connecting stroke; no loop
+L	125	su_ao	3	l	b	high	group reads sulao (breve over u); tall looped ascender joining into a
+S10	127	su_ao	3	l		high	group reads sulao; tall looped ascender
+K	121	su_ao	3	l	t	medium	group reads sulao (breve over u; K group 119 by plain count); tall stroke with a narrow loop. The lead-in into a touches it low down and could be taken for a t-cross
+L	131	zomt_	5	h		high	group reads zomth; tall stem with an arch ending at the baseline
+S10	133	zomt_	5	h		high	group reads zomth; tall stem with an arch
+K	127	zomt_	5	y	h,g	medium	group reads zomty (K group 125 by plain count). After m: a tall stem crossed by the incoming connector (t), then from its base a stroke up to x-height and a long descender curling left well below the baseline (y). This writer's h (seceh, rgsah, kabuh) has a looped ascender with an arch at or only just below the baseline. If the tall stroke and the descender are one h with a long tail, the group would be 4 letters (zomh)
+L	166	sece_	5	h		high	group reads seceh; looped ascender with an arch
+S10	168	sece_	5	h		high	group reads seceh (letter 3 c/e ambiguous); tall stem with an arch
+K	161	sece_	5	h		high	group reads seceh (K group 159 by plain count); looped ascender, the arch dips slightly below the baseline; a heavy blotted mark (correction?) follows straight after the group
