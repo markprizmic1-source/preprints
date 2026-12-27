@@ -1,0 +1,38 @@
+{
+ "cipher": "SWET",
+ "dispatch": "406",
+ "catalogue": 6535,
+ "order_code": "073a",
+ "width": 20,
+ "order": [
+  0,
+  10,
+  4,
+  6,
+  14,
+  2,
+  12,
+  9,
+  8,
+  3,
+  13,
+  15,
+  1,
+  11,
+  16,
+  5,
+  17,
+  18,
+  19,
+  7
+ ],
+ "payload_digits": 390,
+ "length": 386,
+ "fill": 4,
+ "framing": "opener set aside; counters 00025, 00050, 0075 removed; digit 3 of body groups 1-10 and the two groups before the last removed (indicators); last group kept",
+ "indicators": {
+  "early": "072/387",
+  "late": "386/073"
+ },
+ "source_of_order": "D. Oranchak, 21 Dec 2026 (order 'new 073' from catalogue 9150, no. 506); also CypherSolver targets/kametsky1921no506/key.json"
+}

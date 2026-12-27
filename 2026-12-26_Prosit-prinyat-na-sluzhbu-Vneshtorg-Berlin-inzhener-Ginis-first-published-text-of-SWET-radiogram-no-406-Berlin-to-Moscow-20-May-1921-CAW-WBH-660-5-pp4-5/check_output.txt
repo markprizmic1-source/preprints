@@ -1,0 +1,7 @@
+opener 80626; body groups 82; payload digits 390
+indicators: early 072/387, late 386/073
+order 073a, width 20, length 386, fill 4
+decoded: 193 pairs, 6 without a value
+control: score 0.623; 0/999 shuffled bodies at or above (max 0.159, mean -0.126)
+words 47: literal 33 (70.2%), restored 13, unread 1
+order bank: 69 orders; best 073a (fill 4) 0.623; next other order 065 0.089
