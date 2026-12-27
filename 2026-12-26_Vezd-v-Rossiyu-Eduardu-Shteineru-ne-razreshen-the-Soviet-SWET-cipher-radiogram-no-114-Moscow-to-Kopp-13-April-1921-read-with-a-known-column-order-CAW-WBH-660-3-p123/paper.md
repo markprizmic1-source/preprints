@@ -1,9 +1,9 @@
 ---
-title: "\"Въезд в Россию Эдварду Штейнеру не разрешен\": the Soviet SWET cipher radiogram no. 114 from Moscow to Viktor Kopp in Berlin, 13 April 1921, read with a known column order (CAW-WBH I.301.8.660/3, p. 123)"
+title: "\"Въезд в Россию Эдварду Штейнеру не разрешен\": the first published full text of the Soviet SWET cipher radiogram no. 114 from Moscow to Viktor Kopp in Berlin, 13 April 1921 (CAW-WBH I.301.8.660/3, p. 123); identified, decoded in part and summarised first by D. Oranchak"
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v1, 26 December 2026
+  Working paper v2, 27 December 2026 (corrects the statement of priority in v1)
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -16,11 +16,11 @@ urlcolor: blue
 
 The Polish radio station at Toruń intercepted a Soviet cipher radiogram from Moscow to Viktor Kopp in Berlin on 13 April 1921. Its copy, headed "nr 114 swet" and closed "13 april 1921 nr 1209/s karachan", is in the Central Military Archive in Warsaw (CAW-WBH, I.301.8.660, part 3, PDF p. 123). It is a SWET radiogram: a fixed two-digit Russian substitution table, then a columnar transposition whose order changes from message to message and is named by indicator digits hidden in the text.
 
-The table and the indicator rule were recovered by Craig Vander Galien, and the column order this message names, **Order 071 (20 columns)**, had already been recovered from other traffic (David Oranchak, 21 December 2026; CypherSolver target `krestinsky1921no499`). **This is therefore not a first break of the cipher or of the key.** What is new is the transcription and reading of this message. The indicator gives order 071 and a length of 438 digits; the transcribed message holds 440 digits, 438 plus two digits of fill, so the order and the length were both predicted before any text was scored. With them, **49 of the 53 words are exact (92.5%)** and the other four need a one-pair repair. None of 999 shuffled column orders scores as high as the true one.
+**Priority.** David Oranchak identified this message, applied the column order it names (**Order 071, 20 columns**, which he recovered from other traffic) and published a partly read decode with a summary of its four notices on 21 December 2026, in section 12 of his report on CypherSolver catalogue 6254 (see section 2). The table and the indicator rule were recovered by Craig Vander Galien. **This paper is not a first decipherment of the message, the cipher or the key.** What it adds is a fresh transcription, the corrected and complete Russian text with a translation, and notes on the names. The indicator gives order 071 and a length of 438 digits; the transcribed message holds 440 digits, 438 plus two digits of fill, so the order and the length were both predicted before any text was scored. With them, **49 of the 53 words are exact (92.5%)** and the other four need a one-pair repair. None of 999 shuffled column orders scores as high as the true one.
 
 The message bundles four short Moscow notices for the Berlin mission: the visa department refuses entry into Russia to an Eduard Steiner; Lezhava asks a second time how much telegraph and how much telephone cable has been bought; Davydov tells Reich to pass Stepanov's order on to Pernov; and, for Thomas, from Kobetsky, Alexandra asks for an urgent telegram reply to her letter. The radiogram is signed Karakhan.
 
-To my knowledge this message has not been read or printed before; the limits of that check are given in section 6.
+**Version note.** Version 1 (26 December 2026, 10.5281/zenodo.25672344) said that, to my knowledge, the message had not been read before. That was wrong: Oranchak's reading of 21 December was missed in the prior-art check. Version 2 corrects the priority statement; the transcription, reading, count and controls are unchanged.
 
 # 1. The copy
 
@@ -40,10 +40,11 @@ A second Polish heading reading "114" on p. 127 (relay 190, count 124) has diffe
 
 - **The SWET table and the indicator rule** were recovered by Craig Vander Galien (CypherSolver pull request #2420, 14 December 2026; files `targets/swet1921/key.tsv` and `decimal.txt`, MIT licence). The table is used here unchanged (SHA-256 7d0a1868…0423).
 - **Order 071**, `[18, 1, 13, 2, 14, 15, 16, 8, 11, 5, 9, 19, 6, 7, 10, 12, 3, 17, 4, 0]`, was published by David Oranchak on 21 December 2026 (page linked from CypherSolver issue #3005) and recovered again from Krestinsky's radiogram no. 499 of 9 June 1921 in CypherSolver target `krestinsky1921no499` (contributor agp1p7). It is used here unchanged.
-- **CypherSolver** (D. Bourdeau and contributors) catalogues the message as open. At commit 75003efb (26 December 2026, 22:45 UTC) it holds no transcription or reading of it, and no issue or pull request names it.
+- **This message, read in part by Oranchak.** His table row for 9197 ("The other open SWET entries", update of 21 December 2026; data in the repository doranchak/misc-crypto-mysteries, file `cyphersolver-6254-radiogram/swet_open/results/summary.tsv`, first committed 21 December 2026) marks it "read in part (bank order)" with order "new 071 (9193+9081)" and gives this summary: "... visa for entry to Russia for [name] Einstein(?) not permitted. Para: from Lezhava: please telegraph how much telegraph and how much telephone cable has been bought ... Para: pass to Davydov ... Stepanov's order; no. 535 ... Para: ... answer my letter no. 93 (partly read)." His decode, made with two groups removed, runs to the end of the message with many single-pair errors. The present reading differs from his in the name (Эдварду Штейнеру, not Einstein), in the number (5354), in the Davydov–Reich–Pernov notice and in the Thomas–Kobetsky–Alexandra notice, and gives the whole text word by word.
+- **CypherSolver** (D. Bourdeau and contributors) catalogues the message as open; its catalogue does not take in Oranchak's results. At commit 75003efb (26 December 2026, 22:45 UTC) it holds no transcription or reading of it, and no issue or pull request names it.
 - **The same-day sibling**, no. 115 (1223/s, Karakhan to Łapiński), is read in CypherSolver target `chicherin1921no115` with a different order (039). The two messages of the same afternoon were enciphered with different orders.
 
-What is new here: the transcription, the observation that the indicator names a held order, and the reading.
+What is new here: the transcription and the complete, corrected reading with its translation. The identification of the message and the use of Order 071 on it are Oranchak's.
 
 # 3. The cipher
 
@@ -111,7 +112,7 @@ The names are given as they stand; identifications are cautious.
 # 6. Limits
 
 - One witness, one reader. The transcription was made from the archive scan in one careful pass with magnified crops; the hand is clear, and the indicator and the length check out, which they would not if a group had been lost or added.
-- Prior-art checks: CypherSolver (catalogue, targets, issues and pull requests), five other public cipher repositories, Zenodo, and a web search, on 26 December 2026 (21:54 to 23:18 UTC). Not checked: the printed *Dokumenty vneshnei politiki SSSR*, vol. IV, and other print. A notice of this kind is unlikely to be printed, but the check has not been made.
+- Prior-art checks for v1: CypherSolver (catalogue, targets, issues and pull requests), five other public cipher repositories, Zenodo, and a web search, on 26 December 2026 (21:54 to 23:18 UTC). These missed Oranchak's table, which is outside those sources; it was found on 27 December 2026 (about 01:35 UTC) and is acknowledged in this version. Not checked: the printed *Dokumenty vneshnei politiki SSSR*, vol. IV, and other print. A notice of this kind is unlikely to be printed, but the check has not been made.
 - The identifications in section 5 are not researched beyond the sources named.
 
 # Data
@@ -122,5 +123,5 @@ The names are given as they stand; identifications are cautious.
 
 - Bourdeau, D., and contributors. *CypherSolver*, GitHub repository dbourdeau/cyphersolver, commit 75003efb, 26 December 2026; catalogue entry 9197; targets `swet1921`, `krestinsky1921no499`, `chicherin1921no115`, `chicherin1921no181`.
 - Vander Galien, C. SWET table and indicator rule, CypherSolver pull request #2420, 14 December 2026.
-- Oranchak, D. SWET column orders, 21 December 2026, <https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen>.
+- Oranchak, D. "CypherSolver 6254 radiogram", section 12, "The other open SWET entries" (update of 21 December 2026), table row 9197, <https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen>; data in <https://github.com/doranchak/misc-crypto-mysteries> (`cyphersolver-6254-radiogram/swet_open/`, commit d97178d of 21 December 2026).
 - Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne, I.301.8.660, part 3, <https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=123>.

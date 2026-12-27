@@ -8,3 +8,6 @@
 - `paper.md`: the source of the paper.
 
 Licence: CC BY 4.0 (the CypherSolver files it reads keep their MIT licence).
+
+
+**Version 2 (27 December 2026):** only the paper's statement of priority changed (D. Oranchak identified, decoded in part and summarised the message on 21 December 2026). Transcription, word ledger, key, check.py and its output are unchanged from v1.
