@@ -3,6 +3,6 @@
  "width": 24,
  "fill": 2,
  "lost_groups_at_body_positions": [1, 112],
- "notes": "Body positions count from the first group after the opener (02846), in transcription.txt, before insertion; the lost groups are inserted as ????? at these positions (112 first, then 1). Column order recovered from the ciphertext alone in this work (simulated annealing on pair-contact and trigram scores). The order code in the indicator is damaged on the copy and no held order matches it. Substitution table: CypherSolver targets/swet1921/key.tsv (C. Vander Galien, MIT licence), unchanged.",
+ "notes": "Body positions count from the first group after the opener (02846), in transcription.txt, before insertion; the lost groups are inserted as ????? at these positions (112 first, then 1). Column order found by search in this work (simulated annealing on pair-contact and trigram scores); identical to order 041 published first by D. Oranchak, 21 December 2026 (doranchak/misc-crypto-mysteries, swet_open/new_orders.tsv, 'new 041 (11237)'). The order code in the indicator is damaged on the copy. Substitution table: CypherSolver targets/swet1921/key.tsv (C. Vander Galien, MIT licence), unchanged.",
  "previous_order": [22,8,15,18,1,4,0,9,16,6,13,21,11,17,3,19,23,7,14,2,5,10,12,20]
 }

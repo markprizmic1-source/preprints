@@ -2,7 +2,7 @@
  "system": "SWET 1921 (fixed dinome table + columnar transposition)",
  "table": "CypherSolver targets/swet1921/key.tsv (frozen, unchanged; swet1921 team)",
  "order_code": "014",
- "order_source": "recovered here from ciphertext (cat. 6455, no. 183); indicator late pair 30728 15774 -> 014 / 668",
+ "order_source": "recovered here from ciphertext (cat. 6455, no. 183); a partial version was published first by D. Oranchak, 21 December 2026 (doranchak/misc-crypto-mysteries, swet_open/new_orders.tsv, 'new 014 (9176) partial'); indicator late pair 30728 15774 -> 014 / 668",
  "width": 29,
  "order": [
   10,

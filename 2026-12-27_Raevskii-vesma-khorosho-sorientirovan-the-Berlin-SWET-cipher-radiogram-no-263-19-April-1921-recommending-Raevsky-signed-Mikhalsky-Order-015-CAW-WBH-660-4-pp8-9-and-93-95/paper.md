@@ -3,7 +3,7 @@ title: "\"Раевский весьма хорошо сориентирован 
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v1, 27 December 2026
+  Working paper v2, 27 December 2026 (corrects the statement on Order 015 in v1)
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -19,11 +19,15 @@ The Berlin SWET radiogram no. 263 of 19 April 1921, addressed "Tschitscherin Mos
 - The first (PDF pp. 8–9) breaks off after 133 of 195 body groups. The indicators that name the column order and length are carried partly in the closing groups, so they could not be read from it.
 - The second, a repeat received on 4 May (PDF pp. 93–95), is complete.
 
-From the complete copy, the indicators name **Order 015** (23 columns) and **954 digits** at both ends. Order 015 is not in the published bank of SWET orders. It was recovered in the author's project from another dispatch, no. 370 of 13 May 1921, and is published here. On no. 263 it gives clear Russian with the SWET table recovered by Craig Vander Galien. A local search started from the order leaves it unchanged.
+From the complete copy, the indicators name **Order 015** (23 columns) and **954 digits** at both ends. **The order is not new: David Oranchak published it on 21 December 2026**, recovered from another radiogram (no. 276 of 20 April 1921). It was found again in the author's project from no. 370 of 13 May 1921. Priority for the order is his. On no. 263 it gives clear Russian with the SWET table recovered by Craig Vander Galien. A local search started from the order leaves it unchanged.
 
 **110 of 122 words are exact (90.2%).** The other 12 each need a repair of one cipher pair, and none is unread. None of 999 shuffled versions of the message, and none of 999 random column orders, comes near the real score.
 
 The message continues no. 262. The writer recommends one Raevsky: well versed in European politics, an excellent judge of Polish politics, with wide connections in Poland. Raevsky could come via Danzig and live legally in Poland, keeping regular open contact "with you", perhaps as a Siberian, a personal friend or an organizer of firms trading with Russia. The writer can spare him for at most two months. He asks for leave to communicate by radio and courier with Berlin and Vienna, and refers to Walecki for details. A note for Chicherin follows: the writer is leaving for two weeks' medical treatment, and Raevsky will stand in for him. It is signed **Михальский** (Mikhalsky).
+
+To my knowledge the message itself has not been read before: Oranchak lists it as not read. The limits of that check are in section 6.
+
+**Version note.** Version 1 (10.5281/zenodo.25672357) said that Order 015 had not been published before. That was wrong. Version 2 corrects it. The transcriptions, the order itself, the reading, the count and the controls are unchanged.
 
 # 1. The copies
 
@@ -48,8 +52,8 @@ By the published SWET routine, the third digits of body groups 1–10 and of the
 
 > 4 20 22 13 16 18 10 8 15 12 14 17 11 21 9 2 7 19 5 1 6 0 3
 
-- **Source.** This order was recovered from the ciphertext alone, in the author's project, from Berlin no. 370 of 13 May 1921 (CypherSolver catalogue 6539). That message names 015 at both ends. The order has not been published before; it is given here and in `key.json`.
-- **Not held elsewhere.** It is not in CypherSolver's SWET bank: `pool.tsv`, `wires.json`, the `swet1921_latin` orders and the single-dispatch keys.
+- **Source.** David Oranchak published this order on 21 December 2026, as "new 013 (9074)" in his table `new_orders.tsv`. He recovered it from no. 276 of 20 April 1921 (CypherSolver catalogue 9074), whose indicators read 013 at the start and 015 at the end; he files it as 013. The author's project found it again, by search, from Berlin no. 370 of 13 May 1921 (catalogue 6539). The two are identical in all 23 positions. He published it first.
+- **CypherSolver.** The order is not in CypherSolver's SWET bank (commit bee4d18c4): `pool.tsv`, `wires.json`, the `swet1921_latin` orders and the single-dispatch keys.
 - **Check on no. 263.** A four-letter polish started from Order 015 on no. 263 (swaps and moves of columns) does not change it.
 
 **Table.** CypherSolver `targets/swet1921/key.tsv`, recovered by Craig Vander Galien, used unchanged.
@@ -120,7 +124,7 @@ All are recounted by `check.py`, with fixed random seeds.
 
 - One reader made both transcriptions and the reading. There is no blind second transcription.
 - From group 133 to the end the text rests on P2 alone. Three of its groups were read as one of two visible alternatives, chosen by the word that results (section 3).
-- Order 015 was recovered by search from another message, and is confirmed here by a second message. It is not taken from a key of the time.
+- Order 015 was recovered by search from other messages, by Oranchak and again in the author's project, and is confirmed here. It is not taken from a key of the time.
 - Print sources and the Polish and Russian party archives were not searched for a clear copy.
 
 # 7. Data
@@ -140,4 +144,4 @@ The table itself is not copied. It is CypherSolver's `targets/swet1921/key.tsv`,
 - CypherSolver, <https://github.com/dbourdeau/cyphersolver> (MIT licence), commit bee4d18c4, 27 December 2026:
   - catalogue entries 6459 and 6539;
   - `targets/swet1921`: the SWET table recovered by Craig Vander Galien (`key.tsv`), the indicator rows (`decimal.txt`), and the texts of nos. 308 and 354 (`texts/308`, `texts/354`).
-- D. Oranchak, "CypherSolver 6254 radiogram", section "The other open SWET entries", 21 December 2026, where 6459 is listed as not read: <https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen>.
+- D. Oranchak, "CypherSolver 6254 radiogram", section "The other open SWET entries", 21 December 2026, where 6459 is listed as not read: <https://doranchak.github.io/misc-crypto-mysteries/cyphersolver-6254-radiogram/#swetopen>; column order in `cyphersolver-6254-radiogram/swet_open/new_orders.tsv`, repository doranchak/misc-crypto-mysteries, commit dbacf13.

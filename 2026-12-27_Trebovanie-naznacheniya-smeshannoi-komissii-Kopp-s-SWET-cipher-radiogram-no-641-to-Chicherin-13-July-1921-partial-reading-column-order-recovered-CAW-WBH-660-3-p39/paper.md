@@ -1,9 +1,9 @@
 ---
-title: "\"Требование назначения смешанной комиссии\": Viktor Kopp's SWET cipher radiogram no. 641 to Chicherin, 13 July 1921, on Warsaw's answer to the Soviet note. A partial reading with a column order recovered from the text (CAW-WBH I.301.8.660/3, p. 39)"
+title: "\"Требование назначения смешанной комиссии\": Viktor Kopp's SWET cipher radiogram no. 641 to Chicherin, 13 July 1921, on Warsaw's answer to the Soviet note. A partial reading with a column order first published by D. Oranchak (CAW-WBH I.301.8.660/3, p. 39)"
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v2, 27 December 2026 (v1: same day)
+  Working paper v3, 27 December 2026 (corrects the statement on the column order in v1 and v2)
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -16,13 +16,15 @@ urlcolor: blue
 
 On 13 July 1921 Viktor Kopp in Berlin sent Georgy Chicherin in Moscow a cipher radiogram numbered 641. Polish radio intelligence took it down, and a typed copy is in the Central Military Archive in Warsaw (CAW-WBH, I.301.8.660, part 3, PDF p. 39). It is a SWET radiogram: a fixed two-digit Russian substitution table, then a columnar transposition whose order changes from message to message and is named by indicator digits hidden in the text.
 
-The table and the indicator rule are known (Craig Vander Galien, CypherSolver). The column order of this message is not known from any other message, and the order code in its indicator is damaged on the copy. I recovered the order, 24 columns, from the ciphertext alone. Two five-digit groups were lost in reception; the counter groups and the length in the indicator place one of them in each of two stretches, and the text then fills 24 columns by 37 rows exactly (888 digits).
+The table and the indicator rule are known (Craig Vander Galien, CypherSolver). The order code in the indicator is damaged on the copy. I found the order, 24 columns, by a search on the ciphertext. **It is not new: David Oranchak published the same order on 21 December 2026**, as his order 041, recovered from another radiogram (no. 598 of 4 July 1921). Priority for the order is his. Two five-digit groups were lost in reception; the counter groups and the length in the indicator place one of them in each of two stretches, and the text then fills 24 columns by 37 rows exactly (888 digits).
 
 With this order **56 of 99 word tokens are exact as decoded (57%), 30 more are clear with a one- or two-letter repair, and 13 are unread**: 87% of the text is read. None of 999 shuffled orders of the same columns scores as high. The unread and repaired stretches are slips in the 1921 copy itself: where repairs point to a group, the scan shows the digits as transcribed.
 
 The radiogram reports, through Lapinski, how the Polish government received the Soviet note that demanded a mixed commission: Warsaw treats the matters listed in the note as the machinations of military cliques, isolated misdeeds, and says its own policy differs radically from them. Kopp judges that the note came at a critical moment for Polish policy, which had been turning towards rapprochement with Soviet Russia: relations with France had sharply worsened, Warsaw was seeking French consent to reduce the Polish army, and the foreign minister Skirmunt was in open conflict with both Piłsudski and the parties over internal policy. The message ends "to be continued"; it continues in nos. 643 and 644.
 
-To my knowledge this message has not been read before; section 7 gives the limits of that check.
+To my knowledge this message has not been read before; section 8 gives the limits of that check.
+
+**Version note.** Versions 1 and 2 (10.5281/zenodo.25672994 and 10.5281/zenodo.25673084) said that the column order was new and not known from any other message. That was wrong: Oranchak's table of new orders was not compared with it. Version 3 corrects this. The transcription, the order itself, the reading, the count and the control are unchanged.
 
 # 1. The copy
 
@@ -42,8 +44,9 @@ The typing is a carbon of uneven strength. I transcribed it from the scan with m
 
 - **The SWET table and the indicator rule** were recovered by Craig Vander Galien (CypherSolver pull request #2420, 14 December 2026; files `targets/swet1921/key.tsv` and `decimal.txt`, MIT licence). The table is used unchanged.
 - **CypherSolver** (D. Bourdeau and contributors) catalogues the message as open; at commit bee4d18c4 (27 December 2026) it holds no transcription or reading of it.
-- **David Oranchak's survey** of open SWET radiograms (21 December 2026; repository doranchak/misc-crypto-mysteries, commit dbacf13) lists 9007 as "not read": his best bank order gives no text. The same survey lists no. 643 as "read in part" with a bank order.
-- **The column order** given here is new. It was recovered in this work and is not in the held bank of 167 orders.
+- **David Oranchak's survey** of open SWET radiograms (21 December 2026; repository doranchak/misc-crypto-mysteries, commit dbacf13) lists 9007 as "not read". The best order in his test was his own 041, the right one, but on the copy as it stands, with two groups lost, it gave no text. The same survey lists no. 643 as "read in part" with a bank order.
+- **The column order** is Oranchak's order 041 (`swet_open/new_orders.tsv` in the same repository: "new 041 (11237)", 24 columns, "single fresh search, 11237"). The search in section 5 reached it separately, and the two are identical in all 24 positions. He published it first.
+- **What is new here** is the placing of the two lost groups, which lets the order work on this message, and the reading.
 
 # 3. The cipher and the indicator
 
@@ -60,15 +63,15 @@ For no. 641 (`check.py`):
 | early (third digit of body groups 1–10, as transcribed) | 8521997688 | 029 · 578 |
 | late (the two groups before the last) | 8445880210 | 688 · 020 |
 
-The late field gives order 020 and the length 688. The early field is disturbed because a group was lost among the first ten. The order number is therefore uncertain (020 or 029), and neither code is held, so the order had to be recovered from the text itself.
+The late field gives order 020 and the length 688. The early field is disturbed because a group was lost among the first ten. The order number is therefore uncertain. Oranchak gives orders for both codes, 020 (29 columns) and 029 (31 columns), but neither is the 24-column order that reads this text, which he lists under 041. Why the indicator does not show 041 is not explained here.
 
 # 4. Two lost groups
 
 The counters stand 25 groups apart, except in the block that ends at counter 00125, which has only 24 groups (`check.py`). So one group was lost in that block. With it restored, the text is still one group short of a whole grid. A second loss falls among the first ten groups, where it also disturbs the early indicator. The positions that give the best text are body position 1 and body position 112 (before insertion), and both are restored as unknown groups `?????`. With them the text holds 890 digits: 888 digits of message, filling 24 columns by 37 rows exactly, and 2 digits of fill.
 
-# 5. Recovering the order
+# 5. Finding the order
 
-The order was found by simulated annealing over column orders. The score combines how well adjacent digit pairs fit the SWET pair statistics with a Russian trigram model trained on the other SWET texts in CypherSolver.
+This section describes the search as it was made, before the order was compared with Oranchak's (section 2). The order was found by simulated annealing over column orders. The score combines how well adjacent digit pairs fit the SWET pair statistics with a Russian trigram model trained on the other SWET texts in CypherSolver.
 
 A first order (26 December) read 35% of the words. Counting errors column by column showed that one pair of columns was almost entirely wrong (95% of its letters). The digits it needed stood two columns further along, so the whole order was off by a rotation of two columns. The corrected order:
 
@@ -127,7 +130,8 @@ Some stretches remain uncertain. «и ле г о р ма из ви и», before 
 # 8. Limits
 
 - One witness, one reader. A second Polish copy was looked for in parts 1–5 of I.301.8.660: by digit OCR of every typed page, and by eye on the dated pages of 11 June – 6 August 1921. None was found, and the mid-July pages are scarce. NARA M316 has no American copy (for Berlin to Moscow, 13–15 July 1921, it holds only no. 652).
-- The order was recovered, not given: a wrong column would show as a whole column of wrong letters, and section 5 shows none.
+- The order was found by search here, and by Oranchak from no. 598; it is not from a key of the time. A wrong column would show as a whole column of wrong letters, and section 5 shows none.
+- The order was compared with Oranchak's table only after versions 1 and 2 were published.
 - Prior-art checks, 27 December 2026, about 01:35–01:50 UTC:
   - CypherSolver: catalogue, targets, RESULTS, issues and pull requests.
   - Oranchak's survey and repository.
