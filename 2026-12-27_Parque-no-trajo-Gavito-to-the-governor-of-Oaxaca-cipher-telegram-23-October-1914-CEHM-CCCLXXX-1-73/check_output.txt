@@ -1,0 +1,18 @@
+1.74 letters agreeing with key values known from other telegrams: 15 of 15
+repeated-code pairs same letter: 3 of 5
+codes 30 apart: 7 pairs, same letter: 6 [(18, 48, 'p', 'p'), (33, 63, 'a', 'a'), (35, 65, 'r', 'r'), (30, 60, 'e', 'u'), (37, 67, 'o', 'o'), (39, 69, 's', 's'), (31, 61, 'e', 'e')]
+shuffled plaintext, 200000 trials: >= 6 agreeing 30-apart pairs: 0; and repeats as good too: 0
+(0, 0) [(60, 'u'), (30, 'e')]
+(0, 1) [(31, 'e'), (61, 'e')]
+(0, 3) [(33, 'a'), (63, 'a')]
+(0, 5) [(35, 'r'), (35, 'r'), (65, 'r'), (35, 'e')]
+(0, 6) [(36, 't')]
+(0, 7) [(37, 'o'), (67, 'o'), (37, 'o')]
+(0, 8) [(38, 'j')]
+(0, 9) [(39, 's'), (69, 's')]
+(1, 0) [(10, 'q')]
+(1, 8) [(18, 'p'), (48, 'p')]
+(2, 2) [(52, 'l')]
+(2, 7) [(27, 'n'), (27, 'n')]
+(2, 9) [(29, 'i')]
+groups agreeing with the grid majority: 22 of 24
