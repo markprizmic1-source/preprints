@@ -1,0 +1,12 @@
+{"catalogue": 9159,
+ "message": "Moscow SWET cipher radiogram no. 310 (witness B writes 320), Moscow relay 107, count 136, 'dringend', to Polpred Kopp, Berlin; dated 7 July 1921 (trailer of witness B: 6 juli 1921 nr 4123/s Tschitscherin)",
+ "system": "SWET; substitution table = CypherSolver targets/swet1921/key.tsv (recovered by Craig Vander Galien), used unchanged",
+ "order_code": "079", "width": 20,
+ "order": [5,10,14,16,9,1,12,17,19,11,8,0,13,6,15,2,7,18,3,4],
+ "order_source": "CypherSolver targets/swet1921/pool.tsv, code 079 (wire 225)",
+ "indicators": {"early": ["079","558"], "late": ["558","079"]},
+ "length": 558, "fill": 2,
+ "framing": "opener 28046; counters 00025, 00050, 00075 and '00010' (for 00100) removed; the 6-group run 09832 00926 31710 62562 79651 11282 is written twice running and is kept once; 116 body groups, 560 digits",
+ "collation": {"22": "63358 (witness A) for 03358", "24": "42424 (A) for 42434", "31": "04183 (A) for 64183", "35": "63222 (A) for 03222"},
+ "witness_B": "CAW-WBH I.301.8.660/1 PDF pp. 98-99 (Grudziadz), transcription_B.txt",
+ "witness_A": "CAW-WBH I.301.8.660/2 PDF pp. 110-111; transcription by D. Oranchak, doranchak/misc-crypto-mysteries, cyphersolver-6254-radiogram/swet_open/transcripts/9159.txt (not copied here)"}
