@@ -1,0 +1,8 @@
+opener 24068; body groups 182; groups between counters [25, 25, 25, 22, 25, 25, 25]
+with 3 masked groups: payload digits 905
+indicators: early 015/901, late 901/015
+order 015, width 23, length 901, fill 4
+decoded: 450 pairs after the stray digit, 16 without a value
+stray digit: score without deletion 0.695; with cell 802 deleted 0.772; best cells [798, 797, 796, 799, 789, 803, 802, 788]
+control: score 0.772; 0/999 shuffled bodies at or above (max 0.017, mean -0.141)
+words 103: literal 70 (68.0%), restored 30, unread 3

@@ -1,0 +1,16 @@
+{
+ "cipher": "SWET",
+ "dispatch": "370",
+ "catalogue": 6539,
+ "order_code": "015",
+ "width": 23,
+ "order": [4, 20, 22, 13, 16, 18, 10, 8, 15, 12, 14, 17, 11, 21, 9, 2, 7, 19, 5, 1, 6, 0, 3],
+ "payload_digits": 905,
+ "length": 901,
+ "fill": 4,
+ "lost_groups": {"before_body_index": 87, "count": 3, "evidence": "counter 00075 is followed by 22 groups, not 25, before 00100; the loss falls at the top of sheet 2 (PDF p. 13)"},
+ "stray_digit": {"grid_cell": 802, "note": "the length indicator says 901, an odd number of digits; one stray digit in the enciphered text. Deleting a cell anywhere in 788-803 restores the pairing of the tail; 802 gives the best words ('против Германии') and is taken"},
+ "framing": "opener set aside; counters 00025-00175 removed; digit 3 of body groups 1-10 and the two groups before the last removed (indicators); last group kept",
+ "indicators": {"early": "015/901", "late": "901/015"},
+ "source_of_order": "recovered here from this message by annealing; the same order was published by D. Oranchak on 21 Dec 2026 as 'new 013 (9074)' (swet_open/new_orders.tsv), found by him from catalogue 9074"
+}
