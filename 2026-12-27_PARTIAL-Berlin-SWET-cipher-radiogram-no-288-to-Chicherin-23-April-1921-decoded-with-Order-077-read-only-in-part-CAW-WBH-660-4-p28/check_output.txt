@@ -1,0 +1,14 @@
+opener 28460 body groups 80 indicators {'a': '077', 'c': '404', 'e': '404', 'b': '377'}
+gap before body 28: score 0.3478
+gap before body 29: score 0.3405
+gap before body 30: score 0.3595
+gap before body 31: score 0.3997
+gap before body 32: score 0.3855
+gap before body 33: score 0.3222
+gap before body 34: score 0.2007
+stream digits 405 (25 lost), payload 404, fill 1
+decode, order 077 width 23: score 0.3997
+нарвемтру_мыниотстс.жевиду_беригнаниягеобма_кимверавительством__т?до.пролеупос_лакрадиолскл__итесношифрован_е.лоредитынаш__коминысиинасясходе_об"даифвсрочно__ря?кеперевести_выешисегоднявыех_лчениобетвельвмос_вусрамиспортсро_мунпимвсосотвеш_стиюсятичеловек.н_.еииннивятьчет_ре.реероровслои
+words: 50; literal 8 (16%); doubtful or restored 17 (50% with them); holes 25
+fixed order, 999 shuffled bodies: 0 reach 0.3997; best 0.1025
+999 random width-23 orders: 0 reach 0.3997; best 0.1003

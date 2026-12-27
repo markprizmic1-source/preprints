@@ -1,0 +1,7 @@
+{"dispatch":"Berlin/Nauen SWET radiogram no. 288 to Chicherin, 23 April 1921",
+ "table":"CypherSolver targets/swet1921/key.tsv (unchanged; recovered by Craig Vander Galien)",
+ "order_code":"077","order":[5,11,0,19,12,7,9,21,15,14,2,4,6,10,16,8,18,3,20,13,17,22,1],
+ "order_convention":"order[k] = grid column (from 0) written by the k-th transmitted block",
+ "width":23,"payload_digits":404,"fill":1,
+ "lost_groups":{"count":5,"insert_before_body_index":31},
+ "order_source":"CypherSolver targets/lutovinov1921no349; D. Oranchak, 21 Dec 2026"}
