@@ -3,7 +3,7 @@ title: "\"Требование назначения смешанной коми�
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v1, 27 December 2026
+  Working paper v2, 27 December 2026 (v1: same day)
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -18,7 +18,7 @@ On 13 July 1921 Viktor Kopp in Berlin sent Georgy Chicherin in Moscow a cipher r
 
 The table and the indicator rule are known (Craig Vander Galien, CypherSolver). The column order of this message is not known from any other message, and the order code in its indicator is damaged on the copy. I recovered the order, 24 columns, from the ciphertext alone. Two five-digit groups were lost in reception; the counter groups and the length in the indicator place one of them in each of two stretches, and the text then fills 24 columns by 37 rows exactly (888 digits).
 
-With this order **56 of 100 word tokens are exact as decoded (56%), 28 more are clear with a one- or two-letter repair, and 16 are unread**: 84% of the text is read. None of 999 shuffled orders of the same columns scores as high. The unread and repaired stretches are slips in the 1921 copy itself: where repairs point to a group, the scan shows the digits as transcribed.
+With this order **56 of 99 word tokens are exact as decoded (57%), 30 more are clear with a one- or two-letter repair, and 13 are unread**: 87% of the text is read. None of 999 shuffled orders of the same columns scores as high. The unread and repaired stretches are slips in the 1921 copy itself: where repairs point to a group, the scan shows the digits as transcribed.
 
 The radiogram reports, through Lapinski, how the Polish government received the Soviet note that demanded a mixed commission: Warsaw treats the matters listed in the note as the machinations of military cliques, isolated misdeeds, and says its own policy differs radically from them. Kopp judges that the note came at a critical moment for Polish policy, which had been turning towards rapprochement with Soviet Russia: relations with France had sharply worsened, Warsaw was seeking French consent to reduce the Polish army, and the foreign minister Skirmunt was in open conflict with both Piłsudski and the parties over internal policy. The message ends "to be continued"; it continues in nos. 643 and 644.
 
@@ -98,15 +98,24 @@ The decode, unchanged (quotation mark and stop as the table gives them; `?` mark
 
 Divided into words, with й restored. Repaired letters are in brackets and unread stretches are shown as […]:
 
-> От «Лап[ин]ского». […] [т]р[е]бование назначени[я] смешанной комиссии [с]читают [ф]актическ[и] […]. Все перечи[сл]е[нн]ые в ноте […] махинации во[е]нных клик, кото[р]ые можно считать изоли[ров]анными […] проделками. [Фактическ]ая политика Польпра [ра]д[и]кально расходится. [Н]аша нота появилась в [...] момент, когда разв[и]тие по[ль]ской политики в [ст]орону [с]ближения с «Сов[ро]ссией» […] вошло в [к]ритич[ес]кую стадию, когда отношения у [Ф]ранции резко у[х]у[д]шились, когда Польпра добивается от «Франции» согласи[я] на сокращение состава польской армии, когда «Скирмунт» и […] в явном конфликте как с «Пилсудским», так и с […] партиями в вопросе о [са]мо[у]правлении […] политики. П[р]одолжение след[ует].
+> От «Лап[ин]ского». […] [т]р[е]бование назначени[я] смешанной комиссии [с]читают [ф]актическ[и] [о]ши[б]кой. Все перечи[сл]е[нн]ые в ноте [ф]акт[ы] […] махинации во[е]нных клик, кото[р]ые можно считать изоли[ров]анными […] проделками. [Фактическ]ая политика Польпра [ра]д[и]кально расходится. [Н]аша нота появилась в [...] момент, когда разв[и]тие по[ль]ской политики в [ст]орону [с]ближения с «Сов[ро]ссией» […] вошло в [к]ритич[ес]кую стадию, когда отношения у [Ф]ранции резко у[х]у[д]шились, когда Польпра добивается от «Франции» согласи[я] на сокращение состава польской армии, когда «Скирмунт» и […] в явном конфликте как с «Пилсудским», так и с […] партиями в вопросе о [са]мо[у]правлении […] политики. П[р]одолжение след[ует].
 
 Translation:
 
-> From "Lapinski". [...] [They] regard the demand for a mixed commission as in fact [...]. Everything listed in the note [...] is the machinations of military cliques, which can be considered isolated [...] misdeeds. The actual policy of the Polish government differs radically. Our note appeared at a [...] moment, when the development of Polish policy towards rapprochement with "Soviet Russia" [...] had entered a critical stage; when France's relations [with Poland] had sharply worsened; when the Polish government is seeking from "France" consent to a reduction of the strength of the Polish army; when "Skirmunt" and [...] in open conflict both with "Piłsudski" and with [...] parties over the question of self-government [and ...] policy. To be continued.
+> From "Lapinski". [...] [They] regard the demand for a mixed commission as in fact a mistake. All the facts listed in the note [...] are the machinations of military cliques, which can be considered isolated [...] misdeeds. The actual policy of the Polish government differs radically. Our note appeared at a [...] moment, when the development of Polish policy towards rapprochement with "Soviet Russia" [...] had entered a critical stage; when France's relations [with Poland] had sharply worsened; when the Polish government is seeking from "France" consent to a reduction of the strength of the Polish army; when "Skirmunt" and [...] in open conflict both with "Piłsudski" and with [...] parties over the question of self-government [and ...] policy. To be continued.
 
-**Count** (`words.tsv`, `check.py`): 100 word tokens. 56 are exact as decoded (56%), 28 are marked (one or two letters repaired, or the abbreviation "след."), and 16 are unread; 84% are exact or marked. Each token's decoded form is checked against the decode, in order. "Польпра" (Polish government) and "зпт" (comma) are the radiogram's own words. As in other SWET texts, й is written и and quotation marks stand around names.
+**Count** (`words.tsv`, `check.py`): 99 word tokens. 56 are exact as decoded (57%), 30 are marked (one or two letters repaired or restored, or the abbreviation "след."), and 13 are unread; 87% are exact or marked. Each token's decoded form is checked against the decode, in order. "Польпра" (Polish government) and "зпт" (comma) are the radiogram's own words. As in other SWET texts, й is written и and quotation marks stand around names.
 
 **Where the errors are.** Sixteen single-digit changes would make about a dozen of the marked words exact. Tracing those digits back to the copy, several fall in one group: 48405 (line 3) accounts for three of them. Line 3 was re-read on the scan at full size, and every digit stands as transcribed. So the errors checked are in the 1921 copy (reception or typing), not in the transcription, and the share of exact words is unlikely to rise without a second copy.
+
+**Changes in v2.** Two stretches that v1 left unread are now read:
+
+- «[о]ши[б]кой» ("a mistake"). The decode has «?ши?кои», where both ? are pairs from the restored lost group, so the word is read on its three surviving pairs.
+- «[ф]акт[ы]» ("facts"), from «ваакто», with two one-digit repairs (ва→ф, о→ы).
+
+V1 also counted «фак» as an unread token, but it is the start of «[фактическ]ая», so it is now part of that word. The exact count is unchanged.
+
+Some stretches remain uncertain. «и ле г о р ма из ви и», before «вошло», may hide «Германией» (three repairs), but it is not counted. Neither are the others (section 6, […]).
 
 # 7. Notes on the content
 

@@ -19,5 +19,5 @@ score 0.371 per letter
   same order, fill 4: -0.536
 shuffled orders: 0/999 >= observed; max -0.394 mean -0.617
 previous order (Batch 5 notes, 26 Dec), lost groups at 2 and 112: score 0.196
-word tokens 100: exact 56 (56.0%), marked 28, unread 16; exact or marked 84.0%
+word tokens 99: exact 56 (56.6%), marked 30, unread 13; exact or marked 86.9%
 every as_decoded form found in order in the decode: True []

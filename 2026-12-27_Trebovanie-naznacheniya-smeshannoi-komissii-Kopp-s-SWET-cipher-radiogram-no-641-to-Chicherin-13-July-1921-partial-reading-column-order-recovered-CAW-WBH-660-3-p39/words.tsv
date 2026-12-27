@@ -11,13 +11,13 @@ as_decoded	reading	status
 комиссии	комиссии	exact
 ?ч?тают	считают	marked
 актичесиню	фактически	marked
-?ши?кои	?	unread
+?ши?кои	ошибкой	marked
 все	все	exact
 пере.ияле?ные	перечисленные	marked
 в	в	exact
 ноте	ноте	exact
-ва	?	unread
-актоп?д	?	unread
+ваакто	факты	marked
+п?д	?	unread
 махинации	махинации	exact
 во?нных	военных	marked
 клик	клик	exact
@@ -29,8 +29,7 @@ as_decoded	reading	status
 л	?	unread
 скоторотх	?	unread
 проделками	проделками	exact
-фак	?	unread
-бообская	фактическая	marked
+факбообская	фактическая	marked
 политика	политика	exact
 польпра	польпра	exact
 тед?кально	радикально	marked
