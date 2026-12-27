@@ -8,6 +8,7 @@ Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics
 
 Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 
+- [poonen-period-six-bsd](poonen-period-six-bsd) — rational 6-cycles of z² + c: after OpenAI's December 2026 BSD theorem for abelian varieties, Stoll's conditional proof (2008) needs only the Hasse–Weil functional equation for one abelian fourfold (note)
 - [wiener-orientations](wiener-orientations) — minimum Wiener index orientations: the Knor–Škrekovski–Tepeh acyclicity conjecture holds for all subcubic graphs of girth ≥ 5, with W_min = |E| + 2τ_w(G) (cubic: 3n/2 + 4·oct(G)) (paper, code, data)
 - [diminished-sombor](diminished-sombor) — minimum diminished Sombor index over connected graphs of given order and size: sharp universal lower bound and exact minima with all extremal graphs in four regimes (open problem of Akbari–Ali–Furtula–Movahedi–Rahmani Moghadam, MATCH 96 (2026)) (paper, code, data)
 - [transmission-minimal-regular](transmission-minimal-regular) — counterexample to the Knor–Škrekovski–Tepeh conjecture that minimum-Wiener r-regular graphs have minimum diameter (cubic, n = 36; SAT-verified), new exact minimum Wiener indices of cubic/quartic graphs (OEIS A395986/A395988), and survey Conjecture 2 (chemical graphs) for 19 ≤ n ≤ 38 and n = 41

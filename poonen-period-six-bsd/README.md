@@ -1,0 +1,47 @@
+# Rational 6-cycles of x² + c after the BSD papers of December 2026
+
+Mark Vladimir Prizmic, 27 December 2026
+
+## Summary
+
+Poonen's conjecture says that no f_c(z) = z² + c with c ∈ Q has a rational periodic point of exact period N > 3. What is known:
+
+- N = 4: settled by Morton (1998).
+- N = 5: settled by Flynn, Poonen and Schaefer (1997).
+- N = 6: settled by Stoll (2008), but only conditionally.
+
+Stoll ("Rational 6-cycles under iteration of quadratic polynomials", LMS J. Comput. Math. 11 (2008) 367–380, arXiv:0803.2836) needs two hypotheses about the Jacobian J of the genus-4 curve X₀^dyn(6):
+
+- **(H1)** L(J, s) extends to an entire function satisfying the standard functional equation.
+- **(H2)** Weak BSD for J: rank J(Q) = ord_{s=1} L(J, s).
+
+**Observation.** OpenAI's 25 December 2026 paper, *The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields* (openai/math, family 387, Lean statement `OAI.AlgebraicGeometry.AbelianVariety.birchSwinnertonDyer`), proves that for every abelian variety A over a number field:
+
+- L(A, s) continues holomorphically from Re s > 1 to a disc around s = 1;
+- the order of vanishing there equals rank A(Q).
+
+Taken as true, this establishes (H2). Its continuation is only local around s = 1, and the paper says that global meromorphic continuation and the functional equation remain open in general. So (H1) is not supplied.
+
+**Consequence.** The non-existence of rational 6-cycles for z² + c now depends only on (H1), the Hasse–Weil functional equation for this one abelian fourfold. The only other input is a rigorous numerical check that L'''(J, 1) ≠ 0; Stoll found L'''(J, 1) ≈ 0.836.
+
+## Why (H1) cannot be obtained another way
+
+The usual route to a functional equation is modularity. Here:
+
+- J is absolutely simple with End(J_Q̄) = Z (Stoll, Lemma 2), so it is not of GL₂-type.
+- Potential modularity results are known only for abelian surfaces.
+
+Without a functional equation, the value of L at s = 1 and its derivatives cannot be evaluated, because the Euler product diverges there. The local continuation in the 25 December paper therefore does not by itself bound the analytic rank of J.
+
+A descent-based route avoids L-functions altogether, but it is blocked too. Stoll notes that a 2-descent needs arithmetic in a degree-119 number field. OpenAI's finiteness of Ш (19 December) and the finite spanning certificates of *Synthetic arithmetic cohomology II* (25 December) guarantee that some higher descent eventually certifies rank J(Q) = 3. Neither gives a practical bound for this J.
+
+## Exact status of the steps
+
+| Step | Source | Status |
+|---|---|---|
+| rank J(Q) ≥ 3 (ten known points generate Z³) | Stoll | unconditional |
+| ord_{s=1} L(J, s) = rank J(Q) | OpenAI, 25 Dec 2026 | proved there (unrefereed; Lean formalization) |
+| ord_{s=1} L(J, s) ≤ 3 | Stoll's numerics | needs (H1) |
+| Chabauty at p = 5 ⇒ X₀^dyn(6)(Q) is the ten known points ⇒ no rational 6-cycles | Stoll | unconditional once rank = 3 |
+
+So of Stoll's two hypotheses, (H2) is gone and (H1) remains. The case N = 6 is not settled unconditionally.
