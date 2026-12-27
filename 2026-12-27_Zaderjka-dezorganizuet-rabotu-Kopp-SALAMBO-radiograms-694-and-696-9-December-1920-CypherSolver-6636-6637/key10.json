@@ -1,0 +1,35 @@
+{
+ "system": "SALAMBO",
+ "key_number": 10,
+ "width": 24,
+ "plain_column_in_sending_order": [
+  9,
+  17,
+  18,
+  0,
+  1,
+  14,
+  13,
+  8,
+  21,
+  23,
+  4,
+  22,
+  15,
+  5,
+  19,
+  10,
+  11,
+  16,
+  2,
+  6,
+  7,
+  12,
+  20,
+  3
+ ],
+ "source": "CypherSolver targets/kopp1920/supplement-771-772/data/772.key (Kopp no. 772, indicator 10264), order fitted by Andrew Beling's research team; this list is its inverse, in the convention of key68.json",
+ "messages": {
+  "694": "indicator 10484: 484 cells"
+ }
+}
