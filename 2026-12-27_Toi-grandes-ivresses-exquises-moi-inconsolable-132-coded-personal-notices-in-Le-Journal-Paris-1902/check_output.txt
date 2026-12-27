@@ -1,0 +1,29 @@
+rows (candidate notices): 144
+status: {'new reading': 110, 'reprint of CypherSolver 9669 (+ E.527 digits unread)': 1, 'reprint of CypherSolver 9669': 2, 'partial': 20, 'not read': 1, 'needs recrop': 1, 'not cipher': 5, 'part of 41': 2, 'repeat of 45': 1, 'repeat of 49': 1}
+coded notices counted: 132
+word count >=90: 110
+strict (final_pct) >=90: 77
+below 90 (word count): 21 24 27 30 35 37 38 41 62 69 72 73 81 84 85 86 87 95 97 106 129 140
+families:
+  shift 1                                  44
+  other fixed shift                        18
+  words reversed                           16
+  other / not read                         9
+  Nice (shift 2, word reversed)            9
+  L.X.O. split                             9
+  vowels as figures                        8
+  whole notice reversed                    8
+  vowels moved one on                      4
+  B.G.7 (add 1, 3)                         2
+  figures for letters                      2
+  English, words reversed                  1
+  letter interleave                        1
+  mixed alphabet                           1
+fixed shifts (shift 1 + other fixed shift + Nice): 71
+shift 1   : un bon baiser
+Nice      : bourdonnais meubles
+L.X.O.    : coeur baiser jamais
+interleave: Aimeepenssanscessatoi | aisojfdetesbaiserméur | dudesirdetetreindatoi
+B.G.7     : donnemviterendvjtembrbfort
+mixed     : tes dern me montr que tu ne m aim plus
+figures   : devine allusions ne me laisse lettres

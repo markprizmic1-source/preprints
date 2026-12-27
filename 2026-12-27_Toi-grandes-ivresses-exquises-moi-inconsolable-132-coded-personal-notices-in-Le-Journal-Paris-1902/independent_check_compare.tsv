@@ -1,0 +1,119 @@
+no	their_pct	my_pct	agree	differences
+1	100	100	yes	Same
+2	100	100	yes	Same reading; they omit sign-off "1. B."
+3	100	100	yes	Same
+4	97	100	yes	Same reading
+5	100	100	yes	Same; they also read the 2nd A.R.L. notice in the crop (Le journal n'ayant pas inséré...) - fine
+6	100	100	yes	Same
+7	100	97	yes	Same; "iderdnez" (zendredi) silently read as vendredi
+8	100	65	minor	Same decipherment (shift 9, 26 letters); their 100% too high - "Fizy" unexplained and "s." not expanded; ~65% fairer
+9	100	100	yes	Same
+10	100	90	minor	Same reading; "P." left unexpanded by both; 100% slightly high
+11	85	60	minor	Same letters; heavy one-letter truncation - their expansions ("je m'y [suis donnée?] profondément et sans confiance(?)", "je suis sûre(?)") are guesses; 85% too high (~60%)
+12	100	90	no	DIFFERENT NOTICE: job OCR points to plain "A..6. Ch. dem. ma pens..." (plain, not cipher); they read the A.R.L. shift-1 notice below it in the same crop (their reading of that notice matches my decode)
+13	100	95	yes	Same; they keep "NT" and "q4" as printed
+14	90	90	yes	Same ("agsez": they sagez?, I agissez?)
+15	60	85	minor	Same C.10 reading; they also attach the E.527 digit notice (unread) and so give 60%; job OCR is the C.10 line only. Note: they flag C.10 as already read by CypherSolver 9669
+16	100	95	yes	Same
+17	90	90	minor	"Ql ever te stot": they "Le rêve est tôt évanoui", I "Quel rêve et tout évanoui"; both plausible; division of "au cher am." differs
+18	100	70	minor	Same decrypt; their "Que de baisers en retard. Ta chère lettre sonne ma vie" is a reasonable expansion but conjectural; 100% too high (~75%)
+19	100	100	yes	Same (reprint of CypherSolver 9669 per them)
+20	100	100	no	DIFFERENT NOTICE: job OCR = plain "F.36. Pourq. pas écr.? Va cherch. lett. le 6 févr." (plain); they read the C.10 reprint line printed just below in the same crop
+21	85	50	minor	Digit-vowel decode agreed; "qq 1 v5 pl5s": they transcribe pl5s (plus) where I read plss; they also read the following "Vent" notice. Their 85% too high for a notice whose sense remains unclear (~55%)
+22	100	95	no	DIFFERENT NOTICE: job OCR = plain "Rosine. Merci bonne lettre..." ; they read the shift-1 "Ma note n'ayant pas paru..." notice below it
+23	85	75	minor	Same; small expansion differences
+24	80	60	minor	Same decrypt; first half expansions differ ("Prof[ondément] satisf[ait] l[ettre]. Lech[?]" vs mine); both uncertain; crop right edge cut - 80% a bit high
+25	95	85	minor	Their reading is BETTER: image (re-checked) shows hfmf=gelé, qfotfs=penser, qspxjtjpo=provision, tfqvjtf fmmf=s'épuise elle; my blind transcription was wrong there. Their 95% OK
+26	85	85	yes	Same
+27	70	55	minor	Same family and most words; "s13t"/"1l3t" disputed (sait vs alité); sense partial; 70% slightly high
+28	100	95	yes	Same words; they call it shift 7 forward = my shift 18 back (equivalent in 25 letters)
+29	100	92	minor	Same; printed word looks like "ubnibef/nbnibef" (smudged), they normalise to nbmbef=malade - acceptable
+30	0	0	yes	Both unsolved
+31	95	88	yes	Same ("dnarly" = grand y?)
+32	90	70	minor	Same decipherment; their reading carries (?) on 2 words yet 90% - ~75% fairer
+33	100	100	yes	Same
+34	95	88	yes	Same; both leave "dfal" unread
+36	100	98	yes	Same
+37	90	70	minor	"pser"/"eirp": they "vous prie penser aussi [à] ami", I "prie répondre"; theirs plausible; 90% slightly high
+38	50	100	no	DIFFERENT NOTICE: job OCR = plain "Georges D. prie D.A.G. 47 de retir. 2e let. Journal"; they read the B.G.7 (unread) and Nice notices from the same crop
+40	90	95	yes	Same; they also read the Nice notice in the crop
+41	70	75	yes	Same family/words; both note crop lacks first and last lines
+44	100	90	yes	Same
+45	85	50	minor	Their reading is BETTER: "pl. pvjts dfs bpfvfs" = place Puits des Boeufs (Avignon), "tpvj"=touj.; I left these unread
+48	100	95	yes	Same
+49	100	92	yes	Same
+51	100	95	yes	Same
+53	100	90	yes	Same; image shows bnpvs (amour) - my "bupvs" was a misread
+54	100	95	yes	Same
+55	90	85	yes	Same; they also read the 1900 notice
+56	95	85	yes	Same; they transcribe "cpnvfnv" (convenu) - image blurred
+58	100	97	yes	Same
+59	90	88	yes	Same; minor variants
+60	100	90	no	DIFFERENT NOTICE: job OCR = plain "Linette. B. ch., ta let. m'a un peu cons..."; they scored the Nice notice below it (they note Linette is plain)
+61	100	98	yes	Same
+62	30	30	yes	Both: digit groups unread, 30%
+63	95	97	yes	Same; "sorértméia" left open by them, I read trésor aimé (tentative)
+64	90	85	yes	Same
+65	100	55	no	DIFFERENT NOTICE: job OCR = plain "Gast." notice (ad. t. l. soir...); they scored the short Nice notice "Vois autre annonce auj." (same reading as mine for that line)
+66	100	85	minor	Same; "adfl" unexplained, 100% slightly high
+67	95	90	yes	Same
+68	90	75	minor	Same decipherment; right edge cut and end garbled ("Tvct q j aime"); 90% somewhat high
+69	90	70	minor	Same decrypt; "Fdspk"->Ecroj, "n'fo" read as ÉCRI[s], M'EN SUPPLIE - conjectural; 90% high (~70%)
+70	95	95	yes	Same
+71	95	97	yes	Same
+73	90	85	yes	Same; "eduhv"->bares unclear for both
+74	95	0	minor	Their O.O.O reading matches my reading of the O.O.O notice in crop lj/74, but the job OCR opening ("V qvjt vxu...") is not in that crop, so the notice identity is unconfirmed; 95% vs my ~85% for that notice
+75	100	95	yes	Same
+77	95	95	yes	Same
+78	85	95	minor	"El emientuovéd" = Le dévouement (I read it; they leave it as "?"), "crois en m. notre bonh." - their "crois en n[otre] bonh[eur]" drops "m."
+79	10	30	minor	Both unsolved as cipher; I suggest it is Breton (kaed~kavet, intronn~itron, guisket~gwisket, guen~gwenn, scriv~skriv) - worth checking
+80	100	100	yes	Same
+81	70	45	minor	Same digit decode; sense unclear; their 70% high (~45%)
+82	100	95	yes	Same
+83	100	95	yes	Same; they transcribe tbmpo (salon), I saw tbmps - trivial
+84	100	85	minor	Same (+1 in 26 letters); "Vai pa" = vais pas? / par? - their 100% slightly high
+86	40	70	minor	Same: both cannot read szj / gqgfuhkl; pct convention differs (they 40, me 70)
+87	65	40	minor	Same digit decode; sense largely unclear; 65% high (~40%)
+88	0	75	no	THEY DID NOT READ IT (0%); it is a 3-way letter interleave: taking letters 1,4,7... then 2,5,8... then 3,6,9... gives "aimee pense sans cesse a toi ai soif de tes baisers meurs du desir de t etreind[re] a toi" (Aimée, pense sans cesse à toi, ai soif de tes baisers, meurs du désir de t'étreindre. À toi.)
+94	90	88	yes	Same
+95	60	35	minor	Same: only "partant" decodes, initials unread; their 60% too high for a notice they say is not readable (~35%)
+96	98	95	yes	Same
+97	70	50	minor	Same digit decode; "rp. d. b4n" they "R[é]p[ondez] de bon [coeur]"; 70% somewhat high
+98	95	85	yes	Same
+100	100	99	yes	Same
+101	90	92	yes	Same
+103	95	88	yes	Same
+104	95	85	yes	Same
+105	90	85	yes	Same
+107	100	100	yes	Same
+108	100	100	yes	Same
+109	90	85	yes	Same; "ffe" left open by both
+110	100	100	yes	Same
+111	100	92	yes	Same
+112	85	65	minor	Same reversal; sense of "Jus. inst. promo offic obbig" is unclear; their 85% high (~65%)
+113	95	85	yes	Same
+114	90	88	yes	Same
+115	100	96	yes	Same
+116	100	95	yes	Same
+117	100	100	yes	Same
+119	85	75	yes	Same
+120	90	85	yes	Same
+121	100	85	yes	Same (shift 17); "cochonn[et]" odd but letters certain
+122	100	97	yes	Same
+124	50	55	yes	Same; cipher part unread by both
+126	100	95	yes	Same; they read "G. D." where I read "G. C." (minor)
+129	40	5	minor	Same partial result (shift 7 gives Oui ... London adr vs ...); their 40% generous (~25%)
+130	100	85	yes	Same; "minette(?)" flagged by both - 100% slightly high
+131	80	5	no	THEY ARE RIGHT, I MISSED IT: shift 17 (no-W) gives "Ai pris let. d. 31 seult. Oui. Don ad. vs ..."; I dismissed it. Their 80% is fair-to-slightly-high (end "vt uv k" -> "ec de s" unclear)
+132	100	95	yes	Same
+133	90	100	no	DIFFERENT NOTICE: job OCR = plain "Rien. Tu me fais bien souffrir..."; they read the C.5 shift-7 notice below it ("Joli garçon 28 ans...")
+134	95	95	yes	Same
+135	100	85	yes	Same
+136	90	50	no	DIFFERENT NOTICE: job OCR = plain "F.A.P. 28. A2925-11 pris..." (they agree it is plain) but they scored the 380 notice (shift 17: "Écr. à René av. Victoria...") at 90%
+138	95	90	yes	Same
+139	100	98	yes	Same
+140	90	85	yes	Same; crop top cut noted by both
+141	100	98	yes	Same ("inoni" = infini/inouï)
+142	100	97	yes	Same
+143	95	95	yes	Same
+144	90	85	yes	Same; they transcribe "bxfojs"/"tbnfej" where I saw "bxjvjs"/"tonfej" (blurred print)
