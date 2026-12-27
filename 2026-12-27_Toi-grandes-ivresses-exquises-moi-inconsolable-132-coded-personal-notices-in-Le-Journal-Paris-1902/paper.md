@@ -3,7 +3,7 @@ title: "\"Toi grandes ivresses exquises, moi inconsolable\": 132 coded personal 
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v1, 27 December 2026
+  Working paper v2, 27 December 2026
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -33,6 +33,8 @@ The notices are love letters, arrangements to meet, and quarrels. All readings, 
 # 1. The column
 
 *Le Journal* (1892–1944) ran its personal column among the small advertisements, under the heading "Petite correspondance". Each notice opens with a signature: initials, a pseudonym ("Nice", "May", "Lotte", "Hélène") or a short code ("L.X.O.", "E.F.64", "D.11"). Writers kept their signature for months, so their notices form series.
+
+On 17 December 1902 the column opened with an "Avis important": from then on the paper would refuse, in the "Petite correspondance" and every other rubric, notices whose text was made of words with no apparent meaning or of rearranged letters (Gallica bpt6k7626167s). None of the 132 notices here is later than 5 December 1902.
 
 The writers were private people. No attempt was made to identify them.
 
@@ -166,7 +168,7 @@ Their doubtful words are listed in the table.
 
 # Data
 
-`Prizmic_2026_Le_Journal_1902_coded_notices_data_v1.zip`:
+`Prizmic_2026_Le_Journal_1902_coded_notices_data_v2.zip`:
 
 - `readings_1902.tsv` — the table. Columns: notice number, date, Gallica identifier, transcription from the image, reading, first-reading score, second-reading score, strict score, status, word-count score, doubtful words.
 - `candidates_1902.tsv` — the 144 candidates with their OCR text and position.
@@ -175,6 +177,10 @@ Their doubtful words are listed in the table.
 - `get.py`, `coded2.py` — text extraction and the finder.
 - `independent_check_blind.tsv`, `independent_check_compare.tsv` — the blind second reading and the comparison.
 - `DATA_README.md`.
+
+# Versions
+
+v2 (27 December 2026) adds the paper's notice of 17 December 1902 refusing coded notices (section 1). Nothing else has changed since v1 (10.5281/zenodo.25700804).
 
 # References
 

@@ -1,6 +1,6 @@
 # Data for "132 coded personal notices in Le Journal (Paris), 1902, not in CypherSolver's list"
 
-Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029), working paper v1, 27 December 2026. Licence CC BY 4.0.
+Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029), working paper v2, 27 December 2026. Licence CC BY 4.0.
 
 | File | What it is |
 |---|---|
