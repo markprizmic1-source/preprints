@@ -1,0 +1,10 @@
+groups on the sheet (with opener and counters): 139
+opener 28640 | counters 00025 00050 00075 00100 00125 | body groups 133
+indicators early: order 020 length 644 | late: order 020 length 644
+stream digits 645 | fill 1 | pairs 322 | width 29
+decryption matches decryption.txt: True
+trigram score 1.075
+words.tsv covers the decryption exactly: True
+words 78: literal 66 (84.6%), restored 11, unread 1
+control 1, 999 shuffled bodies with the order fixed: best 0.190, at or above 0
+control 2, 999 random 29-column orders on the real stream: best 0.120, at or above 0
