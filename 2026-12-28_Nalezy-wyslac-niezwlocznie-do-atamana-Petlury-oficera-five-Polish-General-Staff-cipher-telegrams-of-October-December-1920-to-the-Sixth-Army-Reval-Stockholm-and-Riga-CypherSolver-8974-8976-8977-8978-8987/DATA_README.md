@@ -1,6 +1,6 @@
 # Data for: five Polish General Staff cipher telegrams of October-December 1920 (Kod St I), old CypherSolver catalogue 8974, 8976, 8977, 8978, 8987
 
-Mark Vladimir Prizmic, 28 December 2026 (working paper v1). CC BY 4.0.
+Mark Vladimir Prizmic, 28 December 2026 (working paper v1). CC BY 4.0. Zenodo DOI 10.5281/zenodo.25731930.
 
 | File | Content |
 |---|---|
