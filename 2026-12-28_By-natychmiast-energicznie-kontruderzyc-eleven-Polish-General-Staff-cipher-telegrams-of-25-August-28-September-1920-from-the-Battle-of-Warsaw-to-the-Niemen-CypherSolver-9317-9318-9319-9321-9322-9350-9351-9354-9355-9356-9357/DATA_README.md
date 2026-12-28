@@ -1,4 +1,4 @@
-# Data for: nine Polish General Staff cipher telegrams of 25 August – 28 September 1920 (Kod St I), old CypherSolver catalogue 9317, 9318, 9319, 9321, 9351, 9354, 9355, 9356, 9357
+# Data for: eleven Polish General Staff cipher telegrams of 25 August – 28 September 1920 (Kod St I), old CypherSolver catalogue 9317, 9318, 9319, 9321, 9322, 9350, 9351, 9354, 9355, 9356, 9357
 
 Mark Vladimir Prizmic, 28 December 2026 (working paper v1). CC BY 4.0. Zenodo DOI pending.
 

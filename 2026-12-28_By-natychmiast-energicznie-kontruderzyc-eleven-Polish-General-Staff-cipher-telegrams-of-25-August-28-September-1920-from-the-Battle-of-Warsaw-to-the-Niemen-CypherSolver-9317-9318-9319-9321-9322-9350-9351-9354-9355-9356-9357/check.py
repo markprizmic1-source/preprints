@@ -1,4 +1,4 @@
-"""Recount every number in the paper on ten Kod St I telegrams of August-September 1920 (CAW-WBH I.301.8.640, parts 6 and 7).
+"""Recount every number in the paper on eleven Kod St I telegrams of August-September 1920 (CAW-WBH I.301.8.640, parts 6 and 7).
 
     git clone https://github.com/dbourdeau/cyphersolver
     KODST=cyphersolver/targets/kodst1920 python3 check.py
@@ -75,7 +75,7 @@ def ab_hits(fr):
 
 lp, _ = fit.frame_logp()
 tot = {'units': 0, 'K': 0, 'P': 0, 'N': 0, 'C': 0, 'U': 0, 'words': 0, 'wread': 0, 'wkey': 0}
-print('Kod St I, ten telegrams: recount at', KODST)
+print('Kod St I, eleven telegrams: recount at', KODST)
 for t in telegrams():
     print(f"\n== {t['label']} ({t['page']}, to {t['to']}, {t['date']})")
     fr = []
