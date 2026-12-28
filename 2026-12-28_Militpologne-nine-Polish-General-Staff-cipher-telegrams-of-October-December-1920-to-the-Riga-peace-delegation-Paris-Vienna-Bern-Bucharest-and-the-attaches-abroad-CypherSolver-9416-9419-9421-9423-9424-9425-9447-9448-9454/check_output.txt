@@ -1,0 +1,67 @@
+Kod St I, nine telegrams: recount at /home/claude/cs/targets/kodst1920
+
+== 9416 (part 3, PDF 41, to Vienna, 2 Oct 1920)
+   fit.py: order 7638905421 = stated, margin 70.4, 100.7 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 32; 2000 random orders max 15, reaching real 0
+   units 46: key 31 (67.4%), +others 42 (91.3%), +new = read 42 (91.3%); conjecture 1, open 3
+   words 24: read 21 (87.5%), from the key alone 13
+   <..>+<..>+y+ch+icz zatrzym+ują parowoz+y i <..> wysy+łan+e z <..> · do polsk . interwenjować piln+ie w porozumieniu z poselstwo+^8+em . czego+^3+ka+ć z wys+y+ła+niem dalsz+ych aż przewoz zupełnie pewn+y
+
+== 9419 (part 3, PDF 48, to Paris, Stockholm, Belgrade (Hughes); Riga, Reval, Helsingfors, Constantinople (radio), 12 Oct 1920)
+   fit.py: order 6490215387 = stated, margin 140.3, 209.6 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 54; 2000 random orders max 25, reaching real 0
+   units 80: key 54 (67.5%), +others 66 (82.5%), +new = read 72 (90.0%); conjecture 1, open 7
+   words 49: read 41 (83.7%), from the key alone 28
+   poleca się nie+zw+ło+cz+nie wstrzymać wydaw+anie wiz i zezwol+^6+en na wjazd do polsk wojskow+m rosyjsk+im i <..>+rosj+no+m <..>+ący+m wstąpić jako ochot+<..> do oddział+ów ro+. jakie dotychczas form+ował+y się w polsc . należ+<..> to koń+ce+m wojny i <..> ich do w+ran+gl+a <..> . proszę <..>+centr+^4+ować przy tym <..> dla akcj+ji w ich niego (^5)
+
+== 9421 (part 3, PDF 52, to Paris, London, Rome, Washington, Vienna, Bern, Belgrade, Bucharest, Budapest, Brussels, Stockholm, Copenhagen, Gdańsk (Hughes); Constantinople, Helsingfors, Reval, Riga, Sevastopol (radio), 4 Oct 1920)
+   fit.py: order 7163809254 = stated, margin 130.5, 211.4 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 57; 2000 random orders max 27, reaching real 0
+   units 90: key 57 (63.3%), +others 75 (83.3%), +new = read 81 (90.0%); conjecture 3, open 6
+   words 42: read 33 (78.6%), from the key alone 18
+   na wschód od zwia+<..>+cze rozbi+liś+my 44 <..> sowiec . bior+jąc 12+00 jeńców . na <..> północnym pościg trwa . zaję+li+ś+my <..>+in+rec - <..>+c+k - nie+świe+ż - <..>+ie , or+any . <..>+^4+tem adres+ow+m wszystki(ch)+ch wojskowych pla+ów+ek zagranicz będzie od 20 październik <..> mili+t+pol+og+n . misja kup+ów zatrzym+uje <..> mi+l+pola+ch . zawiadomi+ć tamt+j+szef+^3 władz+e
+
+== 9423 (part 3, PDF 61, to Bucharest, 15 Oct 1920)
+   fit.py: order 7180395264 = stated, margin 56.4, 91.2 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 31; 2000 random orders max 15, reaching real 0
+   units 42: key 31 (73.8%), +others 37 (88.1%), +new = read 38 (90.5%); conjecture 1, open 3
+   words 29: read 25 (86.2%), from the key alone 19
+   na nr 20+23 z 20 9 . sum+^3+a <..> tysięcy rub+li s+<..>+owane przez rumun+ów jest <..>+^6 <..> państwa wobec czego należy o zwrot ich interwenjować na piśm+ie . o rezultat+ach zawiadomi+ć
+
+== 9424 (part 3, PDF 69, to Paris, Captain Morstin, 29 Oct 1920)
+   fit.py: order 3108795462 = stated, margin 56.4, 80.8 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 27; 2000 random orders max 14, reaching real 0
+   units 35: key 27 (77.1%), +others 31 (88.6%), +new = read 32 (91.4%); conjecture 1, open 2
+   words 22: read 20 (90.9%), from the key alone 15
+   treśc tam+. depesz+y nr <..>+<..>+/+a z 26 październik+a jest nie zrozumiał+ą . należ depesz+· natychmiast powtórzyć i dokład+nie podać sytuac+ę spraw+y gdańsk+iej <..>
+
+== 9425 (part 3, PDF 83, to Paris, Captain Morstin, 7 Oct 1920)
+   fit.py: order 5471632890 = stated, margin 48.1, 77.9 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 32; 2000 random orders max 15, reaching real 0
+   units 43: key 32 (74.4%), +others 38 (88.4%), +new = read 41 (95.3%); conjecture 0, open 2
+   words 29: read 27 (93.1%), from the key alone 19
+   belgijsk+ie władz+e wojskow mają wiadomość o wysłan+^6+iu wszystki(ch)+ch wojsk niemieck+ch z nad ren+u na wschód . sprawdz+ić t+ę <..> <..> w Paryż+u . w raz+ie potwierdz+ia podać miejsce przeznaczenia tych wojsk
+
+== 9447 (part 2, PDF 74, to Bern, 10 Dec 1920)
+   fit.py: order 5410628937 = stated, margin 68.2, 90.6 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 32; 2000 random orders max 16, reaching real 0
+   units 47: key 31 (66.0%), +others 43 (91.5%), +new = read 43 (91.5%); conjecture 0, open 4
+   words 25: read 21 (84.0%), from the key alone 13
+   dla delegac+ji w ge+ne+wi+e : nad+<..> sa+h+m wyjechał 8 grudnia do <..>+^4+wy aby przeciw+działa+ć <..>+cze+niu nam(i) mandat+u . stara+ć się doprowadz+ić do ostateczn+ej (key.tsv says e) <..>+y przed je+go przybyci+m
+
+== 9448 (part 2, PDF 121, to Riga, Polish peace delegation (General Kuliński), 1 Oct 1920)
+   fit.py: order 5897612403 = stated, margin 93.2, 135.3 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 49; 2000 random orders max 23, reaching real 0
+   units 65: key 49 (75.4%), +others 57 (87.7%), +new = read 61 (93.8%); conjecture 0, open 4
+   words 39: read 35 (89.7%), from the key alone 26
+   na front południow+m osiąg+ęli+liś+my w pościg+u linję Słucz . akcja <..> Pińsk+a na <..>+in+rec w toku . na północy <..>+amy nieprzyjaciela w kierunku na nie+świe+ż , mi+r i Nowogródek . w r+ej+on+ie od <..> do granic+y prusk+iej lit+win+i wycof się n+a linj+ę fo+cha
+
+== 9454 (part 2, PDF 128, to Riga, Polish peace delegation (General Kuliński), 12 Oct 1920)
+   fit.py: order 6490215387 = stated, margin 34.7, 67.2 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 24; 2000 random orders max 14, reaching real 0
+   units 36: key 24 (66.7%), +others 31 (86.1%), +new = read 33 (91.7%); conjecture 0, open 3
+   words 21: read 18 (85.7%), from the key alone 9
+   benzyn+a i <..>+ry dla delegac+i są w gdańsk+u . mog+ą ode+j <..> do Ryg+· 16 październik+a . ze+<..>+ce pan generał depesz+ować czy wysy+ła+ć
+
+ALL: units 484: key 336 (69.4%), +others 420 (86.8%), read 443 (91.5%); conjecture 7, open 34
+ALL: words 280: read 241 (86.1%), from the key alone 160
