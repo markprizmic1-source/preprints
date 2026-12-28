@@ -1,0 +1,62 @@
+# Kod St I code units (frame numbering of CypherSolver targets/kodst1920) used in these four telegrams beyond the grade A/B entries of targets/kodst1920/key.tsv.
+# tier P = value published earlier in the author's companion papers of 28 December 2026 on other telegrams of this code (folder named by old catalogue number) and fitting here; N = new here, or a key grade-C value raised here, with two or more independent places, where the printed press communiqué of the same days (Pomarański 1920) may be one of them;
+# C = conjecture, U = open: neither is counted as read. A row here overrides the key. [] in the evidence is the unit. a/b = CypherSolver kodst1920/kodst1920b texts; f = CypherSolver audit OCR row; W = the author's other sheets of 640/6 (old catalogue numbers, not yet published).
+unit	value	tier	source / evidence
+0429	czyn	P	companion papers 9369, 9241, 8974
+0616	00	P	companion papers 9416, 9395
+0820	my	P	companion papers 9317, 9293 (key C raised there); 9330 "wzięliś[] 1100 jeńców"; a6480 "zdobyliś[]"; a6687 "zajęliś[] Grodno"
+1083	strat	P	companion papers 9390, 9266, 9405
+1118	sap	P	companion paper 9363 (one place there); second place 9345 "minister []-ie-ha" (Sapieha)
+1475	wziąć	P	companion papers 9369, 9325, 9238
+1724	brześc	P	companion paper 9383; 9330 "od []-ia do Dniestru"; 9345 "do []" (Brześć)
+1849	wiec	P	companion paper 9317 (9354 "Osob^3-[]"); 9330 "osob-^3-[]" (Osowiec; communiqué 636: "zajęły Osowiec"); b6586 "o-so-[]"
+1858	olbrz	P	companion papers 9390, 9248
+2302		U	open
+2442		U	open (9330 "[]^5-czyn", probably Szczuczyn)
+2587	mie	C	9349 "olbrzy-[]^3 strat" (olbrzymie); one place
+2621	przekracz	P	companion papers 9362, 9374/9375 ("przekrocz/przekracz"); companion paper 9390 reads the same unit "sforsow": the stem of crossing either way
+2627		U	open (9330 "w-[]-to", probably wzięto)
+2632	łz	C	9346 "Be-[]-a" (Bełza; communiqué 639); one place
+2737	poniós	P	companion papers 9390, 9266, 9405
+2888	ścig	C	9349 "[]-amy rozbitą jazdę"; sheet 9448 (companion paper 9416) "[]-amy nieprzyjaciela": ścigamy fits both, but other verbs fit too
+3363	amy	P	companion paper 9416 (sheet 9448; a6412 "nie zgadz[] się")
+3562	sekcj	C	key grade C; one place here
+4115	dąb	P	companion paper 9325 (one place there); second place 9345 "z []-sk(im)"
+4236	ki	P	companion papers 8974, 9266
+4421	11	P	companion papers 9390, 9383, 9358
+4503		U	open
+4515		U	open (key C, no value)
+4550	ę	P	companion papers 9263, 9369, 9241
+4669	Kobryń	P	companion paper 9293 (9299, 9300); 9330 "w wypadzie na [] wzięliśmy 1100 jeńców i sztab 57 dywizji" (communiqué 637: "w wypadzie na Kobryń … około 1000 jeńców, w tem cały sztab 57-ej dywizji"); b6586 "kanał Dniepr-Bug, []"
+4679	wl	N	9346 "armja Pa-[]-en-ki przekracza Dniestr" = communiqué 639: "Armja generała Pawlenki … sforsowała przejścia przez Dniestr"
+4766		U	open
+4953	jeńc	P	companion paper 9275
+5207	przy	P	companion papers 9263, 9244, 9363
+5474	liś	P	companion papers 9263, 9358, 9234
+5626	yczn	P	companion paper 8984 (key C raised there: 8985 "polit-[]-ej"; a6258 "polit-[]-ą")
+5755	dywizj	P	companion paper 9266; 9330 "sztab 57 []" (communiqué 637: "sztab 57-ej dywizji")
+5937	nasze	P	companion papers 9263, 9244
+5941	Sokółk	N	9346 "oddziały nasze zajęły []" (communiqué 640: "zajęły … Sokółkę"); f9381 p. 65 "zajęli [], Kuźnicę"
+6219	kto	P	companion papers 9369, 8992
+6291	rozbit	P	companion papers 9325, 9266, 9248
+6349	owe	P	companion paper 9248
+6422	Suwałk	P	companion papers 9317, 9293 (9318 "na []^5-szczyźnie", 9294-9295 "linja []-Augustów"; replaces key C "zupełn", not counted in companion paper 9395); 9349 "na północy zajęliśmy []" (communiqué 644: Suwałki entered on 1 September)
+6558	dziś	P	companion papers 9369, 9238, 9383
+6614	wypad	P	companion papers 9417, 9263, 9285
+6698	tka	P	companion paper 9263; 9345 "spo-[]-nia"
+7190	3000	P	companion paper 9317 (9318 "wzięliśmy [] jeńców"); 9330 "w[zię]to dalszych [] jeńców" (communiqué 637: "przeszło 3,000 niedobitków"); a6516 "do [] szabel"
+7359		U	open (9330 "na zachód od linji []")
+7371	na froncie	P	companion papers 9263, 8974
+7592	spo	P	companion papers 9241, 9367
+7748	przegr	P	companion paper 9395; 9345 "nasze []-<..>-nie w toku" (przegrupowanie)
+7820		U	open
+8258	a	C	9346 "przekracz-[] Dniestr" (a) or, with "sforsow", "-ła"; b6293 "przebieg[]" fits both
+8509	·	P	companion paper 9234
+8626	wyjechał	P	companion papers 9263, 9325, 9416
+8770	ły	P	companion papers 9241, 9266 (key B "ną" corrected); 9346 "zaję-[]"
+8980	57	N	9330 "sztab [] dywizji bolszewickiej" = communiqué 637 "sztab 57-ej dywizji sowieckiej"; a6388 "nr 3 []"
+9045	osob	P	companion paper 6751 ("[]ą prywatną"); 9330 "[]-^3-wiec" (Osowiec)
+9049	Zamośc	P	companion paper 9317 (9356, 9357); 9349 "na wschód od []-ia" (communiqués 643-644: Budienny beaten at Zamość); b6574 "w rejonie []-ia … Budiennego"
+9243	ra	P	companion papers 9241, 9358
+9484		U	open
+0258	minist	P	companion paper 9263

@@ -1,0 +1,38 @@
+Kod St I, four telegrams of Aug-Sep 1920: recount at /home/claude/cs/targets/kodst1920
+
+== 9330 (part 6, PDF 52 (second copy PDF 53), to General Borowski, Gdańsk, and the posts on the Hughes list, 27 Aug 1920)
+   fit.py: order 9261034875 = stated, margin 100.3, 183.6 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 52; 2000 random orders max 20, reaching real 0
+   units 76: key 52 (68.4%), +others 70 (92.1%), +new = read 71 (93.4%); conjecture 0, open 5
+   words 39: read 35 (89.7%), from the key alone 22
+   przy <..>+yczn+<..> teren+u na zachód od linji <..>+linj - mław w+<..>+to dalsz+ych 3000 jeńców i duż+ą zdoby+cz . zaję+liś+^3+my <..>+^5+czyn , osob+^3+wiec i gra+je+w+o . w wypad+ie na Kobryń wziąć+^3+ę+li+ś+my 11+00 jeńc+ów i sztab 57 dywizj bolszewick+iej , od brześc+ia do dniestr+u lokaln+e wal+ki
+
+== 9345 (part 6, PDF 81 (second copy PDF 82), to Hughes: Paris, London, Washington, Rome, Vienna, Bern, Brussels, Belgrade, Bucharest, Budapest, Stockholm, Copenhagen, Gdańsk; radio: Constantinople, Riga, Reval, Sevastopol, Helsingfors, 28 Aug 1920)
+   fit.py: order 4873216590 = stated, margin 25.3, 28.5 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 19; 2000 random orders max 11, reaching real 0
+   units 31: key 19 (61.3%), +others 30 (96.8%), +new = read 30 (96.8%); conjecture 0, open 1
+   words 19: read 18 (94.7%), from the key alone 9
+   dziś wyjechał minist sap+ie+ha do brześc celem spo+tka+nia się z dąb+sk . naogół na froncie bez zmian+ia+n . nasze przegr+<..>+^5+nie w toku
+
+== 9346 (part 6, PDF 90 (second copy PDF 91), to General Borowski, Gdańsk, and the posts on the Hughes list, 30 Aug 1920)
+   fit.py: order 8312569074 = stated, margin 77.6, 121.7 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 47; 2000 random orders max 20, reaching real 0
+   units 57: key 46 (80.7%), +others 51 (89.5%), +new = read 53 (93.0%); conjecture 3, open 1
+   words 29: read 25 (86.2%), from the key alone 21
+   oddziały nasze zaję+ły Sokółk . na północ od be+<..>+a wal+ki z jazd+ą bud+ie+n+neg+o . armja pa+wl+en+ki przekracz+<..> dniestr i zaj+ę+ła <..> . od <..> szyfr+owe+ja . do korespond+en+c+i z naczdow · używać szyfr+u specjal+neg+o
+
+== 9349 (part 6, PDF 119 (second copy PDF 118), to the posts on the Hughes list and General Borowski, Gdańsk, 3 Sep 1920)
+   fit.py: order 5381062947 = stated, margin 56.6, 65.1 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 28; 2000 random orders max 15, reaching real 0
+   units 41: key 28 (68.3%), +others 37 (90.2%), +new = read 37 (90.2%); conjecture 2, open 2
+   words 20: read 16 (80.0%), from the key alone 10
+   <..> <..> na dniestr . na wschód od Zamośc+ia <..>+amy rozbit+ą jazd+ę bud+ie+n+neg+o , kto+ra poniós+ła olbrz+y+<..>+^3 strat+y . na północ+y zaję+li+liś+my Suwałk
+
+PER TELEGRAM:
+   9330: units 76, key 68.4%, +others 92.1%, read 71 (93.4%); words 35/39 (89.7%)
+   9345: units 31, key 61.3%, +others 96.8%, read 30 (96.8%); words 18/19 (94.7%)
+   9346: units 57, key 80.7%, +others 89.5%, read 53 (93.0%); words 25/29 (86.2%)
+   9349: units 41, key 68.3%, +others 90.2%, read 37 (90.2%); words 16/20 (80.0%)
+
+ALL: units 205: key 145 (70.7%), +others 188 (91.7%), read 191 (93.2%); conjecture 5, open 9
+ALL: words 107: read 94 (87.9%), from the key alone 62
