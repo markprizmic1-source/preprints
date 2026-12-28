@@ -1,0 +1,59 @@
+Kod St I, ten telegrams: recount at /home/claude/cs/targets/kodst1920
+
+== 9317 (CAW-WBH I.301.8.640/7 p. 104, to Bucharest (military attaché), 28 Sep 1920)
+   segment 1, groups 1-end, 47 units: fit.py order 1705983246 = stated, margin 72.9, 105.5 above best shuffle: passes the acceptance rule; key A/B hits 37, 2000 random orders max 15, reaching real 0
+   units 47: key 37 (78.7%), +published 45 (95.7%), +new = read 45 (95.7%); conjecture 0, open 2
+   words 26: read 24 (92.3%), from the key alone 19
+   na nr 20+15 z 23 września . biuro prasow+e naczdow+· porucznik+a cze+w+us+ski nie wysy+ła+ło i tako+w+go nie zna . <..> <..> za nr+em 31 (key: 15, C)+11+6 b . w . nie wys+ta+wi+ano
+
+== 9318 (CAW-WBH I.301.8.640/7 pp. 29-30, to circular to the attachés, 15 Sep 1920)
+   segment 1, groups 1-end, 102 units: fit.py order 0813946527 = stated, margin 133.6, 235.8 above best shuffle: passes the acceptance rule; key A/B hits 70, 2000 random orders max 35, reaching real 0
+   units 102: key 70 (68.6%), +published 87 (85.3%), +new = read 93 (91.2%); conjecture 2, open 7
+   words 50: read 41 (82.0%), from the key alone 29
+   na południu roz+pocz+ę+ta celem osiągnięt+^8+cia <..>+niej+szy+ch <..> , ofensyw nasza do+prowadz+ił+a do zaję+cia <..>+a <..>+owa <..>+· i kow+la , gdzie wziąć+^3+ęli+ś+my : 3000 jeńców 3 samolot+y 2 <..>+· <..> dział oraz duż+y tabor kolej+ow . w wypad+ie w <..>+^3+on+ie staw+or+owa <..>+a+ś+my 2+50 jeńc+ów i 10 kulomiot+ów , na Suwałk+^5+szcz+y+ź+nie lit+win+i za+atak+owa+li nas i zaję+li Sejn
+
+== 9319 (CAW-WBH I.301.8.640/7 pp. 40-41, to circular (General Borowski, Gdańsk), 16 Sep 1920)
+   segment 1, groups 1-end, 75 units: fit.py order 8362491750 = stated, margin 98.8, 127.3 above best shuffle: passes the acceptance rule; key A/B hits 51, 2000 random orders max 31, reaching real 0
+   units 75: key 51 (68.0%), +published 69 (92.0%), +new = read 71 (94.7%); conjecture 0, open 4
+   words 36: read 32 (88.9%), from the key alone 17
+   <..> przekrocz/przekracz+a dniestr i zaję+li kor+os+cia+ty+n i <..> . oddziały nasze zaj+ęły panu+chow - mi+la+ty+n - świ+niu+chy . jazd+a zdoby+ła Łuck . na wschód od kow+la osiąg+ęli+ś+my linj+ję Stochód . ba+ła+ch+owi+cz za+jął <..> <..>+y+r+ski bior+jąc tysiąc jeńców . na reszt+^4+cie front+u spokój posługiw
+
+== 9321 (CAW-WBH I.301.8.640/7 p. 62, to Captain Morstin, Paris, 22 Sep 1920)
+   segment 1, groups 1-42, 51 units: fit.py order 5943106872 = stated, margin 60.4, 110.1 above best shuffle: passes the acceptance rule; key A/B hits 40, 2000 random orders max 16, reaching real 0
+   segment 2, groups 43-end, 63 units: fit.py order 3192584067 = stated, margin 105.5, 132.6 above best shuffle: passes the acceptance rule; key A/B hits 48, 2000 random orders max 18, reaching real 0
+   units 114: key 87 (76.3%), +published 103 (90.4%), +new = read 105 (92.1%); conjecture 0, open 9
+   words 64: read 55 (85.9%), from the key alone 41
+   w uzupełnieniu za nasze <..> ostatni <..> komunikat+ami poleca się do+nie+ść marszał+ko+wi , generał roz+wa+do+w+ski , że <..> po+<..>+^8+en+iu <..> polsk 2+-go dywizj+e z grup+ą jazd+y marsz+em przez polesi(e) ^5 r+em+ul+us a 2 nie+ba+w+m kolej+ą przez Lwów przerzuc+e zosta+ją na front północny gdzie już <..> dyspozycj+^5+n+uje+my 12 siln+emi dywizja <..> i oczekiwa(ne)+^5+uje+my tylko w korzy+st+n+m u+grup+owa <..> <..>+ego na zgromadz+en+ia się sił bolszewick+ich by natychmiast (second unit; key has 7230) energiczn+ie kontr… (used ^5)+^5+uderz+yć
+
+== 9351 (CAW-WBH I.301.8.640/6 pp. 121-122, to circular (General Borowski, Gdańsk), 4 Sep 1920)
+   segment 1, groups 1-end, 70 units: fit.py order 7163809254 = stated, margin 131.7, 182.2 above best shuffle: passes the acceptance rule; key A/B hits 52, 2000 random orders max 21, reaching real 0
+   units 70: key 51 (72.9%), +published 62 (88.6%), +new = read 65 (92.9%); conjecture 0, open 5
+   words 33: read 28 (84.8%), from the key alone 17
+   na froncie południow+m zaję+liś+my <..> <..>+o gór+y bu+<..>+k be+ł+z ty+<..>+^3+w+ce . w r+ej+onie+^4 wojn (^3 woj)+^3+sław+ić ataki bolszewik+ów odparto w Sejn · jazd+a nasza zosta+ła <..>+ni+ę+ta przez lit+win+ów i cof+a się z miast(o)+a . na reszt+^4+cie front+u bez zm+ia+n
+
+== 9354 (CAW-WBH I.301.8.640/6 pp. 77-78, to circular (General Borowski, Gdańsk), 25 Aug 1920)
+   segment 1, groups 1-end, 128 units: fit.py order 5436729180 = stated, margin 227.8, 347.6 above best shuffle: passes the acceptance rule; key A/B hits 89, 2000 random orders max 34, reaching real 0
+   units 128: key 87 (68.0%), +published 114 (89.1%), +new = read 118 (92.2%); conjecture 2, open 8
+   words 64: read 54 (84.4%), from the key alone 32
+   w r+ej+jon+ie ra+<..>+a i Rad+zan+owa <..> rozbit+kó+w bolszewick+ich . zaję+liś… (used ^3)+^3+my <..> , ostrołęk , <..> . w wal+ka+ch pod <..>+· wziąć+^3+ę+li+liś+my 10 tysięcy jeńców 40 dział <..> kulomiot+ów . akcja na osob+^3+wiec rozwi+^5+ja się pomyślnie . Hrubieszów przej+ści+ow+o zaję+ty przez bolszewik+ów zosta+ł odzysk+any z powrot+em . pod za+b+łu+do+w+m w <..>+l <..> <..> jeńc+ów , na południow+m odcinku pomyśln+e wal+i lokaln+e . koalicyj+^6+yjna misja polit+^9+o wojskow uważ (^4)+^4+ając sytuac+ę za zupełnie <..>+an+ą opuszcz dzisiaj warszaw ·
+
+== 9355 (CAW-WBH I.301.8.640/6 pp. 99-100, to General Borowski, Gdańsk, for Colonel Kochański, 30 Aug (repeated 6 Sep) 1920)
+   segment 1, groups 1-end, 36 units: fit.py order 3590761248 = stated, margin 39.8, 56.3 above best shuffle: passes the acceptance rule; key A/B hits 27, 2000 random orders max 13, reaching real 0
+   units 36: key 27 (75.0%), +published 33 (91.7%), +new = read 34 (94.4%); conjecture 0, open 2
+   words 23: read 21 (91.3%), from the key alone 14
+   należy natychmiast wysłać przez specjal+neg+o oficer+a jed+en kulomiot <..>+u " mandat ^4+^4+ts 1 z <..> amunicji . karabin ten jest potrzebn+y na pierwsz+ego września rano termin+ow+o
+
+== 9356 (CAW-WBH I.301.8.640/6 pp. 104-105, to circular (General Borowski, Gdańsk), 31 Aug 1920)
+   segment 1, groups 1-end, 77 units: fit.py order 5139206748 = stated, margin 149.6, 211.8 above best shuffle: passes the acceptance rule; key A/B hits 59, 2000 random orders max 33, reaching real 0
+   units 77: key 58 (75.3%), +published 68 (88.3%), +new = read 71 (92.2%); conjecture 0, open 6
+   words 42: read 36 (85.7%), from the key alone 25
+   ło+t+wa zgodz+ił+a się na konferencj+ę polsc+^5+o - bolszewick+ą w Ryg . dąb+ski z część+i+ą delegac+ji powrócił do warszaw . ofensyw <..> · rozwi+^5+ja się pomyślnie . ataki bolszewik+ów na wschód od <..>+a i w r+ej+onie+^4 zamośc+ia odparto . zdoby+liś… (used ^3)+^3+my gródek - <..> i <..> na <..>+^3+ka , bior+jąc 1+<..> jeńców
+
+== 9357 (CAW-WBH I.301.8.640/6 p. 109, to circular, 2 Sep 1920)
+   segment 1, groups 1-end, 72 units: fit.py order 3046178529 = stated, margin 126.5, 182.7 above best shuffle: passes the acceptance rule; key A/B hits 52, 2000 random orders max 20, reaching real 0
+   units 72: key 51 (70.8%), +published 63 (87.5%), +new = read 67 (93.1%); conjecture 0, open 5
+   words 34: read 29 (85.3%), from the key alone 21
+   w r+ej+jon+ie zamośc+ia <..>+y+m ataki+em duż+ie nad+<..>+n+ły wojsk nasz(e) armj+ę bud+ie+n+n+go . bu+. w <..>+y+m odwrotn+^5+cie , wziąć+^3+ę+to duż+ą zdoby+cz . na wschód od Lwów odrzuc+<..> bolszewik+ów za bug i <..> . na reszt+^4+cie front+u pomyśln+e wal+i lokaln+e
+
+ALL: units 721: key 519 (72.0%), +published 644 (89.3%), read 669 (92.8%); conjecture 4, open 48
+ALL: words 372: read 320 (86.0%), from the key alone 215
