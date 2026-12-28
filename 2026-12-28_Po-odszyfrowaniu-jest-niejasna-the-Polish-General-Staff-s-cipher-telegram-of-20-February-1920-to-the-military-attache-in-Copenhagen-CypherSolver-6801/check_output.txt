@@ -1,0 +1,36 @@
+6801: units in fit 27  best order 5237486910  score 41.3  margin 35.2  best of 10 shuffled -0.3  above 41.6  PASS
+order as in the paper: True
+own units removed from the frame: same order True  margin 28.6  above best shuffled 33.9
+
+group unit value source
+5337 8779 depesz key
+3940 7045 tamt key
+2337 3779 j key
+7243 9347 sza key
+9694 0604 nr key
+0020 5535 [50] new
+5057 8589 z key
+2309 3750 dnia key
+0025 5538 16 key
+0587 5819 -go key
+5141 8242 lutego key
+5898 8101 · key
+6811 6122 po key
+7234 9374 od key
+3865 7168 szyfrowan key
+4923 4037 iu key
+5843 8147 jest key
+3143 7247 nie key
+4038 4571 [jasn] new
+3998 7001 ą key
+2376 3796 . key
+0160 5265 prze key
+9651 0682 [sł] new
+0824 5134 ać key
+8828 1131 i key
+6154 6284 ve key
+9294 0304 <0304> -
+1685 2618 ie key
+units with a published key value: 24 of 28
+
+words 15: published key 11 (73.3%); with supported values 11 (73.3%); with conjectures 14 (93.3%); unread 1

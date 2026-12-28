@@ -1,0 +1,31 @@
+7061: units in fit 23  best order 0632741859  score 30.5  margin 16.2  best of 10 shuffled 7.6  above 22.9  PASS
+order as in the paper: True
+own units removed from the frame: same order True  margin 12.8  above best shuffled 24.5
+
+group unit value source
+4320 7230 natychmiast key
+4410 7760 <7760> -
+8174 5687 pod key
+3821 2536 równo key
+7606 8101 · key
+9780 9850 celem key
+7950 8940 [przesła] new
+9408 9705 nia key
+0059 0049 je key
+2449 3779 j key
+7229 8339 [walcząc] new
+9114 9667 m key
+8221 5336 oddział key
+1472 6783 om key
+2491 3796 . key
+9183 9652 naczdow key
+1312 6263 / key
+1208 6305 3 key
+6903 1902 sta key
+5757 4848 chi new
+7331 8226 e key
+1919 6969 wicz key
+9680 9150 pułkownik key
+units with a published key value: 19 of 23
+
+words 13: published key 9 (69.2%); with supported values 10 (76.9%); with conjectures 12 (92.3%); unread 1

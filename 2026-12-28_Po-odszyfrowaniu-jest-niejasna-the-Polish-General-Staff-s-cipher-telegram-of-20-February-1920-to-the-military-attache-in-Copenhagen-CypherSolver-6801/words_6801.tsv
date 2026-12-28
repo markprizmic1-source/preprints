@@ -1,0 +1,16 @@
+doc	pos	word	status	why
+6801	1	Depesz[a]	exact	8779 depesz (A)
+6801	2	tamtejsza	exact	7045 tamt (C, used so in 7032, 6465, 7014) + 3779 j + 9347 sza
+6801	3	nr	exact	
+6801	4	[50]	conjecture	5535 = 50 (helper corpus search): "na 40 do [5535] tysięcy ludzi" (6582.3), "karabinów 44 [5535]" (OCR 9398, m 81), "nr 7 [5535]" (6845.3); 60 not excluded
+6801	5	z	exact	
+6801	6	dnia	exact	
+6801	7	16-go	exact	
+6801	8	lutego	exact	
+6801	9	po	exact	
+6801	10	odszyfrowaniu	exact	od+szyfrowan+iu
+6801	11	jest	exact	
+6801	12	nie[jasn]ą	conjecture	4571 = jasn; second place "dalej naogół nie<4571>a" (OCR 9276, three page tests, margins 50-86)
+6801	13	Prze[sł]ać	conjecture	0682 = sł (przesłać, "send again"): no unit for sł in the key; alternatives szyfrow (przeszyfrować, would be a homophone of 6971), kaz, pis
+6801	14	i	exact	
+6801	15	ve<0304>ie	unread	0304 also "rząd <5087> <0304> … pokojow…" (OCR 9274); 6284 = ve is the key's value
