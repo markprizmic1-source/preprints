@@ -1,4 +1,4 @@
-# Kod St I code units (frame numbering of CypherSolver targets/kodst1920) used in these twelve telegrams beyond the grade A/B entries of targets/kodst1920/key.tsv.
+# Kod St I code units (frame numbering of CypherSolver targets/kodst1920) used in these eleven telegrams beyond the grade A/B entries of targets/kodst1920/key.tsv.
 # tier P = value published earlier (CypherSolver texts or the author's companion papers of 28 December 2026, named) that fits here;
 # N = new here, supported by two or more independent places (or by one other place and the word itself, marked B in the notes);
 # S = new here, one place only, forced by the word, by a printed communiqué of the same days (Pomarański 1920) or by a known fact: counted as read, shares are also given without S;
@@ -126,7 +126,7 @@ unit	value	tier	used in	source / evidence
 9528	iż	P	9426	companion paper 9238
 9659	j	P	9422	companion paper 6832; companion paper 9369; companion paper 9390; companion paper 9405
 9664	to	P	9376	companion paper 9285; companion paper 9390
-9667	m	P	9422 9376 9361	companion paper 9234; companion paper 9241; companion paper 9248; companion paper 9285; companion paper 9358; companion paper 9363; companion paper 9369; companion paper 9390; companion paper 9395; companion paper 9405; companion paper 9417; companion paper 9427
+9667	m	P	9422 9376	companion paper 9234; companion paper 9241; companion paper 9248; companion paper 9285; companion paper 9358; companion paper 9363; companion paper 9369; companion paper 9390; companion paper 9395; companion paper 9405; companion paper 9417; companion paper 9427
 9799	po	P	9435	companion paper 9275; companion paper 9405
 9843	22	P	9376	companion paper 9362
 9869	go	P	9280 9284 9422	companion paper 9234; companion paper 9241; companion paper 9248; companion paper 9263; companion paper 9285; companion paper 9358; companion paper 9369; companion paper 9390; companion paper 9395; companion paper 9405
@@ -138,7 +138,6 @@ unit	value	tier	used in	source / evidence
 0262	ok	N	9432	key C; M9432 "Osinogorod[]" (Osinogorodok); a6739 "generał Henn[]ue" (Hennocque)
 0501	ura	N	9435	M9435 "[]nia" before the change to order 5928417063; b6431 "[]nia" before the same order; M9432 "u-ran-ia" before the same order; f9276
 0736	tu	N	9435	M9435 "odwro[]"; a6368 "po powro[] do kraju"; M9287 "me[]s"
-0742	nadesła (^7)	N	9361	M9361 "[]ć tekst umowy"; b6792 "[]ć dokładne wiadomości". Same sense as przesła
 0778	oile	N	9426	key C; M9426 "[] generał Henrys ma być odwołany, to niech pozostanie"; a6317, a6806, b6319 "[] możności"; a6551; M9414
 0902	kie	N	9432	M9432 "cięż[] straty"; a6566 "pułkownik ..[]wicz"; a6752 "Belgradz[]j"
 0915	ak	N	9376	a6290 "pułkownik Ryb[] podał"; a6425, b6292 "Ryb[]"; M9376 "[]cję w kierunku na Grodno"
@@ -159,7 +158,6 @@ unit	value	tier	used in	source / evidence
 3197	row	N	9422	corrects key grade C "em": a6402, a6691, b6404, b6502 General "Mach[]" (Makhrov); a6289 "cuk[]nie" (sugar works); M9422 "Aleksand[]ka", "Pak[]skoj"
 3447	już	N	9432	key C; M9432 "zmieniwszy [] zupełnie redakcję"; a6412 "[] zakomunikowanego"; b6288 "zgodnie z [] podanym planem"
 3534	ski	N	9280	M9280 "rotmistrz Czerwon[]"; a7029 "..[]emu, który do dnia 3 lipca"
-3551	pełn	N	9361	M9361 "w []ym ..."; b6430 "gazety, lecz nie(?) w []ej treści, .. tylko w .."; dosłown would also fit
 3556	naprzód	N	9435	M9435 "postępuje []"; b6291 "posuwa się [], zajął"; b6431
 4077	zdo	N	9435	M9435 "[]łało ... się przez nasz front"; a6418 "[]łano"
 4443	śpieszn	N	9435	M9435 "do po[]ego odwrotu"; b6735 "prosi się o []e"; b7007 "[]e załatw(ienie)"
@@ -227,7 +225,6 @@ unit	value	tier	used in	source / evidence
 8293	uzupełnien	C	9422	M9422, a6307, a6666, b6266, b6741; or sprawdzen
 9085	Żytomierz	C	9435	M9435 "w kierunku na []", "w rejonie []a – .. i Koziatyna"; b6793 "chwilowe zajęcie []"; or Berdyczów
 9715	29	N	9426	key grade C; chat 1 (8989.0 "z dnia [] bm."; a6298 "z [] /1"); chat 6 9322.1 "spodziewamy się [] września"; M9426 "dnia [] września"
-0201	-	U	9361	open
 0215	-	U	9280	open
 0236	-	U	9376	open
 0291	-	U	9422	open

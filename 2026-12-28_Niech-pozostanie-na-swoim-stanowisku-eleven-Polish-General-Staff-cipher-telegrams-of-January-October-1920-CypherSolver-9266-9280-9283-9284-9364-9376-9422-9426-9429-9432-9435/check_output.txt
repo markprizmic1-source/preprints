@@ -1,4 +1,4 @@
-Kod St I, twelve telegrams: recount at /home/claude/cs/targets/kodst1920
+Kod St I, eleven telegrams: recount at /home/claude/cs/targets/kodst1920
 
 == 9426 (640/3:86, to Morstin, Paris, 4 Oct 1920), units from group 1 to end
    fit.py: order 7289053416 = stated, margin 159.7, 240.1 above best shuffle: passes the acceptance rule
@@ -119,13 +119,6 @@ Kod St I, twelve telegrams: recount at /home/claude/cs/targets/kodst1920
    words 25: read 22 (88.0%), without one-place 19, from the key alone 12
    <..> konieczn+ości wydan+a potrzebn+ych zarząd+ze+n co do okupac+ji od+st+ą+pio+ny+ch pol+ść+e teren+ów , prosi się o doniosł+^4+e+sien (^4)+^4+ie naj+później 5 . stycz czy <..> <..> ratyfikac+ja traktat nastąpi 6+-go stycznia
 
-== 9361 (640/5:32, to Rozwadowski, Paris, 19 Jul 1920), units from group 1 to end
-   fit.py: order 9546713028 = stated, margin 14.8, 6.0 above best shuffle: below the acceptance rule
-   key A/B hits: real order 11; 2000 random orders max 7, reaching real 0
-   units 15: key 11, others 1, new 2, one-place 0: read 14 (93.3%), without one-place 14 (93.3%); conjecture 0, open 1
-   words 8: read 7 (87.5%), without one-place 7, from the key alone 5
-   nadesła (^7)+^7+ć tekst umow+y rozbro+je+nia niemiec w pełn+y+m <..>
-
 == 9364 (640/5:68, to Bucharest, 28 Jul 1920), units from group 1 to end
    fit.py: order 1705983246 = stated, margin 0.2, 0.7 above best shuffle: below the acceptance rule
    key A/B hits: real order 6; 2000 random orders max 6, reaching real 2
@@ -150,7 +143,6 @@ Per telegram: units, key, others, new, one-place, read (%), read without one-pla
 9435   258  182   43   17   4   246 (95.3%)   242 (93.8%)   2  10  112/123 (91.1%), without one-place 108 (87.8%), key alone 68
 9376   156  116   27    4   2   149 (95.5%)   147 (94.2%)   0   7  76/83 (91.6%), without one-place 74 (89.2%), key alone 50
 9283    49   32    8    3   3    46 (93.9%)    43 (87.8%)   0   3  22/25 (88.0%), without one-place 19 (76.0%), key alone 12
-9361    15   11    1    2   0    14 (93.3%)    14 (93.3%)   0   1  7/8 (87.5%), without one-place 7 (87.5%), key alone 5
 9364    10    6    2    1   0     9 (90.0%)     9 (90.0%)   0   1  6/7 (85.7%), without one-place 6 (85.7%), key alone 4
 9266    12   11    0    1   0    12 (100.0%)    12 (100.0%)   0   0  7/7 (100.0%), without one-place 7 (100.0%), key alone 6
-ALL   1111  778  171   84  19  1052 (94.7%)  1033 (93.0%)   5  54  504/561 (89.8%), without one-place 486 (86.6%), key alone 301
+ALL   1096  767  170   82  19  1038 (94.7%)  1019 (93.0%)   5  53  497/553 (89.9%), without one-place 479 (86.6%), key alone 296

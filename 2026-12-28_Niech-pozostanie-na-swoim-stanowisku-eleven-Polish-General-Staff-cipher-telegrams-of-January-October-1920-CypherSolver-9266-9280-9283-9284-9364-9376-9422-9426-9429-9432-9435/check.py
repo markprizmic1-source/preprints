@@ -1,4 +1,4 @@
-"""Recount every number in the paper on twelve Kod St I telegrams of January-October 1920 (CAW-WBH I.301.8.640 and 652).
+"""Recount every number in the paper on eleven Kod St I telegrams of January-October 1920 (CAW-WBH I.301.8.640 and 652).
 
     git clone https://github.com/dbourdeau/cyphersolver
     KODST=cyphersolver/targets/kodst1920 python3 check.py
@@ -8,7 +8,7 @@ Needs Python 3 and NumPy (for the CypherSolver fit.py); about 10 minutes. For ea
   2. re-derives the digit order with the target's own fit.py (no plaintext) and compares it with the stated one,
   3. decodes with key.tsv (grade A/B) and values.tsv, prints the reading and counts units and words by tier,
   4. decodes with 2000 random digit orders and counts how often the key's grade A/B entries are hit as often as with the real order.
-Totals are then given per telegram and for all twelve, with and without the one-place values (tier S).
+Totals are then given per telegram and for all eleven, with and without the one-place values (tier S).
 """
 import csv, os, random, sys
 
@@ -82,7 +82,7 @@ def pc(a, b):
 lp, _ = fit.frame_logp()
 ALL = {k: 0 for k in ['units', *'KPNSCU', 'words', 'wread', 'wreadS', 'wkey']}
 per = []
-print('Kod St I, twelve telegrams: recount at', KODST)
+print('Kod St I, eleven telegrams: recount at', KODST)
 for t in telegrams():
     T = {k: 0 for k in ALL}
     for s in t['segs']:

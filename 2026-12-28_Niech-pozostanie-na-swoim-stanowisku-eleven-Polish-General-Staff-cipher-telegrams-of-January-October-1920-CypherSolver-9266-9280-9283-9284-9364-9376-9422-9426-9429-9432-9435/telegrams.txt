@@ -1,4 +1,4 @@
-# Twelve Polish General Staff telegrams of January-October 1920 in Kod St I, transcribed from the official WBH scans of CAW-WBH I.301.8.640 and 652 (part and PDF page).
+# Eleven Polish General Staff telegrams of January-October 1920 in Kod St I, transcribed from the official WBH scans of CAW-WBH I.301.8.640 and 652 (part and PDF page).
 # Each sheet was read by eye from contrast-enhanced crops and checked against an independent machine reading (tesseract); disagreements were settled on the image.
 # Block header: [number | file and page | to | date | register, notes].
 # Groups: as on the sheet. The first group is the indicator and is dropped (four-figure telegrams of January-March 1920 too).
@@ -175,12 +175,6 @@ words 9376.1: na północ od te+j X+i tocz+ą się wal+ki , na polesiu ciężk+i
 6252 0289 6731 6489 5666
 seg 9283 9280543167 1 -
 words 9283: X konieczn+ości wydan+a potrzebn+ych zarząd+ze+n co_do okupac+ji od+st+ą+pio+ny+ch pol+ść+e teren+ów , prosi się o doniosł+^4+e+sien+^4+ie naj+później 5 . stycz czy X X ratyfikac+ja traktat nastąpi 6+-go stycznia
-
-[9361 | 640/5:32 | Rozwadowski, Paris | 19 Jul 1920 | 29617 / Sz 30465/II | 4-digit; 15-8]
-4085 7428 5943 1436 3795 1659 3435 6864 7720
-0471 9632 2665 6115 6027 0334 7875
-seg 9361 9546713028 1 -
-words 9361: nadesła+^7+ć tekst umow+y rozbro+je+nia niemiec w pełn+y+m X
 
 [9364 | 640/5:68 | Bucharest | 28 Jul 1920 | 32380a / Sz 31793/II | 4-digit; crossed out on the sheet; 11-7]
 5676 1283 6350 7793 7392 8967 9829 6914 3542
