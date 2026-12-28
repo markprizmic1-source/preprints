@@ -1,0 +1,78 @@
+# Values used beyond the grade A/B entries of CypherSolver targets/kodst1920/key.tsv. tier: A = 2+ independent places; B = one other place, or fixed by the printed communiqué of the same day; S = one place, split forced by the word; O = from another reading (source column); C = key entry of grade C that fits every use (counted only in the last column)
+unit	value	tier	source	evidence
+2470	rokowa(ń)	A	this paper	ocr9264 "dla ewentualnych [..]^7 z bolszewikami"; ocr9267 "w sprawie [..]^7 z sowieckimi"; 9384 "rozpoczęcie [..]^7 rozejmowych i pokojowych"
+4530	VII (July)	A	this paper	6500 "prasa warszawska z 29 [..]"; ocr9409 "z 9 [..]."; ocr9360 "z 12/[..]"; 7162 "paragrafu [..]-go"; 9366 "z dnia 19 [..]"
+4607	ministerstw	A	this paper	6429 "w związku z [..]em wojsk."; 6668 "umowę z [..]em wojsk"; 6796 "w amerykańskim [..]ie"; 9366 "[..]o spraw wojskowych"
+3725	zezwal(a)	B	this paper	6429 "z ministerstwem wojsk. [..] na przyjazd"; 9366 "M.S.Wojsk. nie [..] na ofertę"
+9854	propozyc	A	this paper	ocr9372 (2 pp.) "zwrócił się do dow. litewskiego z [..]ją zajęcia Wilna"; ocr9269 "pokojowej [..]ji bolszewików"; 9386 "nad bolszewicką [..]ją pertraktacji"
+7099	obrad	B	this paper	ocr9249 "w czasie poczną się [..]y z Rumunją, Finlandją"; 9386 "rząd [..]uje nad bolszewicką propozycją"
+3635	rozbi	A	this paper	ocr9393 (2 pp.) "brygady bolszewickie zostały [..]te"; ocr9377 (4 pp.) "w walkach pod .. [..]liśmy 2 dywizje"; ocr9248 "[..]li liśmy brygadę bolszewicką"; 9384 "[..]liśmy 2 pułki"; 9385 "[..]li liśmy"
+9627	II (register suffix)	A	this paper	6397 "nr 4.. [9938]/[..]"; 6680 "nr 3 [6226]/[..]"; 9366 "nr 18./[..]"
+9117	Łuck	A	this paper	9383 "Styr przez [..]"; 9384 "linję Kodeń – Kowel – [..]"; ocr9403 "między Równem a [..]iem"
+0446	Brod(y/ów)	B	this paper	9384 "kontrakcja nasza w rejonie [..] rozwija się pomyślnie" = communiqué 1-3 Aug "W rejonie Brodów akcja rozwija się pomyślnie"; 9383 "akcja na [..] w toku"; 9385 (6 Aug) "zajęliśmy [..]" = communiqué 4 Aug "Brody zostały zdobyte"
+0346	Kowel	B	this paper	9384 "linję Kodeń – [..] – Łuck"; 9386 "[..] opuszczono" (6 Aug)
+3272	ował	B	this paper	ocr9273 "nieprzyjaciel zaatak[..] nas znacznemi siłami"; 9384 "nieprzyjaciel zaatak[..]"
+7870	planow	A	this paper	ocr9389 (2 pp.) "w związku z [..]anym przegrupowaniem" (communiqué 4 Aug "planowe przegrupowanie"); ocr9402 "cofają się na [..]aną linję"; ocr9405, 9408 "odwrót na [..]an.."; 9386 "na [..]aną linję Bugu"
+5906	nacisk	A	this paper	ocr9359 (2 pp.) "pod [..](iem) przeważających sił bolszewickich opuszczono"; 9386 "bez [..]u nieprzyjaciela"
+9393	nieprzyjaciel	A	this paper	ocr9401 (3 pp.) "pod naciskiem .. sił [..]a cofnęły się"; ocr9377 "pod ..em .. sił [..]a opuszczono Mińsk"; 9386 "bez nacisku [..]a"
+6479	rzek	A	this paper	ocr9373 (2 pp.) "linja [..] Zbrucz"; ocr9393 (3 pp.) "wzdłuż [..] Auty i Berezyny"; 9385, 9386 "walki o posiadanie linji [..]"
+0843	przybiera	B	this paper	ocr9394 (2 pp.) "walki .. [..]ją dla nas pomyślny charakter" (communiqué 2 Aug "walki, przybierające ostrzejszy charakter"); 9386 "[..]jąc"
+7612	jan	B	this paper	B1 9237 "generała Jan-in(a)"; 9386 "w rejonie [..]owa" (Janów Podlaski on the Bug; communiqué 3 Aug "W okręgu Janowa")
+6298	kul	S	this paper	9385 "w rejonie Mi-[..]-in-ce" = Mikulińce (communiqué 3-6 Aug, Januszajtis)
+7713	500	B	this paper	9384 "rozbiliśmy 2 pułki bolszewickie [bior]ąc [..] jeńców i 6 dział" = communiqué 3 Aug (Łomża): "wzięły 500 jeńców, 6 armat"; 6360 "byłoby potrzebnych [..] do końca marca" fits a number
+8498	bior	S	this paper	9384 "[..]ąc 500 jeńców"; communiqué "wzięły"
+9773	Ostrołęk(ę)	B	this paper	9384 (4 Aug) "Ataki na [..] odparto" = communiqué 4 Aug "Pod Ostrołęką wszystkie ataki odparto"; p. 97 has two other units here (9713 6528)
+2453	odpar	A	this paper	ocr9373 (2 pp.) "wszystkie .. ataki bolszewików zostały [..]te"; 9385 "ataki na .. [..]te"
+5002	sie	A	this paper	9383 "Lizy, [..]-mia-tycz-e" = Siemiatycze (communiqué 1 Aug "przez Siemiatycze"); 6390 "prze-nie-[..]-nia" = przeniesienia; 6418 "Płoskirów, [..]-nia-wa" = Sieniawa; ocr9247 (3 pp.) "linję Stara-[..]-nia-wa" = Starasieniawa
+2861	tycz	A	this paper	9383 Siemia-[..]-e; ocr9400 (2 rows) "Berezyna – P[..]-y" = Ptycz; ocr9377 "ataki na P[..] odparto"
+1724	brześc	A	this paper	9383 "północ[nie] [..], rz. Ryta" (the Ryta joins the Muchawiec at Brześć); 9386 "wzdłuż Bugu od [..]-ia do Broku"
+4684	seret	B	this paper	9386 "Na linji Ser-e-tu spokój" (6 Aug) and 9384 "Na linji [..]u spokój" (4 Aug), same formula; 9383 line ends "wzdłuż [..]u" in the south and "ataki .. na Narwi i [..]u odparto" (communiqués 1-3 Aug: Seret)
+2920	skrzydł	B	this paper	7011 "naszego [lew]ego [..]a"; 9383 "ataki bolszewików na [..]ach frontu"
+3328	sar	B	this paper	ocr9408 "bolszewicy zajęli [..]-ny" = Sarny (July); 9386 "[..]-na-kó-w" = Sarnaków (Sarnaki on the Bug, next to Janów)
+7029	pra	S	this paper	9386 "[..][1134]-na" = Pratulina (communiqué 6 Aug "W rejonie Pratulina nad Bugiem"); with 1134
+1134	tuli	S	this paper	same word
+1789	korzystn	A	this paper	ocr9389 (2 pp.) "[..]e dla"; ocr9403 "toczą się [..](ie)"; 9386 "przybierając .. [..]y dla nas"
+9713	ostrołęk	A	this paper	9384 p. 97 "ataki na [..]-ę odparto" where p. 95 has 9773 (other unit, same text); 9385 "[..]-ę i Ś-nia-do-w-o" = Ostrołękę i Śniadowo
+1257	opuśc	B	this paper	ocr9372 (2 pp.) "oddziały nasze [..]-ił-y Wilno"; 9385 "[..](liśmy) Ostrołękę i Śniadowo"
+7614	nas	S	this paper	9383 and 9384 "delegacja [..]-za" = delegacja nasza (two telegrams, za = two different units)
+3936	cze	S	this paper	9383 "na [..]^3-le z generałem" = na czele
+3395	ce	B	this paper	6418 "..ni-ow-[..] i Płoskirów" (-niowce); 9384 "zajęliśmy [4880]-[..]"
+4880	mikulin	S	this paper	9384 (4 Aug) "zajęliśmy [..]-ce" = Mikulińce (communiqué 4 Aug: Mikulińce taken by Januszajtis); 9385 spells it Mi-kul-in-ce
+9907	zacięt	B	this paper	ocr9394 (2 pp.) "[..]e walki na linji rzeki" (chat 10, C); 9385 "Na Bugu [..]e walki" = communiqué 3-5 Aug "Na Bugu .. zacięte walki", "walki .. nadzwyczaj zacięty"
+0148	rz. (rzeka)	O	companion reading (Batch 1)	rz. Ryta; also rz. Siniucha, Berezyna, Dubna in other telegrams
+0710	linj	O	companion reading (Batch 1)	linj(a) frontu; linji Grodno-Wilno
+9289	spokój	O	companion reading (Batch 1)	6431 od Prypeci do Kijowa spokój; ocr9244 naogół spokój
+9215	bez	O	companion reading (Batch 2)	6734 bez; 6431 bez zmian
+6558	dziś	O	companion reading (Batch 2)	6837 dziś, 13 marca
+4361	/	O	companion reading (Batch 2)	6578 nr .. / ; 9282 nr 31./2
+2209	sierpnia	O	companion reading (Batch 19)	always after a day number, August 1920 only (6506, 6513)
+6184	linja	O	agp1p7 (CypherSolver PR #3597), via Batch 19	linja frontu
+4655	Nowogród(ek)	O	companion reading (Batch 14)	6755 Nowogród^8-ek; ocr9374
+5685	Stochód	O	companion reading (Batch 14)	6586 wzdłuż Styru do .., Stochodem do Uhrynicz
+4066	icze	O	companion reading (Batch 10)	Martynow-icze
+4421	11	O	companion readings (Batches 10, 13)	6516 cavalry divisions 4, 6, .., 11 and 14; dates
+0896	żąda (key C: oświadcz)	O	companion readings (Batches 8, 14)	6289 żąda-ć od sowietów; 6837 za-żąda-ła
+0267	ia	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+0820	my	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+0908	pułku	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+1114	cie	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+3102	6	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+3779	j	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+4455	ost	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+4946	pertraktacj	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+5652	ch	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+7212	ny	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+7827	ch	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+8106	jon	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+8522	nad	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+9173	ił	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+9788	skutek	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+0610	bu	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+4497	generał	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+5447	/	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+0684	m	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+7608	^8	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+2267	·	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+6899	ę	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+2215	ch	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
+6918	4	C	CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918)	fits every use here and elsewhere
