@@ -3,14 +3,14 @@ Kod St I, three Riga telegrams of Dec 1920: recount at /home/claude/cs/targets/k
 == 9445 (part 2, PDF 52, to Riga, Col. Matuszewski (Polish peace delegation), 22 Dec 1920)
    fit.py: order 9185076324 = stated, margin 199.0, 364.6 above best shuffle: passes the acceptance rule
    key A/B hits: real order 90; 2000 random orders max 38, reaching real 0
-   units 145: key 89 (61.4%), +others 115 (79.3%), +new = read 124 (85.5%); conjecture 2, open 19
+   units 145: key 89 (61.4%), +others 119 (82.1%), +new = read 124 (85.5%); conjecture 2, open 19
    words 79: read 62 (78.5%), from the key alone 36
    nr 57+43+3 i 57+0+86+/+2 podaje się wiadomości o intern+owany+ch ukraiń+ca+ch . razem / ogółem intern+owa+no <..>+<..> oficerów i 11+22+8 żołnierz , <..>+<..>+ony+ch obecnie w <..>+· <..>+u <..>+u , <..>+<..>+row+ie i <..>+· , dokład+ec <..> <..>+a się kurjerem . major <..>+<..>+e+wicz musi natychmiast wróci+ć do warszaw+· na kur+sa sztab+u <..> zastąp+i go maj+or my+entry beginning szko-, not szk-+^4+w+ski . w r+ej (key.tsv says e)+onie+^4 psków <..> <..> zgromadz+ą bolszewicy większe siły - według nie+pełn+ch da+n+ch kilka armj <..>+ych i kilka konn . wiadomość te potwierdz+<..> źródł+a <..>+e 10 należy za+żąda (key.tsv C has oświadcz: wrong)+ć wyjaśni+en+ia i <..> odpowiedni protest . szczegóły kurjer+em
 
 == 9446a part 1 (part 2, PDF 58, to Riga, Col. Matuszewski, 13 Dec 1920)
    fit.py: order 8295430761 = stated, margin 138.0, 235.4 above best shuffle: passes the acceptance rule
    key A/B hits: real order 68; 2000 random orders max 27, reaching real 0
-   units 96: key 68 (70.8%), +others 76 (79.2%), +new = read 79 (82.3%); conjecture 0, open 17
+   units 96: key 68 (70.8%), +others 77 (80.2%), +new = read 79 (82.3%); conjecture 0, open 17
    words 48: read 31 (64.6%), from the key alone 20
    komunikat+^7+uje się że na Wołyń+iu wojsk sowiec+skie <..>+ą <..>+je wzglę(de) ludność+i polskiej : <..>+^7+ją <..>+^5+e <..>+ą nie który+^4+e osob+^4+y w <..>+ro+ji i <..> <..> . <..> w <..>+^3 <..>+a zosta+li <..>+^5+ie ni : <..>+kow+ski da+nie+l i ba+go+w+ski <..> . dowództwo 6 armj za+żąda (key.tsv C has oświadcz: wrong)+ło <..>+an+ia tych <..>+i . należ spraw+ę t+ę <..>+ć zasadnicz+o . co+lon+u+s
 
@@ -31,16 +31,16 @@ Kod St I, three Riga telegrams of Dec 1920: recount at /home/claude/cs/targets/k
 == 9446b part 2 (part 2, PDF 55, to Riga, Col. Matuszewski, 14 Dec 1920)
    fit.py: order 7382954061 = stated, margin 262.0, 424.0 above best shuffle: passes the acceptance rule
    key A/B hits: real order 108; 2000 random orders max 43, reaching real 0
-   units 172: key 108 (62.8%), +others 139 (80.8%), +new = read 153 (89.0%); conjecture 2, open 17
+   units 172: key 108 (62.8%), +others 146 (84.9%), +new = read 153 (89.0%); conjecture 2, open 17
    words 109: read 90 (82.6%), from the key alone 53
    zaznacz+a się że tak ważn+e <..> nasze jak przedłuż- termin+u <..>+a rozejmu do 6 tygodni musi być przez bolszewik+ów należ+cie i <..>+^5+ie <..>+owane według 3 punkt+ów wymienion+ony+ch w <..> nr 5 (was 2) ( <..> <..> jeńc+y <..>+o ) i zgodnie z <..>+mi instrukc+ją naczdow+· . na tranzyt i ty ruch handl+ow przed podpisan+iem pokoj+u ze względu na interes+y obron+n nie godz+ić się . <..> się to <..> <..> nie posiada+my <..>+dn+ego środ+^4+ka <..>+^4+and+go ze do ostateczn+iego zawarc+ia pokoj+u . dotychczas <..> doświadcz+en+ia z jeń+ca+mi sowiec ^3+dep+<..>+ji są <..>+ne . postaw(ić) jo . <..> ących czem ^4+zarzut+uje konieczn+ośc trzyma+nia armj z+mobiliz+owa+ne+j obecnie , gdy nie ma <..> wewnątrz i nie są w stan+ie wojenn+m na zewnątrz . co+e+p+tu+m
 
 == 9446b part 3 (part 2, PDF 55, to Riga, Col. Matuszewski, 14 Dec 1920)
    fit.py: order 9701652483 = stated, margin 352.4, 553.9 above best shuffle: passes the acceptance rule
    key A/B hits: real order 133; 2000 random orders max 48, reaching real 0
-   units 211: key 132 (62.6%), +others 173 (82.0%), +new = read 185 (87.7%); conjecture 1, open 25
+   units 211: key 132 (62.6%), +others 177 (83.9%), +new = read 185 (87.7%); conjecture 1, open 25
    words 123: read 97 (78.9%), from the key alone 58
    stale i <..> <..> - <..> i na wewnątrz - by nasz+ą za+ośc nie podkop+ywa+no , co wobec e+tycz+nie tak <..> <..>+ce+go part+ne+ra pod+kreś+la+m . co się <..> groż+by piln+ego organizow+an+ia <..> sowiec+kich sił obc <..> , to ża+d+ny+ch zobowiązan brać na siebie nie możemy i prowadzen(ie)+ie te+j spraw+y należ delegac+ji cywiln+ej (key.tsv says e) . <..> – (separator, dash/colon) by jo+· (abbreviation) odpowiedni+o <..> zrozum+<..> je+go <..>+^5+ę i nie <..> <..> jak+ą on <..>+a , staw+ia+jąc ciąg+le zarz+u+ty . tem sam+em <..> zmusza+en+i wsk+ać w szczegół+ach na <..>+ie bolszewik+ów któr(y) ode+j+ści+em na północy od nie+świe+rza do granic+y w dniu <..> październik <..> 18 październik pie+r+w+si <..>+yli (^3)+^3 przeciw wyraź-+^4+ź+ny+m <..> <..>+m warunk przekracza+yjny+m . komunikat+^7+uje się : <..> armja pozosta+wi+ła 2 <..> kolej+owe w o+że+ni nie nad <..>+· celem zabezpiecz+en+ia most+u w myśl+^4 umow+y <..>+iej z dnia 25 bm
 
-ALL: units 734: key 470 (64.0%), +others 595 (81.1%), read 636 (86.6%); conjecture 7, open 91
+ALL: units 734: key 470 (64.0%), +others 611 (83.2%), read 636 (86.6%); conjecture 7, open 91
 ALL: words 425: read 333 (78.4%), from the key alone 202
