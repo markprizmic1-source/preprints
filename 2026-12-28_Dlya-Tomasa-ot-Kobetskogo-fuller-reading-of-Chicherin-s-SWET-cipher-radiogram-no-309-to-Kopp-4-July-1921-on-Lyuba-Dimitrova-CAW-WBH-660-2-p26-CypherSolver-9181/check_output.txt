@@ -1,0 +1,11 @@
+received: длхотомысаоткобевозата.спросите"алкалая"выехалалимоскву"лиюбадмитрова"икогда.нрдвасебьшеутьамосцвашпятьвотовонитринезаушифровывается
+emended:  длятомасаоткобецкого.спросите"алкалая"выехалалимоскву"лиюбадмитрова"икогда.нрдвасемьшестьабзацвашпятьвотовонитринерасшифровывается
+changed digits: 11; one Morse element from the received digit: 10
+cells changed in the payload: 11 of 176
+words: 24 slots; as received 16 (66.7%); emended 7; unread 1; read with emendations 23 (95.8%)
+score: received -0.086; emended 0.385
+order 095 on the received text: -0.086; 999 random width-14 orders: best -1.195, mean -1.843, sd 0.221, z 7.9, 0 at or above
+phrase families, real message: {'для X от Y': 5, 'нр <number> абзац': 4, 'не расшифровывается': 2}
+  для X от Y: real 5; 100 controls best 9, median 11; controls at or below real: 0
+  нр <number> абзац: real 4; 100 controls best 10, median 13; controls at or below real: 0
+  не расшифровывается: real 2; 100 controls best 6, median 8; controls at or below real: 0
