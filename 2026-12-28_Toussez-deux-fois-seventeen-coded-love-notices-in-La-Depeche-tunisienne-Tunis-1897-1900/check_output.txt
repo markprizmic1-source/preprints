@@ -1,0 +1,23 @@
+id	date	series	claim	words	doubtful	read%
+T01	1897-03-30	Nakz	first reading	36	1	97.2
+T02	1897-04-03	Nakz	first reading	37	3	91.9
+T03	1897-05-13	Nakz	first reading	30	3	90.0
+T04	1897-11-18	Nakz	first reading	29	0	100.0
+T05	1897-12-04	Nakz	first reading	27	2	92.6
+T06	1897-05-08	18 juin, shift 4	first reading	78	2	97.4
+T07	1897-06-05	18 juin, shift 4	first reading	108	2	98.1
+T08	1897-07-01	July (Albert)	first reading	40	1	97.5
+T09	1897-07-03	July (Albert)	first reading	72	0	100.0
+T10	1897-07-06	July (Albert)	first reading	60	1	98.3
+T11	1897-07-10	July (Albert)	first reading	71	1	98.6
+T12	1897-07-13	July (Albert)	first reading	43	0	100.0
+T13	1897-09-09	backwards	first reading	14	0	100.0
+T14	1897-09-11	Vanda (number alphabet)	fuller reading	18	0	100.0
+T15	1897-09-28	18 juin, mignon	first reading	72	0	100.0
+T16	1897-12-09	backwards	first reading	18	0	100.0
+T17	1900-07-19	QQ	fuller reading	31	1	96.8
+E01	1897-07-03	Nakz	edition only	40	0	100.0
+E02	1897-07-10	Nakz	edition only	37	1	97.3
+E03	1897-09-16	shift	edition only	11	1	90.9
+notices 20 {'first reading': 15, 'fuller reading': 2, 'edition only': 3}
+claimable 17 words 784 doubtful 17 read 97.8%
