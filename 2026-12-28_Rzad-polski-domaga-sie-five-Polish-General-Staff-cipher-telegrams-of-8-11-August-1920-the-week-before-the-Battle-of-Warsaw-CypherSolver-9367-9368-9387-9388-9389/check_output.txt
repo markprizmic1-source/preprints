@@ -1,0 +1,33 @@
+CypherSolver key: ../cs
+
+== counts
+text   units: key A/B | +supported | conj | unread || words: key | +supported | +conj | unread
+9387    106: 77 (72.6%) | 99.1% | 1 | 0 ||  56: 57.1% | 98.2% | 100.0% | 0
+        rząd polsk {wysłać} ^5 ł do moskw {depesz(e)} w który ^4 e {stwierdz} ając iż~ sowiec y {usiłuj} ą {przedłuż-} ^8~ yć stan {wojny} , {wyraź-} ^4 {ża} swoj ą zgo d ę na {równoczesn-} e {obrad} y nad~ pokoj em i za {wiesz} enie~ m~ broni w mińsk u . {rzą} d pol sk {domag-} a się aby z chwi l ą rozpo ^5 {(roz-po)-czę-} ^3 cia pertraktacj~ i {obustronn-} a akcja zacz e p na był a {przerw-} na . {rząd(y)} ^4 {polskiej} ^6 {zastrzeg-?} a się przed {dyskus} ją {zmierza-} ^6 {ając} ą do {miesz(a)-} nia się w spraw y wewnętrzn polsk ^6
+9388    108: 84 (77.8%) | 96.3% | 0 | 4 ||  53: 69.8% | 92.5% | 92.5% | 4
+        {wystosować} ^4 {aw} ienie~ oddział ów ochotnicz ych w sił i poda n j~ tutejsz em {Ew.} / 2 nr em {31} 14 8 {/} 2 nie może być <3695> ie zi deni ^3 ty fi~ kow an z {akcją} pla ^3 now j pomoc y koalicyj . sił ta {dotyczące} ^6 y li tylko <9691> ochotnicz ych uzupeł h o c na koszt polsk tworz {ony} ch~ . należ to za zna czy ć . depeszować o wynik~ u {przedsięwz-} {length} tych krok ów , kiedy {spo} {dzi} ewakuacj~ ^3 ć się proszę że pierwsz e oddziały będą go~ etów e . <8667> y na <3979> u
+9389     65: 55 (84.6%) | 98.5% | 1 | 0 ||  34: 76.5% | 97.1% | 100.0% | 0
+        jazd a bolszewick a zaję ła {przasnysz?} . w r e jon~ ie {mał} ki n~ za cię te wal ki~ . w centrum w z wiąz ku z {nakaz-} an m~ prze grup owania m~ oddziały nasze opuszcz ją linj ję bug u i wycof się na zachód , {pomyśln-} e dla nas wa l i na ser e cie i stry ^4 {pie}
+9367     59: 41 (69.5%) | 88.1% | 4 | 3 ||  28: 46.4% | 75.0% | 89.3% | 3
+        prac uje my <0313> w najlep ^6 {szym-} ^4 {porozumieniu} z generał~ em w e y ga n d . naogół <0658> <0958> j~ sza bolszewicy {zaczyn-} ją się wy {czerp?} ać i prze {chodz(ić)} {mas?} ow o do nas . przy {śli-} ^3 j~ cie pol a tu {natychmiast} 18 go~ {ślu-?} ^3 {b} je go {brat?} a
+9368P    25: 19 (76.0%) | 100.0% | 0 | 0 ||  15: 60.0% | 100.0% | 100.0% | 0
+        pułkownik res paldi~ ca {wyjeżdża} ze {sztokholm} u i ma {oczekiwać} rozkaz ów piln~ iego ob ę cia {zastęp} st wa w misj kup ów
+9368S    24: 16 (66.7%) | 100.0% | 0 | 0 ||  14: 57.1% | 100.0% | 100.0% | 0
+        pułkownik res paldi~ za :~ {jech-} ać przez {paryż} i {oczekiwać} rozkaz ów piln~ iego ob ę cia {zastęp} {stwa} w misj kup ów
+
+== counts (strict: tier B values left out)
+text   units: key A/B | +supported | conj | unread || words: key | +supported | +conj | unread
+9387    106: 77 (72.6%) | 89.6% | 11 | 0 ||  56: 57.1% | 82.1% | 100.0% | 0
+9388    108: 84 (77.8%) | 89.8% | 7 | 4 ||  53: 69.8% | 81.1% | 92.5% | 4
+9389     65: 55 (84.6%) | 95.4% | 3 | 0 ||  34: 76.5% | 91.2% | 100.0% | 0
+9367     59: 41 (69.5%) | 81.4% | 8 | 3 ||  28: 46.4% | 60.7% | 89.3% | 3
+9368P    25: 19 (76.0%) | 96.0% | 1 | 0 ||  15: 60.0% | 93.3% | 100.0% | 0
+9368S    24: 16 (66.7%) | 95.8% | 1 | 0 ||  14: 57.1% | 92.9% | 100.0% | 0
+
+== digit orders (fit.py) and random-order control
+9387   order 6714852903 (paper 6714852903, same) margin 178.5 above null 253.1 PASS; key A/B hits 77, random max 27, >= real 0/2000
+9388   order 6714852903 (paper 6714852903, same) margin 185.6 above null 302.1 PASS; key A/B hits 85, random max 30, >= real 0/2000
+9389   order 4829375061 (paper 4829375061, same) margin 111.8 above null 171.0 PASS; key A/B hits 55, random max 19, >= real 0/2000
+9367   order 5476130829 (paper 5476130829, same) margin 81.6 above null 114.5 PASS; key A/B hits 42, random max 21, >= real 0/2000
+9368P  order 2416370859 (paper 2416370859, same) margin 37.7 above null 33.0 PASS; key A/B hits 19, random max 10, >= real 0/2000
+9368S  order 2197840635 (paper 2197840635, same) margin 29.5 above null 24.6 PASS; key A/B hits 16, random max 9, >= real 0/2000
