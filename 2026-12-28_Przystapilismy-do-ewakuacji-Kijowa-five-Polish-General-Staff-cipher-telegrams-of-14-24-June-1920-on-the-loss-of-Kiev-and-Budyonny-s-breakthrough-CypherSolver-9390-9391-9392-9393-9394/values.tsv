@@ -81,7 +81,7 @@ unit	value	tier	evidence
 3661	rozbi(..)	C	9393 [..]^5+liśmy 4. dywizję; five letters
 4550	ę	K	key.tsv grade C; every use here fits
 9664	to	A	6397 a [..] według; 6747 jeżeli .. [..] z jakiej; 6404; 6582 mogłoby [..] być; 6431, 9393 wzięt[..] jeńców
-0628	wozów	C	9393 tabor .. [..]
+0628	wozów	B	print: communiqué no. 567, "600 wozów taborowych"; 9393 tabor .. [..]
 3339	dotychczas	O	companion reading, batch 19
 9612	ę	A	6420 instrukc[..]; 6431 linj[..]; 6586 zmian.. [..]; 9393 linj[..] Korosteń
 5016	kor	K	key.tsv grade C; every use here fits
@@ -139,3 +139,7 @@ unit	value	tier	evidence
 9655	niebezpieczeństw	A	7059 [..]o bolszewickie jest groźne; 7164 [..]o nasze; 6359 (2x); 9394 to [..]o przewozu broni
 9434	stwierdz	A	6266 nie [..]ono; 6680 zastrzeżeniem [..]enia; ocr9387 [..]ając iż; 9394 w razie [..]enia
 0383	zawiadomi	K	key.tsv grade C; every use here fits
+9400	Koziatyn	B	print: communiqué no. 562 (12 Jun 1920, Pomarański p. 242) has the same sentence, "Na odcinku od Koziatyna do Dniestru"; 9390 od [..]+a do Dniestru
+8540	Radomyśl	B	print: communiqué no. 567 (17 Jun 1920, Pomarański p. 244), "rozbiły w rejonie Radomyśla jedną z dywizyj konnych Budiennego"; 9393 w rejonie [..]+a
+5664	800	B	print: communiqué no. 567, "800 jeńców"; 9393 wzięto [..] jeńców
+1889	600	B	print: communiqué no. 567, "600 wozów taborowych"; 9393 tabor [5895] [..] wozów; b6564 wzięliśmy [..] jeńców (a number); 6418 51 [..] (a number)
