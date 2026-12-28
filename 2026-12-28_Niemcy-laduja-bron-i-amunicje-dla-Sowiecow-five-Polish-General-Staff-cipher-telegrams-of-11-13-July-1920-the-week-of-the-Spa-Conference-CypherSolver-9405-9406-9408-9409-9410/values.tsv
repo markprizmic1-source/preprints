@@ -1,0 +1,100 @@
+# Values used beyond the grade A/B entries of CypherSolver targets/kodst1920/key.tsv (frame units), for the telegrams 9405, 9406, 9408, 9409 and 9410.
+# tier: K = key grade C, fits here; X = first proposed in the author's companion readings of other telegrams of the series (2026); P = new, also makes sense in one or more other telegrams or stands in a clear 1920 copy; S = new, one place, forced by the word or by a known fact; C = conjecture and U = open: not counted as read.
+# CRIB = clear received copies in Pilsudski Institute of America, file 701-003-002-013: 28777/II (= 9402), "28885/II" (garbled 28335, = 9401), 27861/II (= 9404). ocrNNNN = OCR row of CypherSolver research/audit_2026-12-13_kodst/fits.tsv (noisy). Plain numbers = telegrams of kodst1920 / kodst1920b. [..] = this unit; ^n = first n letters.
+# 1878 and 9799 replace grade A/B key values.
+unit	value	tier	used in	evidence
+7870	wskaz	P	9405 9408	CRIB 28777/II "cofają się na wskazane linje" = ocr9402 "cofają się na [..]an linj je"; 9405, 9408 "odwrót na [..]ane pozycje"
+5738	pozycj(e)	P	9405 9408	CRIB 28885/II "wycofały się na nowe ufortyfikowane pozycje" = ocr9401 "na now .. .. [..]"; as companion readings
+9938	27	P	9409	9409 supplements "nr [..]-86-1/II z 9.VII"; no. 27861/II of 9 July 1920 (CRIB) is that telegram: same attaché, same shipment. 6272, 6362, 6401 day numbers fit 27; ocr9427 "z 27/12" (reply of 5 Jan)
+3735	86	S	9409	same number; 7058, 7010, 7028, 9331 have it inside numbers
+7305	200	P	9406	CRIB 27861/II "200.000.000 naboi" = ocr9404 "[..] miljonów naboi"; 6421 "30 oficerów i [..] żołnierzy"
+9800	hamburg	P	9409	CRIB 27861/II "w Hamburgu lub Lubece" = ocr9404 "w [..]u lub w [9673]"
+8178	ładow	P	9409	CRIB 27861/II "ładują" = ocr9404 [..]ują; 6470 do załadowania na okręty
+7574	sztokholm	X	9409	companion readings; CRIB 27861/II "attaché wojskowego w Stockholmie"
+2556	attaché	X	9409	companion readings; same crib
+4979	podczas	P	9405	6295 "już .. [..] rozejmu zaczęła de.."; 9405 "[..] ostatnich walk"
+1240	bardzo	P	9405	6658 "[..] ważnych"; 6264 "[..] wskazan."; 6835 "jest [..] ..e"; 9405 twice
+0893	zacią	P	9405	7165 "[..]-g-n-ąć natychmiast"; 9405 "[..]-g do armji ochotniczej"
+8459	ochotn	P	9405	6266 "na Litwie sił niemieckich [..]-ik-ów"; 9405 "tysięcy [..]-ik-ów"
+1662	rzeszów (^5 rzesz)	S	9405	"organizacje i z-[..]^5-en-ia" = zrzeszenia; the sign asks for 5 letters
+3977	teren	P	9405	6652 "na ow.. [..] stwierdzone jest współdziałanie"; 6323 "na [..] ukraiński .. na wschód od Zbrucza". 9405 writes "n [..]"
+0582	stał|ścisł|ciągł	C	9405	"w [..]ym kontakcie"; also 9393 (companion readings)
+2423	-	U	9405	a place or area: "na teren(ie) [..]·"
+4004	pisa|ciągnę	C	9405	"za-[..]-ło się około .. tysięcy ochotników"
+2403	-	U	9405	a number of thousands; 6475 "200 do [..] tysięcy bagnetów"; ocr9240
+2077	według	P	9406	ocr9363 "ściśle [..] wskazań posel.."; 9406 "[..] jeszcze niezupełnie sprawdzonych wiadomości"
+9381	zupełnie	P	9406	7009 "za [..] niezdatny"; 6417 "[..] nieuzasadnione"; 6256 "jest [..] zrozumiały"
+9412	pogranicz	P	9406	6266 "na [..]u litewskim"; 9406 "na całym [..]u polskim"
+2701	który	P	9406	7165 ", [..] przeprowadza zakupy"; 6256 "z [..]^4-ej"; 6289 "[..]^4-e"; 7167 "w [..]ch"
+6894	dojść	P	9406	6793 "oddziały .. [..]^3-dą do" = dojdą do; 9406 "których sił(a) [..] ma do 200 tysięcy"
+9991	większe	P	9406	7164 "jak naj-[..]-mi siłami"; 6374 "mają się znajdować [..] siły"; 6793 "2 [..] wypady"; ocr9269 "w [..]-j ilości"
+1101	okolic	X	9406	companion readings
+9387	koncentruj	X	9406	companion readings
+4282	niemcy	X	9406 9409	companion readings
+8059	-	U	9406	first 5 letters used, after "wiadomości"
+3218	-	U	9406	first 3 letters used, then -etów (przewodnicz, companion readings, does not help)
+3546	jazdy|artylerji	C	9406	"większe oddziały [..]"; 6741 "o pułkach [..] i piechoty"
+0325	stacj	P	9408	6793 "na [..]ę Sławeczno"; 6844 "zajęli [..]ę"; as companion readings
+2180	święcian	P	9408	"stacje Nowo-[..]"; 6467 "w kierunku [..]"; ocr9407 "zacięte walki od [..]"; as companion readings (C)
+6955	umocni	P	9408	6735 "dla przeprowadzenia [..]-eń"; 6392 "linji wojskowej i [..]-eń fortecznych"; 9408 "na linję [..]-eń Mińska"
+5953	ęli	P	9408	6844 "bolszewicy rozpocz-[..] ofensywę"; 9408 "zaj-[..]-.."
+7353	śmy	S	9408	"zaj-ęli-[..]"
+2817	szo (^3)	P	9408	6478 "[..]^3-man-ski" = Szomański; 9408 roz-..-[..]^3-na
+6038	pro (^3)	S	9408	"została roz-[..]^3-szo-na" = rozproszona
+2376	niepodległ	P	9408	6660 "o uznanie .. Anglji [..]-ości Ukrainy"; 9408 "w imię [..]-ości polsk."
+9775	ości	P	9408	ocr9245 "w razie niemożliw-[..]"; 9408
+4895	lud	P	9408	6470 "z górą 12 tysięcy .. [..]-zi, dla których"; 9408 "wojnę [..]-ow-ą"; 7163 inside a surname
+7959	wojnę	P	9408	9248 (companion readings) "Denikin .. [..] Gruzji" = wypowiedział wojnę (guessed there on its own)
+3389	imie	X	9408	companion readings (6395); here w imię
+0597	p	S	9408	"P. [..]. S." = P.P.S.
+9332	wszystek	S	9408	"ewakuując z miasta [..] materjał wojenny" = communiqué 591 (10 Jul 1920): Równe held "przejściowo", "wszystek materjał wojenny" taken out
+1564	ciężkie|olbrzymie	C	9408	"poniosła [..] straty"; communiqué 592 has both words for this fight
+3365	-	U	9408	"i [..]-o-w-o została rozproszona": częściowo expected, but the unit is pośrednictw in 6360, 6418, 9237
+0098	ka	C	9408	"polsc-[..]" = Polska?
+4589	lewic|partj	C	9408	"[..]a proklamuje wojnę ludową"
+0648	proklam (^7)	C	9408	"[..]^7-uje wojnę ludową"; organiz-, kontynu- also have 7 letters
+9245	przyłącz|zgłasz	C	9408	"P.P.S. [..]-a się do akcji werbunkowej"
+5969	skuteczn	X	9408	companion readings
+6591	miast	X	9408	companion readings
+8011	równe	X	9408	companion readings (B); 9408 "w walkach pod [..]m" after "zajęliśmy przejściowo Równo"
+3082	werb	X	9408	companion readings; 9408 akcji [..]-u-n-ko-w-ej
+3328	sar	X	9408	companion readings; communiqué 591: "obsadził Sarny"
+1083	strat	X	9405 9408	companion readings
+2737	poniós	X	9405 9408	companion readings
+9164	nieprzyjaciel	X	9405	companion readings
+8261	pomyśl	X	9405	companion readings
+2570	broń	P	9409	6415 "kupują w Niemczech [..] i niewiadomą drogą"; 9409 "ładują [..] i amunicję"
+0367	amunicj	P	9409	6400 "i [..]i armji ukraińskiej"; 6552 "okręt .. z [..]ą dla Polski"; 6582
+8698	nazw	P	9409	6426 "jakie .. [..]y tych oddziałów"; 9409 "[..]y ich nieznane" (27861/II: "Nazwa okrętu .. jeszcze nieznane")
+2436	otrzyman	X	9409 9410	companion readings
+4530	VII	X	9409	companion readings
+8819	9	P	9409	telegram 27861/II is dated 9 July: this settles 9 against 8 (companion readings)
+6237	późniejsz|dalsz	C	9409	"według [..]e(j) wiadomości"
+8175	wkrótce	C	9409	"okręty [..] .."; 6298 "misji nastąpi [..]"
+3438	odchodzą	C	9409	last word of the sentence on the ships
+3339	dotychczas	X	9410	companion readings
+6652	sprawozdan	S	9410	"nie otrzymano żadnego [..]-ia z posiedzeń"; doniesien- also fits
+1627	posiedzenie (^9)	P	9410	6291 "pierwsze [..] dnia 24 bm."; the sign asks for 9 letters
+7814	^9	X	9410	companion readings
+7453	codzienn|regularn	C	9410	"Pożądane [..]e niezwłoczne komunikaty"
+1365	niezwłoczn	X	9410	companion readings
+0684	m	K	9405 9406	
+2215	ch	K	9405	companion readings
+1790	cały	K	9405 9406	
+2267	·	K	9405	
+7827	ch	K	9406 9408	
+9667	m	K	9406 9408	
+5652	ch	K	9406	
+8270	fl	K	9406	fl-a-ta-k: Flatow (Złotów) meant?
+8157	przybył	K	9406	
+7357	a	K	9408	
+0996	nowo	K	9408	
+9758	ewakuacj	K	9408	
+0555	m	K	9408	
+9659	j	K	9408	
+7608	^8	K	9409	
+8906	·	K	9409	
+4769	ne	K	9409	
+9869	go	K	9410	
+1878	odzysk	X	9408	companion readings (key: nawiąz); 9408 "Na północy [..]aliśmy stacje Nowo-Święciany"
+9799	po	X	9408	companion readings (key: w); 9408 "[..] skutecznym atak(u) zajęliśmy przejściowo Równo", both encipherments

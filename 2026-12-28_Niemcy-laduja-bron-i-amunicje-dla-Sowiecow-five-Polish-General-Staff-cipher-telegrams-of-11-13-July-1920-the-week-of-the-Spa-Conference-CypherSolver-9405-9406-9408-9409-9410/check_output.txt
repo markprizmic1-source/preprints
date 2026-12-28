@@ -1,0 +1,37 @@
+second encipherment gives the same units: 9405 True | 9408 True
+AB = key grade A/B; K = key grade C that fits; X = from other readings; P = new, supported; S = new, one place; C = conjecture; U = open
+9405: 112 units | key A/B 91 (81.2%) | +K,X 99 (88.4%) | +P 107 (95.5%) | +S = read 108 (96.4%) | C 2 U 2
+    na cał front wojsk nasze w [stał|ścisł|ciągł?] y m kont ^6 cie z nieprzyjaciel em przeprowadz ją pla ^3 no wy odwrót na wskaz an pozycj(e) , nisz cz jąc za so b ą wszystkie obiekt y kolej owe . podczas ostatni ch wal k nieprzyjaciel poniós ł bardzo ciężk ie strat y . zacią g do armj ochotnicz ej odby wa się bardzo pomyśl nie . cały organizac je i z rzeszów (^5 rzesz) ^5 en ia z gła ^3 sza ją się g r em ja l nie do służb y wojsk owej . w ciągu 2 dni n teren [2423] · za [pisa|ciągnę?] ło się około [2403] tysięcy ochotn ik ów
+9406: 52 units | key A/B 32 (61.5%) | +K,X 42 (80.8%) | +P 49 (94.2%) | +S = read 49 (94.2%) | C 1 U 2
+    według jeszcze nie zupełnie sprawdz ony ch wiadomości [8059] ^5 [3218] ^3 etów na cały m pogranicz u polsk m koncentruj ą niemcy wojsk , który ch sił dojść ma do 200 tysięcy ludzi . w okolic e fl a ta k i gl o ga u przybył y większe oddziały [jazdy|artylerji?]
+9408: 137 units | key A/B 99 (72.3%) | +K,X 116 (84.7%) | +P 127 (92.7%) | +S = read 131 (95.6%) | C 5 U 1
+    na cał front pla ^3 nowy odwrót na wskaz an pozycj(e) . na północy odzysk a liś my stacj e nowo święcian . oddziały nasze cofa ^4 ją się na linj ę umocni en mińsk a . bolszewicy zaję li sar ny po skuteczn y m atak zaj ęli śmy przej ści ow o równo , ewakuacj ^5 ując z miast a wszystek materia ł wojenn , w wal ka ch pod równe m armja konn a bud ie neg o poniós ła [ciężkie|olbrzymie?] strat y i [3365] o w o zosta ła roz pro (^3) ^3 szo (^3) ^3 na w kraj u polsc [ka?] [lewic|partj?] a [proklam (^7)?] ^7 uje wojnę lud ow ą w imie niepodległ ości polsk . p . p . s . [przyłącz|zgłasz?] a się do akcj i werb u n ko w j
+9409: 65 units | key A/B 46 (70.8%) | +K,X 54 (83.1%) | +P 61 (93.8%) | +S = read 62 (95.4%) | C 3 U 0
+    w uzupełnieniu tutejsz eg o nr u 27 86 1 / 2 z 9 . VII . komunikow ^7 uje się , że według [późniejsz|dalsz?] e wiadomości otrzyman ^8 e od attaché · ze sztokholm u niemcy ładow ują broń i amunicj ę dla sowiec ów w hamburg u szcz ec in ie . okręt y [wkrótce?] [odchodzą?] . nazw y ich nie zna ne
+9410: 22 units | key A/B 14 (63.6%) | +K,X 19 (86.4%) | +P 20 (90.9%) | +S = read 21 (95.5%) | C 1 U 0
+    dotychczas nie otrzyman żaden ^3 n go sprawozdan ia z posiedzenie (^9) ^9 . po żądan e [codzienn|regularn?] e niezwłoczn e komunikat y
+all: 388 units | key A/B 282 (72.7%) | +K,X 330 (85.1%) | +P 364 (93.8%) | +S = read 371 (95.6%) | C 12 U 5
+fit (rule: >= 8 groups, margin >= 12, >= 15 above the best of 10 shuffled controls)
+9405 p. 111 groups 112 order 7906348512 same margin 180.6 above null 270.0 PASS
+9405 p. 115 groups 112 order 2197354086 same margin 180.6 above null 270.0 PASS
+9406 p. 116 groups 52 order 2197354086 same margin 81.2 above null 110.2 PASS
+9408 p. 122 groups 42 order 5638412097 same margin 58.2 above null 77.2 PASS
+9408 p. 122 groups 57 order 2179058346 same margin 74.4 above null 117.1 PASS
+9408 p. 122 groups 38 order 5680491732 same margin 32.6 above null 52.9 PASS
+9408 p. 121 groups 42 order 9685107432 same margin 58.2 above null 77.2 PASS
+9408 p. 121 groups 57 order 5806239714 same margin 74.4 above null 117.1 PASS
+9408 p. 121 groups 38 order 1406789532 same margin 32.6 above null 52.9 PASS
+9409 p. 124 groups 65 order 0257389146 same margin 132.6 above null 172.0 PASS
+9410 p. 126 groups 22 order 9685107432 same margin 24.8 above null 29.4 PASS
+control: 2000 random digit orders, hits on key grade A/B units
+9405 p. 111 groups 112 real 91 random max 31 mean 15.4 >= real: 0
+9405 p. 115 groups 112 real 91 random max 30 mean 15.3 >= real: 0
+9406 p. 116 groups 52 real 32 random max 18 mean 7.2 >= real: 0
+9408 p. 122 groups 42 real 34 random max 15 mean 5.7 >= real: 0
+9408 p. 122 groups 57 real 41 random max 18 mean 7.7 >= real: 0
+9408 p. 122 groups 38 real 26 random max 13 mean 5.1 >= real: 0
+9408 p. 121 groups 42 real 34 random max 14 mean 5.7 >= real: 0
+9408 p. 121 groups 57 real 41 random max 18 mean 7.7 >= real: 0
+9408 p. 121 groups 38 real 26 random max 13 mean 5.2 >= real: 0
+9409 p. 124 groups 65 real 46 random max 19 mean 8.7 >= real: 0
+9410 p. 126 groups 22 real 14 random max 11 mean 2.8 >= real: 0
