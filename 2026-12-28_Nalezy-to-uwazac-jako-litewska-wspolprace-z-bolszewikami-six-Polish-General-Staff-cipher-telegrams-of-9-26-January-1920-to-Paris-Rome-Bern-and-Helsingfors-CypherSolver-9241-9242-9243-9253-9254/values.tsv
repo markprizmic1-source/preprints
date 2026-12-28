@@ -1,0 +1,138 @@
+unit	value	tier	source	evidence
+0224	przybyc	P	this paper	a7160 "w zawiadomieniu o [..]+iu okrętów do portu"; a6754 "[..]+ia"; 9242 "po [..]+iu na miejsce"
+0240	jako	C	key.tsv grade C	checked against every use in these texts
+0383	zawiadomi	C	key.tsv grade C	checked against every use in these texts
+0429	czyn	O	Batch 14	
+0555	m	C	key.tsv grade C	checked against every use in these texts
+0601	pismo	C	key.tsv grade C	checked against every use in these texts
+0619	Francj(a) (key C "pro" wrong)	P	this paper	9241 "pozostałych w [..]^6+i" = we Francji; b6441 "przez [..] zwrócone"; ocr9363 "w [..]"; a6411 "z [..]-ą"
+0663	wskutek	P	this paper	a6465 "przez Dźwińsk została [..] ofensywy bolszewickiej przerwana"; a6691 "miał miejsce [..] tego, że"; a6290; 9242 "[..] tamtejszej depeszy"
+0684	m	C	key.tsv grade C	checked against every use in these texts
+0710	linja	O	chat-1 batch (9234-9237, 9250)	
+0751	jezior	P	this paper	b6431 "na północ od [..]+a"; 9254 "między [..]+ami"
+0753	ratyfikac	S	this paper	9242 twice: "[..]+ji traktatu pokoju", "podać dokładną datę [..]+i"
+0797	chodz	P	this paper	a6323 "nie [..]+i tu o przedstawicieli"; ocr9427 pp.88,89 "roz+[..]+i się"; 9241 "ob+[..]+ący+m"
+0827	uzna	O	Batch 2 paper (doi:10.5281/zenodo.25712820)	
+0853	stale	O	Batch 6	
+0857	ata	S	this paper	9254 "delegacja … prosi(ła) o pomoc z powod^5+u [..]+kó+w litewskich" = ataków
+0994	Szwajcarj	S	this paper	9253B to Bern: "przez [..]"
+0997	wniosek (^5 wnios)	P	this paper	b6502 "na skutek stanowiska .. i [..]^5+ku" = wniosku; b6421 "Waldemaras [..]^5+ł żądanie" = wniósł; 9241 "[..] .. oddziałów"
+1013	szy	C	key.tsv grade C	checked against every use in these texts
+1273	dźwin	X	agp1p7, CypherSolver research/kodst1920_key_proposals_2026-12 (PR 3597)	
+1274	komenda	O	author's earlier papers (6743/6751: doi:10.5281/zenodo.25707728, .25708311; 6832-6839: doi:10.5281/zenodo.25708345)	
+1365	niezwłoczn	O	Batch 9	
+1568	biegn	O	Batch 19	
+1684	dem	O	author's earlier papers (6743/6751: doi:10.5281/zenodo.25707728, .25708311; 6832-6839: doi:10.5281/zenodo.25708345)	
+1790	cały	C	key.tsv grade C	checked against every use in these texts
+1797	stok	C	key.tsv grade C	checked against every use in these texts
+1820	–	O	author's earlier papers (6743/6751: doi:10.5281/zenodo.25707728, .25708311; 6832-6839: doi:10.5281/zenodo.25708345)	
+1923	znajd	C	key.tsv grade C	checked against every use in these texts
+2064	·	C	key.tsv grade C	checked against every use in these texts
+2215	ch	O	author's earlier papers (6743/6751: doi:10.5281/zenodo.25707728, .25708311; 6832-6839: doi:10.5281/zenodo.25708345)	
+2265	szy	C	key.tsv grade C	checked against every use in these texts
+2267	·	C	key.tsv grade C	checked against every use in these texts
+2308	5	O	Batch 6	
+2315	nad	C	key.tsv grade C	checked against every use in these texts
+2316	win… (^4)	S	this paper	9254 "Lit+[..]^4" = Litwini (stale … ataki)
+2322	przyjazd (2nd unit)	S	this paper	9242 "kiedy można się spodziewać ich [..]+u"
+2346	le	C-	key.tsv grade C	NOT counted
+2421	niki	S	this paper	9254 "Dru(ga)^3+skie+[..]" = Druskieniki; "[3644]^3+[..]" (Rudniki?)
+2546	polskiej	X	agp1p7, CypherSolver research/kodst1920_key_proposals_2026-12 (PR 3597)	
+2561	dzi	O	Batch 17	
+2687	ona	P	this paper	a6298 "prowadz+[..] wciąż akcja porozumienia"; 9254 "w re+[..]+ch" = rejonach
+2978	ataki (2nd entry)	O	Batch 13	
+3065	!	C	key.tsv grade C	checked against every use in these texts
+3122	·	C	key.tsv grade C	checked against every use in these texts
+3125	grup(a)	P	this paper	a6307 "według otrzymanych wiadomości [..] łotewska pod .."; 9254 "wiadomości o [..]+ch dużych sił litewskich"
+3149	1	C	key.tsv grade C	checked against every use in these texts
+3222	uje	X	agp1p7, CypherSolver research/kodst1920_key_proposals_2026-12 (PR 3597)	
+3226	za	S	this paper	9254 "[..]+i+ęci+e tej linji było konieczne" = Za(j)ęcie
+3479	utrzymani	P	this paper	a7163 "kosztów [..]+a oddziału"; b6797 "w naszym interesie leży [..]+e z nią dobrych stosunków"; 9242 "[..]+a"
+3549	ską	P	this paper	a6323 "wizę ukraiń+[..]"; a6660 "ukraiń+[..] armję"; 9254 "litew+[..] współpracę"
+3663	przedstaw(ić)	P	this paper	a6406 "agendy i [..] się"; b6441 "należy sprawę w ten sposób [..]"; ocr9272 "należy [..] marszałkowi"; 9241 opens "[..] Naczdow do 20 stycznia"
+3671	cy	O	Batch 7	
+3726	linj	O	chat-1 batch (9234-9237, 9250)	
+3779	j	C	key.tsv grade C	checked against every use in these texts
+3848	traktat (2nd unit)	P	this paper	a6357 "10.2 i 10.4 [..] wersalski"; b6293 "celem gwarantowania [..]"; 9242 "ratyfikacji [..]+u pokoju"
+3873	pod (2nd unit)	S	this paper	9254 "[..] wpływem niemieckim"
+3950	lisz	S	this paper	9254 twice "Stok+[..]+ki" = Stokliszki (Stakliškės), on the 1920 line
+4170	cyjna	S	this paper	same
+4176	rano	O	author's earlier papers (6743/6751: doi:10.5281/zenodo.25707728, .25708311; 6832-6839: doi:10.5281/zenodo.25708345)	
+4236	ki	C	key.tsv grade C	checked against every use in these texts
+4272	plebiscy	S	this paper	9253 "na teren+y [..]+tow+e"; the Bern copy says "na tereny plebiscytowe"
+4530	VII	O	Batch 13	
+4550	ę	O	Batch 13	
+4711	obsadz	O	Batch 2 paper (doi:10.5281/zenodo.25712820)	
+4831	pewn	P	this paper	a6314 "według [..]+ych wiadomości"; b6415 "[..]+ą wiadomość"; b6441 "za+[..]+ono wydanie"; 9254 "nie+[..]+ych Litwinów"
+4839	nach	O	Batch 7	
+4943	zabezpiecz	P	this paper	b6362 "co do [..]+enia frontu naszego"; 9254 "ze względu na [..]+enie linji kolejowej"
+4971	litew	O	Batch 14	
+4997	tereny	P	this paper	a6659 "przejść na [..] ukraińsk(ie)"; 9253B "na [..] plebiscytowe"
+5002	sie	O	Batch 7	
+5210	)	O	author's earlier papers (6743/6751: doi:10.5281/zenodo.25707728, .25708311; 6832-6839: doi:10.5281/zenodo.25708345)	
+5239	dn	O	Batch 19	
+5251	dż	S	this paper	9253 both copies: wyje+ż+[..]+ając+ych, przeje+ż+[..]+ać
+5551	uważać	S	this paper	9254 "należy to [..] jako litewską współpracę"; a6289 weak
+5652	ch	C	key.tsv grade C	checked against every use in these texts
+5750	ami	C	key.tsv grade C	checked against every use in these texts
+5899	przeznacz (2nd unit)	P	this paper	b6793 "[..]^9+ony"; b6803 "[..]^9+e tylko dla niego"; 9242 "[..]^9+ony+ch do obsadzenia"
+5987	yjna	O	Batch 7	
+6014	ują	C	key.tsv grade C	checked against every use in these texts
+6146	ż (2nd unit)	P	this paper	b6564 "drogą okrę+[..]+ną"; 9253 wyje+[..]+dż+ających
+6204	tak	S	this paper	same word
+6230	rec	O	Batch 2 paper (doi:10.5281/zenodo.25712820)	
+6405	wysłan	O	author's earlier papers (6743/6751: doi:10.5281/zenodo.25707728, .25708311; 6832-6839: doi:10.5281/zenodo.25708345)	
+6471	czerw	O	Batch 13	
+6479	rzeki	O	Batch 14	
+6497	ący	P	this paper	a6553 "transport licz+[..] 42 byłych oficerów"; a6368 "życz+[..]+m"; 9241 obchodzącym
+6504	lim	S	this paper	9243 "de+[..]+ita+cyjna" (delimitacyjna)
+6711	pism(a)	P	this paper	a6394 "urguje się załatwienie [..] tutejszego"; b6269 "w [..]ch amerykańskich wiadomości" (w pismach); 9241 "pisma M.S.Wojsk."
+6790	szki… (^4 = szki)	P	this paper	a6395 "eskadry imienia Kościu+[..]^4" = Kościuszki; b7023 "przez Ba+[..]^4+r+ską brygadę" = Baszkirską; 9254 "Kukuzi+[..]^4" (place)
+6816	przyjęt	O	chat-1 batch (9234-9237, 9250)	
+6918	4	O	author's earlier papers (6743/6751: doi:10.5281/zenodo.25707728, .25708311; 6832-6839: doi:10.5281/zenodo.25708345)	
+6997	wojny	O	Batch 17	
+7025	placówk	P	this paper	a6684 "porozumieć się z [..]+ami wojskowemi"; b6663 "dla [..]+i rew(elskiej)"; b6805 "ważność [..]"; 9254 x3
+7045	tamt	O	author's earlier papers (6743/6751: doi:10.5281/zenodo.25707728, .25708311; 6832-6839: doi:10.5281/zenodo.25708345)	
+7092	.	C	key.tsv grade C	checked against every use in these texts
+7147	pomia… (used ^5)	O	Batch 13	
+7302	koalicj(a) (2nd unit, ^6)	S	this paper	9253 "wojsk [..]^6+yjny+ch"; Bern copy has 5045 koalicyj
+7479	czas	C	key.tsv grade C	checked against every use in these texts
+7500	ana… (^3)	S	this paper	9254 "zajmow+[..]^3" = zajmowana
+7551	załatwi (^4 zała)	P	this paper	b7007 "[..]^4+t+wie+nie w związku z"; b6413 "[..]^4"; 9242 "[..]^4+t+wio+ne" = załatwione
+7592	spo	O	author's earlier papers (6743/6751: doi:10.5281/zenodo.25707728, .25708311; 6832-6839: doi:10.5281/zenodo.25708345)	
+7666	ministr	P	this paper	b6845 "do [..]+a spraw"; b6837 "p. [..]+em obrony"; b7018 "przeznaczona [..]+owi wojskowemu"; 9254 "dla poinformowania [..]+a .. fińsk(iego)"
+7783	94	C	key.tsv grade C	checked against every use in these texts
+7814	^9	O	author's earlier papers (6743/6751: doi:10.5281/zenodo.25707728, .25708311; 6832-6839: doi:10.5281/zenodo.25708345)	
+7827	ch	C	key.tsv grade C	checked against every use in these texts
+7837	ch	S	this paper	9242 "posiada+ny+[..] inform+ji"
+7893	widz	O	Batch 7	
+7910	enie	C	key.tsv grade C	checked against every use in these texts
+7979	kon	S	this paper	9254 "a [..]+[6204]+tu+ją+cy+ch czasami z bolszewikami" = kontaktujących
+7982	mary(n)	P	this paper	a6377 "oficera [..]+ki rosyjskiej", "do polskiej [..]+ki" (marynarki); 9254 "wzdłuż rzeki [..]^4+cha" = Marycha
+8046	ając	O	Batch 17	
+8101	·	C	key.tsv grade C	checked against every use in these texts
+8366	ryd	S	this paper	9254 "umowy zawartej 26/VII przez generała [..]+za" = Rydza
+8368	ne (2nd unit)	S	this paper	9242 "załatwi^4+t+wio+[..]"
+8433	pro	O	Batch 6	
+8469	demarkacyjn	P	this paper	b6288 "na linję [..]+ą, w 15 kilometrów"; 9254 linja [..]+a three times, "linji [..]+e(j) Focha"
+8595	wyj… (^3)	S	this paper	9253 "[..]^3+e+ż+dż+ając+ych" = wyjeżdżających
+8621	można	X	agp1p7, CypherSolver research/kodst1920_key_proposals_2026-12 (PR 3597)	
+8675	zajmow	O	Batch 2 paper (doi:10.5281/zenodo.25712820)	
+8739	12	C	key.tsv grade C	checked against every use in these texts
+8749	ach	P	this paper	b6574 "o .. stosunk+[..] w bolszewickiej"; a6400 "w naszych interes+[..]"; 9253 "o transport+[..] wojsk"
+8756	udając	O	Batch 2 paper (doi:10.5281/zenodo.25712820)	
+8770	ły	P	this paper	corrects key B "ną"; zosta-ły, pozosta-ły-ch, zaję-ły linję (ocr9265 x3), posiada-ły, stara-ły się, nie nastąpi-ły
+8823	wszystki(ch)	P	this paper	a6447 "[..]+ch wojskowych placówek"; a6835 "w [..]+ch sprawach syberyjskich"; 9253B "o [..]+ch pociągach"
+8884	:	C	key.tsv grade C	checked against every use in these texts
+8945	Polak	P	this paper	b6421 "[..]+om"; b6755 "z [..]+ów, Litwinów"; 9254 "do wojny z [..]+ami"
+9091	litw	O	chat-1 batch (9234-9237, 9250)	
+9092	ęcia	C	key.tsv grade C	checked against every use in these texts
+9243	ra	O	author's earlier papers (6743/6751: doi:10.5281/zenodo.25707728, .25708311; 6832-6839: doi:10.5281/zenodo.25708345)	
+9260	hall (key C "ll" fits only after a "ha" unit)	P	this paper	9241 "generała [..]+e+ra" = Hallera; ocr9268 "[..]+e+r generał"
+9501	niemc	O	Batch 19	
+9568	cy	S	this paper	9254 "..tu+ją+[..]+ch czasami z bolszewikami"
+9667	m	C	key.tsv grade C	checked against every use in these texts
+9758	ewakuacj	C	key.tsv grade C	checked against every use in these texts
+9869	go	O	Batch 13	
+9988	ony	S	this paper	9242 "przeznacz^9+[..]+ch"
+9991	większe	X	agp1p7, CypherSolver research/kodst1920_key_proposals_2026-12 (PR 3597)	

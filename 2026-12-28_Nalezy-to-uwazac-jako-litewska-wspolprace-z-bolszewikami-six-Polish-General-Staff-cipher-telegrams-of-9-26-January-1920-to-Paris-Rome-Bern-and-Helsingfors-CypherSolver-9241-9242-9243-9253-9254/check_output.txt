@@ -1,0 +1,30 @@
+text  units  A/B  O  X  P  S  C  unread   key A/B alone | + others (O,X) | + this paper (P,S) | + key C checked
+9241     72   53    3    0    8    0    5    3    73.6% |  77.8% |  88.9% |  95.8%
+9242    134   92   10    1    6    6   11    8    68.7% |  76.9% |  85.8% |  94.0%
+9253P    34   22    2    0    2    4    4    0    64.7% |  70.6% |  88.2% | 100.0%
+9253B    32   24    2    0    2    2    2    0    75.0% |  81.2% |  93.8% | 100.0%
+9243     57   38    2    0    0    2    4   11    66.7% |  70.2% |  73.7% |  80.7%
+9254    501  346   38    4   16   15   32   50    69.1% |  77.4% |  83.6% |  90.0%
+all     830  575   57    5   34   29   58   72    69.3% |  76.7% |  84.3% |  91.3%
+without S (values forced only here): 87.8%
+note: 8770 is grade B "ną" in key.tsv; counted under P as "ły" (see values.tsv)
+9241 seg 1 ind 2489 groups 72 tau 7549280613 same margin 120.0 above null 198.2 PASS
+  random control 9241 seg 1 A/B hits real 54 random max 21 mean 9.8 >= real: 0
+9242 seg 1 ind 1184 groups 134 tau 9148607352 same margin 218.0 above null 374.5 PASS
+  random control 9242 seg 1 A/B hits real 92 random max 36 mean 18.0 >= real: 0
+9253P seg 1 ind 1155 groups 34 tau 6487203159 same margin 28.5 above null 44.0 PASS
+  random control 9253P seg 1 A/B hits real 22 random max 12 mean 4.7 >= real: 0
+9253B seg 1 ind 1654 groups 32 tau 6901724538 same margin 44.3 above null 56.9 PASS
+  random control 9253B seg 1 A/B hits real 24 random max 12 mean 4.4 >= real: 0
+9243 seg 1 ind 2495 groups 57 tau 3160829547 same margin 70.3 above null 95.7 PASS
+  random control 9243 seg 1 A/B hits real 38 random max 19 mean 7.8 >= real: 0
+9254 seg 1 ind 1980 groups 83 tau 0691785432 same margin 144.7 above null 199.1 PASS
+  random control 9254 seg 1 A/B hits real 56 random max 23 mean 11.2 >= real: 0
+9254 seg 2 ind 1748 groups 128 tau 0945183726 same margin 205.9 above null 330.1 PASS
+  random control 9254 seg 2 A/B hits real 91 random max 34 mean 17.0 >= real: 0
+9254 seg 3 ind 0948 groups 145 tau 3670492581 same margin 253.3 above null 389.9 PASS
+  random control 9254 seg 3 A/B hits real 104 random max 34 mean 19.6 >= real: 0
+9254 seg 4 ind 5438 groups 106 tau 7093645821 same margin 136.2 above null 249.5 PASS
+  random control 9254 seg 4 A/B hits real 69 random max 26 mean 14.1 >= real: 0
+9254 seg 5 ind 7367 groups 39 tau 8732490615 same margin 51.6 above null 81.3 PASS
+  random control 9254 seg 5 A/B hits real 26 random max 16 mean 5.4 >= real: 0
