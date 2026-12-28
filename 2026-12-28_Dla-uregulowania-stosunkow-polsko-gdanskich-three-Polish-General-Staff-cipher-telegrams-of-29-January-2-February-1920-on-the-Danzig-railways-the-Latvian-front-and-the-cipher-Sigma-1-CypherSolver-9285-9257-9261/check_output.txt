@@ -1,0 +1,26 @@
+text   units  A/B  O  X  P  S  C  unread   key A/B alone | + O, X | + P, S | + C
+9285     292  197   27    1   22    9   17   19    67.5% |  77.1% |  87.7% |  93.5%
+9257     188  130   23    0   10    4    9   12    69.1% |  81.4% |  88.8% |  93.6%
+9261      87   65    3    0    2    3    6    8    74.7% |  78.2% |  83.9% |  90.8%
+all      567  392   53    1   34   16   32   39    69.1% |  78.7% |  87.5% |  93.1%
+without S (values forced only here): 90.3%
+key word 9285 seg 1 : <4376> ^7 -> next order 7928054316
+key word 9285 seg 2 : pol or -> next order 7954280316
+key word 9257 seg 1 : am or -> next order 9145670823
+9285 seg 1 ind 2451 groups 131 tau 0316749528 same margin 244.6 above null 371.9 PASS
+  random control 9285 seg 1 groups 131 A/B hits real 93 random max 34 mean 17.9 >= real: 0
+9285 seg 2 ind 1111 groups 97 tau 7928054316 same margin 146.5 above null 217.9 PASS
+  random control 9285 seg 2 groups 97 A/B hits real 66 random max 28 mean 13.2 >= real: 0
+9285 seg 3 ind 6666 groups 68 tau 7954280316 same margin 101.8 above null 135.0 PASS
+  random control 9285 seg 3 groups 68 A/B hits real 41 random max 19 mean 9.1 >= real: 0
+9257 seg 1 ind 1197 groups 147 tau 0268439571 same margin 246.5 above null 322.3 PASS
+  random control 9257 seg 1 groups 147 A/B hits real 100 random max 37 mean 19.9 >= real: 0
+9257 seg 2 ind 5555 groups 43 tau 9145670823 same margin 57.0 above null 92.7 PASS
+  random control 9257 seg 2 groups 43 A/B hits real 32 random max 15 mean 5.9 >= real: 0
+9261 seg 1 ind 1354 groups 87 tau 0812756439 same margin 140.6 above null 202.0 PASS
+  random control 9261 seg 1 groups 87 A/B hits real 65 random max 41 mean 12.1 >= real: 0
+9257R1 seg 1 ind 3954 groups 144 tau 1802954763 same margin 247.4 above null 338.8 PASS
+  random control 9257R1 seg 1 groups 144 A/B hits real 97 random max 38 mean 19.5 >= real: 0
+9257R2 seg 1 ind 3954 groups 144 tau 8294567130 same margin 252.9 above null 353.2 PASS
+  random control 9257R2 seg 1 groups 144 A/B hits real 98 random max 39 mean 19.6 >= real: 0
+# run at CypherSolver d51a27b26c 2026-12-28 10:19:09 +0000

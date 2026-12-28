@@ -1,0 +1,117 @@
+# Values used in 9285, 9257, 9261 beyond the grade A/B entries of CypherSolver targets/kodst1920/key.tsv.
+# tier: O = the author's companion work on other telegrams of this code; X = agp1p7 (kodst1920b key, proposals); P = this paper, also makes sense in at least one independent telegram or parallel copy; S = this paper, one place, forced by the word or a known fact; C = key grade C, checked against every use here.
+unit	value	tier	source and evidence
+0006	artykuł	P	ocr9427 (640/3 pp. 88-89) treść [artykuł]u z prasy podać; 9285 w ... [artykuł]u 104 traktatu
+0148	rzeka	O	author, companion batches: next95 batch 1 (doi 10.5281/zenodo.25712809), next95 batch 5, next95 batch 19
+0193	cia	S	celem osiągnię^8-[cia] linji
+0226	któr	O	author, companion batches: next95 batch 14
+0286	gma	S	9261 the cipher is named in full first ("s i g ma 1"); its repeat "si-[gma]^3 [3252]" is forced
+0293	Cieszyn	O	author, companion batches: next95 batch 5
+0372	bieżąc	O	author, companion batches: next95 batch 5
+0383	zawiadomi	C	key.tsv grade C; fits every use in these texts (also accepted in other batches)
+0419	osiągnięt	P	6793 Linja ta będzie w tych dniach [osiągnięt]^9 a; 6378 [osiągnięt]^9 ych; 9285 celem [osiągnię]^8 [0193]
+0445	jow	S	linji [kole]-[jow]^3-ych
+0498	koalic	P	ocr9272 (652/2 p.97) władze [koalic]^6 yjne plebiscytowe; 6426 [koalic]^6 yjnej; 9257 wojsk [koalic]^6 yjnych
+0555	m	C	key.tsv grade C; fits every use in these texts (also accepted in other batches)
+0569	st. (or m.)	S	9257 jezioro Pi.. – [st.] Pytałowo (railway station); 6793 linji: [0569] Z..gowo and ocr9250 line lists fit an abbreviation before a place
+0583	uzysk	O	author, companion batches: next95 batch 7
+0684	m	C	key.tsv grade C; fits every use in these texts (also accepted in other batches)
+0732	cały	C	key.tsv grade C; fits every use in these texts
+0751	jezior	O	author, companion batches: next95 batch 3
+0862	ego	O	author, top-60 batches 8-10 (doi 10.5281/zenodo.25708345 data), tier P
+1225	dz	O	author, companion batches: next95 batch 8, next95 batch 10
+1309	posługiw	S	należy się [posługiw]-ać kodem
+1385	przeciw	P	6668 walczących [przeciw] bolszewikom; 6422 protest [przeciw] zajęciu; 6423 protest [przeciw]; 9285 protest [przeciw]
+1706	warci	S	3) wy-[warci]^5-a nacisku (wywarcia nacisku)
+1820	–	O	author, top-60 batches 8-10 (doi 10.5281/zenodo.25708345 data), tier P
+1949	zgod	P	9285 uzyskać [zgod]ę na konwencję; 9268 (chat 5) bez [4213] [zgod]y (chat 5 reads moj wiedz)
+1965	regulow	S	dla u-[regulow]-a-nia stosunków polsko-gdańskich (uregulowania)
+1979	woln	O	author, companion batches: next95 batch 10
+2215	ch	O	author, top-60 batches 8-10 (doi 10.5281/zenodo.25708345 data), tier C
+2245	myśl	P	9285 w [myśl]^4 artykułu 104 traktatu wersalskiego; 9285 aby w [myśl]^4; 6307 na podstawie z-[myśl]^4-onych danych (zmyślonych); 6565 z Łotwą w [myśl]^4
+2259	pyta	O	author, companion batches: next95 batch 5
+2274	zio	P	6418 razem wywie^5-[zio]-no (twice: [8576]^5 / [5710]^5 + [zio] + no); 9257 je-[zio]-r-o (jezioro)
+2308	5	O	author, companion batches: next95 batch 6
+2327	burg	O	author, companion batches: next95 batch 6
+2953	opóźn	O	author, companion batches: next95 batch 5
+2965	reszt (^4)	O	author, companion batches: next95 batch 5
+3036	jezioro	O	author, companion batches: next95 batch 5
+3042	cał	S	natychmiastowe i [cał]^3-kowi-te (całkowite)
+3094	nam(i)	O	author, companion batches: next95 batch 6, next95 batch 8
+3109	im	C	key.tsv grade C; fits every use in these texts
+3122	·	O	author, top-60 batches 8-10 (doi 10.5281/zenodo.25708345 data), tier C
+3151	mandat	O	author, companion batches: next95 batch 2, next95 batch 7
+3252	1	S	9261 repeat of "sigma 1": "si-gma^3 [1]"
+3328	sar	O	author, companion batches: next95 batch 5, next95 batch 16
+3514	.	P	parallel copies of 9257: pp. 110, 111 have 6514 . at the same place
+3779	j	C	key.tsv grade C; fits every use in these texts (also accepted in other batches)
+3829	podolsk	O	author, top-60 batches 8-10 (doi 10.5281/zenodo.25708345 data), tier P
+3846	an	C	key.tsv grade C; fits every use in these texts (also accepted in other batches)
+3848	traktat	P	6357 "10 2 i 10 4 [traktat]" (art. 102 and 104); 9285 artykułu 104 [traktat]u Wersalskiego
+3928	łow	S	Pyta-[łow]^3-o (Pytałowo), with 2259 pyta of chat 5
+4021	dalsz	P	6728 Korsówki. [dalsz]a akcja w toku; 9257 terenów. [dalsz]e [6895] możliwe, że zostanie wstrzymane
+4218	lin	C	key.tsv grade C; fits every use in these texts
+4282	Niemcy	P	6314 według ... wiadomości [Niemcy] przygotowują specjalny szyfr; 6426 przejeżdżać przez [Niemcy] 2 pociągi; 6742 [Niemcy] ... zachowują; 9285 nacisku na [Niemcy]
+4600	kwest	P	9285 następujących [kwest]ji; 6390 rozwiązanie [kwest]ji Wilna; 6415 z [kwest]ją litewską; 6734 na [kwest]ję ukraińską, tych [kwest]ji
+4741	zachodn	P	7028 przy [zacho]^5-wa-niu (zachowaniu); 9285 na [zachodn]-iej części terenów plebiscytowych
+4864	podaje	X	agp1p7, CypherSolver research/kodst1920_key_proposals_2026-12/new_key_rows.tsv
+5210	)	O	author, top-60 batches 8-10 (doi 10.5281/zenodo.25708345 data), tier 8A
+5239	dn	P	9285 nie-zb-ę-[dn]-e jest; 6651 niezb^5 ę [dn] a jest wiadomość; ocr9275 (652/2 p.126) [zb] ę [dn]
+5245	uprzedz	C	key.tsv grade C; fits every use in these texts
+5503	dyrekc	P	9285 przekazanie Polsce [dyrekc]i kolejowej gdańskiej; 9285 part 2 tej linji [dyrekc]ji kolejowej gdańskiej (two separate places)
+5535	50	O	author, companion batches: next95 batch 6
+5592	(	O	author, top-60 batches 8-10 (doi 10.5281/zenodo.25708345 data), tier 8A
+5652	ch	C	key.tsv grade C; fits every use in these texts (also accepted in other batches)
+5769	złoż	C	key.tsv grade C; fits every use in these texts
+5827	wschodn	O	author, companion batches: next95 batch 5, next95 batch 7, next95 batch 18
+5866	do	P	parallel copies of 9257: pp. 110, 111 have 0866 do at the same place
+5926	nowe	P	6360 wymienione na [nowe], odpowiedzieć na to; 9261 do nadejścia [nowe]go szyfru
+5937	własn	O	author, top-60 batches 8-10 (doi 10.5281/zenodo.25708345 data), tier 9S
+5944	oraz	O	author, companion batches: next95 batch 1 (doi 10.5281/zenodo.25712809)
+5987	yjna	O	author, companion batches: next95 batch 5, next95 batch 7
+6186	przecho..	O	author, companion batches: next95 batch 8
+6497	ący	P	6553 transport licz-[ący] 42 byłych oficerów; 6368 życz-[ący]-m; 9285 należ^5-[ący] do linji
+6591	miast	P	6256 w obronie ...nego [miast]a; 6480 [miast]a. Rząd koalicyjny; 6357 [1979]ego [miast]a; 9285 [1979]iego [miast]a (Wolnego Miasta); ocr9372 ... [miast]a, zwrócił
+6604	ter	O	author, top-60 batches 8-10 (doi 10.5281/zenodo.25708345 data), tier P
+6614	wypad	O	author, companion batches: next95 batch 9
+6642	10	C	key.tsv grade C; fits every use in these texts (also accepted in other batches)
+6647	cz	C	key.tsv grade C; fits every use in these texts
+6806	odda(ł)	O	author, companion batches: next95 batch 6
+6918	4	O	author, top-60 batches 8-10 (doi 10.5281/zenodo.25708345 data), tier C
+7166	uzyskać	O	author, companion batches: next95 batch 6
+7172	wspólnie	P	7057 rokowania ... [wspólnie] z Polską; 9257 [Wspólnie] z Łotyszami zajęliśmy linję
+7178	szyfr	P	key.tsv grade C raised: 6314 tym [szyfr]^5-em; 6432 tego [szyfr]^5-u używać; 6449 kod St 2 i [szyfr]^5-em Jota 1; 6655 naraża [szyfr] na kompromitację; 9261 korespondencja tym [szyfr]^5-em wstrzymana
+7212	ny	C	key.tsv grade C; fits every use in these texts (also accepted in other batches)
+7302	koalic (^6)	O	author, companion batches: next95 batch 5
+7424	żą	S	9285 le-[żą]-cych na terytorjum Wolnego Miasta (parallel to [leż]ących earlier in the same sentence)
+7608	^8	C	key.tsv grade C; fits every use in these texts (also accepted in other batches)
+7612	jan	O	author, companion batches: next95 batch 5
+7665	ących	P	6668 walcz-[ących] przeciw bolszewikom; 6320 dąż-[ących] do zawarcia; 9285 [9915]-[ących] na terytorjum
+7752	pola	P	9257 celem [..]enia przed-[pola] (Komunikat No. 6 of 30 Jan 1920, Piłsudski Inst. 701/2/7 p. 187: "celem uzyskania szerokiego przedpola"); 7031 transportów, które [Pola]-cy ...
+7814	^9	O	author, top-60 batches 8-10 (doi 10.5281/zenodo.25708345 data), tier P
+7827	ch	C	key.tsv grade C; fits every use in these texts (also accepted in other batches)
+7910	enie	C	key.tsv grade C; fits every use in these texts (also accepted in other batches)
+8069	izac	S	neutral^7-[izac]-ji
+8101	·	O	author, top-60 batches 8-10 (doi 10.5281/zenodo.25708345 data), tier C
+8136	jedn	S	[jedn]^4-o-razowo
+8146	lau	C	key.tsv grade C; fits every use in these texts
+8500	en	C	key.tsv grade C; fits every use in these texts (also accepted in other batches)
+8509	·	C	key.tsv grade C; fits every use in these texts (also accepted in other batches)
+8656	przybyci	P	9258 po [przybyci]^8 u do Warszawy; 9257 opóźnienia w [przybyci]^8 u wojsk koalicyjnych; 9257 30-go stycznia [przyby]^6 wa ... komisja; 6470 przed [przybycie]m
+8675	zajmow	O	author, companion batches: next95 batch 2, next95 batch 5
+8707	wych	S	9285 linji kole-jo-[wych]^4 (kolejowych)
+8884	:	C	key.tsv grade C; fits every use in these texts (also accepted in other batches)
+8952	zachodni	O	author, companion batches: next95 batch 5
+9094	liwe	O	author, companion batches: next95 batch 5
+9126	ego	S	bez uprzedni^6-[ego] porozumienia
+9358	kole(j)	P	9285 co do linji [kole]-jo-[8707]^4 (kolejowych); 9285 part 2 należący do linji [kole]-[jow]^3-ych (two separate places)
+9528	że	O	author, top-60 batches 8-10 (doi 10.5281/zenodo.25708345 data), tier 9S
+9664	to	P	9285 te-ry-[to]-r-iu-m (terytorjum); 9259 "pour [to]us les"; 6582 mogłoby [to] być; 6404 się [to] drogą porozumienia; 6845 na [to] miejsce; 6747 jeżeli ... [to] z jakiej
+9667	m	C	key.tsv grade C; fits every use in these texts (also accepted in other batches)
+9788	skutek	C	key.tsv grade C; fits every use in these texts
+9869	go	O	author, companion batches: next95 batch 13
+9887	winien	P	6667 pułk ... [winien] być jak najprędzej; 6392 [winien] nadejść co prędzej; 6324 rząd rumuński sam [winien] dołożyć starań; 9257 ich [winien] być jednorazowo
+9901	oficersk	C	key.tsv grade C; fits every use in these texts
+9903	Malbork	S	9285 linji [Malbork] (Marienburg)
+9915	leż	P	6400 armji ukraińskiej [leż]y w naszych interesach; 6438 wystąpienie [leż]y w; 6363 konwencji obronnej [leż]y w; 6797 w naszym interesie [leż]y utrzymanie; 9285 [leż]ących na terytorjum
+9942	zb	P	9285 nie-[zb]-ę-dn-e; ocr9275/126 [zb] ę [dn] (same spelling)
