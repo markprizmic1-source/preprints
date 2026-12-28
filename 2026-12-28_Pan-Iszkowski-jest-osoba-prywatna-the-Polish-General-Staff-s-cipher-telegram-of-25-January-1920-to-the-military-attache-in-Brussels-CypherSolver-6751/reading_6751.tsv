@@ -1,0 +1,29 @@
+units	word	status	why
+1a	Na	exact	
+1b	tamt.	exact	
+1c	nr	exact	
+2	[9]	conjecture	8819 is one digit; 8 possible
+4	Pan	exact	
+5-8	Iszkowski	exact	
+9	jest	exact	
+10-12	osobą	supported	9045 osob
+13-14	prywatną	supported	9706; also 6397 osoba prywatna
+16	w	exact	
+17-20	żadnym	supported	9667 m
+21-22	stosunku	exact	
+23	do	exact	
+24	attaché	exact	
+25	nie	exact	
+26-27	stoi	exact	
+29	Trzymać	supported	7877; 6400 cut to trzy, 7009
+30	się	supported	0978
+31	ściśle	supported	7035; 6377 podać ścisłe i wyczerpujące informacje; dokładnie has its own unit, 4410 (6378, 6439)
+32-36	za[świadcz]enia	conjecture	3442, 7 letters; zawiadomi- has its own unit, 0383, and 6105 is not o
+37-40	wydanego	supported	3957, 4 letters; 6750 komisja ... wyda-ła <0942>ę, iż
+41	[panu]	conjecture	6105; 6668 je wysłan(o) <6105> 12 września excludes o; już also fits
+42-46	Iszkow[skiemu]	supported	i-szko-w-<2129>; the ending is open
+47	pod	supported	2551; OCR row 9370 <2551> Warszaw(ą)
+48	tutejsz.	exact	
+50	nr	exact	
+51-54	Ew/1	supported	
+55-59	[file number]/II	unread	

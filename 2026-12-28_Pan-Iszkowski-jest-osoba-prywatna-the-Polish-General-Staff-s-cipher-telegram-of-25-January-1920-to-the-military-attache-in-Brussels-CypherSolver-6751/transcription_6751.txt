@@ -1,0 +1,7 @@
+# CypherSolver 6751. CAW-WBH I.301.8.652, part 1. Four-figure groups; the first (3195) is the indicator.
+# Typed office copy, PDF p. 115 (lower-case o typed for zero, l for one). A blotted Hughes strip with the same text is pasted at the foot of the sheet.
+# Clear preamble: "Bruxelles. Attache militaire polonais." "NaczDow. Ew/1 No.3173/II z dnia 25 stycznia 1920". Dispatch number 003337.
+3195
+7702 3314 2846 0634 6321 3534 9781 2251 3198 4795 3582 8771 4876 8771 7038 9221 3197 9760 6817 4668
+5198 1203 7366 3029 8098 8858 1121 0090 8388 7483 8725 9353 2990 1386 2496 7068 2458 1669 3581 1886
+6175 0717 4515 4565 5080 0104 0551 9555 8676 1647 6867 7724 9005 2568 8471 1930 2194 6062 6114

@@ -1,0 +1,12 @@
+unit	value	basis	evidence
+7877	trzymać	other telegrams	6400 6716 (7877+sign for 4 letters) = 3 (trzy); 7009 trzymać się rozkazu
+9706	prywatn-	other telegrams	6397 tylko jako osoba prywatna
+9045	osob- (the code has another, 7865)	context	osob-ą prywatn-ą; 6397 has 7865 osob-a prywatn-a
+7035	ściśl-/ścisł-	other telegrams	6377 podać ścisłe i wyczerpujące informacje; the near synonym dokładnie has unit 4410
+3957	entry beginning wyda-	other telegrams	6750 komisja ... wyda-ła opinję, iż (0942 opinj-: 6478 nieprzychylnej opinji)
+2551	pod (the code has another, 5687)	weak	one machine-read row of the CypherSolver audit: pod Warszaw(ą)
+2129	an adjective ending of the name	context	Iszkow-; which case is open
+8819	one digit, 9 or 8	conjecture	6267, 6420, 6496, 6516, 7024, 7168: nearly always a figure in a number or date
+3442	świadcz- (seven letters used)	conjecture	za-7 letters-enia
+6105	panu	conjecture	6668 wysłan- 6105 12 września; 6751 wydanego 6105 Iszkow-
+7901	20	conjecture	one machine-read row of the CypherSolver audit: 19-20-go r.

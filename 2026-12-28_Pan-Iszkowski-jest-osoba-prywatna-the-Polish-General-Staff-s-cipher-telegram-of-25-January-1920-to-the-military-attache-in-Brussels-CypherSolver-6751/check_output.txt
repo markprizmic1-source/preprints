@@ -1,0 +1,42 @@
+groups after the indicator: 59
+digit order 2138956074: score 107.6, margin 98.7, best of 10 shuffled controls -44.2 (difference 151.8)
+units by grade in the published key: {'B': 28, 'no value': 12, 'A': 14, 'C': 5} | A or B: 42 of 59 = 71.2%
+key output: na tamt. nr <8819> . pan is z kow ski jest <9045> ^4 ą <9706> ą , w żaden ^3 ny m stosunk u do attaché nie sto i . <7877> się <7035> za <3442> ^7 en ia <3957> ^4 neg o <6105> i szk ^4 w <2129> <2551> tutejsz . nr e w 1 -go <7901> <1482> 1 / 2
+new 7877 = trzymać | published: none C | other telegrams
+new 9706 = prywatn- | published: none C | other telegrams
+new 9045 = osob- (the code has another, 7865) | published: none - | context
+new 7035 = ściśl-/ścisł- | published: none C | other telegrams
+new 3957 = entry beginning wyda- | published: none C | other telegrams
+new 2551 = pod (the code has another, 5687) | published: none - | weak
+new 2129 = an adjective ending of the name | published: none - | context
+new 8819 = one digit, 9 or 8 | published: none C | conjecture
+new 3442 = świadcz- (seven letters used) | published: none - | conjecture
+new 6105 = panu | published: none C | conjecture
+new 7901 = 20 | published: none - | conjecture
+   7877 in 6400 : ch i <0897> <6716> <5592> [7877] ^4 ) <1317> <2867>
+   7877 in 7009 : a s mi r now [7877] się rozkaz u ny
+   9706 in 6397 : jak o <7865> ^4 a [9706] a a <9664> według
+   7035 in 6377 : podać [7035] i wy <6530> ując
+   3957 in 6750 : komisja do spraw rumun <4696> [3957] ^4 ła <0942> ę
+   0942 in 6478 : wypad ku <9308> nie j [0942] i , poczyni ć
+   0942 in 6750 : rumun <4696> <3957> ^4 ła [0942] ę , iż w
+   6105 in 6668 : y i <6882> je wysłan [6105] 12 września <7366> em
+   8819 in 6258 : na tam . nr 65 [8819] z 1 październik .
+   8819 in 6267 : wyjeżdża m do ryga [8819] bm a . należy
+   8819 in 6290 : depesz ch nr <6226> <5410> [8819] z nr listopad ,
+   8819 in 6420 : instrukc <9612> nr <3527> 12 [8819] / 2 z dnia
+   8819 in 6449 : <5993> ^3 ji i z [8819] · <5755> proszę się
+   8819 in 6496 : tutejsz y nr <4968> 15 [8819] / 2 , kiedy
+   8819 in 6516 : ją 4 , 6 , [8819] , <4421> i 14
+   8819 in 6551 :  [8819] <4359> . oile poselstwo
+   8819 in 6653 : z nr lipca nr <3081> [8819] . <?205> zawart e
+   8819 in 6831 : na <6133> ^4 . nr [8819] <1701> z 2 mar
+   8819 in 7009 : <9383> <0793> / 2 z [8819] <6398> , <7434> ając
+   8819 in 7024 : uzupełnieniu tutejsz . nr 58 [8819] / 2 ma kapitan
+   8819 in 7168 : depesz nr 15 <7821> z [8819] lipca od sło ^5
+   4410 in 6378 : <9613> <3296> iego . podać [4410] szczegóły i donieść spraw
+   4410 in 6439 : . fo s sa proszę [4410] <03?1> ić na grunt
+words, published key alone: 14 more, 14 of 28 = 50.0%
+words, + sister telegrams or elimination: 10 more, 24 of 28 = 85.7%
+words, + conjecture: 3 more, 27 of 28 = 96.4%
+words unread: 1
