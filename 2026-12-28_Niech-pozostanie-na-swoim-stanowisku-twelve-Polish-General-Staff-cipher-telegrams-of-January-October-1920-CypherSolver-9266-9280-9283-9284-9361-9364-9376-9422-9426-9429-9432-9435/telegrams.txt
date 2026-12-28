@@ -1,0 +1,195 @@
+# Twelve Polish General Staff telegrams of January-October 1920 in Kod St I, transcribed from the official WBH scans of CAW-WBH I.301.8.640 and 652 (part and PDF page).
+# Each sheet was read by eye from contrast-enhanced crops and checked against an independent machine reading (tesseract); disagreements were settled on the image.
+# Block header: [number | file and page | to | date | register, notes].
+# Groups: as on the sheet. The first group is the indicator and is dropped (four-figure telegrams of January-March 1920 too).
+# seg LABEL ORDER A B: units of this key segment = groups[A:B] (0-based, group 0 = indicator; B '-' = to the end), joined and cut into fours,
+#   then each digit d replaced by ORDER[d]. A group of one repeated digit (33333, 88888; 6666, 7777, 8888, 4444, 0000) marks a change of key and is left out.
+# words LABEL: the reading, one token per code unit; '+' joins the units of one word; X = unit with no value counted here.
+
+[9426 | 640/3:86 | Morstin, Paris | 4 Oct 1920 | 46132 / Sz 45464/II | grp 15 (51236): 3 typed over 8, settled by the code (9374 od)]
+40633 91413 08568 32159 46738 64185 87447 63462 65553
+04653 61704 39261 72589 10363 51236 07253 98487 44638
+16750 89567 27162 27062 72863 79977 27517 91022 49080
+54770 21353 89139 14861 45148 49271 63387 00258 70859
+68728 10448 00915 92508 09587 01825 39123 34885 14002
+77304 48825 44525 36074 10205 76206 94908 44120 95430
+09910 38017 07748 55821 24386 12510 19549 11901 73852
+02124 72662 76853 09705 82572 79696 59517 66812 81021
+00785 90941 49463 74797 41396
+seg 9426 7289053416 1 -
+words 9426: dnia 29 września nr 31+7+/+a zawiadomi+ć ściśl od marszał+ka fo+cha iż od+wołan+ie w obecn+ej chwi+li generała h+en+ry+sa może dać jak+naj+X+e wynik+i i X się na stosunk+ach polsk+^5+o+francusk+ich . uważ+^4+am że oile generał h+en+rys ma być od+woła+ny , to niech pozosta+nie na swoi stanowisk+u w polsc · X jeszcze conajmniej do koń+ca operac+i wojenn+ch w który+ch X+e żyw+y udział X
+
+[9429 | 640/3:95 | Rome, London, Bern, Belgrade, Brussels, Budapest, Bucharest, Copenhagen, Stockholm, Vienna | 3 Jan 1920 | Ew/1 21800/II | 4-digit]
+1148 3383 9661 7709 3330 6509 6399 9681 0927
+5780 8775 5818 1446 0501 7728 3976 0120
+seg 9429 0689413752 1 -
+words 9429: X będzie ratyfik+any 6 styczn+ia , jak donosić+^6 misja wojskow w Paryż+u
+
+[9280 | 652/2:69,70 | Budapest | 13 Mar 1920 | Ew/3 8594/II | 4-digit, typed sheet and Hughes tape]
+3542 8254 3941 4878 4689 3931 1552 5388 3572
+0208 4623 9870 8481 4604 0244 6090 4241 0716
+0191 0559 3917 1395 4800 2903 9390 0090 5515
+5846 7868 3825 8098 0309 6602 9795 9971 9765
+3181 3556 1200 2648 5434 8800 3801 5613 4813
+5219
+seg 9280 8450327196 1 -
+words 9280: na tam+t . nr 1+20 X z dnia 4 mar . podporucznik czerwon+ski jest es+e+X+^3 i X+X+em . u+woln+ić go tylko w tym wypad+ku o ile może być dostarcz+ony do granic+y polskiej
+
+[9284 | 652/1:63,64 | Rozwadowski, Paris | 9 Jan 1920 | Ew/7 1062/II | 4-digit, typed sheet and Hughes tape]
+2485 0672 5715 1053 0534 9675 3572 6041 4543
+4502 7165 6867 3854 3931 8152 5883 0906 5580
+8648 9884 7614 3242 7524 4053 0119 7255 6072
+2931 6602 0217 6846 5252 7625 3508 7274 8393
+seg 9284 5431679280 1 -
+words 9284: wobec nie+jasn+ej red+ji depesz+y posel o wyjeżdża+^7+ie generała bar+ano+w+ski podać nie+zw+ło+cz+nie dokład+na dat+ę je+go wyjazd+u z X ·
+
+[9422 | 640/3:60 | Sevastopol, Bucharest | 15 Oct 1920 | 47535 / Sz 43942/II]
+50739 41492 19625 03012 01807 43344 35182 16467 82056
+01664 14006 10044 64053 79264 43132 41729 59064 31502
+75839 94417 02065 10322 23483 76677 01843 53156 72563
+67154 46962 56995 06861 90179 36792 06102 10908 19940
+75241 93376 71634 50904 18574 95965 33224 82503 69917
+83928 90078 69329 93465 90025 63871 24688 63532 82938
+69558 87368 73342 44388 93695 79970 13766 79776 77073
+63560 33769 60606 08187 95171 42302 39769 11603 54223
+25153 08426 85269 71188 69193 45514 33333 57156 39196
+66705 09324 79662 11264 25454 15996 56651 38831 62241
+71319 31229 26579 48237 81722 90237 05716 75093 53228
+95705 21358 78356 78710 58186 62210 22694 44450 08553
+53195 42137 92168 94769 80707 93725 79740 10940 20414
+10945 76008 09355 84342 58109 71726 43371 37995 79750
+71917 14623 04506 96358 76692 19752 07710 97536 61857
+63427 89851 40065 91399 70615 47720 74355 27901 70034
+81791 78771 97039 03884 88888 20637 56891 97584 48733
+23491 79087 41902 77245 23190 18542 82664 46225 14698
+54392 40556 66407 68291 46140 24227 75037 09911 92551
+45821 38852 69452 96031 14918 44279 74877 75084 02906
+73074 22856 40360 51051 33399 74030 29918 90869 57256
+29309 61374
+seg 9422.0 0813946527 1 78
+words 9422.0: komunik+^7+uje się wiadomości posiada+n przez naczdow co do skład+u nowo+utworzon+ej 27 września 6 armj sowiec+skie+j celem wy+korzy+stan+ia oraz uzupełnien+ia . sztab zasadnicz+y kre+^3+mien+^4+cz+u+g , sztab ar+mi polow+y X+ir+o+w+ka . w skład+^5 ar+mi wchodz+ą 15+-go 52 · 51+-go 1 . dywizja , ło+te+w+ka dywizj oraz X 3+-go armj+^3 wraz z X brygad+^6+ą i 46 X X fr+e+t+um
+seg 9422.1 5381062947 79 148
+words 9422.1: X 51 szlak+^4+ge+n+do+r+f , 52 d+u+d+c+zan+y , 15 i ł+ot+ewsk+ej be+r+is+ław+e , pierwsz+ej bolszewick+^5+aj+a aleksander+^8+row+ka . oprócz te+go sztab pol+ow 2 armj konn+ej w bolszewicy+^5+oj pak+row+sko+j , ^3+X w Nikopol+ie . X+^5+po+lo+X 1+3 ar+mi na po+ło+X+^3 X+a . X+ti+X
+seg 9422.2 9714832056 149 -
+words 9422.2: radjo+stacj+e bolszewick+ie poszczególnych armj otrzymał+y roz+kaza+^3 energiczn+ej prac+y X+owej depesz+^5 nieprzyjacielski+ch na swoj+y+m front . 6 armja zajmu+e na fr+jon+cie w+ran+gl+a odcinek dniepr+u od ujścia do r+ei+jon+u Nikopol+ia
+
+[9432 | 640/3:105,106,107 | Borowski (Danzig) and 18 posts | 7 Jun 1920 | 23510 / Sz 22686/II | 4-digit; p. 107 followed, p. 105 has 7264 after 4501 and 6328 twice]
+1124 2282 8952 6875 0389 7328 0977 1859 2284
+6531 3017 7017 7840 3244 9041 7161 0098 2928
+1655 3173 6744 7131 3514 7382 9188 9504 5954
+1172 2737 7264 2749 2198 7065 4414 4188 5181
+1380 8445 1081 8813 8979 7595 9983 0109 6620
+7772 4310 4687 3416 5391 3287 2443 5763 3566
+0539 3511 9370 8205 9167 0179 6641 3297 6848
+2284 6702 6049 3932 7343 5391 0233 5818 3507
+6471 0615 8828 9138 8595 4501 7264 8611 6068
+1679 4016 4241 0806 4693 4975 0539 6666 3670
+6454 3771 8089 7033 4244 9279 5822 3994 7325
+9655 3342 7830 4901 6353 4241 2591 8011 8969
+3138 4812 2663 5639 9963 9882 8132 8871 6387
+9413 5852 3861 0494 0652 1584 8225 1488 8614
+5003 1753 9515 9676 2205 2691 9771 1537 6394
+7670 7841 1364 3994 6960 2663 4652 4794 1351
+5113 8113 9280 7025 6509 5435 8301 2732 8888
+8732 2406 6390 3353 5323 2523 4765 0653 6398
+4371 6310 1670 0802 2602 4155 2542 6121 5731
+6145 0161 4625 9446 1935 7126 7741 1084 6328
+1307 2927 7553 1712 7504 1577 6346 7592 9498
+seg 9432.0 9145670823 1 88
+words 9432.0: 2+6 , na front między dźwin - jezior+em na+rocz a Prypeć · , oddziały nasze przeszły do energiczn+ej kontrofensyw · . atakow+X za+cię+ty+X X , po ciężk+ich wal+ka+ch zaję+liś+my linj+je : X+^3+ja - pe+reb+^3+rod+^3+je - o+si+no+gor+od+ok - do+k+szy+ce - gór+ny bie+g berezyn . nieprzyjaciel poniós+ł cię+ż+kie strat+y . me+d+X+^3
+seg 9432.1 9148607352 89 152
+words 9432.1: 12 . 18 . i 53 , dywizj+e sowiec+^5+ckie - rozbit+e . dalsz akcja w toku . na ukraiń+ie konn+a armja bud+ie+n+neg+o , po nie+udan+ej akcj+ji i poniós+ł+szy znaczne strat+y , wycof+^7+e się na X od X i Skw+ir+y . u+ran+ia
+seg 9432.2 5928417063 153 -
+words 9432.2: treśc komunikat+ów należy z+użyt+kow+ać przy prosto+wa+nia+ch fałszyw+ych inform+i X zmien+iw+szy już zupełnie red+je depesz+y celem unikn+i+ęcia kompromit+ji szyfr+u X
+
+[9435 | 640/3:118,119,120,121,122 | Borowski (Danzig) and 18 posts | 11 Jun 1920 | 23549 | 4-digit; three groups struck out after 4444]
+1165 4513 6795 1794 6759 1466 8904 6828 7533
+1280 4899 2473 8524 4773 4064 5459 8200 9464
+6002 1814 4969 3899 5448 7382 5634 5593 0862
+9263 4052 1864 5233 0748 6118 5239 8217 4761
+7040 6040 1042 5593 1577 5006 1280 7369 9821
+9327 2682 2633 9681 1099 8253 5224 4001 6485
+8799 5368 3038 9959 2635 1011 6897 6701 0898
+8285 8264 4152 0726 0262 8555 9282 2532 2886
+6608 4153 7369 6446 5858 5554 2639 3493 2418
+2043 5716 7139 2451 7228 1149 1657 3182 8848
+3576 0693 3785 2728 1027 6666 4663 7632 2263
+8153 9495 7044 6373 6781 0832 2004 2233 6309
+5754 7074 1943 1538 8858 4545 9096 6338 0156
+3957 6254 9147 7834 2198 8064 2250 8484 9033
+5021 8662 4766 8860 2698 9145 9115 2538 8561
+6859 1029 5404 8522 3435 4880 6370 8157 4786
+6373 4428 0757 9270 1138 4991 8475 5653 4663
+1730 9479 9044 5659 7777 7757 3248 1459 8877
+6849 1888 0992 6708 5950 8375 4698 0901 2752
+0638 0551 4491 6105 0948 7561 0147 5960 3570
+9418 4473 7533 0372 5323 7689 2001 2635 2430
+6861 5481 8636 5731 6009 4444 4491 9867 6711
+4108 3081 3615 5708 9463 8851 2611 8694 8040
+6525 6349 3579 8851 0610 7622 6285 9396 2997
+6657 6527 3855 8851 6045 4520 3007 5359 3719
+5192 4642 4594 0937 0528 4982 5150 7851 6177
+4317 0157 2230 6504 5896 1025 7932 2578 2515
+6855 8650 2310 3483 5787 8165 2169 3304 4024
+8321 5444 3836 4588 4676 2200 8149 9436 5660
+4808
+seg 9435.0 7906348512 1 95
+words 9435.0: nasza kontrofensyw na front między dźwin · a berezyn · postęp+uje naprzód . oddziały nasze zaję+ły linj+ję po+w+ja+ty - ge+r+ma+no+icze - Łuż+^3+ki - p+liś+sa - gór+na berezyn i X+ją się do kra+n+co+w+j linji X+L+y . bolszewicy po+nos+zą ciężk+ie strat+y w zabi+tych i rannych i zmusza+en+i do po+śpieszn+ego od+wro+tu trac+^4+ą jeńców , magazyn+y i tabor+y . ura+nia
+seg 9435.1 5928417063 96 157
+words 9435.1: na ukraiń+ie 4 · dywizj+e armj+i konn+ej bud+ie+n+n+go , po uprzedni+^6+nim kilko+dniow+y+m atak przeważając+ch sił bolszewick+ich , zdo+ła+ło X się przez nasz front na odcinku po+h+reb+^3+y+szcz+e - X i działa+ją w kierunku na Żytomierz . X+X
+seg 9435.2 2179058346 158 194
+words 9435.2: nadto , po za+cię+tych wal+ka+ch , bolszewicy przekrocz+a dniepr pod gor+nos+ta+j+polem i atak+ują w X+u iw+an+ko+wa . h+X+li+op+e
+seg 9435.3 8127509643 195 -
+words 9435.3: armja nasza X+a przerzuc+enie+m rezerw na północ , za+groż+^3+żo+na na tył+ach , będzie prze+grup+owa+na celem X+^6+nia front+u . s+formow+anie je+j w r+ej+jon+ie Żytomierz+a – X · i Koziatyn+a da możność X+ę+cia w najbliż+szy+m czas+ie skuteczn+ej kontr+^5+akcj+i
+
+[9376 | 640/5:46,47,48 | Borowski (Danzig) and other posts | 23 Jul 1920 | 30886 / Sz 31179/II | 4-digit; two typed copies and a Hughes tape; 151-98]
+1190 9454 4917 0950 9312 7956 9607 9883 2147
+5037 9642 4508 5612 7544 8067 2731 6528 4094
+3824 6246 8048 1479 2848 9464 3933 2292 8084
+3054 7595 9226 2011 1664 4902 0045 3034 9004
+3600 7973 7349 0723 2680 3628 3918 9171 0514
+6627 6886 8719 1477 6797 5738 8060 8380 0717
+8316 5924 0765 9180 6770 0000 6681 2011 0596
+7091 5990 8507 5287 6033 8560 3095 2339 6253
+2652 0725 7621 9121 2314 9649 1043 0139 7292
+6449 3824 7235 2294 8253 7072 4014 6839 4406
+2318 7189 9061 9423 5685 5954 1424 7361 9719
+5790 8017 6229 8850 1914 0922 7633 1557 5903
+2094 2721 8003 4468 2470 1196 4357 0336 2262
+4014 8572 2797 7146 0240 3716 6609 0238 9484
+1182 6448 6459 9290 5706 7706 1584 6853 0744
+4434 9087 8152 0122 4954 6608 0988 5340 5790
+8433 6551 2302 9802 0465 8193 3630 2000 0862
+7795 8337 5706 5468 6093
+seg 9376.0 7021859634 1 59
+words 9376.0: za+cię+te ataki bolszewik+ów w r+ej+onie+^4 Podwołoczyska odparto . naogół na zbrucz+u spokój . bolszewicy zaję+li Krzemieniec . zarząd+z+ono kontr+^5+akcj+ę w kierunku na Dubn . linja styr+u znajd+uje się w naszym posiada+niu do mu+l+czy+c . im+pe+r+iu+m
+seg 9376.1 9126834507 60 -
+words 9376.1: na północ od te+j X+i tocz+ą się wal+ki , na polesiu ciężk+ie wa+l+i w rej+^3+jon+ie X . na szcz+arze naogół bez zmien+y . zarząd+z+ono X+^5+ak+cję w kierunku n+a grodn . ataki X nowo+siół+ł+X odpar+to . na niem+kod+a spokój . generał hall+e+r X podał się do dymis+ji . szef+em sztab+u generalnego zosta+ł X rozwa+^5+do+w+sk . 22 lipca wysłan propozycj rozejm+ow+ą do sowiec+ów
+
+[9283 | 652/1:58,59 | Polish military mission, Paris | 3 Jan 1920 | Ew/2 624/II | 4-digit, typed sheet and tape]
+2458 8881 3201 3130 8245 5032 4169 5077 6962
+4975 1499 7319 9229 7632 4562 5627 3650 9424
+6097 1174 6493 6669 8983 5541 5098 0061 6869
+3273 7998 2898 0484 2118 4707 7885 4355 5592
+1178 1632 6814 2710 6909 5994 4062 3946 1118
+6252 0289 6731 6489 5666
+seg 9283 9280543167 1 -
+words 9283: X konieczn+ości wydan+a potrzebn+ych zarząd+ze+n co_do okupac+ji od+st+ą+pio+ny+ch pol+ść+e teren+ów , prosi się o doniosł+^4+e+sien+^4+ie naj+później 5 . stycz czy X X ratyfikac+ja traktat nastąpi 6+-go stycznia
+
+[9361 | 640/5:32 | Rozwadowski, Paris | 19 Jul 1920 | 29617 / Sz 30465/II | 4-digit; 15-8]
+4085 7428 5943 1436 3795 1659 3435 6864 7720
+0471 9632 2665 6115 6027 0334 7875
+seg 9361 9546713028 1 -
+words 9361: nadesła+^7+ć tekst umow+y rozbro+je+nia niemiec w pełn+y+m X
+
+[9364 | 640/5:68 | Bucharest | 28 Jul 1920 | 32380a / Sz 31793/II | 4-digit; crossed out on the sheet; 11-7]
+5676 1283 6350 7793 7392 8967 9829 6914 3542
+4649 2596
+seg 9364 1705983246 1 -
+words 9364: tamt+j+szy nr 15+24 z X lipca powtórzyć
+
+[9266 | 652/2:25 | Karnicki, Jekaterinodar via Constantinople | 15 Feb 1920 | Ew/5 6244/II | 4-digit; 12-8]
+3065 0485 1559 3105 9782 5596 8980 1124 1740
+0803 7161 9860 8323
+seg 9266 9742031685 1 -
+words 9266: porucznik mi+cha+l+ski z instrukc+ją wyjeżdża 13+-go lutego

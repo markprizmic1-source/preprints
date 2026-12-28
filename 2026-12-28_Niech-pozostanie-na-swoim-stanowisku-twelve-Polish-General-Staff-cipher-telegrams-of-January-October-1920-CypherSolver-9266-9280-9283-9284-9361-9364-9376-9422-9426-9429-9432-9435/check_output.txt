@@ -1,0 +1,156 @@
+Kod St I, twelve telegrams: recount at /home/claude/cs/targets/kodst1920
+
+== 9426 (640/3:86, to Morstin, Paris, 4 Oct 1920), units from group 1 to end
+   fit.py: order 7289053416 = stated, margin 159.7, 240.1 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 61; 2000 random orders max 25, reaching real 0
+   units 95: key 60, others 19, new 9, one-place 0: read 88 (92.6%), without one-place 88 (92.6%); conjecture 2, open 5
+   words 56: read 49 (87.5%), without one-place 49, from the key alone 27
+   [dnia] [29] września nr 31+7+/+a zawiadomi+ć ściśl od marszał+ka fo+cha iż od+wołan+ie w obecn+ej chwi+li generała h+en+ry+sa może dać jak+naj+<..>+e wynik+i i <..> się na stosunk+ach polsk+^5+o+francusk+ich . uważ+^4+am że oile generał h+en+rys ma być od+woła+ny , to niech pozosta+nie na swoi stanowisk+u w polsc · <..> jeszcze conajmniej do koń+ca operac+i wojenn+ch w który+ch <..>+e żyw+y udział <..>
+
+== 9429 (640/3:95, to Rome, London, Bern, Belgrade, Brussels, Budapest, Bucharest, Copenhagen, Stockholm, Vienna, 3 Jan 1920), units from group 1 to end
+   fit.py: order 0689413752 = stated, margin 9.8, 9.8 above best shuffle: below the acceptance rule
+   key A/B hits: real order 9; 2000 random orders max 7, reaching real 0
+   units 16: key 9, others 5, new 1, one-place 0: read 15 (93.8%), without one-place 15 (93.8%); conjecture 0, open 1
+   words 11: read 10 (90.9%), without one-place 10, from the key alone 4
+   <..> będzie ratyfik+any 6 styczn+ia , jak donosić+^6 misja wojskow w Paryż+u
+
+== 9280 (652/2:69,70, to Budapest, 13 Mar 1920), units from group 1 to end
+   fit.py: order 8450327196 = stated, margin 61.8, 89.0 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 29; 2000 random orders max 16, reaching real 0
+   units 45: key 29, others 9, new 2, one-place 1: read 41 (91.1%), without one-place 40 (88.9%); conjecture 0, open 4
+   words 29: read 26 (89.7%), without one-place 25, from the key alone 16
+   na tam+t . nr 1+20 <..> z dnia 4 mar . podporucznik czerwon+ski jest es+e+<..>+^3 i <..>+<..>+em . u+woln+ić go tylko w tym wypad+ku o ile może być dostarcz+ony do granic+y polskiej
+
+== 9284 (652/1:63,64, to Rozwadowski, Paris, 9 Jan 1920), units from group 1 to end
+   fit.py: order 5431679280 = stated, margin 65.8, 82.9 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 28; 2000 random orders max 13, reaching real 0
+   units 35: key 27, others 5, new 2, one-place 0: read 34 (97.1%), without one-place 34 (97.1%); conjecture 0, open 1
+   words 17: read 16 (94.1%), without one-place 16, from the key alone 12
+   wobec nie+jasn+ej red+ji depesz+y posel o wyjeżdża+^7+ie generała bar+ano+w+ski podać nie+zw+ło+cz+nie dokład+na dat+ę je+go wyjazd+u z <..> ·
+
+== 9422.0 (640/3:60, to Sevastopol, Bucharest, 15 Oct 1920), units from group 1 to 78
+   fit.py: order 0813946527 = stated, margin 175.4, 267.1 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 71; 2000 random orders max 24, reaching real 0
+   units 96: key 70, others 8, new 9, one-place 3: read 90 (93.8%), without one-place 87 (90.6%); conjecture 1, open 5
+   words 50: read 44 (88.0%), without one-place 42, from the key alone 27
+   komunik+^7+uje się wiadomości posiada+n przez naczdow co do skład+u nowo+utworzon+ej 27 września 6 armj sowiec+skie+j celem wy+korzy+stan+ia oraz [uzupełnien]+ia . sztab zasadnicz+y kre (^3)+^3+mien (^4)+^4+cz+u+g , sztab ar+mi polow+y <..>+ir+o+w+ka . w skład (^5)+^5 ar+mi wchodz+ą 15+-go 52 · 51+-go 1 . dywizja , ło+te+w+ka dywizj oraz <..> 3+-go armj+^3 wraz z <..> brygad+^6+ą i 46 <..> <..> fr+e+t+um
+
+== 9422.1 (640/3:60, to Sevastopol, Bucharest, 15 Oct 1920), units from group 79 to 148
+   fit.py: order 5381062947 = stated, margin 131.6, 208.0 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 55; 2000 random orders max 23, reaching real 0
+   units 86: key 53, others 9, new 13, one-place 2: read 77 (89.5%), without one-place 75 (87.2%); conjecture 1, open 8
+   words 32: read 25 (78.1%), without one-place 23, from the key alone 10
+   <..> 51 szlak+^4+ge+n+do+r+f , 52 d+u+d+c+zan+y , 15 i ł+ot+ewsk(i)+ej be+r+is+ław+e , pierwsz+ej bolszewick+^5+aj+a aleksander (^8)+^8+row+ka . oprócz te+go sztab pol+ow 2 armj konn+ej w bolszewicy+^5+oj pak+row+sko+j , ^3+<..> w [Nikopol]+ie . <..>+^5+po+lo+<..> 1+3 ar+mi na po+ło+<..>+^3 <..>+a . <..>+ti+<..>
+
+== 9422.2 (640/3:60, to Sevastopol, Bucharest, 15 Oct 1920), units from group 149 to end
+   fit.py: order 9714832056 = stated, margin 82.6, 112.9 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 37; 2000 random orders max 16, reaching real 0
+   units 52: key 37, others 7, new 6, one-place 0: read 50 (96.2%), without one-place 50 (96.2%); conjecture 1, open 1
+   words 27: read 25 (92.6%), without one-place 25, from the key alone 13
+   radjo+stacj+e bolszewick+ie poszczególnych armj otrzymał+y roz+kaza+^3 energiczn+ej prac+y <..>+owej depesz(e)+^5 nieprzyjacielski+ch na swoj+y+m front . 6 armja zajmu+e na fr+jon+cie w+ran+gl+a odcinek dniepr+u od ujścia do r+ei+jon+u [Nikopol]+ia
+
+== 9432.0 (640/3:105,106,107, to Borowski (Danzig) and 18 posts, 7 Jun 1920), units from group 1 to 88
+   fit.py: order 9145670823 = stated, margin 150.6, 203.8 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 61; 2000 random orders max 25, reaching real 0
+   units 87: key 60, others 17, new 4, one-place 1: read 82 (94.3%), without one-place 81 (93.1%); conjecture 0, open 5
+   words 35: read 30 (85.7%), without one-place 29, from the key alone 16
+   2+6 , na front między dźwin - jezior+em na+rocz a Prypeć · , oddziały nasze przeszły do energiczn+ej kontrofensyw · . atakow+<..> za+cię+ty+<..> <..> , po ciężk+ich wal+ka+ch zaję+liś+my linj+je : <..>+^3+ja - pe+reb (with ^3)+^3+rod (^3)+^3+je - o+si+no+gor+od+ok - do+k+szy+ce - gór+ny bie+g berezyn . nieprzyjaciel poniós+ł cię+ż+kie strat+y . me+d+<..>+^3
+
+== 9432.1 (640/3:105,106,107, to Borowski (Danzig) and 18 posts, 7 Jun 1920), units from group 89 to 152
+   fit.py: order 9148607352 = stated, margin 99.7, 146.7 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 52; 2000 random orders max 22, reaching real 0
+   units 63: key 51, others 7, new 1, one-place 2: read 61 (96.8%), without one-place 59 (93.7%); conjecture 0, open 2
+   words 32: read 30 (93.8%), without one-place 28, from the key alone 22
+   12 . 18 . i 53 , dywizj+e sowiec+^5+ckie - rozbit+e . dalsz akcja w toku . na ukraiń+ie konn+a armja bud+ie+n+neg+o , po nie+udan+ej akcj+ji i poniós+ł+szy znaczne strat+y , wycof+^7+e się na <..> od <..> i Skw+ir+y . u+ran+ia
+
+== 9432.2 (640/3:105,106,107, to Borowski (Danzig) and 18 posts, 7 Jun 1920), units from group 153 to end
+   fit.py: order 5928417063 = stated, margin 39.4, 54.3 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 24; 2000 random orders max 14, reaching real 0
+   units 36: key 24, others 4, new 5, one-place 1: read 34 (94.4%), without one-place 33 (91.7%); conjecture 0, open 2
+   words 19: read 17 (89.5%), without one-place 16, from the key alone 9
+   treśc komunikat+ów należy z+użyt+kow+ać przy prosto+wa+nia+ch fałszyw+ych inform+i <..> zmien+iw+szy już zupełnie red+je depesz+y celem unikn+i+ęcia kompromit+ji szyfr+u <..>
+
+== 9435.0 (640/3:118,119,120,121,122, to Borowski (Danzig) and 18 posts, 11 Jun 1920), units from group 1 to 95
+   fit.py: order 7906348512 = stated, margin 118.1, 233.8 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 68; 2000 random orders max 26, reaching real 0
+   units 94: key 66, others 16, new 6, one-place 4: read 92 (97.9%), without one-place 88 (93.6%); conjecture 0, open 2
+   words 46: read 44 (95.7%), without one-place 40, from the key alone 26
+   nasza kontrofensyw na front między dźwin · a berezyn · postęp+uje naprzód . oddziały nasze zaję+ły linj+ję po+w+ja+ty - ge+r+ma+no+icze - Łuż (^3)+^3+ki - p+liś+sa - gór+na berezyn i <..>+ją się do kra+n+co+w+j linji <..>+length sign+y . bolszewicy po+nos+zą ciężk+ie strat+y w zabi+tych i rannych i zmusza+en+i do po+śpieszn+ego od+wro+tu trac (^4)+^4+ą jeńców , magazyn+y i tabor+y . ura+nia
+
+== 9435.1 (640/3:118,119,120,121,122, to Borowski (Danzig) and 18 posts, 11 Jun 1920), units from group 96 to 157
+   fit.py: order 5928417063 = stated, margin 86.1, 145.6 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 47; 2000 random orders max 18, reaching real 0
+   units 61: key 47, others 5, new 4, one-place 0: read 56 (91.8%), without one-place 56 (91.8%); conjecture 1, open 4
+   words 31: read 27 (87.1%), without one-place 27, from the key alone 21
+   na ukraiń+ie 4 · dywizj+e armj+i konn+ej bud+ie+n+n+go , po uprzedni+^6+nim kilko+dniow+y+m atak przeważając+ch sił bolszewick+ich , zdo+ła+ło <..> się przez nasz front na odcinku po+h+reb (with ^3)+^3+y+szcz+e - <..> i działa+ją w kierunku na [Żytomierz] . <..>+<..>
+
+== 9435.2 (640/3:118,119,120,121,122, to Borowski (Danzig) and 18 posts, 11 Jun 1920), units from group 158 to 194
+   fit.py: order 2179058346 = stated, margin 41.4, 38.3 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 22; 2000 random orders max 11, reaching real 0
+   units 36: key 22, others 8, new 4, one-place 0: read 34 (94.4%), without one-place 34 (94.4%); conjecture 0, open 2
+   words 15: read 13 (86.7%), without one-place 13, from the key alone 6
+   nadto , po za+cię+tych wal+ka+ch , bolszewicy przekrocz/przekracz+a dniepr pod gor+nos+ta+j+polem i atak+ują w <..>+u iw+an+ko+wa . h+<..>+li+op+e
+
+== 9435.3 (640/3:118,119,120,121,122, to Borowski (Danzig) and 18 posts, 11 Jun 1920), units from group 195 to end
+   fit.py: order 8127509643 = stated, margin 102.5, 152.0 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 48; 2000 random orders max 22, reaching real 0
+   units 67: key 47, others 14, new 1, one-place 0: read 62 (92.5%), without one-place 62 (92.5%); conjecture 1, open 4
+   words 31: read 26 (83.9%), without one-place 26, from the key alone 15
+   armja nasza <..>+a przerzuc+enie+m rezerw na północ , za+groż+^3+żo+na na tył+ach , będzie prze+grup+owa+na celem <..>+^6+nia front+u . s+formow+anie je+j w r+ej+jon+ie [Żytomierz]+a – <..> · i Koziatyn+a da możność <..>+ę+cia w najbliż+szy+m czas+ie skuteczn+ej kontr+^5+akcj+i
+
+== 9376.0 (640/5:46,47,48, to Borowski (Danzig) and other posts, 23 Jul 1920), units from group 1 to 59
+   fit.py: order 7021859634 = stated, margin 99.7, 153.7 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 48; 2000 random orders max 20, reaching real 0
+   units 58: key 47, others 11, new 0, one-place 0: read 58 (100.0%), without one-place 58 (100.0%); conjecture 0, open 0
+   words 30: read 30 (100.0%), without one-place 30, from the key alone 20
+   za+cię+te ataki bolszewik+ów w r+ej+onie+^4 Podwołoczyska odparto . naogół na zbrucz+u spokój . bolszewicy zaję+li Krzemieniec . zarząd+z+ono kontr…+^5+akcj+ę w kierunku na Dubn(o) . linja styr+u znajd+uje się w naszym posiada+niu do mu+l+czy+c . im+pe+r+iu+m
+
+== 9376.1 (640/5:46,47,48, to Borowski (Danzig) and other posts, 23 Jul 1920), units from group 60 to end
+   fit.py: order 9126834507 = stated, margin 148.8, 227.0 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 69; 2000 random orders max 30, reaching real 0
+   units 98: key 69, others 16, new 4, one-place 2: read 91 (92.9%), without one-place 89 (90.8%); conjecture 0, open 7
+   words 53: read 46 (86.8%), without one-place 44, from the key alone 30
+   na północ od te+j <..>+i tocz+ą się wal+ki , na polesiu ciężk+ie wa+l+i w rej+^3+jon+ie <..> . na szcz+arze naogół bez zmien+y . zarząd+z+ono <..>+^5+ak+cję, cje w kierunku n+a grodn . ataki <..> nowo+siół+ł+<..> odpar+to . na niem+kod+a spokój . generał hall+e+r <..> podał się do dymis+ji . szef+em sztab+u generalnego zosta+ł <..> rozwa (^5)+^5+do+w+sk . 22 lipca wysłan propozycj rozejm+ow+ą do sowiec+ów
+
+== 9283 (652/1:58,59, to Polish military mission, Paris, 3 Jan 1920), units from group 1 to end
+   fit.py: order 9280543167 = stated, margin 61.6, 73.8 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 32; 2000 random orders max 21, reaching real 0
+   units 49: key 32, others 8, new 3, one-place 3: read 46 (93.9%), without one-place 43 (87.8%); conjecture 0, open 3
+   words 25: read 22 (88.0%), without one-place 19, from the key alone 12
+   <..> konieczn+ości wydan+a potrzebn+ych zarząd+ze+n co do okupac+ji od+st+ą+pio+ny+ch pol+ść+e teren+ów , prosi się o doniosł+^4+e+sien (^4)+^4+ie naj+później 5 . stycz czy <..> <..> ratyfikac+ja traktat nastąpi 6+-go stycznia
+
+== 9361 (640/5:32, to Rozwadowski, Paris, 19 Jul 1920), units from group 1 to end
+   fit.py: order 9546713028 = stated, margin 14.8, 6.0 above best shuffle: below the acceptance rule
+   key A/B hits: real order 11; 2000 random orders max 7, reaching real 0
+   units 15: key 11, others 1, new 2, one-place 0: read 14 (93.3%), without one-place 14 (93.3%); conjecture 0, open 1
+   words 8: read 7 (87.5%), without one-place 7, from the key alone 5
+   nadesła (^7)+^7+ć tekst umow+y rozbro+je+nia niemiec w pełn+y+m <..>
+
+== 9364 (640/5:68, to Bucharest, 28 Jul 1920), units from group 1 to end
+   fit.py: order 1705983246 = stated, margin 0.2, 0.7 above best shuffle: below the acceptance rule
+   key A/B hits: real order 6; 2000 random orders max 6, reaching real 2
+   units 10: key 6, others 2, new 1, one-place 0: read 9 (90.0%), without one-place 9 (90.0%); conjecture 0, open 1
+   words 7: read 6 (85.7%), without one-place 6, from the key alone 4
+   tamt+j+szy nr 15+24 z <..> lipca powtórzyć
+
+== 9266 (652/2:25, to Karnicki, Jekaterinodar via Constantinople, 15 Feb 1920), units from group 1 to end
+   fit.py: order 9742031685 = stated, margin 5.2, -1.1 above best shuffle: below the acceptance rule
+   key A/B hits: real order 11; 2000 random orders max 6, reaching real 0
+   units 12: key 11, others 0, new 1, one-place 0: read 12 (100.0%), without one-place 12 (100.0%); conjecture 0, open 0
+   words 7: read 7 (100.0%), without one-place 7, from the key alone 6
+   porucznik mi+cha+l+ski z instrukc+ją, ja wyjeżdża 13+-go lutego
+
+Per telegram: units, key, others, new, one-place, read (%), read without one-place (%), conj., open, words read (%)
+9426    95   60   19    9   0    88 (92.6%)    88 (92.6%)   2   5  49/56 (87.5%), without one-place 49 (87.5%), key alone 27
+9429    16    9    5    1   0    15 (93.8%)    15 (93.8%)   0   1  10/11 (90.9%), without one-place 10 (90.9%), key alone 4
+9280    45   29    9    2   1    41 (91.1%)    40 (88.9%)   0   4  26/29 (89.7%), without one-place 25 (86.2%), key alone 16
+9284    35   27    5    2   0    34 (97.1%)    34 (97.1%)   0   1  16/17 (94.1%), without one-place 16 (94.1%), key alone 12
+9422   234  160   24   28   5   217 (92.7%)   212 (90.6%)   3  14  94/109 (86.2%), without one-place 90 (82.6%), key alone 50
+9432   186  135   28   10   4   177 (95.2%)   173 (93.0%)   0   9  77/86 (89.5%), without one-place 73 (84.9%), key alone 47
+9435   258  182   43   15   4   244 (94.6%)   240 (93.0%)   2  12  110/123 (89.4%), without one-place 106 (86.2%), key alone 68
+9376   156  116   27    4   2   149 (95.5%)   147 (94.2%)   0   7  76/83 (91.6%), without one-place 74 (89.2%), key alone 50
+9283    49   32    8    3   3    46 (93.9%)    43 (87.8%)   0   3  22/25 (88.0%), without one-place 19 (76.0%), key alone 12
+9361    15   11    1    2   0    14 (93.3%)    14 (93.3%)   0   1  7/8 (87.5%), without one-place 7 (87.5%), key alone 5
+9364    10    6    2    1   0     9 (90.0%)     9 (90.0%)   0   1  6/7 (85.7%), without one-place 6 (85.7%), key alone 4
+9266    12   11    0    1   0    12 (100.0%)    12 (100.0%)   0   0  7/7 (100.0%), without one-place 7 (100.0%), key alone 6
+ALL   1111  778  171   78  19  1046 (94.1%)  1027 (92.4%)   7  58  500/561 (89.1%), without one-place 482 (85.9%), key alone 301
