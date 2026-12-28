@@ -1,0 +1,17 @@
+doc	pos	word	status	why
+7056	1	Na depeszę z	supported	6202: opens 10 verified telegrams, a date follows in 10/10, no z or dnia after it; 6678 spells "na depeszę z 14 września nr"
+7056	2	<3834>	unread, numeral	a day ≤26 (number slot in 4 verified places; 6566 caps it at 29); 21-23 if no homophone; published 6566 prints it [22]
+7056	3	[czerwca]	conjecture	6308 in the month slot; only other place OCR 9277 says nothing; 6398 is the better czerwca unit (7009, 7037), so 7056 may have a 9/2 slip (6093 vs 6023)
+7056	4	nr	exact	1690
+7056	5	<number>	unread, numeral	6164 (two-digit chunk) + 8837 (61-63 from 6663 "nr 58, [8861] [5818] [8837] i 64") + 2: Kościałkowski's own number, 5 digits
+7056	6	należy	exact	2838: 26 of 27 places read należy (+ należałoby in 6258)
+7056	7	<5803>e	unread	5803 + 6760 e: te, wspomniane, owe, podobne fit; te goes against how the key writes te (3 whole units); -sk/-ck adjectives excluded by spelling practice
+7056	8	transporty	exact	5982 transport + 7826 y
+7056	9	nadal	exact	1477
+7056	10	[kierować]	conjecture	2137: whole-word imperfective infinitive before do; kierować has no unit; no other usable place
+7056	11	do	exact	0894
+7056	12	Brześcia	supported	1724 (weak): 6498 "w centrum … od [1724]ia" (30 Jul), 6556 (27 Aug), OCR 9383 front line "Niemirów, północ [1724], …, Uhrynów …" (3 Aug) all fit Brześć; Kobryń fits 2 of 3
+7056	13	traktując	supported	9663 trakt: 4/4 places fit (6575.2, 6659, 6423, 6390 weak) + 1821 ując
+7056	14	je	exact	0049
+7056	15	jak	supported	6542: 6/6 places fit (6575.2, 6291.2, 7059.3, 6324, 6467)
+7056	16	własne	supported	5937: 5 verified + 13 OCR places fit; 7032's published reading prints [własne]

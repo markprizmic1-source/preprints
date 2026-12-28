@@ -1,0 +1,3 @@
+# cat|source|width|indicator|groups
+7056|640/4 p.54 (typed office copy)|4|1345|6191 0308 6093 5629 6568 9304 6552 1303 7390 6469 7231 4316 5844 1504 9328 5418 2660 5315 9982 6781 7204
+# group 6: first figure struck heavily (a 9 over another figure; 3 not excluded)

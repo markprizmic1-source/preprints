@@ -1,0 +1,32 @@
+7056: units in fit 20  best order 3298716540  score 19.9  margin 11.0  best of 10 shuffled 13.2  above 6.7  FAIL
+order as in the paper: True
+own units removed from the frame: same order True  margin 6.6  above best shuffled 2.7
+
+group unit value source
+6191 6202 Na depeszę z new
+0308 3834 <3834> -
+6093 6308 [czerwca] new
+5629 1690 nr key
+6568 6164 <6164> -
+9304 0837 <0837> -
+6552 6119 2 key
+1303 2838 należ key
+7390 5803 <5803> -
+6469 6760 e key
+7231 5982 transport key
+4316 7826 y key
+5844 1477 nadal key
+1504 2137 [kierować] new
+9328 0894 do key
+5418 1724 [Brześć] new
+2660 9663 trakt new
+5315 1821 ując key
+9982 0049 je key
+6781 6542 jak new
+7204 5937 własne new
+units with a published key value: 10 of 21
+
+words 16: published key 6 (37.5%); with supported values 11 (68.8%); with conjectures 13 (81.2%); unread 3
+
+best-fit score: real 19.91; 100 shuffled texts, each searched over all 10! orders: max 12.80, mean 5.00; at or above real: 0
+rc 0
