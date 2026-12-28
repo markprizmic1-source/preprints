@@ -1,0 +1,6 @@
+sheet            page units  keyA/B    +C    +P    +S  read     %  %noS   random max (>=real of 2000)
+9417               35    96      70     6    13     2    91  94.8%  92.7%   29 (0/2000)
+45460/II           36    94      66     6     7     9    88  93.6%  84.0%   28 (0/2000)
+ALL                     190     136    12    20    11   179  94.2%  88.4%   key A/B alone 71.6%
+fit 9417             p.35: order 7208316549 (sheet uses 7208316549 same) score 122.7 margin 160.1 above best shuffled 210.6 PASS
+fit 45460/II         p.36: order 7028316945 (sheet uses 7028316945 same) score 113.6 margin 121.6 above best shuffled 209.1 PASS

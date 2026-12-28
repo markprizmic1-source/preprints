@@ -1,0 +1,16 @@
+sheet            page units  keyA/B    +C    +P    +S  read     %  %noS   random max (>=real of 2000)
+9427-5Jan          87    73      58     3     8     1    70  95.9%  94.5%   22 (0/2000)
+9427-2Jan          89    71      56     4     7     1    68  95.8%  94.4%   21 (0/2000)
+9428-Helsinki      92   113      96     5     8     1   110  97.3%  96.5%   30 (0/2000)
+9428-Riga          91   105      88     8     8     1   105 100.0%  99.0%   30 (0/2000)
+9431-Bucharest    103    84      68     5     7     2    82  97.6%  95.2%   22 (0/2000)
+9431-Sevastopol   104    89      62     8    13     2    85  95.5%  93.3%   34 (0/2000)
+9433              109    44      42     1     0     1    44 100.0%  97.7%   14 (0/2000)
+ALL                     579     470    34    51     9   564  97.4%  95.9%   key A/B alone 81.2%
+fit 9427-5Jan        p.87: order 2746501398 (sheet uses 2746501398 same) score 142.8 margin 129.6 above best shuffled 207.9 PASS
+fit 9427-2Jan        p.89: order 9456731280 (sheet uses 9456731280 same) score 130.8 margin 112.8 above best shuffled 189.6 PASS
+fit 9428-Helsinki    p.92: order 3641807259 (sheet uses 3641807259 same) score 215.4 margin 218.2 above best shuffled 350.7 PASS
+fit 9428-Riga        p.91: order 3416729805 (sheet uses 3416729805 same) score 197.7 margin 201.6 above best shuffled 319.0 PASS
+fit 9431-Bucharest   p.103: order 6594172083 (sheet uses 6594172083 same) score 161.0 margin 161.8 above best shuffled 241.8 PASS
+fit 9431-Sevastopol  p.104: order 7610382954 (sheet uses 7610382954 same) score 169.8 margin 184.3 above best shuffled 266.0 PASS
+fit 9433             p.109: order 5976320841 (sheet uses 5976320841 same) score 97.0 margin 74.7 above best shuffled 111.4 PASS

@@ -1,0 +1,114 @@
+# Values used beyond the grade A/B entries of CypherSolver targets/kodst1920/key.tsv. tier: C = key grade C that fits every use; P = makes sense in an independent telegram too (other solvers credited); S = this paper's texts only, forced by the word; G = guess, NOT counted.
+# The Kod St I table is by Craig Vander Galien and later CypherSolver contributors. 'chat n' and 'batch n' = other working batches of this project (values files in the author's notes).
+unit	value	tier	evidence
+0006	artykuł	G	9427 "treść [artykuł]u z prasy podać"
+0036	sędzi	G	9417 "przez Głównego [Sędzi]a" (guess)
+0063	ywać	G	9428H "podtrzym-[ywać]"
+0165	naszych	P	chats 13, 19 (X, agp1p7); here 9431B "opierając się na naszych komunikatach szyfrowych"
+0383	zawiadomi	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+0428	wzięcie	S	9428 x3 "zgadza się na wzięcie udziału"
+0555	m	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+0634	tam	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+0684	m	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+0747	komunik	S	9417b "za-komunik^7-ować"
+0797	chodz	P	[A] 9427 x2 "roz-chodz-i się"; 6323 "nie chodz-i tu o przedstawicieli"
+0942	opinj	P	batch 10
+0978	się	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+1016	październik	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+1037	jakoby	P	[A] 9428 "jakoby dla zawarcia"; 6744, 6516, 6685 ("wiadomość jakoby")
+1054	opiera	P	[B] 9431 "opierając się na"; 6412 "opierając się na …"
+1365	niezwłoczn	P	[B] 9417 "o niezwłoczny rozkaz"; ocr9253 "prosi się o niezwłoczne zawiadomienie"
+1405	zam	S	45460 "urządzić zam-ach na Głównego Atamana" (zamach spelled za-ma-ch later in the same text)
+1562	(spraw) zagranicznych	P	chat 5 (A); here 9428H "przez nasze MS[Z]"
+1659	doszli	G	9431B "bolszewicy [doszli] i do Mińska" (guess)
+1704	proponowa	P	[A] 9428 "zaproponował" (three copies); ocr9235 "za-proponowa-n przez Naczdow"
+1773	imi	P	chat 7 (P, 7032 "imi-ona"); here 45460 "razem z […]imi"
+1841	com	P	[A] 9431 "Ukraiń-com"; 9244 "denikinow-com" (two copies) = chat 7
+1863	cen (^3)	S	45460 signature "Do-cen-ko"; the same text spells Do-centr^3-ki at the start
+1865	ogól	P	[A] 9431 "ogólnie"; 6399 "ogólne-go rozkazu"
+1938	ża	P	[A] 9431 "bez zra-ża-nia Wrangla"; 6439 "nie zra-ża-ć"; 6680 "wyra-ża się zgodę" = chats 2, 17, 19
+1998	dużo	G	45460 "wydano [dużo] pieniędzy"
+2215	ch	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+2612	ży	P	[A] 9417 Ru-ży-cki; 6324 "zuży-ty"; 6429 "in-ży-nie(r)"
+2658	t	P	[B] same two places (świe-t-le, wyświe-t-lić)
+2970	kur	P	[B] 9417 prokurator (one place, natural split)
+3018	wypowiadać	P	[B] 9431 "o niewypowiadaniu się" (^9 cut)
+3031	układ	P	chats 13, 18 (A); here 9427 x2 "o jakim układzie bolszewicko-niemieckim"
+3122	·	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+3339	dotychczas	S	same = chat 19 (A)
+3380	pić	S	9417 przystą-pić
+3533	Helsingfors	P	[A] 9428 (3 copies, date 15 Jan conference); 6361 "z Helsingforsu meldowano"; 6265 "przez Helsingfors łączność z Rygą"
+3559	ochron	S	9417b "ochrony atamana"
+3667	rządow	P	chat 17 (B); here 9428R "zawiadomić [rządy]: estoński i łotewski"
+3693	ować	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+3779	j	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+3846	an	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+3873	pod	P	chat 7 (P); here 9428H "pod-trzyma(ć)"
+3936	czem	P	[B] 9428 "o czem powiadomiony" (^4); 9275 page 126 = chats 8, 16
+3985	łoż	P	chat 5 (A); here 9428 x3 "z odłożeniem terminu do 15 stycznia"
+4043	szym	S	9431 "w gor-szym świetle"
+4231	szczegól	P	[B] 9431 "szczególnie"; 6423 "w szczególnych wypadkach"; 6290 "szczególnych armii"
+4276	sum	S	9433 "sumę pieniężnej pomocy"
+4604	donieść	P	batch 10 accepted10.py (key C)
+4747	świe	P	[B] 9431 "w gorszym świetle"; 6800 "wy-świe-t-li-ć"
+4818	iste	S	9417b osob-iste-j
+4864	przesyła	G	45460 "[Przesyła] się zawiadomienie kapitana Docenki"
+4869	tw(a)	P	[A] 9417 "śledztwa"; 6423 "wynik śledztwa"; 6799 "Ło-twą" (^3 after)
+5342	je	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+5518	swoi	P	[B] 9431 "raportem swoim"; 7011 "ugrupowania swoich oddziałów"
+5652	ch	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+5750	ami	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+5760	cki	P	[A] 9417 Rużycki; 6361 "rząd sowiec[ki]"; 7161
+5771	donosić	P	[A] 9431 "donosi do Bukaresztu"; 6289, 6500, 6683, 6750, 6851 (^6 = donosi)
+6008	po	S	9427 x2 "i po-twie-rdz-enia dowodami" (potwierdzenia)
+6014	ują	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+6277	co	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+6537	at	P	[B] 9417 prokur-at-or, 9417b at-am-an-a
+6614	wypad	P	[B] 9431 "w wypadkach uzasadnionych"; 6423 "w szczególnych wypadkach"
+6639	podpisan	P	[B] 9417 "depeszy podpisanej przez Docenkę"; ocr9309 "ukraińsko-polski [układ] podpisan-y" = chats 8, 18 (A)
+6684	urządz	S	45460 "chcą urządz-ić zamach"
+6783	om	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+6869	wiadom	P	chat 1 (A); here 9427 x2 "o ile wiadome"
+6876	ten	S	45460 "na ten cel wydano … pieniędzy"
+6915	tendenc	S	9431 "wskazuje na tendencję"
+6918	4	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+7035	ściśl	P	batch 8 (third pass)
+7045	tamt	P	batch 10 accepted10.py
+7050	mnie	S	9417 "przez mnie meldowanej"
+7172	razem/wspólnie	P	[A] 9417b; 7057 "rokowania [razem] z Polską"; ocr9257 "wspólnie z Łotyszami zajęliśmy" = chats 1, 5
+7206	obaw	P	[A] 9431S "w wypadkach uzasadnionych obaw"; 6307 "Łotysze … obaw-ia-ją się"
+7347	wykonać	G	45460 "zamach ma [wykonać] oficerowie i żołnierze"
+7814	^9	P	batch 8 (NEW_KODST_VALUES.md), grade A: length sign, keep 9 letters
+7827	ch	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+7865	osob	P	[A] batch 8 value; 9417b "osobistej ochrony"
+7865	osob	P	batch 8, grade A
+7901	20	P	batch 8: 19[20]-go r.
+7910	enie	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+7979	ko	S	45460 "Docen-ko"
+8101	·	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+8196	or	P	[A] 9417 prokurat-or; 6403 "akcj[i] … sko-or-dy" = chat 14
+8402	uzasadni	P	[B] 9431 "w wypadkach uzasadnionych"; 6417 "nie uzasadnione"
+8417	emu	P	[A] 9417 "głównemu atamanowi"; 6660 "rząd ukraiń[skiemu] pomoc"; 6659 "wojsku ukraińskiemu" = chat 7
+8433	pro	P	[A] 9417 pro-kur-at-or; 6744 "pro[...]o"; 6798 "pro-cha-z-ki" = chat 7
+8434	obowiąz	S	9431 "obowiązują nadal … dotychczasowe instrukcje"
+8574	owi	P	chat 14 (P); here 45460 "Głównemu Atamanowi"
+8603	meldow	P	[A] 9417 "przez mnie meldowanej"; 6361 "z Helsingforsu meldowano"; 6270 "o meldowanej sytuacji"
+8813	wspólne	P	chat 1 (A); here "w sprawie wspólnej akcji bez zrażania Wrangla" (next unit 0998 akcj). Replaces my earlier "wschodn/galic", which came from an OCR row
+8819	9	P	batch 8/10: a digit
+8884	:	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+8906	·	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+8975	lecz	P	[A] 9428 x3; 6298, 7162
+8990	am	P	[B] 9417b at-am-an-a; ocr9401
+9121	moc	P	[B] 9431 "utrzymuje się w mocy"; 6850 "pozostaje w mocy"
+9218	ręcz	P	[B] 9417 "przed doręczeniem"; 6381 "na [do]ręcz-e"
+9243	ra	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+9474	1	C	key grade C gives 10; every use reads as the digit 1: 6290 '19 [1] 1' = 19.11, 6272, here 30/[1]2 = 30/12 (correction)
+9545	owie	S	45460 "oficer-owie i żołnierze z osobistej ochrony"
+9587	prawd	P	[A] 9431 "niezgodna z prawdą"; 6516 "nie prawd-ą jest jakoby"
+9603	ane	P	[A] 9417 meldow-ane-j; 6808, 6656 = chat 13
+9667	m	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+9732	telegraficznie	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+9786	zrozumiał	P	[B] 9427 x3 "depesza niezrozumiała, należy ją powtórzyć"; 7168 "treść nie[..]a. powtórzyć"
+9906	prze	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
+9938	30	P	[B] 6272 "z dnia 30 listopada", 6401 "wyjeżdża 30 października", 6690 "30 września", 9427 "z 30/12"
+6716	3	P	batch 8 (NEW_KODST_VALUES.md), grade A: 6400 "3 (trzy)"
