@@ -1,0 +1,138 @@
+# Values used beyond the grade A/B entries of CypherSolver targets/kodst1920/key.tsv (commit f16da9e, unchanged at 361f4c7).
+# tier: A = new here, sense in 2+ independent places; B = new here, one other place, or fixed by a crib (the Bucharest replies, the printed communique of the day), or the punch-hole rule; S = new here, one place, fixed by the word or a known fact (a name);
+#   O = from the author's companion readings of this code (Dec 2026; batch given) or a proposal by agp1p7 (credited); K = key entry of grade C that fits every use here; C = conjecture, NOT counted.
+# Places: a = kodst1920 text no., b = kodst1920b sheet, o = 13 Dec 2026 OCR row of the CypherSolver audit (weak), 9363 etc. = these texts.
+unit	value	tier	source	evidence
+0391	wro	B	this paper	6389 rozkaz do ..ego po-[..]-tu i zgłoszenia; 6368 po-[..]-(tu) do kraju; 9381 od-[..]-cie
+0472	parowoz	A	this paper	6324 by [..]-y te nie zostały; 7162 przez [..]-y do; 9382 [..]-ów; reply of 29 Jun (PIA 701-002-025-036): "wydostanie parowozów"
+0583	wydost	B	this paper	b7026 w celu [..]-anie zezwolenia na przejazd; 9382 [..]-anie parowozów; reply of 29 Jun has "wydostanie parowozów"
+0797	chodz	A	this paper	6323 nie [..]-i tu o przedstawiciela; o9427 pp.88-89 roz-[..]-i się; 9380 od-[..]-ą na front
+0891	przewiez	A	this paper	b6416 [..]-ono; b6575.2, b6838, b6842 [..]-ie-nia koleją / z bronią; 9382 [..]-ie-ni będą
+0916	s(ku)	S	this paper	9380 [..][..]-l-ski = Skulski, minister of the interior from 24 Jul 1920; split between 0916 and 9541 open
+1118	sap	S	this paper	9380 (spraw) zagranicznych Sap-ie-cha = Sapieha, foreign minister in the Witos cabinet
+1240	bardzo	A	this paper	b6293.2, o9405 [..] ciężkie; 6835 jest [..] ..e; 6658 [..] ważnych; 9382 byłoby [..] pożądane
+1495	iać	S	this paper	9363 we Francji załatw-[..] ma na razie
+1575	kierunek	A	this paper	b7023 liczebność .. i [..] przerzucenia; 9382 [..]^5-jąc się do granicy
+1696	nr	A	this paper	6395 [..] 44..; 6418 [..] 51263; b6416 [..] 5840 9/2; 9365
+1704	żąda	A	this paper	(agp1p7 proposal C, credit): b6414 za-żąda-ł twice; b6810 za-żąda-no; o9428 za-żąda-ł twice; 9381 żąda-ne
+1848	yli	S	this paper	9381 przekrocz-[..] Zbrucz
+1859	przerwani	B	this paper	b6294 [..]-e frontu w kierunku; b7062 przeciwdziałać [..]-u łączności obu armji; 9380 Na linji Niemna [..]-e naszego frontu
+201?	i	B	this paper	(hole rule, as batch 10 for 8004): 9365 group 326? under a punch hole = frame 201x; of 2010-2019 only 2010 (i, key B) fits "Zal-esk-[i] łącznikowi" (2011 ż, 2013 prasow, 2015 nawiązan, 2017 świ do not; the rest have no value)
+2077	według	S	this paper	9363 ściśle [..] wskazań posel(stwa)
+2150	i	S	this paper	9380 .., [Sapieha] [..] Grab-sk(i)
+2496	eć	B	this paper	6360 odpowiedzi-[..] na to; 9382 porozumi(e)-[..] się (key "porozumie" then reads porozumieć)
+2539	dasz	S	this paper	9380 zastępca [..]-y-ński = Daszyński, deputy premier from 24 Jul 1920
+2670	kami	A	this paper	6267 środ^4-[..] = środkami; b6392 wraz z wnios^5-[..] pana = wnioskami; 9382 środ-[..] naszemi
+2999	propozycj	A	this paper	b6793.2 otrzymał pokojową [..] rządu sowieckiego; o9249 otrzymała [..] pokojową; 7163 zgadza się na [..] kapitana; 9380 zgodził się na [..] rozejmu
+3454	dow	S	this paper	9382 Bre^3-[..]^3-cy (Bre-dow-ców earlier in the same text)
+3462	pierwsz	B	this paper	7160 [..] transport został; b6740 z dnia [..] grudnia; 9382 [..] pociąg
+3502	zal	B	this paper	9365 Zal-esk-[iemu]; b6296 dać zal-icz-kę
+3612	stał	A	this paper	6684 celem zorganizowania [..]-ego (kurjera), 2 razy; 6267 zorganizować [..]-e i ..-e dostarczanie; 6682 można na [..]-e; 9365 z posłem [..]-y kont(akt)
+3669	cy	A	this paper	o9404 pp.109-110 czterysta ty-się-[..]) karabinów; 9382 Bre-dow-[..]
+3807	oficerami	S	this paper	9363 zostają nadal [..] łącznikowymi
+3885	możliw	B	this paper	b7027 ..enia stąd nie [..]-e; 9381 zawarcie rozejmu [..]-e. Differs from B2 (ton, S)
+4316	baterj	B	this paper	(crib): 9380 zdobyto [..]-ę, tabory; communiqué 605 "zdobywając całą baterję z zaprzęgiem"; 6426 ..ów ..ów i [..]-i
+4329	popłoch	B	this paper	(crib): 9380 cofa się w [..]-u; communiqué 605 (24 Jul): "Nieprzyjaciel cofa się w popłochu za Styr"
+4684	seret	B	this paper	b6586 frontu biegnie wzdłuż [..]-u; o9383 wzdłuż [..]-u; 9381 Styr - [..]; communiqué 609: "Nad Styrem i Seretem"
+4876	owymi	B	this paper	6323 z ..ami pokoj-[..]; 9363 łącznik-[..]
+5057	sokoł	B	this paper	(crib): 9381 rzeki [..]-da; communiqués 607-608 (26-27 Jul): "linji rzeki Sokołdy"
+5270	przeszło	A	this paper	b6650 pułk kozaków ..skich [..]^6-ed(ł) na naszą stronę; b6475 podawać na [..] .. tysięcy; 9380 [..] 20 k.m. (communiqué 605: "przeszło 20 karabinów maszynowych")
+5399	jąc	B	this paper	6480 nieprzyjaciel wykorzystu-[..] powodzenie; 9380 rozbija-[..]
+5439	utrzymyw	B	this paper	6439 zrażać i [..]-ać możliwości współpracy; 9365 kont(akt) [..]-ać
+5482	mor	A	this paper	9363 kapitan Mor-st-in; 9365 Mor-st-in; b6421.2 Mor-st-in donosi
+6290	sło	S	this paper	9381 m. Świ-[..]^3-cz (Świsłocz)
+6428	sus	B	this paper	(crib): 9380 wypadem zajęliśmy [..]-k, rozbijając 131 brygadę; communiqué 605: "zajęła Susk i Swoz, wyparła 131-szą brygadę sowiecką"
+6543	galac	B	this paper	(crib): 9382 od granicy do [..]; Skrzyński 21 Jun "z Polski do Galacu"; reply 29 Jun "Bredowcy wsiądą w Galatzu"
+6608	ochot	A	this paper	b6256 formowania oddziału [..]-ników wileńskich; b6575 przejazdu [..]-ników węgierskich; 9380
+6638	kuźnic	B	this paper	B14 9375 atakuje od Grodna w kierunku na [..]; 9381 zajęli .., [..], ..; communiqué 606 (25 Jul): "Nieprzyjaciel opanował Kuźnicę"
+7009	foch	S	this paper	9363 przy marszałku [..]; 9365 przy Fo-ch-u
+7089	serdeczn	B	this paper	6800 [..]-e w zdrowiu (wishes); 9363 dziękuję [..]-ie generałowi
+7166	uzyskać	A	this paper	6465 należy uzyskać zgodę władz łotewskich; b7007 uzyskać współdziałanie Rumunji; 9382 uzyskać pociągów, uzyska^6-nia
+7471	jasi	S	this paper	9381 rz. [..]-o-ł-da (Jasiołda, after m. Świsłocz and m. Nowy Dwór)
+7790	18	B	this paper	b6574 mobilizację powszechną od [..] do 50 lat; 9365 nr 3-[..]-07/2 = 31807 (= 9363, to the same mission)
+7791	natomiast	B	this paper	(or zaś): b6288 , [..] na odcinku; b7059.2 szczegóły [..] ..; 6681; 9363 , [..] kapitan Morstin
+7975	zić	B	this paper	b6374 zarząd-[..] niezwłocznie; 9363 zechciał zarząd-[..]:
+8175	wkrótce	B	this paper	6298 misji nastąpi [..] (end); 9382 odpowiedź wysłana będzie [..] (end); o9409
+8248	następnie	B	this paper	(sense; później also fits): 7163 będzie [..] podana; b6734.2 byłyby zawarte [..] według wskazówek; b7164.2 a [..] do Rygi wyjeżdża poseł; 9382
+8503	da	S	this paper	9382 nie da się uzyskać
+8591	ran	S	this paper	9382 W-[..]-gl-em (6378 spells Wrangel w-ran-gl)
+9128	statek	A	this paper	b7167.2 [..] nie przybył, pociąg z; b6470.2 [..]^4-ki zostaną wysłane; 6802 2 [..]^4-ki z oficerami; 9382 [..]^4-ków z pociągami
+9135	skłonn	S	this paper	9382 Rumunja nie będzie [..]-ą do
+9541	(s)ku	S	this paper	with 0916
+9696	amunicj	B	this paper	9382 w sprawie sił i broni i [..]-i (Skrzyński 21 Jun: "Broń i amunicja mogą jechać osobnym transportem"); 6324 [..] i z Rumunji do Polski, transporty [..]-owe
+9926	naszym	B	this paper	, CORRECTS key C "linji": 6417, 6653, b6502.2 na [..] froncie; 9381 po [..] od-wro-cie
+0106	wojskow	O	companion reading	batch 11 B (cites 9365)
+0148	rz.	O	companion reading	batch 1 A, batch 19 A rzeka
+0356	postęp	O	companion reading	batch 14 P
+0619	francj	O	companion reading	batch 3 P, batch 18 A (both cite 9363); corrects key C "pro"
+0695	posł	O	companion reading	batch 13 B
+0896	żąda	O	companion reading	batch 8, batch 14
+1562	zagranicznych	O	companion reading	batch 5 A, batch 9 K (MS[Z])
+1574	ogiń	O	companion reading	batch 14 S; here a 2nd place
+1595	kapitan	O	companion reading	batch 13 B, batch 18 A
+1599	ił	O	companion reading	batch 14 P
+1977	dubn	O	companion reading	batch 1, batch 13 A, batch 14
+2294	świ	O	companion reading	batch 8 A
+2309	grab	O	companion reading	batch 13 B
+2561	dzi	O	companion reading	batch 17 A (cites 9363 dzi-ękuję)
+2621	przekrocz	O	companion reading	batch 14 P
+2978	ataki	O	companion reading	batch 13 B, batch 14 P
+3216	kana	O	companion reading	batch 14 P
+3256	dow	O	companion reading	batch 8 B, batch 2 P (Bre-dow-ców in this telegram)
+3635	rozbi	O	companion reading	batch 13 A
+3935	premjer	O	companion reading	batch 11 B
+4069	łu	O	companion reading	batch 14 P
+5207	przy	O	companion reading	batch 5 A, batch 6 A
+5631	;	O	companion reading	batch 2 P, batch 19 A
+5902	podwołoczysk	O	companion reading	batch 13 B
+5937	nasze	O	companion reading	batch 5, batch 6 A (6380 szyfru nasze-go; 7007 nasze-mi okrętami)
+6184	linja	O	agp1p7 proposal (CypherSolver PR 3597)	agp1p7 proposal, batch 19 X
+6424	wadow	O	companion reading	batch 13 B (cites ocr9363)
+6479	rzeki	O	companion reading	batch 14 P
+6558	dziś	O	companion reading	batch 2 P
+6656	pewne	O	companion reading	batch 8 A (cites ocr9382)
+7035	ściśl	O	companion reading	batch 8 B
+7123	sposób	O	companion reading	batch 19 A
+7153	zastęp	O	companion reading	batch 2, batch 13, batch 17 A
+7223	be	O	companion reading	batch 6 A; here 9381 No-be-l (Nobel on the Prypeć)
+7311	względn	O	companion reading	batch 5 A (9382 do granicy [..]-ie do portu)
+7814	^9	O	companion reading	batch 8 A
+7953	chodz	O	companion reading	batch 17 B (cites 9382 od-chodz-ić będą)
+8749	ach	O	companion reading	batch 3 P
+8813	wspólne	O	companion reading	batch 1 A
+8858	da	O	companion reading	batch 19 A
+9739	stwo	O	companion reading	batch 14 S; here a 2nd place
+9891	utworzon	O	companion reading	batch 5 A (6690 tego dnia utworzono front)
+0684	m	K	key grade C	key C
+0780	ul	K	key grade C	key C
+2215	ch	K	key grade C	key C
+2413	port	K	key grade C	key C; 7 uses all "do portu"
+3021	7	K	key grade C	key C (07 here)
+3566	ka	K	key grade C	key C
+3779	j	K	key grade C	key C; batch 1 accepts
+3846	an	K	key grade C	key C
+4497	generał	K	key grade C	key C
+4769	ne	K	key grade C	key C
+5143	ński	K	key grade C	key C
+5881	łatw	K	key grade C	key C
+6614	wypad	K	key grade C	key C
+6753	posel	K	key grade C	key C
+6918	4	K	key grade C	key C; accepted by batch 10
+7092	.	K	key grade C	key C
+7827	ch	K	key grade C	key C
+8500	en	K	key grade C	key C
+8614	naszego	K	key grade C	key C
+8884	:	K	key grade C	key C
+9139	56	K	key grade C	key C, accepted by batch 10
+9173	ił	K	key grade C	key C
+9667	m	K	key grade C	key C (km, m. = miasto)
+1217	moją	C	conjecture	9363 Zwijając [..] misję
+1226	rozbic|okrąż	C	conjecture	9380 doprowadziła do [..]-ia części
+1290	przynajmniej	C	conjecture	9382 do ..owania [..] pewnej części
+2049	oraz|także	C	conjecture	9362 z marszałkiem [..] do .. dyspozycji; 6584 telegram wysłany [..] do Gdańska; 7030 [..] przez Berlin
+2308	2 or 5	C	conjecture	batch 11 A reads 2 (9398 cites our 27307 as Ew/2), batch 6 A reads 5: the two readings disagree; not counted
+3148	następne	C	conjecture	9382 [..] odchodzić będą w ..ach
+4873	osiągnęli	C	conjecture	batch 13 C
+5755	korpus	C	conjecture	b7023 skład i liczebność 2-go [..]
+6865	?	C	conjecture	do w-[..] in 9363 and 9365
+8434	?	C	conjecture	
