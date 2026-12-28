@@ -1,0 +1,93 @@
+# Values used beyond the grade A/B entries of targets/kodst1920/key.tsv.
+# tier N = new here, supported by at least one other telegram or an outside source; S = new here, fixed only by the sense of these telegrams; X = taken from others or from the author's earlier papers; C = conjecture, NOT counted as read.
+# [] = the unit; numbers = catalogue numbers; * = CypherSolver audit OCR row of a sheet not yet published.
+unit	value	tier	evidence
+1411	Krzemieniec	N	9379 "near [] we broke a cavalry brigade, 7 guns" = communique 14 Jul 1920 (enemy cavalry brigade S of Krzemieniec lost 7 guns); 9359 attacks on [] repulsed = communique 13 Jul; 9375 Cossack regiment came over near [] = 20 Jul at Krzemieniec
+3852	tysiąc	N	9359 "machine guns and [] rifles" = communique 13 Jul "1000 karabinów"; 7031 "[5664]-[] ludzi" (a transport of so many-to-a-thousand men)
+3091	rzek- / rz.	N	9359 "[] Styr"; 6755 "po [] 0116 do jej ujścia do Dniestru" (feminine, runs to the Dniester)
+9273	Paryż	X	9360 "left on 12 July for []-a"; also in the 1920 telegrams 9372, 9366 and others under study
+7781	us	N	filler words at a change of digit order: 9377 p. 6 Ven-[] before 6666; 9398* Me-n-(e)la-[] before 8888; 9408* …co-le-[] before 2222
+1487	porozumieniu	N	corrects key "związku" (B): 6402 "po [] z Mach…em"; 9379 "po [] się z dowództwem"; 9367* "w najlep… [] z generałem Weygandem"; 9358 "w [] z posłem"
+1475	wziąć	X	PR #3597 (agp1p7); 6564 6498 6728 "[]^3 ę to … jeńców" = wzięto; 6790 9238* "[] udział"; 9377 9359 9379
+4550	ę	X	PR #3597 (agp1p7); key C; wzi-ę-to; 6317 kwater-ę; 6576 depesz-ę
+3635	rozbi	N	6498 []-li-ś-my; 6431 dywizja []-ta; 7059 []-cie; 9377 9378 9379
+5474	liś… (used ^3)	N	6728 zaję-[]-my; 6727 rozpo^5-…; 9379 rozbi-liś-my
+6954	koniec	N	^5 konie, ^4 koni: 6550 "25 2 []^5"; 6423 "[]^4 i 6 dział"; full: 6800 "[],"; 9377
+2737	poniós	N	9377 "[]-ł wielkie straty"; 9394* "[]-ł-szy ciężkie …"; 9405*
+4302	stra	N	9377 []-ty; cat. 6466 []-ta-ch; 6564 []-ci-
+5392	wielkie	N	6681 "Psków - [] Łuk-i"; 7059 "[] zna-cz-"; 9377
+2861	tycz	N	9377 P-[]; 9400* "Berezyn· … P-[]-y"; 9383* a-[]-e, Niemirów (Siemiatycze)
+9393	wrog	N	9377 9401* "sił []-a"; 9403* "[]-a skierowane"
+1008	ruch	N	6360 do []-u; 7162 []-li-w-i, []-ow-ych; 6552 [] transportowy; 9377
+7967	każdy	N	6565 "o []-m transporcie"; 9377 "z []-m dniem"
+0811	dnie	N	6414 "z []-m 21? grudnia"; 9377
+2775	zac	N	9403* []-i-ę-te walki; 9359 []-i-ę-te ataki
+1101	okolic	N	6728 "w []-y Korsówki"; 6575 "w []-ę Odesy"; 6440 []-y Gdańska; 9379
+4421	11	N	6516 (1st Cavalry Army: 4, 6, …, [] i 14); 6408 "z [] października"; 6419, 6294 dates; 9378 (11th Cav. Div. at Dubno)
+0861	reszt	N	6421 "[]-ek oddziałów"; 9378 "na []^4-cie frontu"
+9603	ane	N	6663 otrzym-[]; 6793 wstrzym-[]; 6656 organizow-[]-go; 9378
+8358	rada	N	9399* "[]. Skład jej:"; 9378 "[] obrony państwa"
+2257	przystąp… (used ^6)	N	6256 []^6-ą-pił do formowania; 9378 []^6-ą-pi-ła
+8955	oznacz	N	6420 "w []-ony-m terminie"; 6324 []-onych; 9379
+2102	przyszły	N	6438 "stosunek []"; 7025 []^5-ła-ć (przysłać); 9379
+7153	zastęp	N	6686 []-cz-o; 9368* []-st-wa w misji; 6299 []-cy; 9358 twice
+7147	pomia… (used ^5)	N	6849 9362* 9241* generał Pomia-nkowski; 9358
+5087	otrzymał	N	6793 "rząd polski [] pokojową …"; 9249* "Rumunja []-a pokojową …"; 6662; 9358
+5125	skie	N	6398 porucznika …-[]-go; 6307 []-mu; 9358
+9869	go	X	PR #3597 (agp1p7); key C; Rozwadowskie-go, polskie-go (6324 6401 6502)
+9868	iem	N	raised from C: 6405 życzen-[]; 9378 polsk-[]-i
+4530	VII	N	6469 "z 12/[]"; 9409* "1/2 z 9. []."; 7162 "paragrafu []-go"; 9360
+8626	wyjechał	N	9265* "[] do Konstantynopola"; 6744 "czy []-a z Rygi do Moskwy"; 6443; 9360
+0165	naszych	X	CypherSolver PR #3597 (agp1p7); 6791 "cofaniu się [] wojsk"; 9431* "na [] komunikatach"; 9379
+4441	7	N	6395 "[]-go eskadry … Kościuszki"; 7167 "[]-go lipca"; dates 6394 6415; 9379
+5350	linję	N	6755 []^4; 9377 "na [] Styru", "[] Wilejka"
+1977	Dubno	N	9378 twice, 9359, 9373*; 7170 []^3 in a surname; Dubno lost 12 Jul, retaken 13-14 Jul
+2166	ek	X	PR #3597 (agp1p7); 6504 6734 wskazów-[]; 7055 pogłos-[]; 6507 mar-[]; 9276* wy-cz-[]-ując-e
+5738	pozycje	N	9378 9408* 9405* "odwrót na …-ane []"; 9395*
+8011	równe	N	9377 "pod []-m"; 6290
+3224	przeważając	N	6294 "[]-e siły"; 9401* "nacisk- []-ych sił wroga"; 9377 9359
+5834	napor	S	9377 "pod []-em przeważających sił"
+5906	napor (2nd entry)	S	9359, same phrase; "nacisk" has its own unit
+4201	podeszł	N	9377 "[]-i pod Mołodeczno"; 9325* "[]^6-li pod … Warszawę"
+5902	Podwołoczyska	N	9381* "pod … i []-mi … Zbrucz"; 6383; 9359
+1855	północnym	N	9377 "na … [] bolszewicy … Wilejka"; 9402* 9374* "[] odcinku"
+2978	ataki (2nd entry)	N	9359 "[] bolszewików odparto"; 9375* "wszystkie []"; 9254*
+4923	usilnie	N	6289 "należy [] starać się"; 9359
+4229	kontr… (used ^5)	N	9378 "nasza []^5-akcja"; 6480 has the same phrase with another unit
+3593	zakończy	N	9378 "akcja … []-ła się"; 9274*
+8688	kontynu… (used ^7)	N	9378 []^7-ują; 9249* []^7-uje
+7870	nakaz	N	9378 9408* "odwrót na []-ane pozycje"; 9389* "w związku z []-anym"; wyznacz- possible
+0423	powrócił	N	9378 "13 lipca [] do Warszawy"; 6749; przybył possible
+2309	grab	S	9378 "pan []-ski"; PM Grabski came back from Spa with the terms
+6914	warunka	S	9378 "polskiemi []-mi pokojowemi"
+2620	obra	S	9378 "do []-d nad niemi"
+2441	zi	S	9379 zarząd-[]-ło
+8720	okop	S	9379 "linji []-ów niemieckich" (old German trench line ordered held, July 1920)
+2393	zrz… (used ^3)	S	9379 []^3-e-cz-en-ia się Wilna
+2531	przesądz	S	9379 "nie []-a przyszłych granic"
+3031	układ	N	9379 "zawarty [] ma charakter"; 6667 "zawarty []"; 6289 "[]-em w Rydze"; traktat has unit 4097
+6424	wadow	N	9358 Roz-[]-skie-go; 9363*
+0695	posł	N	6790 "do []-a w Budapeszcie"; 9358 "z []-em"
+1595	kapitan	N	6465 6664 6727 "[]-(a) Bogusławski"; 9358; 3243 is another kapitan
+2993	VII (2nd entry)	S	9360 "12/[]"
+4873	osiągnęli	C	9377 "bolszewicy [] linję"; zajęli, przekroczyli possible
+3247	południowe	C	9377 "na []-m Polesiu"; another direction possible
+2152	wzmag	C	9377 "ruch ochotniczy []-a się z każdym dniem"
+2180	Święcian(y)	C	9377 cavalry fighting there 11 Jul; 6467, 9407*
+9979	wycofan	C	9379 "sił []-o do linji"
+9213	gros (used ^4)	C	9379 "w centrum []^4 naszych sił"
+3523	nad	C	9359 "[] rzeką Styr"
+3133	miesięczn… (^7)	C	add-on "…-ch []^7-y"; the sign ^7 needs a longer stem than dzienn-; 6680 budżet []-y
+6471	czerw	C	add-on []-co-w; 7031 "w końcu []-ca"
+8566	wypłat	C	add-on; 6429 koszta []-y; 6754 "dlaczego [] nie nastąpiła"
+4144	kredyt	C	add-on; 6389 []-ów; 6375
+3024	pociąg	C	add-on; 9385* "[] pancerny"
+6665	b	C	add-on; 6417 licz-[]-
+3115	Kamieniec (Podolski)	C	9359 with Podwołoczyska and Krzemieniec; communique 13 Jul names Kamieniec Podolski (and Satanów); 6736 visa for a Czecho-Slovak to []; 6294 Nov 1920 cavalry threatens []. But 0438 is already Kamieniec, so not counted
+0267	ia	X	Prizmic 2026, doi:10.5281/zenodo.25708345 / 25707728 data
+2215	ch	X	Prizmic 2026, doi:10.5281/zenodo.25708345 / 25707728 data
+3122	·	X	Prizmic 2026, doi:10.5281/zenodo.25708345 / 25707728 data
+7045	tamt	X	Prizmic 2026, doi:10.5281/zenodo.25708345 / 25707728 data
+7520	/	X	Prizmic 2026, doi:10.5281/zenodo.25708345 / 25707728 data
+9243	ra	X	Prizmic 2026, doi:10.5281/zenodo.25708345 / 25707728 data
+9667	m	X	Prizmic 2026, doi:10.5281/zenodo.25708345 / 25707728 data
