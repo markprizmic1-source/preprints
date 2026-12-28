@@ -1,4 +1,4 @@
-# Data: coded notices in La Dépêche tunisienne, 1897–1900 (v1)
+# Data: coded notices in La Dépêche tunisienne, 1897–1900 (v2: adds T18–T21)
 
 - `readings.tsv`: one row per notice (id, date, Gallica identifier, series, heading, claim, CypherSolver number, doubtful words, French reading, English translation).
 - `image_transcriptions.tsv`: the printed text of each notice as transcribed from the Gallica page image (page 4 of each issue).

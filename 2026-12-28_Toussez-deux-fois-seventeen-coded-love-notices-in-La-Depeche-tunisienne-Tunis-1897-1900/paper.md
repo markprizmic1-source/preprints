@@ -1,9 +1,9 @@
 ---
-title: "« Toussez deux fois »: seventeen coded love notices in *La Dépêche tunisienne*, Tunis, 1897–1900"
-author: "Mark Vladimir Prizmic (Independent Researcher, Anaheim, CA; ORCID 0009-0005-7729-3029)"
+title: "« Toussez deux fois »: twenty-one coded love notices in *La Dépêche tunisienne*, Tunis, 1897–1900"
+author: "Mark Vladimir Prizmic`\\\\`{=latex}`\\small`{=latex} Independent Researcher, Anaheim, CA; ORCID 0009-0005-7729-3029"
 header-includes:
   - \usepackage{xurl}
-date: "Working paper, version 1, 28 December 2026"
+date: "Working paper, version 2, 28 December 2026"
 geometry: margin=2.2cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -11,20 +11,20 @@ mainfont: DejaVu Serif
 
 ## Abstract
 
-*La Dépêche tunisienne*, the main French daily of Tunis, printed coded private messages in its *Petite correspondance* column. This paper gives the text, a reading and an English translation of seventeen notices of 1897–1900 read here for the first time or more fully than before, and of three more already read by others. They are taken from the page images on Gallica. The keys are simple: two shifts in an alphabet without W, one shift in the full alphabet, two substitution alphabets, a number alphabet and words written backwards. Of the 784 words of the seventeen notices, 767 (97.8%) are read; every notice is read at 90% or more. Most come from a few correspondents: a man who signs Albert, writing to "adorée" and "mignon" in 1897–99 (his notices mention Médenine, Tataouine, Versailles and Sfax); a man who signs Albert in July 1897 and arranges to pass letters at the band concert without her brother noticing; an "I." writing to "J."; a "V." or "A." writing to Vanda; and a Vercingétorix writing to Marguerite.
+*La Dépêche tunisienne*, the main French daily of Tunis, printed coded private messages in its *Petite correspondance* column. This paper gives the text, a reading and an English translation of twenty-one notices of 1897–1900 read here for the first time or more fully than before, and of three more already read by others. They are taken from the page images on Gallica. The keys are simple: two shifts in an alphabet without W, one shift in the full alphabet, two substitution alphabets, a number alphabet and words written backwards. Of the 1,050 words of the twenty-one notices, 1,028 (97.9%) are read; every notice is read at 90% or more. Most come from a few correspondents: a man who signs Albert, writing to "adorée" and "mignon" in 1897–99 (his notices mention Médenine, Tataouine, Versailles, Paris and Sfax); a man who signs Albert in July 1897 and arranges to pass letters at the band concert without her brother noticing; an "I." writing to "J."; a "V." or "A." writing to Vanda; and a Vercingétorix writing to Marguerite.
 
 ## 1. Source and prior work
 
 The column appears on page 4 of the paper, three times a week. The issues used are listed with each notice below (Gallica, collection cb32756164v). The notices were found by machine in the PleIAs French-PD-Newspapers text and then read from Gallica's page images; all transcriptions in the data file come from the images.
 
-**Prior work.** CypherSolver's French newspaper audit of 13 December 2026 (<https://github.com/dbourdeau/cyphersolver>, folder research/audit\_2026-12-13\_french\_shifts, checked at commit bda3af9c7, 28 December 2026) lists 38 notices of this paper with machine-shifted text, publishes the substitution key of the "Nakz" series with partial readings of nine notices (10471, 10477, 10480, 10487, 10499, 10510, 10511, 10512, 10513), reads the "bonjour mignon" series by shift, and partly reads the number notice 10501 ("chère Vanda … amour"). Its listing is credited here. Of the notices in this paper:
+**Prior work.** CypherSolver's French newspaper audit of 13 December 2026 (<https://github.com/dbourdeau/cyphersolver>, folder research/audit\_2026-12-13\_french\_shifts, checked at commit e4a8eb4, 28 December 2026) lists 38 notices of this paper with machine-shifted text, publishes the substitution key of the "Nakz" series with partial readings of nine notices (10471, 10477, 10480, 10487, 10499, 10510, 10511, 10512, 10513), reads the "bonjour mignon" series by shift, and partly reads the number notice 10501 ("chère Vanda … amour"). Its listing is credited here. Of the notices in this paper:
 
-- ten are not in that listing (T01–T07, T13, T15, T16);
+- fourteen are not in that listing (T01–T07, T13, T15, T16, T18–T21);
 - five are listed but not read there (the July 1897 series, CypherSolver 10482, 10498, 10490, 10476, 10494);
 - two are read there in part and are read in full here (T14 = 10501, T17 = 10506);
 - three are already read there and are given only as a checked edition (E01 = 10499, E02 = 10477, E03 = 10483).
 
-The Nakz notices T01–T05 use CypherSolver's published key: they are first readings, not a new key.
+The Nakz notices T01–T05, T18 and T19 use CypherSolver's published key: they are first readings, not a new key.
 
 No other reading was found (searches of 28 December 2026: Zenodo; GitHub code, issues and pull requests; the AI Decipherment Register; the web). Printed works on the Tunisian press were not seen.
 
@@ -33,9 +33,9 @@ No other reading was found (searches of 28 December 2026: Zenodo; GitHub code, i
 | Series | Key (plain → cipher) |
 |---|---|
 | "18 juin", May–June 1897 (T06, T07) | each letter 4 places on in the full alphabet |
-| "18 juin", from late June 1897 (T15) | each letter 8 places on in the 25-letter alphabet without W |
+| "18 juin", from late June 1897 (T15, T20, T21) | each letter 8 places on in the 25-letter alphabet without W |
 | July 1897, "15 août" (T08–T12) | a=q b=p c=s d=r e=u f=t g=w h=v i=y j=x l=z m=b n=c o=d p=f q=i r=k s=n t=g u=e v=h x=m z=l |
-| "Nakz" (T01–T05, E01, E02) | a=u b=p c=k d=f e=a f=v g=q h=l i=g j=b k=x l=r m=m n=h o=c p=y q=s r=n s=i t=d u=z v=t x=o y=j z=e (CypherSolver's key) |
+| "Nakz" (T01–T05, T18, T19, E01, E02) | a=u b=p c=k d=f e=a f=v g=q h=l i=g j=b k=x l=r m=m n=h o=c p=y q=s r=n s=i t=d u=z v=t x=o y=j z=e (CypherSolver's key) |
 | "QQ", 1900 (T17) | each letter 13 places on in the 25-letter alphabet without W |
 | Vanda (T14) | numbers: a=30, b=29, c=28 … (30 minus the letter's place, a = 0) |
 | Backwards (T13, T16) | each word written backwards; T13 also reverses the word order |
@@ -148,6 +148,30 @@ To Marguerite. Remember these words: I always think of you and love you tenderly
 
 Always darling, despite the silence. Follow my advice; you will find me as you pass through Tunis. [...] I thirst for the delights you let me taste. A million burning kisses all over your beautiful body.
 
+**T18. 1897-04-08**, heading *Nakz*, Nakz; first reading; 96.3% of words read. Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k579274q>, page 4.
+
+> Reçu. Mettrai lettre dim[anche] matin: si arrive pas midi, attention lundi matin. Imp[or]t[ant] être mèche p[ou]r lui. Adorée, me rend la vie. Donne-moi lèvres chéries longtemps.
+
+Received. Shall post letter Sunday morning: if it has not come by noon, look out Monday morning. Important to be in league with him. Adored one, you give me life. Give me your dear lips for a long time.
+
+**T19. 1897-05-06**, heading *Nakz*, Nakz; first reading; 92.0% of words read. Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k5792965>, page 4.
+
+> Reçu lundi matin. Si seule, ch[érie?], veux entrevue nuit. Si mère vient, préf[ère?]. Toi arrive tard [à] bord, moi tôt; resterai cabine si possible. T'adore, idole.
+
+Received Monday morning. If alone, darling, I want a meeting at night. If mother comes, rather [not?]. You arrive late on board, I early; shall stay in the cabin if possible. Adore you, idol.
+
+**T20. 1898-06-25**, heading *18 JUIN*, 18 juin, mignon; first reading; 98.0% of words read. Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k5795738>, page 4.
+
+> Bonjour mignon. C'est aujourd'hui notre anniversaire, je sais que tu as dû y penser. Notre amour est toujours intact comme moi. Prends provisions patience pour arriver anniversaire prochain. Paris a aucune influence sur moi. Ai vu beaucoup jolies femmes, mais image douce amie est seule dans mon coeur. Dans dix jours tentations seront finies, penserai seulement à mon métier. Sortirai le moins possible, à moins que tu me donnes ordre. Occuperai pas changement pour Tonkin. Écris-moi vite, suis inquiet sur ton état esprit. T'aime, t'adore, à toi, à toi seule, ma mignon. Mon adorée, mille fous baisers. Avi.
+
+Good morning, mignon. Today is our anniversary; I know you must have thought of it. Our love is as intact as I am. Lay in a store of patience to reach next anniversary. Paris has no influence on me. Have seen many pretty women, but the image of my sweet friend is alone in my heart. In ten days temptations will be over; shall think only of my work. Shall go out as little as possible, unless you order me to. Shall not seek a transfer to Tonkin. Write quickly, I am anxious about your state of mind. Love you, adore you, yours, yours alone, my mignon. My adored one, a thousand mad kisses. Avi [= Ami?].
+
+**T21. 1898-08-15**, heading *18 juin*, 18 juin, mignon; first reading; 100.0% of words read. Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k579607p>, page 4.
+
+> Bonjour mignon. Reçu tes deux bonnes lettres. Je savais que tu m'écrirais pour ma fête et j'attendais, car de plus cela coïncidait avec la tienne. Je te souhaite d'abord la santé, puis, ma mignonne, plus de bonheur que tu en as eu jusqu'à présent. Aime-moi bien comme je t'aime. Tu es toujours ma petite mignon adorée. J'ai été vraiment peiné de tout ce qui t'arrive. Écris-moi plus souvent, car je ne suis pas tranquille lorsque j'attends trop longtemps de tes nouvelles. Mille tendres baisers, ma mignon chérie, et encore mille autres plus tendres si cela est possible, à l'occasion de ta fête. Je t'aime sincèrement, je t'adore, à toi, à toi seule. Ami.
+
+Good morning, mignon. Received your two kind letters. I knew you would write for my name-day and I was waiting, all the more since it fell on yours. I wish you health first, then, my darling, more happiness than you have had until now. Love me well as I love you. You are still my little adored mignon. I was truly grieved at all that has happened to you. Write more often, for I am uneasy when I wait too long for your news. A thousand tender kisses, my dear mignon, and a thousand more still tenderer if that is possible, on your name-day. I love you sincerely, I adore you, yours, yours alone. Ami.
+
 **E01. 1897-07-03**, heading *(none)*, Nakz; edition only, CypherSolver 10499; 100.0% of words read. Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k579350t>, page 4.
 
 > Lu mot dép[êche]. Merci mille f[ois], ador[ée]. Comb[ien] triste ici s[an]s toi. Serai d[an]s 4 mois env[iron à] Tun[is]. Te préviendr[ai]. Ai hâte savoir si ressens enc[ore] sympt[ômes]. Tâche être heur[euse], aim[ée]. Je t'ador[e] plus que jam[ais]. À toi t[ou]t. Bais[ers] pass[ionnés].
@@ -168,9 +192,11 @@ My thoughts never leave you, lovely adored one. When shall I at last fully enjoy
 
 ## 4. Counts
 
-`check.py` recounts every figure from `readings.tsv`: 20 notices; 17 claimable (15 first readings, 2 fuller readings); 784 words in the 17, 17 doubtful, 767 read (97.8%); lowest single notice 90.0% (T03). The three edition-only notices have 88 words, 2 doubtful.
+`check.py` recounts every figure from `readings.tsv`: 24 notices; 21 claimable (19 first readings, 2 fuller readings); 1,050 words in the 21, 22 doubtful, 1,028 read (97.9%); lowest single notice 90.0% (T03). The three edition-only notices have 88 words, 2 doubtful.
 
 ## 5. Limits
+
+- Version 2 adds T18–T21. In T19 the printer has set the cipher letter *h* (plain *n*) as *r* (plain *l*) throughout, so the cipher gives *vielt* and *cabile*; the reading takes them as *vient* and *cabine*.
 
 - The share read is a count of words judged sound by sense; misprints of single letters (common in this paper) are corrected in the reading and listed in the data file, not counted as unread.
 - Only issues present in the PleIAs text set (1,136 of 1896–1900) were searched; the full run on Gallica was not.

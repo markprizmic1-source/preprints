@@ -16,8 +16,12 @@ T14	1897-09-11	Vanda (number alphabet)	fuller reading	18	0	100.0
 T15	1897-09-28	18 juin, mignon	first reading	72	0	100.0
 T16	1897-12-09	backwards	first reading	18	0	100.0
 T17	1900-07-19	QQ	fuller reading	31	1	96.8
+T18	1897-04-08	Nakz	first reading	27	1	96.3
+T19	1897-05-06	Nakz	first reading	25	2	92.0
+T20	1898-06-25	18 juin, mignon	first reading	99	2	98.0
+T21	1898-08-15	18 juin, mignon	first reading	115	0	100.0
 E01	1897-07-03	Nakz	edition only	40	0	100.0
 E02	1897-07-10	Nakz	edition only	37	1	97.3
 E03	1897-09-16	shift	edition only	11	1	90.9
-notices 20 {'first reading': 15, 'fuller reading': 2, 'edition only': 3}
-claimable 17 words 784 doubtful 17 read 97.8%
+notices 24 {'first reading': 19, 'fuller reading': 2, 'edition only': 3}
+claimable 21 words 1050 doubtful 22 read 97.9%
