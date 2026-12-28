@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (185)](#historical-cryptography-185) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (186)](#historical-cryptography-186) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -25,9 +25,9 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (185)
+## Historical cryptography (186)
 
-177 papers and notes, 164 of them on Zenodo. They are grouped by where the correspondence belongs, and inside each group by the date of the document. The Zenodo records are also gathered in one collection (link below).
+178 papers and notes, 165 of them on Zenodo. They are grouped by where the correspondence belongs, and inside each group by the date of the document. The Zenodo records are also gathered in one collection (link below).
 
 **Type** says how the text was reached, as the paper itself states it: *Key rebuilt* (the key was worked out here, from the text or from a decipherment of the time); *Known key* (read with a key that survives or that someone else published); *Edition* (the letter was deciphered at the time or printed, and is edited here); *Shorthand* (a published shorthand system, read); *Analysis* (not solved); *Decipherment* (the title does not say which). *Partial* marks a reading the paper calls partial, provisional or a draft. The type is not a claim of priority: each paper states its own earlier work.
 
