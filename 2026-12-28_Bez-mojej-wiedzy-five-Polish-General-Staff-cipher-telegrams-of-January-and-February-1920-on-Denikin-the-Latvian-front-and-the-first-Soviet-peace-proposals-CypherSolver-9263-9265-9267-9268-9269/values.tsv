@@ -1,0 +1,169 @@
+# Values used in this paper beyond the grade A/B entries of CypherSolver targets/kodst1920/key.tsv. Frame units.
+# class K = value in key.tsv at grade C, accepted because every use here fits; E = Prizmic 2026, earlier papers on 6743 and on 6832, 6833, 6834, 6839; P = proposed by agp1p7 (CypherSolver PR 3597);
+# A = new, makes sense in two or more telegrams; B = new, one other place, or one place with a forced split or a known fact; G = conjecture, shown in brackets and NOT counted as read.
+# S = not a value but a clerical slip: the other copy of the same telegram has, in the same place, the unit named in the evidence, one figure or a swap away (0078: two figures); read as that unit, counted as read.
+# ^n = keep the first n letters. Numbers in the evidence are catalogue nos. of published texts (targets kodst1920, kodst1920b); ocr = raw OCR rows of research/audit_2026-12-13_kodst/fits.tsv; 9263-9269 = this paper; [..] = the unit.
+unit	value	class	evidence
+3864	objaśn (or wyjaśn)	B	9263 [..]ienie na stronie; ocr9281 należy dokładnie czytać [..] .. kodu
+6828	ienie	K	
+0708	długi	A	7059 w nie-[..]-m czasie; 9263 [..]e depesze szyfrow-
+6200	ane	G	9263 szyfrow[..]
+8180	kilka	B	9332 przekracza .. [..] tysięcy; 6552 przybyło [..] bolszewików; 9263
+7146	krotn	B	9263 kilka-[..]-ie
+4630	słow	B	6652 szyfrowany [..]em METUS; 9263 zmieniając kilkakrotnie [..]o
+3846	an	K	
+3118	liwe	K	
+7406	and	B	9263 [..]-re-ewsk
+3296	ewsk	A	6744 łot-[..]^4-a; 6378; 6844 Georgi-[..]
+7766	niech	B	7030 . [..], generał; 9263 [..] jadą
+0849	dą	A	6272 za zgo-[..]; 6793 oddziały wej-[..] do; 6851 ..-[..]-ce; 9263 ja-[..]
+8679	pia..	B	9263 do [..]^3-ti-gor-ka
+3566	ka	K	
+5376	konsulat	B	6679 [..] łotewski odmawia wiz; 6576 [..] polsk. attaché
+0766	se	K	
+9875	was	K	
+3558	topol	A	ocr9383 Styr przez .. - [..]^4-rów (Toporów); 9263 Sewas-[..]-u
+9246	został	G	6403 and 9263 zatrzymany [..]; tu also fits
+0555	m	K	
+6698	tka	E	
+6187	cu	B	6739 w koń-[..] grudnia; 9263 w koń-[..] stycznia
+7207	urlop	A	6425 na [..]; 6395; 7019 o [..]owanie go na plebiscyt; 9263
+0228	iec	B	9263 ob-[..]-any; 6557 Ulin-[..]
+9869	go	K	
+2241	telegraf	A	6507 proszę [..]ować jaką drogą; 7022 odpowiedź [..]ować; 9263
+3693	ować	K	
+9546	potwierdz	B	9263 proszę telegrafować [..]ie odbioru
+7676	odbior	A	6849 celem [..]u wagonów amunicji; 6510 od chwili [..]u noty; 9263
+5937	nasze	A	6380 szyfru [..]go; 7007 z [..]mi okrętami; 9244 na [..] terytorjum; 6793 [..] oddziały
+8327	końcow	B	9265 [..]ą linję ofensywy; 6309 do [..]^4-a (do końca)
+3779	j	K	
+8884	:	K	
+0148	rzeka	A	6755 Berezyna; ocr9383 Ryta; Siniucha
+3036	jezioro	A	6793, 9265 Oswoja; 9267 linja [..] Manycz; ocr9257
+2056	dryss	B	6793 and 9265, end of the line Siniucha-Oswoja; 7011 w rejonie Połocka i [..]
+4451	podobno	A	7005 udającej się [..] na nasz front; 6739 został [..] w końcu grudnia; 9265 (spelled out two lines later)
+8954	ustąpi	G	9265 Denikin podobno [..]ł
+8626	wyjechał	A	6744, 6749, 6443, 7008, 7019, 6413, 6564 z Krymu; 9265
+8101	·	K	
+1104	wra..	A	6553 [..]-ych do kraju (wracających); 9265 [..]^3-n-ge-l
+9434	stwierdz	A	6653, 6266 [..]ono; ocr9387 [..]ając iż; 6680 [..]enia; 9265
+9091	litw	A	9265 porozumienie [..]; 6810
+3122	·	K	
+9501	niemc	A	ocr9247, 9264; 9265
+5750	ami	K	
+2556	attaché	A	6360 polskiego [..] w; 6415 przez naszego [..]; 6840 [..] w Wiedniu; 9265
+1105	kown	G	9265 French attaché at [..]
+8906	·	K	
+7814	^9	E	
+9273	paryż	A	6360 attaché w [..]; ocr9360 and ocr9370 (both to Paris) wyjechał do [..]a; 6846; 9265
+2267	·	K	
+2215	ch	K	
+4497	generał	K	
+7910	enie	K	
+7172	wspólnie	B	7057 rokowania .. [..] z Polską; ocr9257 [..] z Łotyszami; 9265
+3563	szą	E	
+5474	liś..	A	6728 zaję-[..]^3-my Owrucz; ocr9250 zdoby-[..]-my; 9265 zaję-[..]-my
+3726	linję..	A	ocr9239 [..]^5 już wykreśloną; ocr9255, 6728, 9265 zajęliśmy [..]^5
+4922	bór	G	7058 so-[..] kijowski
+3328	sar	A	6755 [..]janką do Dźwiny; ocr9408 bolszewicy zajęli [..]-ny; 9265
+0382	jan	B	9265 Sar-[..]-ka
+6409	w	B	ocr9249 [..] najbliższym czasie; 9265
+6143	jezioro..	B	6291 część powiatu [..]; 9265 [..]^7 = jezioro
+0569	stacja	G	before places in -owo: 6793, ocr9257, 9265
+2259	pyta	B	ocr9257 and 9265 [..]-łow-o (Pytałowo)
+8846	resz..	A	6793, ocr9257, 9265, 9267 na [..]^4-cie frontu
+7614	front	B	9265 where the parallels have front
+5827	wschodni	A	6475 o Galicji [..]ej dementować; 6793, ocr9257, 9265, 9267 na reszcie frontu [..]ego; 6291 [..]e część powiatu
+6614	wypad	K	
+5697	oczyszcz	G	9265 celem [..]enia przedpola
+8500	en	K	
+0239	przedpo..	B	9265 [..]^7-la; ocr9257 has przed- + .. here
+7525	wszędzie	G	9265 ataki nieprzyjaciela [..] odparto
+2095	na froncie	B	6579 [..] krymsk-; 9265 [..] podolskim
+3829	podolsk	E	
+3109	im	E	
+9137	niezmie..	B	9265 naogół [..]-ni-ona
+7371	na froncie	A	6579 [..] Wrangla; 7021 [..] krymskim; 6516 [..] polskim; 9267
+8952	zachodni	A	6417 front [..] obsadzać będzie 10 armja; 6793 na front.. [..]m; 9265
+8675	zajmow	A	6370, 6319, 7028; ocr9257; 9265
+2631	przyzna	A	6418 [..]li; 9265 [..]nych terenów (ocr9257 spells przyznanych)
+7827	ch	K	
+9094	liwe	B	6265, 6810, 6848; 9265 moż-[..]
+6642	10	K	
+0372	bieżąc	B	6793 3-go [..]ego; 9265 do 10 [..]ego
+0862	ego	E	
+9788	skutek	K	
+7214	dniow	G	9265 [..]ego opóźnienia
+2953	opóźn	A	6754 donieść o [..]ienie przybycia; ocr9257; 9265
+0224	przyby..c	A	7160 o [..]iu okrętów; 6754 [..]ia; 7031; 9265
+7302	koalic..	A	ocr9253 wojsk [..]^6; ocr9257; 9265
+5652	ch	K	
+7092	.	K	
+8862	30	B	9265 [..]/1 at Cieszyn: the commission arrived on 30 Jan 1920 (Pałys 2021); 7022 a number before miljonów
+8157	przybył	K	
+0293	cieszyn	B	9265 as above; 7019 urlop na plebiscyt do [..]
+5987	yjna	A	6837 komisja koalic-[..]; 6516 dywiz-[..]; 9265
+2064	·	K	
+4720	morz	B	9267 10 lutego oddziały nasze doszły do [..]a: Puck, 10 Feb 1920
+2015	nawiązan	P	
+3142	narad..	G	7059, 9267 [..]^5-y w sprawie rokowań
+2470	rokowań..	B	ocr9264 dla ewentualnych [..]^7 z bolszewikami; 9267
+9891	utworzono	A	6690 tego dnia [..] front zachodni z siedzibą w; 9267
+5207	przy	A	6414 oficerów łącznikowych [..] dywizjach; 7019; 9267
+1561	ministerstw	B	6794 zakomunikowane [..] 1562; 9267
+1562	spraw zagranicznych	A	6790, 7164 ms [..]; 6794; ocr9428; 9267
+7668	komisj	A	6424 skład siłowy [..]i mińskiej; 6844 przez [..]ę; ocr9238 w kwestjach [..]i; 9267
+4550	ę	K	
+1028	materja(ł)	G	9267 [..]łów i warunków
+0997	warunek..	A	6502 na skutek .. i [..]^5-ku; 9267 [..]^5-ków
+3985	łoż	A	ocr9428 z od-[..]-eniem terminu do 15 stycznia; 9267 przed-[..]-enia
+3824	panu	B	9267 [..] ministrowi
+0258	minist..	B	9267 [..]^6-row-i
+3879	patk	G	9267 ministrowi [..]owi: Stanisław Patek
+9242	numeral (3 or 7)	G	an army number in 6272, 6290, 6293, 6418; day in 9267
+7702	ratyfik	G	9267 [..]ano pokój z Estonją
+2348	ano	B	6420, 6425; 9235 Bar-[..]-owski
+5743	pogłosk	B	9234 są tu [..]i o; 6307 [..]i o zamiarach Polski; 9267
+2251	^7	A	7170 komunik(^7)uje; 6272, 6300, 6790; 9267 wyjeżdż(^7)ie. A second sign beside the key's own
+2752	fałszyw	B	9267 pogłoski [..]e; 9331 z gruntu [..]ą
+2624	· (abbreviation)	B	9267 Deni[..]; 6308 ło[..]; 6582 Ch[..]
+1923	znajd	K	
+4793	k	G	9267 Ti-cho-r-ie-c-[..]
+5814	niki	G	9267 de-[..]-now-cy
+3669	cy	A	6739 głównodowodzą-[..]; ocr9404 ty-się-[..]; 9267 -now-[..]
+8635	odpar	A	ocr9394 (2 pp.) została [..]ta; 9267 [..]li
+9260	hall	A	9268 [..]-er; 9241 b. armji generała [..]; 6491 [..]-er-czyk-ów
+8533	podporucznik	A	9268 "Haller generał [..]": the sheets are signed "Haller ... Generał podporucznik"; 9234 porucznika lub [..]a; 6403 z [..]em; 6389 [..]owi. rotmistrz would fit those three but cannot follow generał
+3839	67	B	9268 nr [..]N (6 7 N): the sheet repeats the number figure by figure
+3102	6	K	
+0793	7	B	9268 6 [..] N; 6587 ma być [..], nie 1
+8940	wysła	B	6584 telegram [..]ny do Gdańska; 9268
+4213	moj	B	9268 bez [..] [..]y
+1949	wiedz	B	9268 bez [..] [..]y
+1336	łab	B	9268 mog-[..]-y
+6487	wywoła	A	6291, 6301 dla [..]nia; 9268
+7311	względn	A	6682 o możliw.. [..]ie; 6289, 6684 u-[..]-ienia/ić; 9268 u generała [..]ie u marszałka Focha
+3159	cha	B	9268 marszałka Fo-[..]
+6250	że	A	6440, 6745, 6582; 9268
+3222	uje	P	
+9784	cką	B	9268 Rosją sowie-[..]
+3228	co	A	7030 [..] prędzej; 6662 [..] znaczy; 6507, 6414 na [..] się nie zgodził; 9268
+3870	chwilow	B	6793 [..]e zajęcie; 9268 jest [..]o niemożliwem
+0216	możliw	K	
+8577	wzmacn	G	9269 [..]ia się nieprzyjaciel
+0301	miejsca	B	ocr9393 w [..]ch na wschód od Berezyny; 9269 [..]mi
+9991	większe	P	
+1421	il	B	9269 w większej [..]ości
+9854	propozyc	A	ocr9372 zwrócił się z [..]ją zajęcia Wilna; 6414 zgodzić się na [..]ę
+6980	przygotowaw	A	6810 prowadzone w NaczDow [..]cze prace; 9269
+8514	stu	K	
+9476	jowa	A	7058 zniszczeniu Ki-[..]; 9269 stud-[..]-nie
+8690	warunk..	A	6583 na jakich [..]ach; 9269
+2564	szł	S	9267 circular; Riga copy 2654
+5628	i	S	9267 circular; Riga copy 5682
+0078	ie	S	9267 circular; Riga copy 2278
+3040	sowiec	S	9267 Riga; circular 3840
+3028	^3	S	9267 Riga; circular 6028
+7870	estonja	S	9267 Riga; circular 7878
+7181	ge	S	9265 Riga; circular 7180
+4491	generał	S	9265 circular; Riga copy 4497
