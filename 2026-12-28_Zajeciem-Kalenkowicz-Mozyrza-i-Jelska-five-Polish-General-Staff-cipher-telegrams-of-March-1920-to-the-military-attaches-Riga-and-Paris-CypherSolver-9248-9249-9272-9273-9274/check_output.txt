@@ -1,0 +1,106 @@
+== typed copy against tape
+9157A groups 130 differ 2 [('1836', '1838'), ('5471', '3471')]
+9157B groups 88 differ 0 []
+9157C groups 140 differ 0 []
+9986A groups 107 differ 0 []
+10112 groups 144 differ 2 [('7289', '7389'), ('4122', '41?2')]
+10189A groups 208 differ 1 [('1935', '193?')]
+10189R groups 207 differ 4 [('4983', '4986'), ('4117', '4114'), ('1524', '1624'), ('3807', '3806')]
+10719R groups 171 differ 6 [('0741', '0?41'), ('0885', '?885'), ('7673', '76?3'), ('7387', '738?'), ('6065', '6?65'), ('2533', '253?')]
+10719A groups 149 differ 0 []
+== groups between or beside the blocks (indicators and markers)
+9157A groups 130 left out [(0, '1174')]
+9157B groups 88 left out [(4, '2222')]
+9157C groups 140 left out [(4, '3333')]
+9157R groups 130 left out [(0, '3975')]
+9986A groups 107 left out [(0, '1174')]
+9986R groups 107 left out [(0, '3946')]
+10112 groups 144 left out [(0, '4089'), (92, '3333')]
+10189A groups 208 left out [(0, '1197'), (78, '3333'), (142, '4444')]
+10189R groups 207 left out [(0, '3975'), (77, '2222')]
+10719R groups 171 left out [(0, '3974')]
+10719A groups 149 left out [(0, '1164'), (88, '5555')]
+== Riga copy against the other copy, digit order removed
+9157 units 129 129 aligned equal 129
+9986 units 106 106 aligned equal 105
+    replace ['6401'] ['6301']
+10189 units 205 205 aligned equal 191
+    insert [] ['8185']
+    delete ['9164'] []
+    replace ['7689', '7457', '2086', '7695', '0679', '0604', '4062'] ['9667', '5184', '6035', '7808', '2577', '0439']
+    replace ['7806'] ['7808']
+    replace ['8226', '4567', '1945', '0061', '6906'] ['5613', '1776', '3194', '0132', '1836']
+    insert [] ['3625']
+10719 units 147 170 aligned equal 138
+    replace ['0606'] ['0604']
+    replace ['0544'] ['5544']
+    replace ['1858'] ['1851']
+    insert [] ['9516']
+    replace ['8516', '2086', '9517', '0637', '3594'] ['7689', '0780', '5184']
+    delete ['9869'] []
+    insert [] ['0866', '2139', '3122', '9932', '9850', '2620', '3144', '7785', '8341', '5044', '6296', '1328', '1828', '3840', '7805', '6840', '5737', '8668', '6616', '8626', '5466', '9272', '3782', '0439', '4036']
+== count
+9248 = 9157/II             units 355 key A/B 269 (75.8%) +A 16 +W 5 +P 30 +S 14 unread 21 | read 334 (94.1%), without S 90.1%
+   common                  units 129 key A/B 92 (71.3%) +A 4 +W 0 +P 17 +S 10 unread 6 | read 123 (95.3%), without S 87.6%
+   Bern                    units 87 key A/B 65 (74.7%) +A 5 +W 4 +P 5 +S 0 unread 8 | read 79 (90.8%), without S 90.8%
+   London                  units 139 key A/B 112 (80.6%) +A 7 +W 1 +P 8 +S 4 unread 7 | read 132 (95.0%), without S 92.1%
+      9157A na odcinku pole sk sze ^3 regi(ment) ^4 ^4 em wypad ów rozbi li liś my brygad ^6 ę bolszewick ą . nieprzyjaciel koncentruj e now siły . na res z cie front u bez zmian ia ny . w kow nie wybuch ł bunt załoga ^5 i , o bolszewick em/im (ending) za barw ieniu . rozruch y chwilow o stłumion e . oczekiwa(ne) ^8 ne są dalsze <0305> y oddział ów , główn o dowod(z) zą cy generał la tu kas ustąpi ł . dowództwo ob jął ponownie generał żu kow ski . gruz in i , <3023> ^5 <7101> an i przez <9870> es e row , za atak owa li deni kin ow ców w kierunku socz i . de nik in <9522> ł <7959> gruz ji
+      9157B.pad be l l um
+      9157B . ( powtórzyć ^7 enie ) <8884::?> na front podolsk im , celem lepsz j obron y linji kolej owej płoskirów - <5552> , własne zaję ły linj j ę stara sie nia wa - <5968> - de raz nia - <7223> <6168> <7871> . <4968> -go lutego roz pocz y naj ą się w warszaw <8906:·?> rokowania z niemc ami i w , m . gdańsk iem , co do wszelk go tranzyt u przez ter ^3 y tor ju m polsk
+      9157C.pad gl o r ia
+      9157C . ( powtórzyć ^7 enie ) <8884::?> na <7778> m front bolszewick im naogół spokój . bolszewicy na front ^4 cie kaukaz kiem ma <7086> generaln ą ofensyw ę na staw ro pol . grupa szy l linj ga <3516> ta do granic y rumuńsk iej wzdłuż dniestr u . bolszewicy nacisk ją pod ty ras polem . Rumuni zab(ezpiecz) ^3 ^3 ran ia ją przej ści a deni kin ow com na własne tera ^3 y tor ju m . do szł ^3 o do zbro j ne go star cia pod ma jak ami rumun ów z deni ki now ^3 ca mi . przes ^5 ła ć <3086> sił wojskowych polsk ich <1325> i obecnie przeby wa ją cy ch w rosj <8101:·?> . mog ą być wiadomości oficer ^4 ja l ne
+9249 = 9986/II             units 106 key A/B 81 (76.4%) +A 5 +W 1 +P 9 +S 3 unread 7 | read 99 (93.4%), without S 90.6%
+      9986A na odcinku polesi(e) ^5 ^5 kiem nieprzyjaciel kontynu ^7 uje umacn ia nie ob ron y . n cał front własne lokaln e wypad y . rumunj otrzymał a propozycj pokoj ow ą od rządu sowiec ów . stanowisk o rumunji będzie nie wąt ^3 ^3 p li wie <6281> owe . w warszaw <8101:·?> w najbliż szy m czas ie roz pocz n ą się obrad y z rumunj <3122:·?> , finland <2064:·?> , ło t w ą i ukraina <8906:·?> , <4689> wspólne go stanowisk a wobec sowiec ^3 de p ji . bolszewicy ponownie zaję li ro etów i nach i cz <9758:ewakuacj?> ^3 n
+9272 = 10112/II            units 142 key A/B 105 (73.9%) +A 5 +W 0 +P 16 +S 9 unread 7 | read 135 (95.1%), without S 88.7%
+      10112.1 si r to wer ^3 ^3 i władz e koalicyjn ^6 ^6 yjne plebiscyt owe <8133> , aby wschodn e <4473> y most ów w t cze wie i <6029> <8101:·?> były obsadz e przez władz e miejsc owe . należy przedstawi(ć) marszał kow i fo ch owi zna cz enie utrzymani a mos t ów w trzeba ^4 w ie i kwi dz y niu przez wojsk polsk , z punkt u widz en ia <0999> iego i tranzyt owe go i prosi o interwen c ę . ta me si s
+      10112.2 w raz ie nie moż liw ości uzysk an ia zgo d y strze(g) ^5 ^5 że nia tych objek etów przeznaczenie ^5 ^5 <5793> polsk e pro si ć , aby ich strze(g) ^5 ną <4527> i aljan ckie , a nie si c her ^3 ^3 h ei t swoj e h r
+9273 = 10189/II            units 205 key A/B 153 (74.6%) +A 9 +W 3 +P 22 +S 8 unread 10 | read 195 (95.1%), without S 91.2%
+      10189A.1 na odcinku pole sk nieprzyjaciel za atak ował nas znaczne mi sił . po odpar ci u atak <2239> ^7 <4468:ły?> do kontratak ^5 akcj ji . wal ki w . na front wołyński m nieprzyjaciel nieprzyjaciel za chow uje się akt y w nie i ostrzeliw uje artyler ją zwia hel(singfors) ^3 ^3 . celem zaję cia wspólne go stanowisk a wobec sowiec ^3 dep ^3 ji i piln iego in te r r eg nr ^3
+      10189A.2 zawarc ia konwencj i roz pocz ęły się obrad y z delegac ją <1671:fi?> n landzk <7092:.?> delegacja ło te w ska przybył a dzisiaj <9242> -go marca . na front przeciw deni kin owco m bolszewicy zaję staw ro pol . na tył ach deni ki na <9870> es e row zaję ły tu ap se . e pi ta gor as
+      10189A.3 polsc misja na syberja <3122:·?> generała bar an owskie go przybył a 9 . lutego do sza n g ha ju . dalej jed ie do cha r b i n u . oddział z dywizj i <0972:syberyjsk?> iej pod dowództw em pułkownik a rum szy k prze dost ał się do mandat ^4 ^4 żu r ji i ewaku(acja) ^5 je się na <8921> <2624>
+9274 = 10719/II            units 170 key A/B 125 (73.5%) +A 4 +W 2 +P 19 +S 12 unread 8 | read 162 (95.3%), without S 88.2%
+      10719R.1 <2074> kontr(ofensywa) ^5 ^5 akcja na odcinku polesi(e) ^5 ^5 kiem zakończy ła się zaję cie m kal en kow i cz , mozyrz a i je l nr . 2 -go dywizj e bolszewick ie zupełn ie rozbit e . wziąć ^3 ę to olbrz y mi ą zdoby cz . rząd otrzymał <0304> ą not pokoj ow ą bolszewik ów . cz i czer(wiec) ^4 ^4 in wystosować ^9 ł ją w imi en iu republik republik i rosyjsk iej i ukraiń ej , in <0780:ul?> a
+      10719R.2 <4442> nie zawier a ona nic now . na śląsk <8101:·?> <7623> urządz ili <9580> polak ów . czes i prze bran ^4 ^4 i po cywiln emu są żołni e rzam i . komisja koalicyjn ^6 ^6 yjna bez siln a . do warszaw <3122:·?> , celem obra d w spraw ie pokoj u z sowiec ^3 de p ją , wyjechał a delegacja rumuńsk a . na front przeciw deni kin owco m , bolszewicy zaję li stacj ę ti cho rec ka ja
+(9274, copy A)             units 147 key A/B 107 (72.8%) +A 5 +W 2 +P 16 +S 11 unread 6 | read 141 (95.9%), without S 88.4%
+      10719A.1 <2074> kontr(ofensywa) ^5 ^5 akcja na odcinku polesi(e) ^5 ^5 kiem zakończy ła się zaję cie m kal en kow i cz , mozyrz a i je l ska . 2 -go dywizj e bolszewick ie zupełn ie rozbit e . wziąć ^3 ę to olbrz y mi ą zdoby cz . rząd otrzymał <0304> ą not pokoj ow ą bolszewik ów . cz i czer(wiec) ^4 ^4 in wystosować ^9 ł ją w imi en iu republik i rosyjsk iej i ukraiń ej , fo r ti tu do
+      10719A.2 <4442> nie zawier a ona nic now go . na śląsk <8101:·?> <7623> urządz ili <9580> polak ów . czes i prze bran ^4 ^4 i po cywiln emu są żołni e rzam i . komisja koalicyjn ^6 ^6 yjna bez siln a . na front przeciw deni kin owco m , bolszewicy zaję li stacj ę ti cho rec ka ja
+all five                   units 978 key A/B 733 (74.9%) +A 39 +W 11 +P 96 +S 46 unread 53 | read 925 (94.6%), without S 89.9%
+values.tsv entries by tier {'P': 85, 'S': 41, 'A': 24, 'W': 10}
+== fit (key vocabulary only, no plaintext)
+9157A groups 129 tau 9370185426 same margin 187.4 above null 282.3 PASS
+9157R groups 129 tau 9254813670 same margin 187.4 above null 282.3 PASS
+9157B groups 83 tau 5243179680 same margin 152.3 above null 218.3 PASS
+9157C groups 135 tau 4829375061 same margin 236.9 above null 349.3 PASS
+9986A groups 106 tau 1359674280 same margin 199.2 above null 306.8 PASS
+9986R groups 106 tau 1564780239 same margin 199.2 above null 302.0 PASS
+10112.1 groups 91 tau 5943106872 same margin 142.4 above null 242.9 PASS
+10112.2 groups 51 tau 6709254813 same margin 41.7 above null 82.4 PASS
+10189A.1 groups 77 tau 6714852903 same margin 114.0 above null 186.2 PASS
+10189A.2 groups 63 tau 5187439260 same margin 55.8 above null 87.2 PASS
+10189A.3 groups 65 tau 2019546378 same margin 101.6 above null 149.2 PASS
+10189R.1 groups 76 tau 0316754928 same margin 127.9 above null 181.3 PASS
+10189R.2 groups 63 tau 2795430816 same margin 63.9 above null 95.7 PASS
+10189R.3 groups 66 tau 1269754038 same margin 103.9 above null 153.0 PASS
+10719A.1 groups 87 tau 5638412097 same margin 156.6 above null 240.3 PASS
+10719A.2 groups 60 tau 9214807536 same margin 48.7 above null 89.2 PASS
+10719R.1 groups 86 tau 0928451367 same margin 147.6 above null 227.5 PASS
+10719R.2 groups 84 tau 7832019564 same margin 127.6 above null 178.1 PASS
+== control: 2000 random digit orders, hits on key grade A/B units
+9157A groups 129 real 92 random max 33 mean 18.0 >= real: 0
+9157R groups 129 real 92 random max 42 mean 17.8 >= real: 0
+9157B groups 83 real 62 random max 25 mean 11.4 >= real: 0
+9157C groups 135 real 108 random max 34 mean 18.1 >= real: 0
+9986A groups 106 real 81 random max 29 mean 14.6 >= real: 0
+9986R groups 106 real 80 random max 29 mean 14.5 >= real: 0
+10112.1 groups 91 real 67 random max 26 mean 12.5 >= real: 0
+10112.2 groups 51 real 38 random max 17 mean 7.0 >= real: 0
+10189A.1 groups 77 real 61 random max 26 mean 10.5 >= real: 0
+10189A.2 groups 63 real 42 random max 22 mean 8.7 >= real: 0
+10189A.3 groups 65 real 50 random max 25 mean 8.8 >= real: 0
+10189R.1 groups 76 real 59 random max 22 mean 10.3 >= real: 0
+10189R.2 groups 63 real 44 random max 19 mean 8.8 >= real: 0
+10189R.3 groups 66 real 50 random max 20 mean 8.9 >= real: 0
+10719A.1 groups 87 real 69 random max 24 mean 11.9 >= real: 0
+10719A.2 groups 60 real 38 random max 18 mean 8.2 >= real: 0
+10719R.1 groups 86 real 65 random max 25 mean 11.8 >= real: 0
+10719R.2 groups 84 real 60 random max 29 mean 11.4 >= real: 0

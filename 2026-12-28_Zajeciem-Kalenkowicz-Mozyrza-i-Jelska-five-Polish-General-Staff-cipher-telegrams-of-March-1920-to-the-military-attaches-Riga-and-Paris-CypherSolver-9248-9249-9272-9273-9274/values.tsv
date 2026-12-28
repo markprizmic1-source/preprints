@@ -1,0 +1,162 @@
+# Values used beyond the grade A/B entries of CypherSolver targets/kodst1920/key.tsv. Frame units (digit order removed). A = proposed earlier by agp1p7 (PR 3597); W = found in the author's work on other Kod St I telegrams; P = found here, also makes sense in at least one independent telegram; S = found here, only place, natural split. ^n = keep the first n letters of the entry before it; (..) after a value = usual completion. Four-figure numbers in the evidence = CypherSolver catalogue; o + number = raw machine row of CypherSolver research/audit_2026-12-13_kodst/fits.tsv (noisy).
+unit	value	tier	evidence
+0011	h	P	6725 ...h-ei-t; 6685 W-o-h-l; 6414 H-ski
+0051	załoga	P	6426 (twice) wzmocnienie załogi / obecnej załogi koalicyjnej na Śląsku
+0228	rec	S	same
+0267	ia	A	CypherSolver PR 3597, confirmation of a grade C entry
+0325	stacj	P	6793 stacj-ę Sławeczno; o9408 stacj-e
+0498	koalicyjn ^6	P	6426 załogi koalic-yjnej; 9986/10719 komisja koalic-yjna
+0555	m	A	CypherSolver PR 3597, confirmation of a grade C entry
+0580	not	P	6416 w sprawie odpowiedzi na not(ę) Joffego
+0583	uzysk	P	7026 uzysk-anie zezwolenia na przejazd; 6688
+0684	m	A	CypherSolver PR 3597, confirmation of a grade C entry
+0776	owskie	P	6359 żel-i-g-owskie-go
+0921	kal	P	6837, 6476 Kal-enkowicze
+1020	regi(ment) ^4	S	sze-regi-em wypadów
+1225	dz	P	o9392 zga-dz-a się; o9278 cho-dz-ą
+1280	ron	S	ob-ron-y
+1475	wziąć	A	CypherSolver PR 3597, new row
+1575	ewaku(acja)	P	6565, 7023; here ewaku-je
+1588	wer ^3	S	Sir To-wer (Sir Reginald Tower, Danzig)
+1680	przeznaczenie ^5	P	6651 z jakiem przeznaczenie-m; here przez
+1688	ukraina	P	6660, 7018 na Ukrainę; 6659 niepowodzenia ukrain-
+1725	stłumion	S	rozruchy chwilowo stłumion-e
+1741	rum	S	pułkownika Rum-szy (Col. K. Rumsza)
+1750	jak	A	CypherSolver PR 3597, confirmation of a grade C entry
+1773	imi	P	7032 imi-ona własne osób; 6370
+1794	dowod(z)	P	6560 Rozwa-dow-ski; 6746 do wiadomości: dow. armji
+1841	com	P	6421 com-mu-ni-ca-ti-o; 6441 Ukraiń-com
+1851	olbrz	S	the Riga copy at the same place
+1858	olbrz	S	olbrz-y-mi-ą zdobycz
+2054	ponownie	P	6809 Denikin ponownie zajął Rostów nad Donem (znowu fits equally)
+2103	polem	S	Ty-ras-polem
+2138	ap	P	Tu-ap-se; 9239 m-ap(y)
+2176	em/im (ending)	P	6369 wojskiem rosyjsk-im; 6659, 6400 przed ... rumuńsk-im
+2185	ostrzeliw	S	ostrzeliw-uje artylerją Zwia-hel
+2215	ch	A	CypherSolver PR 3597, confirmation of a grade C entry
+2265	szy	A	CypherSolver PR 3597, confirmation of a grade C entry
+2317	delegac	A	CypherSolver PR 3597, confirmation of a grade C entry
+2620	obra	P	celem obra-d w sprawie pokoju; 9378
+2661	akt	P	6401 jedynie akt grzeczności; 6296 z akt-ami
+2999	propozycj	P	6793 propozycję rządu sowieckiego z dnia 29 stycznia; 7163 zgadza się na propozycję kapitana
+3109	im	W	key grade C; see doi:10.5281/zenodo.25707728
+3151	mandat ^4	P	6291 mandat obrony wojskowej Gdańska; 6734; here Mand-żu-rji
+3171	gruz	S	9157 twice: Gruz-ini, Gruz-ji
+3272	ował	P	6415 zakomunik-ował; o9384 atak-ował oddziały nasze
+3443	czer(wiec) ^4	S	Czi-czer-in
+3479	utrzymani	P	7163 kosztów utrzymani-a oddziału; o9242 utrzymani-a tych wojsk
+3490	interwen	P	6410 o interwen-cji przez sztab generalny; 6289
+3498	barw	S	za-barw-ieniu
+3553	zab(ezpiecz) ^3	S	6323 zab-ez-piecz-ony
+3593	zakończy	P	o9378 zakończy-ła się rozbiciem
+3615	ras	P	6755 K-ras-no; o9244 Ty-ras-pole-m
+3625	.	P	key C; 9. lutego
+3635	rozbi	P	7059 rozbi-cie z grupowania; 6431 dywizja rozbi-ta; 6379 rozbi-ciu
+3659	punkt	P	6848 z punkt-u widz-enia; 6682 ważnym punkt-em prasowym; 6652 punkt 4
+3663	przedstawi(ć)	P	6441 należy sprawę ... przedstawić; 6406 przedstawi się
+3669	cy	P	o9404 (2 copies) czterysta tysię-cy karabinów
+3671	cy	P	6308 ukraińs-cy; 6845 -ą-cy-ch
+3681	zupełn	S	dywizje bolszewickie zupełn-ie rozbite
+3711	kwi	S	Kwi-dz-yniu
+3779	j	A	CypherSolver PR 3597, confirmation of a grade C entry
+3829	podolsk	W	see doi:10.5281/zenodo.25708345 (6851, 6809, 6323)
+3846	an	A	CypherSolver PR 3597, confirmation of a grade C entry
+3870	chwilow	P	o9268 jest chwilow-o niemożliwem; 6793 chwilow-e zajęcie
+3873	pod	P	6295 pod-ej-rz-liwość
+3929	ły	P	6425 zaję-ły w pasie neutralnym; 6360 zosta-ły; o9393
+3942	żu	P	two telegrams here: Żu-kowski (Žukauskas), Mand-żu-rji
+3987	wąt ^3	S	nie-wąt-p-li-wie
+4229	kontr(ofensywa) ^5	P	o9378 nasza kontr-akcja w rejonie
+4236	ki	A	CypherSolver PR 3597, confirmation of a grade C entry
+4256	aby	S	prosić, aby ich strzeg-
+4497	generał	A	CypherSolver PR 3597, confirmation of a grade C entry
+4550	ę	A	CypherSolver PR 3597, confirmation of a grade C entry
+4711	obsadz	P	6851 Rumuni obsadz-ili; 6265 obsadz-ić; 6289, 6324 obsad-ę; o9242 do obsadz-enia
+4769	ne	A	CypherSolver PR 3597, confirmation of a grade C entry
+4807	Rumuni	P	6851 Rumuni obsadz-ili wszystkie; Rumuni walczą
+4839	nach	P	6725 nach Warschau; 6579 o zmia-nach w sytuacji; here Nach-i-cz-ewa-n
+4871	her ^3	S	Sic-her-h-ei-t-s-we-h-r
+4924	cywiln	S	6423 przez wojskowych i ... cywiln-ą
+5002	sie	P	6390 prze-nie-sie-nia; 6425 w pa-sie; 6418 Sie-nia-wa. Key C has niesie
+5063	lepsz	P	6415 wojsk naj-lepsz-ych; o9247 (4 copies)
+5087	otrzymał	P	6793 rząd polski otrzymał ... propozycję; 6662 czy Machno otrzymał instruktorów; 6291 otrzymał-a mandat
+5103	rzam	S	same
+5200	pole	P	9157, 10189 pole-sk; o9244 Ty-ras-pole-m
+5325	przeby	S	przeby-wa-ją-cy-ch
+5366	bunt	S	same; Kaunas mutiny, 22 Feb 1920
+5386	artyler	W	artyler(ja); here with ją
+5544	dywizj	P	copy A has 0544 dywizj at the same place
+5548	cho	S	Ti-cho-rec-kaja
+5827	wschodn	P	o9267, o9257 frontu wschodn-iego; 6291 wschodn-e; 6793
+5937	własne	P	7007 własne-mi okrętami na Krym; 6380 własne-go, prywatnego; 6729 z ich własne-j winy
+5987	yjna	P	6837 komisja koalic-yjna; 6516
+6035	d	P	6418 (twice) pu-d-ów cukru; 6421 Char-d-igny; 6499 jaz-d-y
+6273	wołyński	P	6293 Nowograd Wołyński - Emilczyn; 6755 wołyński-ego
+6277	co	A	CypherSolver PR 3597, confirmation of a grade C entry
+6291	rozbit	P	6564 rozbit-ków bolszewickich; 6556 rozbit-e 3 kolumny
+6332	wystosować	W	6790 MSZ wystosowa-ło
+6349	owe	P	6295 pokoj-owe
+6604	ter	W	see doi:10.5281/zenodo.25708345 (7167)
+6606	trzeba	P	7162 trze-ch; 6755 trze-ciego; 6667 trzeba najprędzej
+6614	wypad	A	CypherSolver PR 3597, confirmation of a grade C entry
+6906	as	S	padding word E-pi-ta-gor-as
+6922	tył	P	6793 tył-owe linje; o9403 na jej tył-ach
+6924	objek	S	objek-tów
+7043	strze(g) ^5	S	strze-żenia; strzeg-
+7099	obrad	P	6293 obrad-ują nadal nad; 6837
+7239	jed	P	6663 jed-en miljon rubli; 7031 jed-en transport
+7284	socz	S	w kierunku Socz-i
+7479	czas	A	CypherSolver PR 3597, confirmation of a grade C entry
+7608	^8	P	key C; with 8607
+7806	e	P	6682 prasow-e-m; copies of 10189 have 7806 against 7808 e
+7814	^9	W	see doi:10.5281/zenodo.25707728
+7827	ch	A	CypherSolver PR 3597, confirmation of a grade C entry
+7893	widz	P	6848
+7907	ili	P	6800 generała Sch-ili-nga (Schilling); 6851 obsadz-ili
+7910	enie	A	CypherSolver PR 3597, confirmation of a grade C entry
+7994	owco	P	6844 przeciw denikin-owco-m; twice here
+8094	dost	P	7167 nie dost-ali instrukcji; 6323
+8114	rozruch	P	6837 na Śląsku rozruch-y trwają; 6840 mogą być rozruch-y
+8157	przybył	A	CypherSolver PR 3597, confirmation of a grade C entry
+8181	wybuch	S	w Kownie wybuch-ł bunt załogi
+8276	dzisiaj	W	9240, 6415, 7164
+8309	czes	P	7062 równo-czes-nym uderzeniem
+8386	ne	P	6373 dokład-ne informacje; 6733 oczekiwa-ne-j; 6469 bag-ne-tów
+8417	emu	P	6389 jedn-emu z 4; 6582 Ukraiń-emu; o9417 główn-emu atamanowi
+8433	pro	P	6798 major Pro-cha-z-ki; 6744, 6300
+8464	es	S	es-erow (Socialist Revolutionaries; they held the Tuapse coast, Feb 1920)
+8500	en	A	CypherSolver PR 3597, confirmation of a grade C entry
+8577	umacn	P	o9269 umacn-ia się nieprzyjaciel
+8579	zą	P	6754 naj-krót-s-zą drogą przez Gdańsk
+8607	oczekiwa(ne)	P	6733 wobec oczekiwa-ne-j; o9276 oczek-uje nowego rządu, oczek-uje instrukcji
+8626	wyjechał	P	6443 kiedy wyjechał generał Le Rond; 6744; 6749 wyjechał-o do Konstantynopola; o9265
+8635	odpar	P	o9394 (2 copies) została odpar-ta
+8688	kontynu	W	kontynu(owa) ^7 + uje
+8813	wspólne	P	6734 gotową do wspólne-j akcji; wspólne-go; o9431 w sprawie wspólne-j; three telegrams here
+8819	9	W	8 is also possible; see doi:10.5281/zenodo.25708311
+8873	hel(singfors) ^3	S	Zwia-hel (Zwiahel = Nowograd Wołyński, on the Volhynian front)
+8945	polak	P	6478 jako Polak-a i oficera; 6755 z Polak-ów, Litwinów i; 6421
+8953	ei	S	same
+8954	ustąpi	P	o9265 Denikin ustąpi-ł i wyjechał do Konstantynopola
+9064	cze	S	T-cze-wie
+9072	żołni	S	żołni-e-rzam-i
+9164	nieprzyjaciel	P	6498 na północy nieprzyjaciel zajął; o9405
+9202	aby	P	6363 starać się, aby; 7160
+9228	polesi(e) ^5	S	key C none; 6809 na odcinku poles-kim; same formula as 10189 pole-sk
+9274	śląsk	P	6837 na Śląsku rozruchy trwają. Komisja koalicyjna
+9279	landzk	S	z delegacją fin-landzk-
+9289	spokój	P	6431 od Prypeci do Kijowa spokój; 6574 w centrum spokój; o9395
+9318	jął	P	6690 ob-jął dowództwo, ob-jął Frunze; o9362 że ob-jął-em szefostwo sztabu
+9351	piln	A	CypherSolver PR 3597, confirmation of a grade C entry
+9387	koncentruj	P	6308 Łotysze koncentruj-ą około 10 tysięcy wojsk
+9448	um	W	see doi:10.5281/zenodo.25708345
+9453	se	S	Tu-ap-se
+9501	niemc	P	6371 Niemc-om; 6565 jeńców ... Niemc-ami
+9516	republik	S	w imieniu republik-i rosyjskiej i ukraińskiej
+9585	ęły	P	6837 rozpocz-ęły się obrady; o9237 wzi-ęły do niewoli
+9667	m	A	CypherSolver PR 3597, confirmation of a grade C entry
+9791	bran ^4	S	prze-bran-i
+9815	ieniu	P	7031 po dokładnym zmien-ieniu tekstu
+9869	go	A	CypherSolver PR 3597, confirmation of a grade C entry
+9930	kas	S	generał La-tu-kas (Liatukas, Lithuanian commander-in-chief to Feb 1920)
+9941	ro	S	Staw-ro-pol
