@@ -1,0 +1,32 @@
+runs 6 digits per run [153, 187, 115, 20, 60, 51] digits 586
+shift scan (pairs with a table value, pairs, shift): best (145, 278, 0) next (118, 279, 41)
+ run 1: 76 pairs, best shift 47 (34), next (33, 93)
+ run 2: 93 pairs, best shift 0 (43), next (38, 72)
+ run 3: 57 pairs, best shift 0 (29), next (26, 27)
+ run 4: 10 pairs, best shift 92 (7), next (7, 80)
+ run 5: 30 pairs, best shift 0 (20), next (17, 47)
+ run 6: 25 pairs, best shift 0 (15), next (14, 91)
+ decode run 1: о···ка·а····тд·то[4]м·ц·ди·пять·······пияс·с·к··а·а········мче·ы···ьут··т·ре···
+ decode run 2: ч···е····е·ыр·июл[7]щл·д······рошу·а·ичц··ы·м·а·ц·я··зверн·····ц··сь·и··ет·с··лядва·рш····ьг·вмь
+ decode run 3: с··зьуста··ч·пн········мерамимят······се·ь·ет·т[2]уы·ет····ь
+ decode run 4: [6]е·и·свя·и[0]
+ decode run 5: нрсемьпо[0]пять·ваоа·ра·индватри[8]
+ decode run 6: не···вво·н[1]а·ко··рупченко·
+ plain run 1 phase 0: о···ка·а····тд·то·а···ц···ш··тьк····ц·си·с··ба···р··ар········т·р·······ь·ь·
+ plain run 1 phase 1: ав··ач··р··а·····м·ц·ди·пять·······пияс·с·к··а·а········мче·ы···ьут··т·ре···
+ plain run 2 phase 0: ч···е····е·ыр·июля······о·ош······ц·диоста··а·с·штжп······улп···ю·ц······иющ·······тр·тр·····
+ plain run 2 phase 1: ······ет····ь····щл·д······рошу·а·ичц··ы·м·а·ц·я··зверн·····ц··сь·и··ет·с··лядва·рш····ьг·вмь
+ plain run 3 phase 0: с··зьуста··ч·пн········мерамимят······се·ь·ет·т··т····ьыр
+ plain run 3 phase 1: ·рс···ыа··ановле··н·········а·ш···ь···у········уы·ет····ь
+ plain run 4 phase 0: ··········
+ plain run 4 phase 1: е·и·свя·и
+ plain run 5 phase 0: нрсемьпо··ш·е·····ы··ц········
+ plain run 5 phase 1: л·у·····пять·ваоа·ра·индватри
+ plain run 6 phase 0: не···вво·нк···мк········п
+ plain run 6 phase 1: ь·ц·пд····а·ко··рупченко·
+ exact word 'пять' found in run 1 phase 1 as received
+ exact word 'июля' found in run 2 phase 0 as received
+ exact word 'мерами' found in run 3 phase 0 as received
+ exact word 'семь' found in run 5 phase 0 as received
+ exact word 'пять' found in run 5 phase 1 as received
+letter pairs 291; estimated cipher words 48 (pairs / 6, mean word length assumed); exact words 5 (10%); holes listed 4
