@@ -1,0 +1,29 @@
+# Eight Polish General Staff telegrams of October-December 1920 in Kod St I, transcribed from the official WBH scans of CAW-WBH I.301.8.640 (PDF pages).
+# Each sheet was read by eye from contrast-enhanced crops and checked against an independent machine reading (tesseract); every disagreement was settled on the image.
+# Group counts and the first and last groups agree with CypherSolver research/sweep_2026-12-12_viennabucarest and _rigamil.
+# Five-digit groups: the first group is the indicator; the rest are joined and cut into four-figure code units (kodst1920b NOTES).
+# "words": the number of code units in each word of the reading, in order.
+[8992 | part 2, PDF 32 | 5139206748 | Reval, Riga, Helsingfors | 31 Dec 1920 | dispatch 60039, Sz. No. 58985/II, signed Piskor]
+50677 16367 95904 74425 94065 92831 94200 20611 39378 29287 92693 19634 58359 23314 21073 78172 70885 94504 83743 16793 92099 07176 85111 51106 25625 20338 76369 15139 68846 29667 65672 01427 73428 72870
+words: 1 2 1 1 3 1 1 1 4 1 4 1 1 1 1 2 1 2 1 1 3 1 1 1 1 2 1
+[8994 | part 2, PDF 34 | 5089412367 | Riga | 19 Dec 1920 | dispatch 58424, Sz. No. 57088/II, signed Kuliński]
+61853 61332 39475 66323 61288 84426 02383 52134 43201 61508 69441 80687 28523 78936 97848 29841 59113 80549 58863 79058 54431 69597 63886 19725 94992 45612 25418 80047 26941 83512 06865 12129 85884 41950 95870 34884 12318 65285 39671
+words: 1 1 1 1 1 2 1 1 1 2 1 2 1 3 1 1 1 1 1 4 1 1 1 2 1 2 2 4 1 1 1 1 1
+[8995 | part 2, PDF 35 | 9136584702 | Riga | 18 Dec 1920 | dispatch 57876, Sz. No. 57080/II, signed Kuliński]
+61544 51674 97980 61811 55924 90162 47421 32835 85015 97239 34554 84404 98252 47320 88481 12207 16045
+words: 1 1 2 1 1 1 2 1 3 1 2 1 2 1
+[9286 | part 2, PDF 18 | 1705983246 | Bucharest | 28 Dec 1920 | dispatch 57345, Sz. No. 58965/II, signed Piskor]
+56422 53666 02532 09183 90090 61827 14031 96866 06001 60772 54812 18206 72669 40919 70454 26034 67905 81525 77964 55118 25852
+words: 1 3 1 1 2 1 1 1 1 2 2 2 2 2 1 2
+[9288 | part 2, PDF 20 | 6247398051 | Bucharest | 11 Dec 1920 | dispatch 55617, Sz. No. 57333/II, signed Rozwadowski]
+56941 77145 62447 47820 04035 46428 07689 62681 72707 18329 79279 94030 90911 92634 56658 14091 43597 70587 24545 36282 99187 34899 30548 27369 28304 76001 94582 96079
+words: 1 3 1 1 2 1 1 2 2 1 1 1 1 2 2 1 2 2 3 1 1 1
+[9289 | part 2, PDF 21 | 3459017826 | Bucharest | 6 Dec 1920 | dispatch 55880, Sz. No. 55188/II, signed Kuliński]
+56288 42484 30770 07602 55693 60603 57505 04473 17776 50877 20021 99054 72459 73975 59541 03634
+words: 1 1 1 2 1 1 1 1 2 2 5
+[9291 | part 2, PDF 24 | 7130829546 | Vienna | 3 Dec 1920 | dispatch 55158, Sz. No. 55158/II, signed Stanslicki]
+70246 37353 15082 71715 76496 34999 16482 48878 11573 02711 09613
+words: 1 1 3 1 2 2 2
+[9411B | part 3, PDF 58 | 6274503981 | Bucharest | 20 Oct 1920 | dispatch 48233, Sz. No. 46984/II, signed Starżewski; the Sevastopol sheet of the same number (PDF 7) holds a different text]
+56734 84155 89504 12042 92132 03556 07695 58478 14845 64889 96974 16843 10584
+words: 1 1 3 2 1 2 2 1 1 1

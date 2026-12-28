@@ -1,0 +1,55 @@
+# Kod St I code units (frame numbering of CypherSolver targets/kodst1920) used in these eight telegrams beyond the grade A/B entries of targets/kodst1920/key.tsv.
+# tier P = value published earlier by others or in the author's companion papers, and it fits here (source named); N = new here, supported by two or more independent places;
+# C = conjecture, U = open: neither is counted as read. A row here overrides the key. [] in the evidence is the unit. Numbers: CypherSolver kodst1920/kodst1920b texts; M = this paper.
+unit	value	tier	source / evidence
+2308	5	P	companion papers 9244 (Batch 6) and 9241 (Batch 3)
+5535	50	P	companion papers 9244, 9285
+1696	nr	P	companion paper 9363
+1101	okolic	P	companion papers 9358, 9405
+4769	ne	P	key grade C; companion papers 9248, 9363
+3122	·	P	key grade C (separator); companion papers 6832, 9234
+8906	·	P	key grade C (separator); companion papers 9263, 9369
+6918	4	P	key grade C; companion papers 6832, 9241
+2015	nawiązan	P	companion papers 9234, 9263
+4065	łączność	P	companion paper 9234 ("kontakt or łączność, sense settled"); here the feminine adjective in -owej after it requires łączności
+7166	uzyskać	P	companion papers 9244, 9285
+3296	ewsk	P	companion papers 9238, 9263
+3817	ułatwienia	P	companion paper 9244
+5716	ej	P	companion paper 9325 (the key gives e)
+3163	wywiad	P	companion paper 9325
+2658	t	P	key grade C; companion papers 9417, 9427
+0383	zawiadomi	P	key grade C, accepted in companion papers 9241, 9285
+8533	podporucznik	P	companion paper 9263 ("Haller generał []" on sheets signed "Generał podporucznik"); companion paper 9234 gave rotmistrz, which cannot follow generał
+5016	kor	P	key grade C; companion paper 9390
+6219	kto	P	companion paper 9369
+8903	ra	P	companion paper 9369 (ge-ne-ra-ła)
+9843	22	P	companion paper 9362
+1487	porozumieniu	P	companion papers 9358, 9367 (the key's grade B "związku" is corrected there)
+7910	enie	P	key grade C; companion papers 9241, 9248
+0695	posł	P	companion papers 9358, 9363
+7814	^9	P	companion paper 6743 (keep the first 9 letters of the entry before)
+5125	skie	P	companion paper 9358
+9869	go	P	key grade C; companion papers 9234, 9241
+3693	ować	P	key grade C; companion papers 9234, 9263
+1008	ruch	P	companion papers 9325, 9358
+6085	poważ	P	companion paper 9390
+2315	nad	N	M8992 "przynagla się []syłanie wiadomości"; 6684 "[]syłanie wiadomości"; 6802 "państw []bałtyckich"; 6258 "[] Dniepr"
+2916	koncentrac	N	M8992 "wiadomości o [] wojsk bolszewickich"; 6324 "z punktów []yjnych"; 6809 "zniszczenia []i bolszewickiej"; 6793 "nieprzyjacielską []ę"
+6810	we	N	6417 "będą tako[] zakomunikowane"; 6424, 6561 "tako[]j"; M8992 ne-[]-l (Newel)
+7347	wykonać	N	key grade C; M8992 "rozkaz dokładnie []"; companion papers 9417, 9427
+6640	Ryg	N	M8994 "do [] przez Dźwińsk"; 6267 "wyjeżdżam do [] 9 bm."; 6265 "łączność z []"; 6308 "z Łotwą w []"
+1972	Dźwińsk	N	M8994 "do Rygi przez []"; 6728 "po zdobyciu []a"; companion paper 6743
+0336	kurjer	N	key grade C; 9438 "[]em", 9441 "przez []a MSZ" (author's unpublished readings); 6581 and 6293 "wyjeżdża [] do Rygi"
+4780	pieniądz	N	M9286 "przewiezie []e i instrukcje"; 6656 "[]e otrzymuje od nie(go)"; 6660 "[]e od rządu niemieckiego"; 6680; 9290 "czy []e" (unpublished)
+5608	bm	N	key grade C; M9288 "z [] bm."; 6267 "do Rygi 9 []"; 6295 "z dnia 14 []"; 6290 "20 []a"
+6400	obserw	N	M9411B "bacznie []ować ruch transportów"; 6361 "sprawdzić i []ować"; the Sevastopol text of 9411 "należy ściśle []ować przybycie oddziałów"
+3030	-	C	companion paper 9369 (open there): a sign between 22 and a in "nr 22[]a"
+2108	wy	C	M8994 "od granicy Lit[]" before Środkowej: Litwy; one place only
+3834	-	U	a day number in M8992 and M9288
+3599	-	U	M8992, a place after Psków
+3866	-	U	M8992, a place after Newel
+2638	-	U	M8994, before -owej
+7009	-	U	M8994; companion paper 9363 gives Foch, which does not fit here
+1161	-	U	M9286 and M9289, after the name Sikorski
+3117	-	U	M9286, a place
+4351	-	U	M9291, the first part of a surname in -skiego

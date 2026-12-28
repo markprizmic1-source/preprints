@@ -1,0 +1,60 @@
+Kod St I, eight telegrams: recount at /home/claude/cs/targets/kodst1920
+
+== 8992 (part 2, PDF 32, to Reval, Riga, Helsingfors, 31 Dec 1920)
+   fit.py: order 5139206748 = stated, margin 65.7, 79.0 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 29; 2000 random orders max 15, reaching real 0
+   units 41: key 29 (70.7%), +others 34 (82.9%), +new = read 38 (92.7%); conjecture 0, open 3
+   words 25: read 22 (88.0%), from the key alone 14
+   nr e+w 5 nr 58+4+50 2 grudnia <..> przy+na+gl+a się nad+sy+ła+nie wiadomości o koncentrac wojsk bolszewick+ich w okolic+ach psków <..> ne+we+l - <..> . rozkaz dokład+nie wykonać
+
+== 8994 (part 2, PDF 34, to Riga, 19 Dec 1920)
+   fit.py: order 5089412367 = stated, margin 60.7, 89.9 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 34; 2000 random orders max 17, reaching real 0
+   units 47: key 33 (70.2%), +others 42 (89.4%), +new = read 44 (93.6%); conjecture 1, open 2
+   words 30: read 27 (90.0%), from the key alone 18
+   20 grudnia · wyjeżdża do ry+gi 4 oficerów celem nawiązan+ia łączność <..>+owej z ło+t+w <..> . uzyskać u rządu ł+ot+ewsk+ego ułatwienia na przejazd kolej+ą od granic+y lit+<..> środ+^4+kow+ej do Ryg · przez Dźwińsk
+
+== 8995 (part 2, PDF 35, to Riga, 18 Dec 1920)
+   fit.py: order 9136584702 = stated, margin 35.8, 35.2 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 17; 2000 random orders max 10, reaching real 0
+   units 20: key 17 (85.0%), +others 20 (100.0%), +new = read 20 (100.0%); conjecture 0, open 0
+   words 13: read 13 (100.0%), from the key alone 10
+   jest w dyspozycj+i odpowiedni oficer dla wywiad+u na ło+t+wie . zawiadomi+ć czy potrzeb+ny przeznacz
+
+== 9286 (part 2, PDF 18, to Bucharest, 28 Dec 1920)
+   fit.py: order 1705983246 = stated, margin 25.6, 24.2 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 16; 2000 random orders max 10, reaching real 0
+   units 25: key 16 (64.0%), +others 21 (84.0%), +new = read 23 (92.0%); conjecture 0, open 2
+   words 15: read 13 (86.7%), from the key alone 8
+   podporucznik si+kor+ski <..> ma pozosta+ć w <..> · do przyjazd+u kurjer+i kto+ra przewi+ie pieniądz+e i instrukc+je
+
+== 9288 (part 2, PDF 20, to Bucharest, 11 Dec 1920)
+   fit.py: order 6247398051 = stated, margin 64.0, 75.6 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 26; 2000 random orders max 12, reaching real 0
+   units 33: key 25 (75.8%), +others 30 (90.9%), +new = read 31 (93.9%); conjecture 1, open 1
+   words 21: read 19 (90.5%), from the key alone 14
+   na tamt. nr 22+<..>+a z <..> bm+a poleca się wraz+ie potrzeb+y po porozumieniu i na życz+enie posł+a bez dalsz+ych rozkaz+ów przyjechał+^9+ć do warszaw ·
+
+== 9289 (part 2, PDF 21, to Bucharest, 6 Dec 1920)
+   fit.py: order 3459017826 = stated, margin 17.8, 15.9 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 15; 2000 random orders max 10, reaching real 0
+   units 18: key 15 (83.3%), +others 17 (94.4%), +new = read 17 (94.4%); conjecture 0, open 1
+   words 11: read 10 (90.9%), from the key alone 9
+   wstrzymać aż do rozkaz+ów wyjazd z rumunji do kraj+u podporucznik+a si+kor+ski+<..>+a
+
+== 9291 (part 2, PDF 24, to Vienna, 3 Dec 1920)
+   fit.py: order 7130829546 = stated, margin 10.6, 5.9 above best shuffle: below the acceptance rule
+   key A/B hits: real order 9; 2000 random orders max 6, reaching real 0
+   units 12: key 9 (75.0%), +others 11 (91.7%), +new = read 11 (91.7%); conjecture 0, open 1
+   words 7: read 6 (85.7%), from the key alone 6
+   wstrzymać powrot <..>+skie+go do nadejśc+ia dalsz+ych rozkaz+ów
+
+== 9411B (part 3, PDF 58, to Bucharest, 20 Oct 1920)
+   fit.py: order 6274503981 = stated, margin 16.0, 20.2 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 11; 2000 random orders max 8, reaching real 0
+   units 15: key 11 (73.3%), +others 14 (93.3%), +new = read 15 (100.0%); conjecture 0, open 0
+   words 10: read 10 (100.0%), from the key alone 7
+   poleca się ba+cz+nie obserw+ować ruch transport+ow bolszewick+i na front poważ
+
+ALL: units 211: key 155 (73.5%), +others 189 (89.6%), read 199 (94.3%); conjecture 2, open 10
+ALL: words 132: read 120 (90.9%), from the key alone 86
