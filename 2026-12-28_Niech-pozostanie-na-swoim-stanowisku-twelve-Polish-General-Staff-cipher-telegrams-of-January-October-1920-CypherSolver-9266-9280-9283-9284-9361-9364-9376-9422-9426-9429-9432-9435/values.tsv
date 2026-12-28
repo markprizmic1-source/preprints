@@ -223,10 +223,10 @@ unit	value	tier	used in	source / evidence
 8991	Łuż (^3)	S	9435	M9435 "Hermanowicze-[]ki-Plissa"; print no. 558 "zajęło Hermanowicze i Łużki"; Plisa in no. 557 [one place, fixed by print]
 9845	magazyn	S	9435	M9435 "[]y i tabory"; same sentence of no. 558 [one place, fixed by print]
 1649	Nikopol	C	9422	M9422 twice
-6202	dnia	C	9426	first unit of eleven telegrams: "[] 18 sierpnia za nr ..."; or "na tamtejszą z"
+6202	z dnia	N	9426	opens a date in other chats' texts (chat 5 grade B: M9302, a6388, a6397, a6467, a6659, a7037, a7163, b6561, b6648 before a date); M9426 "[] 29 września"
 8293	uzupełnien	C	9422	M9422, a6307, a6666, b6266, b6741; or sprawdzen
 9085	Żytomierz	C	9435	M9435 "w kierunku na []", "w rejonie []a – .. i Koziatyna"; b6793 "chwilowe zajęcie []"; or Berdyczów
-9715	29	C	9426	key grade C or a single proposal; not counted
+9715	29	N	9426	key grade C; chat 1 (8989.0 "z dnia [] bm."; a6298 "z [] /1"); chat 6 9322.1 "spodziewamy się [] września"; M9426 "dnia [] września"
 0201	-	U	9361	open
 0215	-	U	9280	open
 0236	-	U	9376	open
@@ -243,8 +243,8 @@ unit	value	tier	used in	source / evidence
 1668	-	U	9422	open
 1713	-	U	9435	open
 1801	-	U	9432	open
-2108	-	U	9422	open
-2109	-	U	9435	open
+2108	wy	N	9422	chat 2 (A): M9420 "[]klucza"; a6289; companion paper 8992 "Lit[] Środkowej"; M9422 "polo[] 13 armji" (polowy)
+2109	zbliża	N	9435	chat 6 9320 "oddziały nasze [] .. się do linji"; M9435 "i []ją się do krańcowej linji"
 2326	-	U	9284	open
 2491	-	U	9426	open
 2521	-	U	9376	M9376 unit 50: rozkład (6797, 6729) does not fit here
@@ -259,7 +259,7 @@ unit	value	tier	used in	source / evidence
 4880	-	U	9376	M9376: companion paper 9383 has mikulin (Mikulińce); it does not fit after "generał Haller" here
 5010	-	U	9435	open
 5028	-	U	9435	open
-5041	-	U	9435	open
+5041	el	N	9435	chat 5 (B): M9316 "bezcz[]nym"; b6728 "szki[]etów"; M9435 key word "h-[]-li-op-e" before order 8127509643, which also follows a key word ending "-pe" in 9394 (Calliope)
 5144	-	U	9422	open
 5363	-	U	9422	open
 5384	-	U	9422	open
@@ -283,5 +283,5 @@ unit	value	tier	used in	source / evidence
 9551	-	U	9422	open
 9611	-	U	9435	open
 9700	-	U	9376	open
-9937	-	U	9422	open
+9937	mili	N	9422	chat 2 (A): a6447 "[]tpologne" (Militpologne, confirmed by the November headers); M9422 key word "[]-ti-.." before a change of order
 9959	-	U	9429	open

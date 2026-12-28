@@ -3,9 +3,9 @@ Kod St I, twelve telegrams: recount at /home/claude/cs/targets/kodst1920
 == 9426 (640/3:86, to Morstin, Paris, 4 Oct 1920), units from group 1 to end
    fit.py: order 7289053416 = stated, margin 159.7, 240.1 above best shuffle: passes the acceptance rule
    key A/B hits: real order 61; 2000 random orders max 25, reaching real 0
-   units 95: key 60, others 19, new 9, one-place 0: read 88 (92.6%), without one-place 88 (92.6%); conjecture 2, open 5
-   words 56: read 49 (87.5%), without one-place 49, from the key alone 27
-   [dnia] [29] września nr 31+7+/+a zawiadomi+ć ściśl od marszał+ka fo+cha iż od+wołan+ie w obecn+ej chwi+li generała h+en+ry+sa może dać jak+naj+<..>+e wynik+i i <..> się na stosunk+ach polsk+^5+o+francusk+ich . uważ+^4+am że oile generał h+en+rys ma być od+woła+ny , to niech pozosta+nie na swoi stanowisk+u w polsc · <..> jeszcze conajmniej do koń+ca operac+i wojenn+ch w który+ch <..>+e żyw+y udział <..>
+   units 95: key 60, others 19, new 11, one-place 0: read 90 (94.7%), without one-place 90 (94.7%); conjecture 0, open 5
+   words 56: read 51 (91.1%), without one-place 51, from the key alone 27
+   z dnia 29 września nr 31+7+/+a zawiadomi+ć ściśl od marszał+ka fo+cha iż od+wołan+ie w obecn+ej chwi+li generała h+en+ry+sa może dać jak+naj+<..>+e wynik+i i <..> się na stosunk+ach polsk+^5+o+francusk+ich . uważ+^4+am że oile generał h+en+rys ma być od+woła+ny , to niech pozosta+nie na swoi stanowisk+u w polsc · <..> jeszcze conajmniej do koń+ca operac+i wojenn+ch w który+ch <..>+e żyw+y udział <..>
 
 == 9429 (640/3:95, to Rome, London, Bern, Belgrade, Brussels, Budapest, Bucharest, Copenhagen, Stockholm, Vienna, 3 Jan 1920), units from group 1 to end
    fit.py: order 0689413752 = stated, margin 9.8, 9.8 above best shuffle: below the acceptance rule
@@ -38,9 +38,9 @@ Kod St I, twelve telegrams: recount at /home/claude/cs/targets/kodst1920
 == 9422.1 (640/3:60, to Sevastopol, Bucharest, 15 Oct 1920), units from group 79 to 148
    fit.py: order 5381062947 = stated, margin 131.6, 208.0 above best shuffle: passes the acceptance rule
    key A/B hits: real order 55; 2000 random orders max 23, reaching real 0
-   units 86: key 53, others 9, new 13, one-place 2: read 77 (89.5%), without one-place 75 (87.2%); conjecture 1, open 8
+   units 86: key 53, others 9, new 15, one-place 2: read 79 (91.9%), without one-place 77 (89.5%); conjecture 1, open 6
    words 32: read 25 (78.1%), without one-place 23, from the key alone 10
-   <..> 51 szlak+^4+ge+n+do+r+f , 52 d+u+d+c+zan+y , 15 i ł+ot+ewsk(i)+ej be+r+is+ław+e , pierwsz+ej bolszewick+^5+aj+a aleksander (^8)+^8+row+ka . oprócz te+go sztab pol+ow 2 armj konn+ej w bolszewicy+^5+oj pak+row+sko+j , ^3+<..> w [Nikopol]+ie . <..>+^5+po+lo+<..> 1+3 ar+mi na po+ło+<..>+^3 <..>+a . <..>+ti+<..>
+   <..> 51 szlak+^4+ge+n+do+r+f , 52 d+u+d+c+zan+y , 15 i ł+ot+ewsk(i)+ej be+r+is+ław+e , pierwsz+ej bolszewick+^5+aj+a aleksander (^8)+^8+row+ka . oprócz te+go sztab pol+ow 2 armj konn+ej w bolszewicy+^5+oj pak+row+sko+j , ^3+<..> w [Nikopol]+ie . <..>+^5+po+lo+wy 1+3 ar+mi na po+ło+<..>+^3 <..>+a . mili+ti+<..>
 
 == 9422.2 (640/3:60, to Sevastopol, Bucharest, 15 Oct 1920), units from group 149 to end
    fit.py: order 9714832056 = stated, margin 82.6, 112.9 above best shuffle: passes the acceptance rule
@@ -73,9 +73,9 @@ Kod St I, twelve telegrams: recount at /home/claude/cs/targets/kodst1920
 == 9435.0 (640/3:118,119,120,121,122, to Borowski (Danzig) and 18 posts, 11 Jun 1920), units from group 1 to 95
    fit.py: order 7906348512 = stated, margin 118.1, 233.8 above best shuffle: passes the acceptance rule
    key A/B hits: real order 68; 2000 random orders max 26, reaching real 0
-   units 94: key 66, others 16, new 6, one-place 4: read 92 (97.9%), without one-place 88 (93.6%); conjecture 0, open 2
-   words 46: read 44 (95.7%), without one-place 40, from the key alone 26
-   nasza kontrofensyw na front między dźwin · a berezyn · postęp+uje naprzód . oddziały nasze zaję+ły linj+ję po+w+ja+ty - ge+r+ma+no+icze - Łuż (^3)+^3+ki - p+liś+sa - gór+na berezyn i <..>+ją się do kra+n+co+w+j linji <..>+length sign+y . bolszewicy po+nos+zą ciężk+ie strat+y w zabi+tych i rannych i zmusza+en+i do po+śpieszn+ego od+wro+tu trac (^4)+^4+ą jeńców , magazyn+y i tabor+y . ura+nia
+   units 94: key 66, others 16, new 7, one-place 4: read 93 (98.9%), without one-place 89 (94.7%); conjecture 0, open 1
+   words 46: read 45 (97.8%), without one-place 41, from the key alone 26
+   nasza kontrofensyw na front między dźwin · a berezyn · postęp+uje naprzód . oddziały nasze zaję+ły linj+ję po+w+ja+ty - ge+r+ma+no+icze - Łuż (^3)+^3+ki - p+liś+sa - gór+na berezyn i zbliża+ją się do kra+n+co+w+j linji <..>+length sign+y . bolszewicy po+nos+zą ciężk+ie strat+y w zabi+tych i rannych i zmusza+en+i do po+śpieszn+ego od+wro+tu trac (^4)+^4+ą jeńców , magazyn+y i tabor+y . ura+nia
 
 == 9435.1 (640/3:118,119,120,121,122, to Borowski (Danzig) and 18 posts, 11 Jun 1920), units from group 96 to 157
    fit.py: order 5928417063 = stated, margin 86.1, 145.6 above best shuffle: passes the acceptance rule
@@ -87,9 +87,9 @@ Kod St I, twelve telegrams: recount at /home/claude/cs/targets/kodst1920
 == 9435.2 (640/3:118,119,120,121,122, to Borowski (Danzig) and 18 posts, 11 Jun 1920), units from group 158 to 194
    fit.py: order 2179058346 = stated, margin 41.4, 38.3 above best shuffle: passes the acceptance rule
    key A/B hits: real order 22; 2000 random orders max 11, reaching real 0
-   units 36: key 22, others 8, new 4, one-place 0: read 34 (94.4%), without one-place 34 (94.4%); conjecture 0, open 2
-   words 15: read 13 (86.7%), without one-place 13, from the key alone 6
-   nadto , po za+cię+tych wal+ka+ch , bolszewicy przekrocz/przekracz+a dniepr pod gor+nos+ta+j+polem i atak+ują w <..>+u iw+an+ko+wa . h+<..>+li+op+e
+   units 36: key 22, others 8, new 5, one-place 0: read 35 (97.2%), without one-place 35 (97.2%); conjecture 0, open 1
+   words 15: read 14 (93.3%), without one-place 14, from the key alone 6
+   nadto , po za+cię+tych wal+ka+ch , bolszewicy przekrocz/przekracz+a dniepr pod gor+nos+ta+j+polem i atak+ują w <..>+u iw+an+ko+wa . h+el+li+op+e
 
 == 9435.3 (640/3:118,119,120,121,122, to Borowski (Danzig) and 18 posts, 11 Jun 1920), units from group 195 to end
    fit.py: order 8127509643 = stated, margin 102.5, 152.0 above best shuffle: passes the acceptance rule
@@ -141,16 +141,16 @@ Kod St I, twelve telegrams: recount at /home/claude/cs/targets/kodst1920
    porucznik mi+cha+l+ski z instrukc+ją, ja wyjeżdża 13+-go lutego
 
 Per telegram: units, key, others, new, one-place, read (%), read without one-place (%), conj., open, words read (%)
-9426    95   60   19    9   0    88 (92.6%)    88 (92.6%)   2   5  49/56 (87.5%), without one-place 49 (87.5%), key alone 27
+9426    95   60   19   11   0    90 (94.7%)    90 (94.7%)   0   5  51/56 (91.1%), without one-place 51 (91.1%), key alone 27
 9429    16    9    5    1   0    15 (93.8%)    15 (93.8%)   0   1  10/11 (90.9%), without one-place 10 (90.9%), key alone 4
 9280    45   29    9    2   1    41 (91.1%)    40 (88.9%)   0   4  26/29 (89.7%), without one-place 25 (86.2%), key alone 16
 9284    35   27    5    2   0    34 (97.1%)    34 (97.1%)   0   1  16/17 (94.1%), without one-place 16 (94.1%), key alone 12
-9422   234  160   24   28   5   217 (92.7%)   212 (90.6%)   3  14  94/109 (86.2%), without one-place 90 (82.6%), key alone 50
+9422   234  160   24   30   5   219 (93.6%)   214 (91.5%)   3  12  94/109 (86.2%), without one-place 90 (82.6%), key alone 50
 9432   186  135   28   10   4   177 (95.2%)   173 (93.0%)   0   9  77/86 (89.5%), without one-place 73 (84.9%), key alone 47
-9435   258  182   43   15   4   244 (94.6%)   240 (93.0%)   2  12  110/123 (89.4%), without one-place 106 (86.2%), key alone 68
+9435   258  182   43   17   4   246 (95.3%)   242 (93.8%)   2  10  112/123 (91.1%), without one-place 108 (87.8%), key alone 68
 9376   156  116   27    4   2   149 (95.5%)   147 (94.2%)   0   7  76/83 (91.6%), without one-place 74 (89.2%), key alone 50
 9283    49   32    8    3   3    46 (93.9%)    43 (87.8%)   0   3  22/25 (88.0%), without one-place 19 (76.0%), key alone 12
 9361    15   11    1    2   0    14 (93.3%)    14 (93.3%)   0   1  7/8 (87.5%), without one-place 7 (87.5%), key alone 5
 9364    10    6    2    1   0     9 (90.0%)     9 (90.0%)   0   1  6/7 (85.7%), without one-place 6 (85.7%), key alone 4
 9266    12   11    0    1   0    12 (100.0%)    12 (100.0%)   0   0  7/7 (100.0%), without one-place 7 (100.0%), key alone 6
-ALL   1111  778  171   78  19  1046 (94.1%)  1027 (92.4%)   7  58  500/561 (89.1%), without one-place 482 (85.9%), key alone 301
+ALL   1111  778  171   84  19  1052 (94.7%)  1033 (93.0%)   5  54  504/561 (89.8%), without one-place 486 (86.6%), key alone 301

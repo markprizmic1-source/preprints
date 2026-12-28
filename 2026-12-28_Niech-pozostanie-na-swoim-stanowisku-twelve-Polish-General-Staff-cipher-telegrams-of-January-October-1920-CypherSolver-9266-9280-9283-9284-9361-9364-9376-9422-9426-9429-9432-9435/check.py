@@ -101,7 +101,7 @@ for t in telegrams():
         ts = [tier(u) for u in fr]
         flat = [x for w in s['words'] for x in w]
         assert len(flat) == len(fr), (s['label'], len(flat), len(fr))
-        bad = [i + 1 for i, (x, (k, v)) in enumerate(zip(flat, ts)) if (x == 'X') != (k in 'CU') and k != 'C']
+        bad = [i + 1 for i, (x, (k, v)) in enumerate(zip(flat, ts)) if (x == "X") != (k in "CU") and k != "C"]
         c = {k: sum(1 for x in ts if x[0] == k) for k in 'KPNSCU'}
         i, toks, nw, nr, nrs, nk = 0, [], 0, 0, 0, 0
         for w in s['words']:
