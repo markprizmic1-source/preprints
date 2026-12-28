@@ -1,0 +1,58 @@
+# Values used beyond the grade A/B entries of CypherSolver targets/kodst1920/key.tsv. Frame units. P = also fits at least one independent telegram; S = only the telegram(s) read here, forced by the word; X = proposed earlier by agp1p7 (CypherSolver PR 3597). [..] = this unit; ^n = length sign (keep the first n letters); ocr = noisy OCR rows of CypherSolver research/audit_2026-12-13_kodst/fits.tsv
+unit	value	tier	telegram	evidence
+7482	posiedzeni	P	9238	6414 "na tym(że) [..]u w Mińsku", twice
+7668	komisj	P	9238	6424 "skład siłowy [..]i mińskiej", "nowej [..]i"; 6844 "przez [..]ę"; 6291 "w pod[..]i"
+9132	proszę	P	9238	6505 "[..] natychmiast zbadać"; 6306 "[..] sprawdzić wiadomość"; 6830 za+[..]^5+ony+m = zaproszonym delegatem
+0229	ony	P	-	6830 zaproszonym; 6389, 6382 wymieni-ony (not in our texts)
+1475	wziąć	X	9238	8+ uses [..]^3+ę+to = wzięto; 6790 "należy [..] udział"
+5631	; or ,	P	9238	separator: all 11 uses stand between clauses (6417, 6729, 6561, 6414, 6289)
+8756	udając	P	9238	7005 "armji bolszewickiej, [..]ej się na nasz front"; ocr9253 trains "[..] na" plebiscite areas
+2464	Paryż	S	9238 9239	"udający się do [..]", "umow[..] w [..] linję"; both sent to Paris. Not proved by a third text
+7153	zastęp	P	9238	6686 "czasowo i [..]czo ma prowadzić agendy"; 6299 "wysłanie [..]cy"; ocr9368 "[..]stwa w misji"
+0645	ca	P	9238	7162 "działa .. i .. [..]la" = cala (inch); 7167 [..]+mi+cz+ek+a
+3296	ewsk(i)	P	9238	6744 ł+ot+[..]^4+a = łotewska delegacja; 6378 "atamana Bo..[..]iego"
+0827	uzna	P	9238	6660 "o [..]nie .. Ukrainy"; 6790 "o ile poseł [..] to za odpowiednie"
+3301	by	P	9238	6441 zosta-ło-[..]; 6324 "dołoży wszelkich starań [..] akcja"; 6324 "[..] nasz materjał nie był"
+0903	związan	P	9239	6465 "dokładnie [..]e szczegóły"; 6359 "poza trudnościami [..]emi"
+2436	otrzyman(o)	P	9239	6307, 7162 "według [..]^8+ych wiadomości"; 7022 "prosi o .. [..]^8+ia naboi"; 6739 "[..] wiadomość"
+4711	obsadz	P	9239	6417 "front .. [..]ać będzie 10 armja"; 6324 "z [..]^5+ą" = obsadą; 6289 "[..]^5+ę po[rt]"; ocr9242
+3726	linję (..)	P	9239	ocr9255 "zajęliśmy [..]^5: .., .., Płoskirów"; 6728 "osiągnęły [..]^5"
+7306	(l)on	P	9239	wy+kreś+[..]+ą; 6726 s-kreśl-[..]-y
+2948	wle(kać)	S	9239	od+[..]^3+ka+ć = odwlekać
+7887	okupac	P	9239	6359 "wojsk [..]yjnych"; 6362 "bazy dla [..]ji". ewakuac- is less likely
+2138	ap	S	9239	m+[..] = map; the telegram asked for maps (ma+p) just before
+8675	zajmow	P	9239	6370 "nadal [..]ać się"; 6319 "już [..]anego pokoju"; 7028; here ^4+ą = zajmą
+3151	mandat	P	9251	6291 "Polska .. [..] obrony wojskowej" (Danzig, 1920); 6734 "do tego [..]u nie ma"; here ^3 = man
+8113	lich	S	9251	man+[..]+e+row = Manlicherow (Mannlicher rifles)
+3097	wstrzym	P	9251	6737 "wyjazd oficerów .. należy [..]ać"
+7268	ns	S	9251	finans^4+[..]+ować = finansować
+5844	rzą	P	9251	rozpo+[..]+dze+n; ocr9387 (two copies) "[..]d polska się z chwilą"
+3786	wzmożon	P	9240	ocr9276 "na front podolski [..]^7+e ataki"; 6809 "[..] .. akcja wypadowa"; wzmocnion- does not fit ^7
+1187	węgl	S	9240	five uses in the telegram: wysyłki/transporty [..]a, [..]owa, [..]ar+ek (coal wagons)
+3256	dowoz	P	9240	ocr9382 bre^3+[..]^3+ców = Bredowców; here [..]+u
+9455	gór	P	9240	6470 "z [..]ą 12 tysięcy"; here [..]+neg+o śląska
+8565	ce	P	9240	corrects key C "icze": 6690 wal+[..] z Wranglem; 7007 opie^4+[..] sanitarnej; here Pols^4+[..]
+7063	żo	P	9240	6438 an+ga+[..]+wać się; 7167 z(ł)o[..]+n+(y)m. The word here (..+not+żo+ny) stays open
+3885	ton	S	9240	"tysięcy [..] dziennie" of coal
+3133	dzienn	P	9240	6680 "budżet [..]y"; 6418 "2 miljony .. [..]ie"
+6230	rec	S	9240	cz+te+[..]+h = czterech
+2166	ek	X	9240	6734, 6504 wskazów-[..]; 7055 pogłos-[..]; here węgl+ar+[..]
+7477	interwenjować	P	9240	6679 "należy [..] aby nie stawiano przeszkód"; 7160 "[..] niezwłocznie"; 7167 "[..] energicznie"
+8276	dzisiaj	P	9240	6415 "attaché zakomunikował [..] wiadomość"; 7164 "[..] do .. a .. do Rygi wyjeżdża"
+6558	dziś	P	9240	6837 "[..], 13 marca rząd w Niemczech został [obal]ony"; ocr9370
+0498	koalicj(a)	P	9240	6426 "komisji [..]^6+yjnej na Śląsku"; ocr9272 "władze [..]^6+yjne"
+4956	I (1)	P	9282	6449 "kod .. [..] i szyfr Jota 2"
+7801	e	S	9282	ostatni+[..]
+4167	zda(nie)	S	9282	[..]^3+nie
+6210	8	P	9282	register number of 6734 = 318/II, whose last sentence is quoted here
+4361	/	P	9282	same; 6578 "nr .. [..] t"; ocr9388
+7020	brz(mi)	S	9282	[..]^3+mi+:
+6517	prośb	P	9282	6734, same sentence; 6272 "na skutek [..]y delegata 6. dywizji"
+7559	powołać	P	9282	6734, same sentence
+9528	iż	P	9282	6734 has "że" in the same sentence; 6289 "komunikuje się [..] wojska polskie"; 7057
+0211	otrzymuj(ą)	P	9282	6682, 6746 "[..]:" + list of addressees; here and 6734 ^8+e = otrzymuje
+9227	ką	S	9282	pols(c)+[..], 6734 polsk^5+ą
+9215	bez	P	9282	6734 "bez"; 6431 "[..] zmian"
+1938	ża	P	9282	6734 "żaden^3+ny+ch"; 6294 zagra-[..]-ją; 6439, ocr9431 zra-[..]-; 6680 wyra-[..]
+9999	key switch	S	9282	cipher groups 9999 6095 = marker and new indicator (cf. 77777, 88888 in 6256, 6291)
+7865	osob	P	9282	6397 "jako [..]a prywatna"; 6323 "pobyt [..] mających"; from the author's earlier paper (doi:10.5281/zenodo.25708311)
