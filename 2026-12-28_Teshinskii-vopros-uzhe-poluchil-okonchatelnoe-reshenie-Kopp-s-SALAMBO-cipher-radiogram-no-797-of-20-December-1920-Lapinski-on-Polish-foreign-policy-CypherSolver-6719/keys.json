@@ -1,0 +1,64 @@
+{
+ "message": "Kopp no. 797, 20 Dec 1920, CypherSolver catalogue 6719",
+ "indicator": "28944",
+ "key_number": 28,
+ "cells": 944,
+ "width": 27,
+ "columns_in_sending_order_from_1": [
+  15,
+  25,
+  27,
+  9,
+  1,
+  21,
+  10,
+  17,
+  11,
+  2,
+  14,
+  5,
+  18,
+  19,
+  3,
+  12,
+  20,
+  22,
+  26,
+  24,
+  7,
+  13,
+  6,
+  4,
+  23,
+  16,
+  8
+ ],
+ "order_source": "CypherSolver targets/kopp1920no774/key.json (indicator 28732), recovered by Jacob Houtrouw (issue #3674, 24 Dec 2026, CC BY 4.0); applied unchanged",
+ "lost_cells": [
+  {
+   "after_received_letter": 50,
+   "count": 3,
+   "sheet": "p. 22 line 2, operator's dashes after mesgx"
+  },
+  {
+   "after_received_letter": 382,
+   "count": 5,
+   "sheet": "change from p. 22 to p. 23"
+  },
+  {
+   "after_received_letter": 867,
+   "count": 5,
+   "sheet": "p. 24 line 4, operator's dashes after iitim"
+  }
+ ],
+ "glyph_pairs": [
+  "h/k/b",
+  "n/u/m",
+  "e/c",
+  "a/o",
+  "q/g",
+  "l/e",
+  "o/v",
+  "g/y"
+ ]
+}

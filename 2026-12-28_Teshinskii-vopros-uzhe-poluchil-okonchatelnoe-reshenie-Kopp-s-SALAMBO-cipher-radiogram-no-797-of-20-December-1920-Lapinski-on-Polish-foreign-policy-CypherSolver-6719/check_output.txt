@@ -1,0 +1,9 @@
+groups 189 received letters 931 lost cells 13
+score 0.4450; 2000 random orders: mean -0.2937, sd 0.0209, max -0.2049; z = 35.3
+words 148
+  exact (key output)            77  52.0%
+  look-alike letters only       24  16.2%
+  lost cells restored            4  2.7%
+  corrected                     29  19.6%
+  unread (1 per 6.5 cells)      14  9.5%
+  exact + look-alike 68.2%; identified (all but unread) 90.5%
