@@ -1,0 +1,32 @@
+9434: indicator 6345, 59 units, order 5239740168 (= reading); margin 108.4, above best shuffle 158.5 (pass)
+  units {'key': 52, 'K': 2, 'new': 3, 'S': 0, 'C': 1, 'U': 1}: key 52/59 = 88.1%; + others' 54/59 = 91.5%; read 57/59 = 96.6%; without one-place values 57/59 = 96.6%; with conjectures 58/59 = 98.3%
+  words: key 27/34 = 79.4%; read 32/34 = 94.1%; without one-place values 32/34 = 94.1%
+  random orders: key A/B hits max 18, mean 8.1; at or above the real 52: 0/2000
+  na nr {7} z 3 6 . pułkownik owi s mi r now ^3 udziel ić opie i i pomoc y pieniędz ^6 ż n {j} . koszt a na rachunek ms wojsk . o termin ie przejazd u granic y [donieść?] . instrukc je uzupeł nr 97 z dnia {15} maj a {otrzymał} {kapitan} <5012> ła mo wicz
+9369: indicator 4036, 23 units, order 9431068725 (= reading); margin 21.8, above best shuffle 49.3 (pass)
+  units {'key': 17, 'K': 4, 'new': 1, 'S': 0, 'C': 0, 'U': 1}: key 17/23 = 73.9%; + others' 21/23 = 91.3%; read 22/23 = 95.7%; without one-place values 22/23 = 95.7%; with conjectures 22/23 = 95.7%
+  words: key 8/14 = 57.1%; read 13/14 = 92.9%; without one-place values 13/14 = 92.9%
+  random orders: key A/B hits max 10, mean 3.0; at or above the real 17: 0/2000
+  na {tam} . nr 2 <7631> / a z {9} {sierpnia} powtórzyć nazwisko generała wymienion e {go} w te {j} że depesz y
+9370: indicator 4035, 116 units, order 7480239156 (= reading); margin 208.2, above best shuffle 312.0 (pass)
+  units {'key': 82, 'K': 13, 'new': 15, 'S': 0, 'C': 5, 'U': 1}: key 82/116 = 70.7%; + others' 95/116 = 81.9%; read 110/116 = 94.8%; without one-place values 110/116 = 94.8%; with conjectures 115/116 = 99.1%
+  words: key 36/65 = 55.4%; read 59/65 = 90.8%; without one-place values 59/65 = 90.8%
+  random orders: key A/B hits max 29, mean 15.8; at or above the real 82: 0/2000
+  {wyjechał} do {Paryż} a {jech} {al} ski . należ {trzymać} się w stosunk u do {niego (^5)} ^5 de {lika} t nie i stara ć się [ustal? wybad?] ić {co} [zamierza?] . należ oświadcz yć marszał kow i że polsc nie [widzi?] możność i pokoj owe {go} {zakończeni} ia spraw y y sowiec ami [bez?] siln e {decyz} i zbro j {ne} {j} który ^4 ą {już} {dziś} {pod} warszaw rozpo ^5 {czyn} [amy?] . powtarz a się depesz {ę} z dnia {12} {sierpnia} nr 3 {55} {29} a -go 2 : na {tam} . nr 2 <7631> / a z {9} {sierpnia} powtórzyć nazwisko ge {ne} {ra} ła wymienion e {go} w te j że depesz y
+9371L: indicator 4729, 33 units, order 3451697802 (= reading); margin 27.9, above best shuffle 49.9 (pass)
+  units {'key': 20, 'K': 5, 'new': 4, 'S': 1, 'C': 2, 'U': 1}: key 20/33 = 60.6%; + others' 25/33 = 75.8%; read 30/33 = 90.9%; without one-place values 29/33 = 87.9%; with conjectures 32/33 = 97.0%
+  words: key 11/22 = 50.0%; read 19/22 = 86.4%; without one-place values 18/22 = 81.8%
+  random orders: key A/B hits max 12, mean 4.7; at or above the real 20: 0/2000
+  proszę natychmiast {zameldować (word open: zameldować / przedstawić)} {jak} naj dokład nie {kto} i kiedy {dał} informacje o [rzekom?] y {m} nie [zadowol?] {en} iu {Francja (key C has pro: wrong)} i marszał {ka} fo {cha} zawart e w {tam} nr 18 <3030>
+9371P: indicator 4076, 24 units, order 7480239156 (= reading); margin 31.0, above best shuffle 37.8 (pass)
+  units {'key': 14, 'K': 3, 'new': 6, 'S': 0, 'C': 0, 'U': 1}: key 14/24 = 58.3%; + others' 17/24 = 70.8%; read 23/24 = 95.8%; without one-place values 23/24 = 95.8%; with conjectures 23/24 = 95.8%
+  words: key 7/16 = 43.8%; read 15/16 = 93.8%; without one-place values 15/16 = 93.8%
+  random orders: key A/B hits max 10, mean 3.3; at or above the real 14: 0/2000
+  natychmiast {zameldować (word open: zameldować / przedstawić)} {jak} naj dokład nie {kto} i kiedy roz {sie (key C has niesie: wrong)} {wał} {fałszyw (or myln)} e wiadomości o który {ch} {mów} i {tamt} nr 2 <0805>
+9309: indicator 3284, 127 units, order 4760312895 (= reading); margin 217.1, above best shuffle 327.1 (pass)
+  units {'key': 89, 'K': 12, 'new': 14, 'S': 1, 'C': 3, 'U': 8}: key 89/127 = 70.1%; + others' 101/127 = 79.5%; read 116/127 = 91.3%; without one-place values 115/127 = 90.6%; with conjectures 119/127 = 93.7%
+  words: key 33/65 = 50.8%; read 55/65 = 84.6%; without one-place values 54/65 = 83.1%
+  random orders: key A/B hits max 30, mean 16.8; at or above the real 89: 0/2000
+  ukraiń {generał} ie li n ski , {jad} jąc do główn iego ataman a , {wziąć} ^4 ł ze so b ą w czerwon ony {m} {port} {fel (^3)} ^3 u {dokument} , zawier ając y {układ (or traktat)} ukraiń sko - polsk i , {podpisan} y przed {kilko (or dwo)} ma dnia mi w warszaw {·} przez [pełnomocnik?] ów {obu} stron . za [koncesj?] e <1915> owe i <3630> owe {Anglj} ma się {godz} ić na <7229> {Ukrain} {·} {obejm} ^4 mu ją ce {j} w za <4496> i <6746> o <0659> ą również galicja {·} {wschodn} ą . posiada nie te go [dokument? akt? układ?] u {jest} dla nas {bardzo (word open)} ważn e i nie {trzeba} był {oby} szcz {ę} {dzi} ć koszt ów dla zdoby cia <9389> ^3 <0558> n {ch} wiadomości
+ALL units {'key': 274, 'K': 39, 'new': 43, 'S': 2, 'C': 11, 'U': 13}: key 274/382 = 71.7%; + others' 313/382 = 81.9%; read 358/382 = 93.7%; without one-place values 356/382 = 93.2%; with conjectures 369/382 = 96.6%
+ALL words: key 122/216 = 56.5%; read 193/216 = 89.4%; without one-place values 191/216 = 88.4%

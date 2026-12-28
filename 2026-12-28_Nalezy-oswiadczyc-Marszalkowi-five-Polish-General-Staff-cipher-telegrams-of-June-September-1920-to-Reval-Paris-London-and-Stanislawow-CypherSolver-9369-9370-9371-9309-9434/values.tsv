@@ -1,0 +1,99 @@
+# Kod St I code units used in 9434, 9369, 9370, 9371 and 9309 beyond the grade A/B entries of the CypherSolver key (targets/kodst1920/key.tsv, commit 86d997c).
+# grade A = at least two independent places make sense; B = one other place, or the sense is sure but the exact word is open; S = one place, forced by the word;
+# K = value supplied by others or earlier that fits here (source in the last column); C = conjecture and U = open: neither is counted as read.
+# [..] in the evidence is the unit; ^n = keep the first n letters of the unit before. Plain numbers are CypherSolver texts (kodst1920, kodst1920b); ocr = machine-read rows of research/audit_2026-12-13_kodst/fits.tsv (weak).
+# (par) = the same value was reached separately in the author's readings of other telegrams of the series, some of them in Prizmic 2026c.
+unit	value	grade	evidence
+4441	7	A	(par) 6395 "..-go eskadry im. Kościuszki"; 7167, 6415
+5087	otrzymał	A	(par) 6662, 6793, 9249, 6291
+1595	kapitan	A	(par) 6465, 6664, 6727 Capt. Bogusławski; 6658
+2209	sierpnia	A	(par) after a day number, only in telegrams of August 1920: 6506, 6513
+8626	wyjechał	A	(par) 6744 "czy ..-a z Rygi do Moskwy"; 6443 "kiedy .. generał Lerond"
+9273	Paryż	A	(par) 9360, 9370 "do ..-a"; 6360 "w ..-u"
+3330	jech	A	(par) 6323 "..-ać na Kamieniec"; 6564 "czy miał ..-ać do Polski"; 7018
+7160	al	A	6691 "z ..-bo" = z albo; 6470 "Rumunja nie zezw(^4)-..-a"; 6743 B-al-lo-dem; 9370 Jech-al-ski; Prizmic 2026a gave "a"
+7693	niego (^5)	A	6738 "od ..^5"; 9370 "do ..^5"
+6596	lika	A	6667 "wskazane jest de-..-t-nie"; 9370 same word
+7891	zakończeni	A	7031 "..^7-yć w końcu" = zakończyć; 6293 "sprawa .. ..^7"
+5943	decyz	A	7163 "..-ja ostateczna będzie podana"; 6369 "wszystkie ..-ji naczdow"; 6398 "do nadejścia depeszy z ..-ją"; 6667
+7949	już	A	6295 "..po zawarciu rozejmu"; 6323 "znajduje się .. w całości"; 6272, 6424, 6416, 6589
+6558	dziś	A	(par) 6837 "..., 13 marca rząd w Niemczech"; 6288 "..o godz. 24"
+0429	czyn	A	(par) 6652, 6748 "rozpo-..-a"; 6323 "po-..-ając od"; 6478 "wobec ..-ionych"
+3527	55	A	9370 repeats telegram 35529a and calls it "3-..-29-a"; 6420 a number of 3 Dec 1920; 6423
+8142	29	A	same proof; 7172
+6219	kto	A	6290 "res-pe-..-wa-nia" = respektowania; 9371 twice "jak najdokładniej .. i kiedy"
+3605	dał	A	(par) 6295 "Polska ..-a dowody"; 6423 "wy-..-o"; 6793
+0619	Francja (key C has pro: wrong)	A	7057 "Rumunja .. zbrojnie po stronie Polski"; 9363 to Paris "sprawy wojskowo-polityczne w .. załatwiać"; 6413 "..^4-kow-..-ie" = Frankowskie; 7162 ".. lub ..", 6441 "przez .. zwrócone"
+5002	sie (key C has niesie: wrong)	A	9247, 6418 Stara ..-nia-wa = Sieniawa; 9383 ..-mia-tycz-e = Siemiatycze; 6425 "w pa-.. neutralnym"; 6390 przenie-..-nia
+5217	wał	A	6291 "Bermondt A-..-ow", then von der Goltz; 9371 roz-sie-wał
+3719	mów	A	6668 "..-ił, że miał"; 6379 "komunikat prasowy ..-i o klęskach"; 6667 "..-i .. dokładnie o"
+3286	jad	A	7030 "..-ę 30/6 do"; 6802 "..-ący-mi do Rosji"; 6845
+4453	dokument	A	6845 "odpowiednie ..-y na wyjazd do Rosji"; 9309 "portfelu .., zawierający"
+3031	układ (or traktat)	A	(par) 6289 "..-em w Rydze"; 6667 "zawarty .."; 9427 "o jaki .. bolszewicko-niemieck"
+6639	podpisan	A	(par) 6838, 6842 "została ..-a przez generała"; 9417
+7807	Anglj	A	(par) 6502 "nacisku ..-i wysłało 30 lipca delegację"; 9278
+2398	godz	A	6288 "..24"; 6290 "nie ..-enia się"; 6588 "naczdow ..-i się na przyjazd"; 6467 najdo-..^3
+1688	Ukrain	A	7018 "odtransportowania na .."; 6660 "przez Rumunję na .."; 9309 with Galicja Wschodnia
+7860	obejm	A	7029 "którego dowództwo pan .."; 7011 "w celu .."; 9309 ..^4-mującej
+5827	wschodn	A	9267, 9257 "cie(ki) frontu ..-iego"; 6793; 6291 "wileńskiej, ..-ie część"; 6475 Galicja ..
+3482	jest	A	6667 "wskazane .."; 6403 "sprawa broni .. obecnie najważniejsza"; 6299
+6606	trzeba	A	(par) 6755 "z przed ..^4-ciego"; 7162 "..^4-ch wagonów"; 6667
+2561	dzi	A	(par) szczę-dzi-ć
+8903	ra	B	9370 "ge-ne-..-ła" = the word generała in the same sentence of 9369
+9803	zameldować (word open: zameldować / przedstawić)	B	a verb of reporting in 6357 6579 6657 6662 7161 6379 9362
+7682	fałszyw (or myln)	B	6307 "informują .. ..-ie na podstawie"; 6499 "uważać jako ..-e"; unit 2752 also competes for fałszyw
+8310	kilko (or dwo)	B	6739 "z ..-ma oficerami"; 9309 "przed ..-ma dniami"
+3288	bardzo (word open)	B	(par) 6728 "charakter .. zacięty"; 9309 "są dla nas .. ważne"
+8921	cha	S	Fo-cha after "Marszałka"
+8306	fel (^3)	S	port-fel-u, red, containing a document
+6075	donieść?	C	"o terminie przejazdu granicy .."
+9761	ustal? wybad?	C	"starać się ..-ić co"; 6795 "starać się .. .. szczegóły"
+0839	zamierza?	C	"co .."
+7175	widzi?	C	"nie .. możności"
+3955	bez?	C	".. silnej decyzji"
+9605	amy?	C	rozpo-czyn-..
+5181	rzekom?	C	"o ..-ym"; one place
+2591	zadowol?	C	nie-..-en-iu: niezadowoleniu; one place
+4446	pełnomocnik?	C	"przez ..-ów obu stron"
+5597	koncesj?	C	"za ..-e ..-owe i ..-owe"
+6984	dokument? akt? układ?	C	"posiadanie tego ..-u"
+5012	-	U	first syllable(s) of the surname ..łamowicz
+7631	-	U	a number: Paris no. 2.. of 9 Aug 1920; also 6803, 6737, 7014
+3030	-	U	a number: London no. 18..; also 7028, 9398
+0805	-	U	a number: Paris no. 2..; also 6573, 6741, 6423
+1915	-	U	adjective, ..-owe
+3630	-	U	adjective, ..-owe
+7229	-	U	adjective or noun before Ukraina
+4496	-	U	"w za-..-i"
+6746	-	U	"..-o"; 6480
+0659	-	U	"..-ą"
+9389	-	U	first 3 letters used
+0558	-	U	"dla zdobycia .. -..-nych wiadomości"; 9251 "aż do dalsz(ych) .."
+3779	j	K	agp1p7 PR 3597
+3491	15	K	key, grade C
+0634	tam	K	Prizmic 2026b
+8819	9	K	Prizmic 2026b
+9869	go	K	agp1p7 PR 3597
+7877	trzymać	K	Prizmic 2026d
+6277	co	K	agp1p7 PR 3597
+4769	ne	K	agp1p7 PR 3597
+2551	pod	K	Prizmic 2026d
+4550	ę	K	agp1p7 PR 3597
+8739	12	K	key, grade C
+7344	sierpnia	K	agp1p7 PR 3597
+1750	jak	K	agp1p7 PR 3597
+0684	m	K	agp1p7 PR 3597
+8500	en	K	agp1p7 PR 3597
+8628	ka	K	Prizmic 2026b
+2215	ch	K	Prizmic 2026b
+7045	tamt	K	Prizmic 2026b
+4497	generał	K	agp1p7 PR 3597
+1475	wziąć	K	agp1p7 PR 3597
+9667	m	K	Prizmic 2026a
+2246	port	K	key, grade C
+8101	·	K	key, grade C
+3011	obu	K	agp1p7 PR 3597
+3122	·	K	key, grade C
+9659	j	K	Prizmic 2026b
+8906	·	K	key, grade C
+5752	oby	K	Prizmic 2026b
