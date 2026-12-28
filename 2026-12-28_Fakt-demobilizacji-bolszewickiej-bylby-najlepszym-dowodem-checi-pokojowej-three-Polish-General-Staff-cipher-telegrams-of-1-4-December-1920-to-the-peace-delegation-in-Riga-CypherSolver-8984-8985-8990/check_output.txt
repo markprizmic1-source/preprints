@@ -1,0 +1,65 @@
+Kod St I, three telegrams: recount at /home/claude/cs/targets/kodst1920
+
+== 8984a (part 2, PDF 65, to Polmission Matuszewski, Riga, 4 Dec 1920)
+   fit.py: order 8503167429 = stated, margin 379.1, 597.5 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 147; 2000 random orders max 46, reaching real 0
+   units 201: key 145 (72.1%), +others 176 (87.6%), +new = read 188 (93.5%); conjecture 1, open 12
+   words 104: read 93 (89.4%), from the key alone 62
+   według depesz+y dąb+ski z dnia 27 bm : za nasz+ą zgo+d+ę na przedłuż-+termin+u trwani+a rozejmu do 2 miesiąc+^5 <..> bolszewicy gotow+i są <..>+^3+ść na de+mobilizac+ę . naczdow zgadz+a się na powyższ+e o <..> oile <..> de+<..>+<..> sowiec+ka będzie zapewn+^6+o+na . komunikow+^7+uje się że sze+^3+r+eg zarząd+ze+n dow+s+ow+<..>+^4+kie+go i rządu wsk+ują na chęć wznowi+en+ia działa+n wojenn+ch przeciw polsc+· : 1 ) nie rozpo+^5+czyn+an+ie de+mobilizac+ji i pozosta+wi+enie nadal na froncie polsk+m wszystki+ch tych sił jakie tam w chwi+li rozejmu się znajd+owa+ły ; nad <..>+^6+sie+niem stan+u tych oddział+ów prowadz+ona jest usiln+a prac+a reorganizac+yjna i wzmożon <..> instrukc+yjna , 2 ) <..>+<..>+owane przybyc+^6+wa+nie 1 armj konn+ej bud+ie+n+neg+o do r+ej+jon+u je+ns+aw+e+t+gra+d+u i tworz+enie nowy+ch <..> jazd+y , <..>+en+ti+a
+
+== 8984b (part 2, PDF 65, to Polmission Matuszewski, Riga, 4 Dec 1920)
+   fit.py: order 5403169287 = stated, margin 251.3, 368.3 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 102; 2000 random orders max 39, reaching real 0
+   units 148: key 101 (68.2%), +others 124 (83.8%), +new = read 126 (85.1%); conjecture 3, open 19
+   words 71: read 50 (70.4%), from the key alone 35
+   3 ) w+<..>+enie do czerwon+ty+j armj ki+l+<..>+nas+tu+ty+się+cy jeńców z <..>+ej armj wraz+^3+n+gl+a , 4 ) organizow+anie w r+ej+onie+^4 je+<..>+e+ry+n+burg+a nowe+j bardzo <..>+ej armj <..>+owej <..>+ty+j <..> z <..>+czy+kow ( informacje ze źródł+^4+eł polsk+o - rosyjsk+ich ) – 5 ) prasa bolszewick+a stale pod+kreś+la konieczn+ości wzmożon+^7+ej prac+y nad <..>+^6+sie+niem stan+u wyposażenie przekracza+a związan+ego i materia+l+neg+o armj oraz <..>+^6+en+ia <..>+^5+om+ości <..>+<..>+j w je+j szef+^3+r+eg+ach <..> <..> <..> ma być <..> <..> <..> <..> czerwon+ony+ony+ch <..>+ów . le+ga+ti+o
+
+== 8984c (part 2, PDF 65, to Polmission Matuszewski, Riga, 4 Dec 1920)
+   fit.py: order 0954827613 = stated, margin 141.3, 219.8 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 68; 2000 random orders max 26, reaching real 0
+   units 90: key 68 (75.6%), +others 79 (87.8%), +new = read 82 (91.1%); conjecture 0, open 8
+   words 49: read 41 (83.7%), from the key alone 30
+   ryb+ak donosić+^6 że dnia 1 grudnia <..>+^3+w+k+r <..>+ił+a <..> instrukc+ji o przekracza+iu pas+a neutraln+go " celem <..>+a ważn+ych linji komunikacyj+ny+ch w pas+ie neutraln+m oddziały wojsk kolej+ow+ch i związan+ych który+^4+e ma za zada <..>+ę i <..>+ę <..> i most+ów , mog+ą być <..>+ty do pas+a neutraln+ego za powiad+om+ie+niem prusk+^3+w+k+r przez odnośn+e dowództwo "
+
+== 8985a (part 2, PDF 66, to Polmission Matuszewski, Riga, 3 Dec 1920)
+   fit.py: order 7382954061 = stated, margin 325.8, 536.3 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 127; 2000 random orders max 45, reaching real 0
+   units 190: key 127 (66.8%), +others 164 (86.3%), +new = read 172 (90.5%); conjecture 1, open 17
+   words 108: read 91 (84.3%), from the key alone 58
+   <..> nr 3 i 4 <..> . not+ę sap+ie+h+y należy <..> <..> jako kontrofensyw przeciw akcj+ji <..>+owe+j <..>+ane+j przez bolszewik+ów , jak też zastrzeż+enie się na te+<..> drodze przeciw wszelk+m en+u+n+<..>+c+jo+m jo+f+f+iego , jakoby pokoj z naszej <..> nie mógł dojść do sku+t+ku . <..> miał+a tylko ten charakter i zawart+e w niej te+z+y nie są ul+ty+w+ne . w odpowiedzi na depesz+ę nr 26+<..>+/+22 i raport nr 4 donosić+^6 się : 1 ) co do gwaranc+i wojskow+j to wsk+ane+m ( lecz nie <..>+ne+m ) był+oby , <..> by rosj sowiec+ka przeprowadz+ił+a de+mobilizac+ę swoj+o+ich rocznik+ów <..> do naszej de+mobilizac+ji 7 rocznik+ów , <..> przekracza+ty+j zgodnie z not+ą sa+pie+h+y . fakt de+<..>+ji bolszewick+iej byłby najlep+^6+szy+m dowód+em chęć+i pokoj+owej . la+ti+<..>+<..>
+
+== 8985b (part 2, PDF 66, to Polmission Matuszewski, Riga, 3 Dec 1920)
+   fit.py: order 9830716452 = stated, margin 356.7, 605.3 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 154; 2000 random orders max 52, reaching real 0
+   units 208: key 154 (74.0%), +others 178 (85.6%), +new = read 194 (93.3%); conjecture 1, open 13
+   words 112: read 100 (89.3%), from the key alone 68
+   oile bolszewicy te+j de+mobilizac+ji nie przeprowadz+ją , a <..>+<..>+ują to będzie to uważ+^4+an jako dowod ich przygotow+ywa+nia dalsze <..> wojny . nie należy żąda+ć żaden+^3+neg+o wydan+a broni i środ+^4+kow związan+ych , gdyż naczdow zda+je so+bie zupełnie spraw+ę ze zmian+ia+ny+<..> w jak+ch tocz+ą się rokow+an+ia pokoj+owe . moż+na żąda+ć jako gwaranc+i wojskow+j przesun+i+ęcia grod+^3+s wojsk bolszewick+ich <..> dniepr , tak i my <..>+^3+s nasz+ych sił wycof+^7+em+y za bug ( 12 dywizj+i ) . <..> specjal+ny+ch gwaranc+ji wojskowych nie porusza+ć a więc+ej zwróc+ić uwagę na rektyfik+ac+ę granic i to w koń+^3+res+ie moż+liw+ości a nadto na uzysk+an+ie pewn+ych teren+ów dla cel+ów <..>+^6+t+<..>+ch . oile <..> <..>+ow+skie+j nie można będzie uzyskać przy rektyfik+<..> , to <..>+ć dla eksploa+^6+a+ta+c+ji - teren+ów między p+ty+cz+ą a <..>+or+ć . p+lu+v+ia
+
+== 8985c (part 2, PDF 66, to Polmission Matuszewski, Riga, 3 Dec 1920)
+   fit.py: order 0645928731 = stated, margin 377.0, 596.8 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 141; 2000 random orders max 50, reaching real 0
+   units 210: key 141 (67.1%), +others 176 (83.8%), +new = read 188 (89.5%); conjecture 2, open 20
+   words 121: read 99 (81.8%), from the key alone 68
+   2 ) co do termin+u zawarc+ia pokoj+u naczdow godzin+^5 się z zastrzeż+en+ia+mi pułkownik+a z raport+u nr 4 i jako termin <..> wys+u+wa 1 lutego 19+21 <..>+zą+c że termin 2 dzienn+y zupełnie wy+star+czy na me+ry+tor+<..> zawar+e kwest+ji do <..>+^4+ących pokoj+u . naczdow uważ+^4+a oznacz+enie termin+u z te+go względu za konieczn+e gdyż oile pokoj w tym <..>+ie nie do+sze+by do sku+t+<..> , to <..>+oby <..> <..> odpowiedni+e <..>+cję, cje ( przygotowan+ia się ) . 3 ) dnia 1 grudnia wojsk polsk na <..> <..>+^8+en+i obsadzi granic+ę państwa ; 3 <..> 6 armja <..>+^4+ż+nia stref+ę neutraln+ą <..> naczdow+· nic nie jest wiadom+em o <..>+ach między od+chodz+oddział+mi polsk+mi , a przy+chodz+oddział+mi bolszewick+iem+i wojsk+mi <..> informacje jo+f+f+ego zda+ją się być nie+<..>+e lub też fałszyw+ie prze+<..>+ca+ne . jedynie inform+je naczdow+· są <..>+^4+o+da+ne <..> co+lo+n+u+s+<..>
+
+== 8985d (part 2, PDF 66, to Polmission Matuszewski, Riga, 3 Dec 1920)
+   fit.py: order 1842936075 = stated, margin 226.2, 363.5 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 93; 2000 random orders max 33, reaching real 0
+   units 135: key 92 (68.1%), +others 111 (82.2%), +new = read 118 (87.4%); conjecture 1, open 16
+   words 78: read 61 (78.2%), from the key alone 43
+   cały od+marsz odby+ł się zgodnie z p+la+ne+m poda+ny+m w nr+ze 51+23+0+/+2 z tym wyjątk+iem iż 4 armja stan+ę+ła na granic+y państwa 25 , a nie 24 bm ze względu na ewakuacj+<..>+ę <..>+i ze <..>+· . 4 ) <..> do <..>+ej wiadomości pułkownik+a : <..> <..> nie <..> uzupeł+ą – a <..> <..>+ja+dą to dąb+ski zachodn+^5+wa cały <..>+nic+t+w+o w swoj+o+im imi+u . wpływ posł+ów będzie <..> <..> , termin ich wyjazd+u ciąg+le od+<..>+any , w te+j spraw+ie jako polit+yczn+ej <..>+y nie należ się <..>+ni+o ang+a+żo+wać <..>
+
+== 8990 (part 2, PDF 71, to Polmission Matuszewski, Riga, 1 Dec 1920)
+   fit.py: order 0829543167 = stated, margin 113.7, 186.6 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 54; 2000 random orders max 20, reaching real 0
+   units 70: key 54 (77.1%), +others 64 (91.4%), +new = read 65 (92.9%); conjecture 1, open 4
+   words 39: read 34 (87.2%), from the key alone 25
+   na tamt. nr+^6 raport nr 2 . <..>+uje się stanowisk+o i <..>+ę pan+a pułkownik+a , zaznacz+a się że na <..>+a przez dźwińsk ze względu na sytuac+ę <..>+ą liczy+ć nie można . nasz+^5+ą depesz+ę 52+8+<..>+a tem sam+em i 53+0+24 uważ+^4+a naczdow za wys+ta+r+cza+jąc+o jasn+ą woła
+
+PER TELEGRAM:
+   8984: units 439, key 71.5%, +others 86.3%, read 396 (90.2%); words 184/224 (82.1%)
+   8985: units 743, key 69.2%, +others 84.7%, read 672 (90.4%); words 351/419 (83.8%)
+   8990: units 70, key 77.1%, +others 91.4%, read 65 (92.9%); words 34/39 (87.2%)
+
+ALL: units 1252: key 882 (70.4%), +others 1072 (85.6%), read 1133 (90.5%); conjecture 10, open 109
+ALL: words 682: read 569 (83.4%), from the key alone 389

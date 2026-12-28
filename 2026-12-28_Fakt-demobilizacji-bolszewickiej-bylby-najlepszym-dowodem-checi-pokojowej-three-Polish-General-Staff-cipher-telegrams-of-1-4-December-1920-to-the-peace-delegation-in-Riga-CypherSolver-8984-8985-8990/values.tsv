@@ -1,0 +1,293 @@
+# Kod St I code units (frame numbering of CypherSolver targets/kodst1920) used in these three telegrams beyond the grade A/B entries of targets/kodst1920/key.tsv.
+# tier P = value published earlier (the author's companion papers of 28 December 2026, source named) that fits here; N = new here or a key grade-C value raised here, with two or more independent places (B in the evidence: one other place plus the word or a clear copy);
+# C = conjecture, U = open: neither is counted as read. A row here overrides the key. [] in the evidence is the unit. a/b = CypherSolver kodst1920/kodst1920b texts; f = CypherSolver audit OCR row; C1 = the author's sheets of 640/2 pp. 65-112 (old catalogue numbers; 8988, 8989 not yet published); M = other telegrams of the author's companion papers.
+unit	value	tier	source / evidence
+0066	miaro	C	conjecture (key grade C or one place)
+0188		U	open
+0209	ości	P	paper 10.5281/zenodo.25731807
+0218	przekracza	P	working notes B19
+0224	przybyc	P	working notes B3, companion paper 9241, companion paper 9390
+0229	ony	P	working notes B17, working notes B2, companion paper 9238, companion paper 9367
+0240	jako	N	key C raised: C1 8985.0 "[] kontrofensywę", 8985.1 "uważane [] dowód", 8985.2 "[] termin"; M9437 "[] też"
+0267	ia	P	companion paper 9248, companion paper 9358, companion paper 9383
+0399		U	open
+0429	czyn	P	working notes B14, companion paper 9241, companion paper 9362, companion paper 9369
+0450	są	N	C1 8985.2 "informacje Naczdow [] miarodajne"; b6810 "obecnie prowadzone [] w Naczdow przygotowawcze"; f9427 "o ile [] wiadome"
+0468		U	open
+0515		U	open
+0525	ang	N	C1 8985.3 "nie należy się ... []-a-żo-wać"; b7028 "[]-aż-ować się"
+0555	m	P	working notes B12, companion paper 9241, companion paper 9248, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9390, companion paper 9405, paper 10.5281/zenodo.25731557, companion paper 9417, companion paper 9427
+0558	-	C	conjecture (key grade C or one place)
+0583	uzysk	P	working notes B7, companion paper 9248, companion paper 9285
+0634	tam	P	companion paper 6832, paper 10.5281/zenodo.25731807, companion paper 9369, paper 10.5281/zenodo.25731557, companion paper 9417, companion paper 9427
+0684	m	P	working notes B12, companion paper 9241, companion paper 9248, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9363, companion paper 9369, companion paper 9383, companion paper 9390, companion paper 9395, companion paper 9405, paper 10.5281/zenodo.25731557, companion paper 9417, companion paper 9427
+0685	liczy	P	working notes B6, companion paper 9244
+0695	posł	P	working notes B13, paper 10.5281/zenodo.25730215, companion paper 9358, companion paper 9363, companion paper 9395
+0732	cały	N	key C raised: C1 8985.3 "[] odmarsz odbył się", 8989.1 "[] odmarsz wojsk polskich"
+0778	oile	N	key C raised: C1 8985.1 "[] bolszewicy tej demobilizacji nie przeprowadzą", 8985.2 "gdyż [] pokój"; M9414
+0780	ul	P	companion paper 9363
+0783		U	open
+0797	chodz	P	working notes B3, working notes B6, companion paper 9241, companion paper 9244, companion paper 9363, companion paper 9417, companion paper 9427
+0829		U	open
+0849	dą	P	companion paper 9263
+0853	stale	P	working notes B6, companion paper 9241, companion paper 9244
+0887		U	open
+0896	żąda	P	working notes B14, companion paper 9275, companion paper 9362, companion paper 9363, companion paper 9383
+0902	kie	P	paper 10.5281/zenodo.25731807
+0903	związan	P	working notes B2, companion paper 9238
+0915	ak	P	paper 10.5281/zenodo.25731807
+0933	eksploa	N	C1 8985.1 "dla []^6-a-ta-c-ji terenów" (eksploatacji); a6289 "na 30 lat do []^6-a-ta-c"
+0936		U	open
+0978	się	P	companion paper 9395, companion paper 9417, companion paper 9427
+1028	reorganizac	N	key C raised: C1 8984.0 "praca []-yjna"; b6299 "w toku []-ja placówki"
+1037	jakoby	P	working notes B9, companion paper 9417, companion paper 9427
+1045		U	open
+1118	sap	P	companion paper 9363
+1240	bardzo	P	working notes B12, companion paper 9363, companion paper 9405
+1256		U	open
+1385	przeciw	P	companion paper 9285
+1406	wyjątk	N	C1 8985.3 "z tym []-iem iż"; b6468 "z []-iem Ententy"; b6502 "z []-iem 17 i 4 brygad"
+1439		U	open
+1489	enie	N	C1 8984.0 "pozostawi-[] nadal na froncie", "tworz-[] nowych"; 8984.1 "w-<0468>-[] do Czerwonej armji"; b7059 "wielkie zna-cz-[]"
+1517	rocznik	N	C1 8985.0 "demobilizację swoich []-ów ... do naszej demobilizacji 7 []-ów"; a6295 "aż 7 []"
+1615	ten	P	working notes B6, companion paper 9244
+1658		U	open
+1726	wznowi	N	C1 8984.0 "wskazują na [8615] []-enia działań wojennych"; b6320 "do []-enia rokowań"
+1750	jak	P	companion paper 9248, paper 10.5281/zenodo.25731807, companion paper 9369
+1790	cały	P	working notes B12, companion paper 9241, companion paper 9405
+1794	dowod	P	working notes B7, companion paper 9248
+1820	–	P	companion paper 6832, companion paper 9241, paper 10.5281/zenodo.25731807, companion paper 9275, companion paper 9285, companion paper 9390, companion paper 9395
+1843		U	open
+1923	znajd	P	companion paper 9241, companion paper 9263, paper 10.5281/zenodo.25731807
+1929	też	P	paper 10.5281/zenodo.25730215 (values.tsv)
+1933		U	open
+2003	naczdow	N	key C (poselstwo) wrong: C1 8985.2 "zawarcia pokoju [] godzi się z zastrzeżeniami pułkownika"; 8989.0 "pasa neutralnego to [] zrzeka się obsadzenia"; a6420 "tylko informacje []·"
+2108	wy	C	conjecture (key grade C or one place)
+2165		U	open
+2215	ch	P	working notes B12, companion paper 6832, companion paper 9234, companion paper 9241, companion paper 9248, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9358, companion paper 9363, companion paper 9369, companion paper 9383, companion paper 9395, companion paper 9405, paper 10.5281/zenodo.25731557, companion paper 9417, companion paper 9427
+2218	byłby	N	C1 8985.0 "fakt demobilizacji bolszewickiej [] najlepszym dowodem"; 8983 "cel jego [] sprowokować"
+2265	szy	P	companion paper 9241, companion paper 9248, paper 10.5281/zenodo.25731807, companion paper 9395
+2267	·	P	working notes B12, companion paper 9234, companion paper 9241, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9383, companion paper 9390, companion paper 9405
+2277	przekracza	P	working notes B19
+2308	5	P	working notes B11, working notes B6, paper 10.5281/zenodo.25730215, companion paper 9241, companion paper 9244, paper 10.5281/zenodo.25731807, companion paper 9275, companion paper 9285, companion paper 9395
+2315	nad	P	paper 10.5281/zenodo.25730215 (values.tsv)
+2327	burg	P	working notes B6, companion paper 9244, companion paper 9285
+2346	le	N	key C raised: C1 8985.3 "ciąg-[]"; a6360 "Bel-le-vil-[]"
+2363		U	open
+2424		U	open
+2505		U	open
+2553		U	open
+2638	-	C	conjecture (key grade C or one place)
+2662	ywa	N	C1 8985.1 "przygotow-[]-nia dalszej wojny"; b7167 "bez zatrzym-[]-n-i(a)"
+2677		U	open
+2702		U	open
+2787	być	P	paper 10.5281/zenodo.25731807
+2865		U	open
+2982	zada	N	C1 8984.2 "które mają za []"; a6323 "mających za [] walkę zbrojną"; a6682 "główne [] wywiadu"
+3069	niej	P	companion paper 9390
+3102	6	P	companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9383, companion paper 9390, companion paper 9395
+3119		U	open
+3122	·	P	companion paper 6832, paper 10.5281/zenodo.25730215, companion paper 9234, companion paper 9241, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9358, companion paper 9369, companion paper 9395, companion paper 9417, companion paper 9427
+3132		U	open
+3133	dzienn	P	working notes B2, companion paper 9238
+3149	1	N	key C raised: C1 8985.2 "dnia [] grudnia"; a6516 "[] konną armję"; a6465
+3161		U	open
+3215	prusk	P	paper 10.5281/zenodo.25731557
+3228	co	P	companion paper 9263
+3242		U	open
+3301	by	P	working notes B2, companion paper 9238, companion paper 9275, companion paper 9390
+3442	świadcz-	C	conjecture (key grade C or one place)
+3455		U	open
+3461		U	open
+3482	jest	P	companion paper 9369
+3515		U	open
+3554	21	N	C1 8985.2 "1 lutego 19[]" (the peace deadline of 1 Feb 1921); a6423 "dnia 2 grudnia: [] 22 oficerów"
+3600		U	open
+3609	ryb	N	C1 8984.2 "[]-ak donosi"; 8988.1 "w []-<0225>" (Rybnica); a6290 "pułkownik []-ak podał do wiadomości"; a6425 "[]-ak wyjechał na urlop" (Piłsudski Inst. 701/3/2 p. 203: "Rybak miał i tak dostać urlop")
+3634		U	open
+3766		U	open
+3779	j	P	companion paper 9234, companion paper 9241, companion paper 9248, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9363, companion paper 9369, companion paper 9383, paper 10.5281/zenodo.25731557, companion paper 9417, companion paper 9427
+3781		U	open
+3786	wzmożon	P	working notes B2, companion paper 9238, companion paper 9275
+3846	an	P	companion paper 9234, companion paper 9248, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9363, companion paper 9390, companion paper 9395, companion paper 9417, companion paper 9427
+3850	aw	P	working notes B17, companion paper 9367
+3868		U	open
+3877	obsadzi	P	companion paper 9390
+4052	ciąg	P	working notes B6, companion paper 9244
+4115	dąb	P	working notes B19, companion paper 9325
+4146		U	open
+4227	cję, cje	P	working notes B14, paper 10.5281/zenodo.25731807, companion paper 9362
+4301		U	open
+4309		U	open
+4323		U	open
+4364		U	open
+4434		U	open
+4441	7	P	working notes B13, companion paper 9275, companion paper 9358, companion paper 9369
+4463		U	open
+4524	sa	P	paper 10.5281/zenodo.25731807
+4550	ę	P	working notes B13, companion paper 9234, companion paper 9241, companion paper 9248, companion paper 9263, companion paper 9358, companion paper 9369, companion paper 9390, companion paper 9395
+4561		U	open
+4564	sowi	C	conjecture (key grade C or one place)
+4571	jasn	P	paper 10.5281/zenodo.25731807
+4600	kwest	P	companion paper 9285
+4610		U	open
+4619		U	open
+4646		U	open
+4680	rektyfik	N	C1 8985.1 "zwrócić uwagę na []-ację granic", 8989.0 "oraz []-<8643> granic"; cf. Matuszewski 9 Dec (701/3/2 p. 223) "rektyfikacji granic"
+4741	zachodn	P	companion paper 9285
+4744		U	open
+4745		U	open
+4769	ne	P	working notes B12, paper 10.5281/zenodo.25730215, companion paper 9248, companion paper 9363, companion paper 9369, companion paper 9390, companion paper 9405, paper 10.5281/zenodo.25731557
+4831	pewn	P	working notes B3, companion paper 9241, paper 10.5281/zenodo.25731557
+4842		U	open
+4941	są	N	C1 8984.0 "bolszewicy gotowi [] pójść na demobilizację"; a6583 "czy [] specjal(ne)"
+4947		U	open
+4965	owane	P	working notes B19, working notes B6, companion paper 9244, companion paper 9325, paper 10.5281/zenodo.25731557
+4968	23	P	working notes B6, companion paper 9244, paper 10.5281/zenodo.25731557
+5002	sie	P	working notes B7, companion paper 9241, companion paper 9248, companion paper 9369, companion paper 9383, companion paper 9395
+5178		U	open
+5207	przy	P	working notes B6, companion paper 9244, companion paper 9263, companion paper 9363
+5210	)	P	companion paper 9234, companion paper 9241, companion paper 9285
+5214		U	open
+5258	cza	N	C1 8990 "za wystar-[]-jąc-o"; b6667 "nie wystar-[]"; b7027 "wy-star-[]-jąc-a"
+5317	grod	N	key C raised: a6480 "pod []-n-m zdobyliśmy"; b6421 "[]^3-żąc" (grożąc); C1 8985.1 "[]^3-s wojsk" (gros)
+5342	je	P	companion paper 6832, paper 10.5281/zenodo.25731807, companion paper 9390, companion paper 9395, companion paper 9417, companion paper 9427
+5397		U	open
+5498		U	open
+5592	(	N	key C raised: C1 8985.1, 8985.2 "( ... )"; a6400
+5608	bm	P	paper 10.5281/zenodo.25730215 (values.tsv)
+5626	yczn	N	key C raised: C1 8985.3 "polit-[]-ej"; a6258 "sytuację polit-[]-ą"
+5631	;	P	working notes B19, working notes B2, companion paper 9238, companion paper 9325, companion paper 9363
+5638		U	open
+5652	ch	P	working notes B12, companion paper 9241, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9383, companion paper 9390, companion paper 9395, companion paper 9405, paper 10.5281/zenodo.25731557, companion paper 9417, companion paper 9427
+5697	oczyszcz	C	conjecture (key grade C or one place)
+5716	ej	P	working notes B19, paper 10.5281/zenodo.25730215, paper 10.5281/zenodo.25731807, companion paper 9325, paper 10.5281/zenodo.25731557
+5752	oby	P	companion paper 6832, companion paper 9369
+5771	donosić	P	working notes B9, paper 10.5281/zenodo.25731807, companion paper 9417, companion paper 9427
+5876		U	open
+5889	przy	P	companion paper 9390
+5913		U	open
+5926	nowe	P	companion paper 9285
+5937	nasz	P	working notes B6, companion paper 9244
+5942		U	open
+5987	yjna	P	working notes B7, companion paper 9241, companion paper 9248, companion paper 9263, companion paper 9285
+5990		U	open
+6014	ują	N	key C raised: C1 8983 "przygotow-[]", 8984.0 "wsk-[]"; a6314 "Niemcy przygotow-[]"
+6017		U	open
+6131		U	open
+6138		U	open
+6226	52	P	paper 10.5281/zenodo.25731807
+6277	co	P	companion paper 9248, companion paper 9369, companion paper 9417, companion paper 9427
+6299		U	open
+6358	komunikacyj	N	C1 8984.2 "ważnych linji []-nych"; b6793 "tyłowe linje []-ne nieprzyjaciela"
+6406	24	P	paper 10.5281/zenodo.25731807
+6466	53	P	paper 10.5281/zenodo.25731807
+6493		U	open
+6526		U	open
+6553		U	open
+6566		U	open
+6667		U	open
+6686		U	open
+6783	om	N	key C raised: C1 8975 "powiad-[]-ić"; a6368 "powiad-[]-ić celem"; C1 8983 "interes-[]"
+6869	wiadom	P	companion paper 9234, companion paper 9417, companion paper 9427
+6890	przedłuż-	P	working notes B17, companion paper 9367
+6893	wszelk	P	paper 10.5281/zenodo.25730215 (values.tsv)
+6894	dojść	P	working notes B12, companion paper 9405
+6918	4	P	companion paper 6832, paper 10.5281/zenodo.25730215, companion paper 9241, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9363, companion paper 9383, companion paper 9390, companion paper 9395, companion paper 9417, companion paper 9427
+6931		U	open
+6952	fakt	P	working notes B14, companion paper 9362
+6982		U	open
+6989	odnośn	P	working notes B19, companion paper 9275, companion paper 9325
+6997	wojny	P	working notes B17, companion paper 9241, companion paper 9367, paper 10.5281/zenodo.25731557
+7063	żo	P	working notes B2, companion paper 9238, paper 10.5281/zenodo.25731807
+7092	.	P	companion paper 9241, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9363, paper 10.5281/zenodo.25731557
+7106		U	open
+7166	uzyskać	P	working notes B6, paper 10.5281/zenodo.25730215, companion paper 9244, companion paper 9285, companion paper 9363
+7173	gwaranc	N	C1 8985.0 "co do []-i wojskowej"; 8985.1 "żądać jako []-i wojskowej", "specjalnych []-ji wojskowych nie"; 8989.0 "[]-ami militarnymi"; f9246
+7218	uważ	P	working notes B11, paper 10.5281/zenodo.25731807, companion paper 9395
+7250	kat	C	conjecture (key grade C or one place)
+7268	ns	P	working notes B2, companion paper 9238
+7360	woła	P	paper 10.5281/zenodo.25731807
+7371	na froncie	P	companion paper 9263
+7379	trwani	N	C1 8984.0 "na przedłużenie terminu []-a rozejmu"; 8989.0 "przedłużenia terminu []-a rozejmu"
+7403	oddział	N	C1 8985.2 "między odchodzącymi []-mi polskimi a przychodzącymi []-mi bolszewickiemi"; b6256 "ochotniczymi []-mi"
+7464		U	open
+7475		U	open
+7560	zda	P	paper 10.5281/zenodo.25730215 (values.tsv)
+7580		U	open
+7599	lu	N	key C raised: C1 8974b "Pet-[]", 8977 "w Rew-[]"; a6576 "w Rew-[]"
+7608	^8	P	working notes B12, working notes B7, companion paper 9248, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9383, companion paper 9405, paper 10.5281/zenodo.25731557
+7626		U	open
+7636		U	open
+7651		U	open
+7665	ących	P	companion paper 9285
+7682	fałszyw	P	companion paper 9369
+7712		U	open
+7754	-	C	conjecture (key grade C or one place)
+7773	miesiąc	N	key C raised: C1 8984.0 "do 2 []^5" (miesięcy); M9414 "na [] do Polski"; a6749 "w zeszłym []-u wyjechało"
+7811		U	open
+7827	ch	P	working notes B12, companion paper 9241, companion paper 9248, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9363, companion paper 9383, companion paper 9390, companion paper 9395, companion paper 9405, paper 10.5281/zenodo.25731557, companion paper 9417, companion paper 9427
+7910	enie	P	paper 10.5281/zenodo.25730215, companion paper 9241, companion paper 9248, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9417, companion paper 9427
+7933		U	open
+8014		U	open
+8049		U	open
+8066	organizow	P	companion paper 6832
+8144		U	open
+8148		U	open
+8167		U	open
+8260		U	open
+8266		U	open
+8301		U	open
+8359		U	open
+8379		U	open
+8384		U	open
+8386	ne	P	working notes B6, working notes B7, companion paper 9244, companion paper 9248
+8467		U	open
+8482		U	open
+8500	en	P	companion paper 9248, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9363, companion paper 9369, companion paper 9390, companion paper 9395
+8522	nad	P	companion paper 9383, paper 10.5281/zenodo.25731557
+8524	kontrofensyw	P	paper 10.5281/zenodo.25731807, companion paper 9390
+8579	zą	P	working notes B7, companion paper 9248, paper 10.5281/zenodo.25731807
+8615	chęć	N	C1 8984.0 "wskazują na [] wznowienia działań wojennych"; 8985.0 "najlepszym dowodem []-i pokojowej"; 8989.0 "wskazuje na [] przewlekania rokowań"
+8621	można	P	companion paper 9241
+8640	imi	N	C1 8985.3 "w swoim []-u"; a6289 "naszym []-u"; a6363 "w []-u naszej delegacji"; a6395 "na []-ę"
+8645		U	open
+8651		U	open
+8739	12	P	companion paper 9241, paper 10.5281/zenodo.25731807, companion paper 9369, companion paper 9390, paper 10.5281/zenodo.25731557
+8749	ach	P	working notes B3, companion paper 9241, companion paper 9363
+8770	ły	P	working notes B3, companion paper 9241, paper 10.5281/zenodo.25731807
+8791	pie	P	working notes B17, companion paper 9367
+8817	ka	N	C1 8984.0 "(demobilizacja) sowiec-[] będzie zapewniona"; 8985.0 "by Rosja sowiec-[] przeprowadziła"; b6294 "bolszewi(c)-[]"
+8823	wszystki	P	working notes B3, companion paper 9241, companion paper 9275, paper 10.5281/zenodo.25731557
+8860		U	open
+8884	:	P	companion paper 9234, companion paper 9241, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9363, companion paper 9395, companion paper 9417, companion paper 9427
+8896		U	open
+8906	·	P	working notes B12, paper 10.5281/zenodo.25730215, companion paper 9263, companion paper 9369, companion paper 9390, companion paper 9395, companion paper 9405, paper 10.5281/zenodo.25731557, companion paper 9417, companion paper 9427
+8933	aw	C	conjecture (key grade C or one place)
+8955	oznacz	P	working notes B13, companion paper 9358
+8960		U	open
+8975	lecz	P	working notes B9, companion paper 9417, companion paper 9427
+9092	ęcia	P	companion paper 9241, paper 10.5281/zenodo.25731807
+9100	ji	P	working notes B11, paper 10.5281/zenodo.25731807, companion paper 9395
+9152		U	open
+9173	ił	P	companion paper 9363, companion paper 9383
+9197	usiln	N	C1 8984.0 "prowadzona jest []-a praca reorganizacyjna"; a6298 "mimo naszych []-ych starań"
+9253		U	open
+9319		U	open
+9381	zupełnie	P	working notes B12, paper 10.5281/zenodo.25731807, companion paper 9405, paper 10.5281/zenodo.25731557
+9493	przesun	N	C1 8985.1 "[]-i-ęcia gros wojsk bolszewickich"; b6404 "[]-i-ęte na południowy"; a6317 "wyjazd []-i-ęty"
+9528	iż	P	working notes B2, companion paper 9238, paper 10.5281/zenodo.25731807
+9541	sku	N	key C raised: C1 8985.0 "dojść do []-t-ku", 8985.2 "do []-t"
+9598	cy	P	working notes B19, companion paper 9325
+9603	ane	P	working notes B13, working notes B9, companion paper 9358, companion paper 9417, companion paper 9427
+9653		U	open
+9659	j	P	working notes B12, companion paper 6832, paper 10.5281/zenodo.25731807, companion paper 9369, companion paper 9390, companion paper 9405, paper 10.5281/zenodo.25731557
+9667	m	P	working notes B12, companion paper 9234, companion paper 9241, companion paper 9248, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9358, companion paper 9363, companion paper 9369, companion paper 9390, companion paper 9395, companion paper 9405, paper 10.5281/zenodo.25731557, companion paper 9417, companion paper 9427
+9669		U	open
+9691		U	open
+9758	ewakuacj	P	working notes B12, companion paper 9241, companion paper 9390, companion paper 9405
+9843	22	P	working notes B14, paper 10.5281/zenodo.25730215, paper 10.5281/zenodo.25731807, companion paper 9362
+9869	go	P	working notes B12, working notes B13, paper 10.5281/zenodo.25730215, companion paper 9234, companion paper 9241, companion paper 9248, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9358, companion paper 9369, companion paper 9390, companion paper 9395, companion paper 9405
+9929		U	open
+9938	27	P	working notes B11, working notes B12, paper 10.5281/zenodo.25731807, companion paper 9395, companion paper 9405
+9960	porusza	N	C1 8989.0 "[]-nie przez bolszewików sprawy"; 8985.1 "gwarancji nie []-ć"; b6414 "bolszewicy []-ją plan"; a6412 "sprawę tą należy []"
