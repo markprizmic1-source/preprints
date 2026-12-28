@@ -1,0 +1,465 @@
+# Kod St I code units (frame numbering of CypherSolver targets/kodst1920) used in these fourteen telegrams beyond the grade A/B entries of targets/kodst1920/key.tsv.
+# tier P = value published earlier (companion papers of the author, source named) and it fits here; N = new here, supported by two or more independent places
+# (here and at least one other: a/b = CypherSolver kodst1920/kodst1920b texts, f = CypherSolver audit fits.tsv rows, M = this paper, "sheet" = the author's unpublished readings of other sheets of I.301.8.640).
+# A row here overrides the key. [] in the evidence is the unit.
+unit	value	tier	source / evidence
+0001	owie	N	M9458 "ministr[] Grabski i"; a6323 "oficer[]"
+0048	urzęd	N	M9460 "ewakuowała []y przyfrontowe"; a6290 "ewakuacja []owymi przyfrontowymi"; a6306 "rozstrzelania []ników kijowskich"
+0067	lu	P	companion paper, five Kod St I telegrams of Oct-Dec 1920 (10.5281/zenodo.25731930)
+0084	tem	N	sheet: key grade C; M9313 "przy-[]"; b6440 "wiadomość o [], że"; b6794 "w [], że"
+0136	g	P	companion paper, Kod St I batch 14
+0148	rzeka	P	companion paper 9234; companion paper 9263; companion paper 9285; companion paper 9325; companion paper, Kod St I batch 19
+0162	Listo(wski)	P	companion paper 9325; companion paper, Kod St I batch 19
+0165	naszych	P	companion paper 9325; companion paper 9358; companion paper 9417; companion paper 9427; companion paper, Kod St I batch 13; companion paper, Kod St I batch 19
+0189	obsadz|okupow	P	companion paper 9234
+0218	przekracza	P	companion paper, Kod St I batch 19
+0224	przybyc	P	companion paper 9241; companion paper 9390; companion paper, Kod St I batch 3
+0226	któr(y) (^4)	P	companion paper 9285; companion paper 9362; companion paper, Kod St I batch 14
+0229	ony	P	companion paper 9238; companion paper 9367; companion paper, Kod St I batch 17; companion paper, Kod St I batch 2
+0240	jako	P	companion paper Militpologne (10.5281/zenodo.25731557); companion paper, five Kod St I telegrams of Oct-Dec 1920 (10.5281/zenodo.25731930)
+0258	minist..	P	companion paper 9263
+0267	ia	P	companion paper 9248; companion paper 9358
+0323	wycofa(ć)	N	a6295 "gotowa [] natychmiast swoje wojska"; a6420 "nie []^5-li swoj-"; M9458 "w 6. armji []"
+0336	kurjer	P	companion paper 8992-9411 (10.5281/zenodo.25730215)
+0356	postęp	P	companion paper 9362; companion paper 9363; companion paper, Kod St I batch 14
+0380	.	P	companion paper 9390; companion paper 9395
+0383	zawiadomi	P	companion paper 9390
+0419	osiągnięt	P	companion paper 9285
+0477	granic(ę)	N	M9458 "armja osiągnęła [] w dniu 25"; b6582 "przez [] rumuńsko-ukraińską"; b6288 "osiągną []"
+0498	koalicj(a)	P	companion paper 9238; companion paper, Kod St I batch 2
+0507	umowy	N	M9457 "zgodnie z artykułem 4 i 7 [] o rozejmie"; b6746 "zawarcie [] polsko-ło(tewskiej)"
+0555	m	P	companion paper 9248; companion paper 9263; companion paper 9390; companion paper 9405; companion paper, Kod St I batch 12
+0569	st. (or m.)	P	companion paper 9285
+0583	uzysk	P	companion paper 9248; companion paper 9285; companion paper, Kod St I batch 7
+0597	p	P	companion paper 9405; companion paper, Kod St I batch 12
+0610	bu	N	sheet: key grade C; M9294 "[]. wycofał się" = Bu(dienny); 9259 p. 123; a6732
+0634	tam	P	companion paper 9369
+0645	ca	P	companion paper 9238; companion paper, Kod St I batch 2
+0663	wskutek	P	companion paper 9241; companion paper, Kod St I batch 3
+0684	m	P	companion paper 9248; companion paper 9363; companion paper 9369; companion paper 9390; companion paper 9395; companion paper 9405; companion paper, Kod St I batch 12
+0695	posł	P	companion paper 9358; companion paper 9363; companion paper 9395; companion paper, Kod St I batch 13
+0698	wczoraj	P	companion paper, Kod St I batch 11
+0719	niż	N	sheet: M9262 "dowództw []szych"; b7031 "[]ej podaną depeszę"; draft of 3897A/II "niższych"
+0766	se	P	companion paper 9263; companion paper 9390
+0780	ul	P	companion paper 9363
+0790	wciąg	N	M9465 "celem []^4-g-nięcia Łotwy w wojnę"; a6308 "starają się []^4-g-nąć Ło(twę)"
+0793	0	N	sheet: M9306 "zmienić 7 na 0, a [] na 7"; f9278 "1[]7"; a6587 "ma być [], nie 1". Replaces "7" (p9263)
+0811	dnie	P	companion paper 9358; companion paper, Kod St I batch 13
+0853	stale	P	companion paper 9241; companion paper 9244; companion paper, Kod St I batch 6
+0862	ego	P	companion paper 6832; companion paper 9285
+0896	żąda (key.tsv C has oświadcz: wrong)	P	companion paper 9275; companion paper 9362; companion paper 9363; companion paper 9383; companion paper, Kod St I batch 14
+0902	kie	N	sheet: M9432 "cięż[] straty"; a6566 "pułkownik ..[]wicz"; a6752 "Belgradz[]j"
+0915	ak	N	with 3609: Rybak (five places) (value as chat 3/1)
+0968	ność	N	b7023 "sprawdzić liczeb[]"; b6414 "liczeb[] oddziałów"
+0978	się	P	companion paper 9395
+0988	zupełn	P	companion paper 9390
+0996	nowo	P	companion paper 9390; companion paper 9405; companion paper, Kod St I batch 12
+1016	październik	P	companion paper Militpologne (10.5281/zenodo.25731557)
+1037	jakoby	P	companion paper 9417; companion paper 9427; companion paper, Kod St I batch 9
+1044	jest	N	M9457 "wobec tego [] wskazane"; M9458 "naczdow [] specjalnie zainteresowan"; a6682 "wiln(o) [] obecnie ważnym"; a6516
+1083	strat	P	companion paper 9390; companion paper 9405; companion paper, Kod St I batch 12
+1101	okolic	P	companion paper 9358; companion paper 9405; companion paper, Kod St I batch 12; companion paper, Kod St I batch 13
+1114	cie	P	companion paper 9234
+1186	ani (cut ^3)	P	companion paper 9234
+1187	węgl	P	companion paper 9238; companion paper, Kod St I batch 2
+1190	major	P	companion paper 9390
+1194	noc	P	companion paper 9275
+1240	bardzo	P	companion paper 9363; companion paper 9405; companion paper, Kod St I batch 12
+1253	brać	P	companion paper 9390
+1257	opuśc	P	companion paper 9362; companion paper 9383; companion paper, Kod St I batch 14
+1273	dźwin	P	companion paper 9241; companion paper 9390
+1385	przeciw	P	companion paper 9285
+1388	zan	N	M9458, a6467 "party-[]-"; a6324 "zwią-[]-ej z"; a6258 "naddniepr-[]-ski"
+1393	now	P	companion paper 9390
+1395	południow	N	M9463 "[]a grupa"; a6691 "z rządem []ej Rosji"; a6681 "wysłana do []ej Rosji"; a6690 "w skład []ego frontu"
+1421	il	P	companion paper 9263
+1443	gdyż	P	companion paper 9275
+1475	wziąć	P	companion paper 9234; companion paper 9238; companion paper 9248; companion paper 9325; companion paper 9358; companion paper 9369; companion paper 9390; companion paper, Kod St I batch 13; companion paper, Kod St I batch 19; companion paper, Kod St I batch 2
+1561	ministerstw	P	companion paper 9263
+1562	spraw zagranicznych	P	companion paper 9263
+1615	ten	P	companion paper 9244; companion paper, Kod St I batch 6
+1704	proponowa	P	companion paper 9417; companion paper 9427; companion paper, Kod St I batch 9
+1726	wznowi	N	M9467 "rokowania pokojowe w Rydze []ono w dniu 22 listopada"; b6320 "odpowiednia do []enia rokowań"
+1750	jak	P	companion paper 9248; companion paper 9369
+1773	imi	P	companion paper 9248; companion paper 9417; companion paper 9427; companion paper, Kod St I batch 7
+1778	morsk	P	companion paper 9275
+1789	pomyśln	P	companion paper 9362; companion paper 9367; companion paper, Kod St I batch 14; companion paper, Kod St I batch 17
+1790	cały	P	companion paper 9405; companion paper, Kod St I batch 12
+1817	narod	P	companion paper 9362; companion paper, Kod St I batch 14
+1820	– (separator, dash/colon)	P	companion paper 6832; companion paper 9241; companion paper 9285; companion paper 9390; companion paper 9395
+1826	siebie	P	companion paper Militpologne (10.5281/zenodo.25731557)
+1859	przerwani	P	companion paper 9363
+1867	Słucz	P	companion paper 9390; companion paper 9395
+1889	600	P	companion paper 9390
+1923	znajd	P	companion paper 9263
+1929	też	P	companion paper 8992-9411 (10.5281/zenodo.25730215)
+1938	ża	P	companion paper 9238; companion paper 9325; companion paper 9367; companion paper 9390; companion paper 9417; companion paper 9427; companion paper, Kod St I batch 17; companion paper, Kod St I batch 19; companion paper, Kod St I batch 2; companion paper, Kod St I batch 9
+1979	woln	P	companion paper 9285; companion paper 9390
+2003	naczdow	N	M9458 "stanowisko jakie zajęło [] sowiec."; a6588 "zawiadomić [] oddział 2"; a6796 "zakomunikować []"; a6420
+2060	żyw	N	sheet: M9426 "[]y udział"; a6324 "dla wy[]ie(nia) żołnierza"; a6418 "również dość []e i handel"
+2061	cz	N	M9462, a6423, b6421 "Bałachowi[]^3" = Bałachowicza (value as chat 3/1)
+2064	·	P	companion paper 9263; companion paper 9390
+2108	wy	P	companion paper Militpologne (10.5281/zenodo.25731557)
+2153	osz(czędn)	N	M9458, a6272 (2), b6421 "Rad-[]^3-kow-icz" = Radoszkowicze
+2165	mogł	N	M9457 "terminy i plan .. []y być .. przez armję"; a6658 "generał [] powrócić"; b7062 "grupa []-aby"
+2166	ek	P	companion paper 9238; companion paper 9275; companion paper 9358; companion paper, Kod St I batch 13; companion paper, Kod St I batch 2
+2180	święcian	P	companion paper 9405; companion paper, Kod St I batch 12
+2215	ch	P	companion paper 9234; companion paper 9241; companion paper 9248; companion paper 9263; companion paper 9285; companion paper 9358; companion paper 9363; companion paper 9369; companion paper 9395; companion paper 9405; companion paper, Kod St I batch 12
+2216	później	N	sheet: M9283 "naj[] 5. stycznia"; b6441 "2 listopada, [] tylko przez Rumunję"
+2226	ja	P	companion paper 9275; companion paper 9390
+2237	niej	N	a6324 "jaknajpil[]sze"; a6295 "nie zm[]szą"; M9464 "dla [..] najcięższych" context; b6803
+2248	mieć	N	M9457 "obej-[]^3" = obejmie; a6324 "musi [] staranie"; b7059 "[] miejsce"; a6314 "[] się na baczności"
+2265	szy	P	companion paper 9248; companion paper 9395
+2267	·	P	companion paper 9234; companion paper 9263; companion paper 9390; companion paper 9405; companion paper, Kod St I batch 12
+2270	liczeb	N	M9457 "[]nie bardzo nieduży"; b6374 "numerów i stanów []nych"; b7023, b6414 "[]ność"
+2294	świ	P	companion paper 9275; companion paper 9363
+2302	niu (eniu)	N	M9458 "o przeznacz[] komisyjnem"; b6664 "po ..^7[] od kurjera"
+2308	5 (was 2)	P	companion paper 9241; companion paper 9244; companion paper 9285; companion paper 9395; companion paper, Kod St I batch 11; companion paper, Kod St I batch 6
+2309	grab	P	companion paper 9358; companion paper 9363; companion paper, Kod St I batch 13
+2315	nad	P	companion paper 8992-9411 (10.5281/zenodo.25730215)
+2317	delegac	P	companion paper 9248
+2357	icz	P	companion paper 9234; companion paper 9395
+2401	państwo	N	M9465 "na linję granicy []ej"; b6421 "na naszą granicę []ą"; b6837 "ministrem obrony []ej" (value as chat 3/1)
+2436	otrzyman	P	companion paper 9238; companion paper 9405; companion paper, Kod St I batch 12; companion paper, Kod St I batch 2
+2470	rokowania (another entry)	P	companion paper 9244; companion paper, Kod St I batch 6
+2489	którzy	N	M9414 "[] starają się o"; M9458 "jeńcy Polacy, [] byli"; b6506; b6291, b6256 "[]^4-ego, -ą"
+2546	polskiej	P	companion paper 9241; companion paper 9367
+2553	om	N	M9457 "bolszewik[]"; a7162 "lok[]ocji"; a6418 "żołnierz[]"; b6840 "czech[]"
+2561	dzi	P	companion paper 9241; companion paper 9363; companion paper 9367; companion paper 9369; companion paper, Kod St I batch 17
+2570	broń	P	companion paper 9405; companion paper, Kod St I batch 12
+2612	ży	P	companion paper 9417; companion paper 9427; companion paper, Kod St I batch 9
+2621	przekrocz/przekracz	P	companion paper 9362; companion paper, Kod St I batch 14
+2624	· (abbreviation)	P	companion paper 9263
+2658	t	P	companion paper 9417; companion paper 9427
+2662	ywa	N	sheet: c4
+2670	kami	P	companion paper 9363
+2683	zajmu	N	sheet: M9422 "armja []e na froncie"; f9381 (two copies) "przekroczyli Zbrucz []jąc Sokołkę"
+2701	który	P	companion paper 9405; companion paper, Kod St I batch 12
+2735	wszy	P	companion paper 9390
+2819	kra	N	sheet: M9435 "do []ńcowej linji"; a6557 "Juljan do []ju"; a6679 "[]use go" (Krausego)
+2865	całej	N	M9457 "w [] jego dotychczasowej"; a6390 "federację [] Litwy"; b6514 "opinję [] prasy węgierskiej"
+2867	wy	P	companion paper 9275
+2882	bardziej	N	a6357 "musi tem []"; b6440 "tem [] że"; b6797 "tem [] że dowództwo"; M9457 "[] oględnie"
+2889	produkc	N	M9458 "obecna []ja tych cukrowni"; a6289 "[]ji cukru"; a6371 "[]i"
+2925	.	N	sheet: abbreviation point: M9294 "Bu[] wycofał się"; M8991 "do h[]"; a6429 "Me[] musi się zgłosić"; a6566 "pułkownik Ma[] posiada"; a6584 "w g[] czeka"; b6738 "ukraińsk[]"
+2948	wle(kać)	P	companion paper 9238; companion paper, Kod St I batch 2
+2953	opóźn	P	companion paper 9263; companion paper 9285
+2954	og	P	companion paper Militpologne (10.5281/zenodo.25731557)
+2960	ali	N	M9458 "[]"; b6421 "zorganizow[] komitety"
+3011	obu	P	companion paper 9369
+3028	^3	P	companion paper 9263
+3031	układ	P	companion paper 9358; companion paper 9369; companion paper 9417; companion paper 9427; companion paper, Kod St I batch 13
+3069	niej	P	companion paper 9390
+3071	one	P	companion paper 9275
+3080	fa	P	companion paper 8992-9411 (10.5281/zenodo.25730215)
+3082	werb	P	companion paper 9362; companion paper 9405; companion paper, Kod St I batch 12; companion paper, Kod St I batch 14
+3102	6	P	companion paper 9263; companion paper 9390; companion paper 9395
+3106	tygodni	P	companion paper 8992-9411 (10.5281/zenodo.25730215)
+3109	im	P	companion paper 9248
+3118	liwe	P	companion paper 9263
+3122	·	P	companion paper 9234; companion paper 9263; companion paper 9285; companion paper 9358; companion paper 9369; companion paper 9395
+3149	1	N	M9458 "pod ochroną .. i [] karabinu"; a6841 "[]794/2"; a6516 "stanowi []-ą konną armję"; a6465
+3151	mandat	P	companion paper 9238; companion paper 9248; companion paper 9285; companion paper, Kod St I batch 2; companion paper, Kod St I batch 7
+3197	row	N	M9458 "cuk-[]-ni(a)" x3 = cukrownia; a6679 "Me-je-[]-icz" = Meierowicz
+3199	straż	N	M9457 "i []y granicznej"; b6256 "[] walcząc z bolszewikami"; M9290 "[]y kreś-owej" = Straż Kresowa
+3228	co	P	companion paper 9263
+3256	dowoz	P	companion paper 9238; companion paper, Kod St I batch 2
+3272	ował	P	companion paper 9248; companion paper 9383; companion paper, Kod St I batch 7
+3339	dotychczas	P	companion paper 9325; companion paper 9390; companion paper 9395; companion paper 9405; companion paper 9417; companion paper 9427; companion paper, Kod St I batch 12; companion paper, Kod St I batch 19; companion paper, Kod St I batch 9
+3347	aż	N	M9457 "pozostać w Rydze [] do odwołania"; b6838 "[] do możliwości"; f9261 "[] do nadejścia"
+3353	nadto	P	companion paper, Kod St I batch 11
+3389	imie	P	companion paper 9234; companion paper 9405; companion paper, Kod St I batch 12
+3395	ce	P	companion paper 9383
+3482	jest	P	companion paper 9369
+3491	31 (key: 15, C)	P	companion paper 9367; companion paper, Kod St I batch 17
+3502	zal	P	companion paper 9363
+3527	55	P	companion paper 9369
+3548	wymieni	N	M9460 "[]an(e) w depeszy"; a6808 "przeciw Polsce []ane w depeszy"; a6678 "przydział []anych oficerów"; a6653 "[]anych dywizji"
+3554	21	N	sheet: b6689 "z [] września"; b6755 "z [] / 1 1920"; a6809 "[] lutego"; M9306 no. 43-[]-9 = 43219 of 19 Sep
+3558	topol	P	companion paper 9263
+3559	ochron	P	companion paper 9417; companion paper 9427; companion paper, Kod St I batch 9
+3609	Ryb	N	with 0915: M9457, M9458, a6290, a6425, b6292 "pułkownik [][]" = Rybak (value as chat 3/1)
+3625	.	P	companion paper 9248; companion paper, Kod St I batch 7
+3635	rozbi	P	companion paper 9248; companion paper 9358; companion paper 9363; companion paper 9383; companion paper 9390; companion paper, Kod St I batch 13; companion paper, Kod St I batch 7
+3659	punkt	P	companion paper 9248; companion paper, Kod St I batch 7
+3693	ować	P	companion paper 9234; companion paper 9263; companion paper 9395
+3735	86	P	companion paper 9405; companion paper, Kod St I batch 12
+3779	j	P	companion paper 9234; companion paper 9248; companion paper 9263; companion paper 9363; companion paper 9369
+3846	an	P	companion paper 9234; companion paper 9248; companion paper 9263; companion paper 9363; companion paper 9390; companion paper 9395
+3873	pod (2nd unit)	P	companion paper 9241; companion paper 9248; companion paper 9417; companion paper 9427; companion paper, Kod St I batch 3; companion paper, Kod St I batch 7
+3874	wspomnian	N	M9457 "jak było []e tutejszym nr-em", "przez bolszewików []ej podkomisji"; a6272 "dotychczas nie otrzyman(o) []ego w tam."
+3929	ły	P	companion paper 9248; companion paper 9362; companion paper 9390; companion paper 9395; companion paper, Kod St I batch 14; companion paper, Kod St I batch 7
+3942	żu	P	companion paper 9248; companion paper, Kod St I batch 7
+3970	tle	P	companion paper 9275
+3977	teren	P	companion paper 9405; companion paper, Kod St I batch 12
+3987	wąt ^3	P	companion paper 9248; companion paper, Kod St I batch 7
+4009	dnie	P	companion paper 9390
+4069	łu	P	companion paper 9362; companion paper 9363; companion paper 9390; companion paper, Kod St I batch 14
+4098	pu	N	M9458, a6418 (2) "[]dów cukru"; a6371 "[]-ti-łow-sk"
+4115	dąb	P	companion paper 9325; companion paper, Kod St I batch 19
+4154	jaka	P	companion paper 9244; companion paper, Kod St I batch 6
+4176	rano	P	companion paper 9241
+4188	produk(cja)	N	M9458 "[]^6uje .. pudów"; a6651 "fabryki []^6ują działa"
+4236	ki	P	companion paper 9248; companion paper 9395
+4270	inne	P	companion paper 9390
+4275	ment	P	companion paper, Kod St I batch 11
+4282	niemcy	P	companion paper 9244; companion paper 9285; companion paper 9390; companion paper 9405; companion paper, Kod St I batch 12; companion paper, Kod St I batch 6
+4303	utworz (^6)	P	companion paper, Kod St I batch 11
+4421	11	P	companion paper 9358; companion paper 9383; companion paper 9390; companion paper, Kod St I batch 13
+4441	7	P	companion paper 9275; companion paper 9358; companion paper 9369; companion paper, Kod St I batch 13
+4463	;	N	M9458 "zaliczkę [] starać się"; b6414 "2) .. [] 3)"; b6755; a6425
+4466	ujścia	N	sheet: M9422 "Dniepru od [] do rejonu"; b6755 "Uszyce do jej [] do Dniestru"; a6690 "od Kamieniec do []"
+4477	polecen	N	M9457 "wydano wczoraj 4. armji []ie opuszczenia"; a6846 "otrzymał []ie"; a6324 "attachés []iem jaknajpilniej"
+4482	praw	N	M9463 "zapewnienie życia i []o wyjazdu za granicę"; a7011, b6291, b6431 "na []ym skrzydle"
+4539	wystąp	N	M9466 "obecne []ienie Joffego"; M9460 "ostatnie []ienie delegacji sowieckiej"; a6559 "aby Finlandja []ić przeciwko bolszewikom"; b6438 "energiczne []ienie"
+4550	ę	P	companion paper 9234; companion paper 9241; companion paper 9248; companion paper 9263; companion paper 9358; companion paper 9369; companion paper 9390; companion paper 9395; companion paper, Kod St I batch 13
+4571	jasn	N	sheet: M9284 "nie[]ej redakcji depeszy"; f9276 (three copies) "w Niemczech dalej naogół nie[]a"; also 6801 "po odszyfrowaniu jest nie[]ą" (proposed there by top-60 chat 9)
+4600	kwest	P	companion paper 9285
+4616	usun	N	M9461 "nieporozumienia są []ięte"; M9460 "dążąc do []ięcia wszelkich"; a6425 "będą stąd []ięci"; a6488 "o []ięciu"
+4617	zarz	N	M9457 "stawiał swoje []-u-ty"; a6752 "[]-u-t przeciw attaché"
+4681	length sign (^12 here)	P	companion paper 9367; companion paper, Kod St I batch 17
+4711	obsadz	P	companion paper 9238; companion paper 9241; companion paper 9248; companion paper, Kod St I batch 2; companion paper, Kod St I batch 7
+4741	zachodn	P	companion paper 9285
+4769	ne	P	companion paper 9248; companion paper 9363; companion paper 9369; companion paper 9390; companion paper 9405; companion paper, Kod St I batch 12
+4781	komisj	N	M9458 "pod[]i w Równem", "przeznacz.. []yjnem"; a6290 "do wiadomości []i"; b6293 "utworzenia pod[]ji"
+4789	tycz	N	M9457 "co się [] nieporozumien(ia)"; b6648 "co się []"
+4793	ku	P	companion paper 9275
+4819	interes	P	companion paper 8992-9411 (10.5281/zenodo.25730215)
+4941	są	N	M9458 "[] bezpodstawne"; a6583 "czy [] specjalne"
+4953	jeńc	P	companion paper 9275
+4965	owane	P	companion paper 9244; companion paper 9325; companion paper, Kod St I batch 19; companion paper, Kod St I batch 6
+4968	23	P	companion paper 9244; companion paper, Kod St I batch 6
+4979	podczas	P	companion paper 9405; companion paper, Kod St I batch 12
+5008	woli	P	companion paper 9234
+5041	el	N	sheet: M9316 "bez-cz-[]-ny-m" (bezczelnym); b6728 "szki-[]-etów"
+5067	granic	N	M9460 "i dalej [] państwa" (4 places); b6291 "na .. [] gubernji wileńskiej"
+5087	otrzymał	P	companion paper 9248; companion paper 9358; companion paper 9369; companion paper, Kod St I batch 13; companion paper, Kod St I batch 7
+5181	rzekom	N	M9457 "o []ych buntach"; f9371 "informacje o []ym"
+5207	przy	P	companion paper 9244; companion paper 9263; companion paper 9363; companion paper, Kod St I batch 6
+5210	)	P	companion paper 9234; companion paper 9241; companion paper 9285
+5239	dn	P	companion paper 9241; companion paper 9275; companion paper 9285; companion paper 9325; companion paper 9390; companion paper, Kod St I batch 19
+5248	lek	N	M9466 "pod pozorem zw[]ania wycofania wojsk"; a6733 "pozwala na zw[]anie"
+5251	dż	P	companion paper 9241; companion paper 9275; companion paper, Kod St I batch 3
+5267	ar	N	sheet: M9422 "w skład []mi(i) wchodzą", "13 []mi(i)"; b6294 "Kamieniec. []mja"; b7062
+5270	przeszło	P	companion paper 9363
+5342	je	P	companion paper 6832; companion paper 9390; companion paper 9395
+5354	szy	P	companion paper 9390
+5366	bunt	P	companion paper 9248; companion paper, Kod St I batch 7
+5397	prawdopodobnie	N	M9457 "delegacja jest [] .. informowana", "zastępstwo obejmie [] pułkownik Hempel"; b6507 "co [] nastąpi w pierwszych"; b6793; a6653
+5447	/	N	M9457 "z dnia 24 [] 11", "nr 51 23 7 [] 2"; a7009 "7 [] 2 z 9"; b6416 "nr 58 40 9 [] 2 podaje się"
+5482	mor	P	companion paper 9363
+5552	starokonstantynów	P	companion paper 9244; companion paper, Kod St I batch 6
+5608	bm	P	companion paper 8992-9411 (10.5281/zenodo.25730215)
+5626	^9	N	M9458 "przeznacz(yć)[]onych"; a6258 "polit(yczna)[]ą"; b6296 "przyjecha(ł)[]ć"
+5631	; (separator)	P	companion paper 9238; companion paper 9325; companion paper 9363; companion paper, Kod St I batch 19; companion paper, Kod St I batch 2
+5638	akcept	N	M9466 "planu [..][]owanego przez sowiecką delegację"; a6411 "z Francją []uje się plan"; b6416 "Naczdow []uje stanowisko zajęte"
+5652	ch	P	companion paper 9263; companion paper 9390; companion paper 9395; companion paper 9405; companion paper, Kod St I batch 12
+5696	rozpocz	P	companion paper 9362; companion paper, Kod St I batch 14
+5703	czego	P	companion paper 9244; companion paper, Kod St I batch 6
+5716	ej (key.tsv says e)	P	companion paper 9325; companion paper, Kod St I batch 19
+5755	korpus	N	sheet: key grade C; M9315 "..-go []u sowieck."; b6422 "11 [] wojsk polskich"; b7023 "2-go []"
+5760	cki	P	companion paper 9417; companion paper 9427; companion paper, Kod St I batch 9
+5769	złoż	N	M9458 "[]-ył protest"; a6423, a6418 "[]ono protest"; a6417 "[]yli protest"
+5771	donosić	P	companion paper 9417; companion paper 9427; companion paper, Kod St I batch 9
+5827	wschodn	P	companion paper 9248; companion paper 9285; companion paper 9369; companion paper, Kod St I batch 7
+5883	pozostawi	P	companion paper 9275
+5889	przy	P	companion paper 9390
+5899	przeznacz (2nd unit)	P	companion paper 9241; companion paper, Kod St I batch 3
+5922	działalności	N	M9457 "całej jego dotychczasowej []"; a6377 "co do .. i [] i dotychczasowej"; a6668
+5937	nasz(e)	P	companion paper 9244; companion paper, Kod St I batch 6
+5939	woł	N	M9468b "od[]uje się pana pułkownika z Gdańska"; a6399 "od[]uje się tu t.."
+5943	decyz	P	companion paper 9369
+5968	Latyczów	P	companion paper 9244; companion paper, Kod St I batch 11; companion paper, Kod St I batch 6
+5973	cał(y) (^3)	P	companion paper 9362; companion paper, Kod St I batch 14
+5979	iw	N	sheet: M9432 "zmien[]szy"; a6419 "stwierdz[]szy fakt"; b6738 "Warywoda" as "War[]oda"; a7022 "..czop[]ski"; M9435 "[]ankowa"
+5999	zobowiązan	P	companion paper 9275
+6011	likwidow	N	M9457 "został z[]any"; a6417 "armja zostaje z[]aną"; b6293 "sprawa Krymu z[]ana"; a6690
+6014	ują	N	M9457 "przegru.. [] się"; M9458 "znajd[] się"; a6442 "prac[]"; a6307 "inform^6[]"
+6099	po	P	companion paper 9362; companion paper, Kod St I batch 14
+6146	ż (2nd unit)	P	companion paper 9241; companion paper 9275; companion paper, Kod St I batch 3
+6184	linja	P	companion paper 9325; companion paper 9362; companion paper 9363; companion paper 9383; companion paper 9390; companion paper, Kod St I batch 19
+6187	cu	P	companion paper 9263
+6201	wynik	P	companion paper 6832
+6219	kto	P	companion paper 9369
+6250	że	P	companion paper 9263
+6277	co	P	companion paper 9248; companion paper 9369
+6307	społeczeństw	P	companion paper, Kod St I batch 11
+6337	według	P	companion paper Militpologne (10.5281/zenodo.25731557)
+6349	owe	P	companion paper 9248; companion paper, Kod St I batch 7
+6432	ując	N	sheet: key grade C; M9313 "[..]-[] komunikaty"; a6405 "znajd-[]-e się"
+6466	53	N	sheet: a6290 "nr []0[24] z 18 bm": sheet 9462 is register 53024, 19 Nov, to Riga; M9432 "12., 18. i [] dywizje sowieckie"; b6727 "dywizji, 3-go b ich, []"; print no. 557 (7 June): the 53rd and 12th Soviet divisions broken in this battle
+6517	prośb	P	companion paper 9238; companion paper, Kod St I batch 2
+6542	jak	N	M9457 "stara się []najdokład(niej) wykonać"; a6324 "[]najpilniejszego"; a6467 "[]naj..iejszy"; b6291 "granic państwa, [] również"
+6558	dziś	P	companion paper 9238; companion paper 9363; companion paper 9369; companion paper 9383; companion paper, Kod St I batch 2
+6574	przeważając	N	sheet: M9435 "atakiem []ych sił bolszewickich"; a6800 "[]ymi siłami"; print no. 559 (9 June) "zmagają się z przeważającemi siłami przeciwnika"
+6591	miast	P	companion paper 9285; companion paper 9362; companion paper 9405; companion paper, Kod St I batch 12; companion paper, Kod St I batch 14
+6606	trzeba	P	companion paper 9248; companion paper 9369; companion paper, Kod St I batch 7
+6640	Ryg	P	companion paper 8992-9411 (10.5281/zenodo.25730215)
+6641	przeciwn	P	companion paper, five Kod St I telegrams of Oct-Dec 1920 (10.5281/zenodo.25731930)
+6642	10	P	companion paper 9263; companion paper 9395
+6695	czer..	P	companion paper 9275
+6711	pism(a)	P	companion paper 9241; companion paper, Kod St I batch 3
+6714	artykuł	N	M9457 "zgodnie z []em 4 i 7 umowy"; a6412 "opierając na []e 8 umowy"
+6766	aby	N	M9458 "należy wpłynąć na Łotyszów [] ..ali linję"; b7031 "[] uzgodnić"
+6783	om	P	companion paper, five Kod St I telegrams of Oct-Dec 1920 (10.5281/zenodo.25731930)
+6810	we	P	companion paper 8992-9411 (10.5281/zenodo.25730215)
+6816	przyjęt	P	companion paper 9234; companion paper 9241; companion paper 9275
+6828	ienie	P	companion paper 9263
+6829	zd	P	companion paper 9325; companion paper, Kod St I batch 19
+6849	jak	P	companion paper Militpologne (10.5281/zenodo.25731557)
+6876	ten	P	companion paper 9417; companion paper 9427
+6889	Pol	N	sheet: b6838 "generała ... z []-ski do Jugosławji"; M9296 "[]. w stosunku do Litwy trzyma się"; a6851 "dążące na stronę []"
+6893	wszelk	P	companion paper 8992-9411 (10.5281/zenodo.25730215)
+6915	tendenc	P	companion paper 9417; companion paper 9427; companion paper, Kod St I batch 9
+6918	4	P	companion paper 9241; companion paper 9285; companion paper 9363; companion paper 9390; companion paper 9395
+6922	tył	P	companion paper 9248; companion paper, Kod St I batch 7
+6952	fakt	P	companion paper 9362; companion paper, Kod St I batch 14
+6954	koniec	P	companion paper 9358; companion paper, Kod St I batch 13
+6989	odnośn	P	companion paper 9275
+6993	los	P	companion paper 9234
+6997	wojny	P	companion paper 9241; companion paper 9367; companion paper, Kod St I batch 17
+7025	placówk	P	companion paper 9241; companion paper, Kod St I batch 3
+7045	tamt	P	companion paper 6832; companion paper 9241; companion paper 9325; companion paper 9358; companion paper 9369; companion paper 9417; companion paper 9427
+7091	winn	P	companion paper Militpologne (10.5281/zenodo.25731557)
+7092	.	P	companion paper 9263; companion paper 9363
+7123	sposób	P	companion paper 9244; companion paper 9325; companion paper 9363; companion paper, Kod St I batch 19; companion paper, Kod St I batch 6
+7146	krotn	P	companion paper 9263
+7153	zastęp	P	companion paper 9238; companion paper 9358; companion paper 9363; companion paper 9367; companion paper, Kod St I batch 13; companion paper, Kod St I batch 17; companion paper, Kod St I batch 2
+7160	al	P	companion paper 9369
+7206	obaw	P	companion paper 9417; companion paper 9427
+7207	urlop	P	companion paper 9263
+7212	ny	P	companion paper 9390
+7218	uważ (^4)	P	companion paper, Kod St I batch 11
+7221	ko	N	sheet: M9435 "Iwan[]wa" (Iwankowa); a6425 "Pawlen[]"
+7305	200	P	companion paper 9405; companion paper, Kod St I batch 12
+7328	pozostać	P	companion paper 9244; companion paper, Kod St I batch 6
+7347	wykonać	P	companion paper 8992-9411 (10.5281/zenodo.25730215)
+7357	a	P	companion paper 9390; companion paper 9405; companion paper, Kod St I batch 12
+7438	utworz	P	companion paper 9362; companion paper, Kod St I batch 14
+7479	czas	P	companion paper 9248
+7500	ana… (^3)	P	companion paper 9241; companion paper, Kod St I batch 3
+7520	/	N	M9457 "51 600 [] 2"; M9437 "nr 3114x [] 2 z 7 sierpnia"; b6416 "nr 27 .. [] 38"
+7541	ył	N	M9458 "złoż[] protest"; a6402 "wys[]ka"
+7551	załatwi (^4 zała)	P	companion paper 9241; companion paper, Kod St I batch 3
+7560	zda	P	companion paper 8992-9411 (10.5281/zenodo.25730215)
+7592	spo	P	companion paper 6743; companion paper 9241; companion paper 9367
+7599	lu	N	key words coe-[]-m (coelum), p-[]-via (pluvia) in M9457; a6548 "[]-da-n-a"; b7023
+7608	^8	P	companion paper 9248; companion paper 9405; companion paper, Kod St I batch 12; companion paper, Kod St I batch 7
+7609	jami	N	M9457 "zgodnie z instrukc[] jakie otrzymuje"; f9258 "z instrukc[] przybycia"
+7612	jan	P	companion paper 9285; companion paper 9383
+7636	nąć	N	M9458, a6576 "należy wpły[] na"; a6412
+7666	ministr	P	companion paper 9241; companion paper, Kod St I batch 3
+7668	komisj	P	companion paper 9238; companion paper 9263; companion paper, Kod St I batch 2
+7748	przegr	P	companion paper, Kod St I batch 11
+7790	18	P	companion paper 9363
+7791	natomiast	P	companion paper 9363
+7812	/	N	M9457 "26 86 [] 19"; a6841 "nr 17 94 [] 2"; a6573 "nr 24 79 4 [] 2"
+7814	^9	P	companion paper 6743; companion paper 6832; companion paper 9241; companion paper 9248; companion paper 9285; companion paper 9362; companion paper 9363; companion paper 9390; companion paper 9405; companion paper 9417; companion paper 9427; companion paper, Kod St I batch 12; companion paper, top-60 batch 8
+7827	ch	P	companion paper 9248; companion paper 9263; companion paper 9363; companion paper 9390; companion paper 9395; companion paper 9405; companion paper, Kod St I batch 12
+7860	obejm	P	companion paper 9369
+7870	nakaz	P	companion paper 9358; companion paper 9367; companion paper, Kod St I batch 13; companion paper, Kod St I batch 17
+7887	okupac	P	companion paper 9238; companion paper, Kod St I batch 2
+7891	zakończeni	P	companion paper 9369
+7893	widz	P	companion paper 9241; companion paper 9248; companion paper, Kod St I batch 7
+7907	ili	P	companion paper 9248; companion paper 9362; companion paper, Kod St I batch 14; companion paper, Kod St I batch 7
+7910	enie	P	companion paper 9248; companion paper 9263
+7949	już	P	companion paper 9369
+7959	wojnę	P	companion paper 9405; companion paper, Kod St I batch 12
+7967	każdy	P	companion paper 9358; companion paper, Kod St I batch 13
+7979	kon	P	companion paper 9241; companion paper, Kod St I batch 3
+7981	Lig	N	M9458 "decyzji []i Narodów w sprawie okupacji Wileńszczyzny"; M9465 "na konferencji []i Narodów przyznano Polsce mandat"
+8011	równe	P	companion paper 9358; companion paper 9405; companion paper, Kod St I batch 12; companion paper, Kod St I batch 13
+8032	wio	P	companion paper 9234
+8094	dost	P	companion paper 9248; companion paper, Kod St I batch 7
+8101	·	P	companion paper 9234; companion paper 9263; companion paper 9285; companion paper 9369; companion paper 9390; companion paper 9395
+8106	jon	P	companion paper 9390; companion paper 9395
+8124	akcją	P	companion paper 9367; companion paper, Kod St I batch 17
+8125	nos	N	sheet: M9435 "po[]zą ciężkie straty"; another part of M9435 "Gor[]tajpolem" (Hornostajpol)
+8131	udziel / przydziel	P	companion paper 9244; companion paper, Kod St I batch 6
+8178	ładow	P	companion paper 9405; companion paper, Kod St I batch 12
+8230	natychmiast	P	companion paper 9234
+8241	Wołyń	P	companion paper 9390
+8260	licz	N	sheet: M9314 "nieprze-[]-ona"; a6398 "Stan-s-[]-ki" (Stanslicki)
+8269	rocz	N	sheet: M9432 "jeziorem Na[]a"; b6431 "na północ od jeziora Na[]" (Narocz)
+8276	dzisiaj	P	companion paper 9238; companion paper 9248; companion paper, Kod St I batch 2
+8343	part	N	M9458 "[]-y-zan-c-kiej"; a6467 "[]-y-zan-ami"; a6377 "[]ji"; b6506 "z []ją"
+8376	koncentrow	P	companion paper, five Kod St I telegrams of Oct-Dec 1920 (10.5281/zenodo.25731930)
+8386	ne	P	companion paper 9244; companion paper 9248; companion paper, Kod St I batch 6; companion paper, Kod St I batch 7
+8396	sto	N	M9460 "2 armja []i na linji państwowej", "Naczdow []i na stanowisku"; a6289 "nie []imy na 15"
+8430	przerw-	P	companion paper 9367; companion paper, Kod St I batch 17
+8444	bli (^3)	P	companion paper, Kod St I batch 11
+8467	ku	N	M9458 "w zwiąż[] z"; M8991 "w zwiaz[] z"
+8482	gdy	P	companion paper Militpologne (10.5281/zenodo.25731557)
+8498	bior	P	companion paper 9383
+8500	en	P	companion paper 9248; companion paper 9263; companion paper 9363; companion paper 9369; companion paper 9390; companion paper 9395
+8509	·	P	companion paper 9234
+8522	nad	P	companion paper Militpologne (10.5281/zenodo.25731557)
+8561	form	N	M9414, b6256, b6475, b6738 "[]owania"; a7163
+8565	ce	P	companion paper 9238; companion paper, Kod St I batch 2
+8574	owi	P	companion paper 9244; companion paper 9362; companion paper 9417; companion paper 9427; companion paper, Kod St I batch 14; companion paper, Kod St I batch 6
+8579	zą	P	companion paper 9248; companion paper, Kod St I batch 7
+8606	icz	N	a6679 "Meierow-[]"
+8614	naszego	P	companion paper 9363; companion paper 9390; companion paper 9395
+8615	chęć	P	companion paper, five Kod St I telegrams of Oct-Dec 1920 (10.5281/zenodo.25731930)
+8621	można	P	companion paper 9241
+8628	ka	P	companion paper 6832; companion paper 9362; companion paper 9369; companion paper 9395
+8635	odpar	P	companion paper 9248; companion paper 9263; companion paper, Kod St I batch 7
+8676	doniosł	N	sheet: a6363 "ma []e znaczenie"; with ^6 b6292 "[]ę niezwłocznie"; with ^4 M9283 "[]e..ie", a6265 "[]eść o możliwościach"; with ^3 a6378 "[]ski ataman"
+8677	zależ	P	companion paper 9325; companion paper, Kod St I batch 19
+8688	kontynu… (used ^7)	P	companion paper 9358; companion paper, Kod St I batch 13
+8703	wojenne	P	companion paper 9244; companion paper 9390; companion paper, Kod St I batch 6
+8707	wych	P	companion paper 9285
+8739	12	P	companion paper 9369; companion paper 9390
+8770	ły (CORRECTS key B "ną")	P	companion paper 9241; companion paper, Kod St I batch 3
+8771	Rad	N	a6750 "[]a Najwyższa"; M9457, M9458, a6272, b6421 "[]-osz-(ko)wicz" = Radoszkowicze
+8775	ogólny	N	sheet: M9297 "jest szyfrem []^5-ym"; b7059 "narady mające za cel []^5-e omawianie wspólnej akcji"
+8791	pie	P	companion paper 9367; companion paper, Kod St I batch 17
+8823	wszystki(ch)	P	companion paper 9241; companion paper 9275; companion paper, Kod St I batch 3
+8858	da	P	companion paper 9325; companion paper 9363; companion paper, Kod St I batch 19
+8871	zmusza	P	companion paper, Kod St I batch 11
+8884	:	P	companion paper 9234; companion paper 9263; companion paper 9363; companion paper 9395
+8906	·	P	companion paper 9263; companion paper 9369; companion paper 9390; companion paper 9395; companion paper 9405; companion paper, Kod St I batch 12
+8945	Polak	P	companion paper 9241; companion paper 9248; companion paper, Kod St I batch 3; companion paper, Kod St I batch 7
+8954	ustąpi	P	companion paper 9248; companion paper, Kod St I batch 7
+8975	lecz	P	companion paper 9417; companion paper 9427; companion paper, Kod St I batch 9
+9001	cukr	N	M9459 "w []^3-rowniach" = cukrowniach; a6289 "[]^3-rownie"; a6289 "wyprodukowany []"
+9064	cze	P	companion paper 9248; companion paper, Kod St I batch 7
+9092	ęcia	N	M9458 "przej[]"; b6438, b7026 "rozpocz[]"
+9098	ni	N	sheet: key grade C "n"; M9314 "z []-ch 120"; a6423 "od []-ch"; a6668 "ochot-[]-ków"
+9173	ił	P	companion paper 9363
+9211	gródek	N	sheet: M9314 "Kamieniec Podolski - []"; M9305 "Wyszo-[]"
+9220	wina	N	M9457 "[] leży w tem, że", ". [] więc i .. nie leży po stronie polskiej"; a6417
+9242	6	N	sheet: M9296 point []) between 5 and 7; a6272 "[] armja wycofuje się"; a6290 "2, 4 i [] armja". Settles "3 or 7" (p9263)
+9243	ra	P	companion paper 9241; companion paper 9358
+9279	landzk	P	companion paper 9248; companion paper, Kod St I batch 7
+9319	ona	N	M8993 "w rej[]ch" = rejonach; M9457 "zawiadomi[] zostanie"; a6402 "[] broń"
+9381	zupełnie	P	companion paper 9405; companion paper, Kod St I batch 12
+9406	ostro	P	companion paper, Kod St I batch 11
+9434	stwierdz	P	companion paper 9263; companion paper 9367; companion paper 9390; companion paper, Kod St I batch 17
+9448	um	P	companion paper 6832; companion paper 9248
+9455	gór	P	companion paper 9238; companion paper 9390; companion paper, Kod St I batch 2
+9474	1	N	sheet: key C 10; a6290 (24 Nov) "z 19 1[].", "dnia 20 1[]"; a6425 "4.1[]2 Rybak wyjechał"; M9422 "[]3 armji"
+9528	iż	P	companion paper 9238; companion paper, Kod St I batch 2
+9575	zarzut	N	M9467 "stwierdziła bezpodstawność []ów"; b6414 "[]y jednostronne"
+9587	prawd	P	companion paper 9417; companion paper 9427; companion paper, Kod St I batch 9
+9603	ane	P	companion paper 9358; companion paper 9417; companion paper 9427; companion paper, Kod St I batch 13; companion paper, Kod St I batch 9
+9612	ę	P	companion paper 9390
+9659	j	P	companion paper 9369; companion paper 9390; companion paper 9405; companion paper, Kod St I batch 12
+9664	to	P	companion paper 9285; companion paper 9390
+9667	m	P	companion paper 9234; companion paper 9248; companion paper 9358; companion paper 9363; companion paper 9369; companion paper 9390; companion paper 9395; companion paper 9405; companion paper, Kod St I batch 12
+9715	29	P	companion paper, five Kod St I telegrams of Oct-Dec 1920 (10.5281/zenodo.25731930)
+9758	ewakuacj	P	companion paper 9390; companion paper 9405; companion paper, Kod St I batch 12
+9786	zrozumiał	P	companion paper 9417; companion paper 9427
+9788	skutek	P	companion paper 9263
+9811	prze (another entry)	P	companion paper 9244; companion paper 9390; companion paper, Kod St I batch 6
+9843	22	P	companion paper 9362; companion paper, Kod St I batch 14
+9854	propozyc	P	companion paper 9263; companion paper 9362; companion paper 9383; companion paper, Kod St I batch 14
+9868	iem	P	companion paper 9358; companion paper, Kod St I batch 13
+9869	go	P	companion paper 9234; companion paper 9241; companion paper 9248; companion paper 9263; companion paper 9285; companion paper 9358; companion paper 9369; companion paper 9390; companion paper 9395; companion paper 9405; companion paper, Kod St I batch 12; companion paper, Kod St I batch 13
+9875	was	P	companion paper 9263
+9915	leż	P	companion paper 9285
+9930	kas	P	companion paper 9248; companion paper, Kod St I batch 7
+9938	27	P	companion paper 9405; companion paper, Kod St I batch 11; companion paper, Kod St I batch 12
+9977	powod(u), powod-ze-niem	P	companion paper 9325; companion paper, Kod St I batch 19
+9991	większe	P	companion paper 9241; companion paper 9263; companion paper 9405; companion paper, Kod St I batch 12
+9994	pu	N	M9458 "20 tysięcy []dów"; a6651 "[]-ti-łow-skie"
