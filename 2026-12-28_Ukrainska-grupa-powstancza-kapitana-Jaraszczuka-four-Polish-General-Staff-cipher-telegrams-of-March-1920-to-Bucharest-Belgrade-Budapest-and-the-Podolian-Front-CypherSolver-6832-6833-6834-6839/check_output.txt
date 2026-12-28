@@ -1,0 +1,22 @@
+6832 A (Bucharest): indicator 1754, 23 units; tau 5249681703 (= reading); margin 26.5, above best null 31.5 (pass)
+  key A/B 16  +P 2  +C 3  +S 0  +F 0  = read 21/23 (91.3%); key A/B only 69.6%; unread 8325 1653
+  random orders: key A/B hits max 9, mean 3.2; at or above the real 16: 0/2000
+  na {tam} t . nr {9} [8325] z {29} lutego {·} wydan ^5 e zosta ną [1653] e rozkaz y dow. frontu {podolsk} iego
+6832 B (Ternopil): indicator 1345, 72 units; tau 9603718524 (= reading); margin 130.6, above best null 185.4 (pass)
+  key A/B 52  +P 6  +C 7  +S 3  +F 0  = read 68/72 (94.4%); key A/B only 72.2%; unread 2970 4670 9963 3115
+  random orders: key A/B hits max 20, mean 9.5; at or above the real 52: 0/2000
+  w r e o nie {kamieni(e)c} {·} ( [2970] y ło w ka [4670] a ) operac ^4 uje przeciw bolszewik om ukraiń {ka} grupa powstań cz a kapitan a ja {ra} szcz u {ka} , z który ^4 ą {należ(y)} ^5 ał {oby} {nawiązać} kont i po {móc} je {j} drogą {wysłan} ia jedn {ego} do {dwó(ch)} ^3 {ch} ty się cy rosyjsk ich i [9963] kich {naboi} z [3115] {·}
+6833: indicator 1147, 51 units; tau 3641807259 (= reading); margin 101.4, above best null 130.8 (pass)
+  key A/B 38  +P 5  +C 5  +S 0  +F 0  = read 48/51 (94.1%); key A/B only 74.5%; unread 3223 2603 3658
+  random orders: key A/B hits max 17, mean 7.1; at or above the real 38: 0/2000
+  p . a . t . poda je depesz ę z [3223] {·} z {4} mar {·} o za war c iu umow y polit {^9} e w [2603] u [3658] u między {czechosłowac} {·} , rumunj {·} i {jugosławji} . sprawdz ić i do nie ść o {wynik} u {telegraficznie}
+  6834 hole group ?886: digits giving a valued unit: ['9']
+6834: indicator 2765, 49 units; tau 9375124608 (= reading); margin 71.1, above best null 100.0 (pass)
+  key A/B 34  +P 8  +C 1  +S 2  +F 0  = read 45/49 (91.8%); key A/B only 69.4%; unread 5095 4175 1186 5548
+  random orders: key A/B hits max 15, mean 6.5; at or above the real 34: 0/2000
+  na {tamt} j {szą} depesz ę z {16} . 3 . 20 . " [5095] . {donieść} na {jaki} em {ter} ^3 y to r {um} {potycz|utarcz} ki między [4175] ^6 {ami} a ser ba mi , przez ko go {organizow} [1186] ^3 [5548] wa ci {– (separator, dash/colon)} jakie siły
+6839: indicator 3547, 22 units; tau 8437569120 (= reading); margin 10.7, above best null 9.8 (below rule)
+  key A/B 15  +P 4  +C 1  +S 0  +F 0  = read 20/22 (90.9%); key A/B only 68.2%; unread 2947 2177
+  random orders: key A/B hits max 9, mean 3.0; at or above the real 15: 0/2000
+  proszę ba cz nie śledz ić {opinj} {je} pras y węgier {(s)kie} j [2947] {przewrot} ^6 [2177] ie w niemcz {ec} h
+ALL: read 202/217 (93.1%); key A/B only 155/217 (71.4%)
