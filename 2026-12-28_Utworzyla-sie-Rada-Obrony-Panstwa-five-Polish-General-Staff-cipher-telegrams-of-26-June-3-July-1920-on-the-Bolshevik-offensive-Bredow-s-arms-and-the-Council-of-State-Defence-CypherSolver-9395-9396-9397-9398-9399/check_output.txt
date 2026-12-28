@@ -1,0 +1,22 @@
+== fits (fit.search on the text groups)
+26274a: 84 groups, order 6054273918, score 136.0, margin 152.4, best shuffled -82.2 -> PASS
+27326a: 57 groups, order 5680491732, score 87.5, margin 78.5, best shuffled -45.2 -> PASS
+27326b: 79 groups, order 1359674280, score 124.1, margin 136.6, best shuffled -80.6 -> PASS
+27344a: 42 groups, order 9370185426, score 62.2, margin 48.3, best shuffled -19.7 -> PASS
+27344b: 63 groups, order 6487203159, score 88.7, margin 77.4, best shuffled -57.5 -> PASS
+27347a: 61 groups, order 0268439571, score 110.0, margin 90.3, best shuffled -52.9 -> PASS
+27347b: 68 groups, order 2069735148, score 107.1, margin 97.2, best shuffled -55.3 -> PASS
+27375a: 102 groups, order 0689413752, score 163.1, margin 169.7, best shuffled -110.2 -> PASS
+27375b: 38 groups, order 1374906582, score 51.6, margin 47.0, best shuffled -11.4 -> PASS
+
+== shares of code units read (key A/B | + other workers | + this paper A/B/S; C and open not counted)
+9395: 84 units  85.7% | 94.0% | 97.6%  (conjectures 2, open 0)
+9396: 133 units  77.4% | 91.0% | 98.5%  (conjectures 2, open 0)
+9397: 101 units  77.2% | 89.1% | 91.1%  (conjectures 6, open 3)
+9398: 125 units  68.8% | 84.0% | 88.0%  (conjectures 1, open 14)
+9399: 135 units  70.4% | 80.0% | 93.3%  (conjectures 8, open 1)
+all: 578 units  key 434 (75.1%), + others 69 (87.0%), + this paper 38 (93.6%), conjectures 19, open 18
+9396 part 1 only (the part not published before): 54 units, 98.1%
+
+== control: key A/B units under the real orders vs 2000 random orders per part
+real 434; random best 110; random >= real: 0/2000

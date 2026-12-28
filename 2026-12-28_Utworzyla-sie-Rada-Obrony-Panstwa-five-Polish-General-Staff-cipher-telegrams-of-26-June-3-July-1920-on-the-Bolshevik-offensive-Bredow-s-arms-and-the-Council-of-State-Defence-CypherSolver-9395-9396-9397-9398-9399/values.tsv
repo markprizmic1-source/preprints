@@ -1,0 +1,116 @@
+# Values used beyond CypherSolver targets/kodst1920/key.tsv grades A/B.
+# source: OTHER = values of other workers on this Kod St I project (tags Bn = next95 batch n, N8/A10 = top60 batches 8/10) or key.tsv grade-C values that fit every use here; THIS = this paper.
+# grade (THIS): A = two or more independent places; B = one other place, or sense fixed by a clear copy, a printed communique or a known fact; S = one place, split forced by the word; C = conjecture, not counted.
+unit	value	source	grade	evidence
+0211	otrzymuj	OTHER	-	B2
+0312	Ew.	OTHER	-	B17
+0380	.	OTHER	-	B10
+0438	kamieniec	OTHER	-	A10
+0684	m	OTHER	-	B10 B18
+0695	posł	OTHER	-	B13
+0861	reszt	OTHER	-	B13 B14
+0897	naboi	OTHER	-	A10
+0921	kal	OTHER	-	B7
+0978	się	OTHER	-	N8
+1104	wra(^3)	OTHER	-	B5
+1333	opanow	OTHER	-	B10
+1623	dokon	OTHER	-	B14
+1820	–	OTHER	-	A10
+1867	Słucz	OTHER	-	B10
+2095	na froncie	OTHER	-	B5
+2215	ch	OTHER	-	A10 B18
+2265	szy	OTHER	-	key C, fits
+2308	5	OTHER	-	B6 (A): 6581 dated 4 Sep "wyjeżdża dnia [..] września"; replaces Batch 11 value 2
+2357	icz	OTHER	-	B1
+2579	uległ	OTHER	-	B10
+2853	stwa	OTHER	-	B17
+2907	wyje	OTHER	-	B8
+3021	7	OTHER	-	key C, fits: 27307
+3102	6	OTHER	-	B10
+3122	·	OTHER	-	A10 B18
+3339	dotychczas	OTHER	-	B19
+3693	ować	OTHER	-	B1
+3846	an	OTHER	-	B10 B1
+3929	ły	OTHER	-	B10 B14
+4236	ki	OTHER	-	key C, fits
+4485	ciąg	OTHER	-	key C, fits
+4550	ę	OTHER	-	B10 B13 B18
+5002	sie	OTHER	-	B16 B18 B7
+5342	je	OTHER	-	A10
+5535	50	OTHER	-	B6 (A): 6582 "40 do [..] tysięcy"; here karabinów 44[50]
+5652	ch	OTHER	-	B10
+5738	pozycje	OTHER	-	B13
+5750	ami	OTHER	-	B10
+5834	napor	OTHER	-	B13
+6479	rzeki	OTHER	-	B10 B14 B16
+6642	10	OTHER	-	key C, fits: 10 deputies
+6716	3	OTHER	-	N8
+6918	4	OTHER	-	B10 A10
+7453	dzienn	OTHER	-	B6 (B), B12 (C codzienn): here "racje [..]-e" = racje dzienne
+7827	ch	OTHER	-	B10
+8101	·	OTHER	-	B10 A10 B18
+8106	jon	OTHER	-	B10
+8358	rada	OTHER	-	B13 B14
+8500	en	OTHER	-	B10 B18
+8614	naszego	OTHER	-	B10
+8628	ka	OTHER	-	A10 B18
+8819	9	OTHER	-	A10 B18
+8884	:	OTHER	-	key C, fits
+8905	ub	OTHER	-	B10
+8906	·	OTHER	-	B10 B18
+9289	spokój	OTHER	-	B1
+9667	m	OTHER	-	N8 B18
+9869	go	OTHER	-	B10 B13 B18
+0082	wojn (^3 woj)	THIS	A	6439 "roz-[..]^3 stosunków" = rozwój; 9399 "w sprawach [..]-y i pokoju"
+0106	wojskow	THIS	B	9399 "[..]^7-ości" = wojskowości; 6516 "misja [..]"; ocr9365 "łącznik [..]"
+0481	uporczywie (zacięcie)	THIS	B	9395 "nieprzyjaciel [..] atakuje"; 9396 "wojska nasze, które [..] broni(ły)"; communiqué 23 VI "uporczywe ataki .. Zwiahla"; word open
+0582	stał	THIS	C	as chat 10
+0616	00	THIS	B	6423 "22 0 oficerów 16 [..] żołnierzy" = 220 officers, 1600 men; 6418 "30 [..] 0"; 9398 "naboi .. 16 25 [..]"
+0698	wczoraj	THIS	A	6272 "[..] wyjechał .. kurjer"; 9397 "Od [..] naogół na froncie nie uległa zmianie"
+0912	rac	THIS	B	6390 "fede-[..]-ję"; 9398 "[..]-je" (racje)
+1321	ogłosz/wyd	THIS	C	9399 "[..]-ona zostanie odezwa"
+1682	ł	THIS	C	see 6422
+1782	szep (^4)	THIS	S	6476 = 9396 "[..]^4-ie-etów-ka" = Szepietówka
+1859	tył	THIS	C	9396 "w [..]-u frontu naszego"
+1916	tylko/jedynie	THIS	C	9397; 6432 "należy [..] tego szyfru używać"
+2701	któr(y/a)	THIS	B	6289 "[..]^4-e"; 6360 "attaché w Paryżu [..] zaszyfruje"; 9396 "konna armja, [..] .. dąży do opanowania Równego"
+2755	le	THIS	S	9395 "od Sza-ci-[..]-k wzdłuż Berezyny" = Szacilek (communiqué 2 VII "w rejonie Szacilek")
+2975	sejmu	THIS	B	same
+3114	mobilizac	THIS	A	ocr9402 p. 95 (clear: "spowodowały mobilizację wszystkich sił narodu"); 9399 "do [..]-ji sił"
+3353	nadto	THIS	A	value first proposed by chat 1 (C); 6476/9396 "[..] ataki nieprzyjaciela"; ocr9403 "[..] bolszewicy atakują"; ocr9235 "[..] donieść czy misja"; 6420 "[..] ..."
+3744	nawoł	THIS	S	9399 "odezwa [..]-ująca do mobilizacji"
+3879	sejm	THIS	C	same; conflicts with chat 5 Patk
+3935	premjer	THIS	B	same
+3964	wchodz	THIS	A	6690 "w skład frontu [..]-ą armje: 10, 3"; 9399 "w skład jej [..]-ą"
+4007	przewodn	THIS	S	9399 "pod [..]-i-c-twe-m" = przewodnictwem
+4072	klub	THIS	C	9399 "przez [..]-y sejmowe"
+4131	Prypec	THIS	C	9397 "Na północ od [..]-i" = communiqué 1 VII "Na Polesiu, na północ od Prypeci"; "linję P[4789] – [..]-i" = Ptycz – Prypeć; agp1p7 has another unit 3961 prypeć
+4275	ment	THIS	S	9397 "de-[..]-ować" = dementować
+4303	utworz (^6)	THIS	B	6659 "[..]^6-ł nowy plan"; 9399 "[..]^6-ła (się) Rada Obrony Państwa"
+4789	tycz	THIS	C	9397 P-[..] = Ptycz (communiqué 3 VII: "Wzdłuż Berezyny, Ptyczy – Uborci front stały"); 2861 is tycz already
+4932	oszczer/fałszer (^7)	THIS	C	9397 "dementować [..]^7-stwa bolszewickie"
+5530	uderzeni	THIS	A	6476 = 9396 "do decydującego [..]-a na Mołodeczno"; ocr9403 (= 28358/II, clear copy Piłsudski Inst. 701-003-002-013: "Główne uderzenie przeciwnika skierowane")
+5861	wskazan	THIS	C	9395 "uważa za [..]-e wysłanie"; pożądan possible
+5940	decyd	THIS	S	same, "[..]-ującego uderzenia"
+5968	Latyczów	THIS	A	ocr9247 (4 pp.) linja Stara Sieniawa – [..] – Derażnia – Bar; 6476 = 9396 Szepietówka, Ostropol, [..] – Kamieniec (communiqué 30 VI: Szepetówka – Ostropol – Latyczów – Bar)
+6307	społeczeństw	THIS	A	ocr9402 pp. 95, 98 (clear: "wszystkie warstwy społeczeństwa"); 9399 "sił [..]-a"
+6422	zupełn	THIS	C	9399 "władzę [..]^3-e-[1682]-ną" = zupełną if 1682 = ł; law of 1 VII 1920 gives ROP full power on war and peace
+7218	uważ (^4)	THIS	A	6358 "Naczdow [..]^4-a, że"; 7009 "[..]^4-any za"; 6420 "[..]^4-ano"; 9395 "Wrangel [..]^4-a za .."
+7376	atakow	THIS	B	9396 "zostały [..]-an(e) przez konną armję"; 7011 "zamiaru [..]-ania frontu"
+7748	przegr	THIS	A	6272 "w 4 armji [..]-u-po-wa-nie już ukończ.."; 9399 "nieprzyjaciel [..]-u-pow-uje się celem dalszej ofensywy" (communiqué 2 VII: przegrupowuje się)
+8131	wybr/wyznacz	THIS	C	9399 "posłów [..]-onych"
+8444	bli (^3)	THIS	S	9398 "przy [..]^3-ż-szy-m" = bliższym
+8752	naczelne	THIS	S	9399 "[..]-go Wodza"
+8857	stawiciel	THIS	C	see 9634
+8871	zmusza	THIS	S	6476 = 9396 "ataki .. na Polesiu [..]-ją nas do opuszczenia Mozyrza"
+9100	ji	THIS	B	9399 mobilizac-[..]; 6370 "szyfr dla ..-[..] nie będzie"
+9154	odezw (^5)	THIS	A	ocr9402 pp. 95, 98 (= 28777/II, clear copy: "Odezwy Naczelnika Państwa"): [..]^5-y; 9399 "zostanie [..] nawołująca"
+9406	ostro	THIS	S	6476 = 9396 "[..]-pol" = Ostropol
+9494	zm	THIS	B	9399 "bez szczególnych [..]-ia-n"; 6295, 6516 "nie [..].."
+9552	marszałek	THIS	B	9399 composition of the Rada Obrony Państwa (statute of 1 Jul 1920): Marszałek Sejmu, premjer, 3 ministers, 3 of the army, 10 deputies
+9634	przed	THIS	C	9399 "3 [..][8857]-i wojskowości" = przedstawicieli (law art. 2 f: trzech przedstawicieli wojskowości); 8056 is przed already
+9688	samolot	THIS	C	9395 "z wiadomościami [..]-em"
+9696	amunicj	THIS	B	6324 (published text): "związ[an]ej z [dostaw]ą [..]-i z Rumunji do Polski", "transporty [..]-owe", "[..] w [ilościa]ch"; 9398 "racje dzienne [..]-i"; key has 1597 amunicji, homophones are common
+9721	pow (^3)	THIS	S	9399 przegru-[..]^3-uje; full entry open
+9898	twe (^3)	THIS	S	same word
+9938	27	THIS	A	9398 27307 (above); 6272 "z dnia [..] listopad"; 6401 "wyjeżdża [..] października"; 6476 "depesza [..] 8.."; 6690 "[..] .. września"
