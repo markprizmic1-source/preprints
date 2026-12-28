@@ -1,0 +1,66 @@
+Kod St I, four telegrams of 19-28 September 1920: recount at /home/claude/cs/targets/kodst1920
+
+== 9300 (part 7, PDF 51,52, to Borowski, Gdansk, and other posts, 19 Sep 1920; 43219 / Sz 41797/II; indicator 50979)
+   fit.py: order 4632910587 = stated, margin 59.0, 80.7 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 41; 2000 random orders max 21, reaching real 0
+   units 60: key 41 (68.3%), +others 50 (83.3%), +new = read 51 (85.0%); conjecture 2, open 7
+   words 27: read 18 (66.7%), from the key alone 14
+   pa+w+len+ko zają+ł <..> . zaję+liś+my <..> <..> <..>+so+w mikulin+ce s+<..>+s+ów . w wa+^3+jon+ie kow+la zaj+ęli+ś+my <..>+kę <..>+ów+e <..>+e+icze , ataki bolszewik+ów na Kobryń odparto . na res+z+cie front+u bez zmian jan+<..>
+
+== 9305 (part 7, PDF 73,74, to Borowski, Gdansk, and other posts, 22 Sep 1920; 43275 / Sz 43052/II; indicator 50377)
+   fit.py: order 6128354790 = stated, margin 57.3, 65.6 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 32; 2000 random orders max 17, reaching real 0
+   units 52: key 32 (61.5%), +others 46 (88.5%), +new = read 47 (90.4%); conjecture 1, open 4
+   words 21: read 16 (76.2%), from the key alone 7
+   zaję+liś+my wysz+o+gródek - <..> - równe , w <..> wziąć+^3+ęli+liś+my 22+50 jeńców i 600 pod h+ry+<..>+kami . za+ję+li+ś+my Brzo(s)+^4+sto+<..> , ku+to+nic+ę , nowy dwó(ch) , bior+jąc <..> jeńc+ów
+
+== 9313.1 (part 7, PDF 81, to Paris (Morstin), 23-24 Sep 1920; 44019 / Sz 43067/II; indicator 40277)
+   fit.py: order 7540381269 = stated, margin 106.8, 149.9 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 52; 2000 random orders max 23, reaching real 0
+   units 80: key 52 (65.0%), +others 68 (85.0%), +new = read 72 (90.0%); conjecture 5, open 3
+   words 46: read 38 (82.6%), from the key alone 24
+   akcja na front południow+m zosta+ła ukończ+ona . <..>+ia galicja <..> zbrucz jest w nasze+m posiada+niu . wskutek akcj+i fl+an+kow+ej wojsk bolszewick+ie wy+<..>+dz+ono na Wołyń+iu w kierunku <..>+m <..> że bolszewicy nie będą obecnie w możność+i roz+pocz+ęcia prędzej <..>+c+ji na galac+ici+ę . przy+tem w raz+ie ich <..>+c+i dzi+ę ca+li+gu+la <..>
+
+== 9313.2 (part 7, PDF 81, to Paris (Morstin), 23-24 Sep 1920; 44019 / Sz 43067/II; no indicator; follows change group 44444)
+   fit.py: order 4502813697 = stated, margin 136.5, 201.6 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 60; 2000 random orders max 22, reaching real 0
+   units 87: key 59 (67.8%), +others 71 (81.6%), +new = read 76 (87.4%); conjecture 6, open 5
+   words 46: read 37 (80.4%), from the key alone 26
+   i posiada+niu <..> · i <..> i <..>+ej <..>+y możność f+la+n+kon+we+go uderz+en+ia na ni+ch od północ+y . obecnie pozosta+nie na front południow+em 6 dywizj+i piechot+a 4 przerzuc+<..> na front północny . główn+em wynik+iem nasze <..>+<..>+c+ji na południu jest , po+za zdoby+cz+ą materia+l+n+ą , z+<..>+<..> sił bolszewick+ich i <..>+enie uży+cia <..>+^8+ych paro+s
+
+== 9313.3 (part 7, PDF 81, to Paris (Morstin), 23-24 Sep 1920; 44019 / Sz 43067/II; no indicator; follows change group 99999)
+   fit.py: order 5471632890 = stated, margin 51.0, 51.3 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 26; 2000 random orders max 12, reaching real 0
+   units 40: key 26 (65.0%), +others 33 (82.5%), +new = read 36 (90.0%); conjecture 2, open 2
+   words 26: read 22 (84.6%), from the key alone 15
+   si+ł na północy gdzie nasza <..> od dziś w toku . rozbi+liś+my w Sejny+· lit+win+ów i <..> uderz+amy na grodno . <..> marszał+kow+i wykorzyst+ując komunikat+y podaje+n attaché <..>
+
+== 9316.1 (part 7, PDF 99,100,101, to Borowski, Gdansk, and other posts, 28 Sep 1920; 44901 / Sz 44434/II; indicator 50866)
+   fit.py: order 4873216590 = stated, margin 185.4, 256.3 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 61; 2000 random orders max 26, reaching real 0
+   units 95: key 61 (64.2%), +others 83 (87.4%), +new = read 85 (89.5%); conjecture 6, open 4
+   words 49: read 39 (79.6%), from the key alone 25
+   wobec nowy+ch <..> z+głos+z+ony+ch przez bolszewik+ów w Ryg+· należy zająć w <..>+ach prywatn-+ych wobec przedstawiciel+i wszystki(ch)+ch państw stanowisk+o następując+e : 1 warunk te są wywoła+n realn+nie <..>+^4+pe+k+tyw+^3+ą kra+ch+u wojenne+go sowiec+ów . 2 <..>+ienie jak+ch+kolwiek <..> , mając <..> <..>+ę tylko na dni 10 jest bez+cz+el+ny+m i nie+<..>+owany+m <..> na <..> sza+n+ta+że+m , in+op+s
+
+== 9316.2 (part 7, PDF 99,100,101, to Borowski, Gdansk, and other posts, 28 Sep 1920; 44901 / Sz 44434/II; no indicator; follows change group 77777)
+   fit.py: order 7602598341 = stated, margin 160.3, 294.4 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 82; 2000 random orders max 37, reaching real 0
+   units 108: key 82 (75.9%), +others 94 (87.0%), +new = read 97 (89.8%); conjecture 2, open 9
+   words 56: read 45 (80.4%), from the key alone 35
+   <..> uzupeł+nia+ją+cy+m wy+raz+nie że o realn+ny+m pokoj+u , a zw+ła+szcz+a po+ko+ju porozumieni+a z sowiec+ami <..>+y być nie może . z row+n+ą <..> <..> z jak+<..> cof+y się so+wie+ty ze swoj+ych war+u+n+kow mińsk+ich <..>+ją <..> możność wycofan+ia się po dnia+ch 10 z <..> w <..>+ony+ch obecnie . stanowi+sko te+go rodzaj+u jest <..>+nia+ne przez naczdow jako u+nie+moż+liw+ia+ją+ce <..> po+ważn+e rokowania . mu+ti+na
+
+== 9316.3 (part 7, PDF 99,100,101, to Borowski, Gdansk, and other posts, 28 Sep 1920; 44901 / Sz 44434/II; no indicator; follows change group 22222)
+   fit.py: order 7083196542 = stated, margin 127.9, 188.6 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 62; 2000 random orders max 23, reaching real 0
+   units 88: key 62 (70.5%), +others 73 (83.0%), +new = read 76 (86.4%); conjecture 4, open 8
+   words 48: read 36 (75.0%), from the key alone 26
+   3 należ atak+ować na całej linji zach+owania się przedstawiciel+i sowiec+ów , <..>+ując nasze <..>+e i <..> jednak+owe <..>+^6 <..> <..> w mińsk+u jak i w Ryg+· , oraz cy+<..>+ne zmian+ia+ny zależ+n od powod+^5+ze+nia <..>+neg+o stron+y przeciwn+ej . 2 <..>+tu+ją+c powyższ+em proszę podaw+ać w wąt ^3+^3+p+liw+ośc <..> <..> osiągnięt+^9+iego w tych <..>+^6+ach w+ko+ju
+
+Per telegram (all parts and copies):
+   9300: units 60, key 41, others 9, new 1, read 51 (85.0%), conjecture 2, open 7; words 18/27 (66.7%)
+   9305: units 52, key 32, others 14, new 1, read 47 (90.4%), conjecture 1, open 4; words 16/21 (76.2%)
+   9313: units 207, key 137, others 35, new 12, read 184 (88.9%), conjecture 13, open 10; words 97/118 (82.2%)
+   9316: units 291, key 205, others 45, new 8, read 258 (88.7%), conjecture 12, open 21; words 120/153 (78.4%)
+
+ALL: units 610: key 415 (68.0%), +others 518 (84.9%), read 540 (88.5%); conjecture 28, open 42
+ALL: words 319: read 251 (78.7%), from the key alone 172
