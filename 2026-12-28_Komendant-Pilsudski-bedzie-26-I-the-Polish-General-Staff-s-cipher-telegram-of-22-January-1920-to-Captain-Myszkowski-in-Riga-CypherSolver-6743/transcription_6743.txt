@@ -1,0 +1,11 @@
+# CypherSolver 6743. CAW-WBH I.301.8.652, part 1. Four-figure groups; the first (3965) is the indicator.
+# O = typed office copy, PDF p. 85 (lower-case o typed for zero, l for one). T = telegraph (Hughes) strip, PDF p. 86.
+# The two copies agree in every group. O has a punch hole over the first figure of group 80 of the body (?328); T gives 8328.
+# Clear preamble, O: "Tres urgent. Commandement Supreme de l'Armee Lethe pour Capitaine Myszkowski de l'Armee Polonaise. RIGA via WILNO."
+# "NaczDow. Ew/6 No. 1348/II z dnia 22 stycznia 1920". T: "warszawa sztbgen 2903 22.-11.-30"
+3965
+0146 3411 8303 5339 2723 9593 0735 1882 9231 8432 7924 7134 3691
+2128 1468 3257 6880 0341 7297 5291 9130 4976 4531 2230 5428 7907 8243 9438 8367 3224 8642 5309 1482 4654 2699
+6721 8073 3057 9181 2514 5296 9110 9929 6782 8168 8815 3505 5321 2030 3458 0080 7449 4564 1707 3090 6241 0233
+1808 4027 8623 0296 2719 7094 3217 4906 6298 9889 0341 6379 6042 6131 8678 1468 5531 9980 4517 7924 5107 2506
+8328 9586 3526 2307 9707 3317

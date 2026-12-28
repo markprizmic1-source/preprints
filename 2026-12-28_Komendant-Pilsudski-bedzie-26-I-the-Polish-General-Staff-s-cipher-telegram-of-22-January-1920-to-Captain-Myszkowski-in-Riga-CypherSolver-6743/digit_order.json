@@ -1,0 +1,3 @@
+{"cat": 6743, "indicator": "3965", "tau": "1269754038",
+ "meaning": "cipher digit 0..9 -> frame digit, in the frame numbering of CypherSolver targets/kodst1920",
+ "also_held_for": {"6742": "indicator 3964", "6744": "indicator 3974"}}

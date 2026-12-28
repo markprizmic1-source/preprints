@@ -1,0 +1,35 @@
+units	word	status	why
+1-3	Komendant	supported	1274 = komenda, by elimination: a title of Piłsudski ending in -nt; prezydent does not fit him
+4-7	Piłsudski	supported	spelled pił-sud-z-ki
+8	będzie	exact	
+9-11	26.I	exact	
+12-16	(26/1)	supported	9482 = 26, the date repeated in brackets
+17	w	exact	
+18-19	[Dźwińsk]u	notice	1972; notice of 23 Jan names Dźwińsk. Dyneburg is the same town
+20	i	exact	
+21-22	chciałby	exact	
+23-25	spotkać	supported	7592 spo, 6691 tka; 6754 spo-tka-nie
+26	się	exact	
+27	z	exact	
+28-30	naczelnym	supported	9667 m
+31-32	wodzem	exact	
+33-37	łotewskim	supported	3109 im
+38-39	pułkownikiem	exact	
+40-43	Balodem	notice	8221 = od; notice writes Balod
+45	Kapitan	exact	
+46-51	Myszkowski	supported	my-szko-wsk-i
+52	o ile	supported	draft of 6806
+53-54	możności	supported	możność-i
+55	z	exact	
+56-57	[pułkownikiem]	conjecture	4672 1699 before the name; the notice gives Balod this rank
+58-62	Balodem	notice	b-a-lo-dem; notice: Balod comes with Myszkowski
+63	[ma]	conjecture	0187; is to
+64-66	przyjechać	notice	9620 cut to 9 letters + ć; notice: przyjeżdża do Dźwińska
+67	do	exact	
+68-69	[Dźwińsk]a	notice	1972
+70	rano	notice	4176; notice: 25 stycznia rano
+71-73	25.I	exact	
+74-78	(25/1)	supported	5592 (, 8831 25, 7520 /
+80-81	Otrzymanie	exact	
+82-83	depeszy	exact	
+84-85	potwierdzić	exact	

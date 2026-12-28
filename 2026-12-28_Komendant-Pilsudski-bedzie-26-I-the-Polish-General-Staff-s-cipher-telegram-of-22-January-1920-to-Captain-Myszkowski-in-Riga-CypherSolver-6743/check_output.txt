@@ -1,0 +1,41 @@
+groups after the indicator: 85
+digit order 1269754038: score 94.4, margin 122.3, best of 10 shuffled controls -83.8 (difference 178.2)
+same order in CypherSolver for: ['6742', '6744']
+units by grade in the published key: {'no value': 18, 'B': 46, 'A': 15, 'C': 6} | A or B: 61 of 85 = 71.8%
+key output: <1274> n t pił sud z ki będzie 26 . 1 ( <9482> / 1 ) w <1972> u i chciał by <7592> <6691> ć się z naczeln y m wodz em ło te wsk ^3 im pułkownik iem ba l <8221> em . kapitan my szk ^4 <6191> ^3 i oile możność i z <4672> <1699> b <7160> lo <1684> ^3 <0187> <9620> <7814> ć do <1972> a <4176> 25 . 1 <5592> czym <7520> 1 ) . otrzym anie depesz y potwierdz ić
+new 7814 = ^9 (keep the first 9 letters of the entry before it) | published: none C | sisters
+new 9515 = entry beginning szko-, not szk- | published: szk C | sisters
+new 6191 = entry beginning wsk- | published: none - | sisters
+new 7592 = spo | published: none C | sisters
+new 6691 = tka | published: none - | sisters
+new 5592 = ( | published: none C | sisters
+new 8831 = 25 | published: czym C | sisters
+new 7520 = / | published: none C | sisters
+new 9482 = 26 | published: none C | sisters
+new 1274 = komenda | published: none - | elimination
+new 1972 = Dźwińsk (Dyneburg is the same town) | published: none - | notice
+new 8221 = od | published: none - | notice
+new 7160 = a | published: none C | notice
+new 1684 = entry beginning dem- | published: none - | notice
+new 9620 = entry beginning przyjecha- | published: none - | notice
+new 4176 = rano | published: none - | notice
+new 4672 = pułkownik-iem | published: none C | conjecture
+new 1699 = pułkownik-iem | published: none - | conjecture
+new 0187 = ma | published: none - | conjecture
+  7814 in 6298 : , <0419> [7814] ych w
+  7814 in 6323 : · przyjechał [7814] ć tu
+  7814 in 6378 : i <0419> [7814] ych przy
+  7814 in 6395 : <?575> <9327> [7814] y <4732>
+  7814 in 6442 : i <8671> [7814] e <?737>
+  7814 in 6449 : należ porozumieni [7814] wać się
+  7814 in 6474 : ę polit [7814] o -
+  7814 in 6474 : ę polit [7814] o -
+  7814 in 6551 : może <8772> [7814] ć te
+  7814 in 6668 : w <3421> [7814] skich ,
+  7814 in 6844 : m bolszewick [7814] y zaję
+  7814 in 7011 : nia ewentualn [7814] eg o
+occurrences of 7814 in the sister telegrams: 12
+words, published key alone: 16 more, 16 of 34 = 47.1%
+words, + sister telegrams or elimination: 10 more, 26 of 34 = 76.5%
+words, + the Riga notice: 6 more, 32 of 34 = 94.1%
+words, + conjecture: 2 more, 34 of 34 = 100.0%
