@@ -1,0 +1,10 @@
+variant groups between A and P: 12 | taken from P: 2
+early indicator 2735407480 -> code 074 length 210
+late indicator  2177019604 -> length 210 code 074
+payload digits 210 pairs 105
+decoded text : откобецкогодлятомаса.сообщитесрочноподробныесведенияовременииместеобщебалканскоиконференциииболгарскогопартииногос"езда.можетеузнатьуалкалая.нрдевяностодва
+literal match with the reading: True | pairs 105 | unreadable pairs 0
+words in the reading (without stops): 25
+A alone (? kept) : pairs differing from the collated decode 2
+P alone : pairs differing from the collated decode 9
+score per letter -2.294; 999 random width-22 orders: max -3.586, >= real 0; 999 shuffled bodies: max -3.614, >= real 0

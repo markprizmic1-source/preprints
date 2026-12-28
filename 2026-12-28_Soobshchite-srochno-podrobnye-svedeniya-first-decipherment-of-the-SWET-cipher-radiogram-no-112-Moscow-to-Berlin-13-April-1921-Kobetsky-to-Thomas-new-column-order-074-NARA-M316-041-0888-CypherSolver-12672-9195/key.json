@@ -1,0 +1,51 @@
+{
+ "catalogue": [
+  12672,
+  9195
+ ],
+ "message": "Moscow SWET cipher radiogram no. 112 (1179/s), to Polpred Kopp, Berlin, Lützowufer 1; signed Chicherin; 13 April 1921; carries a message from Kobetsky for Thomas",
+ "system": "SWET; substitution table = CypherSolver targets/swet1921/key.tsv (recovered by Craig Vander Galien), used unchanged",
+ "order_code": "074",
+ "width": 22,
+ "order": [
+  1,
+  3,
+  8,
+  14,
+  20,
+  9,
+  17,
+  10,
+  2,
+  5,
+  15,
+  13,
+  19,
+  4,
+  0,
+  11,
+  21,
+  7,
+  6,
+  12,
+  16,
+  18
+ ],
+ "order_source": "recovered here from the ciphertext alone (search_log.txt); not in CypherSolver pool.tsv, D. Oranchak's new_orders.tsv or any other published bank found",
+ "indicators": {
+  "early": [
+   "074",
+   "210"
+  ],
+  "late": [
+   "210",
+   "074"
+  ]
+ },
+ "length": 210,
+ "fill": 0,
+ "framing": "opener 42062; counter 00025 removed; 46 body groups; the third digit of body groups 1-10 and body groups 44-45 carry the indicators",
+ "witness_A": "NARA RG 59 (digitized in RG 64), M316 roll 41, frame 0888, lower message (typed American copy), transcription_A.txt",
+ "witness_P": "CAW-WBH I.301.8.660/3, PDF p. 125, lower block (Polish pencil copy), transcription_P.txt",
+ "collation": "collation.tsv: 12 variant groups; 10 taken from A, 2 from P where A's digit is blotted"
+}
