@@ -1,0 +1,99 @@
+# Values used beyond the grade A/B entries of CypherSolver targets/kodst1920/key.tsv. Frame units.
+# P = also fits at least one independent telegram; S = only the telegram(s) read here, forced by the word; X = proposed earlier by agp1p7; conj = conjecture, NOT counted as read. ".." = a longer entry of which only the part kept by a length sign is seen.
+# Plain numbers in the evidence = CypherSolver targets kodst1920/kodst1920b and old catalogue nos. 9234-9375 (read in parallel by the author); ocr = machine-read rows of the CypherSolver audit of 13 December 2026 (weak).
+# Key values of grade C that fit here are counted in a separate column by check.py. Values from the author's papers on 6743, 6751 and 6832-6839 are listed at the end (tier E).
+unit	value	tier	used in	evidence
+0116	uszyc	P	9276	Nowa Uszyca; 6294 Stara Uszyca; 6838 w rejonie nowej Uszycy
+0218	nia	conj	9278	after 6306; the value is tied to 6306 and not settled
+0375	konferencja	S	9276	three places, 6514 in Budapest
+0896	żąda	P	9279	key.tsv C "oświadcz" is wrong: nie-po-żąda-ne; 6289 żąda-ć od sowietów; 6837 za-żąda-ła wojsk; 6291 żąda-ć demobilizacji
+1194	noc	S	9278	o godzinie .. w noc-y
+1225	dz	P	9278	ocr9392 zga-dz-a się
+1443	gdyż	S	9277	6323, 6360, 7030: causal link each time
+1778	morsk	P	9277 9279	6848; 6413 spraw morsk-ich
+1835	umowa	S	9278	6838, 6842 odpowiednia umowa co do
+1940	rozwa..	P	9275	Rozwa-dow-ski; 6560 generał porucznik + ^5 + dow + ski
+2017	świ..	S	9279	Świ(^3)-r-ski
+2166	ek	X	9276	wy-cz-ek-ując-e; proposed by agp1p7 (CypherSolver PR 3597); 6504 wskazów-ek
+2226	ja	S	9275	instrukc-ja; 6668
+2294	świ	P	9277	Świ-r-ski; 6290 o świ-cie 20; 6740 ze skóry świ-ńskiej
+2308	5	conj	9278	dowódca 15. armji; 6653 brygady 5, 7 i ..
+2550	rozwa..	S	9275	second spelling of the same name
+2867	wy	P	9275 9279	wy-świetleniu, wy-starać; 6390 Lit-wy z Polską; 6680 wy-syła się
+2907	wyje..	P	9278	ocr9258 wyje(^4)-chał z instrukcjami
+3058	wrogi	conj	9279	wrogi stosunek; 6357 wrogie stanowisko Gdańska
+3071	one	S	9275	określ-one
+3094	nam	P	9279	6729 nam-i; 6441 zostało by nam to zwrócone
+3112	niemc	S	9278	niemc-ami; 6289 użyte przez niemc-ów; 6440
+3134	że	P	9278	6739 wiadomość, że generał Hen..
+3256	dow..	S	9275	Rozwa-dow-ski; ocr9382 Bre-dow-ców; 9240 dowoz-u
+3301	by	P	9275	6441 zostało-by; 6324 dołoży starań by; 9238
+3322	depesz(e)	P	9278	ocr9387 depeszę, w której
+3483	żegn	S	9276	za-żegn-ano
+3543	pełnomocnictw	P	9276	brak pełnomocnictw; 7164 ..-ami w sprawie zawarcia
+3605	dał	P	9276	nie dał-a; 6295 dał-a dowody; 6423 wy-dał-o
+3745	ge	P	9277 9279	Bier-ge-l; 6844 Ge-or-gi
+3751	entent	P	9276	7160 entent-'-y; 6502 na skutek stanowiska entent-y
+3786	wzmożon	P	9276	9240 wskutek wzmożonego przewozu; 6809 wzmożona akcja wypadowa
+3936	czem..	P	9275	wy-cze-ku-jące; ocr9428 o czem powiadomiony
+3970	tle	S	9275	wy-świe-tle-niu
+4324	jal	S	9276	nieofic-jal-ne
+4375	gabin	S	9276	gabin-et rumuński
+4394	rol	S	9278	jaką rol-ę
+4441	7	P	9278	6395 7-go eskadry Kościuszki; 9379; day number in 7167, 6394
+4462	kiem	P	9276	skut-kiem; 6439 w związ-kiem; 6362 cał-kiem
+4494	przewidyw	P	9279	przewidyw-any; 6729 przewid(^7)-ujemy; 7059
+4611	rezultat	P	9276	also 9235, 9237
+4793	ku	S	9275	wy-cze-ku-jące
+4837	podał	P	9276	podał się do dymisji; 6290 podał do wiadomości
+4850	rządem	P	9276	6400 przed rządem rumuńskim; 6691, 6660
+4953	jeńc	P	9278	6564 tysięcy w jeńc-ach, zabitych i rannych; 6565
+5052	wasze	P	9278	wasze-j depeszy; 6845 na wasze radjo nr
+5163	ostateczn	P	9276	6809 celem ostatecznego zniszczenia; 6667
+5177	odg..	S	9278	odg-ry-wa-ją
+5239	dn	P	9275 9279	6651 niezb-ę-dn-a; 7025 przyje-z-dn-ych z Moskwy
+5251	dż	P	9278	as 6146; ocr9253 p.80 e-ż-dż-ać
+5316	owanie	P	9279	odhol-owanie; 6659 przetransport-owanie wojsk
+5594	dymis	S	9276	do dymis-ji
+5883	pozostawi	P	9277	pozostawi-ć; 6424 pozostawi-enie takowych; 6746 pozostaw(^8)-ania
+5999	zobowiązan	S	9279	zobowiązan-i; 6507 bez zobowiązan-ia; 6441
+6146	ż	P	9278	wyje-ż-dż-a, powy-ż-szą; ocr9253 prze-je-ż-dż-ających
+6186	przecho..	S	9278	przecho-dz-ą
+6306	zapew(nia)	conj	9278	zapewnia Cziczerina, że; 6745 zapewnia się
+6606	trze..	P	9279	trzeba; 6755 z przed trze(^4)-ciego; 6667
+6639	podpisan	P	9279	6838, 6842 została podpisana przez generała; ocr9417
+6656	pewne	P	9276	6562 poczynić pewne przygotowania; ocr9382 pewne-j części
+6695	czer..	S	9278	Czi-czer-in-a w Moskwie ("czy" stands for czi)
+6767	ty	S	9277	ty-ch; 6653
+6771	są	P	9279	6749 gdzie są; 6791 są nieprawdziwe
+6816	przyjęt	P	9278	also 9235, 9237
+6858	za	S	9277	za-komunikować
+6989	odnośn	P	9275	odnośn-a instrukcja; 6414 odnośn-y rozkaz; 9333 odnośn-y rozkaz tam wysłany
+7099	obrad	P	9276	obrad-y w toku; 6293 obrad-ują nadal; 6301 przedmiotem obrad; 6837
+7306	lon	P	9279	Ki-lon-ji; also 9239 wykreś-lon-ą
+7703	określ	S	9275	nie określone; 6753 określ-ić dalej cel; 6469 określ-ając siły
+7807	Anglj	P	9278	9362 z inicjatywy Anglj-i; 6502 .. Anglj-i wysłało
+8268	być	P	9275	nie może być; 6845 być do Rosji prze-
+8593	powszechn	P	9276	strejk powszechny; 6574 mobilizacje powszechną; 7055
+8607	oczekiwa..	P	9276	oczek(^5)-uje; ocr9248 oczekiwa(^8)-ne są dalsze ataki; 6733
+8626	wyjechał	P	9276	9235; 9325; 7008 wyjechał do dow. 1 armji
+8803	sza	S	9278	Łoty-sza-mi
+8823	wszystki	S	9277	wszystki-ch; 6835, 6447, ocr9253
+8933	aw	conj	9278	6741 Moraw-skiej Ostr-aw-ie; 6514; with 6452 a place in -awy (Libawy or Mitawy)
+9108	torped	S	9277 9279	torped-ow-ce; 6589 wiadomości o ..-ow-ca-ch; in 9279 "tor-pe-do-w-ców" is also spelled out
+9273	paryż	P	9277 9279	6360 w Paryż-u; ocr9370, 9360 do Paryż-a
+9274	Śląsk	P	9276	6837 na Śląsk-u .. trwają; 9234 jakie wojska koalicyjne będą obsadzać Śląsk
+9467	departament	P	9277 9279	6429 MSWojsk. departament 2; 6848 departament morski prosi
+9501	niemc	P	9279	9333; ocr9247 rokowania z niemc-ami; ocr9264 Focha niemc-om przy rozejmie
+9799	po	P	9276 9277 9279	key.tsv B "w" is wrong: 9276 do po-żąda-nego rezultatu; 6397 po dniu 2 listopada; 7162 po drodze; 6491 oficerom po 20; 6390 nadal po
+9913	jeśli	conj	9279	i jeśli nie
+9942	zb	P	9275 9279	nie-zb-ę-dn-y; ocr9285
+5690	przewrot	E	9275	author's paper on 6832-6839 (doi:10.5281/zenodo.25708345)
+6405	wysłan	E	9275	same paper
+3829	podolsk	E	9276	same paper
+0862	ego	E	9277	same paper
+6604	ter	E	9278	same paper (ter-y-tor-y-um)
+9448	um	E	9278	same paper
+3563	szą	E	9278	same paper
+1820	–	E	9279	same paper (separator)
+8819	9	E	9279	author's papers on 6751 and 6832-6839: a digit, 9 or 8; 926/20 follows 829/20

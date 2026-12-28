@@ -1,0 +1,50 @@
+===== FIRST TABLE
+changes of order: 69 | at a repeated-digit group: 64 | at another group: 5 ['6660 50868', '6681 30277', '7055 p.27 indicator 5629', '6474 5654', '6682 44788']
+word status at repeated-digit groups: {'P': 24, 'F': 39, 'N': 1}
+distinct next orders: 53 | used more than once: 10
+   1608742395 [('6324', 'lotos', '3469 6509 5862'), ('6575', '[lo]tos', '9586 2497 5035')]
+   2839547160 [('6502', 'villa', '6304 8765 5064'), ('7031', 'villa', '6304 0118 5613 5509')]
+   3895172604 [('6746', 'raritas', '9243 1102 2010 7513 0563'), ('6845', 'raritas', '9243 9166 1131 7513 0563'), ('7059', 'raritas', '9243 2086 1134 2549')]
+   5471632890 [('9279', 'paro', '9729 9341'), ('6442', 'paro', '5897 9341')]
+   5928417063 [('9276 C', '[..]nia', '0501 9705'), ('6431', '[..]nia', '0501 9705')]
+   6714852903 [('9375', 'virtus', '6304 2459 0637 0563'), ('9276 C', 'virtus', '6304 2459 0637 5035')]
+   8259476103 [('6442', 'meta[..]', '9290 2604 9307'), ('7030', 'meta', '9290 1945')]
+   8630547192 [('7018', 'italica', '9037 4238 9764'), ('7062', 'italica', '9037 4898 9764')]
+   9142605783 [('6295', 'sisapo', '3108 4524 2291'), ('7164', 'sisapo', '3108 9730 6122')]
+   9218340675 [('6582', '[..]n[..]us', '5804 2577 6035 0680 0563'), ('7167', '[..]n[..]', '5804 2577 0199 7805')]
+full words: 39 readings, 33 different words; words with more than one order: []
+pairs of full words before the same order: 7; same word in 7
+shuffled words, 100,000 runs, number of agreeing pairs: {0: 93449, 1: 6411, 2: 129, 3: 9, 4: 2}
+===== ALL
+changes of order: 86 | at a repeated-digit group: 81 | at another group: 5 ['6660 50868', '6681 30277', '7055 p.27 indicator 5629', '6474 5654', '6682 44788']
+word status at repeated-digit groups: {'P': 28, 'F': 51, 'N': 2}
+distinct next orders: 66 | used more than once: 14
+   1608742395 [('6324', 'lotos', '3469 6509 5862'), ('6575', '[lo]tos', '9586 2497 5035')]
+   2019546378 [('9372', 'pitagoras', '4567 2604 0061 2549'), ('9273 circular', '[e]pitagoras', '8226 4567 1945 0061 6906')]
+   2839547160 [('6502', 'villa', '6304 8765 5064'), ('7031', 'villa', '6304 0118 5613 5509')]
+   3895172604 [('6746', 'raritas', '9243 1102 2010 7513 0563'), ('6845', 'raritas', '9243 9166 1131 7513 0563'), ('7059', 'raritas', '9243 2086 1134 2549')]
+   5243179680 [('6431', 'bellum', '1884 5684 0067 0684'), ('9248 Bern', 'bellum', '1884 5684 5613 9448')]
+   5471632890 [('9279', 'paro', '9729 9341'), ('6442', 'paro', '5897 9341')]
+   5928417063 [('9276 C', '[..]nia', '0501 9705'), ('6431', '[..]nia', '0501 9705')]
+   6714852903 [('9375', 'virtus', '6304 2459 0637 0563'), ('9276 C', 'virtus', '6304 2459 0637 5035')]
+   7906348512 [('6586', 'concordia', '1046 9722 1046 2086 3144 8096'), ('9393', 'concordia', '1046 9722 1046 1102 4937 8865')]
+   8259476103 [('6442', 'meta[..]', '9290 2604 9307'), ('7030', 'meta', '9290 1945')]
+   8630547192 [('7018', 'italica', '9037 4238 9764'), ('7062', 'italica', '9037 4898 9764')]
+   9142605783 [('6295', 'sisapo', '3108 4524 2291'), ('7164', 'sisapo', '3108 9730 6122')]
+   9218340675 [('6582', '[..]n[..]us', '5804 2577 6035 0680 0563'), ('7167', '[..]n[..]', '5804 2577 0199 7805')]
+   8039271654 [('9391', 'melpomene', '9290 5613 5643 9290 4769'), ('9384 office', 'melpomene', '9290 5684 4141 3728 2305')]
+full words: 51 readings, 42 different words; words with more than one order: []
+pairs of full words before the same order: 10; same word in 10
+shuffled words, 100,000 runs, number of agreeing pairs: {0: 92513, 1: 7259, 2: 216, 3: 11, 4: 1}
+key word but no repeated-digit group: [('9273 Riga', 'locus', '1269754038'), ('9274 Riga', 'inula', '7832019564')]
+===== TEST: later batches against the first table
+later changes: 17
+   9248 Bern 5243179680 table: {'bellum'} found: bellum
+   9273 circular 2019546378 table: {'pitagoras'} found: [e]pitagoras
+   9393 7906348512 table: {'concordia'} found: concordia
+later words already in the table with another order: []
+full words with every unit graded A/B in the published key: 32 ['panis', 'paris', 'nota', 'rosa', 'lotos', 'opulentia', 'villa', 'villa', 'licentia', 'paro', 'femina', 'virtus', 'virtus', 'vitas', 'concordia', 'meta', 'fossa', 'italica', 'italica', 'feritas', 'lea', 'sisapo', 'amor', 'gloria', 'tamesis', 'interregnum', 'fortitudo', 'concordia', 'velocitas', 'jovis', 'melpomene', 'ursus']
+full words needing grade C values too: 14 ['ravus', 'pluvia', 'talus', 'ulcus', 'stomachus', 'bora', 'raritas', 'raritas', 'telum', 'bellum', 'famosus', 'noricum', 'severitas', 'melpomene']
+full words needing a value of ours: ['pitagoras', 'raritas', 'paro', 'latium', 'bellum']
+orders used twice with both words in published A/B values: {'2839547160': ['6502 villa', '7031 villa'], '6714852903': ['9375 virtus', '9276 C virtus'], '7906348512': ['6586 concordia', '9393 concordia'], '8630547192': ['7018 italica', '7062 italica']}
+telegrams in the two targets: 383 | different first orders: 281 | next orders of the list that are also a first order: 50 of 66

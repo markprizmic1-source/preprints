@@ -1,0 +1,30 @@
+9275 stretch 1: groups 69 order 9547610382 as used margin 96.0 above null 142.4 PASS; key A/B hits 48, 2000 random orders max 20, reaching it 0
+9275: units 69; key A/B 48 (69.6%); + key C 4, earlier papers 2, agp1p7 0, P 8, S 7; read 69 (100.0%); without S 89.9%; unread 0: 
+  pobyt generała rozwa.. ^5 dowód ^3 ski w warszaw · nie zb ę dn z obecnie być nie może . stanowisk o rządu wobec niemieckie go przewrot u jeszcze nie określ one , wy czem.. ^3 ku ją ce , po wy świe tle niu odnośn a instrukc ja będzie wysłan a i w raz ie potrzeb y nastąpi ł by wyjazd generała rozwa.. ^5 dow.. ^3 ski go
+
+9276R stretch 1: groups 72 order 0389254716 as used margin 103.3 above null 174.9 PASS; key A/B hits 54, 2000 random orders max 21, reaching it 0
+9276R stretch 2: groups 83 order 0316754928 as used margin 138.8 above null 218.4 PASS; key A/B hits 59, 2000 random orders max 24, reaching it 0
+9276R: units 152; key A/B 109 (71.7%); + key C 16, earlier papers 1, agp1p7 1, P 17, S 6; read 150 (98.7%); without S 94.7%; unread 2: 1452 4571
+  na odcinku połock a wzmocn ienie sił nieprzyjaciela . na front podolsk im wzmożon ^7 e ataki <1452> na now uszyc · odparto . w niemcz e ch dalej naogół nie <4571> a . stanowisk o entent wy cz ek ując e . gabin e t rumuńsk i podał się do dymis ji . delegacja rumun ka w warszaw · oczekiwa.. ^5 uje instrukc ji now go rządu , {pa} {n} {is} {5555} nie oficer ^4 jal n obrad y w toku konferencja z finland doprowadz ił a do po żądan iego rezultat u . konferencja z ło t wa nie dał a jeszcze ostateczn ego wynik u skutek ^4 kiem brak pełnomocnictw delegac i ło te w ski j , delegacja wyjechał a do ryga · celem porozumieni a się z rządem . na Śląsk · nastąpi ło pewne u spokoj enie . w kraj u stref ^4 j k powszechn y za żegn ano
+
+9276C stretch 1: groups 71 order 2069735148 as used margin 103.7 above null 169.0 PASS; key A/B hits 52, 2000 random orders max 22, reaching it 0
+9276C stretch 2: groups 59 order 5928417063 as used margin 98.1 above null 124.5 PASS; key A/B hits 44, 2000 random orders max 20, reaching it 0
+9276C stretch 3: groups 28 order 6714852903 as used margin 35.3 above null 39.8 PASS; key A/B hits 19, 2000 random orders max 11, reaching it 0
+9276C: units 152; key A/B 109 (71.7%); + key C 16, earlier papers 1, agp1p7 1, P 17, S 6; read 150 (98.7%); without S 94.7%; unread 2: 1452 4571
+  na odcinku połock a wzmocn ienie sił nieprzyjaciela . na front podolsk im wzmożon ^7 e ataki <1452> na now uszyc · odparto . w niemcz e ch dalej naogół nie <4571> a . stanowisk o entent wy cz ek ując e . gabin e t me i podał się do dymis ji . delegacja rumun ka w warszaw · oczekiwa.. ^5 uje instrukc ji now go rządu , {0501} {nia} {8888} nie oficer ^4 jal n obrad y w toku konferencja z finland doprowadz ił a do po żądan iego rezultat u . konferencja z ło t wa nie dał a jeszcze ostateczn ego wynik u skutek ^4 kiem brak pełnomocnictw delegac i ło te w ski j , delegacja wyjechał a do ryga · celem {v} {ir} {tu} {s} {5555} porozumieni a się z rządem . na Śląsk · nastąpi ło pewne u spokoj enie . w kraj u stref ^4 j k powszechn y za żegn ano
+
+9277 stretch 1: groups 75 order 4167308295 as used margin 132.4 above null 193.0 PASS; key A/B hits 52, 2000 random orders max 20, reaching it 0
+9277: units 75; key A/B 51 (68.0%); + key C 9, earlier papers 1, agp1p7 0, P 7, S 5; read 73 (97.3%); without S 90.7%; unread 2: 3580 0238
+  proszę za komunikow ać depesz ę departament u morsk ego ms s . wojsk . nr 8 29 / 20 . podpis : pułkownik świ r ski , generał owi bie r ge l - paryż : torped ow ce <3580> od hol ^3 ować do gdańsk a gdyż nie należy pozostawi ć je w niemieck m port ^3 cie po od h pol owa niu <0238> wszystki ch ty ch sta t kó w
+
+9278 stretch 1: groups 134 order 6097834521 as used margin 257.0 above null 390.7 PASS; key A/B hits 91, 2000 random orders max 33, reaching it 0
+9278 stretch 2: groups 70 order 0235687419 as used margin 99.4 above null 152.0 PASS; key A/B hits 52, 2000 random orders max 21, reaching it 0
+9278: units 201; key A/B 140 (69.7%); + key C 18, earlier papers 3, agp1p7 0, P 15, S 8; read 184 (91.5%); without S 87.6%; unread 17: 4298 6306 0218 8395 0249 6452 8933 0793 2308 0774 9035 0793 9212 1162 4154 2110 3074
+  z przej ę tych depesz(e) ^6 wynik a iż przez ter ^3 y tor y um ło te w skie przecho.. ^7 dz ą transport y jeńców rosyjsk ich z Anglj · do rosj · . polsk a misja wojsk owa z <4298> · dnia 13 / 3 [zapew(nia)?] [nia?] czy czer.. ^4 in a w moskw · że <8395> mar · o godzin ie <0249> w noc y wyje.. ^4 ż dż a z <6452> [aw?] y 1 2 <0793> 7 jeńc ów . na powod ^3 y ż szą depesz ę dowódca 1 [5?] . armja depesz ^6 u je 1 5 mar do <0774> i <9035> a misj polsk iej brak ^3 u na że 1 2 <0793> 7 sal wojenn ch będzie przyjęt ych przez przedstawiciel i {pe} {n} {s} {7777} czerwon e j armj z zach owania m warunk ^6 ów wsk any ch w wasze j depesz y . donieść jak ą rol ę w te j spraw ie odg.. ^3 ry wa ja ło ty szef ^3 , czy między niemc a mi , ło ty sza mi i bolszewik ami <9212> <1162> <4154> umowa i jak ą drogą do toku · będą skierowan <2110> jeńc y <3074>
+
+9279 stretch 1: groups 47 order 7540381269 as used margin 84.2 above null 113.5 PASS; key A/B hits 35, 2000 random orders max 16, reaching it 0
+9279 stretch 2: groups 83 order 5471632890 as used margin 156.5 above null 201.2 PASS; key A/B hits 61, 2000 random orders max 25, reaching it 0
+9279: units 128; key A/B 94 (73.4%); + key C 8, earlier papers 2, agp1p7 0, P 17, S 3; read 124 (96.9%); without S 94.5%; unread 4: 3554 3058 8327 9913
+  prosi się za komunikow ać następując ą depesz ę ms wojsk - departament spraw morsk ch nr 9 26 / 20 z dnia <3554> mar , podpisan ą przez pułkownik a świ.. ^3 r ski , generał owi bie r ge l - paryż : {9729} {ro} {7777} pozosta wie nie przyznan ych nam 6 -go torped ow ców w szcz ec in ie lub ki lon ji jest nie po żąda ne ze względu na stosunek [wrogi?] niemc ów i przewidyw any nie zb ę dn y r em jon t . trze.. się wy stara ć o od hol ^3 owanie tor pe do w ców do <8327> a na koszt niem c ów – jeżeli on i są do te go zobowiązan i [jeśli?] nie to na nasz
+
+All, both versions of 9276 counted: 777 units, key 551 (70.9%), read 750 (96.5%)
