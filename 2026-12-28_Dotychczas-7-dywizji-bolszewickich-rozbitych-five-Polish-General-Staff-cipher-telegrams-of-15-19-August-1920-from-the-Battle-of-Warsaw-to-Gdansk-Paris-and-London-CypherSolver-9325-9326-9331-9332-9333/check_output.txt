@@ -1,0 +1,21 @@
+9325: indicator 1192, 105 units, order 1650938724 (= reading); margin 161.6, above best null 247.1 (pass)
+  {'key': 75, 'KC': 5, 'W': 0, 'X': 4, 'P': 8, 'S': 4, 'J': 3, 'open': 6}  read 96 = 91.4%; key A/B 71.4%; with conjectures 99 = 94.3%; open: 6049 3626 2611 8721 5262 8285
+  random orders: key A/B hits max 29, mean 14.4; at or above the real 75: 0/2000
+  bolszewicy [podesz(li)?] ^6 li pod <6049> warszaw · . {dotychczas} owe ataki [na?] <3626> i ze grz e z {powod(u), powod-ze-niem} ^5 ze niem odparto . lokaln e kontratak i oddział ów {naszych} rozwi ^5 ja ją się pomyślnie . zaję li liś my <2611> i <8721> . {wziąć} ^3 ę to jeńców i duż y materia ł . na {południ} ^7 u {linja} front u {biegn} ie : {rzeka} stry ^4 pa <5262> <8285> ów {rzeka} bug . 14 {sierpnia} {rano} {wyjech(ał)} a do {mińs} ka delegacja pokoj owa . [przewodnicz?] y {dąb} ski {; (separator)} wojsko w o ść reprezent uje generał {Listo(wski)} w ski
+9326: indicator 4064, 23 units, order 3192584067 (= reading); margin 32.9, above best null 36.4 (pass)
+  {'key': 17, 'KC': 3, 'W': 1, 'X': 0, 'P': 1, 'S': 0, 'J': 0, 'open': 1}  read 22 = 95.7%; key A/B 73.9%; with conjectures 22 = 95.7%; open: 2709
+  random orders: key A/B hits max 10, mean 3.1; at or above the real 17: 0/2000
+  na {tamt} j szy nr 29 3 / a <2709> misj wojsko w j jest nie {zależ} na od misj ji kup ów
+9331: indicator 4072, 69 units, order 9547610382 (= reading); margin 129.5, above best null 197.5 (pass)
+  {'key': 50, 'KC': 4, 'W': 0, 'X': 0, 'P': 5, 'S': 3, 'J': 2, 'open': 5}  read 62 = 89.9%; key A/B 72.5%; with conjectures 64 = 92.8%; open: 3735 5153 1893 7754 4809
+  random orders: key A/B hits max 21, mean 9.4; at or above the real 50: 0/2000
+  na tam nr 2 <3735> z 15 {sierpnia} . wiadomość o {odej(ść)} ^4 ści u <5153> pułk ów piechot i <1893> {szwadron} ów jazd y z {artyler} ją na front wraz ^3 ms g la jest z grunt u [fałszyw?] ą . {ża} {dn} e siły nie są z front u polsk go {zd} {ej (key.tsv says e)} m {owane} , <7754> now oddziały [nadchodz?] ^8 ą , odpowiedni o <4809> wać
+9332: indicator 4038, 34 units, order 9546713028 (= reading); margin 31.6, above best null 37.2 (pass)
+  {'key': 21, 'KC': 2, 'W': 1, 'X': 0, 'P': 5, 'S': 1, 'J': 2, 'open': 2}  read 30 = 88.2%; key A/B 61.8%; with conjectures 32 = 94.1%; open: 4176 8180
+  random orders: key A/B hits max 14, mean 4.7; at or above the real 21: 0/2000
+  armj je nasze [postęp(ują)?] ują pla ^3 nowo i {bardzo} szybko {dotychczas} 7 dywizj i bolszewick ich {rozbit} ych {separator} zdoby cz [wojenn?] a , sił jeńców {przekr(1)} {acza(2)} <4176> <8180> ty się {cy}
+9333: indicator 4730, 89 units, order 5148209736 (= reading); margin 152.2, above best null 238.7 (pass)
+  {'key': 63, 'KC': 9, 'W': 1, 'X': 0, 'P': 6, 'S': 0, 'J': 4, 'open': 6}  read 79 = 88.8%; key A/B 70.8%; with conjectures 83 = 93.3%; open: 7671 1604 8586 1276 3050 6876
+  random orders: key A/B hits max 27, mean 12.2; at or above the real 63: 0/2000
+  na {tamt} j szy nr 19 10 . konn ^3 {kr} e t n ch {da} ny ch o zawarc iu [przymierz?] a naczdow nie posiada , <7671> z zach owa nia się {niemc} ów należ <1604> <8586> ć że tako w [istnie?] je . [jesteśmy?] w posiada niu roz ka zu niemieckie go <1276> ^5 ując eg o {ruch} {lot (key.tsv says t)} ni czy wojskowych władz niemieck ch z bolszewik ami , <3050> ając w <6876> {sposób} {wywiad} bolszewick i . [odnośn?] y roz ka z tam wysłan ^6 y
+ALL {'key': 226, 'KC': 23, 'W': 3, 'X': 4, 'P': 25, 'S': 8, 'J': 11, 'open': 20, 'n': 320, 'read': 289} read 90.3%; key A/B 70.6%; with conjectures 93.8%
