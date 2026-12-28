@@ -1,0 +1,61 @@
+{
+ "length": 972,
+ "fill": "len-972",
+ "gaps": [
+  [
+   693,
+   -5
+  ],
+  [
+   43,
+   -5
+  ],
+  [
+   413,
+   10
+  ],
+  [
+   225,
+   5
+  ],
+  [
+   842,
+   -5
+  ],
+  [
+   810,
+   5
+  ],
+  [
+   394,
+   -5
+  ],
+  [
+   185,
+   5
+  ]
+ ],
+ "corrections": [
+  [
+   "07419",
+   "67419"
+  ],
+  [
+   "66847",
+   "66817"
+  ],
+  [
+   "87656",
+   "81656"
+  ],
+  [
+   "27?99",
+   "27299"
+  ],
+  [
+   "718824",
+   "71824"
+  ]
+ ],
+ "note": "gaps: (position in the raw digit stream, digits inserted; negative = deleted), applied in order of position; 718824 is read as 71824 (the 8 written twice); 27?99 as 27299 (Oranchak: 2 or 7); 17?62 left open (no effect); 44563 and 66576 kept as transcribed (a blind second reading reads 44563 and 665?6; neither changes a word)"
+}
