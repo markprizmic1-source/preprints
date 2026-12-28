@@ -1,0 +1,6 @@
+raw    dlaelezawyxfiemaxgeidxprxdlagaetunrwersalqnyetrieryklasiapiatqmarkidweswentiliacieiluchshegoispolneniatdidcatqshestqtysiachdwestiabcmpokronfobxstetinxbezupakowkiokolotysiaezitrierowraznyhrazmerowmojetdostawitqkratkosrocznoseoptelegrafiruitesrocznowashereshenie
+read   dlialezawyxfirmaxgeidxpredlagaetuniwersalqnyetrieryklassapiatqmarkidweswentiliacieiluchshegoispolneniatridcatqshestqtysiachdwestiawstrokronfobxstetinxbezupakowkiokolotysiaczitrierowraznyhrazmerowmojetdostawitqkratkosrocznostoptelegrafiruitesrocznowashereshenie
+letters as received that agree with the reading: 247 of 260
+words 38 exact as received 29 corrected 9
+[('dlae', 'dlia'), ('fiema', 'firma'), ('prxdlagaet', 'predlagaet'), ('unrwersalqnye', 'uniwersalqnye'), ('klasia', 'klassa'), ('tdidcatq', 'tridcatq'), ('abcmpo', 'awstro'), ('tysiaezi', 'tysiaczi'), ('seop', 'stop')]
+control: common three-letter strings, key 11; 2000 random width-21 orders mean 1.9, sd 1.4, max 9, as good or better 0

@@ -1,0 +1,3 @@
+{"catalogue":12712,"system":"single columnar transposition, Russian in Latin letters","indicator":"19108 / 32602 (3|260|2 = 260 letters)","width":21,"letters":260,
+"plain_column_for_each_wire_block_zero_based":[3,12,7,11,14,17,20,0,10,18,9,1,4,8,15,19,5,13,6,16,2],
+"wire_block_for_each_plain_column_zero_based":[7,11,20,0,12,16,18,2,13,10,8,3,1,17,4,14,19,5,9,15,6]}
