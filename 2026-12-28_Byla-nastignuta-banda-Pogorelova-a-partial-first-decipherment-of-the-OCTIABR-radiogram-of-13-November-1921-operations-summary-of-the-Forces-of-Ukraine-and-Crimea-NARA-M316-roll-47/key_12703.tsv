@@ -1,0 +1,39 @@
+# OCTIABR / Kwadrat sliding table as applied to catalogue 12703+12704 (one message, NARA M316 roll 47 frames 0185-0189).
+# Strip of 29 letter numbers and alphabet: from Tarrucks, CypherSolver issue #4516 (catalogue 12236). Credit him.
+# Plain letter = ALPHABET[(strip_index + shift) mod 29]; shift is set by the most recent marker (marker OPENS the next run).
+# Markers 83..38 agree with #4516's cycle; the other 19 marker values and the 'opens' convention are new here (fitted to this message; z>20 vs controls).
+# ALPHABET (29): а б в г д е ж з и к л м н о п р с т у ф х ц ч ш щ? ю? я ы ь   (places 24, 25 still not confirmed)
+strip	59 85 53 78 56 11 02 99 23 69 36 81 37 06 27 95 63 88 07 48 77 10 98 24 75 89 26 03 44
+marker	shift	count_in_message	note
+83	27	14	#4516 row 1
+58	28	9	#4516 row 2
+52	0	7	#4516 row 3
+93	1	6	#4516 row 4
+55	2	9	#4516 row 5
+21	3	5	#4516 row 6
+08	4	6	#4516 row 7
+47	5	6	#4516 row 8
+38	6	6	#4516 row 9
+76	7	7	new
+05	8	5	new (68 and 70 also fit 8: probably misreadings)
+86	9	4	new
+22	10	3	new
+79	11	2	new
+61	12	2	new
+60	14	2	new
+96	15	4	new (46 also 15)
+80	16	5	new
+66	17	2	new
+25	18	5	new
+01	19	6	new
+87	20	9	new
+74	21	8	new
+09	22	12	new
+49	23	14	new
+97	24	17	new
+00	25	19	new
+28	26	11	differs from #4516 (row 10 there = shift 7)
+04	14	1	new (shares shift with 60); found 28 Dec, control 0/200
+29	3	1	new (shares shift with 21); control 1/200
+14	28	1	new (shares shift with 58); control 0/200
+92	24	2	new (shares shift with 97); control 1/200
