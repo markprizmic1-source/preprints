@@ -1,6 +1,6 @@
 # Data for: three Polish General Staff cipher telegrams of 1-4 December 1920 to Riga (Kod St I), old CypherSolver catalogue 8984, 8985, 8990
 
-Mark Vladimir Prizmic, 28 December 2026 (working paper v1). CC BY 4.0.
+Mark Vladimir Prizmic, 28 December 2026 (working paper v1). CC BY 4.0. Zenodo DOI 10.5281/zenodo.25732479.
 
 | File | Content |
 |---|---|
