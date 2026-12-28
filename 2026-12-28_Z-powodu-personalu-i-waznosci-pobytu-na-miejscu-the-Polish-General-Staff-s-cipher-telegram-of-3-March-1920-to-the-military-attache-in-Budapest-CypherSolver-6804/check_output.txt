@@ -1,0 +1,37 @@
+units 28  best order 2970841536  score 29.0  margin 21.3  best of 10 shuffled -1.2  above 30.2  PASS
+same as the published order of 6797 part 2: True
+own counts removed: same order True  margin 16.3  above best shuffled 23.6
+
+unit  value  source
+3308 0023 na tamt. nr key
+7563 5410 <5410> none
+3067 0215 <0215> none
+1646 9181 z key
+5010 4292 25 key
+4050 8242 lutego key
+2361 7019 komunikow key
+3955 0644 ^7 key
+8000 3222 uje proposal
+9128 6973 się key
+1704 9528 że new
+8921 3679 z key
+0207 2725 powod key
+0182 2937 u key
+2252 7747 [brak] new
+8600 3122 · key
+5829 4376 personal new
+3943 0680 u key
+6686 1131 i key
+8424 3878 ważn key
+1568 9413 ości key
+6785 1534 pobyt key
+6804 1328 u key
+5224 4778 na key
+4430 8802 miejsc key
+3680 0132 u key
+4464 8818 należy key
+2804 7328 [pozostać] new
+
+units with a published key value: 21 of 28
+
+words 21: published key 16 (76.2%); with supported values 18 (85.7%); with conjectures 20 (95.2%); unread 1

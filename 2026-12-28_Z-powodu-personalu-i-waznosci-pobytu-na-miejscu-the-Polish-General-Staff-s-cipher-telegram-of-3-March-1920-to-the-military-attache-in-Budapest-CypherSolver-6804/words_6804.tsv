@@ -1,0 +1,22 @@
+doc	pos	word	status	why
+6804	1	Na	exact	
+6804	2	tamt.	exact	0023 "na tamt. nr" is one unit; counted as three words here (1-3)
+6804	3	nr	exact	
+6804	4	<5410> <0215>	unread, numeral	5410 is a number (OCR 9245 "<5410> ludzi"); 0215 is the closing element of the Budapest attaché reference numbers (6738, 6790, 6850, here), likely "At."
+6804	5	z	exact	
+6804	6	25	exact	
+6804	7	lutego	exact	
+6804	8	komunikuje	exact	komunikow ^7 uje (3222 = uje, agp1p7 proposal)
+6804	9	się	exact	
+6804	10	że	supported	9528 = że: "komunikuje się [że] wojska polskie" (6289), "donoszą również [że]" (7057), "jednak[9528]" = jednakże (6294), "rozkaz został wydany [że]" (OCR 9261, m 103)
+6804	11	z	exact	
+6804	12	powodu	exact	
+6804	13	[brak]·	conjecture	7747 + 3122 (genitive ending): braku (sense; would be a 3rd unit for brak) or szczupłego (no unit); other place OCR 9397 has no context
+6804	14	personalu	supported	4376 = personal (1920 spelling of personel): "z obsadą personalną" (6324, with 4711 = obsadz), "według [rozkaz]u MSWojsk [Dep.] Personal. nr 15" (6726), "zamiar odwołania: … personalu" (6805, Warsaw to the same Budapest attaché, 27 Feb 1920); found by the helper corpus search
+6804	15	i	exact	
+6804	16	ważności	exact	
+6804	17	pobytu	exact	
+6804	18	na	exact	
+6804	19	miejscu	exact	
+6804	20	należy	exact	
+6804	21	[pozostać]	conjecture	7328: "… ma <7328>, zaj…" (OCR 9245, 652/2 p. 47, margin 101) fits "ma pozostać"; here "należy pozostać" (stay at post) fits the context: attaché Wielopolski, family in Warsaw (Dwa bratanki, doc. 222)
