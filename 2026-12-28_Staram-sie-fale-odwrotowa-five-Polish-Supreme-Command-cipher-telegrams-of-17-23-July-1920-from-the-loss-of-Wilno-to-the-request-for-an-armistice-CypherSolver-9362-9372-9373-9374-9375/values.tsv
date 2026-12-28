@@ -1,0 +1,85 @@
+# Kod St I values used beyond the grade A/B entries of CypherSolver targets/kodst1920/key.tsv, in frame numbering.
+# tier P = also makes sense in at least one independent telegram; S = known only from the telegrams read here, forced by the word; X = proposed earlier by agp1p7.
+# Plain four-figure numbers = CypherSolver kodst1920 / kodst1920b texts; ocr = OCR rows of research/audit_2026-12-13_kodst/fits.tsv (noisy); [..] = the unit; ^n = keep the first n letters of the entry before.
+unit	value	tier	used in	evidence
+0012	inicjatywy	P	9362	6660 z [..] Lloyd George'a prowadzą się rokowania
+0090	nek	S	9373	werbu-[..]
+0122	yła	S	9375	która przekrocz-[..] Zbrucz
+0226	któr(y) (^4)	P	9375	6289 do [..]^4-ego; 6507 w [..]^4-ej
+0356	postęp	P	9373	9332 (CypherSolver audit no.) armje nasze [..]ują
+0429	czyn	P	9374	6289/6652/6748 rozpo-[..]a; 6323 po-[..]ając od 2 listopada
+0861	reszt(a)	P	9372	6421 [..]ek oddziałów Bałachowicza; na [..]-cie frontu
+0896	żąda	P	9362	6421 [..]nie odrzucono; 6289 proszę [..]ć od Sowietów; 6291 [..]ć demobilizacji; 6837 za-[..]-ła wojsk; za-[..]-liśmy; replaces the key's grade C value oświadcz
+1006	rano	P	9362	6288 o godzinie 9 [..]; the printed radiogram of 22 July 1920 asks for a reply by the 25th, 3 a.m.
+1257	opuśc	S	9372	[..]iły Wilno
+1469	tło	S	9375	Dzia-[..]-wicz; Dziatłowicze is in the printed July communiqué
+1574	Ogiń	S	9374	kanału [..]ski(ego)
+1599	ił	P	9372 9375	6727 nastąp-[..]-o; zgodz-[..]-a, zgodz-[..]-y
+1623	dokon	S	9372	jest faktem [..]anym
+1789	pomyśln	P	9373	6734 w razie [..]ej odpowiedzi
+1817	narod	P	9375	6837 zebranie [..].. (Berlin, Mar 1920); rządu obrony [..]owej
+1855	północn	P	9374	ocr9402 oddziały nasze na [..] odcinku cofają się; clear copy 28777/II exists
+1940	Rozwa (^5)	P	9362	ocr9275 generała [..]^5-dow-ski; 6560
+1977	Dubn(o)	P	9373 9375	9250 (audit no.) rz. [..]a; 6793 Pod-[..]; Reuter, 18 July: Dubno retaken
+1999	trze (^4)	S	9362	25 lipca [..]-cia rano
+2090	yli (^3)	P	9372	6417 bolszewicy złoż-[..]^3 protest; wkrocz-[..]^3
+2435	os	S	9362	szef-[..]-two sztabu armji
+2453	odpar	P	9372 9373	zosta-ły/zosta-ną [..]te
+2549	as	P	9372	7018 z powodu [..]-y-g-nowania; 7059 ter-[..]; filler word Pitagor-[..]
+2621	przekrocz/przekracz	P	9374 9375	ocr9390 [..]aniu Dniepru; ocr9394
+2695	razem	S	9372	[..] z bolszewikami (or wraz)
+2978	ataki	P	9375	ocr9359 na Polesiu [..] bolszewików odparto; ocr9254
+3082	werb	P	9373	6259 wstrzym.. [..]-u-n-k do oddziałów; 6577 akcja [..]un..
+3216	kana	P	9374	6586 Uhrynowicz - [..]ł Dniepr-Bug
+3224	przeważając	P	9375	6294 [..]e siły armji bolszewickiej; ocr9359, 9401
+3308	dzia	P	9375	7162 [..]-ła; 6423 od nich: [..]ł 30 ..
+3490	interwen	P	9372	6410 o [..]c-ji przez sztab generała Nolleta; 6289; ocr9272 prosi o [..]c
+3929	ły	P	9372	6425 zaję-[..]; 6360 zosta-[..] wymienione; 6295
+4069	łu	P	9374	6402, 6404 materja-[..]; kana-[..]
+4227	cję, cje	P	9372	7164 3826+[..] (instrukcje?) będą wysłane; 6667
+4462	kiem	P	9362	6307 skut-[..] umowy; 6439 związ-[..]
+4655	Nowogródek	P	9374	6755 [..]^8-u; ocr9383 linja frontu od północy: [..]^8 (Nowogród on the Narew, 3 Aug)
+4850	rządem	P	9375	6659, 6400, 6660, 6648, 6691: z/przed [..] rumuńskim, ukraińskim
+4971	litew	P	9372	6685 sztabu generalnego [..]ski(ego) (Sept 1920); przez wojska [..]skie
+5350	linję	P	9374 9375	ocr9377 wycofały się na [..] Styr, front .. [..] Wilji; 6755
+5379	strat(a)	P	9375	same place in 6809; ocr9377
+5685	Stochód	P	9362	6586 wzdłuż Styru do .., [..]em do Uhrynicz; ocr9383
+5696	rozpocz	P	9375	6507 [..]ęte rokowania
+5773	przepraw	S	9375	[..]ili się przez Niemen
+5906	napor	P	9375	ocr9359 pod [..]em przeważających sił
+5969	skuteczn	P	9374	6438 [..]a akcja zaczepna Krymu; 6805 protest będzie [..]y
+5973	cał(y) (^3)	P	9373	ocr9396 na [..] Polesiu; [..]^3-kowicie
+6099	po	P	9372	7167 na [..]-granicz(u); 6657 [..]-lec-onych
+6184	linja	X	9373	agp1p7, CypherSolver PR 3597
+6479	rzeki	P	9373	ocr9393 wzdłuż [..] Auty i Berezyny; ocr9394 linji [..]; 9385
+6591	miast(o)	P	9372	6256 w obronie ..go [..]a cofnęli się z Wilna; 6291 bez [..]a, Grodno; 6480 [..]a (Danzig); ocr9285 na terytorjum ..ego [..]a
+6952	fakt	P	9372	6420 tego [..]u że bolszewicy sami pierwsi; 6295 [..] że Rosja sowiecka powołała
+6976	stronnictw	S	9375	wszystkie [..]a .. z P.P.S. zgodziły się
+7147	Pomia (^5)	P	9362	6849, 6754, ocr9241 generał [..]^5-n-kow-ski
+7358	ski(emu)	P	9362	6308 Żeligow-[..]
+7438	utworz	P	9375	6293 żądamy [..]enia; [..]enie rządu koalicyjnego
+7495	odrzuc	P	9375	6414 Hempel [..].. propozycję; 6421 żądanie [..]ono; [..]joną za linję
+7807	Anglj(i)	P	9362	ocr9278 z [..] do ..; 6502; z inicjatywy [..]
+7814	^9	P	9374	length sign, from an earlier paper (doi:10.5281/zenodo.25707728)
+7907	ili	P	9375	6800 generała Sch-[..]-n-g-a (Schilling)
+8196	or	P	9372	6403 ko-[..]-dynow; Lloyd Ge-[..]-ge
+8358	Rada	P	9372	ocr9378/9379 [..] Obrony Państwa
+8574	owi	P	9362	6421 Bałach-[..]-cza; łącznik-[..]
+8607	oczekiwa(nie) (^5 oczek, ^8)	P	9374	ocr9276 [..]^5-uje instrukcji; w [..]^8-niu odpowiedzi
+8628	ka	P	9372	from an earlier paper (doi:10.5281/zenodo.25708345)
+8746	piecz	P	9372	7164 nie-bez-[..]-en-st-w-(e)m; bez-[..]-en-stwo
+8831	25	P	9362	from an earlier paper (doi:10.5281/zenodo.25707728); replaces the key's grade C value czym; the reply was asked for by the 25th
+9036	krocz	X	9372	agp1p7, CypherSolver PR 3597
+9164	nieprzyjaciel	P	9375	6498 na północy [..] zajął; ocr9273 [..] zachowuje się; ocr9405
+9273	Paryż (second unit)	P	9362	6360 w [..]; 6846 Komisja międzysojusznicza w [..]; ocr9370; a second unit, 2464, also stands for Paryż
+9318	jął	P	9362	6690 ob-[..] dowództwo 102 armji; ob-[..] Frunze
+9324	od	S	9374	na wschód [..] Nowogródka
+9393	nieprzyjaciel (or przeciwnik)	P	9375	ocr9401 pod naciskiem przeważających sił [..]a; ocr9377
+9411	fors	S	9374	s-[..]-owaliśmy
+9431	el	S	9362	mus-[..]-iśmy
+9581	Brod(y)	P	9375	6498 (30 July) kontrakcji .. na [..]
+9739	stwo	S	9372	bezpieczeń-[..]
+9745	ciężki(e)	P	9375	6809 odparto z [..]mi dla niego ..mi
+9843	22	P	9362	day number in 6394, 6397, 6851, 6289; his appointment, 22 July
+9854	propozyc	P	9372	6414 Hempel odrzucił [..]ę, zgodzić się na [..]ę z tem że; ocr9269 pokojowej [..]ji
+9887	musi	P	9362	6357 Naczdow [..] mieć tam przygotowane; 6392 [..] nadejść

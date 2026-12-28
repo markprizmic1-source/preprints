@@ -1,0 +1,17 @@
+# Data for: five Polish Supreme Command cipher telegrams of 17-23 July 1920 (Kod St I), CypherSolver audit nos. 9362, 9372, 9373, 9374, 9375
+
+Mark Vladimir Prizmic, 28 December 2026 (working paper v1). CC BY 4.0.
+
+| File | Content |
+|---|---|
+| transcriptions.txt | Cipher groups from the scan of CAW-WBH I.301.8.640, part 5 (PDF pp. 25-26, 29-31, 37, 41-42, 44, 45); first group = indicator; "//" = change of digit order |
+| values.tsv | Values used beyond the grade A/B entries of the CypherSolver key, with tier (P, S, X) and evidence |
+| check.py | Decodes with key.tsv + values.tsv, recounts every share, re-derives the digit orders (option `fit`), and runs a control of 2,000 random orders |
+| check_output.txt | Output of `check.py CLONE fit` at CypherSolver commit 86d997c |
+| paper.md | Source of the paper |
+
+Run: `git clone https://github.com/dbourdeau/cyphersolver` then `python3 -I check.py cyphersolver fit` (Python 3, NumPy; a few minutes).
+
+Credits. The Kod St I table, the digit-permutation model and `fit.py` are the work of Craig Vander Galien and later contributors to CypherSolver (target kodst1920); the kodst1920b parallels and the values 9036 and 6184 are by agp1p7.
+
+Method note. The transcriptions, fits, parallel searches and drafting were done with the help of an AI assistant (Claude, Anthropic), working under the author's direction; the author is responsible for the content. The archive images are not redistributed.

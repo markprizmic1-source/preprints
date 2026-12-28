@@ -1,0 +1,29 @@
+no. units keyA/B keyC new(P/X) new(S) unread | read% | without S | key A/B alone
+9372 149 111 11 19 4 4 | 97.3 | 94.6 | 74.5
+   po mimo że naczdow mając na <8105> bez {piecz} en {stwo} {miast(o)} a , zwróc ił? o się do dow litewsk iego z {propozyc} ją zaję cia wiln ·? przez wojsk {litew} skie , li .? w {krocz} {yli (^3)} ^3 do {miast(o)} a {razem} z bolszewik ami? . po za cię tych wal {ka} ch? <6703> ^4 <5709> ch? oddziały nasze {opuśc} ił? y wi l no e pi ta gor {as} {2222} 15 lipca li ich za atak owa li nas w kierunku {po} or any . ataki odparto . pokoj lit wy z sowiec ami? jest {fakt} em {dokon} any m? , na {reszt(a)} cie? front u wszystkie atak i bolszewik ów zosta {ły} {odpar} te . odwrót trwa dalej . {Rada} obron y państwa zgodz {ił} a się? na {interwen} {cję, cje} l lo y d ge {or} ge a w spraw ie pokoj u z bolszewik ami
+9373 83 67 6 8 1 1 | 98.8 | 97.6 | 80.7
+   n a cką 6? -go , 2 , 3 i 4? armj i wszystkie ataki bolszewik ów zosta ną {odpar} te . {linja} {rzeki} zbrucz a {cał(y) (^3)} ^3 kow ici e utrzym an? a . w r e jon ie {Dubn(o)} ·? ( zaję te go przez nas ) wal ki? , {pomyśln} e dla <9536> . 1 -go armja w dalsz y m? odwrotn ^5 cie , w kraj u {werb} u {nek} do ar mi i ochotnicz ej {postęp} uje nadal
+9374 89 70 4 10 3 2 | 97.8 | 94.4 | 78.7
+   armja nasza na {północn} odcinku front u w dalsz y m? odwrotn ^5 cie . bolszewicy zaję li lid ·? . w centrum wal ki na wschód {od} {Nowogródek} , bar ano wicz i {kana} {łu} {Ogiń} ski . na południu s {fors} owa liś my {linję} <8195> ·? . bolszewick {^9} y bez {skuteczn} ie stara ją się {przekrocz/przekracz} ać zbrucz , rząd i <4162> w {oczekiwa(nie) (^5 oczek, ^8)} ^8? niu odpowiedzi od sowiec ów , {czyn} i ą wszystkie dalsze krok i , by front ^4 ty wzmocn ić
+9375 175 135 10 21 4 5 | 97.1 | 94.9 | 77.1
+   bolszewicy zaję li grodno i {przepraw} {ili} się przez niem en? . kontratak ^5 akcja w toku , {nieprzyjaciel} po zaję ci u grodn a atak je w kierunku na <6638> . w r e jon ie {dzia} {tło} wicz {odrzuc} <3184> <1283> ją ce go {nieprzyjaciel (or przeciwnik)} a . na styr ze za cię te wal ki? . wszystkie {ataki} odparto . w r ej jon? ie <1411> ·? prze sze do nas pułk kozak ów do ński? ch? . v ir tu s {0000} pod {napor} em {przeważając} ych sił bolszewick ich oddziały nasze wycof się z r e jon? u {Dubn(o)} · w kierunku na {Brod(y)} . brygad ^6 a jazd y {któr(y) (^4)} ^4 a {przekrocz/przekracz} {yła} zbrucz zosta ła z {ciężki(e)} mi {strat(a)} mi {odrzuc} jon ą za {linję} . wszystkie {stronnictw} a <3098> z p . p , s . zgodz {ił} y się? na {utworz} enie? rządu koalicyj ^6 yjne go w charakter ze rządu obron y {narod} owej . nowy rząd {rozpocz} e rokow an ia? z {rządem} sowiec ów
+9362 123 88 10 15 3 7 | 94.3 | 91.9 | 71.5
+   <9803> natychmiast marszał kow i fo ch? owi i generał? owi {Pomia (^5)} ^5 n ko w {ski(emu)} że ob {jął} em {22} lipca szef {os} tworz ^3 sztab u armj i . {Rozwa (^5)} ^5 do w ski . stara m? się fa? le odwrót ow ą <7543> <8678> mi kontratak ami? na linji niem na , szcz ar y i styr u lub {Stochód} u a dalej zbrucz a . n bu? la {1111} {musi} {el} is my? z {inicjatywy} {Anglj(i)} ·? zwróc ić się do sowiec ów o rozejm , za {żąda} liś my odpowiedzi do {25} lipca {trze (^4)} ^4 cia {rano} . wy <1160> zosta je cie? w {Paryż (second unit)} u jako? <0022> łącznik {owi} z marszał {kiem} <2049> do <4213> dyspozycj i
+all 619 471 41 73 15 19 | 96.9 | 94.5 | 76.1
+9372 part 1 groups 72 order 5243179680 same margin 105.6 above null 165.2 PASS
+9372 part 2 groups 77 order 2019546378 same margin 123.3 above null 192.4 PASS
+9373 part 1 groups 83 order 9214807536 same margin 144.7 above null 227.7 PASS
+9374 part 1 groups 89 order 2856930147 same margin 103.2 above null 218.8 PASS
+9375 part 1 groups 84 order 8279503146 same margin 123.5 above null 204.4 PASS
+9375 part 2 groups 91 order 6714852903 same margin 136.1 above null 216.2 PASS
+9362 part 1 groups 73 order 7540381269 same margin 138.4 above null 196.4 PASS
+9362 part 2 groups 50 order 2416370859 same margin 56.9 above null 87.4 PASS
+control: 2000 random digit orders, hits on key grade A/B units; last column: the other part's order
+9372 part 1 groups 72 real 50 random max 24 mean 9.7 >= real: 0 other order: 9
+9372 part 2 groups 77 real 62 random max 21 mean 10.3 >= real: 0 other order: 11
+9373 part 1 groups 83 real 67 random max 26 mean 11.3 >= real: 0 other order: -
+9374 part 1 groups 89 real 70 random max 26 mean 12.2 >= real: 0 other order: -
+9375 part 1 groups 84 real 66 random max 23 mean 11.1 >= real: 0 other order: 8
+9375 part 2 groups 91 real 69 random max 34 mean 12.4 >= real: 0 other order: 9
+9362 part 1 groups 73 real 57 random max 21 mean 9.7 >= real: 0 other order: 8
+9362 part 2 groups 50 real 31 random max 14 mean 6.6 >= real: 0 other order: 11
