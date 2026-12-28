@@ -1,0 +1,85 @@
+# Kod St I code units (frame numbering of CypherSolver targets/kodst1920) used in these five telegrams beyond the grade A/B entries of targets/kodst1920/key.tsv.
+# tier P = value published earlier (the author's companion papers and working notes of 28 December 2026; source named) that fits here; N = new here or a key grade-C value raised here, with two or more independent places;
+# C = conjecture, U = open: neither is counted as read. A row here overrides the key. [] in the evidence is the unit. a/b = CypherSolver kodst1920/kodst1920b texts; f = CypherSolver audit OCR row; C1 = the author's sheets of 640/2 pp. 65-112 (old catalogue numbers; 8984-8989 not yet published).
+unit	value	tier	source / evidence
+0067	lu	N	key C raised: C1 8974b "atamana Pet-[]-ry", 8989.2; a6423
+0104		U	open
+0213		U	open
+0429	czyn	P	working notes B14, companion paper 9241, companion paper 9362, companion paper 9369
+0684	m	P	working notes B12, companion paper 9241, companion paper 9248, companion paper 9285, companion paper 9363, companion paper 9369, companion paper 9383, companion paper 9390, companion paper 9395, companion paper 9405, companion paper 9417, companion paper 9427
+0797	chodz	P	working notes B3, working notes B6, companion paper 9241, companion paper 9244, companion paper 9363, companion paper 9417, companion paper 9427
+0912	rac	P	working notes B11, companion paper 9395
+1037	jakoby	P	working notes B9, companion paper 9417, companion paper 9427
+1453		U	open
+1653		U	open
+2265	szy	P	companion paper 9241, companion paper 9248, companion paper 9395
+2308	5	P	working notes B11, working notes B6, companion paper 9241, companion paper 9244, companion paper 9275, companion paper 9285, companion paper 9395
+2411		U	open
+2556	attaché	P	working notes B12, companion paper 9263, companion paper 9405
+2658	t	P	companion paper 9417, companion paper 9427
+2665		U	open
+2701	który	P	working notes B12, companion paper 9405
+2755	le	P	working notes B11, companion paper 9395
+2900		U	open
+3003		U	open
+3022	wykorzy	N	C1 8974b "[]^6-y-stu-ją-c czas" (wykorzystując); 8989.0 "może to być []^6-y-stane"; a7025 "[]^6-y-sta-ć"
+3052		U	open
+3102	6	P	companion paper 9263, companion paper 9383, companion paper 9390, companion paper 9395
+3247	południow	P	companion paper 9390
+3339	dotychczas	P	working notes B12, working notes B19, working notes B9, companion paper 9325, companion paper 9390, companion paper 9395, companion paper 9405, companion paper 9417, companion paper 9427
+3364		U	open
+3519		U	open
+3541		U	open
+3618		U	open
+3846	an	P	companion paper 9234, companion paper 9248, companion paper 9263, companion paper 9285, companion paper 9363, companion paper 9390, companion paper 9395, companion paper 9417, companion paper 9427
+3870	chwilow	P	working notes B7, companion paper 9248, companion paper 9263
+4176	rano	P	companion paper 6743, companion paper 9241
+4236	ki	P	companion paper 9241, companion paper 9248, companion paper 9395
+4685		U	open
+4780	pieniądz	P	paper 10.5281/zenodo.25730215 (values.tsv)
+5012	-	C	conjecture (key grade C or one place)
+5126		U	open
+5340		U	open
+5399	jąc	P	companion paper 9363
+5446		U	open
+5473		U	open
+5652	ch	P	working notes B12, companion paper 9241, companion paper 9263, companion paper 9285, companion paper 9383, companion paper 9390, companion paper 9395, companion paper 9405, companion paper 9417, companion paper 9427
+5716	ej	P	working notes B19, companion paper 9325
+5996		U	open
+6035	d	P	working notes B7, companion paper 9248
+6201	wynik	P	companion paper 6832
+6211		U	open
+6360		U	open
+6372		U	open
+6621		U	open
+6639	podpisan	P	working notes B9, companion paper 9275, companion paper 9369, companion paper 9417, companion paper 9427
+6658		U	open
+6804		U	open
+6828	ienie	P	companion paper 9263
+7063	żo	P	working notes B2, companion paper 9238
+7160	al	P	companion paper 9369
+7212	ny	P	companion paper 9285, companion paper 9383, companion paper 9390
+7217		U	open
+7371	na froncie	P	companion paper 9263
+7384		U	open
+7479	czas	P	companion paper 9241, companion paper 9248
+7599	lu	N	key C raised: C1 8974b "Pet-[]", 8977 "w Rew-[]"; a6576 "w Rew-[]"
+7612	jan	P	companion paper 9234, companion paper 9285, companion paper 9383
+7712		U	open
+7827	ch	P	working notes B12, companion paper 9241, companion paper 9248, companion paper 9263, companion paper 9285, companion paper 9363, companion paper 9383, companion paper 9390, companion paper 9395, companion paper 9405, companion paper 9417, companion paper 9427
+7837	ch	P	working notes B3, companion paper 9241
+7860	obejm	P	companion paper 9369
+8066	organizow	P	companion paper 6832
+8101	·	P	companion paper 6832, companion paper 9234, companion paper 9241, companion paper 9263, companion paper 9285, companion paper 9369, companion paper 9390, companion paper 9395, companion paper 9417, companion paper 9427
+8289		U	open
+8444	bli	P	working notes B11, companion paper 9395
+8514	stu	P	companion paper 9263
+8858	da	P	working notes B19, companion paper 9325, companion paper 9363
+8906	·	P	working notes B12, companion paper 9263, companion paper 9369, companion paper 9390, companion paper 9395, companion paper 9405, companion paper 9417, companion paper 9427
+9067		U	open
+9128	statek	P	companion paper 9363
+9149		U	open
+9291		U	open
+9541	sku	N	key C raised: C1 8985.0 "dojść do []-t-ku", 8985.2 "do []-t"
+9667	m	P	working notes B12, companion paper 9234, companion paper 9241, companion paper 9248, companion paper 9285, companion paper 9358, companion paper 9363, companion paper 9369, companion paper 9390, companion paper 9395, companion paper 9405, companion paper 9417, companion paper 9427
+9869	go	P	working notes B12, working notes B13, companion paper 9234, companion paper 9241, companion paper 9248, companion paper 9263, companion paper 9285, companion paper 9358, companion paper 9369, companion paper 9390, companion paper 9395, companion paper 9405

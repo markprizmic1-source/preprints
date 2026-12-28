@@ -1,0 +1,46 @@
+Kod St I, five telegrams: recount at /home/claude/cs/targets/kodst1920
+
+== 8974 (part 2, PDF 110 (four-figure copy), to 6th Army command, for Col. Bołdeskuł, Berdyczów, 24 Oct 1920)
+   fit.py: order 8956372041 = stated, margin 306.0, 506.4 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 134; 2000 random orders max 63, reaching real 0
+   units 175: key 133 (76.0%), +others 154 (88.0%), +new = read 158 (90.3%); conjecture 0, open 17
+   words 91: read 75 (82.4%), from the key alone 58
+   należ wysłać nie+zw+ło+cz+nie do ataman+a pe+t+lu+ry oficer+a który <..>+mu przedstaw <..> <..> sku+t+ki chwilow+eg+o rozejmu i <..>+^6+ł+go do natychmiast+owej akcj+i wojsk ukraiń+skich na południow+m odcinku front+u . <..> trwa+le zawiesz+e broni na froncie armj+i ukraiń+ej nie ma rac+i <..>+tu . zawiesz+e broni na czas bli+^3+ż+szy nie da możność+i w tak+<..>+m pas+ie teren+^3+y+tor+ja+l+ny+m z+organizow+an+ia armj który+^4 aby kiedy+kolwiek mog+ła przeciw+staw+ić się armj bolszewick+iej . <..> bolszewicy wykorzy+^6+y+stu+ją+c czas mog+ą ściągn+ąć na <..> front+u ukraiń+eg+o znaczne siły . <..>+a się <..> według raport+u pułkownik+a bo+ł+<..>+<..>+^3 komisja bolszewick+a w <..>+· zaprz+e+cz+a jakoby ich <..>+e osiąg+<..> zawiesz+e broni z pe+t+lu+<..>
+
+== 8976 (part 2, PDF 82, to Militpologne, Reval, 3 Dec 1920)
+   fit.py: order 6753918402 = stated, margin 40.5, 54.1 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 25; 2000 random orders max 14, reaching real 0
+   units 30: key 25 (83.3%), +others 29 (96.7%), +new = read 29 (96.7%); conjecture 0, open 1
+   words 14: read 13 (92.9%), from the key alone 10
+   za+komunikow+ać de+<..>+al+owi następując+ą depesz+ę podpisan+ą przez saw+in+kow+a : proszę o natychmiast+owy państw+^4+ki przyjazd do warszaw+·
+
+== 8977 (part 2, PDF 99, to Militpologne, Stockholm, 28 Dec 1920)
+   fit.py: order 2819350476 = stated, margin 20.0, 27.6 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 14; 2000 random orders max 11, reaching real 0
+   units 22: key 14 (63.6%), +others 19 (86.4%), +new = read 20 (90.9%); conjecture 0, open 2
+   words 11: read 9 (81.8%), from the key alone 5
+   na nr 25+5+/+t <..>+szy <..>+^3+ski jan+a do dyspozycj+i attaché · w rew+^3+lu
+
+== 8978 (part 2, PDF 112, to Militpologne, Reval, 24 Oct 1920)
+   fit.py: order 3156287409 = stated, margin 197.4, 308.5 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 83; 2000 random orders max 33, reaching real 0
+   units 110: key 83 (75.5%), +others 100 (90.9%), +new = read 100 (90.9%); conjecture 1, open 9
+   words 47: read 37 (78.7%), from the key alone 23
+   " <..>+nic tworz+^3+ch+^5+ą <..>+ą obejm+^4+mu+je rosyjsk+i komitet <..> , akcj+e p+tu+jąc przedstaw+o+ny plan i czyn <..> staran+ia o zapewn+^6+ienie środ+^4+kow materia+l+ny+ch . <..> <..>+owi+cz . wynik+i staran zosta+n+ą za+komunikow+an . stanowisk+o naczdow+· <..>+e , <..> energiczn+ie bez an+ga+żo+wa+nia się w <..>+^5+ka+ch . roz+chodz+^4+y dotychczas+owe i dni najbliż+szy+ch będą pokryć+^5+te . pieniądz+e przy+<..>+ę z so+b+ą " rano
+
+== 8987 (part 2, PDF 68, to Polmission Matuszewski, Riga, 17 Dec 1920)
+   fit.py: order 2675089431 = stated, margin 73.5, 93.4 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 32; 2000 random orders max 14, reaching real 0
+   units 40: key 32 (80.0%), +others 36 (90.0%), +new = read 36 (90.0%); conjecture 0, open 4
+   words 18: read 14 (77.8%), from the key alone 11
+   na nr 6 . spraw+ę statek+^4+k+ów , stanowisk+a eks+<..>+^3+t+ów i d+je+t stan+<..>+a <..>+^4+t+wi+a się , obecność <..> na konferencj+i jeszcze konieczn+a
+
+PER TELEGRAM:
+   8974: units 175, key 76.0%, +others 88.0%, read 158 (90.3%); words 75/91 (82.4%)
+   8976: units 30, key 83.3%, +others 96.7%, read 29 (96.7%); words 13/14 (92.9%)
+   8977: units 22, key 63.6%, +others 86.4%, read 20 (90.9%); words 9/11 (81.8%)
+   8978: units 110, key 75.5%, +others 90.9%, read 100 (90.9%); words 37/47 (78.7%)
+   8987: units 40, key 80.0%, +others 90.0%, read 36 (90.0%); words 14/18 (77.8%)
+
+ALL: units 377: key 287 (76.1%), +others 338 (89.7%), read 343 (91.0%); conjecture 1, open 33
+ALL: words 181: read 148 (81.8%), from the key alone 107
