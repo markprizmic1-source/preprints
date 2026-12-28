@@ -1,0 +1,10 @@
+letters 251 lost (?) 8 ; width 18
+words.tsv rebuilds the 251-letter decryption exactly
+words 41: exact 12, corrected 23, unread 6
+exact 29.3%  identified 85.4%
+positional vyneotvechaete: 10/14 in place, best elsewhere 3
+positional xsoobscaetchto: 9/14 in place, best elsewhere 6
+positional moesoobscen: 8/11 in place, best elsewhere 4
+positional qilejave: 6/8 in place, best elsewhere 3
+quadgram per letter: key -3.142; 200 shuffled orders mean -5.795 sd 0.216 max -5.280; z 12.3
+key with its lost letters: -3.142; 30 shuffled orders, lost letters re-fitted: mean -4.840 sd 0.154 max -4.518; z 11.0
