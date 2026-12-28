@@ -1,0 +1,23 @@
+no. units | key A/B | key C fitting (K) | new P | agp1p7 X | forced S | unread | read % | % without S | key A/B alone %
+9250 125 92 5 14 2 0 12 90.4 90.4 73.6
+    celem {nawiązan} ia bez pośredni e {kontakt|łączność} z ło ty sza mi 3 -go stycznia {·} zdoby {liś} ^3 my {wspólnie} z niemiec ^5 dźwińsk . {wziąć} ^3 ę ta duż a zdoby cz . <3098> z ło ich zaję {liś} ^3 my {linj} ^5 {:} {rzeka} {dubn} ^4 a - {wysz} ki - <4146> <4321> ^3 now ^3 ska - <0915> {icz} n ki - <0569> <6048> <1422> ^4 ka . pozosta ła {linj} ^5 front u - {spokój} . front litewsk i : 13 do 20 kilometr ów na zachód od {linj} {·} grodno - wiln - dźwińsk , od me {ry} za do <5548> <8223> ^4 i wzdłuż <2162> {·} , na wschód od <6879> {·} i na północ od <6422> {·}
+9234 76 53 1 11 0 3 8 89.5 85.5 69.7
+    proszę za {wiadom} ić {telegraficznie} {:} 1 ) jakie wojsk {koalic} ^6 yjne będą {obsadz|okupow} ać {śląsk} . 2 {)} nazwisko {komender|kier} ując iego . 3 ) termin kiedy te wojsk {przybędzie} ^7 ą . są tu {pogłos} ki o <4536> {j} [śmierci??] i porucznik a lub {rotmistrz} a <9698> i ( <2722> <1319> <9739> <7540> <8329> ^7 ka ) proszę o dal szef ^3 wiadomości {telegraficznie} szyfr em co do {imie} nia i {przydział} u
+9235 76 57 6 5 1 2 5 93.4 90.8 75.0
+    należy nie z wło cz nie za [telegraf?] {ować} czy zmian [jan?] y za {żąda} n przez naczdow w umow ie , {następując} e wojsk polsk go na syberja {·} , zosta ną {przyjęt} e przez rząd francusk i , {oraz} dalsze {los} y te j umow y . [nadto?] do nie ść czy misja <4705> a [targow?] ski i generała bar {ano} w ski {wyjech} a do {Irkuck} {·} w {pełn} y {m} skład {zie}
+9236 36 25 3 4 0 2 2 94.4 88.9 69.4
+    przy [oma?] wi {an} iu {wspólne} {go} {ant(y)} y bolszewick iego front u nie należy {włącz} ^5 ać do {ona} e go front u anie ^3 {czechosłowac} [^11?] kow , {ani} ^3 {litw} ^4 in ow
+9237 72 48 6 8 1 2 7 90.3 87.5 66.7
+    według radjo depesz y bolszewick iej z dnia 13 styczn ia wojsk bolszewick ie {wziąć} ^3 {ęły} do nie {woli} {piątek} ^4 ą dywizj {ę} polsc [otoczo?] n ą w <5772> [eszelon?] ach na {stacj} ba [(station?] w <2122> {wio} r sta {ch} od [krasno?] {jar} {ka} . należy sprawdz ić t {ę} wiadomość za {pośrednictw} em generała [jan?] in w {Irkuck} u i o {rezultat} ^7 {cie} {natychmiast} do nie {ść}
+all 385 275 21 42 4 9 34 91.2 88.8 71.4
+9250 groups 125 tau 7906348512 same margin 211.5 above null 301.7 PASS
+9234 groups 76 tau 7163082954 same margin 125.1 above null 160.3 PASS
+9235 groups 76 tau 5467130829 same margin 126.3 above null 216.4 PASS
+9236 groups 36 tau 7549280613 same margin 44.6 above null 66.6 PASS
+9237 groups 72 tau 1650938724 same margin 122.7 above null 171.7 PASS
+control: 2000 random digit orders, hits on key grade A/B units
+9250 groups 125 real 92 random max 34 mean 16.7 >= real: 0
+9234 groups 76 real 53 random max 27 mean 10.3 >= real: 0
+9235 groups 76 real 57 random max 23 mean 10.4 >= real: 0
+9236 groups 36 real 25 random max 13 mean 4.7 >= real: 0
+9237 groups 72 real 48 random max 21 mean 9.7 >= real: 0

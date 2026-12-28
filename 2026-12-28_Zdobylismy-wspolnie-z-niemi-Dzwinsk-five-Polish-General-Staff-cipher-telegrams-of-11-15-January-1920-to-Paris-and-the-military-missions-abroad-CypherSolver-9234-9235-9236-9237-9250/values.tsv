@@ -1,0 +1,80 @@
+# Values used beyond the grade A/B entries of CypherSolver targets/kodst1920/key.tsv (frame units). P = also makes sense in at least one independent telegram; S = only in the telegram(s) read here, but forced by the word; X = proposed earlier by agp1p7; K = key grade C value accepted because it fits every use; C = conjecture, NOT counted as read; R = key value rejected. Places: plain number = a CypherSolver kodst1920 text; c6xxx = agp1p7 transcription in research/kodst1920_key_proposals_2026-12; OCR 9xxx = noisy OCR row of research/audit_2026-12-13_kodst/fits.tsv.
+unit	value	tier	telegram	evidence
+0910	czechosłowac	P	9236	top-60 Batch 10: 6795 "między [..] a Jugosławją", 6514 "Rumunji i [..]"
+9732	telegraficznie	P	9234	top-60 Batch 10: 6435, 6668, 6798
+8884	:	P	9234 9250	top-60 Batch 11: 6734, 6848, 6793, 6740, 6431
+5210	)	P	9234	top-60 Batch 8: always closes 5592 "(" in 6400, 6432, 7162, 6743
+1475	wziąć	X	9237 9250	agp1p7, CypherSolver research/kodst1920_key_proposals_2026-12
+1704	żąda	X	9235	agp1p7, same
+2015	nawiązan	X	9250	agp1p7, same
+2215	ch	K	9237	key grade C, fits every use (top-60 Batch 10)
+3122	·	K	9250	key grade C (generic ending), fits
+8101	·	K	9235 9250	key grade C (generic ending), fits
+3566	ka	K	9237	key grade C, fits
+5474	liś (cut ^3)	P	9250	c6727 rozpo-<0345>-liś-my atak; c6728 zaję-liś-my Owrucz (x2); 9250 zdoby-liś-my, zaję-liś-my
+6869	wiadom	P	9234	9234 za-wiadom-ić; 6317 wiadom-ą sprawę; OCR 9427 pp.88,89 o ile wiadom-e; kodst1920b 6415 nie-wiadom-ą drogą; 6290 za-wiadom-ione
+6816	przyjęt	P	9235	9235 zostaną przyjęt-e przez rząd francuski; 6383 przyjęt-a linja; 6506 plan przyjęt-y; 6726 przyjęt-ym nie jest; 7007 przyję(^6)-ła
+8813	wspólne	P	9236	6734 wspólne-j akcji, wspólne-go zawieszenia broni; 7059 opracowanie wspólne-j akcji; OCR 9431 w sprawie wspólne-j; 9236 wspólne-go
+3365	pośrednictw	P	9237	6360 za pośrednictw-em polskiego; 6418 za pośrednictw-em; 9237 za pośrednictw-em generała Janina
+4611	rezultat	P	9237	6679 o rezulta(^7)-cie depeszować; 6374 rezultat natychmiast z dokładnym podaniem; 6413 rezultat będzie zakomunikowany; 7016; 9237 o rezulta(^7)-cie
+7172	wspólnie	P	9250	9250 zdobyliśmy wspólnie z niemi Dźwińsk; OCR 9257 pp.107,110 wspólnie z Łotyszami zajęliśmy linję; 7057 rokowania wspólnie z Polską
+9585	ęły	P	9237	6837 rozpocz-ęły się; 9237 wzi-ęły
+0498	koalic (cut ^6)	P	9234	9234 wojska koalic-yjne; 6426 koalic-yjnej na Śląsku; OCR 9272 władze koalic-yjne plebiscytowe
+8533	rotmistrz	P	9234	9234 porucznika lub rotmistrz-a; 6550 dowódca eskadry rotmistrz Ga..; 6403 z rotmistrz-em; 6389 rotmistrz-owi
+1845	ść	P	9237	6575 przej-ść Dniestr; 9237 do-nie-ść (second unit for ść)
+5743	pogłos	P	9234	9234 Są tu pogłos-ki o; 6307 naj[nowsze] pogłos(ki) o zamiarach polskich
+9823	Irkuck	S	9235 9237	9237 generała Janina w Irkuck-u; 9235 misja .. do Irkuck(a); Janin was at Irkutsk in Jan 1920; two places in this batch, both natural
+7612	jan	C	9235 9237	9237 generała Jan-in(a); conflicts with 9235 zmian-<7612>-y
+5351	przybędzie (cut ^7 przybęd)	S	9234	9234 kiedy te wojska przybęd-ą; 6375 następca .. przybędzie
+3353	nadto	C	9235	9235 nadto donieść; 6476 nadto ataki nieprzyjaciela; OCR 9403 nadto bolszewicy atakują
+5008	woli	S	9237	9237 do nie-woli
+2241	telegraf	C	9235	9235 za-telegraf-ować; 6507 proszę telegraf-ować jaką drogą; komunik- also fits
+4065	kontakt|łączność (sense settled, word open)	P	9250	9250 nawiązania bezpośredniego <4065> z Łotyszami; 6465 konieczne nawiązanie <4065> przy pomocy kurjerów, zgodę władz łotewskich na .. <4065> i zawarcie; c6301 w <4065> z ..; OCR 9242 <4065> tych wojsk z ..; 7062 .. <4065> obu armji
+8626	wyjech	P	9235	9235 misja .. wyjech-a(ła) do Irkucka; 6744 czy wyjech-a z Rygi do Moskwy; 6749 wyjech-o 3 kurjerów; 6566 poselstwo litewskie do Kowna wyjech(ało); 7019 z transportem jeńców; OCR 9265 Denikin wyjech(ał) do Konstantynopola
+9289	spokój	P	9250	9250 pozostała linja frontu - spokój; 6431 od Prypeci do Kijowa spokój; OCR 9244 (3 pp.) i 9400 na froncie bolszewickim naogół spokój
+0710	linj (cut ^5)	P	9250	9250 pozostała linj(a) frontu; 9250 na zachód od linji Grodno-Wilno-Dźwińsk; OCR 9247 (3 pp.) celem obrony linji Płoskirów-..; OCR 9384 linji Bug
+8490	włącz (cut ^5)	P	9236	9236 nie należy włącz-ać do onego frontu; 7037 mogą oni być włącz-eni do armji
+9091	litw (cut ^4)	P	9236	9236 ani Litw-in-ów; 6810 Litwa udziału nie będzie; OCR 9265 porozumienie Litw(y) z ..ami
+4681	^11 (length sign)	C	9236	9236 czechosłowa(c) + sign + ków = Czechosłowaków; 6289 and 6848 both follow unit 8263
+1186	ani (cut ^3)	S	9236	9236 ani Czechosłowaków, ani Litwinów
+0148	rzeka (rz.)	P	9250	OCR 9383 rz. Ryta, Uhrynów; OCR 9265 (3 pp.) rz. Siniucha; c6755 rz. Berezyna; c6793 rz. Siniucha; 9325 linja biegnie: rz. .. rz. ..; 9250 rz. Dubna
+3726	linj (cut ^5)	P	9250	OCR 9239 pp.29,30 obsadzić linj(ę) już wykreśloną; OCR 9255 linja: rz. .., Płoskirów; c6728 osiągnęły linj(ę), zajęliśmy linj(ę) rz.; 9250 zajęliśmy linj(ę): rz. Dubna
+2357	icz	P	9250	6476 Mozyrza i Kal-en-kow-icz; c6837 kolejową Kal-en-kow-icz; 6421 w rejonie ..n-kow-icz; 6560; 9250 ..icz-n-ki
+5944	oraz	P	9235	6754 .., oraz wyjazdu z Warszawy, dlaczego; 6449 z dowództwem 6 armji oraz z ..; OCR 9285 pp.103,104 , oraz linji; 9235 przez rząd francuski, oraz dalsze losy
+1063	zie	P	9235	OCR 9243 pp.90,91 w jakim skład-zie; 9235 w pełnym skład-zie
+1977	dubn (cut ^4)	P	9250	OCR 9378/9379 akcja w rejonie Dubn(a); OCR 9359 pp.10,11 opuszczono Dubn(o), Styr bez zmian; 9250 rz. Dubn-a (Latgale)
+8032	wio	P	9237	6691 będą za-ła-t-wio-ne; 9237 w N wio-r-sta-ch
+9452	piątek	P	9237	c6845 w najbliższy piątek; 9237 piąt(^4)-ą dywizję
+9755	jar	P	9237	c6293 na wschód od Płoskirowa Jar-mo-lin-ce; OCR 9255 w rejonie ..jar-ki; 9237 od .. jar-(s)ka
+2883	przydział	P	9234	6678 donieść nazwiska, przydział .. oficerów niemieckich; c6805 przydział jeszcze nie ..; 9234 co do ..nia i przydział-u
+2348	ano	P	9235	6425 <1989>-ano w Mińsku; 6420 ..^4-ano tylko informacje; 9235 generała Bar-ano-w-ski; a mission headed by Baranowski reached the Far East from Poland in Feb 1920 (Łódź, Acta Univ. Lodz. Folia Hist.)
+3045	ant(y)	S	9236	9236 wspólnego ant-y-bolszewickiego frontu (forced by the split)
+0593	pełn	S	9235	9235 w pełn-y-m skład-zie; c6582 z pełn-em ..
+5328	oma	C	9236	9236 przy oma-wi-an-iu (omawianiu); ustana- also fits
+0189	obsadz|okupow	S	9234	9234 będą ..-ać Śląsk
+9274	śląsk	P	9234	c6837 Na Śląsk-u ..y trwają. Komisja koalicyjna ..; 9234 jakie wojska koalicyjne będą ..ać Śląsk
+3258	komender|kier	S	9234	9234 nazwisko komender-ując-ego
+9195	targow	C	9235	9235 misja ..a Targow-skiego (Józef Targowski, Polish commissioner in Siberia)
+0959	krasno	C	9237	9237 od Krasno-jar-(s)ka
+7926	otoczo	C	9237	9237 dywizję polską otoczo-n-ą
+3389	imie	P	9234	6395 kapitana [K]elly .. 7-go eskadry imie-nia Kościuszki; 9234 co do imie-nia i przydziału (rank itself uncertain: porucznika lub rotmistrza)
+6099	stacj	P	9237	7167 władze rumuńskie na stacj(i) granic(znej); 9237 na stacj(i) Ba-<1369>
+8450	eszelon	C	9237	9237 w <digit> eszelon-ach (the 5th Division moved in 57 echelons)
+1369	(station name)	C	9237	9237 na stacji Ba-<1369> (Bazaicha? the surrender was at Klukvennaya)
+9009	wysz	P	9250	6363 starać się .. a wysz-ła ze strony Rumunji; 9250 linja: rz. Dubna – Wysz-ki (operation Zima: right column to the Dubna near Wyszki)
+6230	ry	P	9250	OCR 9240 p.32 (margin 118) czte-ry tysięcy; 9250 od Me-ry-za
+4732	śmierci?	C	9234	9234 pogłoski o ..j <4732> i porucznika lub rotmistrza ..; 6395 <4732> kapitana [K]elly .. zwłoki po ekshumacji .. pochowano
+5772	(a digit; key: nr)	R	9237	key value nr (grade C) rejected: "z dnia [..]-go czerwca" (7032), "z [..] lipca" (6653), "na [..]0 tysięcy" (c6469): a single digit, not known which
+8509	·	K	9250	key grade C; fits here (generic ending after place names) and in the key's own places
+2267	·	K	9235 9250	key grade C; fits here (generic ending after Irkuck-) and in the key's own places
+3693	ować	K	9235	key grade C; fits here (za-[..] after a stem: zatelegrafować/zakomunikować) and in the key's own places
+9473	następując	K	9235	key grade C; fits here (następując-e) and in the key's own places
+6993	los	K	9235	key grade C; fits here (los-y (dalsze losy)) and in the key's own places
+9667	m	K	9235	key grade C; fits here (pełn-y-m skład-zie) and in the key's own places
+3846	an	K	9236	key grade C; fits here (om-a-wi-an-iu) and in the key's own places
+9869	go	K	9236	key grade C; fits here (wspólne-go) and in the key's own places
+8911	ona	K	9236	key grade C; fits here (do on(e)-go frontu) and in the key's own places
+4550	ę	K	9237	key grade C; fits here (dywizj-ę; t-ę wiadomość) and in the key's own places
+1114	cie	K	9237	key grade C; fits here (rezulta(^7)-cie) and in the key's own places
+8230	natychmiast	K	9237	key grade C; fits here (natychmiast donieść) and in the key's own places
+3779	j	K	9234	key grade C; fits here (adjectival ending -j, as in sowieck-ie-j, łotewsk-ie-j) and in the key's own places
