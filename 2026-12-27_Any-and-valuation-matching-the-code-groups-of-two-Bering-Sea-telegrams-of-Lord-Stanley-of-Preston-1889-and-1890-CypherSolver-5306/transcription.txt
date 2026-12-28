@@ -1,0 +1,8 @@
+# Library and Archives Canada, RG 7 G21, vol. 49, file 158 pt. 2b, reel T-201. Read on the scans, 27 Dec 2026.
+# Groups as written. No figure is marked doubtful here; see the paper, section 2, for faint figures.
+# D: Lord Stanley of Preston to Sir Julian Pauncefote, 24 February 1890, image 619
+D 306774 473557 858955 756050 291849 824681 428230 963544
+# E: Lord Stanley of Preston to H. G. Edwardes, 12 March 1889, image 436
+E 306752 664539 557576 315766 376147 551579 899779 572966 376112 276313 631855 522836 872384 552933 218317 822689 415027 123923 417162 651382 218346 560891
+# C: Pauncefote to the Governor General, 22 February 1890, image 616. Fifth figure overwritten.
+C 3523?0 421512 466256 686709 652914 101286 435463 457257 309629 661607 541214 103310 736314 204541 251712 532056

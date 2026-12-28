@@ -1,0 +1,46 @@
+wire	unit	group	proposed_sense	basis
+D	1	3067	Your telegram	anchor
+D	2	7447	(three groups for: [of] Saturday, [the] Canadian)	open
+D	3	3557	as unit 2	open
+D	4	8589	as unit 2	open
+D	5	5575	Minister	anchor
+D	6	6050	[of] Fisheries	position
+D	7	2918	who	position
+D	8	4982	leaves	position
+D	9	4681	today	anchor
+D	10	4282	should	position
+D	11	3096	arrive	anchor
+D	12	3544	[in Washington] tomorrow	position
+E	1	3067	Your telegram	anchor
+E	2	5266	8th March, or March 8th (two groups)	block
+E	3	4539	as unit 2	block
+E	4	5575	Minister	anchor
+E	5	7631	of Marine does not think that (two groups)	block
+E	6	5766	as unit 5	block
+E	7	3761	any	repeat
+E	8	4755	interference just now would be (four groups)	block
+E	9	1579	as unit 8	block
+E	10	8997	as unit 8	block
+E	11	7957	as unit 8	block
+E	12	2966	of	anchor
+E	13	3761	any	repeat
+E	14	1227	value	position
+E	15	6313	owner(s)	anchor
+E	16	6318		open
+E	17	5552	vessel	anchor
+E	18	2836	s (plural)	anchor
+E	19	8723	will not	position
+E	20	8455	bond	anchor
+E	21	2933	at present	position
+E	22	2183	valuation	repeat
+E	23	1782	and	position
+E	24	2689	late	position
+E	25	4150	Government	anchor
+E	26	2712	refused request for re- (five groups, probably not all of them these words)	block
+E	27	3923	as unit 26	block
+E	28	4171	as unit 26	block
+E	29	6265	as unit 26	block
+E	30	1382	as unit 26	block
+E	31	2183	valuation	repeat
+E	32	4656		open
+E	33	0891		open

@@ -1,0 +1,12 @@
+D figures 48 groups of four 12 repeated inside: {}
+E figures 132 groups of four 33 repeated inside: {'3761': [7, 13], '2183': [22, 31]}
+C figures 96 groups of four 24 repeated inside: {'1410': [8, 17]}
+shared D/E: ['3067', '5575']  shared D/C: ['3096']
+1607 in D: False  2966 in D: False
+D {'anchor': 4, 'open': 3, 'position': 5}
+E {'anchor': 8, 'block': 13, 'repeat': 4, 'position': 5, 'open': 3}
+typed words 38 said more than once: {'of': 4, 'not': 2, 'any': 2, 'valuation': 2}
+draft words 39 said more than once: {'of': 3, 'not': 2, 'at': 2, 'present': 2, 'appraisement': 2}
+chance fit, words ('any', 'valuation') : 896 of 89700 = 1.0%
+chance fit, words ('any', 'valuation', 'not') : 2128 of 89700 = 2.4%
+same by simulation (200000 draws): 2.4%
