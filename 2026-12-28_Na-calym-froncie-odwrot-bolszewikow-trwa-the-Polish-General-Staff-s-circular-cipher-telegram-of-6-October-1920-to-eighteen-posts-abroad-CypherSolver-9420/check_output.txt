@@ -1,0 +1,11 @@
+Kod St I, telegram of 6 Oct 1920: recount at /home/claude/cs/targets/kodst1920
+
+== 9420 (part 3, PDF 51, to Paris, London, Rome, Vienna and 14 other posts abroad, 6 Oct 1920)
+   fit.py: order 3718945062 = stated, margin 190.1, 288.2 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 90; 2000 random orders max 32, reaching real 0
+   units 125: key 90 (72.0%), +others 106 (84.8%), +new = read 114 (91.2%); conjecture 0, open 11
+   words 68: read 57 (83.8%), from the key alone 39
+   na cał front odwrót bolszewik+ów trwa . pod (2nd unit) or+an+ami lit+win+i <..> <..>+owa+li nasze <..> . zgodnie z wniosek (^5 wnios)+^5 <..> komisj+i Lig narod+ów nakaz+ano wstrzym+anie krok+ów wojenn+ch na fr+on+cie li+te+w+sk – (separator, dash/colon) od granic+y prusk+iej do <..>+^4 <..>+li+szef+^3+k . na konferencj+i w Ryg+· <..>+ono : wobec osiągnięt+<..>+ego porozumieni+a w <..>+ch zasadnicz+ych , <..> rozejm do dnia <..> październik+a . attaché+s wojsko+wi winn+i zan+ie+cha+ć akcj+i form+owa+nia oddział+ów ochotnicz+ych dla armj polskiej gdyż naogół obecn+a wy+klucz+a t+ę potrzeb+ę
+
+ALL: units 125: key 90 (72.0%), +others 106 (84.8%), read 114 (91.2%); conjecture 0, open 11
+ALL: words 68: read 57 (83.8%), from the key alone 39

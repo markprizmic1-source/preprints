@@ -1,0 +1,8 @@
+# A Polish General Staff circular telegram of 6 October 1920 in Kod St I, transcribed from the official WBH scan of CAW-WBH I.301.8.640 part 3 (PDF page 51).
+# Read by eye from contrast-enhanced crops and checked against an independent machine reading (tesseract); every disagreement was settled on the image.
+# Group count and first and last groups agree with CypherSolver research/hunt_2026-12-22/wbh_b/held.json.
+# The first group is the indicator. Five-digit groups: the rest are joined and cut into four-figure code units (kodst1920b NOTES).
+# "words": the number of code units in each word of the reading, in order.
+[9420 | part 3, PDF 51 | 3718945062 | Paris, London, Rome, Vienna and 14 other posts abroad | 6 Oct 1920 | dispatch 45983, Sz. No. 45834/II; one group struck out on the sheet before 65617 and not read]
+50722 55721 74118 20553 48564 28272 75101 48031 09605 99051 96880 05147 47223 88966 95563 86964 42711 33360 13026 72269 37441 93479 31718 83972 71432 23211 30613 17905 39575 48115 83921 84808 06869 51138 16394 09923 15903 53297 70464 81239 78098 91578 42709 26751 30645 89574 68647 89590 34633 41602 87310 45342 38169 09768 57288 57834 41948 68526 52164 90752 49036 56617 08962 35167 36385 13913 54429 67540 69206 47593 00361 93392 79652 54738 58239 05768 04228 47791 74268 39203 39913 34925 83074 43149 43682 75287 17071 19218 48856 29677 65617 84965 85585 98272 90575 04927 30178 65885 83152 47722 04460
+words: 1 1 1 1 2 1 1 1 3 3 1 3 1 1 1 1 1 2 1 2 1 2 2 2 2 2 1 3 4 1 1 2 2 1 2 5 1 1 2 1 2 2 1 1 3 2 1 2 2 1 1 1 1 1 1 2 1 2 2 2 4 2 3 2 2 1 1 1 1 1 2 3 2 2

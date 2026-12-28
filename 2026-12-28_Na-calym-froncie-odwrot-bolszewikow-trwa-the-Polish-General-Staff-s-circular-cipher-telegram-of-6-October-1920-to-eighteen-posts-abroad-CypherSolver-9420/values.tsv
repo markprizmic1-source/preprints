@@ -1,0 +1,28 @@
+# Kod St I code units (frame numbering of CypherSolver targets/kodst1920) used in this telegram beyond the grade A/B entries of targets/kodst1920/key.tsv.
+# tier P = value published earlier (others' papers or the author's companion papers; source named) that fits here; N = new here, with two or more independent places;
+# C = conjecture: not counted as read. A row here overrides the key. [] in the evidence is the unit. a/b = CypherSolver kodst1920/kodst1920b texts; f = CypherSolver audit fits.tsv rows; "sheet" = the author's unpublished readings of other sheets of I.301.8.640.
+unit	value	tier	source / evidence
+0419	osiągnięt	P	companion paper 9285
+0997	wniosek (^5 wnios)	P	companion paper 9241; companion paper, Kod St I batch 3
+1817	narod	P	companion paper 9362; companion paper, Kod St I batch 14
+1820	– (separator, dash/colon)	P	companion paper 6832; companion paper 9241; companion paper 9275; companion paper 9285; companion paper 9390; companion paper 9395
+2348	ano	P	companion paper 9234; companion paper 9263
+2534	or	P	companion paper 9390
+2546	polskiej	P	companion paper 9241; companion paper 9367
+3215	prusk	P	"Militpologne" paper, 10.5281/zenodo.25731557
+3873	pod (2nd unit)	P	companion paper 9241; companion paper 9248; companion paper 9417; companion paper 9427; companion paper, Kod St I batch 3; companion paper, Kod St I batch 7
+5652	ch	P	companion paper 9241; companion paper 9263; companion paper 9285; companion paper 9383; companion paper 9390; companion paper 9395; companion paper 9405; companion paper 9417; companion paper 9427; companion paper, Kod St I batch 12
+6640	Ryg	P	"Militpologne" paper, 10.5281/zenodo.25731557
+7668	komisj	P	companion paper 9238; companion paper 9263; companion paper, Kod St I batch 2
+7827	ch	P	companion paper 9241; companion paper 9248; companion paper 9263; companion paper 9285; companion paper 9363; companion paper 9383; companion paper 9390; companion paper 9395; companion paper 9405; companion paper 9417; companion paper 9427; companion paper, Kod St I batch 12
+7870	nakaz	P	companion paper 9358; companion paper 9367; companion paper, Kod St I batch 13; companion paper, Kod St I batch 17
+8561	form	P	"Militpologne" paper, 10.5281/zenodo.25731557
+8921	cha	P	companion paper 9369
+1388	zan	N	key C "zań"; this telegram "[]iechać akcji formowania"; a6324 "w sprawie zwi-ą-[]-ej"; a6258 "naddniepr[]skich ukraińców"
+2108	wy	N	this telegram "obecna .. [][klucz]a"; a6289 "który []..śmy"; sheet 8994 "Lit[] Środkowej" (not used by the first chat)
+3706	klucz	N	this telegram "wy[]a tę potrzebę"; b6810 "nie wy[]..ej konn(icy)"
+5967	sk	N	this telegram "na froncie litew[]..., od granicy"; a6682 "o ... w łotew[]"; sheet 8991 "poruczniku łotew[]"
+7091	winn	N	this telegram "attachés wojskowi []i zaniechać"; b7059 "szczegóły natomiast []y być opracowane"; a6684 "poczta []a uwzględnić"; a7162 "karabiny maszynowe []y być"
+7981	Lig	N	this telegram "zgodnie z wnioskiem .. komisji []i Narodów"; sheet 8986 "komisja [] Narod(ów)"; sheet 9458 "decyzji []i Narodów w sprawie okupacji Wileńszczyzny"; sheet 9465 "na konferencji []i Narodów przyznano Polsce mandat"
+5641	ono	N	sheet 9376 "zarządz[]"; b6413 "udziel[] .. franków"; this telegram "w Rydze [7296][]:" (..ono)
+9677	anie	N	this telegram "nakazano wstrzym[] kroków wojennych"; f9268 "marszałka Focha mniem[], że Polsce"
