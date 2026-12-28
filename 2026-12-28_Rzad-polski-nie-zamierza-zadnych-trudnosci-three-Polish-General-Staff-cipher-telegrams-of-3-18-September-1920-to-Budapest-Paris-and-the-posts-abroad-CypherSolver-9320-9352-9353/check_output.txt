@@ -1,0 +1,22 @@
+Kod St I, three telegrams: recount at /home/claude/cs/targets/kodst1920
+
+== 9352 (CAW-WBH I.301.8.640/6 p. 123, to military attaché, Budapest, 3 Sep 1920)
+   segment 1, groups 1-end, 36 units: fit.py order 8346719052 = stated, margin 37.2, 47.0 above best shuffle: passes the acceptance rule; key A/B hits 24, 2000 random orders max 12, reaching real 0
+   units 36: key 24 (66.7%), +published 30 (83.3%), +new = read 30 (83.3%); conjecture 1, open 5
+   words 18: read 12 (66.7%), from the key alone 9
+   na tamt. nr 5+29 z 31 (key: 15, C)+<..> należ ul+in+ca od+staw+ić pociąg+iem " <..>+^4+1 do <..>+y <..>+^4 b . w . w <..>+ie <..>+y so+bie+ski
+
+== 9353 (CAW-WBH I.301.8.640/6 p. 125, to Polish military mission, Paris, 4 Sep 1920)
+   segment 1, groups 1-end, 35 units: fit.py order 7289053416 = stated, margin 53.1, 59.6 above best shuffle: passes the acceptance rule; key A/B hits 24, 2000 random orders max 13, reaching real 0
+   units 35: key 24 (68.6%), +published 29 (82.9%), +new = read 29 (82.9%); conjecture 1, open 5
+   words 24: read 18 (75.0%), from the key alone 14
+   Niemcy zwróc+ił+y się z prośb+ą o <..> prze+transport+owa+nia przez <..> bolszewik+ów z <..> do <..> i niemiec . rząd polsk nie <..> ża+dn+ych trudność+i <..>
+
+== 9320 (CAW-WBH I.301.8.640/7 pp. 47-48, to circular (General Borowski, Gdańsk), 18 Sep 1920)
+   segment 1, groups 1-end, 56 units: fit.py order 9714832056 = stated, margin 60.5, 75.2 above best shuffle: passes the acceptance rule; key A/B hits 33, 2000 random orders max 17, reaching real 0
+   units 56: key 33 (58.9%), +published 46 (82.1%), +new = read 46 (82.1%); conjecture 0, open 10
+   words 33: read 23 (69.7%), from the key alone 14
+   armja ukraiń+<..> zaję+ła <..>+e – jazd+^3+ło+wiec , <..> . oddziały nasze <..> <..> się do linji <..> - <..> - <..> . w Łuck <..> wziąć+^3+ęli+<..>+my duż+ą zdoby+cz . bolszewicy bez rezultat+u atak+ją Kobryń wzmożon nasza delegacja przyjechał+a do Ryg ·
+
+ALL: units 127: key 81 (63.8%), +published 105 (82.7%), read 105 (82.7%); conjecture 2, open 20
+ALL: words 75: read 53 (70.7%), from the key alone 37
