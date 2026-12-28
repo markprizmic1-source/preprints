@@ -1,0 +1,167 @@
+Kod St I, fourteen telegrams of September 1920: recount at cyphersolver/targets/kodst1920 (commit e4a8eb43)
+
+== 9293 (part 7, PDF 2,5, to Borowski, Gdansk, 7 Sep 1920; 40730 / Sz 40260/II; indicator 50567)
+   fit.py: order 7602598341 = stated, margin 126.7, 164.8 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 60; 2000 random orders max 23, reaching real 0
+   units 73: key 60 (82.2%), +others 68 (93.2%), +new = read 70 (95.9%); conjecture 0, open 3
+   words 37: read 34 (91.9%), from the key alone 26
+   wzdłuż dniestr+u , <..> · i bug+u pomyśln+e wal+ki lokaln+e trwa+ją . na zachód od Hrubieszów · bolszewicy rozpo+^5+cz+ę+li akcj+ę zaczepn+ą , nasza kontratak+^5+akcja w toku . w <..> litewsk+em/im rozbi+liś+my bolszewik+ów , bior+jąc <..> jeńców i zdoby+cz . lit+wi+ni nadal atak+ją nas duż+iej+szym+^4+i sił+mi
+
+== 9294 (part 7, PDF 3,4, to Borowski, Gdansk, 7 Sep 1920; 40743 / Sz 40261/II; indicator 50923)
+   fit.py: order 7602598341 = stated, margin 133.6, 217.1 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 66; 2000 random orders max 26, reaching real 0
+   units 87: key 66 (75.9%), +others 74 (85.1%), +new = read 82 (94.3%); conjecture 2, open 3
+   words 48: read 43 (89.6%), from the key alone 30
+   <..>+a <..> ofensyw+na bud+ie+n+neg+o <..>+kwi+do+wa+na . bu . wycof+^7+e się w za+cię+tych wal+ka+ch przez Hrubieszów na wschód . na północy wojsk nasze otrzymał+y rozkaz obserw+owa+nia wojsk litewsk+ich i <..>+an+ia krwaw+ych star+ć z lit+wina+mi , wycof+c się n <..> linj+ę August(ów) - Suwałk , delegacja pokoj+owa wróci+ła do warszaw+i wyjeżdża w koń+u tygodni+a do Ryg
+
+== 9295 (part 7, PDF 6,7, to Borowski, Gdansk, 7 Sep 1920 (header huit); 40761 / Sz 40265/II; indicator 50247)
+   fit.py: order 6329480157 = stated, margin 89.9, 121.4 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 40; 2000 random orders max 16, reaching real 0
+   units 55: key 39 (70.9%), +others 48 (87.3%), +new = read 53 (96.4%); conjecture 1, open 1
+   words 27: read 25 (92.6%), from the key alone 14
+   na linji Suwałk - August(ów) odrzuc+ono atak+ją+ce oddziały litewsk+ie . w r+ej+jon+ie <..>+a w pomyśln+ych walka+ch w+<..>+liś+my 500 jeńców . bud+ie+n+ny , poniós+ł+szy ciężk+ie strat+y cof się za bug . zaję+li+liś+my Hrubieszów
+
+== 9296.1 (part 7, PDF 8, to Paris (Morstin), London, Washington, Stockholm, Riga, Helsinki, 8 Sep 1920; 40763 / Sz 40266/II; indicator 50830)
+   fit.py: order 6329480157 = stated, margin 157.9, 223.3 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 70; 2000 random orders max 25, reaching real 0
+   units 95: key 70 (73.7%), +others 81 (85.3%), +new = read 88 (92.6%); conjecture 3, open 4
+   words 48: read 41 (85.4%), from the key alone 25
+   naczdow poleca zająć na <..> następując+e stanowisk+o w spraw+ie litewsk+iej : 1 ) granic+ę polsk+^5+o - litewsk+ą w Suwałk+^5 <..>+^5 <..>+^3+e przyj+ę+ła rada najwyższ+a 8 grudnia 19+19 . lit+win…+^4 przekracza+ją zbro+j+nie , są więc stron+ą zacz+e+pn+ą . 2 ) li . ch+c+ą sił <..>+ić pol+ść+e uzna+nie traktat litew+sko - bolszewick+iego <..>+ego z praw+ami polsk . <..>+i cu+la <..>
+
+== 9296.2 (part 7, PDF 8, to Paris (Morstin), London, Washington, Stockholm, Riga, Helsinki, 8 Sep 1920; 40763 / Sz 40266/II; no indicator)
+   fit.py: order 0813946527 = stated, margin 147.7, 221.9 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 63; 2000 random orders max 25, reaching real 0
+   units 81: key 63 (77.8%), +others 75 (92.6%), +new = read 80 (98.8%); conjecture 1, open 0
+   words 46: read 45 (97.8%), from the key alone 31
+   3 ) teren przyznan+y litw · przez bolszewik+ów nie <..> być teren+em działa+n wojenn+ch . bolszewicy trzyma+ją tam jeszcze ważn+e punkt+y jak grodno , lid+i rozpo+^5+rząd+zają linj+ją wiln - Grod+no dla operac+i przeciw polsc bez protest+u ze stron+y li . . 4 ) owy+m teren stwierdz+e jest współ+działa+nie rzekomo neutraln+ych li+skiej z bolszewicy · . me+tu+s
+
+== 9296.3 (part 7, PDF 8, to Paris (Morstin), London, Washington, Stockholm, Riga, Helsinki, 8 Sep 1920; 40763 / Sz 40266/II; no indicator)
+   fit.py: order 5632910487 = stated, margin 172.2, 247.6 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 69; 2000 random orders max 28, reaching real 0
+   units 112: key 68 (60.7%), +others 89 (79.5%), +new = read 97 (86.6%); conjecture 6, open 9
+   words 63: read 48 (76.2%), from the key alone 28
+   5 ) rząd litewsk+i <..>+szy z <..>+sa+j przez niemc+ów <..>+^4+by nie reprezent+uje prawdziw+ej opinj+ji narod litew+ski , <..>+y do sejmu przeprowadz+e w sposób ter+y+styczn+y . ogól lit+ski <..> porozumieni+a z polsc , w wojsk+u lit wyraź-+^4+ź+na <..> do wal+i z pol . żołnierz+e <..>+ją się <..> <..>+ie . Pol · w stosunk+u do litw trzyma się <..>+i <..>+^4+jo+w+j <..>+o obu <..> w myśl+^4 odezw+^5+y naczelne+go <..> z kwietni · 19+19 . pu+me+<..>
+
+== 9296.4 (part 7, PDF 8, to Paris (Morstin), London, Washington, Stockholm, Riga, Helsinki, 8 Sep 1920; 40763 / Sz 40266/II; no indicator)
+   fit.py: order 8312569074 = stated, margin 139.7, 200.8 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 56; 2000 random orders max 20, reaching real 0
+   units 77: key 56 (72.7%), +others 68 (88.3%), +new = read 73 (94.8%); conjecture 4, open 0
+   words 41: read 37 (90.2%), from the key alone 21
+   6 ) polsc w raz+ie zmusza+en+ia je+j do wojny prowadz+ić ją będzie tylko z obecn+y+m rządem litewsk+im , <..>+iem niemc+ów . praw+a narod litew+ski przez pol+s+kę pozosta+n+ą u+<..>+an . 7 ) do+nie+ść jakie <..>+y wywoła+^5+uje rzecz+one stanowisk+o polsk . 8 ) stara+ć się te <..>+y rozwi+^5+nąć w pras
+
+== 9297 (part 7, PDF 13,14,15, to Borowski, Gdansk, 10 Sep 1920; 41525 / Sz 40294/II; indicator 50632)
+   fit.py: order 2804361759 = stated, margin 176.2, 265.3 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 75; 2000 random orders max 27, reaching real 0
+   units 102: key 75 (73.5%), +others 87 (85.3%), +new = read 92 (90.2%); conjecture 3, open 7
+   words 53: read 44 (83.0%), from the key alone 33
+   na południu : pomyśln+e wal+ki lokaln+e na dniestr+ze i na wschód od Lwów . w centrum : <..>+e wypad+y na <..>+ryt+y i <..>+in+kę . n+a północy : zdoby+liś+my kr+in+ki i ku+<..>+<..> . w powyższ+ych akcja+ch wziąć+^3+ie+li+liś+my <..> jeńców 2 <..>+^6+i i <..> zdoby+cz . szyfr ze znak+iem 50 jest szy+fr+em ogólny+^5+y+m , druga i posiada+ny specjal+ny+m . do naczdow · używać <..> <..>+l+neg+o
+
+== 9298 (part 7, PDF 17,18,19,20,21, to common text, all posts, 12 Sep 1920; 41231 / Sz 40300/II; indicator 50962)
+   fit.py: order 6490215387 = stated, margin 45.8, 66.1 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 26; 2000 random orders max 11, reaching real 0
+   units 35: key 25 (71.4%), +others 32 (91.4%), +new = read 33 (94.3%); conjecture 2, open 0
+   words 18: read 16 (88.9%), from the key alone 9
+   w r+ej+jon+ie <..>+ry+t odpar+liś+my siln+e ataki bolszewick+ie bior+jąc 6 automobil+i pancern+ych i <..> kulomiot+ów . na reszt+^4+cie front+u spokój
+
+== 9298R (part 7, PDF 17, to added for Riga (the first 41 units also for Reval, p. 19), ; first group = placeholder, no indicator; no indicator)
+   fit.py: order 6490215387 = stated, margin 190.6, 310.5 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 78; 2000 random orders max 33, reaching real 0
+   units 101: key 77 (76.2%), +others 93 (92.1%), +new = read 95 (94.1%); conjecture 2, open 4
+   words 54: read 48 (88.9%), from the key alone 36
+   . wy+stara+ć się od sztab+u o tekst+y szyfrowan+ej korespond+en+c+ji dotychczas <..> bolszewicy+^9+kie+j <..>+i z moskw . do+nie+ść kiedy <..>+e szyfrogram+ów mog+ą być przysłan+e około 14 września wyjeżdża delegacja pokoj+owa , z wojskowych : 1 generał 3 oficerów sztab+ow+ch 10 <..>+szy+ch 30 żołnierz+y ; z nim+i 4 samochod+y . za+łatw+ić spraw+ę po+<..>+^7+en+ia i za+prowiant+owa+nia . do+nie+ść czy au+to z gdańsk+a już <..>
+
+== 9298S (part 7, PDF 18, to added for Sevastopol (Michalski), ; first group = placeholder; no indicator)
+   fit.py: order 6490215387 = stated, margin 27.1, 37.2 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 14; 2000 random orders max 10, reaching real 0
+   units 23: key 14 (60.9%), +others 20 (87.0%), +new = read 23 (100.0%); conjecture 0, open 0
+   words 10: read 10 (100.0%), from the key alone 4
+   . oczekiwa(nie)+^5+uje+my inform+i o położen+iu . generał mach+row nie otrzymuj(ą)+^8+e żaden+^3+ny+ch depesz
+
+== 9299 (part 7, PDF 22,23, to Borowski, Gdansk, and other posts, 14 Sep 1920; 41258 / Sz 41725/II; indicator 50727)
+   fit.py: order 1583029764 = stated, margin 96.0, 132.6 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 46; 2000 random orders max 17, reaching real 0
+   units 61: key 45 (73.8%), +others 57 (93.4%), +new = read 58 (95.1%); conjecture 2, open 1
+   words 31: read 28 (90.3%), from the key alone 17
+   oddziały nasze zdoby+ły kry+st+y+no+pol - us+ci+łu+g - <..>+ów - Kobryń . w wal+ka+ch w rej+^3+jon+ie <..> wziąć+^3+ęli+s+my 600 jeńców 2 baterj+e i 26 kulomiot+ów . na reszt+^4+cie front+u spokój . <..> wyjeżdża nasza delegacja pokoj+owa do Ryg
+
+== 9301 (part 7, PDF 55,56, to Borowski, Gdansk, and other posts, 20 Sep 1920; 43231 / Sz 43024/II; indicator 50323)
+   fit.py: order 4071265983 = stated, margin 77.4, 112.9 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 41; 2000 random orders max 17, reaching real 0
+   units 60: key 41 (68.3%), +others 50 (83.3%), +new = read 55 (91.7%); conjecture 1, open 4
+   words 32: read 27 (84.4%), from the key alone 15
+   zają+wszy Brod(y/ów) , berezyn+^4+<..>+cz+ko , s+<..>+ę , opanow+uje+my Stochód . nasze oddziały stoj+ą pod Zborów i załoga+^4+ź+ce . armja ukraiń+ka <..> <..> się na wschód przekroczył+a seret i o+<..>+uje linj+ę zbrucz . na res+z+cie front+u bez zmian ia+n
+
+== 9302 (part 7, PDF 57, to Bucharest, 20 Sep 1920; 42980 / Sz 43025/II; indicator 56288)
+   fit.py: order 6274503981 = stated, margin 65.7, 103.0 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 29; 2000 random orders max 14, reaching real 0
+   units 42: key 29 (69.0%), +others 35 (83.3%), +new = read 39 (92.9%); conjecture 1, open 2
+   words 26: read 23 (88.5%), from the key alone 17
+   z dnia 10 września nr 19+0+7 . należy nadal <..> się dyrekt+ywa+mi wysłan+emi w depesz+y z 13 bm za nr+em <..>+25+9 / 2 . kapitan <..>+skie+go na krym nie wysy+ła+ć
+
+== 9303 (part 7, PDF 59,60, to Borowski, Gdansk, and other posts, 21 Sep 1920; 43249 / Sz 43029/II; indicator 50366)
+   fit.py: order 3752049816 = stated, margin 81.1, 118.4 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 47; 2000 random orders max 18, reaching real 0
+   units 61: key 45 (73.8%), +others 52 (85.2%), +new = read 55 (90.2%); conjecture 3, open 3
+   words 30: read 24 (80.0%), from the key alone 16
+   wobec nie+<..>+an+ia przez lit+win+ów linji demarkacyjn+ej fo+cha zosta+ły przerw-+n rokow+an+ia z lit+wina+mi w <..> · grup(a) bolszewik+ów na północ+y wsk+<..> na p+la+now+n+ą <..> ofensyw+ę . zaję+liś+my Zborów , złoż+ce , Dubn(o) , <..>+wa+n oraz <..>
+
+== 9304 (part 7, PDF 72, to London, 21 Sep 1920; 40521 / Sz 43051/II; indicator 47865)
+   fit.py: order 6917845320 = stated, margin 43.1, 65.1 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 26; 2000 random orders max 11, reaching real 0
+   units 30: key 26 (86.7%), +others 27 (90.0%), +new = read 28 (93.3%); conjecture 1, open 1
+   words 18: read 16 (88.9%), from the key alone 14
+   na nr 20+19 . naczdow , <..> znaczne koszt+a i obecn+ą sytuac+ę wojenn+ą , oddział ochotnicz+y kapitan+a v+is+e <..> nie zezwal(a)
+
+== 9306 (part 7, PDF 79,80, to Borowski, Gdansk, and other posts, 23 Sep 1920; 43066 / Sz 43066/II; indicator 50855)
+   fit.py: order 7083196542 = stated, margin 29.5, 28.0 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 16; 2000 random orders max 10, reaching real 0
+   units 23: key 16 (69.6%), +others 19 (82.6%), +new = read 22 (95.7%); conjecture 1, open 0
+   words 17: read 16 (94.1%), from the key alone 12
+   w szyfrogram+ie nr <..>+21+9 z 19 września przed de+szyfrowan+iem zmien+ić 7 na 0 a 0 na 7
+
+== 9314.1 (part 7, PDF 82,83,84, to Borowski, Gdansk, and other posts, 24 Sep 1920; 44014 / Sz 43069/II; indicator 50663)
+   fit.py: order 2901657438 = stated, margin 155.5, 253.0 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 75; 2000 random orders max 27, reaching real 0
+   units 101: key 74 (73.3%), +others 91 (90.1%), +new = read 93 (92.1%); conjecture 7, open 1
+   words 46: read 39 (84.8%), from the key alone 25
+   <..>+e zach+owania się lit+wi+n+ów , siln+e ostrzeliw+anie naszych placówk+^6+ek oraz stwierdz+e współ+działa+nie z bolszewik+ami <..> mi+mo ciąg+ły+ch zapewn+^6+ie+n neutraln+ości – <..>+ił+o by do kontratak+^5+akcj+ji . zaję+liś+my Sejny - <..>+ci+ow+<..> – bior+jąc 1 tysięcy jeńców , 26 karabin . maszyn . i 3 baterj+e , jeńc+y <..>+ą że lit+win+i <..> rozpo+^5+cz+ąć dziś <..>+ę przeciw nam(i) . in+d+ustal+^3+r+ia
+
+== 9314.2 (part 7, PDF 82,83,84, to Borowski, Gdansk, and other posts, 24 Sep 1920; 44014 / Sz 43069/II; no indicator)
+   fit.py: order 3718945062 = stated, margin 206.3, 315.0 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 75; 2000 random orders max 30, reaching real 0
+   units 112: key 74 (66.1%), +others 93 (83.0%), +new = read 102 (91.1%); conjecture 5, open 5
+   words 61: read 51 (83.6%), from the key alone 28
+   armja ukraiń+ka przekroczył+a zbrucz i osiąg+ę+ła Kamieniec - gródek 19 <..> . na północ od te+go r+ej+jon+u <..> do <..> · <..>+^9+my teren z rozbit+kow bolszewick+ich . w ostatni+ch 10 dnia+ch wziąć+^3+ę+ła 3+-go armja : <..> jeńców <..> dział <..> k+.+m+. 12 parowoz+ów 15+00 wagonów z ni+ch 12+0 z materia+<..> wojenn+m , 13 a+u+t , <..> <..> armja rozbi+ła 4 dywizj+e sowiec+skie , lecz zdoby+cz je+j jeszcze nie+prze+licz+ona , pu+l+v+in+u+s
+
+== 9314.3 (part 7, PDF 82,83,84, to Borowski, Gdansk, and other posts, 24 Sep 1920; 44014 / Sz 43069/II; no indicator)
+   fit.py: order 5139206748 = stated, margin 113.0, 240.8 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 75; 2000 random orders max 27, reaching real 0
+   units 101: key 73 (72.3%), +others 93 (92.1%), +new = read 96 (95.0%); conjecture 2, open 3
+   words 44: read 39 (88.6%), from the key alone 23
+   na mu+cha+w+cu w r+ej+onie+^4 <..>+etów+i+ce zacięt+e wal+ki pomyśln+e dla nas . cz+te+r+<..>+to+krotn+e ataki 5 dywizj+i nieprzyjacielski+ch odparto z olbrz+y+mi+em+i dla ni+ch stra+tam+i . wziąć+^3+ę+liś+my <..>+00 jeńców i duż+ą zdoby+cz . w r+ej+onie+^4 ode+l+ka - ku+ź+ni+ca - nowy dwó(ch) odpar+liś+my siln+e ataki . instrukc+ja w komunikat+cie inform+yjny+m nr <..> jest ściśl+<..>+ą
+
+== 9315 (part 7, PDF 85,86,87, to Borowski, Gdansk, and other posts, 25 Sep 1920; 44045 / Sz 43082/II; indicator 50844)
+   fit.py: order 5436729180 = stated, margin 148.8, 224.5 above best shuffle: passes the acceptance rule
+   key A/B hits: real order 77; 2000 random orders max 30, reaching real 0
+   units 100: key 76 (76.0%), +others 90 (90.0%), +new = read 93 (93.0%); conjecture 1, open 6
+   words 42: read 35 (83.3%), from the key alone 20
+   na mu+cha+w+cu siln+e wal+ki . linja rzeki część+o+w+o przez nas s+fors+owa+na . pod <..>+iem rozbi+liś+my <..>+-go korpus sowiec+ską bior+jąc <..> jeńców i <..> karabin . maszyn . zaję+liś…+^3+my kuźnic , w r+ej+onie+^4 <..>+etów+i+ce - gdyż+k+szy+ce odpar+liś+my dalsze siln+e ataki . zaję+l+is+my ode+l+s+k , stoj+<..> pod fortyfik+^5 grodno · . za+ę+l+is+my druga+^3+skie+nik+i <..>
+
+Per telegram (all parts and copies):
+   9293: units 73, key 60, others 8, new 2, read 70 (95.9%), conjecture 0, open 3; words 34/37 (91.9%)
+   9294: units 87, key 66, others 8, new 8, read 82 (94.3%), conjecture 2, open 3; words 43/48 (89.6%)
+   9295: units 55, key 39, others 9, new 5, read 53 (96.4%), conjecture 1, open 1; words 25/27 (92.6%)
+   9296: units 365, key 257, others 56, new 25, read 338 (92.6%), conjecture 14, open 13; words 171/198 (86.4%)
+   9297: units 102, key 75, others 12, new 5, read 92 (90.2%), conjecture 3, open 7; words 44/53 (83.0%)
+   9298: units 159, key 116, others 29, new 6, read 151 (95.0%), conjecture 4, open 4; words 74/82 (90.2%)
+   9299: units 61, key 45, others 12, new 1, read 58 (95.1%), conjecture 2, open 1; words 28/31 (90.3%)
+   9301: units 60, key 41, others 9, new 5, read 55 (91.7%), conjecture 1, open 4; words 27/32 (84.4%)
+   9302: units 42, key 29, others 6, new 4, read 39 (92.9%), conjecture 1, open 2; words 23/26 (88.5%)
+   9303: units 61, key 45, others 7, new 3, read 55 (90.2%), conjecture 3, open 3; words 24/30 (80.0%)
+   9304: units 30, key 26, others 1, new 1, read 28 (93.3%), conjecture 1, open 1; words 16/18 (88.9%)
+   9306: units 23, key 16, others 3, new 3, read 22 (95.7%), conjecture 1, open 0; words 16/17 (94.1%)
+   9314: units 314, key 221, others 56, new 14, read 291 (92.7%), conjecture 14, open 9; words 129/151 (85.4%)
+   9315: units 100, key 76, others 14, new 3, read 93 (93.0%), conjecture 1, open 6; words 35/42 (83.3%)
+
+ALL: units 1532: key 1112 (72.6%), +others 1342 (87.6%), read 1427 (93.1%); conjecture 48, open 57
+ALL: words 792: read 689 (87.0%), from the key alone 444
