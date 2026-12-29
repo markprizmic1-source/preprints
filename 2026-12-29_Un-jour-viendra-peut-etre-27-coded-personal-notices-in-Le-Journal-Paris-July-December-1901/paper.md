@@ -3,7 +3,7 @@ title: "\"Un jour viendra peut-être\": 27 coded personal notices in *Le Journal
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v1, 29 December 2026
+  Working paper v2, 29 December 2026
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -17,9 +17,9 @@ header-includes: |
 
 # Abstract
 
-The Paris daily *Le Journal* printed private messages in its "Petite correspondance" column, many of them in simple ciphers. This paper gives readings of 27 coded notices from the second half of 1901 that I have not found in any earlier list. In each of them at least 90% of the coded words are read: 684 of 700 words in all (97.7%).
+The Paris daily *Le Journal* printed private messages in its "Petite correspondance" column, many of them in simple ciphers. This paper gives readings of 27 coded notices from the second half of 1901 that I have not found in any earlier list. In each of them at least 90% of the coded words are read: 686 of 701 words in all (97.9%).
 
-**The readings come from the machine-scanned text of the newspaper, not from the page images.** That text has many errors. Applying each key to it with no repair at all gives 556 of the 700 words letter for letter (79.4%). The other 128 words read rest on a repair of the scan text, chosen from the key, the sense, and other notices by the same writer. The data file lists every one of them. A check of all 27 against the page images is planned for version 2, and single words may change.
+**The readings come from the machine-scanned text of the newspaper, not from the page images, except no. 12.** That text has many errors. Applying each key to it with no repair at all gives 556 of the 701 words letter for letter (79.3%). The other 130 words read rest on a repair of the scan text, chosen from the key, the sense, and other notices by the same writer. The data file lists every one of them. No. 12 was checked on the page image for this version. A check of the other 26 is planned, and single words may change.
 
 The keys are simple: fixed shifts, a reversed alphabet, words or whole notices written backwards, a shift combined with reversed words, and one system in which only the vowels are exchanged. The best notices are three by "Rino", who tells his Louise that he hid in the carriage so that nobody would see him weeping, and a week later gives her the address of "our little nest".
 
@@ -32,7 +32,7 @@ Each notice is identified by the Gallica identifier of its issue (add it to http
 # 2. Earlier work
 
 - **CypherSolver** (D. Bourdeau and contributors), folder research/ audit_2026-12-13_french_shifts, 13 December 2026, checked at commit b493608. It lists 263 *Le Journal* notices of 1901 with machine-shifted text and publishes several harder keys. The position of each notice here was compared with every listed passage of the same issue, in all its tables: none falls inside one. No. 10248 there (A. L. 26, 27 October) is probably by the writer of no. 15 here.
-- **Bryce Adams** (with Gemini), CypherSolver issues #4886, #4918, #4932, #4971 and #4972, 29 December 2026, read many series from *Le Journal*. None of the 27 notices is there. **He published first the keys of two writers met here:** A. C. X. Z. (a shift of 3, notice of 13 September 1901) and A. R. L. (a shift of 1, notice of 16 December 1901). They are credited to him. CypherSolver holds these papers for him in its catalogue until 12 January 2027.
+- **Bryce Adams** (with Gemini), CypherSolver issues #4886, #4918, #4932, #4971, #4972, #5003 and #5004, 29 December 2026, read many series from *Le Journal*. **One of the 27 notices is there too: no. 12 (Z. V. 52., 22 September), in #5004,** posted at 12:43 UTC that day, after version 1 of this paper (12:04 UTC) and made independently of it. He read it from the page image, and his text is better than mine was: "avant", "Lim[oges]", "où" and the name Jeanne are his, and I have checked them on the page. The other 26 are not in his lists. **He published first the keys of two writers met here:** A. C. X. Z. (a shift of 3, notice of 13 September 1901) and A. R. L. (a shift of 1, notice of 16 December 1901). They are credited to him. CypherSolver holds these papers for him in its catalogue until 12 January 2027.
 - **Malcolm Werchota** published 60 "D. 11." notices of 1899–1902 on 22 December 2026 (github.com/werchota-ai/discoveries, commit 801eb0c). The D. 11. notice here (no. 14, 2 November 1901) is not among them; the series and its key are his before they are mine.
 - **Mark V. Prizmic**, the coded notices of 1900 (Zenodo 10.5281/zenodo.25751125) and of 1902 (10.5281/zenodo.25751122). Z. V. 52's reversed alphabet and the "Nice" key (a shift of 2 with reversed words) are used in those papers for the same signatures.
 - **Other searches**, 29 December 2026, 11:15 to 11:50 UTC: Zenodo (28 queries, by topic, signature and solver), the AI Decipherment Register (full file), seven solvers' repositories, and two web searches. Nothing was found on these notices. GitHub-wide code search was not available to me on this occasion. Zenodo 25693905 (L.-M. Lorin, transcriptions of small advertisements in the French press, 1878–1904) is under embargo until 14 February 2027 and could not be compared.
@@ -138,11 +138,11 @@ I arrive on 9 September, Antwerp 2.16 pm, central station. Letter poste restante
 
 I have a terrible thirst to see you. Cannot come, bad cold, I am not going out. … Reassure … Faithfully attached. Tender …. *Note:* The plain abbreviations are only partly expanded.
 
-**12. 22 September, Z. V. 52.** (bpt6k7624198q). Key: reversed alphabet, 26 letters. Coded words read: 21 of 22; exact from the scan text: 14.
+**12. 22 September, Z. V. 52.** (bpt6k7624198q, p. 6). Key: reversed alphabet, 26 letters. Coded words read: 23 of 23; exact from the scan text: 14.
 
-> B[on] che[r] Jean. Irai à Bou[…] […]. Serai mardi ou mercredi à Gué[ret]. Tu peux écrire, suis à Dun. Mille bai[sers] fous.
+> B[onne] chè[re] Jean[ne]. Irai à Bou[…] avant Lim[oges]. Serai mardi ou mercredi à Gué[ret], où peux écrire. Suis à Dun. Mille bai[sers] fous.
 
-Good dear Jean. I shall go to Bou…. I shall be at Guéret Tuesday or Wednesday. You can write, I am at Dun. A thousand mad kisses. *Note:* Dun, Gué[ret] and Bou[rganeuf or Boussac] are in the Creuse. On 4 December this writer arranges to reach Limoges ("Orn" = Lim). Not read: stezœgOra.
+Good dear Jeanne. I shall go to Bou… before Limoges. I shall be at Guéret Tuesday or Wednesday, where you can write. I am at Dun. A thousand mad kisses. *Note:* The page has "Y. Xsv. Qvzm. Rizr z Ylf. zezmg. Orn. hvizr Nziwr lf Nvixivwr z Tlv. lf kvfc vxirv hfrh z wfm Nroov gzr. ulfh." Three words are misprinted: Tlv (for Tfv, Gué), vxirv (for vxirev, écrire) and gzr (for yzr, bai). B. Adams reads it too (section 2); he gives the name in full from a notice of 4 August 1900, "Bien chère Jeanne", and takes Bou as Bourges. Dun, Guéret, Bourganeuf and Boussac are all in the Creuse. Version 1 had "Jean", "tu peux", and one word unread.
 
 **13. 26 October, Rino.** (bpt6k76242329). Key: each word backwards. Coded words read: 95 of 96; exact from the scan text: 75.
 
@@ -238,18 +238,22 @@ I shall never be able to say what I felt this morning on seeing you again. If yo
 
 # 6. Limits
 
-- **No page image has been seen for these 27 notices.** A repair that makes good sense can still be wrong. The notices that lean on repairs most are nos. 12, 13, 15, 16, 22 and 26.
+- **No page image has been seen for 26 of the 27 notices** (all but no. 12). A repair that makes good sense can still be wrong. The notices that lean on repairs most are nos. 13, 15, 16, 22 and 26.
 - **"First".** I know of no earlier reading of these notices, within the searches listed in section 2. The keys are of kinds long known, and three of them were published first by others.
 - **Expansions** of abbreviations are proposals.
 - **The writers were private people.** No attempt was made to identify them; names and addresses are given only as printed.
 
 # Data
 
-`Prizmic_2026_Le_Journal_1901b_coded_notices_data_v1.zip`: `readings_1901_jul_dec.tsv` (one row per notice: date, identifier, position, signature, key, uncorrected scan text, coded words read, French, English, note), `check.py` and `check_output.txt` (all counts, and the list of repaired words), `DATA_README.md`.
+`Prizmic_2026_Le_Journal_1901b_coded_notices_data_v2.zip`: `readings_1901_jul_dec.tsv` (one row per notice: date, identifier, position, signature, key, uncorrected scan text, coded words read, French, English, note), `check.py` and `check_output.txt` (all counts, and the list of repaired words), `DATA_README.md`.
+
+# Versions
+
+v2 (29 December 2026): no. 12 is corrected and completed from the page image, and Bryce Adams's reading of it is credited. No other reading has changed. v1: 10.5281/zenodo.25753131.
 
 # References
 
-- Adams, Bryce. CypherSolver issues #4886, #4918, #4932, #4971, #4972, December 2026. https://github.com/dbourdeau/cyphersolver/issues/4886
+- Adams, Bryce. CypherSolver issues #4886, #4918, #4932, #4971, #4972, #5003, #5004, December 2026. https://github.com/dbourdeau/cyphersolver/issues/4886
 - Bourdeau, D., and contributors. CypherSolver, folder research/ audit_2026-12-13_french_shifts, commit b493608. https://github.com/dbourdeau/cyphersolver
 - *Le Journal* (Paris), 1901. Bibliothèque nationale de France, Gallica. https://gallica.bnf.fr
 - Lorin, Louis-Marie. Transcriptions d'annonces de presse, 1878-1904. Zenodo (files embargoed). https://doi.org/10.5281/zenodo.25693905

@@ -10,7 +10,7 @@ no	date	signature	coded	read	%	exact from scan	words resting on a repair
 9	1901-08-24	A. C. X. Z.	8	8	100	8	
 10	1901-08-30	L. O. 64.	7	7	100	5	post restant
 11	1901-09-18	Jean.	9	9	100	7	rassurez attache
-12	1901-09-22	Z. V. 52.	22	21	95	14	irai serai ou gue tu ecrire bai
+12	1901-09-22	Z. V. 52.	23	23	100	14	irai avant lim serai ou gue ou ecrire bai
 13	1901-10-26	Rino.	96	95	99	75	souffre toi comme et toucher sur corps quitter embrasser une cache quon pleurais louise nous jamais tembrasse longuement comme pense
 14	1901-11-02	D. 11.	33	33	100	26	poulette aller serai j preciserai taime femme
 15	1901-11-02	A. L. (26 ?), signed B.	78	74	95	60	repond dim dern quoique est pr de troubler conjugal rappelle vs car ai vs
@@ -26,4 +26,4 @@ no	date	signature	coded	read	%	exact from scan	words resting on a repair
 25	1901-12-27	Nice.	6	6	100	4	pars fumer
 26	1901-12-30	(A.) R. L.	86	83	97	64	partirai av fois ton ma pas lan de bons baisers heureux si inst tenvoie baisers quoique un peu triste
 27	1901-12-31	(A. R.) L.	53	53	100	50	ten bras attendrai
-notices 27; at 90% or more 27; coded words 700; read 684 (97.7%); exact from the uncorrected scan text 556 (79.4% of all); resting on a repair 128
+notices 27; at 90% or more 27; coded words 701; read 686 (97.9%); exact from the uncorrected scan text 556 (79.3% of all); resting on a repair 130

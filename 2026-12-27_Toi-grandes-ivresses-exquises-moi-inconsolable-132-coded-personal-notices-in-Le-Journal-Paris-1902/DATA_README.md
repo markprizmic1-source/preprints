@@ -1,6 +1,6 @@
 # Data for "131 coded personal notices in Le Journal (Paris), 1902, not in earlier lists"
 
-Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029), working paper v3, 29 December 2026. Licence CC BY 4.0.
+Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029), working paper v4, 29 December 2026. Licence CC BY 4.0.
 
 | File | What it is |
 |---|---|
@@ -20,10 +20,10 @@ The notices were written by private people more than a century ago. No attempt w
 
 ## md5
 
-    d394c3f4f665cee06e564260a8bdc1f4  readings_1902.tsv
+    14cafe5982d585de28d99711cf14679a  readings_1902.tsv
     f2b0c27a47005f1d981e60df318abc93  candidates_1902.tsv
-    8676eba8d5a67de4f9c131b81150dd2f  check.py
-    6117f0155b3f90b9ce811c357e0f5817  check_output.txt
+    60800bb661166c70b85f71edf42e722e  check.py
+    18d143b3bfb865d714e199d576921c16  check_output.txt
     640fb8b4aad3ba2f0b57ae18e39cb865  dsh.py
     4612e098fffc84acecb5d186a2898f4e  lxo.py
     5a82aa273d777bdf32d41234d8ddad55  get.py

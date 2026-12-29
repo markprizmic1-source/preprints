@@ -3,7 +3,7 @@ title: "\"Toi grandes ivresses exquises, moi inconsolable\": 131 coded personal 
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v3, 29 December 2026
+  Working paper v4, 29 December 2026
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -48,6 +48,9 @@ The writers were private people. No attempt was made to identify them.
   - The Lotte and "1900" notices (ads 45, 47, 49, 50, 55) are reprints of entries 9825, 9807 and 10281, which `review.tsv` lists but does not read; the shift test cannot open a vowel-only key.
   - Ads 15, 19 and 20 repeat notice 9669 ("Suis toujours tout à vous et davantage"), which CypherSolver reads. They are not counted as new.
 - **Malcolm Werchota** published readings of 60 "D. 11." notices from *Le Journal* (1899–1902) on 22 December 2026 (https://github.com/werchota-ai/discoveries, `cipher-ads-paris-marseille-1893-1905`). One of them, 25 August 1902, is also read here (ad 96). I found his work only after version 2; his reading came first, and the notice is no longer counted as new.
+- **Bryce Adams** posted readings of four of these notices on CypherSolver on 29 December 2026, two days after version 1 of this paper (27 December): ad 114, K. 7. (#4932); ad 97, Fil 13 (#4972); ads 125 and 128, "Slop" and "Lygie" (#5003). They were made independently from the page images, and the keys agree. The notices stay in the count, because this paper came first, but **two corrections are his**:
+  - In the figure alphabet 1 is *p*, not *l*: the ten figures 1 to 0 spell the keyword PRATIQUESO, which he found. The letter *l* is written as itself and looks like a 1 in print. Ad 128 therefore has *pas* where versions 1 to 3 had "Las !".
+  - In ad 114 "eftq" is *d'esp[oir]*, hope, not *désespoir*.
 - **Other searches.** None found any reading of the notices counted here. They were made on 27 December 2026 (19:00–19:20 UTC, repeated at 23:20 UTC) and covered:
   - Zenodo, by topic and by solver name;
   - CypherSolver's issues and pull requests;
@@ -118,7 +121,7 @@ The word count treats a plain abbreviation, such as "q." for *que*, as read. The
 | Vowels written as figures 1–5 (a e i o u) | 8 |
 | Vowels moved on one letter, consonants unchanged ("Lotte", "1900") | 4 |
 | B.G.7: add 1, 3 in turn, without W (CypherSolver's published key) | 2 |
-| Figures for letters: 0 = o, 1 = l, 2 = r, 3 = a, 4 = t, 5 = i, 6 = q, 7 = u, 8 = e, 9 = s | 2 |
+| Figures for letters: 0 = o, 1 = p, 2 = r, 3 = a, 4 = t, 5 = i, 6 = q, 7 = u, 8 = e, 9 = s | 2 |
 | Mixed alphabet (P.L.28) | 1 |
 | Letter interleave in threes (L.C.40) | 1 |
 | English words written backwards | 1 |
@@ -132,7 +135,7 @@ The family of a notice is taken from its reading by `check.py`. A notice that mi
 - *Mixed alphabet (ad 123, 22 October).* Cipher to plain: c n, d i, e o, f r, g p, h t, i a, k v, n d, o c, p l, q s, r e, v m, x j, y u, z q. It reads "Tes dern[ières] lett[res] me montr[ent] que tu ne m'aim[es] plus. Es-tu restée mienne ? Jure-le moi. Je suis mal[a]d[e], désesp[éré]. Je t'ad[ore]. Écr[is] vite." One letter is a printer's slip.
 - *Figures for letters (ads 125 and 128, 25 and 29 October).*
   - Ad 125: "E[lle] a deviné allusions, ne me laisse plus lire tes lettres. Plus rien possible … Toi, grandes ivress[es] exqui[ses], moi inconsol[able]."
-  - Ad 128: "[P]lus coura[g]e écrire si tu ne lis. Las ! mes ivresses, quelle ironie, mon aimée, vie brisée."
+  - Ad 128: "Plus coura[g]e écrire, si tu ne lis pas. Mes ivresses, quelle ironie, mon aimé, vie brisé[e]." The first word, printed "1 1 7 9", is 1l79, *plus*. Checked again on the page.
 
 # 6. Some readings
 
@@ -170,7 +173,7 @@ Their doubtful words are listed in the table.
 
 # Data
 
-`Prizmic_2026_Le_Journal_1902_coded_notices_data_v3.zip`:
+`Prizmic_2026_Le_Journal_1902_coded_notices_data_v4.zip`:
 
 - `readings_1902.tsv` — the table. Columns: notice number, date, Gallica identifier, transcription from the image, reading, first-reading score, second-reading score, strict score, status, word-count score, doubtful words.
 - `candidates_1902.tsv` — the 144 candidates with their OCR text and position.
@@ -182,12 +185,15 @@ Their doubtful words are listed in the table.
 
 # Versions
 
+v4 (29 December 2026) credits Bryce Adams's independent readings of ads 97, 114, 125 and 128 (section 2) and takes two corrections from them: the figure 1 is *p* in ads 125 and 128, and ad 114 has *d'espoir*. The counts have not changed. v3: 10.5281/zenodo.25751122.
+
 v3 (29 December 2026) credits Malcolm Werchota's earlier reading of ad 96 (section 2) and no longer counts that notice as new. The counts are one lower: 131 notices, 109 and 76. No reading has changed. The abstract now gives the repeats as 7, as in the table (it said 6). v2: 10.5281/zenodo.25700850.
 
 v2 (27 December 2026) adds the paper's notice of 17 December 1902 refusing coded notices (section 1). Nothing else changed from v1 (10.5281/zenodo.25700804).
 
 # References
 
+- Adams, Bryce. CypherSolver issues #4932, #4972 and #5003, 29 December 2026. https://github.com/dbourdeau/cyphersolver/issues/5003
 - Bourdeau, D., and contributors. CypherSolver, `research/audit_2026-12-13_french_shifts/` (13 December 2026), commit f4bbf4ce3b. https://github.com/dbourdeau/cyphersolver
 - *Le Journal* (Paris), 1902. Bibliothèque nationale de France, Gallica. https://gallica.bnf.fr
 - Werchota, Malcolm. "Paris 1905": 252 coded advertisements in *L'Écho de Paris*, *Le Journal* and *Le Petit Marseillais*, 1893–1905. GitHub, werchota-ai/discoveries, `cipher-ads-paris-marseille-1893-1905`, commit 8f685c1, 22 December 2026. https://github.com/werchota-ai/discoveries

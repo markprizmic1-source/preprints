@@ -44,5 +44,5 @@ bg=lambda s:''.join(A[(A.index(c)+(1,3)[i%2])%25] for i,c in enumerate(c for c i
 print('B.G.7     :',bg('clmkdjufsbqbmaugsblyqyelqq'))
 K={'c':'n','d':'i','e':'o','f':'r','g':'p','h':'t','i':'a','k':'v','n':'d','o':'c','p':'l','q':'s','r':'e','v':'m','x':'j','y':'u','z':'q'}
 print('mixed     :',''.join(K.get(c,c) for c in 'hrq nrfc vr vechf zyr hy cr v idv gpyq'))
-F=dict(zip('0123456789','olratiques'))
-print('figures   :',' '.join(''.join(F.get(c,c) for c in t) for t in 'd8v5n8 311795on9 n8 m8 135998 1844289'.split()))
+F=dict(zip('0123456789','opratiques'))
+print('figures   :',' '.join(''.join(F.get(c,c) for c in t) for t in 'd8v5n8 3ll795on9 n8 m8 l35998 l844289 1l79 10995bl8 139'.split()))
