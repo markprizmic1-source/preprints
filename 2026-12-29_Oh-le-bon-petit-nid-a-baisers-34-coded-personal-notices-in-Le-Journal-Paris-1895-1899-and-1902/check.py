@@ -13,6 +13,9 @@ def decode(k,s):
     if k.startswith('whole'): return atb(s)[::-1]
     if k.startswith('atbash'): return atb(s)
     if k.startswith('each word'): return re.sub(r"[^\W\d_]+",lambda m:m[0][::-1],s)
+    if k.startswith('vowels'):
+        V='aeiou';C=[x for x in A if x not in 'aeiouwy']      # plain = cipher moved on: vowels +3 of 5, consonants +2 of 19
+        return ''.join(V[(V.index(x)+3)%5] if x in V else C[(C.index(x)+2)%19] if x in C else x for x in s.lower())
     return ''.join(DIG.get(c,c) for c in s)          # 3 also stands for s
 R=list(csv.DictReader(open('readings_1895-1902.tsv',encoding='utf-8'),delimiter='\t',quoting=csv.QUOTE_NONE))
 def tally(rows,name):

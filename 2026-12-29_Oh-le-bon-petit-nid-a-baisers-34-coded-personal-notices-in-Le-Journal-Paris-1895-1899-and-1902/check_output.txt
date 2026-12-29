@@ -28,15 +28,20 @@
  28 1899-12-23 B. J. M.         4/4  va malia ton tien
  29 1899-12-27 D. 11.           33/33  ai recu ta lettre mais ai rien vu dans journal de samedi ne sachant ce que je dois faire irai pas paris cemte semaine fais moi savoir quand je devrai y aller baisers
  30 1902-10-15 B. B. B.         6/6  amour cheri reve vie baise vide
- S1 1895-08-17 H. L. 35         25/27  a plein coeur tador et te voudr cest mon tour de souffr raccur toi pour lavenir il me parait tres inquietant merc let et fl levr partout
+ S1 1895-08-17 H. L. 35         27/27  a plein coeur tador et te voudr cest mon tour de souffr raccur toi pour lavenir il me parait tres inquietant merc let et fl levr partout
  S2 1899-05-06 R.               18/20  emotion maladie gueri Systeme en iurete dai mia deux moti iur toi iur ma femme verroni apreu pour prendre diiponitiors
  S3 1899-12-16 B. J. M.         3/3  crois moi t'adore
  S4 1902-10-15 Nice             1/1  rassure
  S5 1902-10-15 Nice             1/1  jeudi
-NEW, scored: notices 34; read in full 32; at 90%+ of words 34; coded words 566; read 562 (99.3%); mended 60; letter-exact 502 (88.7%)
+ S6 1895-02-16 (none)           4/5  bacr avignon compagnie semper dem
+ S7 1895-11-30 XUM.             2/2  mil baiser
+ S8 1899-11-11 Iris             21/24  merC let pet pr embr fol ouist ado tr tris dem souv cer je aime't ne peu viv s t fo bais pet mimi
+ S9 1899-11-18 Iris             38/44  P pr rem b p ir mig let et b bias ne p viv pl gl ss Be hcer vuod emb long s ye et s lev del et mour ap taimje cherma s lunid m err a emp ec merc f bai mimi
+S10 1899-11-11 B. J. M.         2/2  amiers amie
+NEW, scored: notices 39; read in full 35; at 90%+ of words 36; coded words 643; read 631 (98.1%); mended 70; letter-exact 561 (87.2%)
   from the list: notices 29; read in full 29; at 90%+ of words 29; coded words 514; read 514 (100.0%); mended 58; letter-exact 456 (88.7%)
-  seen beside them: notices 5; read in full 3; at 90%+ of words 5; coded words 52; read 48 (92.3%); mended 2; letter-exact 46 (88.5%)
+  seen beside them: notices 10; read in full 6; at 90%+ of words 7; coded words 129; read 117 (90.7%); mended 12; letter-exact 105 (81.4%)
 NOT COUNTED (Adams): notices 1; read in full 0; at 90%+ of words 1; coded words 80; read 79 (98.8%); mended 5; letter-exact 74 (92.5%)
-new notices: 34 | issues: 27
-[('shift 1, 25 letters', 13), ('shift 1, 26 letters', 5), ('each word backwards', 5), ('shift 17, 26 letters', 2), ('shift 15, 25 letters', 1), ('shift 2, 26 letters', 1), ('shift 3, 26 letters', 1), ('shift 7, 25 letters', 1), ('shift 13, 26 letters', 1), ('shift 2, 25 letters', 1), ('whole notice backwards + atbash', 1), ('shift 11, 25 letters', 1), ('figures for letters', 1)]
-[('1895', 9), ('1896', 1), ('1897', 1), ('1898', 3), ('1899', 17), ('1902', 3)]
+new notices: 39 | issues: 28
+[('shift 1, 25 letters', 14), ('each word backwards', 7), ('shift 1, 26 letters', 5), ('shift 17, 26 letters', 2), ('shift 15, 25 letters', 1), ('shift 2, 26 letters', 1), ('shift 3, 26 letters', 1), ('shift 7, 25 letters', 1), ('shift 13, 26 letters', 1), ('shift 2, 25 letters', 1), ('whole notice backwards + atbash', 1), ('shift 11, 25 letters', 1), ('figures for letters', 1), ('atbash, 26 letters', 1), ('vowels and consonants shifted apart (vowels +2, 19 consonants -2)', 1)]
+[('1895', 11), ('1896', 1), ('1897', 1), ('1898', 3), ('1899', 20), ('1902', 3)]
