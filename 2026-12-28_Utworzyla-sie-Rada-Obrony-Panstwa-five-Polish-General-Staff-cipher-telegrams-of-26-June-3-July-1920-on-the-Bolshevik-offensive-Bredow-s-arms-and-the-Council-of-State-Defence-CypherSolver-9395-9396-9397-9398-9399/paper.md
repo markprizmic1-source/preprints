@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA"
   - "ORCID 0009-0005-7729-3029 · markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · Working paper, version 1"
+date: "28 December 2026 · Working paper, version 2 (29 December 2026)"
 lang: en
 mainfont: DejaVu Serif
 fontsize: 10pt
@@ -14,6 +14,8 @@ geometry: margin=2.2cm
 ## Abstract
 
 Five cipher telegrams that the Polish General Staff sent between 26 June and 3 July 1920 are read here with the published key to the four-digit code *Kod St I*. The key is Craig Vander Galien's (CypherSolver, `targets/kodst1920/key.tsv`). The originals are in the Central Military Archive, Warsaw (CAW-WBH I.301.8.640/4, pp. 47–76), and are numbered 9395–9399 in the CypherSolver catalogue. Four are situation reports to Polish missions abroad (Sevastopol, Gdańsk and seventeen other posts): the Bolshevik attacks at Zwiahel and Mozyr, Budyonny's cavalry behind the Słucz line, the loss of Mozyr and Kalenkovichi, and a demand to deny Soviet claims about damage done in Kiev. One, to the military attaché in Bucharest, lists the arms and ammunition of General Bredow's troops for their transit through Romania. The last (3 July) reports the forming of the Council of State Defence (*Rada Obrony Państwa*) and its make-up. The digit order of every part was found by the frame fit of the CypherSolver code and passes its rule. Of 578 code units, 434 (75.1 %) are read with key values of grades A and B alone, 503 (87.0 %) with values of other workers, and 541 (93.6 %) with the values argued here. Each of the five telegrams is read to 88 % or more. This is **not a first decipherment**: the key is published, and the second half of 9396 is already published as CypherSolver 6476. As far as checked, this is the first published full text of these telegrams as sent. The news in them was in part public at the time.
+
+**Version 2** (29 December 2026) corrects one value. Unit 8444 is *dłu-*, not *bli-*: 9398 has "przy dłuższym", and speaks of a longer, not a nearer, passage. The counts of units read are unchanged. The evidence is in `values.tsv`.
 
 ## 1. Sources and method
 
@@ -37,7 +39,7 @@ Five cipher telegrams that the Polish General Staff sent between 26 June and 3 J
 | 9398 a / b (after 3333) | 61 / 68 | 0268439571 / 2069735148 | 90.3 / 97.2 | 163 / 162 |
 | 9399 a / b (after 2222) | 102 / 38 | 0689413752 / 1374906582 | 169.7 / 47.0 | 273 / 63 |
 
-**Counting.** Shares are of code units of the text. The indicator, the key-change groups and the key words before them are left out. A unit counts as read if its value fits the place. Three levels are given: key grades A/B alone; with values of other workers on these telegrams (the author's other *Kod St I* working notes, and key grade-C values that fit every use; all listed in `values.tsv` with their source); and with the values of this paper. This paper's values are graded **A** (two or more independent places), **B** (one other place, or the sense fixed by a clear copy, a printed communiqué or a known fact), **S** (one place, but the split is forced by the word) and **C** (conjecture, not counted). This paper proposes 53 values: 37 counted (A 12, B 13, S 12) and 16 conjectures. All are listed with their places in `values.tsv`.
+**Counting.** Shares are of code units of the text. The indicator, the key-change groups and the key words before them are left out. A unit counts as read if its value fits the place. Three levels are given: key grades A/B alone; with values of other workers on these telegrams (the author's other *Kod St I* working notes, and key grade-C values that fit every use; all listed in `values.tsv` with their source); and with the values of this paper. This paper's values are graded **A** (two or more independent places), **B** (one other place, or the sense fixed by a clear copy, a printed communiqué or a known fact), **S** (one place, but the split is forced by the word) and **C** (conjecture, not counted). This paper proposes 53 values: 37 counted (A 13, B 13, S 11) and 16 conjectures. All are listed with their places in `values.tsv`.
 
 ## 2. Results
 
@@ -78,9 +80,9 @@ Od wczoraj naogół na froncie [sytuacja] nie uległa zmianie. W rejonie Zwiahla
 
 **9398** (2 July, to Bucharest; single copy; the typed number 27347 is corrected to 27099).
 
-W uzupełnieniu tutejszej nr Ew/5 27307/II. Transport broni Bredowa wyniesie: karabinów 4450, [..]ów [..], kulomiotów 2[..], karabin. [..]ych 9, szabel 615, dział z [..] [..] 13. ‖ Naboi [..]1625[00], do karabinów maszynowych [..] [..] – do dział 4[..]. Po [..] [..]e część i [..]skie. Oddziały B[redowa] na przejazd przez Rumunję otrzymują 3-go racje dzienne amunicji. Przy bliższym [..]niu przejazdu [..] na miejscu konieczne. Kroki poczynić.
+W uzupełnieniu tutejszej nr Ew/5 27307/II. Transport broni Bredowa wyniesie: karabinów 4450, [..]ów [..], kulomiotów 2[..], karabin. [..]ych 9, szabel 615, dział z [..] [..] 13. ‖ Naboi [..]1625[00], do karabinów maszynowych [..] [..] – do dział 4[..]. Po [..] [..]e część i [..]skie. Oddziały B[redowa] na przejazd przez Rumunję otrzymują 3-go racje dzienne amunicji. Przy dłuższym [..]niu przejazdu [..] na miejscu konieczne. Kroki poczynić.
 
-*Further to our no. Ew/5 27307/II. The arms of Bredow's transport will come to: rifles 4450, [..] [..], machine guns 2[..], [..] rifles 9, sabres 615, guns with [..] 13. ‖ Cartridges [..]1625[00], for machine guns [..], for guns 4[..]. [..]. Bredow's units get daily rations of ammunition on the 3rd for the crossing of Romania. When the crossing is settled in detail, [..] on the spot is needed. Take steps.*
+*Further to our no. Ew/5 27307/II. The arms of Bredow's transport will come to: rifles 4450, [..] [..], machine guns 2[..], [..] rifles 9, sabres 615, guns with [..] 13. ‖ Cartridges [..]1625[00], for machine guns [..], for guns 4[..]. [..]. Bredow's units get daily rations of ammunition on the 3rd for the crossing of Romania. In case of a longer [..] of the crossing, [..] on the spot is needed. Take steps.*
 
 **9399** (3 July; key word before the change: *perfidia*).
 

@@ -1,9 +1,8 @@
-CypherSolver commit 86d997c60
 == t9263.txt indicator 3048
   groups 1-74 (74): order 3108295467 = order used; margin 93.9; above best shuffle 154.9; key A/B hits 53, random orders max 24, reaching the real count 0/5000
   groups 76-130 (55): order 8671329540 = order used; margin 62.9; above best shuffle 108.6; key A/B hits 38, random orders max 17, reaching the real count 0/5000
-  units 129: key A/B 91 (70.5%), K 9, E+P 1, slips S 0, new A 7, new B 11, conjecture 2, no value 8; read 119 (92.2%); without new B 108 (83.7%)
-  czyta ć dokład nie objaśn (or wyjaśn) ienie na stron ie <6150> szyfr u 3 . długi e depesz e szyfrow [ane] zmien ia ją c kilka krotn ie słow o . - poczta przez <2566> kow ski otrzym an a . <4667> ski . jeżeli moż liwe paw ^3 ło w and r e ewsk niech ja dą do pia.. ^3 ti gor ka . konieczn a <0578> konsulat u <8304> i c u s se was topol u . zatrzym any [został] z <3012> ^5 l ski m do powrot u <3052> tka . <6686> uzupeł ę w koń cu styczn ia . urlop dla generała ob iec any z chwi l ą me go powrot u . proszę telegraf ować potwierdz ie odbior u depesz y i wiadomości
+  units 129: key A/B 91 (70.5%), K 9, E+P 1, slips S 0, new A 8, new B 11, conjecture 1, no value 8; read 120 (93.0%); without new B 109 (84.5%)
+  czyta ć dokład nie objaśn (or wyjaśn) ienie na stron ie <6150> szyfr u 3 . długi e depesz e szyfrow należy zmien ia ją c kilka krotn ie słow o . - poczta przez <2566> kow ski otrzym an a . <4667> ski . jeżeli moż liwe paw ^3 ło w and r e ewsk niech ja dą do pia.. ^3 ti gor ka . konieczn a <0578> konsulat u <8304> i c u s se was topol u . zatrzym any [został] z <3012> ^5 l ski m do powrot u <3052> tka . <6686> uzupeł ę w koń cu styczn ia . urlop dla generała ob iec any z chwi l ą me go powrot u . proszę telegraf ować potwierdz ie odbior u depesz y i wiadomości
 == t9265_circular.txt indicator 1142
   groups 1-95 (95): order 4829375061 = order used; margin 147.8; above best shuffle 233.0; key A/B hits 68, random orders max 29, reaching the real count 0/5000
   units 95: key A/B 68 (71.6%), K 9, E+P 1, slips S 1, new A 11, new B 2, conjecture 2, no value 1; read 92 (96.8%); without new B 90 (94.7%)
@@ -29,6 +28,6 @@ CypherSolver commit 86d997c60
   groups 1-49 (49): order 9184035726 = order used; margin 78.0; above best shuffle 107.9; key A/B hits 35, random orders max 16, reaching the real count 0/5000
   units 49: key A/B 35 (71.4%), K 3, E+P 2, slips S 0, new A 4, new B 2, conjecture 1, no value 2; read 46 (93.9%); without new B 44 (89.8%)
   na front bolszewick im [wzmacn] ia się nieprzyjaciel <5765> . miejsca mi <1819> y go w większe j il ości . w spraw ie pokoj owej propozyc ji bolszewik ów przygotowaw cz e prac e i stu d jowa nie warunk.. ^6 ów przez rząd roz pocz ę te
-ALL FIVE (fullest copy of each): units 646; key A/B 438 (67.8%); K 46; E+P 12; slips S 4; new A 58; new B 46; read 604 (93.5%); without new B 558 (86.4%)
+ALL FIVE (fullest copy of each): units 646; key A/B 438 (67.8%); K 46; E+P 12; slips S 4; new A 59; new B 46; read 605 (93.7%); without new B 559 (86.5%)
 9265 circular against the first 95 units of the Riga copy: same unit 93 different [(51, '4491', '4497'), (55, '7180', '7181')]
 9267 circular against Riga: same unit 146 different [(8, '2564', '2654'), (47, '3840', '3040'), (50, '6028', '3028'), (51, '5628', '5682'), (99, '7878', '7870'), (131, '0078', '2278')]

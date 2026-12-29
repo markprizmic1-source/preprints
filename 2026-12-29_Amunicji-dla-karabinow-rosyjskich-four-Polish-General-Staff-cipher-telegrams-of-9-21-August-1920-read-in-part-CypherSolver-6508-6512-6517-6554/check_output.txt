@@ -1,0 +1,16 @@
+FITS: search over all 10! digit orders; rule margin >= 12 and >= 15 above the best of 10 shuffled texts; then 2000 random orders
+6508       n= 12 order=1093456287 margin=7.3 above_null=4.9 keyAB=7 random_max=7 (>=real 1/2000)  FAILS THE RULE
+6512       n= 31 order=1095342768 margin=55.4 above_null=62.1 keyAB=22 random_max=13 (>=real 0/2000)
+6517       n= 20 order=4876521039 margin=13.9 above_null=17.4 keyAB=10 random_max=8 (>=real 0/2000)
+6554       n= 24 order=6485273109 margin=28.6 above_null=37.5 keyAB=17 random_max=11 (>=real 0/2000)
+COUNTS  P key A/B; X earlier work; N new, two or more places or outside support; S new, one place, fixed by spelling or print; C conjecture; U open. Words with a hole or a conjecture count as unread.
+6508    units 10/12 (83.3%) key alone 58.3% {'P': 7, 'X': 3, 'N': 0, 'S': 0, 'C': 2, 'U': 0}; words 7/9 (77.8%)
+6512    units 29/31 (93.5%) key alone 67.7% {'P': 21, 'X': 5, 'N': 3, 'S': 0, 'C': 1, 'U': 1}; words 12/14 (85.7%)
+6517    units 17/20 (85.0%) key alone 50.0% {'P': 10, 'X': 5, 'N': 2, 'S': 0, 'C': 0, 'U': 3}; words 7/10 (70.0%)
+6554    units 22/24 (91.7%) key alone 70.8% {'P': 17, 'X': 3, 'N': 2, 'S': 0, 'C': 0, 'U': 2}; words 14/16 (87.5%)
+ALL units 78/87 (89.7%), key A/B alone 63.2%, with earlier work 81.6%, new N 8.0%, new S 0.0%, without S 89.7%; {'P': 55, 'X': 16, 'N': 7, 'S': 0, 'C': 3, 'U': 6}; words 40/49 (81.6%), conjectures 0
+READINGS, unit by unit
+[6508] żo | na | do | warszaw | · | niech | nie | przyjeżdża / przybywa / wraca? | tylko | do | dzie.. (^4 only)? | i
+[6512] jeżeli | staran | ia | posel | z |  | en | ia | procent | u | zakup | u | nie | od | ni | o | s | ły | skutek | ^4 | ku | to | należy | za | płac? | ić | 15 | -go | pro | centr | ^4
+[6517] list | z | 17 | / | 7 | 10 | / | 8 | . | wymienion | ony | porucznik |  | y | pracow | ni | k | . |  | 
+[6554] należy | stara | ć | się | uzyskać | i | jak | naj |  | przesłać | do |  | · | 2 | - | 3 | miljon | ów | amunicji | dla | karabin | ów | rosyjsk | ich

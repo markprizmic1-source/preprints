@@ -1,6 +1,6 @@
 # Data for: nineteen Polish General Staff cipher telegrams of 16 July to 2 November 1920 (Kod St I)
 
-Mark Vladimir Prizmic, 29 December 2026 (working paper v1). CC BY 4.0.
+Mark Vladimir Prizmic, 29 December 2026 (working paper v2; v2 corrects unit 8444 to dłu- and reads 3954 as list: "list dłużny" in 36140a). CC BY 4.0.
 
 | File | Content |
 |---|---|

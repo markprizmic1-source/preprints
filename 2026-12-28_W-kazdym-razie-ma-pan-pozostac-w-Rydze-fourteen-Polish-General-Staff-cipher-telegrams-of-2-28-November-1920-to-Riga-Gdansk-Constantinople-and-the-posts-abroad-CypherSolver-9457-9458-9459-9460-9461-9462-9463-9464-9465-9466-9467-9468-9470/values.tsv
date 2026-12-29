@@ -73,6 +73,7 @@ unit	value	tier	source / evidence
 1393	now	P	companion paper 9390
 1395	południow	N	M9463 "[]a grupa"; a6691 "z rządem []ej Rosji"; a6681 "wysłana do []ej Rosji"; a6690 "w skład []ego frontu"
 1421	il	P	companion paper 9263
+1433	·	N	abbreviation point: M9460 "17 i 18 list[]" (listopada), "dowództwo 6 ar[] wyjaśniło"; b6726; five places in all
 1443	gdyż	P	companion paper 9275
 1475	wziąć	P	companion paper 9234; companion paper 9238; companion paper 9248; companion paper 9325; companion paper 9358; companion paper 9369; companion paper 9390; companion paper, Kod St I batch 13; companion paper, Kod St I batch 19; companion paper, Kod St I batch 2
 1561	ministerstw	P	companion paper 9263
@@ -190,6 +191,7 @@ unit	value	tier	source / evidence
 3874	wspomnian	N	M9457 "jak było []e tutejszym nr-em", "przez bolszewików []ej podkomisji"; a6272 "dotychczas nie otrzyman(o) []ego w tam."
 3929	ły	P	companion paper 9248; companion paper 9362; companion paper 9390; companion paper 9395; companion paper, Kod St I batch 14; companion paper, Kod St I batch 7
 3942	żu	P	companion paper 9248; companion paper, Kod St I batch 7
+3954	list	N	6517 "[] z 17/7, 10/8"; 9285 "tekst []-u do misji"; b6726 "z []-y oficerów"; 9460 "17 i 18 []." (listopada); 36140a "[] dłużny"
 3970	tle	P	companion paper 9275
 3977	teren	P	companion paper 9405; companion paper, Kod St I batch 12
 3987	wąt ^3	P	companion paper 9248; companion paper, Kod St I batch 7
@@ -279,6 +281,7 @@ unit	value	tier	source / evidence
 6146	ż (2nd unit)	P	companion paper 9241; companion paper 9275; companion paper, Kod St I batch 3
 6184	linja	P	companion paper 9325; companion paper 9362; companion paper 9363; companion paper 9383; companion paper 9390; companion paper, Kod St I batch 19
 6187	cu	P	companion paper 9263
+6200	należy	N	6554 "[] starać się uzyskać"; 9458 "starać się [] o uzyskanie"; 9263 "długie depesze szyfrow(ać) [], zmieniając kilkakrotnie słowo"; 6549 (10.5281/zenodo.25753027). Corrected: earlier ane
 6201	wynik	P	companion paper 6832
 6219	kto	P	companion paper 9369
 6250	że	P	companion paper 9263
@@ -286,6 +289,7 @@ unit	value	tier	source / evidence
 6307	społeczeństw	P	companion paper, Kod St I batch 11
 6337	według	P	companion paper Militpologne (10.5281/zenodo.25731557)
 6349	owe	P	companion paper 9248; companion paper, Kod St I batch 7
+6360	przesłać	N	M9460 "[]^7-ła tymże armjom" (przesłała); b6648 "należy [] dalsze wiadomości"; b6257; a7013 "[] raport szczegółowy"
 6432	ując	N	sheet: key grade C; M9313 "[..]-[] komunikaty"; a6405 "znajd-[]-e się"
 6466	53	N	sheet: a6290 "nr []0[24] z 18 bm": sheet 9462 is register 53024, 19 Nov, to Riga; M9432 "12., 18. i [] dywizje sowieckie"; b6727 "dywizji, 3-go b ich, []"; print no. 557 (7 June): the 53rd and 12th Soviet divisions broken in this battle
 6517	prośb	P	companion paper 9238; companion paper, Kod St I batch 2
@@ -387,7 +391,7 @@ unit	value	tier	source / evidence
 8386	ne	P	companion paper 9244; companion paper 9248; companion paper, Kod St I batch 6; companion paper, Kod St I batch 7
 8396	sto	N	M9460 "2 armja []i na linji państwowej", "Naczdow []i na stanowisku"; a6289 "nie []imy na 15"
 8430	przerw-	P	companion paper 9367; companion paper, Kod St I batch 17
-8444	bli (^3)	P	companion paper, Kod St I batch 11
+8444	dłu(g) (^3)	N	dłuższy, wzdłuż, dłużny: 8974 "zawieszenie broni na czas []^3-ż-szy"; 9461 "od(?) []^3-ż-szego czasu"; 9398 "przy []^3-ż-szym"; 47525 "w-z-[]^3-ż Rybczanki i Ilii"; 36140a "list []^3-ż-ny". Corrected: earlier read as bli, which gives no word in 47525 and 36140a
 8467	ku	N	M9458 "w zwiąż[] z"; M8991 "w zwiaz[] z"
 8482	gdy	P	companion paper Militpologne (10.5281/zenodo.25731557)
 8498	bior	P	companion paper 9383

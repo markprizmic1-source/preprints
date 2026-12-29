@@ -1,0 +1,33 @@
+# Kod St I units used here beyond grade A/B of the CypherSolver key. X = earlier work; N = new, two or more places; S = new, one place, fixed by spelling; C = conjecture, not counted; U = open.
+unit	value	tier	evidence
+0311		U	open
+0965		U	a place: 6554 "przesłać do []"; 1753a "dowództwu w []", "dowództwo []". Not Stanisławów (0948), Śniatyn (6891), and hardly Halicz (spelled hal-icz in 1753a) or Lwów (8191). Kołomyja is a guess
+1750	jak	X	earlier work: p8975,p8984,p9293,p9300,p9369,p9266,p9457,p9248,values
+2267	·	X	earlier work: p9263,p9317,p8975,p9383,p8984,p9293,p9241,p9266,p9405,p9390,p9457,p9234,values
+2715	zakup	N	a6555 (to Helsinki, 22 Aug) "na [] 2 holowników"; 6512 "procentu []u"
+3021	7	X	earlier work: p9293,p9266,p9363,p9395
+3110	procent	N	a6551 (to Helsinki, 19 Aug, same affair) "o ile poselstwo nie może .. tego []u, to zgadzam się"; a6289 "przyznane nam układem w Rydze .. [] produkcji cukru"; a6418 same; b6507 "a 10 []". Caution: 6512 itself also spells the word, pro-cent
+3122	·	X	earlier work: p9417,p9263,p9317,p9285,p8984,p9427,p9293,p9300,p9369,p9241,p9266,p8992,p9395,p9457,p9358,p9234,values,p6832
+3954	list	N	6517 "[] z 17/7, 10/8"; m9285 "tekst []-u do misji"; b6726 "z []-y oficerów"; m9460 "17 i 18 []· przesłała" (listopada). b6414 "już []^4-no" does not fit: probably 3957 there
+4013	przyjeżdża / przybywa / wraca	C	a verb in -a, plural -ają: 6508, a6425 "[]-ją do Warszawy", a6395 "[] do Waszyngtonu na urlop". wyjeżdża has 9892, 7951
+5772	17	X	own companion paper (kodst47): A | 36982 "2., 8., 10. i []. dywizja" (16th Army: 2, 8, 10, 17, 27); b6469 "na []0 tysięcy
+5853	płac	C	6512 "należy za-[]-ić 15-go procent". zapłacić by sense, one place; zatwierdzić not excluded (stwierdz 9434, potwierdz 8010/9546 are whole entries)
+6200	należy	N	6554 "[] starać się uzyskać"; m9458 "starać się [] o uzyskanie"; 9263 "długie depesze szyfrow.. [], zmieniając kilkakrotnie"; 6549. Published as "ane" (9263), which fits none of the others
+6246		U	open
+6360	przesłać	N	b6648 "Należy [] dalsze wiadomości"; b6257 same; a7013 ". [] raport szczegółowy"; m9460 "[]^7-ła tymże armjom"
+6642	10	X	earlier work: p9263,p9317,p8975,p9285,p9293,p9300,p9395,p9457,values
+6753	posel	X	earlier work: p9266,p9363,values
+7063	żo	X	earlier work: p8984,p9238,p8974,p9266
+7166	uzyskać	X	earlier work: p9285,p8984,p9244,p8992,p9363
+7464	jeżeli	N	6512 opens "[] starania poselstwa .. nie odniosły skutku, to należy"; m8985d "[] wyjadą, to"; a6323 "[] chcą się do niej"; b7031 "proszę o zgodę i, [] takowa nastąpi, proszę o wskazówki"
+7766	niech	X	earlier work: p9263,p9266
+7812	/	X	own companion paper (kodst47): A | 36918x, same plaintext: "4 / 2", "27 [] 2"
+7977		U	open
+8060	dzie.. (^4 only)	C	^4 = dzie is N: a6402 "odej-[]^4", f9258 "wyje-[]^4", m9296 "[]^4-jo-w-j". Whole word open: Dziedzic fits a6381 (Dziedzic-ki) and the station Dziedzice, but 6508 has "do []-i"; dziec-i fits 6508, fails a6381; a6579 "wy-[]^5-li-ć"
+8433	pro	X	earlier work: p9417,p9427,p9241,p9244,p9248
+8578		U	6512 "starania poselstwa z-[]-enia procentu": zniżenia, zmniejszenia, zniesienia, zrzeczenia. niż has its own unit (0719); 6295 spells zmniejsza- in pieces
+8770	ły	X	earlier work: p9317,p9330,p8984,p9293,p9241,p9266,p9457,values
+8977		U	6554 "jaknaj[] przesłać"; b6667 "musi być jaknaj[] w Warszawie". Sense "as soon as possible"; rychlej or wcześniej (prędzej, szybciej are spelled out after naj elsewhere)
+9098	ni	X	earlier work: p8975,p9293,p9445,p9457,values
+9107	pracow	N	b6291 "o []anie szczegółów"; b6392 "o-[]-ać wiadomości"; b6506 "należy współ-[]-ać nadal"; b7059 "o-[]-anie wspólnej akcji"; 6517 "[]-ni-k"
+9788	skutek	X	earlier work: p9263,p9383,p9285,p9457,values

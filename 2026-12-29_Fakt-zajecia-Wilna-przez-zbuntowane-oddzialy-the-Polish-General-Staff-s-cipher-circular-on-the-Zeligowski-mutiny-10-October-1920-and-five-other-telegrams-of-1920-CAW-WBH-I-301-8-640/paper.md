@@ -1,7 +1,7 @@
 ---
 title: '"Fakt zajęcia Wilna przez zbuntowane oddziały": the Polish General Staff''s cipher circular on the Żeligowski mutiny, 10 October 1920, and five other telegrams of 1920 (Kod St I; CAW-WBH I.301.8.640)'
 author: 'Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029)'
-date: 'Working paper v2, 29 December 2026'
+date: 'Working paper v3, 29 December 2026'
 geometry: margin=2.3cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -18,9 +18,11 @@ On 9 October 1920 General Lucjan Żeligowski's Lithuanian–Belorussian division
 - **40905** (29 September, to Rome). The general who is military plenipotentiary may return home from 30 September "to take up very important functions".
 - **78086** (8 January, to Bucharest). Ukrainians of Petlura's army returning to Galicia go to the stage post of the State Office for Prisoners, Refugees and Workers (J.U.R.) at Mikulińce.
 
-Of 1,334 code units, **1,277 are read (95.7%)**: 68.5% from the published key's grade A/B values alone, 85.8% with values from other contributors and from earlier papers, and the rest with new values (7.8% supported by two or more places or by print, 2.1% fixed at one place). By words: 640 of 702 (91.2%). Each telegram stands at 90% of its words or more. 38933, 44126 and 46780 are only just over that mark, and each would fall below it without its less firm new values. Square brackets mark holes and supplied parts; words marked (?) are conjectures. Neither is counted as read.
+Of 1,334 code units, **1,277 are read (95.7%)**: 68.5% from the published key's grade A/B values alone, 85.8% with values from other contributors and from earlier papers, and the rest with new values (7.9% supported by two or more places or by print, 2.1% fixed at one place). By words: 640 of 701 (91.3%). Each telegram stands at 90% of its words or more. 38933, 44126 and 46780 are only just over that mark, and each would fall below it without its less firm new values. Square brackets mark holes and supplied parts; words marked (?) are conjectures. Neither is counted as read.
 
 **Version 2** corrects one word. Unit 6471 is *lip-*, not *czerw-*: the circular 46780 speaks of the Polish defeat "w lipcu" (July 1920), not "w czerwcu" (June). The evidence is in `values.tsv`. The counts of units and words read are unchanged.
+
+**Version 3** corrects one more. Unit 8444 is *dłu-*, not *bli-*: in 47525 the armistice line runs "wzdłuż Rybczanki i Ilii", along the rivers Rybczanka and Ilia, not "near" them. The evidence is in `values.tsv`. Two words of the earlier text are now one, and it is read: the total falls from 702 words to 701.
 
 **Status.** These are not first decipherments: the code was broken by others. As far as checked (CypherSolver at commit `b493608da0`, its issues and pull requests; Zenodo; the AI Decipherment Register; web searches; 29 December 2026), no reading of these telegrams has been published. This paper gives the first full published texts, as far as checked. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III; the document collections on the Żeligowski affair and on the Riga conference; the Piłsudski Institute's fonds 701, whose folder 2/30 has other telegrams on the taking of Wilno. The circular 46780 above all should be looked for there: a clear copy may exist.
 
@@ -33,7 +35,7 @@ Of 1,334 code units, **1,277 are read (95.7%)**: 68.5% from the published key's 
 | 40905 | 44460/II | 29 Sep | military plenipotentiary, Rome; Rozwadowski | 7:113 | 58/60 (96.7%) | 32/34 (94.1%) |
 | 44126 | 44482/II | 30 Sep | Paris, London, Bucharest, Washington; radio Helsinki, Reval, Riga | 7:121 | 211/220 (95.9%) | 113/125 (90.4%) |
 | 46780 | 45871/II | 10 Oct | circular | 3:49 | 568/598 (95.0%) | 269/298 (90.3%) |
-| 47525 | 43941/II | 15 Oct | attachés in 18 posts | 3:47 | 176/180 (97.8%) | 92/98 (93.9%) |
+| 47525 | 43941/II | 15 Oct | attachés in 18 posts | 3:47 | 176/180 (97.8%) | 92/97 (94.8%) |
 
 # Method
 
@@ -106,6 +108,6 @@ The Kod St I table, the permutation model and `fit.py` are the work of Craig Van
 
 ## 47525, 15 Oct 1920, attachés in 18 posts, 640/3:47
 
-*Polish.* W rejonie Kojdanowa odparliśmy silne ataki bolszewików, biorąc 700(?) jeńców i zdobycz. Warunki pokoju i rozejmu podpisane w Rydze 12 1.(?) Linję rozejmową stanowi linja frontu od południa aż do Nieświeża, stąd na północ wzdłuż dawnej granicy: na wschód od Nieświeża - Rubieżewicze - Wołmy - […]owa, w zbliż[eniu] Rybczanki i Ilii, na wschód od Dokrzyc(!) i wzdłuż wschodniej granicy gubernji wileńskiej do Dźwiny(?). Metus wojska sowieckie cofną się o 15 kilometrów na wschód od linji rozejmu. Rozejm obowiązuje po upływie 144 godzin, to jest od dnia 18 października. Na południu nasz front biegnie: Jarmolińce - Starokonstantynów - Ostropol(?) - Zwiahel, Olewsk, Łachowa, Słuck.
+*Polish.* W rejonie Kojdanowa odparliśmy silne ataki bolszewików, biorąc 700(?) jeńców i zdobycz. Warunki pokoju i rozejmu podpisane w Rydze 12 1.(?) Linję rozejmową stanowi linja frontu od południa aż do Nieświeża, stąd na północ wzdłuż dawnej granicy: na wschód od Nieświeża - Rubieżewicze - Wołmy - […]owa, wzdłuż Rybczanki i Ilii, na wschód od Dokrzyc(!) i wzdłuż wschodniej granicy gubernji wileńskiej do Dźwiny(?). Metus wojska sowieckie cofną się o 15 kilometrów na wschód od linji rozejmu. Rozejm obowiązuje po upływie 144 godzin, to jest od dnia 18 października. Na południu nasz front biegnie: Jarmolińce - Starokonstantynów - Ostropol(?) - Zwiahel, Olewsk, Łachowa, Słuck.
 
-*English.* Near Kojdanów we beat off strong Bolshevik attacks, taking 700(?) prisoners and booty. The terms of peace and armistice were signed in Riga on the 12th. The armistice line is the front line from the south as far as Nieśwież, from there northward along the old boundary: east of Nieśwież - Rubieżewicze - Wołma - […], near Rybczanka and Ilia, east of Dokszyce and along the eastern boundary of Wilno province to the Dvina(?). [Key word METUS] The Soviet troops will withdraw 15 kilometres east of the armistice line. The armistice is in force after the lapse of 144 hours, that is, from 18 October. In the south our front runs: Jarmolińce - Starokonstantynów - Ostropol(?) - Zwiahel, Olewsk, Łachwa, Słuck.
+*English.* Near Kojdanów we beat off strong Bolshevik attacks, taking 700(?) prisoners and booty. The terms of peace and armistice were signed in Riga on the 12th. The armistice line is the front line from the south as far as Nieśwież, from there northward along the old boundary: east of Nieśwież - Rubieżewicze - Wołma - […], along the Rybczanka and the Ilia, east of Dokszyce and along the eastern boundary of Wilno province to the Dvina(?). [Key word METUS] The Soviet troops will withdraw 15 kilometres east of the armistice line. The armistice is in force after the lapse of 144 hours, that is, from 18 October. In the south our front runs: Jarmolińce - Starokonstantynów - Ostropol(?) - Zwiahel, Olewsk, Łachwa, Słuck.

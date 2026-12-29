@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 1"
+date: "28 December 2026 · working paper, version 2 (29 December 2026)"
 ---
 
 # Summary
@@ -17,7 +17,9 @@ Five telegrams of the Polish Supreme Command (Naczelne Dowództwo WP, Oddział I
 * **9269** (Ew. 7317/II, 16 February, to twelve posts): the government has begun to study the Bolshevik peace proposal.
 * **9263** (4002/II, 23 January, to General Karnicki at Denikin's headquarters): cipher instructions, among them that long telegrams are to be enciphered "changing the word several times".
 
-Taking the fullest copy of each, 604 of 646 code units are read (93.5%); 438 (67.8%) read with grade A or B values of the published key alone, and 558 (86.4%) without the new values that rest on one place or one parallel. Each text is read to at least 92.2%.
+Taking the fullest copy of each, 605 of 646 code units are read (93.7%); 438 (67.8%) read with grade A or B values of the published key alone, and 559 (86.5%) without the new values that rest on one place or one parallel. Each text is read to at least 93.0%.
+
+**Version 2** (29 December 2026) corrects one conjecture. Unit 6200 is *należy*, not *ane*: 9263 has "długie depesze szyfrow(ać) należy", long telegrams should be enciphered. The sense is the same; the unit now counts as read. The evidence is in `values.tsv`.
 
 **Status.** These are not first decipherments. The key is the work of others, and CypherSolver has shown rough machine lookups of OCR groups from these pages since 13 December 2026 (`research/audit_2026-12-13_kodst`). As far as checked, this paper gives the first full published texts. The check covered CypherSolver (files, issues, pull requests), Zenodo, the AI Decipherment Register, several solvers' repositories and web searches. It did **not** cover the printed collection *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. II (1961), nor the war communiqués of 10–16 February 1920; either may contain related or identical text.
 
@@ -55,14 +57,14 @@ The numbers are those of a CypherSolver audit list; the entries are no longer in
 
 | Text | Units | Key A/B | K | E, P | S | New A | New B | Read | % | % without B |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 9263 | 129 | 91 | 9 | 1 | 0 | 7 | 11 | 119 | 92.2 | 83.7 |
+| 9263 | 129 | 91 | 9 | 1 | 0 | 8 | 11 | 120 | 93.0 | 84.5 |
 | 9265 | 95 | 68 | 9 | 1 | 1 | 11 | 2 | 92 | 96.8 | 94.7 |
 | 9265 R | 248 | 163 | 20 | 5 | 1 | 27 | 15 | 231 | 93.1 | 87.1 |
 | 9267 | 152 | 104 | 11 | 3 | 3 | 14 | 9 | 144 | 94.7 | 88.8 |
 | 9267 R | 152 | 104 | 11 | 3 | 3 | 14 | 9 | 144 | 94.7 | 88.8 |
 | 9268 | 68 | 45 | 3 | 1 | 0 | 6 | 9 | 64 | 94.1 | 80.9 |
 | 9269 | 49 | 35 | 3 | 2 | 0 | 4 | 2 | 46 | 93.9 | 89.8 |
-| Fullest copies | 646 | 438 | 46 | 12 | 4 | 58 | 46 | 604 | 93.5 | 86.4 |
+| Fullest copies | 646 | 438 | 46 | 12 | 4 | 59 | 46 | 605 | 93.7 | 86.5 |
 
 **Slips.** The two versions of 9265 and of 9267 were enciphered separately, so they check each other. Over 247 shared places they differ in eight: five times by one figure (7181 for 7180, 3040 for 3840), twice by a swap (2564 for 2654, 5628 for 5682), once by the same change in two figures (0078 for 2278). These look like clerks' errors, not separate code entries; a unit that occurs only once and has no value may be one too.
 
@@ -72,9 +74,9 @@ The numbers are those of a CypherSolver audit list; the entries are no longer in
 
 Square brackets: conjecture, or [...] for unread units; round brackets: supplied endings and words.
 
-**9263.** *Czytać dokładnie objaśnienie na stronie [...] szyfru 3. Długie depesze szyfrow[ane], zmieniając kilkakrotnie słowo. – Poczta przez [...]kowski(ego) otrzymana. [...]ski. Jeżeli możliwe, Pawłow, Andreewsk(i) niech jadą do Piatigor(s)ka. Konieczna [...] konsulatu [...]icu s Sewastopolu. Zatrzymany [został] z [...]lskim do powrotu [...]tka. [...] uzupełnię w końcu stycznia. Urlop dla generała obiecany z chwilą mego powrotu. Proszę telegrafować potwierdzenie odbioru depeszy i wiadomości.*
+**9263.** *Czytać dokładnie objaśnienie na stronie [...] szyfru 3. Długie depesze szyfrow(ać) należy, zmieniając kilkakrotnie słowo. – Poczta przez [...]kowski(ego) otrzymana. [...]ski. Jeżeli możliwe, Pawłow, Andreewsk(i) niech jadą do Piatigor(s)ka. Konieczna [...] konsulatu [...]icu s Sewastopolu. Zatrzymany [został] z [...]lskim do powrotu [...]tka. [...] uzupełnię w końcu stycznia. Urlop dla generała obiecany z chwilą mego powrotu. Proszę telegrafować potwierdzenie odbioru depeszy i wiadomości.*
 
-"Read carefully the explanation on page [...] of cipher 3. Long telegrams (are to be) enciphered changing the word several times. – Mail by [...]kowski received. [...]ski. If possible, let Pavlov (and) Andreevsk(i) go to Pyatigorsk. [...] of the consulate [...] Sevastopol is necessary. (He) [has been] kept back with [...]lski until the return of [...]. I shall complete [...] at the end of January. Leave for the General is promised as soon as I return. Please telegraph confirmation that the telegram and the news have been received."
+"Read carefully the explanation on page [...] of cipher 3. Long telegrams should be enciphered, changing the word several times. – Mail by [...]kowski received. [...]ski. If possible, let Pavlov (and) Andreevsk(i) go to Pyatigorsk. [...] of the consulate [...] Sevastopol is necessary. (He) [has been] kept back with [...]lski until the return of [...]. I shall complete [...] at the end of January. Leave for the General is promised as soon as I return. Please telegraph confirmation that the telegram and the news have been received."
 
 **9265.** *Wojska nasze i łotewskie zaję(ły) końcową linję ofensywy: rzeka Siniucha – jezioro Oswja – Dryssa. Denikin podobno [ustąpi]ł i wyjechał do Konstantynopola. Jego miejsce podobno zajął generał Wrangel. Stwierdzono porozumienie Litwy z Niemcami. Francuski attaché w [...] depeszował do Paryża o wstrzymanie wysłania obiecanych Litwie amunicji i [...]ów.*
 
@@ -106,7 +108,7 @@ The code units before "że" are unread; "the (mistaken) impression" is the sense
 * **Changing the word.** The instruction in 9263 is followed on the sheet itself, which changes its digit order at the group 3333. The Riga copy of 9265 does the same at 4444. Such groups are known from other telegrams in this code (CypherSolver, `kodst1920`, NOTES). That *słowo* here means the key word behind the digit order is an inference; 6652 has "szyfrowany słowem METUS".
 * **What Haller disowned.** The telegram with a number beginning 67 is not among PDF pages 29–39, where its number would fall. It would show what Section II had told Paris about an armistice.
 
-**Limits.** Forty-two of the 646 units are unread or conjectural, many of them in names of people and places. No clear draft was found. The outgoing drafts in CAW I.301.8.629, 630 and 647 were not searched for these numbers.
+**Limits.** Forty-one of the 646 units are unread or conjectural, many of them in names of people and places. No clear draft was found. The outgoing drafts in CAW I.301.8.629, 630 and 647 were not searched for these numbers.
 
 # References
 

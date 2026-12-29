@@ -1,6 +1,6 @@
 # Data for: five Polish General Staff cipher telegrams of January and February 1920 (Kod St I), CypherSolver audit nos. 9263, 9265, 9267, 9268, 9269
 
-Mark Vladimir Prizmic, 28 December 2026 (working paper v1). CC BY 4.0.
+Mark Vladimir Prizmic, 28 December 2026 (working paper v2; v2 corrects unit 6200 to należy, "szyfrow(ać) należy" in 9263). CC BY 4.0.
 
 | File | Content |
 |---|---|
