@@ -1,0 +1,2 @@
+# Intended text of each cipher passage, in the order of data.txt, divided by " / ". {n} = a sign that is not read.
+S1 la primera noticia que tengo de victoria de tamaulipas / canales ha salido de victoria con una fuerza para linares de monterey han salido setecientos infantes para linares y manana saldra de aqui / va a matamoros / el rumbo de tula

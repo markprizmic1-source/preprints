@@ -1,0 +1,5 @@
+tel.  key  signs  not read  slips  runs
+S1   L    186     0      8   4
+      laprimeranoticiaquetengodevictoriadetamaulimas  ->  la primera noticia que tengo de victoria de tamaulipas  (1)
+      canaleshasalidodevictoriaconunafuer{93}aparalfaresdemontereehansalid{77}setecientosinfantesparalina{37}esemananasaldradeaqui  ->  canales ha salido de victoria con una fuerza para linares de monterey han salido setecientos infantes para linares y manana saldra de aqui  (7)
+all: signs 186 | not read 0 | slips mended 8
