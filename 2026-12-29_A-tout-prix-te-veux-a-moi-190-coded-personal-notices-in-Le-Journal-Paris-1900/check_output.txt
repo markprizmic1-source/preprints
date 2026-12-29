@@ -1,0 +1,43 @@
+rows: 196
+new coded notices (not in the CypherSolver lists or the Adams sweep): 190
+read to 90% or more (by sense): 127
+read 1-89%: 52   not read (0%): 11
+by month (new / 90%+):
+  1900-01   9   9
+  1900-02  11   6
+  1900-03  17  13
+  1900-04  12   8
+  1900-05  22  16
+  1900-06  20  15
+  1900-07  14   8
+  1900-08  21  12
+  1900-09  24  12
+  1900-10  11   8
+  1900-11  12   8
+  1900-12  17  12
+mechanical test of the 90%+ notices: 2286 printed words, 2152 accounted for (94.1%): 428 through the key, 491 plain words not repeated in an elided reading
+word count: notices with 90%+ of printed words accounted for: 135 of 190 new; of the 127 read by sense: 99
+read to 90% or more by sense AND by word count: 99
+notices where under 80% of printed words are accounted for (abbreviations, misprints): 6
+   1900-02-b 11/15
+   1900-03-c 11/14
+   1900-09-b 14/19
+   1900-12-c 15/21
+   1900-12-e 13/17
+   1900-12-n 11/15
+keys of the 90%+ notices:
+  shift 1 back                         45
+  whole notice written backwards       39
+  words written backwards              17
+  other fixed shift                    11
+  shift 1 and each word reversed       6
+  T. 2 letter swaps                    4
+  atbash                               2
+  letters scrambled within words       2
+  reversed alphabet without W          1
+sample  shift 1, no W   : mon amour
+sample  T. 2 swaps      : cabour plage
+sample  atbash          : tres inqgite
+sample  shift 6 fwd noW : ne vai pas je rentre
+sample  shift 7 fwd noW : dimanch
+sample  reversed alph.  : coucher
