@@ -8,5 +8,5 @@
 
 No images are included; the scans are linked in the paper.
 Transcription, decipherment and drafting were done with Claude (Anthropic) under the author's direction. There is no independent second transcription.
-Key P is that of CypherSolver's targets/palacios1876; the sheets are listed in its survey (research/hunt_2026-12-23/mexico/held.json).
+Key P is that of CypherSolver's targets/palacios1876; key E that of Narváez 2015 (CypherSolver targets/escobedo1876); the sheets are listed in its survey (research/hunt_2026-12-23/mexico/held.json).
 Licence CC BY 4.0.

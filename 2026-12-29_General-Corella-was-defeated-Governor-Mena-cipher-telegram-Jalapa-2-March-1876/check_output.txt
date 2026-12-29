@@ -1,0 +1,4 @@
+tel.  key  signs  not read  slips  runs
+S1   E    281     0     14   1
+      dicenmedeorizabaquegeneralcorenafucderotadosancrialtresleguasyanhustlanhabiendoentehuacanmuccasmujeresyjefesmarceloleonsaliocosamaloalamencuentroenemigodireresultadoanochelegofuerzpperotefederalseguninformansusteblocreeconvenientesiruaszdecirmerumboquelevaparaareglarmisoperaciones  ->  dicenme de orizaba que general corela fue derotado san cristobal tres leguas yanhuitlan habiendo en tehuacan muchas mujeres y jefes marcelo leon salio cosamaloapam encuentro enemigo dire resultado anoche lego fuerza perote federal segun informan si usted lo cree conveniente sirvase decirme rumbo que leva para areglar mis operaciones  (14)
+all: signs 281 | not read 0 | slips mended 14

@@ -3,7 +3,7 @@ title: "“Without cavalry I can do nothing against Rocha”: six cipher telegra
 author: "Mark Vladimir Prizmic`\\\\`{=latex}`\\small`{=latex} Independent Researcher, Anaheim, CA; ORCID 0009-0005-7729-3029"
 header-includes:
   - \usepackage{xurl}
-date: "Working paper, version 1, 29 December 2026"
+date: "Working paper, version 2, 29 December 2026"
 geometry: margin=2.2cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -11,7 +11,7 @@ mainfont: DejaVu Serif
 
 ## Abstract
 
-At three in the morning of 17 February 1876, as the revolution of Tuxtepec spread, General Sóstenes Rocha left Celaya with eight companions, and the government ordered his arrest. A file of the Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA) follows the hunt for him, and has six telegrams to the Minister of War, Ignacio Mejía, that are wholly or partly in cipher. The longest, from General M. Palacios at San Luis Potosí on 3 March, has no decipherment in the file and is read here: Palacios can do nothing against Rocha without cavalry, the orders to mount his men have not come, and the neglect may let the rebels grow. The other five have the ministry's own clear text and are edited here with their four keys. Palacios's key is not new: it is in the CypherSolver project, from other telegrams of his. Of 687 cipher signs, 23 are mended as slips and 6 are not read.
+At three in the morning of 17 February 1876, as the revolution of Tuxtepec spread, General Sóstenes Rocha left Celaya with eight companions, and the government ordered his arrest. A file of the Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA) follows the hunt for him, and has six telegrams to the Minister of War, Ignacio Mejía, that are wholly or partly in cipher. The longest, from General M. Palacios at San Luis Potosí on 3 March, has no decipherment in the file and is read here: Palacios can do nothing against Rocha without cavalry, the orders to mount his men have not come, and the neglect may let the rebels grow. The other five have the ministry's own clear text and are edited here with their four keys. Two of the keys are not new: Palacios's is in the CypherSolver project, from other telegrams of his, and Escobedo's was published by Roberto Narváez in 2015. Of 687 cipher signs, 23 are mended as slips and 6 are not read.
 
 ## 1. The telegrams
 
@@ -36,7 +36,9 @@ A slip is counted wherever a sign must be changed, added or dropped. The word se
 
 **P** (Palacios). One letter for one letter, with *w* between words; in nos. 1 and 2 four of the signs carry an accent, which no. 4 leaves out. á *l*, b *m*, c *n*, d *d*, é *o*, f *q*, g *r*, h *h*, i *s*, j *u*, l *v*, ll *ll*, m *x*, n *z*, ó *a*, p *p*, q *b*, r *c*, s *e*, t *t*, ú *f*, v *g*, x *i*, y *y*. This is the key published by the CypherSolver project in `targets/palacios1876`, from eight telegrams of January to April 1876 in files 11530 and 11632, and used there by A. J. Condey (`condey1876`) and in part by Tolentino (`tolentino1875b`). None of those telegrams is one of these. The clear copy of no. 1 confirms it.
 
-**E** (Escobedo). Pairs of the letters x, y, z, k, b, g, i. The 17 that occur are read from the letters over them: xx *a*, yx *b*, kx *c*, bx *d*, zx *e*, kb *h*, xg *l*, yg *m*, kg and ki *n*, zg and zi *o*, bz *s*, zz *t*, xk *u*, bk *y*, zk *z*. CypherSolver's survey lists this cipher for other telegrams of his.
+**E** (Escobedo). Pairs of the letters x, y, z, k, b. Roberto Narváez published the table in 2015 from a telegram of Escobedo of 17 March 1876,[^2] and CypherSolver (`targets/escobedo1876`) showed that it is a square of five by five. The pairs that occur here agree with it, and with the letters written over them in the file: xx *a*, yx *b*, kx *c*, bx *d*, zx *e*, kb *h*, xg *l*, yg *m*, kg and ki *n*, zg and zi *o*, bz *s*, zz *t*, xk *u*, bk *y*, zk *z*. The forms with g and i are variants of the pairs with y (xy, yy, ky, zy).
+
+[^2]: R. Narváez, "Algunos ejemplos de criptografía militar mexicana (1860–1879)", *Historia Mexicana* 65:2 (2015), pp. 866–869, <https://www.scielo.org.mx/pdf/hm/v65n2/2448-6531-hm-65-02-00841.pdf>.
 
 **R** (Revueltas). One letter for one letter: m *a*, d *c*, g *d*, n *e*, b *f*, l *g*, a *h*, u *l*, e *n*, f *o*, v *r*, q *u*. In this key *u* is written for *l*, and *q* for *u*.
 
@@ -82,13 +84,18 @@ The signs were read from enlarged scans by one reader; there is no independent s
 
 ## 7. Search for earlier readings
 
-On 29 December 2026 the CypherSolver repository (commit 7b7478d), GitHub code search, Zenodo and the web were searched for the file number and the names. CypherSolver's survey (`research/hunt_2026-12-23/mexico/held.json`) lists pp. 4–7, 8, 22 and 26 of this file as readable and says that no. 2 is in the key of no. 1; it gives no reading of any of them. No other reading was found. Narváez's articles and book were not seen in full.
+On 29 December 2026 the CypherSolver repository (commit 7b7478d), GitHub code search, Zenodo and the web were searched for the file number and the names. CypherSolver's survey (`research/hunt_2026-12-23/mexico/held.json`) lists pp. 4–7, 8, 22 and 26 of this file as readable and says that no. 2 is in the key of no. 1; it gives no reading of any of them. No other reading was found. Narváez's article of 2015 is cited for key E as reported by CypherSolver; his book was not seen.
 
 ## 8. Data
 
 `data.txt` has the telegrams with their signs, `keys.tsv` the keys with the source of each value, and `readings.txt` the intended text of each passage. `python3 check.py` decodes them and prints the counts given here (`check_output.txt`). The files are in the data archive that goes with this paper.
 
+## Change in version 2
+
+Version 1 gave key E without saying that it had been published by Narváez in 2015. This is put right in the abstract and in section 2. The readings and counts are the same.
+
 ## Sources
 
 1. AHSEDENA, Operaciones Militares, exp. XI/481.4/11565 (General Rocha, 1876), scans published by Memórica México (note 1).
-2. CypherSolver, <https://github.com/dbourdeau/cyphersolver>, `targets/palacios1876`, `targets/condey1876`, `targets/tolentino1875b` and `research/hunt_2026-12-23/mexico/held.json`.
+2. CypherSolver, <https://github.com/dbourdeau/cyphersolver>, `targets/palacios1876`, `targets/condey1876`, `targets/tolentino1875b` and `targets/escobedo1876`, and the survey named in section 7.
+3. Narváez 2015 (note 2).
