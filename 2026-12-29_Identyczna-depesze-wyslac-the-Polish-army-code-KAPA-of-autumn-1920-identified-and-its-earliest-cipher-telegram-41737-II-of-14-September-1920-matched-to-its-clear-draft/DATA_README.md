@@ -1,6 +1,6 @@
 # Data for: the Polish army code "KAPA" of autumn 1920 identified, and its earliest cipher telegram (41737/II, 14 September 1920) matched to its clear draft
 
-Mark Vladimir Prizmic, 29 December 2026 (working paper v1). CC BY 4.0.
+Mark Vladimir Prizmic, 29 December 2026 (working paper v1). CC BY 4.0. Zenodo: https://doi.org/10.5281/zenodo.25754802
 
 | File | Content |
 |---|---|
