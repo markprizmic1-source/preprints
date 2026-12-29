@@ -1,0 +1,72 @@
+tel.  key  signs  open  slips  runs
+S01   L    325     0      3   41
+      elgenerasolvera  ->  el general Olvera  (1)
+      huerza  ->  fuerza  (1)
+      tomarioverde  ->  tomar Rioverde  (1)
+S02   L    135     0      0   11
+S03   L     84     0      0   6
+S04   C     22     0      1   2
+      rodriguec  ->  Rodriguez  (1)
+S05   C     28     0      0   1
+S06   C     27     0      0   2
+S07   P     30     0      0   1
+S08   P      6     0      0   1
+S09   P     31     0      2   4
+      luedaevacuad  ->  queda evacuad  (1)
+      luinientos  ->  quinientos  (1)
+S10   G      9     0      0   1
+S11   G    151     0     22   1
+      salgoahacerlacampañadelsurlascaballeriasdelestadoson{81}nferiordsflaslelenemigocreoqdenohabrialific{33}ltahenq{29}eeslo{93}edo{14}emandaraciendra{49}onesquetraeelgralneri  ->  salgo a hacer la campaña del sur las caballerias del estado son inferiores a las del enemigo creo q no habria dificultad en q el gral Escobedo me mande cien dragones que trae el gral Neri  (22)
+S12   C    122     0      3   4
+      lasu{91}levasiondeguadarrama  ->  la sublevacion de Guadarrama  (2)
+      estensivoel{82}itioalestado  ->  estensivo el sitio al estado  (1)
+S13   G     51     0     10   1
+      garciacadenallegoanocheaestan{52}sep{17}e{15}ep{17}esentaqdehago  ->  Garcia Cadena llego anoche a esta no se ha presentado q hago  (10)
+S14   K     24     0      0   1
+S15   K     17     0      2   1
+      mananasigoactopan  ->  mañana sigo a Actopan  (2)
+S16   K     64     0      8   2
+      yncorporacioñregimientossinnpvedadmanañaquere{43}etaro  ->  yncorporacion regimiento sin novedad mañana Queretaro  (7)
+      tequisquiapap  ->  Tequisquiapan  (1)
+S17   K     26     0      4   1
+      hoytengouresniassiñhaberes  ->  hoy tengo urensia sin haberes  (4)
+S18   O     66     0      1   5
+      tresdiaidehaberes  ->  tres dias de haberes  (1)
+S19   M    364     0     47   7
+      anochellegoaestepuerntoelgeneralmanuelmarquezab{77}rdodelpailebotpccidentaldebembarcandodenoie  ->  anoche llego a este puerto el general Manuel Marquez a bordo del pailebot Occidental desembarcando de noche  (6)
+      meelobjetodesuvenidaescraslaedarsufamiliaaljbajacalifornia  ->  me el objeto de su venida es trasladar su familia a la Baja California  (3)
+      cestoime{65}idederponerlo  ->  creo de mi deber ponerlo  (7)
+      deustedsuppgo  ->  de usted supongo  (2)
+      marasselastienefuraedeeutalodalbdadnuechcreopopoddicarquelaalejaar  ->  miras si las tiene fuera de esta localidad pues creo poder indicar que la aleja  (17)
+      acontecibientoulteriorpuesesraro  ->  acontecimiento ulterior pues es raro  (1)
+      quieraconn{15}servarasuladocreod{77}rrfsponderdelosbuquesycontinuajiaosiendossternapesadilla  ->  quiera conservar a su lado creo responder de los buques y continuar yo siendo eterna pesadilla  (11)
+S20   R    412     4     30   22
+      DEgrtambienm DAR   ->  DE QUE tambien m DAR  (2)
+      SEconformacondeeirme QUE ya  ->  SE conforma con decirme QUE ya  (1)
+      para QUE dichhsum  ->  para QUE dicha sum  (1)
+      aSEmantengaendepositoyluyNO{53}nosmnpeo  ->  a SE mantenga en deposito y luy NO {53}nos un peso  (2)
+      loosgefessossficialesyns TROPA DEmi  ->  los gefes los oficiales y TROPA DE mi  (5)
+      SUsuborainacionSUdcsiplinaylealtad  ->  SU subordinacion SU disciplina y lealtad  (3)
+      unprofundosinencio  ->  un profundo silencio  (1)
+      HAgroducxdounefectoterriyle  ->  HA producido un efecto terrible  (3)
+       QUE pro{30}imamenreestallaraDEnuvs UNA  REVOLUCION emificadacon{371}y{355}  ->  QUE proximamente reestallara DE nuevas UNA REVOLUCION ramificada con {371} y {355}  (7)
+       NUESTRA deplorablesituacHAon  ->  NUESTRA deplorable situacion  (1)
+      sparavñlarENdondenos  ->  s para volar EN donde nos  (1)
+      yDEmorirmhjorpeleando QUE agobiadosys POR LAmiseria  ->  y DE morir mejor peleando QUE agobiados POR LA miseria  (3)
+S21   R    367     0     34   34
+       QUE SEcELainero  ->  QUE SE recibe EL dinero  (6)
+      pagarentesDEmarchar  ->  pagar antes DE marchar  (1)
+       QUE marchama LO(S)  QUE   ->  QUE marcha mas LO(S) QUE  (1)
+      NOaelEL CAMINO   ->  NO hay en EL CAMINO  (3)
+      DElicnyNO TIENEN   ->  DE lienso y NO TIENEN  (3)
+      tapizadaDEnievez  ->  tapizada DE nieves  (1)
+      pereceranDEfriomvchosaz  ->  pereceran DE frio muchos  (3)
+      samva UNA responsa{87}ilidadzan GRANDE   ->  salvar UNA responsabilidad tan GRANDE  (4)
+      LA MUERTE DEtadzo SOLDADOS   ->  LA MUERTE DE todos SOLDADOS  (3)
+       MARCHA rin DAR  NADA   ->  MARCHA n y no DAR NADA  (3)
+      marcharDEafi  ->  marchar DE aqui  (2)
+       QUEDA mandandl  ->  QUEDA mandando  (1)
+      ELinvadido LO(S) e MODO   ->  es invadido LO(S) es MODO  (3)
+S22   R     35     0      1   8
+      otray FUERZA  QUE   ->  otras FUERZA QUE  (1)
+all: signs 2396 | signs whose value is not proved 4 | slips mended 168

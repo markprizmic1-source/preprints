@@ -1,0 +1,24 @@
+# Intended text of every cipher run, in the order of data.txt. One line per telegram; runs separated by " / ".
+# "=" means: exactly as the key gives it. {n} = sign whose value is not proved. Slips of the clerks are mended here and counted by check.py.
+S01 gente / gente / armas un clarin / cien armas / fuego / clarin / reunieron / porcion / Sausillo / es gefe / ellos subieron al / estando / el general Olvera / a verlos / general / desairaron / dinero / disolviese / fuerza / pedian / pueblo / entraron / fuerzas / pueblo / repiques / campana / nombrado general / es / segundo / gefe / la caballeria / segundo / la infanteria / salir / Jalpan / tomar Rioverde / numero / hombres / soldados / sierra / sus contornos
+S02 gobernador / Queretaro / plaza / la sierra se ha sublevado y / en Jalpa hay trescientos reveldes / Rioverde doscientos / gobernador / salgan cien / reforzar / fuerza / Rioverde
+S03 defienda Rioverde / general Joaquin Martinez a la sierra / obrar / combinacion / fuerza de Rioverde / rumbo
+S04 coronel Manuel / Rodriguez
+S05 el redactor Urbano Gomez recibio
+S06 marchar mañana / cuartel general
+S07 salgo para Lagos vienen mil zatecas
+S08 una orn
+S09 queda evacuad / quinientos / mal / faltan
+S10 caballeria
+S11 salgo a hacer la campaña del sur las caballerias del estado son inferiores a las del enemigo creo q no habria dificultad en q el gral Escobedo me mande cien dragones que trae el gral Neri
+S12 la sublevacion de Guadarrama / local contra los poderes de Jalisco el ejecutivo desea / estensivo el sitio al estado / no esta la legislatura a la altura
+S13 Garcia Cadena llego anoche a esta no se ha presentado q hago
+S14 mañana pernocto en Tizayuca
+S15 mañana sigo a Actopan
+S16 yncorporacion regimiento sin novedad mañana Queretaro / Tequisquiapan
+S17 hoy tengo urensia sin haberes
+S18 tres dias de haberes / de Mexico a esa / llevaran conducta / libranz / a sobre esta para
+S19 anoche llego a este puerto el general Manuel Marquez a bordo del pailebot Occidental desembarcando de noche / me el objeto de su venida es trasladar su familia a la Baja California / creo de mi deber ponerlo / de usted supongo / miras si las tiene fuera de esta localidad pues creo poder indicar que la aleja / acontecimiento ulterior pues es raro / quiera conservar a su lado creo responder de los buques y continuar yo siendo eterna pesadilla
+S20 EL señor mi / nistro / DE QUE tambien m DAR / SE conforma con decirme QUE ya / y con motivo DE un / MOVIMIENTO preparatorio QUE SE ME mandaba ejecutar / PERO LO(S) QUE {252} SOLO ya / para QUE dicha sum / a SE mantenga en deposito y luy NO {53}nos un peso / HA(N) sabido / los gefes los oficiales y TROPA DE mi / SU subordinacion SU disciplina y lealtad / un profundo silencio / HA producido un efecto terrible / QUE ME prepare / datos fidedi / gnos para / QUE proximamente reestallara DE nuevas UNA REVOLUCION ramificada con {371} y {355} / NUESTRA deplorable situacion / apto / s para volar EN donde nos / y DE morir mejor peleando QUE agobiados POR LA miseria
+S21 a CABALLERIA / QUE SE recibe EL dinero / SE debe DE viveres AL comercio / pagar antes DE marchar / QUE marcha mas LO(S) QUE / alquiler DE / mulas para CARGA DE / y DE viveres y / NO hay en EL CAMINO / los cuarenta / pagar / mulas DESDE QUE SE embargan los SOLDADOS / SOLO chaqueta y / DE lienso y NO TIENEN / ni frazadas / tapizada DE nieves / sierra TODA y / pereceran DE frio muchos / salvar UNA responsabilidad tan GRANDE / LA MUERTE DE todos SOLDADOS / quincena / MARCHA n y no DAR NADA / QUE quedan / tan en LA miseria / marchar DE aqui / QUEDA mandando / GENERAL ACABO y ES / MAS antiguo QUE EL GENERAL F.CARRILLO MARCHA a SU(?) / LA FUERZA DE ATRAS o SE QUEDA / SE ejecuta VIOLENTO LO(S) / LA NOTICIA DE Ceballos ES / exagerada / ESTADO DE SINALOA / es invadido LO(S) es MODO
+S22 SE HA / AL frente DE UNA REVOLUCION TIENEN / SOLDADOS PERO SE / otras FUERZA QUE / EL ESTADO LUEGO QUE / EL MOVIMIENTO / TIENEN LA NOTICIA EL / DE MORELIA

@@ -1,0 +1,332 @@
+key	cipher	plain	source
+L	12	s	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	16	l	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	18	q	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	24	j	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	27	r	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	32	a	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	33	f	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	36	h	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	39	t	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	41	b	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	44	d	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	45	u	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	48	i	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	53	c	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	57	o	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	64	v	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	66	e	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	73	n	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	74	g	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	86	y	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	92	z	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	94	p	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+L	95	m	larranaga1869 (CypherSolver 13019; Narvaez 2015 table)
+C	15	n	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	17	v	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	19	m	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	21	e	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	27	a	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	29	ñ	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	32	u	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	35	r	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	37	h	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	42	s	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	56	t	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	58	j	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	61	o	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	67	l	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	69	rr	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	71	b	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	72	g	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	79	p	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	81	i	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	83	c	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	93	z	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+C	95	d	carrillo1869 (CypherSolver 13020; Narvaez 2015 table)
+P	1	u	rebuilt here: S07-S09, from the clear copy of S09
+P	2	o	rebuilt here: S07-S09, from the clear copy of S09
+P	3	i	rebuilt here: S07-S09, from the clear copy of S09
+P	4	e	rebuilt here: S07-S09, from the clear copy of S09
+P	5	c	rebuilt here: S07-S09, from the clear copy of S09
+P	6	a	rebuilt here: S07-S09, from the clear copy of S09
+P	7	p	rebuilt here: S07-S09, from the clear copy of S09
+P	8	m	rebuilt here: S07-S09, from the clear copy of S09
+P	9	d	rebuilt here: S07-S09, from the clear copy of S09
+P	11	s	rebuilt here: S07-S09, from the clear copy of S09
+P	14	l	rebuilt here: S07-S09, from the clear copy of S09
+P	15	t	rebuilt here: S07-S09, from the clear copy of S09
+P	16	r	rebuilt here: S07-S09, from the clear copy of S09
+P	18	n	rebuilt here: S07-S09, from the clear copy of S09
+P	21	g	rebuilt here: S07-S09, from the clear copy of S09
+P	22	f	rebuilt here: S07-S09, from the clear copy of S09
+P	28	v	rebuilt here: S07-S09, from the clear copy of S09
+P	36	z	rebuilt here: S07-S09, from the clear copy of S09
+G	12	e	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	16	f	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	18	a	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	22	l	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	24	p	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	25	c	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	32	d	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	39	u	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	45	g	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	47	r	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	53	ll	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	55	t	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	65	s	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	72	o	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	74	m	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	76	b	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	84	i	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	88	q	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	92	h	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	95	n	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+G	96	ñ	garciaguerra1871 (CypherSolver 11477); 16=f 74=m 76=b 96=ñ from clear copies of S11, S13
+K	74	m	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	42	a	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	46	a	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	49	a	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	83	ñ	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	81	n	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	84	n	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	86	n	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	34	p	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	33	p	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	52	e	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	56	e	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	59	e	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	11	r	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	13	r	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	14	r	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	51	o	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	53	o	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	54	o	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	72	c	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	76	c	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	79	c	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	45	t	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	47	t	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	48	t	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	92	i	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	96	i	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	99	i	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	38	z	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	57	y	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	58	y	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	63	u	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	65	u	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	68	u	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	91	s	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	93	s	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	94	s	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	95	s	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	22	g	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	26	g	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	78	v	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	82	d	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	89	d	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	21	q	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	24	q	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	12	h	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	19	h	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+K	66	b	rebuilt here: S14-S17, cribs clear copies of S14-S16; 12=h 19=h 66=b 91=s from S17 by sense
+O	11	r	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	12	l	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	13	p	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	15	o	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	16	l	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	17	m	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	18	n	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	19	s	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	21	h	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	22	g	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	24	a	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	25	e	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	27	c	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	28	d	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	29	i	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	31	r	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	33	p	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	35	o	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	36	l	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	37	m	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	38	n	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	39	s	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	41	r	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	43	p	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	45	o	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	46	l	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	47	m	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	48	n	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	49	s	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	64	a	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	65	e	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	66	b	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	67	c	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	68	d	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	69	i	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	74	t	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	76	u	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	84	t	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	85	y	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	86	u	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	92	g	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	94	a	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	95	e	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	96	b	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	97	c	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	98	d	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	99	i	orellana1881 (CypherSolver, tox5tox5 #4380)
+O	91	r	extension 29 Dec 2026 from S18 and its clear copy
+O	61	h	extension 29 Dec 2026 from S18 and its clear copy
+O	88	x	extension 29 Dec 2026 from S18 and its clear copy
+O	77	v	extension 29 Dec 2026 from S18 and its clear copy
+O	56	u	extension 29 Dec 2026 from S18 and its clear copy
+O	53	z	extension 29 Dec 2026 from S18 and its clear copy
+O	26	b	extension 29 Dec 2026 from S18 and its clear copy
+M	12	a	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	22	a	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	32	a	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	14	b	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	24	b	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	34	b	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	16	c	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	26	c	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	36	c	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	13	d	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	23	d	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	33	d	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	11	e	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	21	e	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	31	e	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	25	f	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	75	f	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	18	g	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	28	g	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	49	ch	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	19	i	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	29	i	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	39	i	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	79	i	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	52	j	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	62	j	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	82	j	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	54	l	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	64	l	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	84	l	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	56	ll	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	53	m	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	63	m	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	51	n	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	61	n	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	81	n	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	58	o	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	68	o	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	88	o	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	57	p	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	67	p	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	87	p	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	59	q	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	69	q	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	89	q	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	42	r	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	72	r	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	92	r	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	44	s	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	74	s	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	94	s	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	46	t	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	76	t	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	96	t	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	43	u	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	73	u	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	93	u	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	41	v	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	71	v	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	48	y	rebuilt here: S19 aligned with its clear copy (p. 60)
+M	47	z	rebuilt here: S19 aligned with its clear copy (p. 60)
+R	6	u	rocha1873 (CypherSolver, A. Beling)
+R	7	t	rocha1873 (CypherSolver, A. Beling)
+R	8	s	rocha1873 (CypherSolver, A. Beling)
+R	9	r	rocha1873 (CypherSolver, A. Beling)
+R	10	o	rocha1873 (CypherSolver, A. Beling)
+R	12	p	rocha1873 (CypherSolver, A. Beling)
+R	13	i	rocha1873 (CypherSolver, A. Beling)
+R	14	n	rocha1873 (CypherSolver, A. Beling)
+R	16	m	rocha1873 (CypherSolver, A. Beling)
+R	18	l	rocha1873 (CypherSolver, A. Beling)
+R	21	f	rocha1873 (CypherSolver, A. Beling)
+R	22	g	rocha1873 (CypherSolver, A. Beling)
+R	23	c	rocha1873 (CypherSolver, A. Beling)
+R	24	d	rocha1873 (CypherSolver, A. Beling)
+R	26	e	rocha1873 (CypherSolver, A. Beling)
+R	28	a	rocha1873 (CypherSolver, A. Beling)
+R	5	v	rocha1873 (CypherSolver, A. Beling)
+R	109	EJERCITO	rocha1873 (CypherSolver, A. Beling)
+R	148	LA	rocha1873 (CypherSolver, A. Beling)
+R	150	LO(S)	rocha1873 (CypherSolver, A. Beling)
+R	174	MANERA	rocha1873 (CypherSolver, A. Beling)
+R	198	POR	rocha1873 (CypherSolver, A. Beling)
+R	200	PUEDE	rocha1873 (CypherSolver, A. Beling)
+R	211	PLAZA	rocha1873 (CypherSolver, A. Beling)
+R	229	QUE	rocha1873 (CypherSolver, A. Beling)
+R	232	QUIERO	rocha1873 (CypherSolver, A. Beling)
+R	240	REVOLUCION	rocha1873 (CypherSolver, A. Beling)
+R	253	SE	rocha1873 (CypherSolver, A. Beling)
+R	309	ULTIMA	rocha1873 (CypherSolver, A. Beling)
+R	320	VIGILANCIA	rocha1873 (CypherSolver, A. Beling)
+R	1	z	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	2	y	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	3	x	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	11	q	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	17	ll	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	20	h	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	25	y	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	27	b	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	19	j	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	29	AL	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	33	ACABO	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	37	ATRAS	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	58	CABALLERIA	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	59	CAMINO	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	73	CARGA	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	76	DE	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	82	DESDE	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	84	DAR	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	86	SU(?)	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	88	DERROTA	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	95	EL	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	96	ES	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	110	ESTADO	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	121	FUERZA	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	125	GRANDE	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	127	GENERAL	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	162	MAS	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	168	MARCHA	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	176	MUERTE	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	178	MODO	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	180	NADA	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	181	NO	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	184	NOTICIA	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	228	QUEDA	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	258	SOLO	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	281	SOLDADOS	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	285	TIENEN	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	292	TODA	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	304	UNA	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	317	VIOLENTO	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	334	F.CARRILLO	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	366	SINALOA	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	15	ñ	rebuilt here: by sense from S20
+R	131	HA	by sense from S20; confirmed by the ministry decipherment of S22
+R	133	HA(N)	rebuilt here: by sense from S20
+R	161	ME	rebuilt here: by sense from S20
+R	171	MOVIMIENTO	by sense from S20; confirmed by the ministry decipherment of S22
+R	186	NUESTRA	rebuilt here: by sense from S20
+R	254	SU	rebuilt here: by sense from S20
+R	290	TROPA	rebuilt here: by sense from S20
+R	201	PERO	by sense from S20; confirmed by the ministry decipherment of S22
+R	98	EN	by sense and by its place between 96 ES and 109 EJERCITO in the word list
+R	156	LUEGO	ministry decipherment of S22
+R	360	MORELIA	ministry decipherment of S22
