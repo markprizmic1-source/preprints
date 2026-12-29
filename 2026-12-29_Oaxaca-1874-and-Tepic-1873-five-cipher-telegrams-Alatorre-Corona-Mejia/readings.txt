@@ -1,0 +1,6 @@
+# Intended text of every cipher passage, in the order of data.txt; passages separated by " / ". Slips are mended here and counted by check.py.
+T1 Sr Castro manda por extraordinario una consulta al / su resolucion pidiendo ademas nueva prorroga para la publicacion del decreto / concediendosele pudiera convenir
+T2 se me ha informado que el decreto se publicara mañana interpretando el auxilio en favor de la legislatura que esta funcionando la que no lo aceptara por no haberlo solicitado y que esta dispuesta a no ceder su camara sino por la fuerza reuniendose tal vez en otra parte como de esto resulten dificultades que no se han previsto espero instrucciones para este caso ma / ñana concluye la prorroga concedida suplico se me conteste con toda oportunidad posible
+T3 JEFE_POLITICO_DE / TEPIC / San Roman no / indulto / no contraer responsabilidad / hacen necesarias oportunas ejecuciones / algunos criminales / estan aprehendidos
+T4 TEPIC / autoridad a / resolver / indultos / causas / salteadores y plagiarios es el gobierno general / debe / las solicitudes
+T5 autoridad / resolver sobre indultos / gobierno / solicitudes

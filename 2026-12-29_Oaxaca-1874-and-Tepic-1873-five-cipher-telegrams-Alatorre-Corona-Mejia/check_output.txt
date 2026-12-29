@@ -1,0 +1,31 @@
+T1  key A  signs 138  slips 4  exact from the key 97%
+   srcrstromandaporextraordirariounaconsultaal  ->  Sr Castro manda por extraordinario una consulta al  (2)
+   suresolucionpidiendoademasnuevaprorogaparalapublicaciondeldecreto  ->  su resolucion pidiendo ademas nueva prorroga para la publicacion del decreto  (1)
+   concediendoselequdieraconvenir  ->  concediendosele pudiera convenir  (1)
+T2  key A  signs 375  slips 5  exact from the key 99%
+   semehainformadoqueeldecretosepublicramañanainterpretandoelauxilioenfavordelalegislaturaqueestafuncionandolaquenoloaceptarapornoraberlosolicitadoyqueestadispuestaanocedersucamarasinoporlafuerzareuniendosetalvezenotraqartecomodeestoresultendificultadesquenosehanprevistoerperoinstruccionesparaestecasoma  ->  se me ha informado que el decreto se publicara mañana interpretando el auxilio en favor de la legislatura que esta funcionando la que no lo aceptara por no haberlo solicitado y que esta dispuesta a no ceder su camara sino por la fuerza reuniendose tal vez en otra parte como de esto resulten dificultades que no se han previsto espero instrucciones para este caso ma  (4)
+   ñanaconcluyelaprorogaconcedidasuplicosemecontestecontodaoportunidadposible  ->  ñana concluye la prorroga concedida suplico se me conteste con toda oportunidad posible  (1)
+T3  key S  signs 114  slips 3  exact from the key 97%
+   JEFE_POLITICO_DE  ->  JEFE_POLITICO_DE
+   TEPIC  ->  TEPIC
+   sanrromanqo  ->  San Roman no  (2)
+   indulto  ->  indulto
+   nocontraerresponsabilidad  ->  no contraer responsabilidad
+   hacennecesariasoportunasejecuciones  ->  hacen necesarias oportunas ejecuciones
+   algunoscrimynales  ->  algunos criminales  (1)
+   estanaprehendidos  ->  estan aprehendidos
+T4  key S  signs 92  slips 2  exact from the key 98%
+   TEPIC  ->  TEPIC
+   autoridada  ->  autoridad a
+   resolver  ->  resolver
+   indul{71}os  ->  indultos  (1)
+   ceusas  ->  causas  (1)
+   salteadoresyplagiarioseselgobiernogeneral  ->  salteadores y plagiarios es el gobierno general
+   debe  ->  debe
+   lassolicitudes  ->  las solicitudes
+T5  key L  signs 49  slips 0  exact from the key 100%
+   autoridad  ->  autoridad
+   resolversobreindultos  ->  resolver sobre indultos
+   gobierno  ->  gobierno
+   solicitudes  ->  solicitudes
+all: signs 768 | slips mended 14

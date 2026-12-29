@@ -1,0 +1,17 @@
+# Five cipher telegrams, AHSEDENA, Operaciones Militares, XI/481.4. Clear words as written; cipher in square brackets; / = page break.
+# Header: #ID | exp., PDF pages | from -> to | date | key | clear copy in file
+
+#T1 | 10970, p. 61 | Gen. Ignacio R. Alatorre, Oaxaca -> Minister of War | 2 Nov 1874, 2.48 p.m. | A | none found (a few pencil letters over the first signs, not a decipherment)
+El [11 16 5 16 11 15 16 2 8 6 18 9 6 7 2 16 4 34 15 16 6 2 16 9 3 16 6 16 3 2 1 18 6 5 2 18 11 1 14 15 6 6 14] Gobierno General para [11 1 16 4 11 2 14 1 5 3 2 18 7 3 9 3 4 18 9 2 6 9 4 8 6 11 18 1 4 28 6 7 16 2 16 2 21 6 7 6 16 6 14 6 7 1 12 14 3 5 6 5 3 2 18 9 4 14 9 4 5 16 4 15 2] Sirvase decirme si se toma en consideracion [5 2 18 5 4 9 3 4 18 9 2 11 4 14 4 24 1 9 3 4 16 6 5 2 18 28 4 18 3 16]
+
+#T2 | 10970, pp. 65-66 | Gen. Ignacio R. Alatorre, Oaxaca -> Minister of War | 3 Nov 1874, 9 p.m. | A | p. 63
+[11 4 8 4 26 6 3 18 22 2 16 8 6 9 2 24 1 4 4 14 9 4 5 16 4 15 2 11 4 7 1 12 14 3 5 16 6 8 6 38 6 18 6 3 18 15 4 16 7 16 4 15 6 18 9 2 4 14 6 1 34 3 14 3 2 4 18 22 6 28 2 16 9 4 14 6 14 4 21 3 11 14 6 15 1 16 6 24 1 4 4 11 15 6 22 1 18 5 3 2 18 6 18 9 2 14 6 24 1 4 18 2 14 2 6 5 4 7 15 6 16 6 7 2 16 18 2 16 6 12 4 16 14 2 11 2 14 3 5 3 15 6 9 2 10 24 1 4 4 11 15 6 9 3 11 7 1 4 11 15 6 6 18 2 5 4 9 4 16 11 1 5 6 8 6 16 6 11 3 18 2 7 2 16 14 6 22 1 4 16 36 6 16 4 1 18 3 4 18 9 2 11 4 15 6 14 28 4 36 4 18 2 15 16 6 24 6 16 15 4 5 2 8 2 9 4 4 11 15 2 16 4 11 1 14 15 4 18 9 3 22 3 5 1 14 15 6 9 4 11 24 1 4 18 2 11 4 26 6 18 7 16 4 28 3 11 15 2 4 16 7 4 16 2 3 18 11 15 16 1 5 5 3 2 18 4 11 7 6 16 6 4 11 15 4 5 6 11 2 8 6] / [38 6 18 6 5 2 18 5 14 1 10 4 14 6 7 16 2 16 2 21 6 5 2 18 5 4 9 3 9 6 11 1 7 14 3 5 2 11 4 8 4 5 2 18 15 4 11 15 4 5 2 18 15 2 9 6 2 7 2 16 15 1 18 3 9 6 9 7 2 11 3 12 14 4]
+
+#T3 | 11082, p. 31 (draft p. 32) | Gen. Ramón Corona, Guadalajara -> Minister of War | 8 Aug 1873 | S | p. 33
+[158] [239] [25 5 37 27 44 14 40 15 36 30 2] resuelve solicitud de [3 37 49 11 43 23 7] por [35 14 52 7 36 22 29 10 4 44 28 12 26 33 2 36 24 10 54 13 43 3 50 15 49] Se [46 10 52 12 37 35 4 53 9 25 15 44 13 5 26 14 31 7 28 21 11 37 5 26 4 45 9 53 6 52 3 2 37 12 24] de [5 42 47 1 35 7 26 52 44 13 40 17 37 5 43 4 25] que [9 24 21 5 37 10 31 29 12 46 9 37 50 13 49 7 26] Suplico determine en vista de lo expuesto
+
+#T4 | 11082, p. 40 | Ignacio Mejía, Minister of War -> Gen. Ramón Corona, Guadalajara | received 12 Aug 1873, sent the night before | S | p. 41
+Comunique V. á [239] que la [5 6 21 14 29 8 49 10 49 5] quien corresponde [27 9 25 14 42 20 9 27] sobre [8 36 49 11 42 71 14 25] en las [52 12 11 24 15 26] de [25 10 42 22 9 10 49 7 27 12 24 17 32 41 5 47 8 5 27 13 14 24 9 25 12 42 47 7 54 8 12 28 36 7 47 9 37 12 27 15 41] á quien [49 12 54 9] dirijirse [42 5 26 24 14 41 8 52 13 21 6 49 9 24] respectivas
+
+#T5 | 11082, p. 42 | Gen. Ramón Corona, Guadalajara -> Gen. José Ceballos, Tepic | 12 Aug 1873 | L | same text as T4
+En telégrama de hoy dícenme Ministerio Guerra, comunique á U. que la [d 8 x i q 4 t d t] á quien corresponde [q k p i 3 9 k q p i e q k 4 1 t 8 3 x i p] es el [7 i e 4 k q 1 i] á quien deben dirijirse las [p i 3 4 g 4 x 8 t k p] respectivas.
