@@ -1,0 +1,1 @@
+groups 194 order 0958412763 margin 12.2 above best shuffle -1.4 AB hits 41 random max 42 mean 26.0 >=real 4
