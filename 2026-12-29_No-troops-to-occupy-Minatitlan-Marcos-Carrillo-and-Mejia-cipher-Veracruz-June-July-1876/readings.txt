@@ -1,0 +1,5 @@
+# Intended text of each cipher passage. {n} = a sign that is not read.
+S1 me avisan de nueva orleans que viene un buque con armas y municiones para sotavento
+S2 si le parece bien que retire alguna fuerza de tlacotalpam y se mande a minatitlan
+S3 de retirar alguna fuerza de tlacotalpan para mandarla a minatitlan
+S4 ocupar minatitlan

@@ -1,0 +1,7 @@
+tel.  key  signs  not read  slips  runs
+S1   L     69     0      0   1
+S2   L     67     0      1   1
+      sileparesebienqueretirealgunafuerzadetlacotalpamysemandeaminatitlan  ->  si le parece bien que retire alguna fuerza de tlacotalpam y se mande a minatitlan  (1)
+S3   L     57     0      0   1
+S4   Q     16     0      0   1
+all: signs 209 | not read 0 | slips mended 1

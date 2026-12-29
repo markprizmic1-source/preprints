@@ -1,0 +1,13 @@
+tel.  key  signs  not read  slips  runs
+S1   D    191     0      8   8
+      este{94}compl{3}cados  ->  esten complicados  (2)
+      pronunciadosdechicuahua  ->  pronunciados de chihuahua  (1)
+      artileriayconsiderabllselementosdegue{5}ra  ->  artilleria y considerables elementos de guerra  (3)
+      podfiriosiestetomaaquelladireccion  ->  porfirio si este toma aquella direccion  (1)
+      refuerzoo  ->  refuerzo  (1)
+S2   D     48     0      0   3
+S3   D    128     0     15   5
+      sstamaloreanizada  ->  esta mal organizada  (2)
+      sostendragunangueasituationdificil  ->  sostendra ninguna situacion dificil  (5)
+      improvisadosindisciplindinsrtruccionmalorganizadose  ->  improvisados indisciplinados sin instruccion mal organizados  (8)
+all: signs 367 | not read 0 | slips mended 23

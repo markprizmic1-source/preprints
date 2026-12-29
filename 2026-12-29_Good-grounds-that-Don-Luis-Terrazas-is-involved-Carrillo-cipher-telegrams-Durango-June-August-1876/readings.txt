@@ -1,0 +1,4 @@
+# Intended text of each cipher passage, in the order of data.txt, divided by " / ". Spelling of the time kept. {n} = a sign that is not read.
+S1 acaudillaron pronunciamiento en chihuahua / gobernador preso / don luis terrazas y / esten complicados / pronunciados de chihuahua / artilleria y considerables elementos de guerra / porfirio si este toma aquella direccion / refuerzo
+S2 revolucion aislada / subinspector / perdidos en chihuahua
+S3 esta mal organizada / gefes oficiales / estan minados / sostendra ninguna situacion dificil / improvisados indisciplinados sin instruccion mal organizados

@@ -1,0 +1,16 @@
+tel.  key  signs  not read  slips  runs
+S1   P    261     6      7   4   (and 50 word separators)
+      dequerochhaestadoysalidodeestaparahaciendasindediatasnohepodidoaprehenderloporfaltadecaialleria  ->  de que rocha ha estado y salido de esta para haciendas inmediatas no he podido aprehenderlo por falta de caballeria  (3)
+      montelaquetenoapieautorizandoagefaturaparaelgrsto  ->  monte la que tengo a pie autorizando a gefatura para el gasto  (2)
+      situarunescuadronparaauxiliarfuerzadetulayperseguirsublevadosquecomoorellanasalioimpunemetedeestaplaxaquedariaasi  ->  situar un escuadron para auxiliar fuerza de tula y perseguir sublevados que como orellana salio impunemente de esta plaza quedaria asi  (2)
+S2   P    317     0     11   1   (and 68 word separators)
+      sincaballeriahedichoyanopuedohacernadaconqrarochasemeofreciomontarlaquetenoylasordenesnohanvonidonodoyimporvanciaaestoperoconellbandonopuedenacrecentarsrfuerzaeinvadirmarvardealqunavillaopoblacioninteresantedeesteestadoleruegoseremitanlasnrdeoescorrespondientesparaquenoseaesterilmivigilanciaypuedaaprehenderarevoltosos  ->  sin caballeria he dicho ya no puedo hacer nada contra rocha se me ofrecio montar la que tengo y las ordenes no han venido no doy importancia a esto pero con el abandono pueden acrecentar su fuerza e invadir mas tarde alguna villa o poblacion interesante de este estado le ruego se remitan las ordenes correspondientes para que no sea esteril mi vigilancia y pueda aprehender a revoltosos  (11)
+S3   E     31     0      2   3
+      cochaybuzoestan  ->  rocha y buzo estan  (1)
+      dalado  ->  salado  (1)
+S4   P     24     0      1   1   (and 4 word separators)
+      tomoprecauionesylovisito  ->  tomo precauciones y lo visito  (1)
+S5   R     21     0      0   1
+S6   N     33     0      2   2
+      ginerairocha  ->  general rocha  (2)
+all: signs 687 | not read 6 | slips mended 23

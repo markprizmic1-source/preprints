@@ -1,0 +1,7 @@
+# Intended text of each cipher passage, in the order of data.txt, divided by " / ". Spelling of the time kept. {n} = a sign that is not read. Spaces are left out of the count.
+S1 de que rocha ha estado y salido de esta para haciendas inmediatas no he podido aprehenderlo por falta de caballeria / (not read) / monte la que tengo a pie autorizando a gefatura para el gasto / situar un escuadron para auxiliar fuerza de tula y perseguir sublevados que como orellana salio impunemente de esta plaza quedaria asi
+S2 sin caballeria he dicho ya no puedo hacer nada contra rocha se me ofrecio montar la que tengo y las ordenes no han venido no doy importancia a esto pero con el abandono pueden acrecentar su fuerza e invadir mas tarde alguna villa o poblacion interesante de este estado le ruego se remitan las ordenes correspondientes para que no sea esteril mi vigilancia y pueda aprehender a revoltosos
+S3 rocha y buzo estan / bustamante / salado
+S4 tomo precauciones y lo visito
+S5 la fuga del general rocha
+S6 general rocha / guerra ocupo a juchipila
