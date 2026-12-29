@@ -1,0 +1,112 @@
+P13 01: [clear] p| {large z} {2p} 56 206 60 208
+P13 02: w_ 13 r th sl 14= {phiphi} {E} {fs} [clear] {8} {2p} 13 10 m, sq S/
+P13 03: 3z an mo = ny o^+ 17 oo [clear]
+P13 04: [clear] {2p} p| {large z}
+P13 05: 209 4X {phiphi} {large z} {fs} [clear]
+P13 06: [clear] p| {large z} {ct} 206 {ooo-oo} g
+P13 07: Y ooo :. 4X {phiphi} {fs} {double-x} [clear]
+P13 08: [clear]
+P13 09: [clear] {fs} p| {large z} 211 206 #p phi/ ny sl phi@ th
+P13 10: -o p| {large z} [clear] {fs} {ct} {2p} 209 {Tr}
+P13 11: [clear]
+P13 12: X th {a} {oo-stem}? phi/? 221? p| {large z} 213 SS 13 ny uq m,? sl 211 208 7 T phi/ a-
+P13 13: o= 13 += 201 ff- X o+ uq :. X\ 7 H2 17 sq ooo 13 T {phiphi} {large z} {fs}
+P13 14: 211 221 X {r-bowl} 208 205 5L S/ ny sl phi/ th r? an {1xo-bowl} 1c S/ Y m,
+P13 15: HH uq 13 3z oo p| {2p} {large z} 40 o^+ Y {o-x}? X = phi@ ff- sl o+ T oo =
+P13 16: sq 13 mo :. 17 206 4t Y ooo sl 4X m, th X m_ f~ 12 X\ {phi-long} r
+P13 17: 217 tri ff- {blotted f} :. phi/ sq 17 o^+ S/ 205 ff- Y phi@? phi/ 13 209 {Tr} 206
+P13 18: X phi@ xoo X\ Y n,? sl sq 17 [clear] p| {large z} 208 223 208
+P13 19: {s s} {phiphi} [clear] p| {2p} 206 {ooo-oo} #p Y ny
+P13 20: sl o^+ th -o [clear] 208 {s s} p| {large z} {E}
+P13 21: [clear] 211 206 X sq Y r g T m, sl phi@ phi/
+P13 22: 17 [clear]
+P13 23: [clear] p| {large z} {fs} 213 14= 1c th 3z :. ff- X #p
+P13 24: uq ooo oo o^+ o+ {-o-bar} [clear]
+P13 25: [clear] 208 p| {zigzag} {fs} {2p} {EE} {phiphi} [clear]
+P14 01: [clear] {large z} p| {double-x} S/ X 4t Y ny sl o^+ o+
+P14 02: {a} 206 SS X\ sq phi/ ff- m, 17 208 56 {Pr} m, th 10 /// Y
+P14 03: w_? {c3} S/ 205 1c phi/ w_ tri 13 209 #p uq ny :. {Tr} [clear]
+P14 04: [clear] p| {large z} 211 206 an uq ooo oo o^+ th -o [clear]
+P14 05: [clear]
+P14 06: [clear] 17 sl th 5L /// sq 13 3z oo S/ X g uq {oo^+} sl o^+ th [clear]
+P14 07: [clear] {phiphi} {2p} {double-x} 206 sl sq S/ phi/ ny w_
+P14 08: 13 209 4t uq ooo :. 12 X\ o^+ uq S/ {o-x} =? p| {large z} {fs} [clear]
+P14 09: [clear] {Ean-bowl-r}? p| {large z} {2p} m, th Y sl 17 10 ff-
+P14 10: m, 13 [clear] {2p} {fs} {ct} {8} 213 14=
+P14 11: 5L o+ X sq 10 phi/ o^+ HH 3z sl 210 S/ 7 sq 17 m, 13 r :. S/
+P14 12: T g phi/ ny oo o^+ th -o 13? sl ff- sq {o-x} = r sl p| {large z} {2p}
+P14 13: 13 oo sl th X :. 221 #p HH 10 sl 201 S/ X sq X\ m_ 17 m,
+P14 14: o+ uq 3z m, mo += sq 206 4t uq ny sl SS S/ o^+ Y ff- o=
+P14 15: 17 p| {large z} {2p} 13 oo 211 221 X w_ {p-curl} 208 205 /// S/ ooo sl Y
+P14 16: HH 10 an {1xo-bowl} {phiphi} [clear] 206 an uq {oo^+} :.
+P14 17: o^+ th -o 213 S/ X HH phi/ sl ff- 221 #p o+ r 10 17 sq 208
+P14 18: o S/ o^+ 208 208 {s s} 17 sl 216 oo 17 10 {blot} Y :. Y ny a-?
+P14 19: X r 66 p| {large z} {ct} {fs} [clear]
+P14 20: p| {large z} 17 sl 216 10 = w_ -o oo 17 r th uq :. 7 S/ m,
+P14 21: 217 phi@ Y 17 3z [clear] m, S/ sq 208 p|
+P14 22: {large z} {fs} 201 221 sq 17 7 13 r sl Y o^+ th phi/ sl :. sq th 7
+P14 23: sl S/ phi@ g 17 oo S/ tri HH -o m, Y sq 208 w_ S/ X
+P14 24: th uq o^+ mo HH T 5L {11B} 13? phi@ sl 213 ff- += o+ phi/ :.
+P14 25: 40? th r 3z 17 ooo HH? sq = m, 7 o+ 10 #p S/ 3z 221
+P15 01: 232 224 #p vij 17 sl 211 oo th X m, 208 T {r-bowl} p| {large z} {fs} {2p} {8}
+P15 02: 10 17 mo oo HH Y = 3z :. 211 217 13 a- ooo tri S/ phi/ sq = o^+ 17
+P15 03: sl? ff- 7 sq HH ///? th 3z 4t Y o^+ 205 5L o+ phi@ 221 17 sl 206
+P15 04: H2 th X T o+ phi/ sq 209 an uq ooo oo o^+ HH -o p| {large z} {E} {fs} {ct}
+P15 05: 206 4t Y ny 7 60 SS S/ {a} X\ r sl ff- ooo c( 17 X 17 221
+P15 06: an phi/ m, ny HH += sq mo 12 = #p uq :. 211 221 ny -o 17
+P15 07: a- oo S/ 10 :. X? = 10 T S/ 229 ny th? m, r HH uq m, mo
+P15 08: X\ 3z 221 [clear] 17 3z
+P15 09: sl = 3z T? 4t sq 13 S/ 229 {s s} p| {large z} [clear]
+P15 10: [clear] ff- 7 H2 sq 17 10 th phi/ oo 214 ooo? c( sq? th m, 13
+P15 11: p| {fs} {double-x} [clear]
+P15 12: [clear]
+P15 13: [clear] 211 229 p| {large z} {phiphi} {s s} [clear]
+P15 14: [clear] {2p} {8} {ct} 200 5L S/ Y m, 10 phi/ 208 ny sq HH -o
+P15 15: phi@ 17 211 221 g Y {oo^+} sl S/ g X phi/ m, += uq 3z :. 208 203
+P15 16: SS 13 H2 12 = [clear] S/ {s s} p| {2p} {blot} S/ X 208
+P15 17: 221 X 209 4X {large z} {fs} {ct} {double-x} [clear]
+P15 18: [clear] p| {large z} 208? 17 10 X th T tri HH
+P15 19: phi/ sq 5L S/ uq o^+ = m, ooo X\ += o+ phi/ phi@ 17 3z a- = ny sq
+P15 20: 13 sl {large z} {ct} [clear] 221 212 12 17 10 mo
+P15 21: = SS m_ w_? th? phi/? oo [clear]
+P15 22: [clear] {struck} {s s} [clear]
+P15 23: [clear] ff- X g phi/ ny oo 4X 211 223 209 {Tr} [clear]
+P15 24: [clear]
+
+# NEW SIGNS
+{large z}: large 3/z-like sign with a loop on top and a curled tail, taller than 3z
+{2p}: a 2 whose foot runs into a small p- or 8-like loop with a tail
+{phiphi}: two phi joined, each with its own slanting stroke
+{fs}: long s followed by a small s or 8, joined or close, usually with a long tail
+{s s}: two small round s side by side (not long s)
+{EE}: two small epsilon-like curls joined, heavy blot or line under them (P13 25)
+{E}: large round epsilon / E
+{8}: an 8 open at the top, two horns, no slash
+{ct}: c or e joined to a t/l with a flat foot; could be the ordinary word "et", but it stands among signs
+{double-x}: two (sometimes seemingly three) x joined side by side
+{a}: small a without a bar; may be an ordinary letter
+{ooo-oo}: three o's, thick bar, two o's, all joined
+{oo-stem}: double o with a thick stem down from the middle, blotted (P13 12)
+{oo^+}: double o with a tall stem and cross on top
+{o-x}: small o with an x-shaped cross on top, often blotted
+{-o-bar}: o with a stroke before it and a heavy bar above (P13 24; the bar may be a stain)
+{r-bowl}: small r/t-like sign inside a large bowl-shaped curve open at the top
+{1xo-bowl}: 1 followed by a small xo/n-like sign with a large bowl-shaped curve under it
+{Tr}: ornate T/E-like capital with a bowl under it, ending in a raised r
+{Pr}: capital P with a bowl under it, ending in a raised r (P14 02)
+{Ean-bowl-r}: letters like "Ean" inside a large loop ending in a raised r; may be ordinary writing (P14 09)
+{phi-long}: phi with a long f-like stem and a small crossbar (P13 16)
+{blotted f}: f/T-like sign with a heavy blot (P13 17)
+{zigzag}: small zigzag with flat top and a foot to the right, joined to the sign before it (P13 25)
+{c3}: small c joined to a 3-like tail (P14 03)
+{p-curl}: p with a crossbar and a tail curling right (P14 15)
+{11B}: two upright strokes and a blotted b/3-like shape (P14 24)
+{blot}: sign lost under ink (P14 18 before Y; P15 16 before S/, there with a loop on top)
+
+# NOTES
+- p| is used for the round loop with a stem running through it and down (like a phi).
+- 4t is used where the stem rises above the bar, g where the top is flat or there is no bar; the two shapes grade into each other.
+- m, is used for all n/m-like signs with a tail; most show three strokes, but some could be n,.
+- P13 12: a thick line joins 221 and the p| after it.
+- P15: heavy black blots or struck bands lie between lines 06/07 and 08/09; no signs could be read in them. Signs in the right-hand margin belong to another leaf and are left out.
+- No signs written above the line were seen.

@@ -1,0 +1,222 @@
+P01 01: [clear]
+P01 02: [clear]
+P01 03: [clear]
+P01 04: [clear]
+P01 05: [clear]
+P01 06: [clear]
+P01 07: [clear]
+P01 08: [clear]
+P01 09: [clear]
+P01 10: [clear]
+P01 11: [clear]
+P01 12: [clear]
+P01 13: [clear]
+P01 14: [clear]
+P01 15: [clear]
+P01 16: [clear]
+P01 17: [clear]
+P01 18: [clear]
+P01 19: {er} {fs} {zp} 12 S/ Y n, 200 230 mo += 7 o= w_ uq 13 230 sq = 7 o^+ 13 mo 17 r sl = phi@ 211
+P01 20: 205 Y ff- tri HH T a- phi/ = 209 oo- uq 17 += HH X 230 = a- :. 13 n, 13 mo sl 226 {S-b} o+ sq
+P01 21: oo 17 218 208 ooo ff- 211 206 r HH SS n, 13 += 206 xoo = 10 :. r 13 mo = o= = X tri oo? a-
+P01 22: th X {S-b} /// sq Y o^+ 17 sl 206 3 ff- :. T o^+ = oo- 208 ny = mo sl 13 59 n, mo 17 = a- oo mo
+P01 23: phi/ ooo c( ff- oo HH X uq tri 206 T p| 217 ooo = sq 13 {o-xx} ff- o^+ g 17 sl an S/ tri w_ Y 13 X sq mo
+P01 24: a- Y S/ -o mo 17 X\ ff- tri :. = sq 13 o^+ ooo HH 10 sl phi@ = 10 th n, oo sq 17 12 ff- Y m, sl phi@ =
+P01 25: {E6} 3 S/ ooo ff- X {er} {fs} mo 13 209 3 17 Y r /// phi/ 3 uq sl 17 208 ny c( th a- = mo 212
+P01 26: a- = n, th r :. {er} {zp} 8 7 ff- a- n, 13 17 a-? :. sq o+ o= oo- th r {o-xx} += = n, ff- 230 210? 209 Y
+P01 27: o^+ 17 211 205 -o ff- r :. 240 Y HH X sq g 16 T q= sq = 12 Y a- 17 240 234 ooo th X
+P01 28: 7 208 o= 17 phi/ r = 17 :. g S/ sq oo uq /// {S-b} Y 221 17 r 12 = X Y tri 206 T o^+ 17 phi/ 10 :. 17
+P02 01: tri w_ uq {o-x} 13 r 221 232 55 216 10 ff- 13 a- :. 17 phi/ oo- q= ff- oo- th 10 o oo 17 12 {7-blot} a-
+P02 02: 200 ooo sq S/ uq 10 mo 232 {o-x} o^+ S/ 3 208? o^+ ff- phi/ a- o+ 10 208 xoo S/ f~ S/ sq g 13 sq ff- 230
+P02 03: o^+ Y 17 r ny HH 12 xoo T 3 Y ooo 211 o^+ 208 221 212 sl th X ooo 16 17 o+ T ff- = oo- 206
+P02 04: th T S/ mo th r = a- :. S/ oo 211 218 X HH uq = {f-} Y 13 r S/ mo a- = X o^+ 13 17 oo ff- phi/ S/
+P02 05: o= sq 13 ff- r {struck} ooo r o 3 th Y mo n, S/ r sl a- o+ r {rev-c} T 12 = X sq 211 221 205 203 #p
+P02 06: th r 10 S/ a- :. 7 oo- X mo g HH 12 40 o^+ S/ m, = 213 10 13 mo sl = {p} o= 13 g phi/ ff- r oo 216?
+P02 07: 17 r H2 sq = Y 10 13 = r ooo th sq 17 a- 211 r 17 {S-b} /// S/ Y ny :. 201 3 = a- 17 10 H2
+P02 08: T uq mo a- 17 12 S/ 10 208 o^+ 240 oo- ooo T 10 13 ooo c( HH m, = 211 ff- a- S/ o w_ o+ phi/ sq
+P02 09: 17 13 :. S/ a- th r X\ g += = r :. ff- {o-xx} = o th T X = o^+ r ff- 3 :. a- 13 mo S/ {S-b} 1c
+P02 10: ff- Y sq = a- 226 mo S/ {o-x} 13 12 = r :. 213 r 13 a- = 7 13 X w_ :. o^+ Y 13 3 o^+ = o=
+P02 11: sq th ooo c( 17 o^+ r q= g 13 226 o^+ 13 sq 13 r a- X\ ny th r g X Y ooo sl = 12 ff- Y mo 230
+P02 12: a- 10? S/ += 13 f~ ny th 12 {f-} Y 13 r 206 a- o= 17 sq S/ r 221 g X 10 o mo X ny ooo
+P02 13: 17 a- m, 13 T o^+ = a- oo- HH Y o r = 13 a- :. 12 S/ oo- ff- -o mo 17 = ff- 13 r 209 o^+ 13
+P02 14: sq 13 :. 204 13 {S-b} 1c S/ uq ny :. 14= 211 205 phi/ S/ oo- th T 226 = 13 10 o= 17 T tri :.
+P02 15: 7 sq th 209 phi/ sq = 13 r 205 12 13 210 += uq 17 X 5 59 a- [clear]
+P02 16: [clear]
+P02 17: [clear]
+P02 18: 214 a- phi/ HH T o^+ mo 216 12 = 218 205 208 230 13 :. 208 231 S/ sq phi@ Y
+P02 19: X = 13 17 r {S-bm} 10 HH 3 a- S/ r a- 214 ff- :. oo S/ uq 10 :. = mo 17 oo-? o+ r 229
+P02 20: 1c S/ ooo th 10 12 S/ phi/ mo :. o+ X sl 17 n, /// th uq mo 232 12 th phi/ 10 {o-xx} a- g S/ tri :. =
+P02 21: sq S/ sl uq th 10 211 200 10 S/ T th Y a- 13 a- :. Y 12 17 mo += o^+ 212 200 12 13 a- X uq
+P02 22: a- = 1c /// th o^+ ooo 17 208 205 m, S/ :. Y a- {S-b} ff- Y sq 17 = 10 mo th o^+ :. 13 216
+P02 23: 13 a- :. g 13 12 th T o^+ 17 13 o= w_ += a- ooo HH 3 oo S/ 10 :. = 211 208 {S-b} /// Y S/ r sl 17
+P02 24: g 13 231 T th Y S/ o = 13 :. 203 X\ {q-} g o+ r 10 17 tri S/ 12 17 Y w_ 206 X sq 13 phi/
+P02 25: 12 7 o^+ 17 mo a- Y th 10 g 17 230 [clear] tri S/ a- mo 17 T sq S/ r :.
+P02 26: 211 3 th X a- 3 ff- X Y o+ 3 a- :. th X a- g 17 T {C-r} ff- X w_ :. sq 13 ooo th 12 xoo
+P02 27: S/ r g = 12 13 r :. 208 55 r q= phi/ r oo 17 3 :. Y th r 218 sl uq ny T w_ Y 17 o^+ 13
+P02 28: 211 208 tri c( th 10 r o+ o^+ 17 o^+ 13 :. 12 ff- Y 10 sl = 10 Y sq a- th r 10 o+ 12 17 sl n, th 3
+P03 01: S/ 12 phi/ oo Y = [clear] 206 {struck} {struck} sq = a- 13 10 sl Y 12 17 10
+P03 02: :. 211 230 240 Y 17 f~ 208? 205 ooo Y X sq oo HH phi/ a- Y = 212 230 240 o+ phi/ :. 13 a-
+P03 03: sl 17 1c S/ phi/ ooo :. 17 218 mo th r o^+ th uq 240 xoo 17 th X 205 ooo ny Y 208 r sl 208 205 :.
+P03 04: 17 12 o= 17 mo :. 13 230 240 th Y sl H2 HH o^+ :. = g th 10 :. 17 tri 206 1c X a- :. sl sq 17 n,
+P03 05: S/ -o mo 13 12 th r a- :. sq S/ 3 sl 12 ff- Y n, 218 g phi/ mo n, Y SS X tri S/ sl uq HH 10 ny th xoo 12
+P03 06: 17 g S/ X o+ uq sq o^+ 17 o sq 13 sl g = ooo 17 211 230 r -o S/ += Y 13 {e3} [clear]
+P03 07: [clear] th T 109 S/ o= sq Y mo 211 T o+ f~ 12 Y r uq a- :.
+P03 08: o^+ 17 mo g {S-bm} HH r :. 7 X {f-} tri Y 17 211 230 S/ X phi/ 13 f~ S/ 12 17 r = S/ 231 a- X a-?
+P03 09: uq :. oo 17 X r 17 sl o^+ th T o= 17 g = 7 40 o^+ 13 a- 17 :. Y 13 a- T uq sl 13 mo mo
+P03 10: X sq 215 211 tri 211 a- T r o a- g 13 ooo 17 ny th r n, 17 Y tri 12 HH r oo T HH X w_ tri +=
+P03 11: S/ :. ff- ooo 211 o^+ [clear]
+P03 12: [clear] q= S/ -o o^+ 17 7 th r g X n, 13 tri HH r 211 230
+P03 13: o= th T X 17 f~ g 17 mo Y o^+ 13 o^+ 13 :. 217 tri ff- X 13 o^+ Y sl = 17 :. 217 231 ff- g
+P03 14: T 17 r sl ff- o 17 = :. 206 mo 17 sq X {blotted} uq ny 17 77 [clear]
+P03 15: [clear] :. S/ r sl o= X th {c#} mo 7 sq S/ sl phi/ ooo 211 o^+ 17 f~
+P03 16: 232 ooo 17 X p| g = ny a- oo 17 H2 o^+ HH 1c 17 a- mo uq HH 10 17 :. th 7 H2 uq r Y HH 10
+P03 17: 211 tri 17 X sq 10 S/ sl X o^+ 13 w_ 17 :. 1c S/ ny o+ 10 13 n, sl :. HH X oo 13 o^+ 17 10 7 tri phi/ {blotted}
+P03 18: 13 g 17 g 13 1c /// uq S/ 10 ooo 13 mo 17 :. {oo^+} S/ tri th 12 r Y = n, [clear]
+P03 19: [clear] S/ sl o^+ ff- Y ooo :. 13 sq 232 X 3 = 10 S/ :. uq HH 10 S/ n, mo 13 {e3}
+P03 20: o^+ X g 13 17 :. 6 X 13 oo- HH r :. phi/ 13 r sl S/ += Y th X sq g c( X {q-} 1c th o^+ oo ooo th
+P03 21: sq HH 12 o= T 17 tri 13 ny th 12 xoo 17 r ooo 13 12 17 10 :. g = 231 ooo {rev-c} S/ o^+ {o-xx} 17 r
+P03 22: 17 230 mo th Y :. S/ X ooo T 3 13 12 = r oo #p 13 mo o= oo- S/ uq n, S/ 10 :. 17 oo g
+P03 23: Y 1c /// Y ooo uq tri w_ 17 [clear]
+P03 24: [clear] 230 r 13 tri 17 X sq g th 10 r 17 o^+ 13 {e3} S/ T ooo X r mo
+P03 25: th X {f-} ooo th 10 g 17 230 12 S/ Y a- tri 13 mo xoo ff- r uq o^+ = {e3-} 13 r n, HH phi@ sl 13
+P04 01: 213 f~ = r {struck} 7 o^+ 17 10 g sq th r :. sl th X oo 13 ooo o^+ 17 S/ 10 221 ny 7 X Y a-
+P04 02: 211 S/ phi/ 3 mo uq 17 a- :. 211 ny mo sl 17 n, th o^+ oo = g 17 {o-xx} = 3 mo o th X T 13 sq
+P04 03: 10 17 r sl ooo th 12 xoo 17 230 xoo 12 ff- 10 g 13 a- 13 :. 211 uq S/ X HH phi/ {f-} uq 17 10 g 13
+P04 04: mo uq S/ a- ooo 13 X uq tri = mo :. r 17 ny 13 n, mo S/ Y o^+ 13 g = tri 13 a- = 10 :. sq
+P04 05: 17 oo = 3 phi/ sq = :. S/ X th uq o^+ 217 S/ xoo uq mo 4 T S/ r g ny = 3 17 mo 13 o^+ HH uq
+P04 06: oo 211 217 13 12 o= = a- ooo {rev-c} = sq tri = X o^+ mo xoo S/ T X S/ Y a- HH /// 1c phi/ ooo 13 mo 17
+P04 07: :. ny HH r a- 17 o^+ X 13 o^+ 218 206 o^+ 12 th Y 17 r 206 7 13 X o= 206 g {S-bm} 13 r {f-}
+P04 08: th 10 r = S/ 12 Y sl uq = 232 205 {S-bn} 217 206 a- ooo 10 mo uq an 13 o^+ S/ sl Y HH r a-
+P04 09: S/ X\ g X 17 r Y sq tri 17 n, 211 w_ tri 17 a- Y 17 12 ff- mo n, 17 X o^+ 17 [clear]
+P04 10: [clear]
+P04 11: [clear] g uq mo n, X S/ g 13 an 17 sq = ooo c( 13 o^+ ny c( 17 o^+ oo-
+P04 12: 17 mo ny S/ sl {rev-c} th tri uq ooo 211 n, w_ 17 mo 211 tri p| 217 = mo :. sq = sl 13 r X f~ oo- S/
+P04 13: 7 tri T a- H2 X\ sq oo o+ X H2 = 10 a- uq HH 10 r S/ uq sq 13 a- HH T g X H2 X\ o^+ :. q= g {np}
+P04 14: 17 :. o 17 10 mo o^+ 17 12 X S/ 10 mo 17 :. 1c X\ ny :. Y 17 X p| [clear]
+P04 15: [clear] {#p1} = xoo {f-} phi@ X\ a- n, 13 sq S/ 1c /// uq 10 g 17 tri 17 mo o^+ 17 :. uq o^+
+P04 16: 17 o^+ g 13 ooo = ny th mo :. = oo- S/ 17 :. tri 17 a-? {o-xx} S/ uq o 10 17 sq mo uq? tri 13 n, :. 7
+P04 17: HH mo n, uq 40 oo- 13 = :. 7 sq th 1c /// uq :. 17 o^+ 218 221 12 th uq 17 r o 13 10 =
+P04 18: sq S/ sq oo- = 12 17 10 :. g 13 sl HH X a- [clear] 211 218 tri S/
+P04 19: {S-b} /// 13 ooo sl Y th r {o+f} HH oo- X\ xoo X\ X += S/ uq mo 17 X th tri HH 3 oo 13 213 f~ :. 17 mo
+P04 20: 12 HH Y {o-xx} r 13 sq HH 10 oo S/ 77 [clear]
+P04 21: [clear] 211 230 1c 17 o^+ 13 f~ 231 7 sq uq 10 ooo
+P04 22: Y H2 S/ tri 1c o+ 12 g 13 12 17 10 :. a- X sq oo- S/ 1c S/ ooo oo uq HH 10 #p += 62 g 13 12 S/ sq =
+P04 23: X o^+ X\ q= 17 :. 13 10 :. Y 13 10 44 [clear] S/ xoo q= an 13 {S-bn} 8 {er} = 10 r 13 12 q= {#p1} {np} 17 :.
+P04 24: 7 = X S/ {S-b} /// 13 ooo :. uq HH r 10 13 S/ tri {S-bn} [clear]
+P04 25: [clear]
+P05 01: [clear]
+P05 02: [clear]
+P05 03: [clear] 205 ny th 10 g uq :. uq HH 3 g 13 tri 13 T
+P05 04: sq o^+ HH oo mo S/ ny ooo ny th o^+ g 17 S/ X tri ooo X 10 17 12 13 r :. S/ {q-} ff- 10 oo an 13 mo 13
+P05 05: a- 7 = sq S/ r ooo 13 mo 212 H2 17 X T 17 r oo 17 a- oo sq = ny th xoo 40 S/ :. X 13 a- 13 10
+P05 06: X uq 17 13 mo 17 :. sq 13 sl S/ o^+ g 17 13 mo 217 X 10 17 uq xoo /// phi/ 10 Y oo 13 g 17 {#p1} Y += 17
+P05 07: sq mo phi@ 13 mo H2 = ooo sl f~ oo S/ 10 sl 217 oo- {S/-} 13 mo X {f-} uq 13 ooo oo {#p1} 17 w_ X\ o^+ 17
+P05 08: tri phi/ {o-xx} uq HH 10 211 217 tri S/ uq ff- tri HH X mo Y 13 g 17 n, S/ 7 T uq mo n, S/ 10 ny
+P05 09: 13 X r Y 17 mo phi/ {f-} Y 13 10 sq. += 13 mo 17 m, sl 7 {Y-below} o^+ X g 13 10 ooo 13 S/ w_ T -o g 13 n, 17
+P05 10: :. 17 r Y o^+ ooo HH X T 13 sq oo 13 r ooo 13 n, oo 13 X\ sl :. 13 10 sl 17 n, 17 o^+ 13 ooo HH
+P05 11: 12 xoo S/ 10 g 13 o^+ X\ :. HH X mo a- S/ uq 10 {oo^+} oo f~ 13 :. g 17 n, S/ 7 X uq 13 o^+ 13 mo m,
+P05 12: X\ tri w_ 17 12 13 r sl g = oo HH X sl 13 n, o= S/ o^+ :. {e3-loop} [clear]
+P05 13: g = {caret} S/ 12 uq :. 13 g 17 n, 13 mo S/ tri w_ Y = f~ [clear]
+P05 14: [clear] S/ ny HH 10 {o-xx} 10 HH
+P05 15: Y mo :. sq 13 mo th r 17 n, o= o^+ Y :. 13 sl 203 sq = 12 HH r mo sl phi@ X\ 3 :. mo HH T X
+P05 16: 17 10 :. tri 13 mo S/ g T 13 r sl S/ o 13 mo 213 7 17 += oo- :. 17 sl n, 13 g HH phi/ 40 sl
+P05 17: H2 o^+ HH 12 xoo 13 oo :. o^+ 13 {#p1} = tri S/ {f-} th r 10 13 Y r :. 17 w_ tri Y {o-xx} 13 r ny 13 17 g T
+P05 18: mo X 7 o= th sq oo g X 77 [clear] tri 13 o^+ 17 :. Y sq 17 phi@
+P05 19: g X sl th T oo g 231 {tb-loop} ff- X 12 HH Y r m, n, {#p1} 13 tri 17 12 7 13 mo ny {rev-c} = sq g =
+P05 20: mo 17 12 40 ff- mo sq S/ mo n, 13 o^+ [clear]
+P05 21: [clear] {ex} n, S/ /// 17 12 xoo 17 S/ 17 mo n, X\ Y 17 7 w_ T n, Y 17 X o^+ a- /// th phi/ mo 13
+P05 22: :. sl X\ mo ooo c( = 17 r ooo HH o^+ = mo :. o+ X mo tri = n, phi/ th T o^+ mo g 17 1c 13 218
+P05 23: tri 17 mo H2 o^+ S/ sl Y ooo 6 T = mo 17 :. tri S/ ny th 12 xoo += r Y ooo 4 X S/ sl Y th r HH
+P05 24: o^+ {#p1} uq 3 S/ phi/ o^+ = 216 S/ 217 221 n, :. 17 /// 1c X\ Y ooo sl 232 {8tri} [clear]
+P05 25: [clear]
+P05 26: [clear] Y 17 n, ny S/ {q-} 211 230 X\ X 17 f~ = mo :. 17 = 10 X HH phi/? 13 17 r {S-bm}
+P06 01: th T uq 13 an 13 n, Y o^+ 13 sq HH Y a- 211 230 /// X mo n, phi/ 17 f~ S/ Y g 17 g 17
+P06 02: 245 th T 246 12 uq tri = mo ooo X f~ 217 tri 17 mo g Y a- o= 17 sq ooo o^+ S/ H2 o^+ HH
+P06 03: 7 th n, :. HH += mo oo- 17 n, S/ r mo X\ {oo^+} 17 n, :. = r X\ sl phi/ HH r 13 :. 218 ooo 17 n,
+P06 04: :. = ny HH r sl o^+ 13 12 Y 10 17 sq HH 12 7 o^+ 17 13 10 sl Y = sq 13 12 17 r :. tri S/ /// X\ ny
+P06 05: sl uq th r g {np} 211 w_ S/? S/ mo 17 X tri = 3 17 ny 17 ny Y :. = 10 HH X o^+ sq phi/ n, sl
+P06 06: 218 12 Y 17 += tri {C-r} 17 :. r HH 10 oo- S/ /// {S-b} 13 ooo :. uq HH 3 r Y w_ 13 m, 7 13 o^+ X\
+P06 07: r ny 13 [clear]
+P06 08: [clear] {sq-sq} tri 13
+P06 09: ny HH r n, 13 10 sl 13 {E6} {er} {2s} [clear]
+P06 10: [clear] 221 212 o^+ 13 o S/ o^+ g 13 4X Y 13 12 17 sq 13
+P06 11: mo 13? o^+ X 17 S/ += 10 = 236 H2 218 sl Y ooo X tri Y 13 o^+ 17 g 13 T HH X a- 13 10
+P06 12: 12 S/ r g = o^+ 12 th 10 Y X m, 13 12 = 3 sl [clear]
+P06 13: [clear]
+P06 14: [clear]
+P06 15: [clear]
+P06 16: [clear]
+P06 17: [clear]
+P06 18: [clear]
+P06 19: [clear]
+P06 20: [clear] 217 205 77 232
+P06 21: [clear]
+P06 22: [clear]
+P06 23: [clear]
+P06 24: [clear] 232
+P06 25: w_ 17 a- 7 {E6} X? {er} = {fs} {er} {zp} o^+ S/ 10 221 211 tri HH r o= o^+ 13 r :. Y ny -o [clear]
+P06 26: [clear]
+P07 01: 13 :. X r 17 Y 10 /// uq 3 phi/ sl = g 17 ooo HH r a- Y #p 13 sq ff- :. Y th 3 n, mo = ny o^+
+P07 02: 17 sl oo = n, 212 sl HH += ooo c( 17 r :. S/ tri ff- 218 n, HH r 10 17 g 13 {omega-loops} = sl S/ 221 sq
+P07 03: Y {q-} S/ X 12 17 [clear]
+P07 04: [clear] 105? ooo {damaged} ny
+P07 05: a-? {damaged} 226 o+ r 208 {struck} 221 212 a- 13 r 17 n, :. sl sq S/ Y ny :. = 17 oo sl o^+? ff-
+P07 06: uq ooo :. 17 13 r ny th? o^+ = a- sl HH X a- w_ = n, phi/ o+ X sq mo n, HH += {f-} f~ 12 S/ Y
+P07 07: r 218 210 218 sl uq ooo X tri phi/ = o^+ mo [clear]
+P07 08: [clear]
+P07 09: [clear] {sq-stem} a- 17 r X 13 += w_ sl = 10 :. o^+ 13
+P07 10: 12 17 ooo sl phi@ 13 17 :. 211 204 g = o= X sl 13 {e3-loop} 212 a- 13 g HH Y 40 += = r sl :.
+P07 11: sq th X += 17 o^+ S/ {f-} o^+ 13 r 13 232 221 X p| 209 o^+ HH {q-} 208 g ff- 10 13 12 S/ sq ooo 13
+P07 12: sl 208 {omega-loops} 217 206 X o^+ a- {#p1} phi/ /// 1c 13 phi@ S/ 10 mo 208 205 xoo ff- phi@ Y 10 17 = r g HH
+P07 13: uq 40 X 13 r sl /// S/ Y o^+ 13 211 w_ 211 HH T += 17 o^+ :. X sq 13 [clear]
+P07 14: [clear]
+P07 15: [clear] 217 10 HH {e3-loop}? 206 ooo sl o^+ 13?
+P07 16: mo ooo HH 12 xoo X 10 13 n, [clear]
+P07 17: [clear]
+P07 18: [clear]
+P07 19: [clear] 226 77 24 o^+ S/ S/ o sq 13 ff- {f-} tri = 211 229 99 H2 X\ a- m,? 13 r sl
+P07 20: 218 222 sl 13 12 S/ uq [clear]
+P07 21: [clear]
+P07 22: [clear]
+P07 23: [clear]
+P07 24: [clear]
+P07 25: [clear]
+P07 26: [clear]
+
+# NEW SIGNS
+{S-b} tall hooked S-stroke joined to a small b/o-like loop at its foot
+{S-bm} the same, joined to an m whose last stroke has a long hooked tail
+{S-bn} the same, joined to an n (one stroke fewer) with long hooked tail
+{er} small e and r joined
+{fs} very tall long-s with looped tail, curling over a small s at its right
+{zp} small 2/z-like sign joined to a p- or s-like loop with tail left
+{2s} larger 2 with heavy start, joined to a small s with tail (perhaps the same as {zp})
+{e3} small e/c joined to a 3-like tail, smaller than 13
+{e3-} the same with a thin bar through it
+{e3-loop} e/c joined to a 3 whose tail closes in a loop
+{E6} tall 6-like stroke set on a c/e (like a capital E with a loop)
+{o-x} o whose top stroke curls left and is crossed by one slanting stroke
+{o-xx} the same, top crossed by two (or more) parallel slanting strokes
+{o+f} o with a stroke before it, crossed through the top by an f-like curl
+{oo^+} double o with a cross standing on the second o
+{f-} short single f with a bar through it, no long tail
+{q-} q (or open 4) whose tail is crossed by ONE bar
+{#p1} double p crossed by ONE bar
+{p} plain p, no bar visible at left
+{c#} small c/o loop joined to a double upright crossed by a bar
+{rev-c} reversed c (open to the left)
+{C-r} small r/a hanging in a long open curve like a big C
+{np} short stroke joined to a p whose tail is a long loop curling right
+{ex} e joined to an x-like loop with a long tail curling right (may be ordinary writing)
+{tb-loop} t/b-like crossed loop, joined below by a big bowl to an s-like stroke
+{S/-} S/ with a horizontal bar through it as well
+{caret} pointed arch without cross stroke
+{8tri} 8 with a flat triangular base
+{sq-sq} two small squares joined corner to corner by a line
+{sq-stem} small square with an upright on top
+{omega-loops} arch with a small round loop at each foot
+{Y-below} Y-sign written under the line between its neighbours
+{7-blot} 7 with a heavy blotted stroke at its lower right
+{blotted} sign made unreadable by ink; {damaged} lost in a hole or stain
+f~ was used for the long f with loop on top, bar, and a big tail bowl below
+g was used with and without a bar to the right at its top

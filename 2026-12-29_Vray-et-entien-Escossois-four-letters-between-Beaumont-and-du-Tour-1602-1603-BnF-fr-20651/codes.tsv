@@ -39,7 +39,7 @@ XX	XX	numeral
 224	ceux	S
 226	si	T
 227	s'il	S
-229	nos	S
+229	sa, ses	S
 231	vostre	T
 232	avec	S
 234	beau	S
@@ -47,14 +47,15 @@ XX	XX	numeral
 240	au	S
 245	?	open (a number)
 246	?	open (a number)
-24	?	open
+24	au (for 240?)	S
+73	?	open (army or fleet?)
 44	Escossois	S
 46	Espagnolz	S
 56	Monsieur	S
 60	duc	S
 62	comte	S
 77	paix	S
-99	pacquetz	S
+99	lettres (or pacquetz)	S
 90	agent	S
 iv	?	open
 vj	France	S
