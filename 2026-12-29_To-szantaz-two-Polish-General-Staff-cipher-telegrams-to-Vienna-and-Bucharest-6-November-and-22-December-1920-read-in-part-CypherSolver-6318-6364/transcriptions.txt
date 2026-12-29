@@ -1,0 +1,10 @@
+# Cipher groups, official WBH scans of CAW-WBH I.301.8.640. Header: @label | file part:PDF pages | addressees | Sz. number | date. First group = indicator.
+# Read twice from the scans, the second time independently. Notes after each text.
+@6318 640/1:118 | Vienna | Sz 51283/II | 6 Nov 1920
+50832 24672 39036 39625 71310 05707 02214 54154 50148 86690 09622 69194 60633 72236
+91976 23652 30634 93084 05196 11987 58258 01302 79881 42041 33293 15189 38120
+# group 5 (71310): typed-over figure settled by sense
+@6364 640/2:17 | Bucharest | Sz 58947/II | 22 Dec 1920
+56784 30532 95947 34186 92063 79264 67047 89032 43072 42947 32940 16229
+56265 09683 43699 40624 25189 87131 15835 10309 68493
+# group 9 (43072): typed-over figure settled by sense

@@ -1,0 +1,6 @@
+# Cipher groups, official WBH scans of CAW-WBH I.301.8.640. Header: @label | file part:PDF pages | addressees | Sz. number | date. First group = indicator.
+# Read twice from the scans, the second time independently. Notes after each text.
+@6316 640/1:115 | Vienna for Ołowski | Sz 53389/II | 20 Nov 1920
+70366 84919 74749 79735 73534 82435 87827 41850 00478 35694 27047 12703 82253 06087 91958 26963
+03172 55423 25439 86375 03169 28916 74892 36756 10427 05936 88676 55468 78791 42107 18784 63628 02648
+# group 7 is 87827 or 37827: first figure under a stain

@@ -1,0 +1,7 @@
+FITS: search over all 10! digit orders; rule margin >= 12 and >= 15 above the best of 10 shuffled texts; then 2000 random orders
+6316       n= 40 order=7625018934 margin=54.7 above_null=55.1 keyAB=21 random_max=14 (>=real 0/2000)
+COUNTS  P key A/B; X earlier work; N new, two or more places or outside support; S new, one place, fixed by spelling or print; C conjecture; U open. Words with a hole or a conjecture count as unread.
+6316    units 30/39 (76.9%) key alone 53.8% {'P': 21, 'X': 8, 'N': 1, 'S': 0, 'C': 0, 'U': 9}; words 8/16 (50.0%)
+ALL units 30/39 (76.9%), key A/B alone 53.8%, with earlier work 74.4%, new N 2.6%, new S 0.0%, without S 76.9%; {'P': 21, 'X': 8, 'N': 1, 'S': 0, 'C': 0, 'U': 9}; words 8/16 (50.0%), conjectures 0
+READINGS, unit by unit
+[6316] proszę | <4909> | o | <9519> | <5150> | i | now | <2906> | mi | <7093> | a | ( | <0962> | ^3 | ch | t | gra | u | <4857> | ga | r | ) | od | nim | l | le | ra | <4258> | go | pra | <7145> | do | prze (another entry) | robi | en | ia | ce | ha | k

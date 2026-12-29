@@ -1,23 +1,25 @@
 ---
-title: "„Rząd polski nie zamierza … żadnych trudności”: three Polish General Staff cipher telegrams of 3–18 September 1920 to Budapest, Paris and the posts abroad, read in part with a known key (CAW-WBH I.301.8.640, parts 6 and 7; old CypherSolver catalogue 9320, 9352, 9353)"
+title: "„Rząd polski nie robi żadnych trudności”: three Polish General Staff cipher telegrams of 3–18 September 1920 to Budapest, Paris and the posts abroad, read in part with a known key (CAW-WBH I.301.8.640, parts 6 and 7; old CypherSolver catalogue 9320, 9352, 9353)"
 author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 1"
+date: "29 December 2026 · working paper, version 2"
 ---
 
 # Summary
 
 Three outgoing cipher telegrams of the Polish General Staff, of 3, 4 and 18 September 1920, survive as typed office copies in the Central Military Archive, Warsaw (CAW-WBH, I.301.8.640, parts 6 and 7). They are in the four-figure staff code *Kod St I* (table by Craig Vander Galien and later contributors to CypherSolver, target `kodst1920`). They were sent in five-figure groups, and the units are recovered as in target `kodst1920b`. This paper is a partial reading. It is a companion to the author's paper on eleven telegrams of the same weeks ("By natychmiast energicznie kontruderzyć"). The telegrams give:
 
-* **To Paris (9353, 4 September).** Germany has asked for leave to move Bolsheviks through <..> from <..> to <..> and Germany, presumably Red Army men interned in East Prussia after the Battle of Warsaw. The Polish government does not intend to make any difficulties.
+* **To Paris (9353, 4 September).** Germany has asked for <..> to move Bolsheviks through <..> from <..> into the interior of Germany, presumably Red Army men interned in East Prussia after the Battle of Warsaw. The Polish government is making no difficulties.
 * **Circular war report (9320, 18 September).** The Ukrainian army has taken <..> and the cavalry Jazłowiec. Polish units are on a line of three places that are not read. Large booty was taken at Łuck. Bolshevik attacks on Kobryń have failed. "Our delegation has arrived in Riga."
-* **To Budapest (9352, 3 September).** A man is to be sent by the train "<..> 1" to <..>; mostly names, not read.
+* **To Budapest (9352, 3 September).** A man is to be sent by the train "<..> 1" to an *ekspozytura*, a branch office; the names are not read.
 
-Of 127 code units, 81 (63.8%) have a grade A or B value in the published key, and with values published earlier 105 (82.7%) are read; two are conjectures and 20 are open. By whole words, 53 of 75 (70.7%) are read. The open units are almost all place and personal names that occur only once in the code, so no second place supports them. The war report (9320) can be completed from the General Staff's press communiqué of 18-19 September 1920, which has not yet been compared.
+Of 127 code units, 81 (63.8%) have a grade A or B value in the published key, with values published earlier 105 (82.7%), and with the new values 110 (86.6%) are read; one is a conjecture and 16 are open. By whole words, 57 of 74 (77.0%) are read. The open units are almost all place and personal names that occur only once in the code, so no second place supports them. The war report (9320) can be completed from the General Staff's press communiqué of 18-19 September 1920, which has not yet been compared.
 
-**Status.** These are not first decipherments of the code. The same prior-art check as for the companion paper applies (28 December 2026): CypherSolver to commit 3c84d992, GitHub code search for the opening groups, Zenodo, the AI Decipherment Register and web searches. No reading of these telegrams was found. The printed collections and the communiqués have not been compared, and no priority is claimed.
+**Version 2** corrects the title and the text of 9353. Version 1 guessed unit 0839 as *zamierza* ("intends"). It is *robi*: the Polish government "is making no difficulties". Four more units are now read: 1293 *głęb-*, 0321 *-ają*, 1961 *-ś-* and 4697 *ekspozytur-*.
+
+**Status.** These are not first decipherments of the code. The same prior-art check as for the companion paper applies (28 December 2026): CypherSolver to commit 3c84d992, GitHub code search for the opening groups, Zenodo, the AI Decipherment Register and web searches. No reading of these telegrams was found. CypherSolver was looked at again on 29 December (commit b493608da0): it has the groups of these sheets, but no reading. The printed collections and the communiqués have not been compared, and no priority is claimed.
 
 # The documents
 
@@ -39,29 +41,37 @@ The method, the acceptance rule and the counting are those of the companion pape
 | 9353 | 7289053416 | 53.1 | 59.6 | 24 | 13 (0/2000) |
 | 9320 | 9714832056 | 60.5 | 75.2 | 33 | 17 (0/2000) |
 
-| Text | Units | Key | Published | **Read** | **%** | Conj. | Open | Words read | % |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 9352 | 36 | 24 | 6 | **30** | **83.3** | 1 | 5 | 12/18 | 66.7 |
-| 9353 | 35 | 24 | 5 | **29** | **82.9** | 1 | 5 | 18/24 | 75.0 |
-| 9320 | 56 | 33 | 13 | **46** | **82.1** | 0 | 10 | 23/33 | 69.7 |
-| All | 127 | 81 | 24 | **105** | **82.7** | 2 | 20 | 53/75 | 70.7 |
+| Text | Units | Key | Published | New | **Read** | **%** | Conj. | Open | Words read | % |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 9352 | 36 | 24 | 6 | 1 | **31** | **86.1** | 1 | 4 | 13/18 | 72.2 |
+| 9353 | 35 | 24 | 5 | 2 | **31** | **88.6** | 0 | 4 | 19/23 | 82.6 |
+| 9320 | 56 | 33 | 13 | 2 | **48** | **85.7** | 0 | 8 | 25/33 | 75.8 |
+| All | 127 | 81 | 24 | 5 | **110** | **86.6** | 1 | 16 | 57/74 | 77.0 |
 
-No new values are used. Every value beyond the key's grade A/B entries was published earlier, in the author's companion papers of 28 December 2026, and is named in `values.tsv`.
+Five values are new since version 1 and rest on two or more telegrams each:
+
+* 0839 *robi*: "czy robi-one przygotowania" (6372), "do prze-robi-enia" (6316), and here "nie robi żadnych trudności". *Zamierza* fits neither 6372 nor 6316.
+* 1293 *głęb-*: "głęb-ok-ie wypady" (6793), "do głęb-ok-iej" (46780), and here "do głęb-i Niemiec".
+* 0321 *-ają*: "potwierdz-ają" (9445), and here a verb in *-ają się*.
+* 1961 *-ś-*: "osiągnęli-ś-my" (44131), and here "wzięli-ś-my".
+* 4697 *ekspozytur-*: "szefa ekspozytury" of Section II (37798), "jest oficerem ekspozytury" (6661), and here "do ekspozytury".
+
+The other values beyond the key's grade A/B entries were published in the author's companion papers of 28 December 2026. `values.tsv` names the source of each. In version 1 "<..> i Niemiec" was counted as three words; it is two, *głębi Niemiec*, so the total is now 74.
 
 # The texts
 
 [ ] = conjecture, not counted; <..> = unread unit; ( ) = ending supplied.
 
 **9352** (3 September, to Budapest).
-Na tamt. nr 529 z 31 [8]: należy Ul-in-ca odstawić pociągiem "<..> 1" do <..>y <..> b. w. w <..>ie <..>y Sobieski.
-*To your no. 529 of 31 [August]: Ul-in-ca(?) is to be sent by the train "<..> 1" to <..> <..>; <..> Sobieski.* The sense of the names is not recovered.
+Na tamt. nr 529 z 31 [8]: należy Ul-in-ca odstawić pociągiem "<..> 1" do ekspozytury <..> b. w. w <..>ie <..>y Sobieski.
+*To your no. 529 of 31 [August]: Ul-in-ca(?) is to be sent by the train "<..> 1" to the branch office <..>; <..> Sobieski.* The sense of the names is not recovered.
 
 **9353** (4 September, to Paris).
-Niemcy zwróciły się z prośbą o <..> przetransportowania przez <..> bolszewików z <..> do <..> i Niemiec. Rząd polski nie [zamierza] żadnych trudności <..>.
-*Germany has asked for <..> to transport through <..> Bolsheviks from <..> to <..> and Germany. The Polish government does not [intend] any difficulties <..>.*
+Niemcy zwróciły się z prośbą o <..> przetransportowania przez <..> bolszewików z <..> do głębi Niemiec. Rząd polski nie robi żadnych trudności <..>.
+*Germany has asked for <..> to transport through <..> Bolsheviks from <..> into the interior of Germany. The Polish government is making no difficulties <..>.*
 
 **9320** (18 September, circular).
-Armja ukraiń<..> zajęła <..>e – Jazłowiec, <..>. Oddziały nasze <..> <..> się do linji <..> – <..> – <..>. W Łucku <..> wzięli<..>my dużą zdobycz. Bolszewicy bez rezultatu atakują Kobryń wzmożon(…). Nasza delegacja przyjechała do Rygi.
+Armja ukraiń<..> zajęła <..>e – Jazłowiec, <..>. Oddziały nasze <..>ają się do linji <..> – <..> – <..>. W Łucku <..> wzięliśmy dużą zdobycz. Bolszewicy bez rezultatu atakują Kobryń wzmożon(…). Nasza delegacja przyjechała do Rygi.
 *The Ukrainian army has taken <..>, Jazłowiec and <..>. Our units <..> to the line <..> – <..> – <..>. At Łuck we took large booty. The Bolsheviks attack Kobryń <..> without result. Our delegation has arrived in Riga.* The Riga peace conference opened on 21 September.
 
 # Sources and credits

@@ -3,7 +3,7 @@
 # C = conjecture, not counted as read. A row here overrides the key. [] in the evidence is the unit. a/b = CypherSolver kodst1920/kodst1920b texts; f = CypherSolver audit OCR rows; M = this paper; "chat-n notes" = the author's parallel working notes on other telegrams of the same file.
 unit	value	tier	used in	source / evidence
 0780	ul	P	9352	published: 2026 12 28_By natychmiast energicznie kontruderzyc eleven Po
-0839	zamierza?	C	9353	key grade C or one place
+0839	robi	N	9353	replaces version 1's conjecture zamierza: 6372 "sprawdzić, czy []-one przygotowania" (robione); 6316 "do prze-[]-enia" (przerobienia); 9370 "starać się ustalić, co []"
 0978	się	P	9320	published: 2026 12 28_By natychmiast energicznie kontruderzyc eleven Po
 1475	wziąć	P	9320	published: 2026 12 28_By natychmiast energicznie kontruderzyc eleven Po
 1751	nasza	P	9320	published: 2026 12 28_Mowy byc nie moze four Polish General Staff ciphe
@@ -28,3 +28,7 @@ unit	value	tier	used in	source / evidence
 9215	bez	P	9320	published: 2026 12 28_Delegacja nasza wraca z Baranowicz five Polish Ge
 9715	29	P	9352	published: 2026 12 28_By natychmiast energicznie kontruderzyc eleven Po
 9868	iem	P	9352	published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 
+0321	ają	N	9320	9445 "wiadomości te potwierdz-[] źródła"; here "[..]-[] się do linji"
+1293	głęb	N	9353	46780 "Do []-ok-iej"; b6793 "[]-ok-e wypady na reszcie frontu wschodniego"; a6687 "w []-ok-im"; here "do []-i Niemiec"
+1961	ś	N	9320	44131 "osiągnęli-[]-my"; here "wzięli-[]-my"
+4697	ekspozytur	N	9352	37798 "szefa [] [..] oddziału 2 naczdow"; a6661 "jest oficerem []-y [..]y oddziału 2 naczdow"; here "odstawić pociągiem do []-y"
