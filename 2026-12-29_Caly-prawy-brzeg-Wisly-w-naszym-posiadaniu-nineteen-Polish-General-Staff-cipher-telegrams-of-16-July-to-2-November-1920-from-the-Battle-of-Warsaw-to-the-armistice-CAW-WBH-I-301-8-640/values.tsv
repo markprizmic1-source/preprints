@@ -1,0 +1,410 @@
+unit	value	tier	evidence
+0001	owie	X	in earlier work: p9457; N | M9458 "ministr[] Grabski i"; a6323 "oficer[]"
+0119	pak	X	in earlier work: p9266; N | 9422 | b6663, b6664 "[]iet" (pakiet); M9422 "Bolszoj []-row-skoj" (Bolshaya Pokrovskaya, near Nikopol)
+0196	:	N	45536; 8986; 9458, before numbers
+0224	przybyc	X	in earlier work: B3, p8975, p8984, p9241, p9263, p9390, p9457; A | 7160 o [..]iu okrętów; 6754 [..]ia; 7031; 9265
+0228	rec	X	in earlier work: B7, p9248, p9263, p9416; B | 9263 ob-[..]-any; 6557 Ulin-[..]
+0258	minist..	X	in earlier work: p9263, p9330, p9457; B | 9267 [..]^6-row-i
+0313	stale	N	38308 "zdobycz [] się wzmaga"; 9367 "pracujemy [] w najlepszym porozumieniu"
+0336	kurjer	X	in earlier work: p8992, p9445, p9457; P | paper "Przynagla sie nadsylanie wiadomosci", 10.5281/zenodo.25730215
+0356	postęp	X	in earlier work: B14, p9266, p9362, p9363, p9457; P | 9435 | companion paper 9325; companion paper 9362; companion paper 9363
+0380	.	X	in earlier work: p9293, p9390, p9416, p9457; P | companion papers 9390, 9395 (key: ".", grade C)
+0383	zawiadomi	X	in earlier work: p8992, p9266, p9390, p9416, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+0400	Horyń (^3 Hor)	N	44131 "na []iu nieprzyjaciel stawia opór"; 9460 "rzeka []" twice; a7024 "Hor-ma-ński"
+0437	własny	S	50285 "na [] koszt"
+0460	rannych	X	in earlier work: p9266; S | 9435 | M9435 "ciężkie straty w zabitych i []"; print no. 558 (8 June) same words [one place, fixed by print]
+0548	posu	S	37907 "[]-wa-my się na"
+0550	obc	X	in earlier work: p9445; N | a6399 "wjazdu do Polski []ym wojskowym"; b6468 "zezwoleń wojskowym []ym z [wyjątk]iem ententy"; b6259 "do oddziałów []ych"; here 9446b
+0555	m	X	in earlier work: B12, p8975, p8984, p9248, p9263, p9266, p9293, p9300, p9317, p9390, p9405, p9416, p9445, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+0565	iczy	N	36971, 44088 "Droh-[]-n" Drohiczyn (on the Bug, 19 Aug; Poleski, 27 Sep); a6264 "..-[]-ch"
+0619	Francj(a) (key C "pro" wrong)	X	in earlier work: B3, p9241, p9363, p9369; A | 7057 "Rumunja .. zbrojnie po stronie Polski"; 9363 to Paris "sprawy wojskowo-polityczne w .. załatwiać"; 6413 "..^4-kow-..-ie" = Frankowskie; 7162 ".. lub .
+0654	Wisł	N	36918 "z linji []· (rejon Otwocka)"; 36920 "prawy brzeg []·"; b6848 "koleją lub []·"
+0663	wskutek	X	in earlier work: B3, p9241, p9300, p9457; P | companion paper 9241
+0684	m	X	in earlier work: B12, p8974, p8975, p8984, p9248, p9266, p9293, p9300, p9317, p9363, p9369, p9390, p9405, p9416, p9445, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+0690	praw	S	36920 "cały [] brzeg Wisły"
+0719	niż	X	in earlier work: p9457; C | M9298 "10 []szych, 30 żołnierzy"
+0732	cały	X	in earlier work: p8975, p8984; P | paper 10.5281/zenodo.25732479
+0778	oile	X	in earlier work: p8984, p9266; N | key C raised: C1 8985.1 "[] bolszewicy tej demobilizacji nie przeprowadzą", 8985.2 "gdyż [] pokój"; M9414
+0793	0	X	in earlier work: p9263, p9293, p9445, p9457; B | 9268 6 [..] N; 6587 ma być [..], nie 1
+0820	my	X	in earlier work: p9293, p9300, p9317, p9330; P | 9318,9319,9351,9354 | published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 
+0843	przybiera	X	in earlier work: p9383; B | this paper | ocr9394 (2 pp.) "walki .. [..]ją dla nas pomyślny charakter" (communiqué 2 Aug "walki, przybierające ostrzejszy charakter"); 9386 "[..]jąc"
+0861	reszt	X	in earlier work: B13, B14, p9293, p9317, p9358, p9362; P | 9319,9351,9357 | published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 
+0862	ego	X	in earlier work: p6832, p9266, p9285, p9317, p9457; E | 
+0875	sz	S	36920 "Wi-[]-nice" Wisznice (communiqué 629)
+0893	zacią	X	in earlier work: B12, p9405; P | 9405 | 7165 "[..]-g-n-ąć natychmiast"; 9405 "[..]-g do armji ochotniczej"
+0896	żąda (key C: oświadcz)	X	in earlier work: B14, p8984, p9275, p9362, p9363, p9383, p9445, p9457; O | companion readings (Batches 8, 14) | 6289 żąda-ć od sowietów; 6837 za-żąda-ła
+0903	związan	X	in earlier work: B2, p8984, p9238; P | working notes B2, companion paper 9238
+0936	wojenn	X	in earlier work: p9293; U | open
+0978	się	X	in earlier work: p8975, p8984, p9293, p9317, p9320, p9445, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+0988	zupełn	X	in earlier work: p9390, p9457; K | key.tsv grade C; every use here fits
+0993	poprawi	S	7516 "sytuację []ć"
+1004	żołd	N	36140 six times: "[] francuski oraz dodatek na ekwipunek", "żołnierzom [] 20 cent.", "wypłata []u"
+1016	październik	X	in earlier work: p9416, p9445, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+1023	rodzin	N	46780 "w swoim []nym mieście", "[] żołnierzy"; 36140; b6256 "w obronie []nego miasta"; b6838 "wyjazd []y generała"
+1040	Chełm	N	36982 "w rejonie Hrubieszowa i []-a"; 9464 "Galicja i []-szczyzny"; 9356
+1079	mark	S	36140 "w []ach polskich"
+1083	strat	X	in earlier work: B12, p9266, p9293, p9330, p9390, p9405, p9457; P | companion papers 9390, 9266, 9405
+1114	cie	X	in earlier work: p9234, p9317, p9457; P | 9357 | published: 2026 12 28_Zdobylismy wspolnie z niemi Dzwinsk five Polish G
+1225	dz	X	in earlier work: B7, p9248, p9275, p9285, p9390; O | author, companion batches: next95 batch 8, next95 batch 10
+1240	bardzo	X	in earlier work: B12, p8984, p9317, p9363, p9405, p9457; P | 9322 | published: 2026 12 28_Fakt demobilizacji bolszewickiej bylby najlepszym
+1329	brzeg	N	36920 "cały prawy [] Wisły"; b6746 "na południowym [] Dźwiny"
+1334	ęli	N	44154 "wzi-[]-ś-my"; a6420 "nie rozpocz-[]"
+1364	pośpieszn (or paniczn)	C	36971 "zmuszono do []-ej ucieczki"; a6560 "cofają się []-ie"; 9357 "w []-ym odwrocie"
+1393	now	X	in earlier work: p9390, p9457; B | 9393 Mar+ty+[..]+icze = Martynowicze, on the line Korosteń-Chabnoje; 6662 Mach[..]
+1395	południow	X	in earlier work: p9300, p9457; N | a6691 (with Machrow) "z rządem []-ej Rosji"; a6681 "do []-ej Rosji"; a6690 "w skład []-ego frontu"; M9313 "na froncie []-em"
+1436	walut	N	36140 "brak []y francuskiej"; b6507 "potrzebną []ę"
+1439	przeprowadz/uskuteczn	C	50285 and five more
+1443	gdyż	X	in earlier work: p9275, p9293, p9457; P | companion paper 9275
+1445	2000?	C	number
+1452	przeciwnika	X	in earlier work: p9390; B | 9391 wielkiemi dla [..] stratami; ocr9276 (3 pp.) ataki [..] na .. odparto; nieprzyjaciela has its own unit
+1475	wziąć	X	in earlier work: B13, B19, B2, p9234, p9238, p9248, p9293, p9300, p9317, p9320, p9325, p9330, p9358, p9369, p9390, p9457; P | 9318,9354,9357 | published: 2026 12 28_Dotychczas 7 dywizji bolszewickich rozbitych five
+1487	porozumieniu	X	in earlier work: B13, p8992, p9358, p9367, p9416; P | companion paper 9358; companion paper 9367; companion paper, Kod St I batch 13
+1495	iać	X	in earlier work: p9363; S | this paper | 9363 we Francji załatw-[..] ma na razie
+1522	ofensyw	N	36918 "przesz(li)liśmy do []· z linji Demblin - Kock"; 9313 "nasza [] od dziś w toku"; 9435
+1531	kredyt	N	36140 "by rząd fr. []ował tę sumę"; b6392 "a-[]-owany"; b7018 "[]ów"
+1550	Korz	S	44113 "Płoskirów - []-ec - Sarny" = communiqué 670-671 (Korzec, Sarny)
+1562	spraw zagranicznych	X	in earlier work: p9263, p9317, p9363, p9417, p9427, p9457; P | chat 5 (A); here 9428H "przez nasze MS[Z]"
+1571	ien (^3)	N	37907 "Dub-[]"; 44154 "Bud-[]-ny"; b7023 "Bud-[]-nego"
+1591	Łomż	N	37907 "akcja na Ostrołękę i []"; 38308; 9354 "zajęliśmy [], Ostrołękę" (taken 22 Aug, communiqué 634)
+1615	ten	X	in earlier work: B6, p8975, p8984, p9244, p9317, p9457; P | 9355 | published: 2026 12 28_Fakt demobilizacji bolszewickiej bylby najlepszym
+1719	wydaw	X	in earlier work: p9416; N | sheet 9419 "wstrzymać []anie wiz i zezwoleń"; b6468 "wstrzymać aż do odwołania []anie zezwoleń"; b6735 "całą serję II-go []nictwa"
+1746	zobowiąz	N	36140 "rząd polski []uje się wypłacać"; b6667 "do niczego []ywać"; b6514 "[]ują się"
+1751	nasza	X	in earlier work: p9300, p9320, p9390; P | companion paper 9390
+1789	pomyśln	X	in earlier work: B14, p8975, p9293, p9317, p9362, p9367, p9383, p9457; P | 9354,9357 | published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 
+1842	kierunek	N	38308 twice; a6851 "z Szigetu [] na"; b6498 "kontrakcji [] na Brody"; b7062 "[] na Połock"
+1845	ść	X	in earlier work: p9234, p9293; P | companion paper 9234
+1855	północnym	X	in earlier work: B13, B14, p9358, p9362, p9390, p9416; P | companion paper 9358; companion paper 9390; companion paper, Kod St I batch 13
+1889	600	X	in earlier work: p9293, p9300, p9390, p9457; P | companion paper 9390
+1893	32	N	36982 "10 tysięcy jeńców, [] działa i 112" = communiqué 630 "10,000 jeńców, 32 armaty, 112 karabinów maszynowych"; b/a places are all numbers
+1928	Sochaczew (^4 Soch)	S	36918 "[]^4-oc-in" Sochocin
+1961	ś	N	44131 "osiągnęli-[]-my"; 9320 "wzięli-[]-my"; 44154
+1977	Dubn(o)	X	in earlier work: B13, B14, p9234, p9266, p9293, p9358, p9362, p9363; P | companion papers 9234, 9358, 9362, 9363
+1993	Międzyrzec	N	36920 same list; 36956 line "Sławatycze - północ [] - .."
+1998	dużo	X	in earlier work: p9417, p9427; G | 45460 "wydano [dużo] pieniędzy"
+2038	el	N	44154, 48408 "Zwiah-[]"
+2041	pens (^4)	S	36140 "[]^4-je dla rodzin"; a6491 "przyznaje []^4-je oficerom"
+2089	ością	N	50285 "odpowiedzialn-[]"; 8986 "możliw-[]"; a6420 "niezgodne z rzeczywist-[]"
+2097	rozgrom/rozbi	C	44153, 44154 "pod Lidą []iliśmy 3. armję"
+2109	zbliża	X	in earlier work: p9266; N | 9435 | chat 6 9320 "oddziały nasze [] .. się do linji"; M9435 "i []ją się do krańcowej linji"
+2143	400	N	44131 "[] wagonów" at Pińsk = communiqué 671 "400 wagonów"; f9404 "[] tysięcy (cz-te-ry..", the number spelled after it; 9293
+2152	wzmag	N	38308 "stale się []a"; 9377 twice "[]a się z każdym"
+2156	inó	S	44064 "lit-[]-w"
+2162	Niemen	N	44064 "przekraczamy [] pod Hożą"; 9250 "wzdłuż []"; b6291
+2166	ek	X	in earlier work: B13, B2, p9238, p9275, p9358, p9416, p9457; X | 9240 | 6734, 6504 wskazów-[..]; 7055 pogłos-[..]; here węgl+ar+[..]
+2177	oc	N	36918 "Soch-[]-in", "rejon Otw-[]-ka"; 36920 "Ser-[]-k"; a7162 "lokom-[]-i"; 6839 "przewr-[]-ie"
+2215	ch	X	in earlier work: B12, p8975, p8984, p9234, p9241, p9248, p9263, p9266, p9285, p9293, p9300, p9358, p9363, p9369, p9405, p9416, p9445, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+2218	byłby	X	in earlier work: p8975, p8984; P | paper 10.5281/zenodo.25732479
+2226	ja	X	in earlier work: p9266, p9275, p9390, p9457; P | 9283 | companion paper 9275; companion paper 9390
+2265	szy	X	in earlier work: p8974, p8975, p8984, p9248, p9266, p9293, p9317, p9457; P | 9318,9350 | published: 2026 12 28_Fakt demobilizacji bolszewickiej bylby najlepszym
+2267	·	X	in earlier work: B12, p8975, p8984, p9234, p9263, p9266, p9293, p9317, p9390, p9405, p9457; K | 
+2283	zaję	C	36971
+2308	5	X	in earlier work: B11, B6, p8974, p8984, p8992, p9241, p9244, p9266, p9285, p9293, p9320, p9445, p9457; O | author, companion batches: next95 batch 6
+2315	nad	X	in earlier work: p8984, p8992, p9317, p9416, p9445, p9457; P | 9322,9357 | published: 2026 12 28_Fakt demobilizacji bolszewickiej bylby najlepszym
+2346	le	X	in earlier work: p8984; N | key C raised: C1 8985.3 "ciąg-[]"; a6360 "Bel-le-vil-[]"
+2407	ruski	S	44064 "D-[]-en-niki" Druskieniki (communiqué 666)
+2421	niki	X	in earlier work: B3, p9241; S | this paper | 9254 "Dru(ga)^3+skie+[..]" = Druskieniki; "[3644]^3+[..]" (Rudniki?)
+2436	otrzyman	X	in earlier work: B12, B2, p8975, p9238, p9405, p9457; P | working notes B12, working notes B2, companion paper 9238, companion paper 9405
+2453	odpar	X	in earlier work: B14, p9362, p9383, p9390; A | this paper | ocr9373 (2 pp.) "wszystkie .. ataki bolszewików zostały [..]te"; 9385 "ataki na .. [..]te"
+2487	oż	N	44064 "H-[]-ą" Hoża; b7007 "..^5-[]-enia"
+2498	zabiera	S	37907 "[]jąc dalszych 10 tysięcy jeńców"
+2499	cent (^4)	S	36140 "20 []^4., podoficerom 25 f. dziennie"
+2551	pod	X	in earlier work: batch8, p9266, p9317, p9369; P | 9354 | published: 2026 12 28_Nalezy oswiadczyc Marszalkowi five Polish General
+2553	om	X	in earlier work: p9457; U | open
+2559	ł	S	36982 "generał Skierski wzią-[]"
+2621	przekrocz/przekracz	X	in earlier work: B14, p9266, p9317, p9330, p9362, p9363, p9390, p9457; P | 9319 | published: 2026 12 28_Niech pozostanie na swoim stanowisku twelve Polis
+2627	zię	N	36920, 36956, 9295, 9330, 9354 "w-[]-to", "w-[]-liśmy"
+2775	zac	X	in earlier work: B13, p9358; N | 9403* []-i-ę-te walki; 9359 []-i-ę-te ataki
+2867	wy	X	in earlier work: p9275, p9457; P | 9275 9279 | wy-świetleniu, wy-starać; 6390 Lit-wy z Polską; 6680 wy-syła się
+2954	og	X	in earlier work: p9416, p9457; N | sheet 9421 = a6447, same word "Militpol[]n(e)", confirmed by the November headers
+3042	cał	X	in earlier work: p9285; S | natychmiastowe i [cał]^3-kowi-te (całkowite)
+3065	!	N	44113; a6314; a6655; 9243
+3082	werb	X	in earlier work: B12, B14, p9362, p9405, p9457; X | 9408 | companion readings; 9408 akcji [..]-u-n-ko-w-ej
+3094	nam(i)	X	in earlier work: B6, p9244, p9275, p9285, p9293, p9416; O | author, companion batches: next95 batch 6, next95 batch 8
+3102	6	X	in earlier work: p8974, p8975, p8984, p9263, p9266, p9293, p9300, p9317, p9390, p9445, p9457; K | 
+3111	Drohobycz (^4 Droh)	N	36971, 44088 "[]^4-iczy-n" Drohiczyn
+3118	liwe	X	in earlier work: p9263, p9457; K | 
+3119	warunków	N	36140a "tak dogodnych [] żołdu"; b6502 "[] rozejmu i pokoju"; 9316 "wobec nowych [] zgłoszonych przez"; 8985
+3122	·	X	in earlier work: p8984, p8992, p9234, p9263, p9266, p9285, p9293, p9300, p9317, p9358, p9369, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+3136	przesz.. (^6)	S	36918 "[]^6 li liśmy do ofensywy"
+3148	następnie	X	in earlier work: p8975; N | key C raised: C1 8988.2 "[] zajęli"; b6741
+3149	1	X	in earlier work: p8984, p9293, p9457; N | key C raised: C1 8985.2 "dnia [] grudnia"; a6516 "[] konną armję"; a6465
+3154	bro.. (^3)	S	36982 "Małkin(ia), []^3-k" Brok
+3184	iliśmy	N	44153; 9375 "odrzuc-[] atakującego nieprzyjaciela"
+3213	Kolno	N	38308 "Ostrołęka - []"; 9354 "zajęliśmy .. Ostrołękę, []" (communiqué 635)
+3216	kana	X	in earlier work: B14, p9362, p9363; O | companion reading | batch 14 P
+3247	południow	X	in earlier work: p8974, p9300, p9317, p9390, p9416; P | 9351,9354 | published: 2026 12 28_Militpologne nine Polish General Staff cipher tel
+3252	1	X	in earlier work: p9285, p9317, p9320; P | 9355 | published: 2026 12 28_Dla uregulowania stosunkow polsko gdanskich three
+3263	wypłat	N	36140 "[]ę względnie", "[]a żołdu i utrzymania następuje"; a6389 "wstrzymanie []y poborów"
+3301	by	X	in earlier work: B2, p8975, p8984, p9238, p9275, p9390; P | working notes B2, companion paper 9238, companion paper 9275, companion paper 9390
+3328	sar	X	in earlier work: B12, p9263, p9285, p9383, p9405; A | 6755 [..]janką do Dźwiny; ocr9408 bolszewicy zajęli [..]-ny; 9265
+3339	dotychczas	X	in earlier work: B12, B19, B9, p8974, p8975, p9293, p9325, p9390, p9405, p9416, p9417, p9427, p9445, p9457; S | same = chat 19 (A)
+3363	amy	X	in earlier work: p9330, p9416; P | companion paper 9416 (sheet 9448; a6412 "nie zgadz[] się")
+3396	ci	C	36971 "zaję-[]-u"; 9446a "zwró-[]-ło uwagę"
+3406	10	X	in earlier work: p9300, p9445; N | key grade C; M9316 "po dniach []"; a6652 (13 Sep) "z [] bm"; a6357 "10, 2 i []4"
+3444	ziem	N	36140 "na []i francuskiej"; 46780 "na []ie .. do Polski należące", "z tej []i"; b6256; b6734 "zdobywania []i"
+3527	55	X	in earlier work: p9369, p9457; A | 9370 repeats telegram 35529a and calls it "3-..-29-a"; 6420 a number of 3 Dec 1920; 6423
+3546	jazdy|artylerji	C	conjecture
+3562	sekcj	N	44113 "od []i szyfrowej"; 9346; a6465; a6566
+3625	.	X	in earlier work: B7, p8975, p9248, p9266, p9457; P | working notes B7, companion paper 9248, paper 10.5281/zenodo.25731807
+3635	rozbi	X	in earlier work: B13, B7, p9248, p9293, p9300, p9358, p9363, p9383, p9390, p9416, p9457; A | this paper | ocr9393 (2 pp.) "brygady bolszewickie zostały [..]te"; ocr9377 (4 pp.) "w walkach pod .. [..]liśmy 2 dywizje"; ocr9248 "[..]li liśmy brygadę bo
+3659	punkt	X	in earlier work: B7, p8975, p9248, p9293, p9445, p9457; P | working notes B7, companion paper 9248
+3676	z	N	40718 "[] naszej strony"; 50285 "[] 8 października"
+3711	kwi	X	in earlier work: B7, p9248, p9293; P | companion paper 9248
+3765	zniszczy	S	44113 "szyfr .. ze znakiem 11 []ć!"
+3779	j	X	in earlier work: p8975, p8984, p9234, p9248, p9263, p9266, p9293, p9317, p9363, p9369, p9416, p9445, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+3833	wschodni	N	36918 "kierunku []-m"; 9313 "w kierunku []-m"
+3846	an	X	in earlier work: p8974, p8975, p8984, p9234, p9248, p9263, p9266, p9363, p9390, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+3852	tysiąc	X	in earlier work: p9317, p9358; P | 9319 | published: 2026 12 28_Zarzadzilo opuszczenie Wilna six Polish General S
+3862	wojska	S	50285 "do [] polskiego"
+3877	obsadzi	X	in earlier work: p8984, p9390; P | companion paper 9390
+3924	złama	S	44064 "[]-liśmy opór"
+3941	przebić	N	38308 "usiłują [] się"; 9435 "zdołało [] się przez nasz front"
+3987	wąt ^3	X	in earlier work: B7, p9248, p9300, p9457; P | companion paper 9248
+4069	łu	X	in earlier work: B14, B6, p9244, p9293, p9317, p9362, p9363, p9390, p9457; P | 9354 | published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 
+4098	pu	X	in earlier work: p9293, p9457; N | a6371 "fabryki []-ti-ło-wsk-ie" = Putiłowskie; a6418 twice "[]-d-ów" = pudów; M9296 key word []-me-x
+4115	dąb	X	in earlier work: B19, p8984, p9317, p9325, p9330, p9457; P | 9356 | published: 2026 12 28_Dotychczas 7 dywizji bolszewickich rozbitych five
+4132	opór	N	44131 "stawia []"; 44064 "złamaliśmy [] nieprzyjaciela"; 9432 "zacięty []"
+4135	Włodaw	S	36920 "zajęły []·, Wisznice" (communiqué 629: Kałuszyn, Międzyrzec, Wisznice i Włodawa)
+4229	kontr… (used ^5)	X	in earlier work: B13, B7, p9248, p9266, p9317, p9358; P | 9321 | published: 2026 12 28_Niech pozostanie na swoim stanowisku twelve Polis
+4236	ki	X	in earlier work: p8974, p9248, p9266, p9293, p9330, p9457; P | companion papers 8974, 9266
+4275	ment	X	in earlier work: B11, p9395, p9457; THIS | S | 9397 "de-[..]-ować" = dementować
+4283	icza	S	same word
+4329	popłoch	X	in earlier work: p9363; B | this paper | (crib): 9380 cofa się w [..]-u; communiqué 605 (24 Jul): "Nieprzyjaciel cofa się w popłochu za Styr"
+4361	/	N	50285, 9388, 9445, 9282, a6578, a7009 between numbers
+4392	Białystok	N	36982 "akcja na Bielsk - []"; 37907 "posuwamy się na []"; 38308 "[] zdobyty"; 9354 "w walkach pod []" (communiqués 634-635: taken 22-23 Aug)
+4414	35	N	9315 "3000 jeńców i [] karabin. maszyn." = communiqué 666 "około 3000 jeńców, 35 karabinów maszynowych"; 36920; b6514; b6564
+4421	11	X	in earlier work: B13, p8975, p9317, p9330, p9358, p9383, p9390, p9445, p9457; P | 9317 | published: 2026 12 28_Delegacja nasza wraca z Baranowicz five Polish Ge
+4453	dokument	X	in earlier work: p9369; A | 6845 "odpowiednie ..-y na wyjazd do Rosji"; 9309 "portfelu .., zawierający"
+4462	kiem	X	in earlier work: B14, p9275, p9362; P | 9276 | skut-kiem; 6439 w związ-kiem; 6362 cał-kiem
+4482	praw	X	in earlier work: p9293, p9457; N | b6291 "na []ym skrzydłem"; b6431 "na []ym skrzydle bez zmian"; b6574 "niema []a wychodzenia"; M9296 "sprzecznego z []ami Polski", "[]a narodu litewskiego ..
+4497	generał	X	in earlier work: p9248, p9263, p9266, p9293, p9317, p9363, p9369, p9416; K | 
+4515	Ukraińcy	N	44132, 44153, 44154, 9319 "[] zajęli"; 9356 "ofensywa []"; a6298 "stosunek do []ów"
+4550	ę	X	in earlier work: B13, p8975, p8984, p9234, p9241, p9248, p9263, p9330, p9358, p9369, p9390, p9445, p9457; K | 
+4580	akcja	X	in earlier work: p9293, p9300; N | key grade C; M9293 "nasza kontr-[] w toku"; a6809 "wzmożona [] wypadowa"
+4607	ministerstw	X	in earlier work: p9317, p9383; P | 9350 | published: 2026 12 28_Delegacja nasza wraca z Baranowicz five Polish Ge
+4655	Nowogródek	X	in earlier work: B14, p9362, p9383, p9416; O | companion reading (Batch 14) | 6755 Nowogród^8-ek; ocr9374
+4708	odpowiedzialn	N	50285 "pod osobistą pieniężną []-ością"; 9446 "nie jest []e"
+4726	ofensyw	X	in earlier work: p9317; N | 9318,9356 | M9318 ", [] nasza doprowadziła do zajęcia"; M9356 "[] .. rozwija się pomyślnie"; f9400 (p. 84) "[] bolszewick(a)"; b6793 "łotewska [] kończy się
+4769	ne	X	in earlier work: B12, p8975, p8984, p8992, p9248, p9300, p9317, p9363, p9369, p9390, p9405, p9416, p9445, p9457; P | 9322 | published: 2026 12 28_Fakt demobilizacji bolszewickiej bylby najlepszym
+4831	pewn	X	in earlier work: B3, p8984, p9241, p9416; P | working notes B3, companion paper 9241, paper 10.5281/zenodo.25731557
+4850	rządem	X	in earlier work: B14, p9275, p9293, p9362; P | companion papers 9275, 9362
+4853	wic	N	44064, 9305 "Brzosto-[]" Brzostowica
+4864	przesyła	X	in earlier work: p9285, p9300, p9417, p9427; G | 45460 "[Przesyła] się zawiadomienie kapitana Docenki"
+4873	osiągnęli	X	in earlier work: p8975, p9293; N | key C raised: C1 8988.2 "bolszewicy [] linję pasa neutralnego"; f9377 "[] linję"
+4896	anul (^4)	S	50285 "[]^4-uje się rozkaz"
+4941	są	X	in earlier work: p8984, p9457; N | C1 8984.0 "bolszewicy gotowi [] pójść na demobilizację"; a6583 "czy [] specjal(ne)"
+4953	jeńc	X	in earlier work: p9275, p9293, p9300, p9317, p9330, p9445, p9457; P | 9318,9354 | published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 
+4971	litew	X	in earlier work: B14, p8975, p9241, p9293, p9362; P | working notes B14, companion paper 9241, companion paper 9362
+4979	podczas	X	in earlier work: B12, p9405, p9457; P | 9405 | 6295 "już .. [..] rozejmu zaczęła de.."; 9405 "[..] ostatnich walk"
+4991	wykona	N	50285 "do ścisłego []nia"; b6664 "o otrzymaniu i []niu"
+5002	sie	X	in earlier work: B7, p8975, p8984, p9241, p9248, p9369, p9383; P | working notes B7, companion paper 9241, companion paper 9248, companion paper 9369, companion paper 9383, companion paper 9395
+5016	kor	X	in earlier work: p8975, p8992, p9317, p9390; P | 9319 | published: 2026 12 28_Przynagla sie nadsylanie wiadomosci eight Polish 
+5017	szyn	N	38308 "My-[]-iec" Myszyniec; a7162 "nie tylko po []ach lecz i po drodze"
+5024	"	N	44113 "[]st"; b6552; f9260 '1[]. szyfr'
+5027	utrzymani	N	36140 three times "[]e na ziemi francuskiej", "wypłata żołdu i []a"
+5041	el	X	in earlier work: p9266, p9300, p9457; C | conjecture (key grade C or one place)
+5107	bez	X	in earlier work: B6, p9244, p9266, p9293, p9300; P | companion paper 9244
+5113	znak	X	in earlier work: p9293; N | M9297 "szyfr ze []iem 50"; a6744 "w ostatnich szyfrogramach brak []ów"; b6803 "wskazówki i []i"
+5163	ostateczn	X	in earlier work: p9275, p9416, p9445; P | companion paper 9275
+5214	poświęc	N	44064 "tej sprawie []ić baczną uwagę"; 8984 "ma być []ona kursom"
+5239	dn	X	in earlier work: B19, p9241, p9275, p9285, p9320, p9325, p9390, p9445, p9457; P | 9285 nie-zb-ę-[dn]-e jest; 6651 niezb^5 ę [dn] a jest wiadomość; ocr9275 (652/2 p.126) [zb] ę [dn]
+5245	uprzedz (^6 uprzed)	N	50285 "[]^6-nio"; 9257 "bez []^6-niego porozumienia"; a6444; a7169
+5250	przyj.. (^5)	N	7516 "[]-ęcie zawieszenia broni"; b6271 "nie może [] ich do armji"; b6838
+5258	cza	X	in earlier work: p8984; N | C1 8990 "za wystar-[]-jąc-o"; b6667 "nie wystar-[]"; b7027 "wy-star-[]-jąc-a"
+5270	przeszło	X	in earlier work: p9363, p9457; A | this paper | b6650 pułk kozaków ..skich [..]^6-ed(ł) na naszą stronę; b6475 podawać na [..] .. tysięcy; 9380 [..] 20 k.m. (communiqué 605: "przeszło 20 kara
+5271	ślu-	C	conjecture
+5283	par	N	36918 "[]-cze-w" Parczew; a6843 "nie więcej jak []-ę dni"
+5307	100	N	44131 "[] kulomiotów", 44132 "[] karabinów maszynowych" at Pińsk = communiqué 671 "100 nowych karabinów maszynowych"; a6849 "[] wagonów"; 9254 "[] ludzi"
+5342	je	X	in earlier work: p6832, p8975, p8984, p9266, p9390, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+5447	/	N	36140, 50285, 9282, 9457
+5474	liś… (used ^3)	X	in earlier work: B13, p9234, p9263, p9293, p9317, p9330, p9358; A | 6728 zaję-[..]^3-my Owrucz; ocr9250 zdoby-[..]-my; 9265 zaję-[..]-my
+5490	nader	N	key C; 36920 "rozwija się [] pomyślnie" (= communiqué 627 of 16 Aug); a6442 "[] szybko"; a7162
+5530	uderzeni	X	in earlier work: B11, p9395; THIS | A | 6476 = 9396 "do decydującego [..]-a na Mołodeczno"; ocr9403 (= 28358/II, clear copy Piłsudski Inst. 701-003-002-013: "Główne uderzenie przeciwnika sk
+5535	50	X	in earlier work: B6, p8992, p9244, p9285, p9300, p9317; P | 9318 | published: 2026 12 28_Dla uregulowania stosunkow polsko gdanskich three
+5538	16	C	conjecture
+5539	k	N	37907 "tysiąc []. maszyn."; b6556 "12 []. maszyn."; b6755
+5548	cho	X	in earlier work: B7, p9248; S | Ti-cho-rec-kaja
+5552	starokonstantynów	X	in earlier work: B6, p9244, p9457; B | 8081 after Płoskirów; Pomarański no. 448: attack to push the enemy east of Starokonstantynów and Płoskirów; 9255 (OCR) lists it after Płoskirów
+5568	Pułtusk	N	36920 "Serock .. i []" 18 Aug (communiqué 630: Serock and Pułtusk taken 18 Aug); 36971 "na .. od []· ciężkie walki" (Maków, 20 Aug); 36982 line 21 Aug; 9389 taken by Bolshevik cavalry
+5620	przyczół	S	36920 "z []-ka mostowego Warszawy"
+5652	ch	X	in earlier work: B12, p8974, p8975, p8984, p9263, p9266, p9293, p9300, p9317, p9390, p9405, p9416, p9420, p9445, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+5662	uje	N	38933 "komunik-[]"; b6589 "oczek-[]-my"; a6733 "[] się"
+5716	ej	X	in earlier work: B19, p8974, p8975, p8984, p8992, p9266, p9293, p9300, p9317, p9325, p9416, p9445, p9457; P | 9351,9354,9356 | published: 2026 12 28_Dotychczas 7 dywizji bolszewickich rozbitych five
+5750	ami	X	in earlier work: p8975, p9263, p9293, p9300, p9317, p9390; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+5755	dywizj	X	in earlier work: p8975, p9266, p9293, p9330, p9457; P | paper 10.5281/zenodo.25731807
+5758	kulomiot	N	same sentence; a6423 "6 dział, 30 []-ów"
+5772	17	N	36982 "2., 8., 10. i []. dywizja" (16th Army: 2, 8, 10, 17, 27); b6469 "na []0 tysięcy do 200 tysięcy"
+5795	wydanie	N	43057 "najnowsze []"; 1232 "proszę o [] odnośnego"; b6441 "o no-[]"
+5831	nicz	N	36140a "eskadry lot-[]-e"; a6683 "eskadry lot-[]-ej"; b6667 "nie należy się do []-ego"
+5833	zabr	N	50285 "[]ania się"; 9318 "[]a(li)śmy 250 jeńców"
+5844	rzą	X	in earlier work: B2, p9238, p9367; P | 9251 | rozpo+[..]+dze+n; ocr9387 (two copies) "[..]d polska się z chwilą"
+5866	do	X	in earlier work: p9285; P | parallel copies of 9257: pp. 110, 111 have 0866 do at the same place
+5881	łatw	X	in earlier work: p9293, p9363; P | companion paper 9363 (key: "łatw", grade C)
+5953	ęli	X	in earlier work: B12, p9293, p9300, p9317, p9320, p9405, p9416; P | 9318,9319 | published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 
+5968	latyczów	X	in earlier work: B11, B6, p9244, p9395, p9457; A | Printed communiqué of 21 Feb 1920 (Pomarański no. 449) has the line Stara Sieniawa - Latyczów - Deraźnia. 6476 ... Latyczów - Kamieniec; 8081 between Stara 
+5969	skuteczn	X	in earlier work: B12, B14, p9266, p9362, p9405; P | 9435 | companion paper 9362; companion paper 9405
+5996	by	X	in earlier work: p9445; U | open
+5999	zobowiązan	X	in earlier work: p9275, p9445, p9457; P | companion paper 9275
+6049	-	C	conjecture
+6077	zmus	C	conjecture
+6085	poważ	X	in earlier work: p8992, p9390; P | companion paper 9390
+6125	zwycz.. (^5)	S	36140 "oficerom []^5-j-ny żołd francuski"
+6138	ścisł	N	37524 "[]ą neutralność"; 50285 "do []ego wykonania"; 8985 "zdają się być nie[]e"; b7062 "nawiązać []ą łączność"
+6184	linja	X	in earlier work: B19, p9266, p9293, p9325, p9362, p9363, p9383, p9390, p9457; O | agp1p7 (CypherSolver PR #3597), via Batch 19 | linja frontu
+6186	przecho..	X	in earlier work: p9275, p9285; O | author, companion batches: next95 batch 8
+6201	wynik	X	in earlier work: p6832, p8974, p9266, p9300, p9457; P | companion paper 6832
+6219	kto	X	in earlier work: p8975, p8992, p9330, p9369, p9457; P | paper 10.5281/zenodo.25730215, companion paper 9369
+6291	rozbit	X	in earlier work: B19, B7, p9248, p9266, p9293, p9317, p9325, p9330; P | 9354 | published: 2026 12 28_Dotychczas 7 dywizji bolszewickich rozbitych five
+6342	dodatek	S	36140 twice "żołd francuski oraz [] na ekwipunek"
+6365	sztab	X	in earlier work: p9266; N | 9422 | M9422 "[] zasadniczy"; a6323 "grupa oficerów do []u"
+6372	Berdyczów	N	44154 "Budienny cofa się na []"; 9435 "Żytomierza - [] i Koziatyna"; 8974 "komisja bolszewicka w []"
+6405	wysłan	X	in earlier work: p6832, p9241, p9293; P | companion papers 6832, 9241, 9275
+6422	Suwałk	X	in earlier work: p9293, p9317, p9330; P | 9318,9350 | published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 
+6427	36	N	45536 "w Baranowiczach: [] karabin. maszyn. i tysiąc jeńców" = communiqué 674 "przeszło 1,000 jeńców oraz 36 karabinów maszynowych"; a6668, a7162 numbers
+6463	Płock	S	36971 "po przejściowym zajęciu []-a przez bolszewików" (communiqué 630-631)
+6466	53	X	in earlier work: p8984, p9266, p9457; P | paper 10.5281/zenodo.25731807
+6491	drobn	N	36140 "wszystkie []e sprawy załatwiać", "[]iejsze koszta"; 27347b "[]e części"; 9254
+6517	prośb	X	in earlier work: B2, p9238, p9320, p9457; P | 9282 | 6734, same sentence; 6272 "na skutek [..]y delegata 6. dywizji"
+6590	koc	N	36918 "[]-k" Kock; b6586 "Ty-[]-in" Tykocin
+6591	miast(o)	X	in earlier work: B12, B14, p9285, p9317, p9362, p9405, p9457; P | 9351 | published: 2026 12 28_Dla uregulowania stosunkow polsko gdanskich three
+6614	wypad	X	in earlier work: p9248, p9263, p9266, p9285, p9293, p9317, p9330, p9363, p9417, p9427; P | [B] 9431 "w wypadkach uzasadnionych"; 6423 "w szczególnych wypadkach"
+6638	kuźnic	X	in earlier work: p9293, p9363; P | companion paper 9363
+6642	10	X	in earlier work: p8975, p9263, p9293, p9300, p9317, p9457; K | 
+6657	ść	N	36971 "przej-[]-owym"; 9454 "odej-[]"; 9425 "wiadomo-[]"; a6505 "donie-[]"
+6673	zniszczon/rozbit	C	36982 "zostały []-e"; 36956
+6688	dur	S	44064 "In-[]-ę" Indura
+6698	tka	X	in earlier work: p9330; E | 
+6716	3	X	in earlier work: batch8, p9417, p9427; P | batch 8 (NEW_KODST_VALUES.md), grade A: 6400 "3 (trzy)"
+6779	wyparto	C	36971 "[] ich z miasta"
+6780	począt(k)	N	36956 "od []· akcji"; 36971 "od [] kontrakcji"
+6783	om	X	in earlier work: p8975, p8984, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+6812	Brzo(s)	X	in earlier work: p9300; U | 
+6826	43	X	in earlier work: p9445; C | M9306 "szyfrogram nr []-21-9 z 19 września" = register 43219 of 19 Sep (M9300)
+6828	ienie	X	in earlier work: p8974, p9263, p9300, p9457; K | 
+6877	ustal	X	in earlier work: p9293; N | M9314 key word in-d-[]^3-r-ia = industria; b6291 "[]enia terminu"
+6898	usiłuj	X	in earlier work: p9367; B | 9387; print "usiłuje"
+6918	4	X	in earlier work: p8975, p8984, p8992, p9241, p9266, p9285, p9293, p9363, p9390, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+6936	sztab	N	44113 "w Janowie wzięto [] .. 55. i 57." = communiqué 670 "sztaby 55-ej i 57-ej dywizji"; 9422 "[] 51"; 37907 "[] 17"
+6986	niu	N	36920 "w naszym posiada-[]"; b6582 "w sprostowa-[]"; a6423; 9321
+6989	odnośn	X	in earlier work: p8984, p9275, p9457; P | working notes B19, companion paper 9275, companion paper 9325
+7029	pra	X	in earlier work: p9383; S | this paper | 9386 "[..][1134]-na" = Pratulina (communiqué 6 Aug "W rejonie Pratulina nad Bugiem"); with 1134
+7082	ustali	N	36140 "[]ć się mającemi odsetkami"; a6289 "[]-enia terminu"; a6295; a6682 "na stałe []ć z nim łączność"
+7084	Pińsk	X	in earlier work: p9317, p9416; P | 9322 | published: 2026 12 28_Militpologne nine Polish General Staff cipher tel
+7091	winn	X	in earlier work: p9420, p9457; N | this telegram "attachés wojskowi []i zaniechać"; b7059 "szczegóły natomiast []y być opracowane"; a6684 "poczta []a uwzględnić"; a7162 "karabiny maszynowe []
+7092	.	X	in earlier work: p8975, p8984, p9263, p9266, p9293, p9300, p9363, p9416, p9445, p9457; K | 
+7143	ąc	N	44064 "bior-[] jeńców"; b6728 "bior-[] dużą zdobycz"
+7155	pn	X	in earlier work: p9293, p9390; P | companion paper 9390
+7160	al	X	in earlier work: p8974, p9369, p9457; notice | B-a-lo-dem
+7170	południ	X	in earlier work: B19, p9325; na [..]^7+u linja frontu biegnie; the length sign asks for 7 letters
+7186	czy (depeszować [..] komisja wyjeżdża)	C	conjecture
+7190	3000	X	in earlier work: p9317, p9330; N | 9318 | M9318 "wzięliśmy: [] jeńców, 3 samoloty"; chat-4 notes 9330 "wzięto dalszych [] jeńców" with communiqué no. 637 "przeszło 3,000"; a6516 "do [] szabel
+7212	ny	X	in earlier work: p8974, p9266, p9300, p9390, p9445, p9457; C | CypherSolver key, grade C (or top-60 Batch 10 for 2215, 6918) | fits every use here and elsewhere
+7243	79	N	36918x, the plaintext typed below: "Sz. No. 24794/II" = 24 [] 4
+7264	nic	N	36920 "Wi-sz-[]-e/,"; 9297 "Kr-in-ki i Ku-ź-[]" Kuźnica
+7305	200	X	in earlier work: B12, p9405, p9457; P | 9406 | CRIB 27861/II "200.000.000 naboi" = ocr9404 "[..] miljonów naboi"; 6421 "30 oficerów i [..] żołnierzy"
+7311	względn	X	in earlier work: p8975, p9263, p9363; A | 6682 o możliw.. [..]ie; 6289, 6684 u-[..]-ienia/ić; 9268 u generała [..]ie u marszałka Focha
+7357	a	X	in earlier work: B12, p9266, p9317, p9390, p9405, p9457; P | 9318,9319 | published: 2026 12 28_Niech pozostanie na swoim stanowisku twelve Polis
+7371	na froncie	X	in earlier work: p8974, p8975, p8984, p9263, p9330; A | 6579 [..] Wrangla; 7021 [..] krymskim; 6516 [..] polskim; 9267
+7384	polityczn	N	36140 "ze względów []ych"; 8978 "rosyjski komitet []y"; b6848 (chat 4)
+7453	dzienn	X	in earlier work: B6, p9244; C | 9410 | "Pożądane [..]e niezwłoczne komunikaty"
+7496	wagonów	X	in earlier work: p9293; N | key grade C; M9314 "1500 []"; a6324, a7162
+7529	uciecz	C	36971 "[]-ki"
+7608	^8	X	in earlier work: B12, B7, p8975, p8984, p9248, p9266, p9293, p9300, p9317, p9405, p9416, p9457; P | 9318,9321,9322 | published: 2026 12 28_Fakt demobilizacji bolszewickiej bylby najlepszym
+7612	jan	X	in earlier work: p8974, p9285, p9300, p9383, p9457; B | this paper | B1 9237 "generała Jan-in(a)"; 9386 "w rejonie [..]owa" (Janów Podlaski on the Bug; communiqué 3 Aug "W okręgu Janowa")
+7614	front	X	in earlier work: p9263, p9383; B | 9265 where the parallels have front
+7658	krwaw	X	in earlier work: p9293; N | M9294 "[]ych starć z litwinami"; 9383 "na Seret []o odparto"
+7665	ących	X	in earlier work: p8984, p9285, p9445; P | 6668 walcz-[ących] przeciw bolszewikom; 6320 dąż-[ących] do zawarcia; 9285 [9915]-[ących] na terytorjum
+7739	Bielsk	N	36982 "akcja na [] - Białystok"; 37907 "po zajęciu []a posuwamy się na Białystok"
+7781	us	X	in earlier work: p9293, p9317, p9358; P | 9317,9321 | published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 
+7807	Anglj	X	in earlier work: B14, p9275, p9362, p9369; A | (par) 6502 "nacisku ..-i wysłało 30 lipca delegację"; 9278
+7812	/	N	36918x, same plaintext: "4 / 2", "27 [] 2"
+7827	ch	X	in earlier work: B12, p8974, p8975, p8984, p9248, p9263, p9266, p9293, p9300, p9317, p9363, p9390, p9405, p9416, p9420, p9445, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+7865	osob	X	in earlier work: B9, p9238, p9317, p9417, p9427; P | [A] batch 8 value; 9417b "osobistej ochrony"
+7890	wysokośc	N	36140 "w []i 600 franków"; a6491 "zaliczkę []i 250 tysięcy"; a6733
+7901	20	X	in earlier work: batch8, p9293, p9417, p9427; P | batch 8: 19[20]-go r.
+7915	inwalid	S	36140 "zapomogi dla []ów"
+7931	odej(ść)	X	in earlier work: B19, p9325; [..]^4+ści+u; 6402, 6404 pociąg 14 nie [..]^4
+7949	już	X	in earlier work: p8975, p9293, p9317, p9369, p9457; P | 9321 | published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 
+7986	b	X	in earlier work: p9367; A | 9367 [ślu]-b; 6432 fi-b-ich; 6390 B-irnbaum
+8036	przyjmow (^6 przyjm)	N	50285 "[]anie .. oficerów obcych"; b6380 "sztab polski []^6-ie jego propozycję"; a6657 "warunki []ania"
+8101	·	X	in earlier work: p8974, p8975, p9234, p9263, p9266, p9285, p9293, p9300, p9317, p9369, p9390, p9445, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+8102	dano	N	45998, 47525 "Koj-[]-w" Kojdanów; a6425; 9464 "którym [] możność walki"
+8106	jon	X	in earlier work: p9266, p9293, p9317, p9390, p9457; P | 9354,9357 | published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 
+8166	iliśmy	N	44154; 9357 "odrzuc-[] bolszewików za Bug"; 9385 "opuśc-[] Ostrołękę"
+8176	wypłac	N	36140 twice "[]ać będzie oficerom żołd"; a6375 "pobory []ić"; 9245
+8182	dopiero	N	50285 "[] po otrzymaniu zgody"; b6667 "[] po wyjaśnieniu"; b6729 "[] później"; a6733
+8191	Lwów	X	in earlier work: p8975, p9293, p9317; P | 9321,9357 | published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 
+8261	pomyśl	X	in earlier work: B12, p9390, p9405; X | 9405 | companion readings
+8276	dzisiaj	X	in earlier work: B2, p9238, p9248, p9317, p9457; P | 9350,9354 | published: 2026 12 28_Interwenjowac u marszalka Focha five Polish Gener
+8391	ogromn	N	44132 "[]ą siłę taboru i amunicji"; 9332 "zdobycz []a"
+8444	bli	X	in earlier work: B11, p8974, p9395, p9457; P | working notes B11, companion paper 9395
+8454	'	S	43057 "Marconi[]s"
+8498	bior	X	in earlier work: p9293, p9300, p9317, p9383, p9416, p9457; P | 9319,9356 | published: 2026 12 28_Delegacja nasza wraca z Baranowicz five Polish Ge
+8500	en	X	in earlier work: p8975, p8984, p9248, p9263, p9266, p9300, p9317, p9363, p9369, p9390, p9445, p9457; K | 
+8503	da	X	in earlier work: p9363; S | this paper | 9382 nie da się uzyskać
+8509	·	X	in earlier work: p9234, p9293, p9330, p9445, p9457; C | key.tsv grade C; fits every use in these texts (also accepted in other batches)
+8524	kontrofensyw	X	in earlier work: p8984, p9266, p9390; P | paper 10.5281/zenodo.25731807, companion paper 9390
+8561	form	X	in earlier work: p9416, p9420, p9457; N | key C; sheet 9420 "zaniechać akcji []owania oddziałów ochotniczych"; b6738 "[]owania oddziałów ukraińskich"; b6475 "[]owania dywizji"; sheet 9419; sheet 941
+8566	podróż	N	50285 "zaliczek na [], którą .. winni odbywać"; a6429 "koszta []y"; a6754; b6296; 9377
+8592	po	N	36140 "rodzin []-leg..ch"; a6395 "[]-leg(ł) na polu walki"
+8628	ka	X	in earlier work: p6832, p8975, p9362, p9369, p9445, p9457; P | companion paper 6832.py, companion paper 9362, companion paper 9369, companion paper 9395
+8640	imi	X	in earlier work: p8984; N | C1 8985.3 "w swoim []-u"; a6289 "naszym []-u"; a6363 "w []-u naszej delegacji"; a6395 "na []-ę"
+8687	istnie	N	40718, 8986, 9333, 9461 "[]je"
+8700	porze	N	44064 "[]-cze" Porzecze, "biorąc jeńców bolszewickich i litewskich" = communiqué 667; a7161
+8703	wojenne	X	in earlier work: B6, p9244, p9300, p9390, p9457; P | companion papers 9244, 9390
+8714	dem.. (^3)	N	36918 "z linji []^3-b-lin" Demblin; b6469 "[]^3-en-etów-ać w prasie" dementować
+8721	Hrubieszów	X	in earlier work: p9293, p9317; P | 9354 | published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 
+8739	12	X	in earlier work: p8975, p8984, p9266, p9293, p9317, p9369, p9390, p9416, p9457; P | 9321 | published: 2026 12 28_Fakt demobilizacji bolszewickiej bylby najlepszym
+8770	ły	X	in earlier work: B3, p8984, p9241, p9266, p9293, p9317, p9330, p9457; P | 9357 | published: 2026 12 28_Fakt demobilizacji bolszewickiej bylby najlepszym
+8775	ogólny	X	in earlier work: p9293, p9457; N | M9297 "jest szyfrem []^5-ym"; b7059 "narady mające za cel []^5-e omawianie wspólnej akcji"
+8817	ka	X	in earlier work: p8984; N | C1 8984.0 "(demobilizacja) sowiec-[] będzie zapewniona"; 8985.0 "by Rosja sowiec-[] przeprowadziła"; b6294 "bolszewi(c)-[]"
+8844	brześć	X	in earlier work: B6, p9244; A | also in the companion reading of 6804; history: his unit went to Brześć Litewski. 6556 and 6564 (26-27 Aug 1920) od Brześcia do Dniestru; 7908, two texts
+8862	30	X	in earlier work: p9263; B | 9265 [..]/1 at Cieszyn: the commission arrived on 30 Jan 1920 (Pałys 2021); 7022 a number before miljonów
+8871	zmusza	X	in earlier work: B11, p9266, p9293, p9395, p9445, p9457; P | companion paper 9395
+8884	:	X	in earlier work: p8975, p8984, p9234, p9263, p9266, p9293, p9300, p9317, p9363, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+8896	kurs	N	36140 "według []u co 10 dni ustalanego"; 8984 "[]om czerwonych"
+8903	ra	X	in earlier work: p8992, p9369; B | 9370 "ge-ne-..-ła" = the word generała in the same sentence of 9369
+8906	·	X	in earlier work: B12, p8974, p8975, p8984, p8992, p9263, p9320, p9369, p9390, p9405, p9416, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+8907	nieprzyjaciela	N	36918 "zacięte ataki [] na .. Warszawę odparte"; 9432 "zacięty opór []"
+8933	aw	N	36140 "[]-ans na ekwipunek"; 35441 "wyst-[]-ił"; 9254, 9278 "..-[]-y"
+8980	57	X	in earlier work: p8975, p9330, p9445; P | paper on CypherSolver 9445, 9446 (github.com/markprizmic1-source/preprints, commit 557e835)
+9009	wysz	X	in earlier work: p9234, p9300; P | companion paper 9234
+9024	wschód	N	44064 "wycofuje się na []"; 44088 "na [] od Równego"; a6417
+9070	sum	S	36140 "kredytował tę []ę"
+9094	liwe	X	in earlier work: p9263, p9285; B | 6265, 6810, 6848; 9265 moż-[..]
+9098	ni	X	in earlier work: p8975, p9293, p9445, p9457; P | paper 10.5281/zenodo.25732163
+9121	moc	X	in earlier work: p9390, p9417, p9427; P | [B] 9431 "utrzymuje się w mocy"; 6850 "pozostaje w mocy"
+9131	otocz	N	37907 "[]ony 3. korpus jazdy" (docket of p. 55: "o otoczeniu III korp. jazdy sow."); 38308 "[]onych oddziałów"
+9164	nieprzyjaciel	X	in earlier work: B12, B14, B7, p9248, p9362, p9405; X | 9405 | companion readings
+9173	ił	X	in earlier work: p8975, p8984, p9293, p9317, p9320, p9363, p9445, p9457; P | 9318,9356 | published: 2026 12 28_Fakt demobilizacji bolszewickiej bylby najlepszym
+9243	ra	X	in earlier work: p8975, p9241, p9317, p9330, p9358, p9445, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+9306	północ	N	37907 "na [] i wschód od Lwowa"; 40718 "[] od Włodawy i na zachód od"; 36971; a6425 "[] Kojdanowa"
+9309	mał	X	in earlier work: p9367; B | 9389 Mał-ki-n; 7018 Mał-ki-no after Wilno
+9318	jął	X	in earlier work: B14, B7, p9248, p9317, p9362; P | 9319 | published: 2026 12 28_Staram sie fale odwrotowa five Polish Supreme Com
+9393	nieprzyjaciel	X	in earlier work: B13, B14, p9358, p9362, p9383; A | this paper | ocr9401 (3 pp.) "pod naciskiem .. sił [..]a cofnęły się"; ocr9377 "pod ..em .. sił [..]a opuszczono Mińsk"; 9386 "bez nacisku [..]a"
+9411	fors	X	in earlier work: B14, p9293, p9362; P | companion paper 9362
+9448	um	X	in earlier work: p6832, p8975, p9248, p9266, p9457; P | companion paper 6832.py, companion paper 9248, paper 10.5281/zenodo.25731807, companion paper 9275
+9453	se	X	in earlier work: B7, p9248; S | Tu-ap-se
+9474	1	X	in earlier work: p8975, p9266, p9445, p9457; C | key grade C gives 10; every use reads as the digit 1: 6290 '19 [1] 1' = 19.11, 6272, here 30/[1]2 = 30/12 (correction)
+9545	owie	X	in earlier work: p9417, p9427; S | 45460 "oficer-owie i żołnierze z osobistej ochrony"
+9569	ot	X	in earlier work: p9266; N | 9422 | key C; M9422 "ł[]ewskiej"; a6442 "[]warcia tranzytu"
+9585	ęły	X	in earlier work: B7, p9234, p9248, p9317; P | 9319 | published: 2026 12 28_Zajeciem Kalenkowicz Mozyrza i Jelska five Polish
+9586	lot (key.tsv says t)	X	in earlier work: B19, p9325; 6395 major pi-[..] Fauntleroy; [..]-ni-czy after ruch. Against it: 6575 and ocr9382 [..]+o+s, unexplained
+9612	ę	X	in earlier work: p9293, p9390, p9457; P | companion paper 9390
+9659	j	X	in earlier work: B12, p8975, p8984, p9266, p9293, p9317, p9369, p9390, p9405, p9416, p9445, p9457; P | 9322 | published: 2026 12 28_Fakt demobilizacji bolszewickiej bylby najlepszym
+9664	to	X	in earlier work: p9266, p9285, p9300, p9317, p9390, p9445, p9457; P | 9357 | published: 2026 12 28_Dla uregulowania stosunkow polsko gdanskich three
+9667	m	X	in earlier work: B12, p8974, p8975, p8984, p9234, p9248, p9266, p9293, p9300, p9317, p9358, p9363, p9369, p9390, p9405, p9416, p9445, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+9670	likwidacj	N	38308 "na froncie północnym [] otoczonych oddziałów"; 9354 "[] rozbitków"; a6417 "z-[]^6-owane"
+9713	ostrołęk	X	in earlier work: p9317, p9383; P | 9354 | published: 2026 12 28_Delegacja nasza wraca z Baranowicz five Polish Ge
+9715	29	X	in earlier work: p8975, p9266, p9317, p9320, p9457; P | 9322 | published: 2026 12 28_Niech pozostanie na swoim stanowisku twelve Polis
+9732	telegraficznie	X	in earlier work: p6832, p9234; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+9733	szarp	N	36971 "nad-[]-nięte"; 9357 "nad-[]-nęły wojska nasze armję Budiennego"
+9788	skutek	X	in earlier work: p9263, p9457; K | 
+9799	po	X	in earlier work: p9266, p9275, p9317, p9405; P | 9321 | published: 2026 12 28_Niech pozostanie na swoim stanowisku twelve Polis
+9827	zapom.. (^5)	S	36140 "[]^5-og-i dla inwalidów"
+9843	22	X	in earlier work: B14, p8984, p8992, p9266, p9300, p9362, p9445, p9457; P | working notes B14, paper 10.5281/zenodo.25730215, paper 10.5281/zenodo.25731807, companion paper 9362
+9865	August(ów)	X	in earlier work: p9293, p9317; P | 9350 | published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 
+9869	go	X	in earlier work: B12, B13, p8974, p8975, p8984, p8992, p9234, p9241, p9248, p9263, p9266, p9285, p9293, p9300, p9317, p9358, p9369, p9390, p9405, p9457; K | 
+9870	oddziały	N	40718 "duże [] bolszewickie"; 9273 "[] eserowców zajęły"; 9248 "przez [] eserowców"
+9926	naszym	X	in earlier work: p9266, p9363; P | 9376 | companion paper 9363
+9994	pu	X	in earlier work: p9293, p9457; N | a6651 "[]-ti-ło-w-skie" (Putilov works); M9314 key word []-l-v-in-u-s = pulvinus
