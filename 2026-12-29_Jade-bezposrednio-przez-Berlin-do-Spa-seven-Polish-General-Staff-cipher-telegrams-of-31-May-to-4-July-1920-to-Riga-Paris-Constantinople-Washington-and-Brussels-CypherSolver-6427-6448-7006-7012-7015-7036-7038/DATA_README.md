@@ -1,6 +1,6 @@
-# Data for: seven Polish General Staff cipher telegrams of 31 May - 4 July 1920 (Kod St I)
+# Data for: eight Polish General Staff cipher telegrams of 31 May - 4 July 1920 (Kod St I)
 
-Mark Vladimir Prizmic, 29 December 2026 (working paper v1). CC BY 4.0.
+Mark Vladimir Prizmic, 29 December 2026 (working paper v2; v2 adds telegram 7017). CC BY 4.0.
 
 | File | Content |
 |---|---|

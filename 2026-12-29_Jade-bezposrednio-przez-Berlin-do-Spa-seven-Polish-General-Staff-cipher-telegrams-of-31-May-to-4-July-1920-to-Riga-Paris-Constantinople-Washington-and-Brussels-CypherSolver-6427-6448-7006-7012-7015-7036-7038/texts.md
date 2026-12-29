@@ -16,6 +16,10 @@ EN: Dragomirov is to be given a short-term visa.
 PL: Na nr […]. Wyjaśnić, czy w listopadzie misja wojskowa amerykańska w Warszawie zostanie zastąpiona inną.
 EN: To no. […]. Find out whether the American military mission in Warsaw will be replaced by another in November.
 
+## 7017 | Helsinki, military attaché | 19 June 1920
+PL: Na tamt. nr 728. Ginzburg zamieszkuje Helsingfors, Waasaskatu nr 23[…], Waasaskatu nr 98.
+EN: To your no. 728. Ginzburg lives in Helsinki, Vaasankatu no. 23[…], Vaasankatu no. 98.
+
 ## 7012 | Constantinople, military plenipotentiary | 23 June 1920
 PL: . O niezwłoczne wysłanie pieniędzy dla placówki są starania
 EN: Efforts are being made to have money sent to the post without delay.
