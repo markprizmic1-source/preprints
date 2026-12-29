@@ -1,0 +1,19 @@
+FITS: search over all 10! digit orders; rule margin >= 12 and >= 15 above the best of 10 shuffled texts; then 2000 random orders
+6585       n= 31 order=2459708163 margin=56.2 above_null=60.9 keyAB=21 random_max=11 (>=real 0/2000)
+6472       n= 22 order=9540283716 margin=26.4 above_null=38.4 keyAB=14 random_max=10 (>=real 0/2000)
+6477       n= 18 order=8325614907 margin=21.7 above_null=23.6 keyAB=11 random_max=8 (>=real 0/2000)
+6479       n= 30 order=8519647203 margin=43.1 above_null=52.1 keyAB=22 random_max=13 (>=real 0/2000)
+6489       n= 19 order=0516423798 margin=16.3 above_null=15.2 keyAB=10 random_max=10 (>=real 1/2000)
+COUNTS  P key A/B; X earlier work; N new, two or more places or outside support; S new, one place, fixed by spelling or print; C conjecture; U open. Words with a hole or a conjecture count as unread.
+6585    units 29/31 (93.5%) key alone 67.7% {'P': 21, 'X': 6, 'N': 1, 'S': 1, 'C': 0, 'U': 2}; words 18/20 (90.0%)
+6472    units 20/22 (90.9%) key alone 63.6% {'P': 14, 'X': 5, 'N': 1, 'S': 0, 'C': 0, 'U': 2}; words 13/15 (86.7%)
+6477    units 17/18 (94.4%) key alone 61.1% {'P': 11, 'X': 4, 'N': 2, 'S': 0, 'C': 0, 'U': 1}; words 8/9 (88.9%)
+6479    units 28/30 (93.3%) key alone 73.3% {'P': 22, 'X': 2, 'N': 4, 'S': 0, 'C': 0, 'U': 2}; words 12/14 (85.7%)
+6489    units 16/19 (84.2%) key alone 52.6% {'P': 10, 'X': 6, 'N': 0, 'S': 0, 'C': 0, 'U': 3}; words 10/13 (76.9%)
+ALL units 110/120 (91.7%), key A/B alone 65.0%, with earlier work 84.2%, new N 6.7%, new S 0.8%, without S 90.8%; {'P': 78, 'X': 23, 'N': 8, 'S': 1, 'C': 0, 'U': 10}; words 61/71 (85.9%), conjectures 0
+READINGS, unit by unit
+[6585] na | depesz | ę | nr | 15 | <7821> | należy | za | pytać | na | jak | ch | warunk.. | ^7 | ch | generał | c | ro | ie | r | ma | zamiar | organizow | ać | własny | legjon | i | <1604> | na | sił | ę
+[6472] na | nr | 9 | 27 | . | wiz | ę | <7046> | -go | oficer | om | i | <1880> | om | ukraiń | m | ze względu na (^8 ze wzglę-d) | sytuac | ję | nie | wydaw | ać
+[6477] generał | r | e | u | te | r | żądan | y | jako | fa | chow | (i)ec / rec | artylerji | , | <8284> | i | transport | ów
+[6479] <5913> | ^5 | uje | my | <8136> | pomoc | w | ludzi | ach | i | materia | le | . | werbować | ludz | i | i | przysła.. (^7) | ^7 | ć | jak | naj | prę | dze | j | eskadr | y | t | nicz | e
+[6489] na | tamt | j | szy | nr | 29 | 8 | . | zapytan | ^6 | ć | poselstwo | ile | natychmiast | <8284> | a | <0527> | może | <8245>
