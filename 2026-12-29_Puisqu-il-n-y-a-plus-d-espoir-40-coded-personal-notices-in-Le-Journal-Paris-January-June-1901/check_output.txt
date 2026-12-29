@@ -1,0 +1,43 @@
+ 1 1901-01-03 61.             7/7  .restes-tu ici pour evenement ? viens samedi
+ 2 1901-01-05 Nid.            5/5  t'ai_e / viens je / sepa bien.   [repaired: t'ai_e>t'aime; sepa>sera]
+ 3 1901-01-05 104.            2/2  baiser. felicie.
+ 4 1901-01-05 L. B. 17.       3/3  car. et bais.
+ 5 1901-01-12 A. A. A.        30/30  non non / dout pas / moi / adore / jai senti / detres mercredi. / jtr / a. la vie ala mort. / mon amour arrent / toi. / si je mens. suis tien ferai ce p tu moudras.   [repaired: dout>doute; detres>détres[se]; jtr>jur[e]; ala>à la; arrent>ardent; moudras>voudras]
+ 6 1901-01-12 E. A. 25.       3/3  impat bais. ado't.
+ 7 1901-02-10 Numide.         12/12  .pas encore recu lettre de toi suis a gabes vais bien baisers
+ 8 1901-02-16 L. A. S. S.     19/21  aie confi en moi. taime je touj. je ne puis sav quan pour ven. je des bien tes. ares mes cdif   [not read: ares, cdif]
+ 9 1901-02-25 D. 11.          9/9  irai / mercredi mettrai un mot rennees. je t'aime. fi   [repaired: rennees>Rennes]
+10 1901-03-13 8. M. E.        12/12  cons / offrir / fr au moins sans hesiter. a. vendr. si / t / peux.
+11 1901-03-13 Ayz.            4/4  pri pour succes fil
+12 1901-03-13 E. A. 25.       2/2  bais car
+13 1901-03-16 M. M. M.        21/21  serai libre toute semaine sauf mardi. vaudrait mieux moi partir en voiture meme jour que toi. taime et tembrasse avec tendresse.
+14 1901-03-16 Numide.         6/6  estudeja alle a .n ? bons baisers
+15 1901-03-16 Nid.            4/4  drochure malia que j'aime   [repaired: drochure>brochure (printed e for c)]
+16 1901-04-01 8. M. E.        3/3  visite / de / mme
+17 1901-04-20 16.             10/10  .veux te voir ai tnant a te dire .je t'adore   [repaired: tnant>tant]
+18 1901-04-20 61.             10/10  .quel jour lis-tu journal ?penses a moi ,un an
+19 1901-04-20 L. B. 17.       3/3  taime je. car
+20 1901-04-21 (no signature)  2/2  parti / parent
+21 1901-04-25 61.             8/8  .m .explique pas silence ; dis .m aimes encore
+22 1901-05-15 61.             7/7  .regarde annonce 61 du onze mai ,dis .jour
+23 1901-05-16 61.             7/7  .veux donner lettre ; ecris moi rendez vous
+24 1901-05-19 J. F. 31.       8/8  comptez sur moi. je prepare ma joie. amities
+25 1901-05-19 8. M. E.        5/6  l'amende / ennui / ven. / jos. / t. / fik.   [repaired: fik>fil (printed m for n)]   [not read: uql]
+26 1901-05-21 Hugh. 20.       3/3  temps / sante / baisers.
+27 1901-05-23 8. M. E.        2/2  rue monsieur.
+28 1901-05-23 61.             12/12  .serai rentre le trente ; ecris si pourrons nous voir chez toi ; aime
+29 1901-05-27 8. M. E.        1/1  malade.
+30 1901-05-29 61.             8/8  .peux ecrire et donner rendez vous ; t adore
+31 1901-06-06 61.             7/7  .merci petite fleur et lettre trop courte
+32 1901-06-06 Nid.            5/5  de tecrire. / com malia / t'ai
+33 1901-06-06 O. O. O.        12/13  cest trop / mon / la mort / ratures. / zsrf / alldr paris / juin / irai / taime tetbrasse.   [repaired: alldr>aller; tetbrasse>t'embrasse]   [not read: gsta]
+34 1901-06-13 61.             6/6  .voudrais causer comme autrefois ,le soir
+35 1901-06-13 Nice.           2/2  emmener / voiture
+36 1901-06-13 N. N. N.        13/13  nuit / crie / sanglots : adieu / taime, / cri / jure / adieu / coeur / dechire / il le faut
+37 1901-06-20 61.             7/7  .ecris si je puis esperer jours meilleurs
+38 1901-06-22 Hugh 20.        7/7  deplaire aimev / folmt voile / soyez bonne / ami.   [repaired: aimev>aime, v. (one word)]
+39 1901-06-23 M. A. Z. A.     18/18  t'ai donne ma foi : c'est pour la vie ! tu es l'ame seur, suis l'ami / amant passionne : jetaime ! jetaime   [repaired: seur>soeur]
+40 1901-06-29 H.              8/8  soyez gare sen dim 8 h. 40 ou, 10 h. 10 albuy.   [repaired: albuy>album ?]
+
+Notices: 40. Coded words: 317; read 313 (98.7%), of which 17 rest on a repair of the print; not read 4.
+Notices with every coded word read: 37; at 90% or more: 39; at 80% or more: 40.
