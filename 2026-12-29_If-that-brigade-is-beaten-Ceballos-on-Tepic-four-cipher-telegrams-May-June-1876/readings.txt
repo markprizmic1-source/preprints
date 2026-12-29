@@ -1,0 +1,5 @@
+# Intended text of each cipher passage, in the order of data.txt, divided by " / ". Capitals = one word code. {n} = a sign that is not read.
+S1 no puedo mandar mayor numero DE FUERZA QUE se hace
+S2 QUE si esa brigada sufriendo descalabro se pierde EL ESTADO DE jalisco reconcentrando FUERZA QUE lo guarnecen se podra / defender CON exito dudoso LA plaza DE guadalajara lo aviso PARA QUE se prevean CON secuencias DE un mal resultado
+S3 DE TEPIC es grave urge / y preparar / QUE auxilien al ESTADO / algun descalabro / DE EL CARBO
+S4 no fueron aceptados convenios POR gefes sublevados / QUE nava se ponga DE nuestra parte / procurando atraer / nava QUE es EL gefe DE mas importancia

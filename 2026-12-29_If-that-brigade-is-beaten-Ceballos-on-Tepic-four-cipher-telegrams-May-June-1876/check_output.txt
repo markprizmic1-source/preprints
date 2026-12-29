@@ -1,0 +1,12 @@
+tel.  key  signs  not read  slips  runs
+S1   N     33     0      0   1
+S2   N    164     0     14   2
+       QUE siesabrigadasufriundesoal ELECCION brosepierdeEL ESTADO l{2}jaliscoreconcentrando FUERZA  QUE loguarnecensepodra  ->  QUE si esa brigada sufriendo descalabro se pierde EL ESTADO DE jalisco reconcentrando FUERZA QUE lo guarnecen se podra  (7)
+      defender CON exitodudosoLAplazal{7}guadljraloaviso PARA  QUE seprevean CON secuenciasl{2}unmalresultado  ->  defender CON exito dudoso LA plaza DE guadalajara lo aviso PARA QUE se prevean CON secuencias DE un mal resultado  (7)
+S3   N     51     0      1   5
+       QUE auxiliena ESTADO   ->  QUE auxilien al ESTADO  (1)
+S4   N    110     0      3   4
+      nofueronaceptadosconvenios POR gefessublevadls  ->  no fueron aceptados convenios POR gefes sublevados  (1)
+       QUE navasepongaDEnuescraparte  ->  QUE nava se ponga DE nuestra parte  (1)
+      navanesELgefeDEmasimportancia  ->  nava QUE es EL gefe DE mas importancia  (1)
+all: signs 358 | not read 0 | slips mended 18
