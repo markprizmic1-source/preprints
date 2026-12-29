@@ -1,13 +1,13 @@
 # Data for: six Polish General Staff cipher telegrams of 9-26 January 1920 (Kod St I), CypherSolver audit nos. 9241, 9242, 9243, 9253, 9254
 
-Mark Vladimir Prizmic, 28 December 2026 (working paper v1). CC BY 4.0.
+Mark Vladimir Prizmic, 29 December 2026 (working paper v2). CC BY 4.0.
 
 | File | Content |
 |---|---|
 | transcriptions.txt | Cipher groups from the scans of CAW-WBH I.301.8.652, part 1 (PDF pp. 70-91), office copies checked against the Hughes tapes; first group of each text = indicator; 9254 changes key after 7777, 0000, 5555, 3333 |
 | values.tsv | Every value used beyond the grade A/B entries of the CypherSolver key, with tier (P, S this paper; O the author's companion papers; X agp1p7's proposals; C key grade C checked here), source and evidence |
 | check.py | Decodes with key.tsv + values.tsv, recounts every share, re-derives the digit orders (option `fit`), and runs a control of 2,000 random orders per key segment |
-| check_output.txt | Output of `check.py CLONE fit` at CypherSolver commit 8d5e059 (91c49c6 gives the same result) |
+| check_output.txt | Output of `check.py CLONE fit` at CypherSolver commit b493608da0 |
 | paper.md | Source of the paper |
 
 Run: `git clone https://github.com/dbourdeau/cyphersolver` then `python3 -I check.py cyphersolver fit` (Python 3, NumPy; about 7 minutes).

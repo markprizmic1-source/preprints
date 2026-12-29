@@ -1,6 +1,6 @@
 # Data for: six Polish General Staff cipher telegrams of 13–16 July 1920 (Kod St I), CypherSolver audit nos. 9358, 9359, 9360, 9377, 9378, 9379
 
-Mark Vladimir Prizmic, 28 December 2026 (working paper v1). CC BY 4.0.
+Mark Vladimir Prizmic, 29 December 2026 (working paper v2). CC BY 4.0.
 
 | File | Content |
 |---|---|
@@ -8,7 +8,7 @@ Mark Vladimir Prizmic, 28 December 2026 (working paper v1). CC BY 4.0.
 | values.tsv | Values used beyond the grade A/B entries of the CypherSolver key, each with its tier (N, S, X, C) and evidence |
 | words.tsv | Word division of each text (unit positions per word) |
 | check.py | Re-derives each digit order with the CypherSolver `fit.py`, runs the shuffle and 2000-random-order controls, decodes with `key.tsv` + values.tsv, recounts units and words, prints the readings |
-| check_output.txt | Output of check.py at CypherSolver commit 86d997c6049 |
+| check_output.txt | Output of check.py at CypherSolver commit b493608da0 |
 | paper.md | Source of the paper |
 
 Run: `git clone https://github.com/dbourdeau/cyphersolver` then `KODST=cyphersolver/targets/kodst1920 python3 check.py` (Python 3, NumPy; several minutes).

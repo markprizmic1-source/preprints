@@ -4,19 +4,21 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 1"
+date: "29 December 2026 · working paper, version 2"
 ---
 
 # Summary
 
-Five outgoing cipher telegrams of the Polish General Staff, sent between 24 October and 28 December 1920 and signed by General Kuliński, survive as typed office copies in the Central Military Archive, Warsaw (CAW-WBH, I.301.8.640, part 2). They are in the four-figure staff code *Kod St I*, whose table was rebuilt by Craig Vander Galien and later contributors to CypherSolver (target `kodst1920`). Read with the published table, with values from the author's earlier papers and with four new values, they give:
+Five outgoing cipher telegrams of the Polish General Staff, sent between 24 October and 28 December 1920 and signed by General Kuliński, survive as typed office copies in the Central Military Archive, Warsaw (CAW-WBH, I.301.8.640, part 2). They are in the four-figure staff code *Kod St I*, whose table was rebuilt by Craig Vander Galien and later contributors to CypherSolver (target `kodst1920`). Read with the published table, with values from the author's earlier papers and with nine new values, they give:
 
-* **To the Sixth Army, for Colonel Bołdeskuł at Berdyczów (8974, 24 October).** An officer is to be sent without delay to Ataman Petliura to put to him the effects of a temporary truce and to urge immediate action of the Ukrainian troops on the southern sector. A lasting ceasefire on the Ukrainian army's front "nie ma racji": a near-term ceasefire would give no chance to organise, in such a strip of territory, an army able ever to stand against the Bolsheviks, who, using the time, could bring large forces to the Ukrainian front. According to Bołdeskuł's report, the Bolshevik commission denies that a ceasefire with Petliura has been reached.
-* **To Reval, on Savinkov's Russian units.** A quoted message: the Russian Committee takes over <..>, has presented a plan and seeks material means; the Supreme Command's position is to act energetically without committing itself; expenses so far and for the coming days will be covered; the money is to be brought along (8978, 24 October). A dispatch signed by Savinkov asking De<..>al to come to Warsaw at once is to be passed on (8976, 3 December).
+* **To the Sixth Army, for Colonel Bołdeskuł at Berdyczów (8974, 24 October).** An officer is to be sent without delay to Ataman Petliura to put to him the effects of a temporary truce and to urge immediate action of the Ukrainian troops on the southern sector. A lasting ceasefire on the Ukrainian army's front "nie ma racji": a near-term ceasefire would give no chance to organise, in such a strip of territory, an army able ever to stand against the Bolsheviks, who, using the time, could bring large forces to the Ukrainian front. According to Bołdeskuł's report, the Bolshevik commission in Berdyczów denies that a ceasefire with Petliura has been reached.
+* **To Reval, on Savinkov's Russian units.** A quoted message, signed Abłamowicz: the Russian Political Committee takes over <..>, has presented a plan and seeks material means; the Supreme Command's position is to act energetically without committing itself; expenses so far and for the coming days will be covered; the money is to be brought along (8978, 24 October). A dispatch signed by Savinkov asking De<..>al to come to Warsaw at once is to be passed on (8976, 3 December).
 * **To Stockholm (8977, 28 December).** An officer, Jan <..>ski, is placed at the disposal of the attaché in Reval.
 * **To Riga (8987, 17 December).** The questions of the ships and of the experts' positions are being settled; <..>'s presence at the conference is still needed.
 
-Of 377 code units, 287 (76.1%) have a value of grade A or B in the published key. With values published earlier 338 (89.7%) are read, and with the new values 343 (91.0%); one is a conjecture and 33 are open. Every telegram is read to 90.0% or more of its units. By whole words 148 of 181 (81.8%) are read, and only 8976 reaches 90% by words; the open units fall mostly on names and rare words.
+Of 377 code units, 287 (76.1%) have a value of grade A or B in the published key. With values published earlier 338 (89.7%) are read, and with the new values 348 (92.3%); 29 are open. Every telegram is read to 90.0% or more of its units. By whole words 151 of 179 (84.4%) are read, and only 8976 reaches 90% by words; the open units fall mostly on names and rare words.
+
+**Version 2** reads the name that signs the quoted message in 8978: *ab-łam-owi-cz*, Abłamowicz. He is Konstanty Abłamowicz, deputy military delegate at the Reval legation from 1920 (zolnierze-niepodleglosci.pl, no. 180905). It also reads *Berdyczów* and *przedstawił* in 8974 and *polityczny* in 8978.
 
 **Status.** These are not first decipherments of the code. As far as checked (CypherSolver files, issues and pull requests to commit f507c0c2; GitHub-wide code search for the opening groups; Zenodo; the AI Decipherment Register; the Piłsudski Institute of America's online fonds 701 by name and subject, including the 63 scans of file 701/3/2, telegrams from Riga of October–December 1920; 28 December 2026), no reading of these telegrams has been published. CypherSolver lists the sheets with their first groups (`research/hunt_2026-12-22/wbh_b/held.json`; `research/sweep_2026-12-12_warsawoct`). The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II (1961) and III (1964), and the published documents of the Riga peace talks have **not** been searched, so no priority is claimed.
 
@@ -48,22 +50,22 @@ On each sheet the ten digits of the code are replaced by a permutation (Vander G
 
 | Text | Units | Key | Others | New | **Read** | **%** | Conj. | Open | Words read | % |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 8974 | 175 | 133 | 21 | 4 | **158** | **90.3** | 0 | 17 | 75/91 | 82.4 |
+| 8974 | 175 | 133 | 21 | 6 | **160** | **91.4** | 0 | 15 | 76/90 | 84.4 |
 | 8976 | 30 | 25 | 4 | 0 | **29** | **96.7** | 0 | 1 | 13/14 | 92.9 |
 | 8977 | 22 | 14 | 5 | 1 | **20** | **90.9** | 0 | 2 | 9/11 | 81.8 |
-| 8978 | 110 | 83 | 17 | 0 | **100** | **90.9** | 1 | 9 | 37/47 | 78.7 |
+| 8978 | 110 | 83 | 17 | 3 | **103** | **93.6** | 0 | 7 | 39/46 | 84.8 |
 | 8987 | 40 | 32 | 4 | 0 | **36** | **90.0** | 0 | 4 | 14/18 | 77.8 |
-| All | 377 | 287 | 51 | 5 | **343** | **91.0** | 1 | 33 | 148/181 | 81.8 |
+| All | 377 | 287 | 51 | 10 | **348** | **92.3** | 0 | 29 | 151/179 | 84.4 |
 
-**New values.** *wykorzy-* (3022, in *wykorzystując*), and three key values of grade C confirmed by further places: *lu* (0067 and 7599, in *Petlury*, *Rewlu*) and *sku* (9541, in *skutki*). Their evidence is in `values.tsv`.
+**New values.** *wykorzy-* (3022, in *wykorzystując*), and three key values of grade C confirmed by further places: *lu* (0067 and 7599, in *Petlury*, *Rewlu*) and *sku* (9541, in *skutki*). New in version 2: *ab* (5012) and *łam* (1453), both in the name Abłamowicz here and in other telegrams to Reval (9434, 6268); *-ił* (3003); *Berdyczów* (6372); *polityczn-* (7384). Their evidence is in `values.tsv`.
 
 # The texts
 
 [ ] = conjecture, not counted; <..> = unread unit; ( ) = ending supplied. Spelling as in the code (*Rumunja*, *armji*).
 
 **8974** (24 October, to the Sixth Army command, for Colonel Bołdeskuł at Berdyczów).
-Należy wysłać niezwłocznie do atamana Petlury oficera, który <..>mu przedstawi <..> <..> skutki chwilowego rozejmu i <..>łgo do natychmiastowej akcji wojsk ukraińskich na południowym odcinku frontu. <..> trwałe zawieszenie broni na froncie armji ukraińskiej nie ma racji <..>tu. Zawieszenie broni na czas bliższy nie da możności w tak<..>m pasie terytorjalnym zorganizowania armji, która by kiedykolwiek mogła przeciwstawić się armji bolszewickiej. <..> bolszewicy, wykorzystując czas, mogą ściągnąć na <..> frontu ukraińskiego znaczne siły. <..>a się <..>. Według raportu pułkownika Boł<..> komisja bolszewicka w <..> zaprzecza, jakoby ich <..>e osiąg<..> zawieszenie broni z Petlurą.
-*An officer is to be sent without delay to Ataman Petliura to put to him <..> the effects of a temporary truce and <..> to immediate action of the Ukrainian troops on the southern sector of the front. <..> a lasting ceasefire on the front of the Ukrainian army makes no sense. A ceasefire for the near term gives no chance, in such a strip of territory, to organise an army that could ever stand against the Bolshevik army. <..> the Bolsheviks, using the time, can bring large forces to <..> the Ukrainian front. According to Colonel Bołdeskuł's report, the Bolshevik commission in <..> denies that they have reached a ceasefire with Petliura.* The name *Bołdeskuł* is spelt *bo-ł-<..>-<..>* in the code and supplied from the address; the Polish–Soviet armistice of 12 October 1920 came into force on 18 October, and Petliura's army fought on alone until 21 November.
+Należy wysłać niezwłocznie do atamana Petlury oficera, który <..>mu przedstawił <..> skutki chwilowego rozejmu i <..>łgo do natychmiastowej akcji wojsk ukraińskich na południowym odcinku frontu. <..> trwałe zawieszenie broni na froncie armji ukraińskiej nie ma racji <..>tu. Zawieszenie broni na czas bliższy nie da możności w tak<..>m pasie terytorjalnym zorganizowania armji, która by kiedykolwiek mogła przeciwstawić się armji bolszewickiej. <..> bolszewicy, wykorzystując czas, mogą ściągnąć na <..> frontu ukraińskiego znaczne siły. <..>a się <..>. Według raportu pułkownika Boł<..> komisja bolszewicka w Berdyczowie zaprzecza, jakoby ich <..>e osiąg<..> zawieszenie broni z Petlurą.
+*An officer is to be sent without delay to Ataman Petliura to put to him <..> the effects of a temporary truce and <..> to immediate action of the Ukrainian troops on the southern sector of the front. <..> a lasting ceasefire on the front of the Ukrainian army makes no sense. A ceasefire for the near term gives no chance, in such a strip of territory, to organise an army that could ever stand against the Bolshevik army. <..> the Bolsheviks, using the time, can bring large forces to <..> the Ukrainian front. According to Colonel Bołdeskuł's report, the Bolshevik commission in Berdyczów denies that they have reached a ceasefire with Petliura.* The name *Bołdeskuł* is spelt *bo-ł-<..>-<..>* in the code and supplied from the address; the Polish–Soviet armistice of 12 October 1920 came into force on 18 October, and Petliura's army fought on alone until 21 November.
 
 **8976** (3 December, to Reval).
 Zakomunikować De<..>alowi następującą depeszę podpisaną przez Sawinkowa: Proszę o natychmiastowy przyjazd do Warszawy.
@@ -74,8 +76,8 @@ Na nr 255/t <..>szy <..>ski Jan(a) do dyspozycji attaché w Rewlu.
 *To no. 255/t: <..> Jan <..>ski <..> at the disposal of the attaché in Reval.*
 
 **8978** (24 October, to Reval).
-„<..>nic tworzących się <..>ą obejmuje Rosyjski Komitet <..>, akcje p<..>tując przedstawiony plan i czyni <..> starania o zapewnienie środków materjalnych. [–] <..>owicz. Wyniki starań zostaną zakomunikowane. Stanowisko Naczdow: <..>e, <..> energicznie, bez angażowania się w <..>kach. Rozchody dotychczasowe i dni najbliższych będą pokryte. Pieniądze przy<..>ę ze sobą.” Rano.
-*"The <..> of the [units] being formed <..> are taken over by the Russian Committee <..>, which, [suppor]ting the actions, has presented a plan and is seeking material means. <..>owicz. The results of these efforts will be reported. The Supreme Command's position: <..>, energetically, without committing itself in <..>. The expenses so far and for the coming days will be covered. I will bring the money with me." Morning.* The Russian (Political) Committee in Warsaw was Boris Savinkov's; its units were then forming in Poland.
+„<..>nic tworzących się <..>ą obejmuje Rosyjski Komitet Polityczny, akcje p<..>tując przedstawiony plan i czyni <..> starania o zapewnienie środków materjalnych. Abłamowicz. Wyniki starań zostaną zakomunikowane. Stanowisko Naczdow: <..>e, <..> energicznie, bez angażowania się w <..>kach. Rozchody dotychczasowe i dni najbliższych będą pokryte. Pieniądze przy<..>ę ze sobą.” Rano.
+*"The <..> of the [units] being formed <..> are taken over by the Russian Political Committee, which, [suppor]ting the actions, has presented a plan and is seeking material means. Abłamowicz. The results of these efforts will be reported. The Supreme Command's position: <..>, energetically, without committing itself in <..>. The expenses so far and for the coming days will be covered. I will bring the money with me." Morning.* The Russian (Political) Committee in Warsaw was Boris Savinkov's; its units were then forming in Poland.
 
 **8987** (17 December, to Riga).
 Na nr 6. Sprawę statków, stanowiska eks<..>tów i d<..>jet stan<..>a <..>twia się, obecność <..> na konferencji jeszcze konieczna.

@@ -82,7 +82,7 @@ unit	value	tier	source	evidence
 6204	tak	S	this paper	same word
 6230	rec	O	Batch 2 paper (doi:10.5281/zenodo.25712820)	
 6405	wysłan	O	author's earlier papers (6743/6751: doi:10.5281/zenodo.25707728, .25708311; 6832-6839: doi:10.5281/zenodo.25708345)	
-6471	czerw	O	Batch 13	
+6471	lip	P	this paper, version 2	6372 "Va-n-de-r-[]-a" (Vanderlip); 46780 "klęski polskiej w []-cu" (July 1920); 7031, signed 28 June: an evacuation to be finished "w końcu []-ca"; 9377 "pobory []-co-we", before "wyjazd 13 lipca". Version 1 had czerw
 6479	rzeki	O	Batch 14	
 6497	ący	P	this paper	a6553 "transport licz+[..] 42 byłych oficerów"; a6368 "życz+[..]+m"; 9241 obchodzącym
 6504	lim	S	this paper	9243 "de+[..]+ita+cyjna" (delimitacyjna)
@@ -136,3 +136,11 @@ unit	value	tier	source	evidence
 9869	go	O	Batch 13	
 9988	ony	S	this paper	9242 "przeznacz^9+[..]+ch"
 9991	większe	X	agp1p7, CypherSolver research/kodst1920_key_proposals_2026-12 (PR 3597)	
+5370	poprzedni	P	this paper, version 2	6268 "tak jak []-a depesza z dnia 12 października"; 9377 "[]-ch"; 9254 "[]-a linja demarkacyjna"
+5753	ponieważ	P	this paper, version 2	1753a "[] Pawlenko jest w ciągu cofania się"; b6797 "byłoby wskazane, [] Rumunja jest naszym"; b7167 "[] statek nie przybył"
+8933	aw	P	this paper, version 2	36140 "[]-ans na ekwipunek"; 35441 "wyst-[]-ił"
+9421	sk	P	this paper, version 2	46780 "w armji pol-[]"; a6579 "krym-[]"; 9254 "litew-[]"
+5307	100	P	this paper, version 2	44131 "[] kulomiotów", 44132 "[] karabinów maszynowych" at Pińsk = the communiqué's "100 nowych karabinów maszynowych"; a6849 "[] wagonów"
+4261	mieszka	P	this paper, version 2	46780 twice "[]-ńców Wilna"; a6491 "za-[]-nia"; 9254 "delegacja []-ńców"
+6491	drobn	P	this paper, version 2	36140 "wszystkie []-e sprawy", "[]-iejsze koszta"; 27347b "[]-e części"; 9254 "[]-iejszych"
+4351	s	P	this paper, version 2	6315, 6366 "[]-ow-ski"; "Biały-[]-tok"; "[]-trusów"

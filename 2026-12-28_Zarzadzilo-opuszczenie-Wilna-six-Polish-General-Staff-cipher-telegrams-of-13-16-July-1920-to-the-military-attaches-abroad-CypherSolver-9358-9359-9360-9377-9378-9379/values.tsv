@@ -72,15 +72,15 @@ unit	value	tier	evidence
 2993	VII (2nd entry)	S	9360 "12/[]"
 4873	osiągnęli	C	9377 "bolszewicy [] linję"; zajęli, przekroczyli possible
 3247	południowe	C	9377 "na []-m Polesiu"; another direction possible
-2152	wzmag	C	9377 "ruch ochotniczy []-a się z każdym dniem"
+2152	wzmag	N	38308 "stale się []-a"; 9377 "ruch ochotniczy []-a się z każdym dniem"
 2180	Święcian(y)	C	9377 cavalry fighting there 11 Jul; 6467, 9407*
 9979	wycofan	C	9379 "sił []-o do linji"
 9213	gros (used ^4)	C	9379 "w centrum []^4 naszych sił"
 3523	nad	C	9359 "[] rzeką Styr"
 3133	miesięczn… (^7)	C	add-on "…-ch []^7-y"; the sign ^7 needs a longer stem than dzienn-; 6680 budżet []-y
-6471	czerw	C	add-on []-co-w; 7031 "w końcu []-ca"
-8566	wypłat	C	add-on; 6429 koszta []-y; 6754 "dlaczego [] nie nastąpiła"
-4144	kredyt	C	add-on; 6389 []-ów; 6375
+6471	lip	N	6372 "Va-n-de-r-[]-a" (Vanderlip); 46780 "klęski polskiej w []-cu" (July 1920); 7031, signed 28 June: an evacuation to be finished "w końcu []-ca"; 9377 "pobory []-co-we", before "wyjazd 13 lipca". Version 1 had czerw
+8566	podróż	N	50285 "zaliczek na [], którą oficerowie .. winni odbywać"; 6429 "koszta []-y inżyniera"; 6754. Version 1 guessed wypłat
+4144	pobor	N	37524 "w wieku []-owym"; 6375 "[]-y"; 6389 "wstrzymanie wypłaty []-ów"; 9377 "[]-y lipcowe". Version 1 guessed kredyt
 3024	pociąg	C	add-on; 9385* "[] pancerny"
 6665	b	C	add-on; 6417 licz-[]-
 3115	Kamieniec (Podolski)	C	9359 with Podwołoczyska and Krzemieniec; communique 13 Jul names Kamieniec Podolski (and Satanów); 6736 visa for a Czecho-Slovak to []; 6294 Nov 1920 cavalry threatens []. But 0438 is already Kamieniec, so not counted
@@ -91,3 +91,5 @@ unit	value	tier	evidence
 7520	/	X	Prizmic 2026, doi:10.5281/zenodo.25708345 / 25707728 data
 9243	ra	X	Prizmic 2026, doi:10.5281/zenodo.25708345 / 25707728 data
 9667	m	X	Prizmic 2026, doi:10.5281/zenodo.25708345 / 25707728 data
+5370	poprzedni	N	6268 "tak jak []-a depesza z dnia 12 października"; 9254 "[]-a linja demarkacyjna"
+2173	51	N	9422 "52, [], 1 dywizja"; in dispatch numbers in 6494 and 6362

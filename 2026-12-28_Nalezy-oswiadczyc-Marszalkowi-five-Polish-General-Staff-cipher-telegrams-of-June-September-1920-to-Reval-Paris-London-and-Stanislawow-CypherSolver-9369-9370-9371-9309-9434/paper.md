@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 1"
+date: "29 December 2026 · working paper, version 2"
 ---
 
 # Summary
@@ -13,11 +13,13 @@ Five cipher telegrams of the Polish Supreme Command, Division II, survive as typ
 
 * **9434** (10 June, to Captain Bogusławski, Reval): protection and money for a Colonel Smirnov, at the expense of the Ministry of Military Affairs.
 * **9369** (12 August, to Captain Morstin, Paris): asks him to repeat the name of a general in his telegram of 9 August.
-* **9370** (14 August, to Morstin, during the Battle of Warsaw): how to treat a man named Jechalski, and what to tell "the Marshal" about a peaceful settlement with the Soviets. Two words on which the sense of that message hangs are conjectures.
+* **9370** (14 August, to Morstin, during the Battle of Warsaw): how to treat a man named Jechalski, and what to tell "the Marshal" about a peaceful settlement with the Soviets. Three words in that message are conjectures.
 * **9371** (14 August): two different texts under one number, to London and to Morstin in Paris, both asking who had been spreading certain news.
 * **9309** (26 September, to Lt. Col. Sławek, Stanisławów): a Ukrainian general is carrying a signed Ukrainian–Polish document in a red wallet, and Warsaw would very much like to have it.
 
-Of 382 code units, 274 (71.7%) have a value of grade A or B in the published key. With values supplied by others 313 (81.9%) are read, and with the new values 358 (93.7%). Eleven more are conjectures, marked and not counted; thirteen are open. Every text is read to 90% or more of its units. By whole words the share is lower: 193 of 216 (89.4%), with the London text (86.4%) and 9309 (84.6%) below 90%.
+Of 382 code units, 274 (71.7%) have a value of grade A or B in the published key. With values supplied by others 313 (81.9%) are read, and with the new values 361 (94.5%). Nine more are conjectures, marked and not counted; twelve are open. Every text is read to 90% or more of its units. By whole words the share is lower: 196 of 216 (90.7%), with the London text (86.4%) and 9309 (86.2%) below 90%.
+
+**Version 2** reads the name in 9434, *ab-ła-mo-wicz*: Captain Abłamowicz, that is Konstanty Abłamowicz, a cavalry captain of Section II and deputy military delegate at the Reval legation from 1920 (zolnierze-niepodleglosci.pl, no. 180905). In 9370 unit 0839, guessed as *zamierza* ("intends") in version 1, is *robi*: Captain Morstin is to find out what Jechalski is doing. In 9309 *koncesj-* is no longer a conjecture.
 
 **Status.** These are not first decipherments of the code, and CypherSolver has carried rough machine look-ups of these pages, from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst`). As far as checked (CypherSolver files, issues and pull requests to commit 86d997c; six other public cipher repositories; Zenodo; the AI Decipherment Register; web searches; 28 December 2026), no full reading has been published. The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II (1961) and III (1964), and *Bitwa warszawska. Dokumenty operacyjne* (1995–96) have **not** been searched. A clear text of 9370 in particular may stand there, so no priority is claimed.
 
@@ -51,17 +53,17 @@ Page = PDF page; Ind. = indicator group, not counted. The catalogue numbers are 
 
 | Text | Units | Key | Others | New | S | **Read** | **%** | J | Open | Words read | % |
 |--------|------:|-----:|-------:|-----:|---:|------:|------:|---:|------:|-----------:|------:|
-| 9434 | 59 | 52 | 2 | 3 | 0 | **57** | **96.6** | 1 | 1 | 32/34 | 94.1 |
+| 9434 | 59 | 52 | 2 | 4 | 0 | **58** | **98.3** | 1 | 0 | 33/34 | 97.1 |
 | 9369 | 23 | 17 | 4 | 1 | 0 | **22** | **95.7** | 0 | 1 | 13/14 | 92.9 |
-| 9370 | 116 | 82 | 13 | 15 | 0 | **110** | **94.8** | 5 | 1 | 59/65 | 90.8 |
+| 9370 | 116 | 82 | 13 | 16 | 0 | **111** | **95.7** | 4 | 1 | 60/65 | 92.3 |
 | 9371 L | 33 | 20 | 5 | 4 | 1 | **30** | **90.9** | 2 | 1 | 19/22 | 86.4 |
 | 9371 P | 24 | 14 | 3 | 6 | 0 | **23** | **95.8** | 0 | 1 | 15/16 | 93.8 |
-| 9309 | 127 | 89 | 12 | 14 | 1 | **116** | **91.3** | 3 | 8 | 55/65 | 84.6 |
-| All | 382 | 274 | 39 | 43 | 2 | **358** | **93.7** | 11 | 13 | 193/216 | 89.4 |
+| 9309 | 127 | 89 | 12 | 15 | 1 | **117** | **92.1** | 2 | 8 | 56/65 | 86.2 |
+| All | 382 | 274 | 39 | 46 | 2 | **361** | **94.5** | 9 | 12 | 196/216 | 90.7 |
 
-Without the two *S* values the London text falls to 87.9% and 9309 to 90.6%.
+Without the two *S* values the London text falls to 87.9% and 9309 to 91.3%.
 
-**New values.** All are in `values.tsv` with their evidence. The firmest come from 9370 itself, which repeats 9369 at its close and cites it by number: "nr 3-[3527]-[8142]-a" must be 35529a, so 3527 = 55 and 8142 = 29, and *ge-ne-[8903]-ła* stands where 9369 has *generała*, so 8903 = *ra*. Others: 5943 *decyz-* ("[5943]ja ostateczna będzie podana", 7163); 7949 *już* ("[7949] po zawarciu rozejmu", 6295); 4453 *dokument* ("odpowiednie [4453]y na wyjazd do Rosji", 6845); 1688 *Ukrain-*; 5827 *wschodn-*; 3482 *jest* ("sprawa broni [3482] obecnie najważniejsza", 6403); 6219 *kto*; 3719 *mów-*; 3286 *jad-*. Several were reached separately in the author's readings of other telegrams of the series (Prizmic 2026c).
+**New values.** All are in `values.tsv` with their evidence. The firmest come from 9370 itself, which repeats 9369 at its close and cites it by number: "nr 3-[3527]-[8142]-a" must be 35529a, so 3527 = 55 and 8142 = 29, and *ge-ne-[8903]-ła* stands where 9369 has *generała*, so 8903 = *ra*. Others: 5943 *decyz-* ("[5943]ja ostateczna będzie podana", 7163); 7949 *już* ("[7949] po zawarciu rozejmu", 6295); 4453 *dokument* ("odpowiednie [4453]y na wyjazd do Rosji", 6845); 1688 *Ukrain-*; 5827 *wschodn-*; 3482 *jest* ("sprawa broni [3482] obecnie najważniejsza", 6403); 6219 *kto*; 3719 *mów-*; 3286 *jad-*. New in version 2: 5012 *ab* (also in 8978, to Reval); 0839 *robi* ("czy robi-one przygotowania", 6372; "do prze-robi-enia", 6316); 5597 *koncesj-* ("wiadomości koncesj-i Vanderlipa", 6372). Several were reached separately in the author's readings of other telegrams of the series (Prizmic 2026c).
 
 **Corrections to the published key.** Two grade C entries look wrong. Unit 0619 is given as *pro*; *Francja* fits its other uses ("Rumunja [0619] zbrojnie po stronie Polski", 7057; "przez [0619] zwrócone", 6441). Unit 5002 is given as *niesie*; *sie* fits (Stara [Sie]niawa, 6418; [Sie]miatycze, 9383; "w pa[sie] neutralnym", 6425). For unit 7160, read as *a* in Prizmic 2026a, *al* is better: *z al-bo* (6691), *nie zezw-al-a* (6470), *Jech-al-ski* here.
 
@@ -69,17 +71,17 @@ Without the two *S* values the London text falls to 87.9% and 9309 to 90.6%.
 
 ‹…› = open unit; square brackets = conjecture; round brackets = ending supplied. Case endings that the code leaves out are filled in silently in the Polish.
 
-**9434.** *Na nr 7 z 3/6. Pułkownikowi Smirnow(owi) udzielić opieki i pomocy pieniężnej. Koszta na rachunek M.S.Wojsk. O terminie przejazdu granicy [donieść]. Instrukcje uzupeł(niające) nr 97 z dnia 15 maja otrzymał kapitan ‹…›łamowicz.*
+**9434.** *Na nr 7 z 3/6. Pułkownikowi Smirnow(owi) udzielić opieki i pomocy pieniężnej. Koszta na rachunek M.S.Wojsk. O terminie przejazdu granicy [donieść]. Instrukcje uzupeł(niające) nr 97 z dnia 15 maja otrzymał kapitan Abłamowicz.*
 
-"To no. 7 of 3 June. Give Colonel Smirnov protection and financial help. Costs to the account of the Ministry of Military Affairs. [Report] the date he crosses the border. Captain ‹…›łamowicz has received the supplementary instructions no. 97 of 15 May."
+"To no. 7 of 3 June. Give Colonel Smirnov protection and financial help. Costs to the account of the Ministry of Military Affairs. [Report] the date he crosses the border. Captain Abłamowicz has received the supplementary instructions no. 97 of 15 May."
 
 **9369.** *Na tamt. nr 2‹…›/a z 9 sierpnia: powtórzyć nazwisko generała wymienionego w tejże depeszy.*
 
 "To your no. 2‹…›/a of 9 August: repeat the name of the general mentioned in that dispatch."
 
-**9370.** *Wyjechał do Paryża Jechalski. Należy trzymać się w stosunku do niego delikatnie i starać się [ustal]ić, co [zamierza]. Należy oświadczyć Marszałkowi, że Polska nie [widzi] możności pokojowego zakończenia sprawy z Sowietami [bez] silnej decyzji zbrojnej, którą już dziś pod Warszawą rozpoczyn[amy]. Powtarza się depeszę z dnia 12 sierpnia nr 35529a:* (the text of 9369 follows in full).
+**9370.** *Wyjechał do Paryża Jechalski. Należy trzymać się w stosunku do niego delikatnie i starać się [ustal]ić, co robi. Należy oświadczyć Marszałkowi, że Polska nie [widzi] możności pokojowego zakończenia sprawy z Sowietami [bez] silnej decyzji zbrojnej, którą już dziś pod Warszawą rozpoczyn[amy]. Powtarza się depeszę z dnia 12 sierpnia nr 35529a:* (the text of 9369 follows in full).
 
-"Jechalski has left for Paris. He is to be treated with tact, and you should try to [find out] what he [intends]. The Marshal is to be told that Poland does not [see] a possibility of settling the matter with the Soviets peacefully [without] a strong armed decision, which [we are] beginning near Warsaw this very day. The dispatch of 12 August, no. 35529a, is repeated:" (text of 9369).
+"Jechalski has left for Paris. He is to be treated with tact, and you should try to [find out] what he is doing. The Marshal is to be told that Poland does not [see] a possibility of settling the matter with the Soviets peacefully [without] a strong armed decision, which [we are] beginning near Warsaw this very day. The dispatch of 12 August, no. 35529a, is repeated:" (text of 9369).
 
 The sentence to the Marshal must not be quoted as certain. *Nie*, *możności*, *pokojowego zakończenia*, *silnej decyzji zbrojnej* and *już dziś pod Warszawą* are supported. The verb after *nie* (unit 7175) and the word before *silnej* (3955) are guesses from this sentence alone, and they decide what Poland was telling him.
 
@@ -93,9 +95,9 @@ The sentence to the Marshal must not be quoted as certain. *Nie*, *możności*, 
 
 The two texts share a number, a date and an opening, and look like two halves of one inquiry, but neither says so. "Displeasure" rests on *nie-‹…›-en-iu* alone. *Zameldować* could be *przedstawić*, and *fałszywe* could be *mylne*, with the same sense.
 
-**9309.** *Ukraiń(ski) generał [Z]ieliński, jadący do Głównego Atamana, wziął ze sobą w czerwonym portfelu dokument, zawierający układ ukraińsko-polski, podpisany przed kilkoma dniami w Warszawie przez [pełnomocnik]ów obu stron. Za [koncesj]e ‹…›owe i ‹…›owe Anglja ma się godzić na ‹…› Ukrainę, obejmującą w za‹…›i ‹…›o‹…›ą również Galicję Wschodnią. Posiadanie tego [dokument]u jest dla nas bardzo ważne i nie trzeba byłoby szczędzić kosztów dla zdobycia ‹…›nych wiadomości.*
+**9309.** *Ukraiń(ski) generał [Z]ieliński, jadący do Głównego Atamana, wziął ze sobą w czerwonym portfelu dokument, zawierający układ ukraińsko-polski, podpisany przed kilkoma dniami w Warszawie przez [pełnomocnik]ów obu stron. Za koncesje ‹…›owe i ‹…›owe Anglja ma się godzić na ‹…› Ukrainę, obejmującą w za‹…›i ‹…›o‹…›ą również Galicję Wschodnią. Posiadanie tego [dokument]u jest dla nas bardzo ważne i nie trzeba byłoby szczędzić kosztów dla zdobycia ‹…›nych wiadomości.*
 
-"The Ukrainian general [Z]ieliński, on his way to the Chief Ataman, has taken with him, in a red wallet, a document containing a Ukrainian–Polish agreement signed a few days ago in Warsaw by [plenipotentiaries] of both sides. In return for ‹…› and ‹…› [concessions] England is to agree to a ‹…› Ukraine which would also take in ‹…› Eastern Galicia. Having this [document] is very important to us, and no expense should be spared to obtain ‹…› information."
+"The Ukrainian general [Z]ieliński, on his way to the Chief Ataman, has taken with him, in a red wallet, a document containing a Ukrainian–Polish agreement signed a few days ago in Warsaw by [plenipotentiaries] of both sides. In return for ‹…› and ‹…› concessions England is to agree to a ‹…› Ukraine which would also take in ‹…› Eastern Galicia. Having this [document] is very important to us, and no expense should be spared to obtain ‹…› information."
 
 "Ukrainian–Polish" is spelled out by the code, but the next sentence is about England, and ten of the eleven units not read lie in it and the sentence after it. Until they are known, no agreement should be inferred from this text. *Kilkoma* could be *dwoma* (two days ago), and *układ* could be *traktat*.
 

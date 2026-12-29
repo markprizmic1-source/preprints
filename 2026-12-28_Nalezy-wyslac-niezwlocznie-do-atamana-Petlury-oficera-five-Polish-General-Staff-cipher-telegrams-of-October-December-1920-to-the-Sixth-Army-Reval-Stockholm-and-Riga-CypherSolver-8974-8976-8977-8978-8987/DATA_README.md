@@ -1,13 +1,13 @@
 # Data for: five Polish General Staff cipher telegrams of October-December 1920 (Kod St I), old CypherSolver catalogue 8974, 8976, 8977, 8978, 8987
 
-Mark Vladimir Prizmic, 28 December 2026 (working paper v1). CC BY 4.0. Zenodo DOI 10.5281/zenodo.25731930.
+Mark Vladimir Prizmic, 29 December 2026 (working paper v2). CC BY 4.0. Version 1: 10.5281/zenodo.25731930.
 
 | File | Content |
 |---|---|
 | telegrams.txt | Cipher groups from the official WBH scans of CAW-WBH I.301.8.640, part 2, with digit orders, word divisions and notes |
 | values.tsv | Values used beyond the grade A/B entries of the CypherSolver key, each with its tier and evidence or source |
 | check.py | Re-derives each digit order with the CypherSolver `fit.py`, decodes, prints the readings and the counts, and runs a 2000-random-order control |
-| check_output.txt | Output of check.py at CypherSolver commit f507c0c2 |
+| check_output.txt | Output of check.py at CypherSolver commit b493608da0 |
 | paper.md | Source of the paper |
 
 Run: `git clone https://github.com/dbourdeau/cyphersolver` then `KODST=cyphersolver/targets/kodst1920 python3 check.py` (Python 3, NumPy; a few minutes).

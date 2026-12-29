@@ -4,9 +4,9 @@ text  units  A/B  O  X  P  S  C  unread   key A/B alone | + others (O,X) | + thi
 9253P    34   22    2    0    2    4    4    0    64.7% |  70.6% |  88.2% | 100.0%
 9253B    32   24    2    0    2    2    2    0    75.0% |  81.2% |  93.8% | 100.0%
 9243     57   38    2    0    0    2    4   11    66.7% |  70.2% |  73.7% |  80.7%
-9254    501  346   38    4   16   15   32   50    69.1% |  77.4% |  83.6% |  90.0%
-all     830  575   57    5   34   29   58   72    69.3% |  76.7% |  84.3% |  91.3%
-without S (values forced only here): 87.8%
+9254    501  346   37    4   26   15   32   41    69.1% |  77.2% |  85.4% |  91.8%
+all     830  575   56    5   44   29   58   63    69.3% |  76.6% |  85.4% |  92.4%
+without S (values forced only here): 88.9%
 note: 8770 is grade B "ną" in key.tsv; counted under P as "ły" (see values.tsv)
 9241 seg 1 ind 2489 groups 72 tau 7549280613 same margin 120.0 above null 198.2 PASS
   random control 9241 seg 1 A/B hits real 54 random max 21 mean 9.8 >= real: 0

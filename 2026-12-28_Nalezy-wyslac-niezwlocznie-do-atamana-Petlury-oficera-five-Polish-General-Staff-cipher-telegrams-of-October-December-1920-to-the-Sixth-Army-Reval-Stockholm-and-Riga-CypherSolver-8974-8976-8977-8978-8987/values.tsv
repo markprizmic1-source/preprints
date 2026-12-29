@@ -10,7 +10,7 @@ unit	value	tier	source / evidence
 0797	chodz	P	working notes B3, working notes B6, companion paper 9241, companion paper 9244, companion paper 9363, companion paper 9417, companion paper 9427
 0912	rac	P	working notes B11, companion paper 9395
 1037	jakoby	P	working notes B9, companion paper 9417, companion paper 9427
-1453		U	open
+1453	łam	N	6268 "ab-[]-owi-cz"; 6403 "kurjera wysy-[]"; 8978 "ab-[]-owi-cz"
 1653		U	open
 2265	szy	P	companion paper 9241, companion paper 9248, companion paper 9395
 2308	5	P	working notes B11, working notes B6, companion paper 9241, companion paper 9244, companion paper 9275, companion paper 9285, companion paper 9395
@@ -21,7 +21,7 @@ unit	value	tier	source / evidence
 2701	który	P	working notes B12, companion paper 9405
 2755	le	P	working notes B11, companion paper 9395
 2900		U	open
-3003		U	open
+3003	ił	N	37524 "ogłos-[]"; 6414 "odrzuc-[]", "zgodz-[]"; 8974 "przedstaw-[]"
 3022	wykorzy	N	C1 8974b "[]^6-y-stu-ją-c czas" (wykorzystując); 8989.0 "może to być []^6-y-stane"; a7025 "[]^6-y-sta-ć"
 3052		U	open
 3102	6	P	companion paper 9263, companion paper 9383, companion paper 9390, companion paper 9395
@@ -37,7 +37,7 @@ unit	value	tier	source / evidence
 4236	ki	P	companion paper 9241, companion paper 9248, companion paper 9395
 4685		U	open
 4780	pieniądz	P	paper 10.5281/zenodo.25730215 (values.tsv)
-5012	-	C	conjecture (key grade C or one place)
+5012	ab	N	9434 "kapitan []-ła-mo-wicz", 8978 "[]-łam-owi-cz", both to Reval; 6268, to Reval, spells the same name
 5126		U	open
 5340		U	open
 5399	jąc	P	companion paper 9363
@@ -50,7 +50,7 @@ unit	value	tier	source / evidence
 6201	wynik	P	companion paper 6832
 6211		U	open
 6360		U	open
-6372		U	open
+6372	Berdyczów	N	44154 "Budienny cofa się na []"; 9435 "Żytomierza - [] i Koziatyna"; 8974 "komisja bolszewicka w []"; the telegram is addressed to Bołdeskuł at Berdyczów
 6621		U	open
 6639	podpisan	P	working notes B9, companion paper 9275, companion paper 9369, companion paper 9417, companion paper 9427
 6658		U	open
@@ -61,7 +61,7 @@ unit	value	tier	source / evidence
 7212	ny	P	companion paper 9285, companion paper 9383, companion paper 9390
 7217		U	open
 7371	na froncie	P	companion paper 9263
-7384		U	open
+7384	polityczn	N	36140 "ze względów []-ych"; 8978 "rosyjski komitet []-y"
 7479	czas	P	companion paper 9241, companion paper 9248
 7599	lu	N	key C raised: C1 8974b "Pet-[]", 8977 "w Rew-[]"; a6576 "w Rew-[]"
 7612	jan	P	companion paper 9234, companion paper 9285, companion paper 9383
