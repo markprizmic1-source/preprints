@@ -1,0 +1,67 @@
+# code word	value	status (T = Tomokiyo's list, S = from the sense here)
+200	je	T
+201	il	T
+203	luy	T
+204	les	T
+205	la	T
+206	le	T
+208	de	T
+209	du	T
+210	des	T
+211	que	T
+212	qui	T
+213	qu'il	T
+214	quelque	T
+216	quel	S
+217	pour	S
+218	par	T
+219	plus	T
+220	comme	S
+221	ce	T
+230	vous	T
+26	?	open
+36	?	open
+45	Anglois	S
+55	Roy	S
+59	prince	S
+100	royaume	S
+eliz	Elizabeth	S
+esc	Roy d'Escosse	S
+viij	Escosse	S
+vij	Angleterre	S
+ix	Espagne	T
+XL	XL	numeral
+XX	XX	numeral
+213	qu'il	T
+215	quoy	S
+222	ces	T
+223	celle	S
+224	ceux	S
+226	si	T
+227	s'il	S
+229	nos	S
+231	vostre	T
+232	avec	S
+234	beau	S
+236	occasion	S
+240	au	S
+245	?	open (a number)
+246	?	open (a number)
+24	?	open
+44	Escossois	S
+46	Espagnolz	S
+56	Monsieur	S
+60	duc	S
+62	comte	S
+77	paix	S
+99	pacquetz	S
+90	agent	S
+iv	?	open
+vj	France	S
+ma	Sa Majesté	S
+estatz	les Estatz	S
+emp	?	open (the Emperor?)
+s8	?	open
+roine	la Royne	S
+ambr	ambassadeur	S
+prince	le Prince	S

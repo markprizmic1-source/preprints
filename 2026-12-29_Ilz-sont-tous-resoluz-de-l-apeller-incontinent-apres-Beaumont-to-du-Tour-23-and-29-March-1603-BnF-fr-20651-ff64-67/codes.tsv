@@ -1,0 +1,34 @@
+# code word	value	status (T = Tomokiyo's list, S = from the sense here)
+200	je	T
+201	il	T
+203	luy	T
+204	les	T
+205	la	T
+206	le	T
+208	de	T
+209	du	T
+210	des	T
+211	que	T
+212	qui	T
+213	qu'il	T
+214	quelque	T
+216	quel	S
+217	pour	S
+218	par	T
+219	plus	T
+220	comme	S
+221	ce	T
+230	vous	T
+26	?	open
+36	?	open
+45	Anglois	S
+55	Roy	S
+59	prince	S
+100	royaume	S
+eliz	Elizabeth	S
+esc	Roy d'Escosse	S
+viij	Escosse	S
+vij	Angleterre	S
+ix	Espagne	T
+XL	XL	numeral
+XX	XX	numeral

@@ -1,0 +1,3 @@
+letter E: 3614 letter signs, 394 code words; decoded 4630 letters; reading 4697; agree 4512 = 97.5% of decoded
+letter F: 940 letter signs, 91 code words; decoded 1231 letters; reading 1249; agree 1186 = 96.3% of decoded
+both: 4554 letter signs + 485 code words = 5039; 5698 of 5861 decoded letters agree with the reading = 97.2%
