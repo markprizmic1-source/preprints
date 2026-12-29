@@ -1,6 +1,6 @@
 # Data: CypherSolver catalogue 6900 (CAW-WBH I.301.8.660, part 7)
 
-Zenodo record: (to be added)
+Zenodo record: https://doi.org/10.5281/zenodo.25743536
 
 Licence: CC BY 4.0. Author: Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029).
 
