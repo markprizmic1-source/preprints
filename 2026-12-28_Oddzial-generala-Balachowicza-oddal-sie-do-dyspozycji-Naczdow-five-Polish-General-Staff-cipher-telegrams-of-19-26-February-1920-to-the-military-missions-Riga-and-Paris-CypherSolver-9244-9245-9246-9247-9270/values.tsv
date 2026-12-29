@@ -1,10 +1,10 @@
-# Batch 6 (Kod St I, frame units of targets/kodst1920/key.tsv). New values, 28 Dec 2026 (Prizmic 2026, working paper v1).
+# Batch 6 (Kod St I, frame units of targets/kodst1920/key.tsv). New values, 28 Dec 2026 (Prizmic 2026, working paper v1; corrected 29 Dec 2026, version 2).
 # Numbers in evidence: old catalogue nos. (6xxx, 7xxx, 9xxx) or registers of this batch (7762 = 9244, 7908 = 9245, 8076 = 9246, 8081 = 9247). (OCR) = 13 Dec audit row, weaker.
 # Grade: A two or more independent telegrams; B one place with a natural split, or a second place that only fits; C conjecture, not counted as read.
 unit	value	grade	evidence
 2251	^7 (keep first 7 letters)	A	6272 przysłan^7+ć = przysłać; 7170 komunikow^7+uje = komunikuje; 7908 oddziały^7 2 = oddział 2. Second sign for 7
 9289	spokój	A	6431, 6574 (w centrum spokój), 7762
-5937	nasz(e)	A	7007 Wrangel nasze-mi okrętami; 6380 szyfru nasze-go; 6729 z ich nasze-j; 7762, 8081 (oddziały nasze). swe also fits 7007 and 7762
+5937	własne	A	version 2: 7032 imiona []..^5 osób, miejscowości; 8990 []^5-ą depeszę; 9464 nie posiada jeszcze []go portu wojennego; 9157 (same text as 9244) na [] terytorjum; 6380 szyfru []go; 7762, 8081 (oddziały []). Version 1: nasz(e)
 8386	ne	A	6373 dokład-ne; 6418 oficjal-ne; 6314 depesze; 7762
 1841	com	A	6421 com-mu-ni-ca-tio(n); 6441 ukraiń-com; 7762 denikinow-com
 3669	cy	A	9404 (OCR) cztery-sta tysię-cy karabinów; 7762 przebywają-cy-ch
@@ -43,7 +43,7 @@ unit	value	grade	evidence
 5410	84	B	7908: 8+[..] ludzi; the telegram it answers (Myszkowski no. 593 of 24 Feb 1920, clear decode, Piłsudski Institute 701-002-021-187) says liczebny stan 884; 4+50 = 450 in 8076 has the same form; 9398 (OCR) and 6804 numeral uses fit
 5703	czego	A	6667 na cze-le misji; 6845 przepusz-cze-ni; 7162; 7908 wobec czego
 2395	16	B	7908: front copy has it where the Riga text has 5538 (16) in the same sentence
-8131	udziel / przydziel	B	6575 pomoc udzielą; 6290 -enie; 7908 -ać tabor kolejowy
+8131	wyznacz	A	version 2: 9461 dokładne linje []one na każdy (dzień); 9468 został []ony; 27375 10 posłów []onych przez; 9238 komisji do []enia granic; 7908 []ać odpowiedni tabor. Version 1: udziel / przydziel
 8671	przedsięwziąć	A	6442, printed text: przedsięw(^9)ezmą akcję; 7908
 5042	prowadzen(ie)	A	6442, printed text: ma zamiar prowadz(^7)ić; 6685; 7908 do-prowadzen-ia. Public key: miar (C), wrong
 4224	oddział... (7 letters used)	B	7908 doprowadzenia oddział-u; one place
@@ -81,3 +81,5 @@ unit	value	grade	evidence
 5919	chy	B	8081 Be-be-chy, same print; one place (Riga copy has 1919, a slip)
 5552	starokonstantynów	B	8081 after Płoskirów; Pomarański no. 448: attack to push the enemy east of Starokonstantynów and Płoskirów; 9255 (OCR) lists it after Płoskirów
 # 5410 raised to B. Crib for 7908 = Myszkowski no. 593 (24 Feb 1920): 'Zapasy prowiantów tylko do 27-go lutego starczą. Proszę przeto o rozkaz natychmiastowy albo zaprowiantowania ich, albo wypłacenie 16,000 łotewskich rubli' confirms 6225 prowiant, 2395/5538 16, 8433+2992 zaprowiantowania. Taken from companion readings of this series, credited: 0710 linj^5, 5002 sie (key C 'niesie' wrong: Stara Sie-nia-wa), 8770 ły (key B 'ną' wrong: zaję-ły). 5937: a companion reading reads własne; nasze or własne fit every use.
+3086	wykaz	A	version 2: 8986 komunikuje się [] internowanych; 7762 przesyłać [] sił wojskowych polskich; 9157
+1487	porozumieniu	A	version 2: 9358 działać w [] z posłem; 9379 po [] się z dowództwem; 6386 w ścisłem [] z generałem; 9382; 7908 w [] z kapitanem. Key (grade B): związku

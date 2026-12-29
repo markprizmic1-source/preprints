@@ -15,6 +15,7 @@ def cl(p,i,u):
     if '?' in u: return 'copy'                       # hole filled by the sister copies
     if p=='p47' and u=='3828': return 'open'         # value known elsewhere, does not fit here
     if (p,u) in(('p54','9801'),('p54','6887'),('p53','1919')): return 'copy' # clerk's slip, two sister copies agree
+    if u in V and V[u]['grade'] in 'AB': return 'own'   # values.tsv goes before the key (version 2)
     k=K.get(u)
     if k and k['value'] and k['grade'] in 'AB': return 'pub'
     if u in V: return 'own' if V[u]['grade'] in 'AB' else 'open'

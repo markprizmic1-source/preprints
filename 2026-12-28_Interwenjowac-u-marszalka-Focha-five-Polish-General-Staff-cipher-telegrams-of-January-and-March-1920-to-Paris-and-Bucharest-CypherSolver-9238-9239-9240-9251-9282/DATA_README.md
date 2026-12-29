@@ -1,13 +1,15 @@
 # Data for: five Polish General Staff cipher telegrams of January and March 1920 (Kod St I), CypherSolver audit nos. 9238, 9239, 9240, 9251, 9282
 
-Mark Vladimir Prizmic, 28 December 2026 (working paper v1). CC BY 4.0.
+Mark Vladimir Prizmic, 29 December 2026 (working paper, version 2; version 1: 28 December 2026, https://doi.org/10.5281/zenodo.25712820). CC BY 4.0.
+
+Changes in version 2: value 3885 (ton) withdrawn to a conjecture, 11 values added; readings of 9240, 9238, 9239, 9282; counts. Transcriptions and digit orders are unchanged.
 
 | File | Content |
 |---|---|
 | transcriptions.txt | Cipher groups from the scan of CAW-WBH I.301.8.652, part 1 (PDF pp. 27-32, 51-52); first group = indicator |
 | values.tsv | Values used beyond the grade A/B entries of the CypherSolver key, with tier (P, S, X) and evidence |
 | check.py | Decodes with key.tsv + values.tsv, recounts every share, re-derives the digit orders (option `fit`), and runs a control of 2,000 random orders |
-| check_output.txt | Output of `check.py CLONE fit` at CypherSolver commit 8c5f252 |
+| check_output.txt | Output of `check.py CLONE fit` at CypherSolver commit 7b7478d5 |
 | paper.md | Source of the paper |
 
 Run: `git clone https://github.com/dbourdeau/cyphersolver` then `python3 -I check.py cyphersolver fit` (Python 3, NumPy; about 3 minutes).

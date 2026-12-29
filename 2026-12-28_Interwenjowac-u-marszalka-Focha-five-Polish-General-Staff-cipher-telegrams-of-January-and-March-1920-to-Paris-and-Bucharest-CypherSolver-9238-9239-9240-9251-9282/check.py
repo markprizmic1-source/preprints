@@ -21,6 +21,7 @@ for k in TAU:
         if (k,i) in SKIP: out.append('{'+x+'}'); continue
         r=K.get(u,{}); val=r.get('value') or ''
         if (k,i) in SLIP: c,w='u','[mógł!]'
+        elif u in V and V[u]['tier']=='C': c,w='u','['+V[u]['value']+'?]'   # conjecture, not counted (version 2)
         elif u in V: c,w=('s' if V[u]['tier']=='S' else 'p'),'{'+V[u]['value']+'}'
         elif val and r['grade'] in 'AB': c,w='ab',val
         elif val: c,w='c',val+'?'

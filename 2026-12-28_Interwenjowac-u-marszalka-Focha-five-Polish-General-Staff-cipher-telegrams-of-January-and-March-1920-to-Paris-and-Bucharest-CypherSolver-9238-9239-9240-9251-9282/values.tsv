@@ -33,7 +33,7 @@ unit	value	tier	telegram	evidence
 9455	gór	P	9240	6470 "z [..]ą 12 tysięcy"; here [..]+neg+o śląska
 8565	ce	P	9240	corrects key C "icze": 6690 wal+[..] z Wranglem; 7007 opie^4+[..] sanitarnej; here Pols^4+[..]
 7063	żo	P	9240	6438 an+ga+[..]+wać się; 7167 z(ł)o[..]+n+(y)m. The word here (..+not+żo+ny) stays open
-3885	ton	S	9240	"tysięcy [..] dziennie" of coal
+3885	ton	C	9240	version 2: conjecture, not counted. "tysięcy [..] dziennie" of coal; but the unit is możliw- in 8986 "mało []-e", 9381 "zawarcie rozejmu []-e" and 7027 "stąd nie []-e"
 3133	dzienn	P	9240	6680 "budżet [..]y"; 6418 "2 miljony .. [..]ie"
 6230	rec	S	9240	cz+te+[..]+h = czterech
 2166	ek	X	9240	6734, 6504 wskazów-[..]; 7055 pogłos-[..]; here węgl+ar+[..]
@@ -56,3 +56,14 @@ unit	value	tier	telegram	evidence
 1938	ża	P	9282	6734 "żaden^3+ny+ch"; 6294 zagra-[..]-ją; 6439, ocr9431 zra-[..]-; 6680 wyra-[..]
 9999	key switch	S	9282	cipher groups 9999 6095 = marker and new indicator (cf. 77777, 88888 in 6256, 6291)
 7865	osob	P	9282	6397 "jako [..]a prywatna"; 6323 "pobyt [..] mających"; from the author's earlier paper (doi:10.5281/zenodo.25708311)
+2952	zagroż (cut)	P	9240	version 2: 6509 "Śniatyn również nie []^5-żo-na" = zagrożona
+5736	paro	P	9240	version 2: 9313 "[]-s" (the key word paros); 9240 sto []-..-ów = parowozów
+6764	woz (cut ^3)	S	9240	version 2: sto paro-[]^3-ów = parowozów
+9707	najwyższ	P	9240	version 2: 9296 "rada []-a"; 7007 ; 9240 "do []-ej Rady koalicji"
+8771	Rad	P	9240	version 2: 9457, 9458 []-osz-kowicz (Radoszkowicze); 9240 []-y. Key: sa (C)
+5716	ej	P	9240 9282	version 2: 8989 linji demarkacyjn-[]; 9296 prawdziw-[] opinji; 9250 bezpośredni-[]. Key: e (B)
+4856	przydzielenie	P	9240	version 2: 9242 "byłoby [] polskich oficerów"; 9240 "i [] czterech tysięcy węglarek"
+8131	wyznacz	P	9238	version 2: 9461 linje []-one na każdy (dzień); 9468 został []-ony; 27375 10 posłów []-onych przez; 7908 []-ać tabor
+1835	umowa	P	9239	version 2: 9278 jaka [] i jaką; 6838, 6842 odpowiednia [] co do
+4441	7	P	9282	version 2: 9306 "zmienić 7 na 0 a 0 na []"; 9457 artykułem 4 i [] umowy; 9462 []-go i 18 dywizje
+3735	86	P	9282	version 2: 9457 nr 26[]/19 twice; 9445 570[]/2; 9409
