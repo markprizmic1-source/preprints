@@ -1,0 +1,13 @@
+FITS: search over all 10! digit orders; rule of the target: margin >= 12 and >= 15 above the best of 10 shuffled texts; then 2000 random orders
+6428       n= 35 order=9540712683 margin=49.5 above_null=64.9 keyAB=15 random_max=13 (>=real 0/2000)
+6433       n= 38 order=4837165290 margin=65.7 above_null=75.7 keyAB=26 random_max=14 (>=real 0/2000)
+6450       n= 34 order=7398210564 margin=60.3 above_null=53.9 keyAB=17 random_max=12 (>=real 0/2000)
+COUNTS  P key A/B; X earlier work; N new, two or more places or outside support; S new, one place, fixed by spelling or print; C conjecture; U open. Words with a hole or a conjecture count as unread.
+6428    units 32/35 (91.4%) key alone 42.9% {'P': 15, 'X': 14, 'N': 2, 'S': 1, 'C': 0, 'U': 3}; words 20/23 (87.0%)
+6433    units 35/38 (92.1%) key alone 65.8% {'P': 25, 'X': 8, 'N': 2, 'S': 0, 'C': 0, 'U': 3}; words 19/22 (86.4%)
+6450    units 28/34 (82.4%) key alone 50.0% {'P': 17, 'X': 10, 'N': 0, 'S': 1, 'C': 0, 'U': 6}; words 17/21 (81.0%)
+ALL units 95/107 (88.8%), key A/B alone 53.3%, with earlier work 83.2%, new N 3.7%, new S 1.9%, without S 86.9%; {'P': 57, 'X': 32, 'N': 4, 'S': 2, 'C': 0, 'U': 12}; words 56/66 (84.8%), conjectures 0
+READINGS, unit by unit
+[6428] na | tamt | j | nr | 13 | 31 | z | <4121> | . | maja | naczdow | zezwala | na | wydanie | upoważnienia | chorąż | emu | <2480> | en | ski(emu) | na | przewiez | enie | 200 | miljon | ów | karb | owane | ^4 | ców | z | bukareszt | do | <8388> | ·
+[6433] na | tamt | j | szy | nr | żądania | 8 | z | 25 | -go | 2 | . | <4136> | ia | rodzin | y | generała | jasn | ik | owa | mog | ą | by | ć | zarząd | z | one | drogą | <9232> | ą | . | <7586> | udziel | ona | by | ć | nie | może
+[6450] na tamt. nr | 11 | <5654> | z | 28 | maja | cz | ek | na | ł | 20 | . | 5 | . | 0 | <4543> | komisj | e | zosta | ły | przekaza | ne | jak | <2375> | <6139> | <5598> | <8870> | celem | skierowan | ia | do | adres | t | a
