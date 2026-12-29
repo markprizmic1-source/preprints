@@ -81,10 +81,12 @@ hi = [r for r in new if pct(r) >= 90]
 print('read to 90% or more (by sense):', len(hi))
 hi80 = [r for r in new if pct(r) >= 80]
 print('read to 80% or more (by sense):', len(hi80))
-print('read 1-79%:', sum(0 < pct(r) < 80 for r in new), '  read 1-89%:', sum(0 < pct(r) < 90 for r in new), '  not read (0%):', sum(pct(r) == 0 for r in new))
-print('by month (new / 80%+ / 90%+):')
+hi70 = [r for r in new if pct(r) >= 70]
+print('read to 70% or more (by sense):', len(hi70))
+print('read 1-69%:', sum(0 < pct(r) < 70 for r in new), '  read 1-79%:', sum(0 < pct(r) < 80 for r in new), '  read 1-89%:', sum(0 < pct(r) < 90 for r in new), '  not read (0%):', sum(pct(r) == 0 for r in new))
+print('by month (new / 70%+ / 80%+ / 90%+):')
 for m in sorted({r['date'][:7] for r in new}):
-    a = [r for r in new if r['date'][:7] == m]; print('  %s %3d %3d %3d' % (m, len(a), sum(pct(r) >= 80 for r in a), sum(pct(r) >= 90 for r in a)))
+    a = [r for r in new if r['date'][:7] == m]; print('  %s %3d %3d %3d %3d' % (m, len(a), sum(pct(r) >= 70 for r in a), sum(pct(r) >= 80 for r in a), sum(pct(r) >= 90 for r in a)))
 tot = ok = kd = pl = 0; weak = []
 for r in hi:
     n, o, k, p = score(r); tot += n; ok += o; kd += k; pl += p
