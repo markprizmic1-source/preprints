@@ -1,0 +1,11 @@
+S=[('x','#'),('okkianskomu','???????komu'),('x','#'),('ot','ot'),('x','#'),('okipcka','skipeka'),
+('snemxan','*'),('peredona','peredana'),('stenagrafixkcokaio','stenograficheskaia'),('xapiska','zapiska'),
+('doklado','doklada'),('tov','tov'),('e','#'),('tcnino','*'),('x','#'),('odelonnogo','sdelannogo'),('im','im'),('v','v'),('x','#'),('cik','cik'),('x','#'),('t','?'),
+('otnositelgmo','otnositelqno'),('kakogoto','kakogoto'),('ameoikandkogo','amerikanskogo'),('dogovora','dogovora'),('v','v'),('x','#'),('sibirr','sibiri'),('x','#'),
+('otop','stop'),('tov','tov'),('x','#'),('ekiekeriiu','chicherinu'),('x','#'),('ot','ot'),('x','#'),('siipeka','skipeka'),('x','#'),
+('praneuzskaii','francuzskaia'),('komuniktka','komunistka'),('x','#'),('dc','*'),('x','#'),('potgc','*'),('x','#'),('arcsaovana','arestovana'),('vo','vo'),('varskave','varshave'),('x','#'),
+('gde','gde'),('nakodttsia','nahoditsia'),('vuxaonciobikustaviiaistapeejidetoaineklenrkekkolovocvoe','*'),('komportii','kompartii'),('stop','stop'),
+('veopovngi','verhovnyi'),('kovet','sovet'),('posuekvl','poruchil'),('komtrslgmoi','kontrolqnoi'),('ksmissii','komissii'),('x','#'),('antanty','antanty'),('x','#'),
+('naoodiascoioia','nahodiasceisia'),('v','v'),('t','#'),('bextino','berline'),('x','#'),('veski','vesti'),('usiteenae','usilennoe'),('nablwaenic','nablwdenie'),
+('za','za'),('aetatelgnmstgw','deiatelqnostqw'),('russkip','russkih'),('komuniitov','komunistov'),('napoaiaseiksio','nahodiascihsia'),('u','#'),
+('t','v'),('yermaoii','germanii'),('r','#'),('i','i'),('soobscatg','soobscatq'),('o','o'),('nik','nih'),('toekkye','tochnye'),('nvedeniia','svedeniia')]

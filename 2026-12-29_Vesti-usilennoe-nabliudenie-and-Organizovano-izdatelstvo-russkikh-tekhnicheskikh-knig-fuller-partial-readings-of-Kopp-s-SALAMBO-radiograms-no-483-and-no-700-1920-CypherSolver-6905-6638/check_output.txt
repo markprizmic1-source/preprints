@@ -1,0 +1,10 @@
+== no. 483: 500 cells, 0 letter changes to the transcription
+reading: x ???????komu x ot x skipeka ??????? peredana stenograficheskaia zapiska doklada tov x ?????? x sdelannogo im v x cik x ? otnositelqno kakogoto amerikanskogo dogovora v x sibiri x stop tov x chicherinu x ot x skipeka x francuzskaia komunistka x ?? x ????? x arestovana vo varshave x gde nahoditsia ??????????????????????????????????????????????????????? kompartii stop verhovnyi sovet poruchil kontrolqnoi komissii x antanty x nahodiasceisia v x berline x vesti usilennoe nablwdenie za deiatelqnostqw russkih komunistov nahodiascihsia x v germanii x i soobscatq o nih tochnye svedeniia
+identified words 56 (as received 18, repaired 38); unread stretches 7 holding 87 letters (17.4% of cells)
+share if each unread stretch counted as one word: 88.9%; if unread letters counted at 6 per word: 79.4%
+control: key -5.1920, 1000 random orders mean -5.7596 sd 0.0404 max -5.6220, z = 14.1
+== no. 700: 595 cells, 14 letter changes to the transcription
+reading: vvidu groziascih oslojnenii ?????????????????????? nastoiatelqno proshu razreshitq vyezd ????????? dlia raboty v x ?????????? komitete ????????????????????? x berlinu ? x ?????? x beret s soboi podarki dlia x moskovskih x i x petrogradskih x detei stop proshu srochnogo otveta v neobhodimosti otvetitq x ????????????? x abzac pripiska dlia x lejave x mnoi organizovano izdatelqstvo russkih tehnicheskih knig ?? germanii x pristupleno ??????????? obzorov nauki i tehniki za poslednie gody i tehnicheskoi biblioteki dlia ??????????? organizovatq ?? vo sviazi s germanskimi uchenymi ?????? zaprosy prosby napravliatq na imia x ? koppa x predsedatelq nauchno tehnicheskogo otdela x x fedorovskii x
+identified words 68 (as received 23, repaired 45); unread stretches 13 holding 115 letters (19.3% of cells)
+share if each unread stretch counted as one word: 84.0%; if unread letters counted at 6 per word: 78.0%
+control: key -5.2026, 1000 random orders mean -5.8057 sd 0.0357 max -5.6939, z = 16.9

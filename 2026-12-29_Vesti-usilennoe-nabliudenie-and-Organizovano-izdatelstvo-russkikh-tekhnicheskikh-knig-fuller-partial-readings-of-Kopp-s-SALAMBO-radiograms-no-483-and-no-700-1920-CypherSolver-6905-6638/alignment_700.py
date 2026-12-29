@@ -1,0 +1,12 @@
+S=[('vvidu','vvidu'),('gooziaoiieo?lojnenii','groziascih oslojnenii'),('orahateoxueuselg?lqoex','*'),('uastoiatelzuo','nastoiatelqno'),
+('prosku','proshu'),('?azpeskitz','razreshitq'),('viezd','vyezd'),('uxrdsoivo','*'),('dlia','dlia'),('kabotx','raboty'),
+('v','v'),('x','#'),('uausenskou','*'),('kositete','komitete'),('sboeieereuxoalpdetomu','*'),('x','#'),('veslinu','berlinu'),('r','?'),('x','#'),('vevtiu','*'),('x','#'),
+('iereus','beret s'),('soboi','soboi'),('podavki','podarki'),('dlia','dlia'),('r','#'),('uookovskih','moskovskih'),('r','#'),('i','i'),('r','#'),
+('petrogoadskim','petrogradskih'),('v','#'),('deiei','detei'),('stop','stop'),('prookusvoihuogo','proshu srochnogo'),('otveta','otveta'),
+('vneoblodinosli','v neobhodimosti'),('otvetitz','otvetitq'),('x','#'),('uaoscauvrkosp','*'),('x','#'),('abzec','abzac'),('prisiska','pripiska'),
+('n?io','dlia'),('x','#'),('leuiue','lejave'),('x','#'),('muvi','mnoi'),('oogauizovd?o','organizovano'),('izdatelqstvo','izdatelqstvo'),('russkik','russkih'),('teka?iseskik','tehnicheskih'),('kuig','knig'),('os','??'),
+('gernanii','germanii'),('x','#'),('pu?otupleuo','pristupleno'),('kneibatamiu','*'),('obzom?v','obzorov'),('uauki','nauki'),('i','i'),('tehniki','tehniki'),('za','za'),
+('posledniegody','poslednie gody'),('i','i'),('tepuiekeskoi','tehnicheskoi'),('billiotuki','biblioteki'),('dlie','dlia'),('rato?pikslp','*'),
+('organixivauo','organizovatq'),('kv','*'),('vosviavis','vo sviazi s'),('yepmanskiiiuukeuymi','germanskimi uchenymi'),('otpose','*'),('zaprosy','zaprosy'),
+('prosbu','prosby'),('uatrabliasg','napravliatq'),('na','na'),('imia','imia'),('x','#'),('o','?'),('koppa','koppa'),('x','#'),('predsevat?lg','predsedatelq'),
+('nauxbuotlkuilseskogo','nauchno tehnicheskogo'),('ot?ela','otdela'),('x','#'),('u','#'),('fldorooskik','fedorovskii'),('x','#')]
