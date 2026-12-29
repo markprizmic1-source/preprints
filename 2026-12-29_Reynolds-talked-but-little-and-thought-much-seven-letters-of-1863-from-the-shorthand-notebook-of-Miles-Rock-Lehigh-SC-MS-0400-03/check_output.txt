@@ -1,0 +1,7 @@
+218 words 712 firm 669 tentative 32 unread 11 firm%=94 read%=98
+219 words 125 firm 122 tentative 3 unread 0 firm%=98 read%=100
+229 words 105 firm 103 tentative 2 unread 0 firm%=98 read%=100
+231 words 39 firm 39 tentative 0 unread 0 firm%=100 read%=100
+253 words 82 firm 79 tentative 2 unread 1 firm%=96 read%=99
+254 words 158 firm 155 tentative 3 unread 0 firm%=98 read%=100
+264 words 97 firm 94 tentative 2 unread 1 firm%=97 read%=99
