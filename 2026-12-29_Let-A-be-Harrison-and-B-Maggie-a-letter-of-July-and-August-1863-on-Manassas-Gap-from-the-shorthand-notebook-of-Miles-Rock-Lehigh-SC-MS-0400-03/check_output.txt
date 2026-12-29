@@ -1,0 +1,6 @@
+8421-005 1863-07-27 words 480 | firm 462 (alike 427 , settled 35 ) tentative 15 unread 3 | firm 96.2% firm+tentative 99.4%
+8421-006 1863-07-27 words 254 | firm 229 (alike 210 , settled 19 ) tentative 16 unread 9 | firm 90.2% firm+tentative 96.5%
+8421-006 1863-08-10 words 609 | firm 583 (alike 531 , settled 52 ) tentative 18 unread 8 | firm 95.7% firm+tentative 98.7%
+8421-007 1863-08-10 words 427 | firm 396 (alike 330 , settled 66 ) tentative 16 unread 15 | firm 92.7% firm+tentative 96.5%
+ALL words 1770 | firm 1670 (alike 1498 , settled 172 ) tentative 65 unread 35 | firm 94.4% firm+tentative 98.0%
+figure labels, not counted: 28
