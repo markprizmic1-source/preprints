@@ -1,0 +1,45 @@
+41737: groups 74 | digits 370 | units 123 | fill digits 1
+41737: different units 105
+41737: units used more than once: 17
+    217 [7, 24]
+    232 [8, 57]
+    998 [9, 58]
+    673 [13, 48, 62]
+    676 [19, 41]
+    807 [25, 40]
+    719 [27, 77]
+    223 [32, 47]
+    721 [42, 113]
+    431 [54, 63]
+    020 [72, 98]
+    395 [73, 99]
+    252 [81, 117]
+    743 [89, 116]
+    938 [91, 118]
+    097 [92, 119]
+    731 [94, 121]
+41737: repeated runs of two or more units
+    length 2 at 8 and 57 : 232 998
+    length 2 at 72 and 98 : 020 395
+    length 2 at 91 and 118 : 938 097
+Draft: words 36 | letters 262 | letters per unit 2.13
+Set: sheets 12 | units 1966 | different 504
+Other eleven: units 1843 | different 494
+   cut offset 0 : units of 41737 found elsewhere = 113 of 123
+   cut offset 1 : units of 41737 found elsewhere = 62 of 123
+   cut offset 2 : units of 41737 found elsewhere = 62 of 122
+   shuffled digits (2000): mean 60.6 sd 5.5 max 77; z = 9.5
+Coverage: 556 of 1843 units on the other eleven sheets (30.2%) have a value that occurs in 41737
+Firm values: unit, value, places in 41737, occurrences on the other eleven
+    405 wy [71] 6
+    020 sła [72, 98] 6
+    395 ć [73, 99] 5
+    749 prze [97] 5
+    913 do [74] 8
+    673 i [13, 48, 62] 6
+    232 szyfr [8, 57] 1
+    998 ow [9, 58] 6
+   pair 749 020 elsewhere in: 6261
+   pair 405 020 elsewhere in: none
+   pair 020 395 elsewhere in: none
+   pair 232 998 elsewhere in: none

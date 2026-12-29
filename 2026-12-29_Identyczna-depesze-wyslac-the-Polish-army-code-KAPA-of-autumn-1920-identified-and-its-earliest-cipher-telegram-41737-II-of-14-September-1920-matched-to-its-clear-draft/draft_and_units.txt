@@ -1,0 +1,24 @@
+# 41737/II, 14 Sep 1920, to the army commands. Clear draft: CAW I.301.8.647 part 1, PDF p. 34 (same register, "Szyfrowano 14.9.1920", Hughes). Read 29 Dec 2026.
+# Clear text (draft):
+Meldować natychmiast telegraficznie i szyfrowo datę i godzinę odbioru niniejszego szyfrogramu, nazwisko oficera deszyfrującego oraz ile czasu zajęło deszyfrowanie. Identyczną depeszę wysłać do podległych jednostek które otrzymały kod "KAPA". Przesłać jaknajprędzej wykaz dowództw posiadających kod "KAPA".
+# Units (cut in threes from the first digit; 370 digits = 123 units + 1 fill digit):
+  0  778 829 502 104 056 426 961 217 232 998
+ 10  349 430 626 673 079 630 196 314 796 676
+ 20  224 816 138 893 217 807 333 719 603 173
+ 30  177 462 223 284 629 305 672 939 318 393
+ 40  807 676 721 096 589 800 577 223 673 467
+ 50  725 203 671 045 431 918 806 232 998 531
+ 60  866 704 673 431 448 253 681 190 738 055
+ 70  375 405 020 395 913 504 894 719 377 344
+ 80  166 252 408 581 978 163 598 107 259 743
+ 90  342 938 097 206 731 015 142 749 020 395
+100  413 254 594 568 211 185 421 390 996 495
+110  001 599 080 721 323 444 743 252 938 097
+120  644 731 789
+# Firm values (each has two places or is pinned between firm neighbours):
+405 wy | 020 sła | 395 ć  (units 71-73 "wysłać", 97-99 "Przesłać"; 6261 also has 749 020)
+749 prze (unit 97) | 913 do (unit 74, the word right after "wysłać")
+673 i  (units 13 "i godzinę", 48 "i-le", 62 "I-dentyczną")
+232 998  szyfr + ow (units 8-9 "szyfrowo", 57-58 "deszyfrowanie")
+kod "KAPA" blocks: 89-94 = 743 342 938 097 206 731 and 116-121 = 743 252 938 097 644 731. Split between kod, quotes and KA/PA not settled; 342/252 and 206/644 look like alternative groups for the same item.
+# The rest of the alignment is not settled (several splits score alike).
