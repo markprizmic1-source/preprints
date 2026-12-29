@@ -1,0 +1,11 @@
+note 1 1871-09-29: 55 words, 54 decode exactly; letters 276/277 (99.6%)
+   decoded: Ja sei tudo. o Juca tem seguido os teus passos. illudiste-me; porem paciencia!... Precizo muito fallar-te; estou desgraçado, e so tu me poderas valler; peço-te portanto, que me escrevas pelo correio. onde moras e a que horas posso encontrar-te sem compromettimento teu. Nada receis porque sempre serei o mesmo. Risponda-me o mais breve possivel. adeus.
+   repaired: rispondame->respondame
+note 2 1871-10-05: 23 words, 23 decode exactly; letters 104/104 (100.0%)
+   decoded: em poder da emilia do C..... tens uma carta minha. Responde o mais breve que poderdes. Preciso muito fallar-te com urgencia. espero, sim?
+note 3 1872-03-10: 12 words, 12 decode exactly; letters 56/56 (100.0%)
+   decoded: Na cigunda feira preciso fallarte, esperame no lugar do costume. Do L...
+note 4 1876-03-18: 13 words, 6 decode exactly; letters 51/59 (86.4%)
+   decoded: querv vertj de psbsagem hbje au quatro e meca. qde saudades, anjo querido!
+   repaired: querv->quero, vertj->verte, psbsagem->passagem, hbje->hoje, au->as, meca->meia, qde->que
+total words 103
