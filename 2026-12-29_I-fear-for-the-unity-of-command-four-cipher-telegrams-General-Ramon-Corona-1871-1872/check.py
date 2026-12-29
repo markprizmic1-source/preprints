@@ -16,7 +16,7 @@ for b in open('data.txt',encoding='utf8').read().split('\n#T')[1:]:
     h,t=b.split('\n',1); f=[x.strip() for x in h.split('|')]; k=K[f[4]]; runs=[m.split() for m in re.findall(r'\[([^\]]+)\]',t)]
     r=R['T'+f[0]]; assert len(r)==len(runs); n=s=o=0; out=[]
     for g,x in zip(runs,r):
-        u=[k.get(c,'?') for c in g]; w=[A.get(y,y) for y in x.lower().replace(' ','')]; v=[y for z in u for y in z]
+        u=[k.get(c,'?').replace(' ','') for c in g]; w=[A.get(y,y) for y in x.lower().replace(' ','')]; v=[y for z in u for y in z]
         d=dist(v,w); n+=len(g); s+=d; o+=x.count("?"); out.append(f"   {''.join(u)}  ->  {x}"+(f"  ({d})" if d else ''))
     T[0]+=n; T[1]+=s; T[2]+=o
     print(f"T{f[0]}  key {f[4]}  signs {n}  slips {s}  not read {o}  exact from the key {100*(n-s-o)/n:.0f}%"); print('\n'.join(out))

@@ -1,15 +1,49 @@
-T1  key A  signs 267  slips 8  not read 7  exact from the key 94%
-   formansecion?dosb?belgasmontañaveinteartillerosdelundecimobatallondiscie?tosveinticincohombresdelveinticincodosientosochocaballeriacatorseocentaicuatrocaballosen?hayochentainfantesdelsemimoen?doscientorveintesielgeneralcorella  ->  forman seccion ? dos b ? belgas montaña veinte artilleros del undecimo batallon doscientos veinticinco hombres del veinticinco doscientos ocho caballeria catorce ochenta i cuatro caballos en ? hay ochenta infantes del setimo en ? doscientos veinte si el general corella  (8)
-   ?temo  ->  ? temo
+T1  key G  signs 117  slips 7  not read 0  exact from the key 94%
+   elgralparrapideeogdenesparaatacarlaatesqueavanclsobresinaoacombinadaconladelfilusteronortonquedesembarcaraporelfuerte  ->  el gral parra pide ordenes para atacarla antes que avance sobre sinaloa combinada con la del filibustero norton que desembarcara por el fuerte  (7)
+T2  key A  signs 85  slips 3  not read 0  exact from the key 96%
+   o  ->  o
+   estallopronunciamiento  ->  estallo pronunciamiento
+   guaymas  ->  guaymas
+   infanteria  ->  infanteria
+   duodecimobatallonencabesado  ->  duodecimo batallon encabezado  (1)
+   pueblo  ->  pueblo
+   presidensia  ->  presidencia  (1)
+   porfiriodiazmarando  ->  porfirio diaz matando  (1)
+   herido  ->  herido
+   oficialesprisionerosderechosmaritimos  ->  oficiales prisioneros derechos maritimos
+   buque  ->  buque
+   sedicion  ->  sedicion
+   derechosmaritimos  ->  derechos maritimos
+T3  key A  signs 267  slips 8  not read 2  exact from the key 96%
+   formansecionneridosb?belgasmontañaveinteartillerosdelundecimobatallondisciextosveinticincohombresdelveinticincodosientosochocaballeriacatorseocentaicuatrocaballosenaguascalienteshayochentainfantesdelsemimoenzacatecasdoscientorveintesielgeneralcorella  ->  forman seccion neri dos b ? belgas montaña veinte artilleros del undecimo batallon doscientos veinticinco hombres del veinticinco doscientos ocho caballeria catorce ochenta i cuatro caballos en aguascalientes hay ochenta infantes del setimo en zacatecas doscientos veinte si el general corella  (8)
+   zacatecastemo  ->  zacatecas temo
    unidad  ->  unidad
    mando  ->  mando
    yo  ->  yo
    personalmente  ->  personalmente
-   ?  ->  ?
+   neri  ->  neri
    general  ->  general
    ?  ->  ?
    corella  ->  corella
-T2  key S  signs 169  slips 5  not read 0  exact from the key 97%
+T4  key A  signs 161  slips 3  not read 0  exact from the key 98%
+   conatosrevolucion  ->  conatos revolucion
+   enemigos  ->  enemigos
+   agentesrevolucionarios  ->  agentes revolucionarios
+   datosoficiales  ->  datos oficiales
+   juzgadodedistritopuedoaprenderlosusandofacultadesextraordinaarias  ->  juzgado de distrito puedo aprenderlos usando facultades extraordinarias  (1)
+   tranquilidadserestableceria  ->  tranquilidad se restableceria
+   agentesrevolucionariosangelmartinezleonidestorres  ->  agentes revolucionarios angel martinez leonides torres
+   sabaslomeli  ->  sabas lomeli
+   gobernador  ->  gobernador
+   jaliscoporporfiriodiaz  ->  jalisco por porfirio diaz
+   equipaje  ->  equipaje
+   nosalgadeesasilleeaaacaloaprendo  ->  no salga de esa si llega aca lo aprendo  (2)
+T5  key A  signs 36  slips 2  not read 0  exact from the key 94%
+   p  ->  p
+   astorizaviscademanzanilly  ->  astoriza vista de manzanillo  (2)
+   sinaloa  ->  sinaloa
+   seallamadoa  ->  sea llamado a
+T6  key S  signs 169  slips 5  not read 0  exact from the key 97%
    todasu  ->  toda su
    garcya  ->  garcia  (1)
    labastida  ->  labastida
@@ -23,7 +57,7 @@ T2  key S  signs 169  slips 5  not read 0  exact from the key 97%
    gravepor  ->  grave por
    estehare  ->  este parte  (2)
    miparte  ->  mi parte
-T3  key S  signs 120  slips 2  not read 1  exact from the key 98%
+T7  key S  signs 120  slips 2  not read 1  exact from the key 98%
    xacoalcosorprendi  ->  xacoalcos sorprendi  (1)
    ?ficama  ->  ? ficama
    quiñones  ->  quiñones
@@ -40,9 +74,9 @@ T3  key S  signs 120  slips 2  not read 1  exact from the key 98%
    grave  ->  grave
    tenercaballeria  ->  tener caballeria
    batirlus  ->  batirlas  (1)
-T4  key S  signs 63  slips 3  not read 2  exact from the key 92%
+T8  key S  signs 63  slips 3  not read 2  exact from the key 92%
    personarfidedignasllegadasanocho  ->  personas fidedignas llegadas anoche  (2)
    amecasesabe  ->  ameca se sabe
    llegaronalli??  ->  llegaron alli ? ?
    dyatreinta  ->  dia treinta  (1)
-all: signs 619 | slips mended 18 | not read 10
+all: signs 1018 | slips mended 33 | not read 5

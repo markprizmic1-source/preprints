@@ -33,9 +33,9 @@ A	35	r	corona1871 (CypherSolver)
 A	36	s	corona1871 (CypherSolver)
 A	37	t	corona1871 (CypherSolver)
 A	41	y	corona1871 (CypherSolver)
-A	26	ll	confirmed by no. 1 (proposed with a question mark in corona1871)
-A	31	ñ	confirmed by no. 1 (proposed with a question mark in corona1871)
-A	38	v	confirmed by no. 1 (proposed with a question mark in corona1871)
+A	26	ll	confirmed by no. 3 (proposed with a question mark in corona1871)
+A	31	ñ	confirmed by no. 3 (proposed with a question mark in corona1871)
+A	38	v	confirmed by no. 3 (proposed with a question mark in corona1871)
 S	2	o	corona1873 (CypherSolver)
 S	3	i	corona1873 (CypherSolver)
 S	4	e	corona1873 (CypherSolver)
@@ -84,16 +84,62 @@ S	52	c	corona1873 (CypherSolver)
 S	53	c	corona1873 (CypherSolver)
 S	54	b	corona1873 (CypherSolver)
 S	55	b	corona1873 (CypherSolver)
-S	41	ll	ministry decipherment of nos. 2 and 3
-S	38	m	ministry decipherment of nos. 2 and 3
-S	18	x	ministry decipherment of nos. 2 and 3
-S	45	f	ministry decipherment of nos. 2 and 3
-S	51	ch	no. 4, by sense (anoche)
-S	81	caballeria	ministry decipherment of nos. 2 and 3 (word)
-S	86	parque	ministry decipherment of nos. 2 and 3 (word)
-S	98	prisionero	ministry decipherment of nos. 2 and 3 (word)
-S	131	lomeli	ministry decipherment of nos. 2 and 3 (word)
-S	241	zapotlan	ministry decipherment of nos. 2 and 3 (word)
-S	256	mejico	ministry decipherment of nos. 2 and 3 (word)
-S	300	cientos	ministry decipherment of nos. 2 and 3 (word)
-S	1	u	ministry decipherment of nos. 2 and 3
+S	41	ll	ministry decipherment of nos. 6 and 7
+S	38	m	ministry decipherment of nos. 6 and 7
+S	18	x	ministry decipherment of nos. 6 and 7
+S	45	f	ministry decipherment of nos. 6 and 7
+S	51	ch	no. 8, by sense (anoche)
+S	81	caballeria	ministry decipherment of nos. 6 and 7 (word)
+S	86	parque	ministry decipherment of nos. 6 and 7 (word)
+S	98	prisionero	ministry decipherment of nos. 6 and 7 (word)
+S	131	lomeli	ministry decipherment of nos. 6 and 7 (word)
+S	241	zapotlan	ministry decipherment of nos. 6 and 7 (word)
+S	256	mejico	ministry decipherment of nos. 6 and 7 (word)
+S	300	cientos	ministry decipherment of nos. 6 and 7 (word)
+S	1	u	ministry decipherment of nos. 6 and 7
+A	138	revolucion	p. 9 official translation of no. 4
+A	122	enemigos	p. 9 official translation of no. 4
+A	124	agentes revolucionarios	p. 9 official translation of no. 4
+A	53	juzgado de distrito	p. 9 official translation of no. 4
+A	87	leonides torres	p. 9 official translation of no. 4
+A	213	sabas lomeli	p. 9 official translation of no. 4
+A	55	gobernador	p. 9 official translation of no. 4
+A	195	jalisco	p. 9 official translation of no. 4
+A	74	porfirio diaz	p. 9 official translation of no. 4; also over the line in no. 2
+A	130	pronunciamiento	ministry decipherment of no. 2
+A	143	infanteria	ministry decipherment of no. 2
+A	152	herido	ministry decipherment of no. 2
+A	151	prisioneros	ministry decipherment of no. 2
+A	166	derechos maritimos	ministry decipherment of no. 2
+A	147	sedicion	ministry decipherment of no. 2
+A	257	le	ministry decipherment of no. 2
+A	204	sinaloa	ministry decipherment of no. 5
+A	42	z	ministry decipherment of no. 5; p. 9 for no. 4
+A	23	j	p. 9 official translation of no. 4
+A	40	x	p. 9 official translation of no. 4
+A	184	aguascalientes	INFERRED from the order of the states, not in any decipherment
+A	211	zacatecas	INFERRED from the order of the states, not in any decipherment
+G	12	e	garciaguerra1871 (CypherSolver)
+G	16	f	garciaguerra1871 (CypherSolver)
+G	18	a	garciaguerra1871 (CypherSolver)
+G	22	l	garciaguerra1871 (CypherSolver)
+G	24	p	garciaguerra1871 (CypherSolver)
+G	25	c	garciaguerra1871 (CypherSolver)
+G	32	d	garciaguerra1871 (CypherSolver)
+G	39	u	garciaguerra1871 (CypherSolver)
+G	45	g	garciaguerra1871 (CypherSolver)
+G	47	r	garciaguerra1871 (CypherSolver)
+G	53	ll	garciaguerra1871 (CypherSolver)
+G	55	t	garciaguerra1871 (CypherSolver)
+G	65	s	garciaguerra1871 (CypherSolver)
+G	72	o	garciaguerra1871 (CypherSolver)
+G	74	m	garciaguerra1871 (CypherSolver)
+G	76	b	garciaguerra1871 (CypherSolver)
+G	84	i	garciaguerra1871 (CypherSolver)
+G	88	q	garciaguerra1871 (CypherSolver)
+G	92	h	garciaguerra1871 (CypherSolver)
+G	95	n	garciaguerra1871 (CypherSolver)
+G	96	ñ	garciaguerra1871 (CypherSolver)
+G	93	v	no. 1, by sense (avance)
+G	98	n	no. 1, by sense (combinada); may be a slip for 95
+A	80	neri	INFERRED from the events (paper, 2.2), not in any decipherment

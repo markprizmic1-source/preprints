@@ -1,0 +1,23 @@
+tel.  key  signs  not read  slips  runs
+S1   R    297    11     38   22
+       MAYOR obst DICE culo  ->  MAYOR obstaculo  (1)
+      frhnterapersiguetaprisi  ->  frontera persigue y aprisi  (2)
+      nd  ->  nando  (3)
+      dlorgrSEacojenany DICE   ->  a los que SE acojen a {14} {25} DICE  (5)
+      aesinarALnicemci CONFERENCIA doph  ->  asesinar AL licenciado {12} {20}  (4)
+      lasaparpencia DIGA   ->  las apariencias {81}  (2)
+      estorvostu TODA gejero  ->  estorvos de TODA genero  (3)
+      DEpacmficacion  ->  DE pacificacion  (1)
+      enpugn{282}NOgo AHORA cmosegsirasi  ->  en pugna y NO podemos seguir asi  (7)
+      LAautorisacionpara QUE yoLOqugteDEgobernadory COMANDANTE militar  ->  LA autorizacion para QUE yo LO quite DE gobernador y COMANDANTE militar  (2)
+      {35}{35}  ->  COAHUILA  (2)
+      estabmecer  ->  establecer  (1)
+      lapazenldfrontera  ->  la paz en la frontera  (1)
+      ES ENEMIGO  DEL actuam GOBIERNO   ->  ES ENEMIGO DEL actual GOBIERNO  (1)
+       ESTADO ES LOGRADO ireconsiliableo{4}  ->  ESTADO ES SU ireconsiliable ENEMIGO  (3)
+S2   C     83     0      9   7
+      recbbiraguerrasus  ->  recibira guerra sus  (1)
+      estr{25}ño  ->  estraño  (1)
+      {25}escontosusrel{25}ciones  ->  descontentos sus relaciones  (6)
+      coperar  ->  cooperar  (1)
+all: signs 380 | not read 11 | slips mended 47
