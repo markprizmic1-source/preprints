@@ -5,7 +5,7 @@ unit	value	tier	telegram	evidence
 8884	:	P	9234 9250	top-60 Batch 11: 6734, 6848, 6793, 6740, 6431
 5210	)	P	9234	top-60 Batch 8: always closes 5592 "(" in 6400, 6432, 7162, 6743
 1475	wziąć	X	9237 9250	agp1p7, CypherSolver research/kodst1920_key_proposals_2026-12
-1704	żąda	X	9235	agp1p7, same
+1704	proponowa	P	9235	version 2: 9235 "y za [] n przez"; 9460 "j i [] ł termin"; 9463 "bolszewicy za [] li w"; 9381 "e ; [] ne przez"; version 1: żąda
 2015	nawiązan	X	9250	agp1p7, same
 2215	ch	K	9237	key grade C, fits every use (top-60 Batch 10)
 3122	·	K	9250	key grade C (generic ending), fits
@@ -20,22 +20,22 @@ unit	value	tier	telegram	evidence
 7172	wspólnie	P	9250	9250 zdobyliśmy wspólnie z niemi Dźwińsk; OCR 9257 pp.107,110 wspólnie z Łotyszami zajęliśmy linję; 7057 rokowania wspólnie z Polską
 9585	ęły	P	9237	6837 rozpocz-ęły się; 9237 wzi-ęły
 0498	koalic (cut ^6)	P	9234	9234 wojska koalic-yjne; 6426 koalic-yjnej na Śląsku; OCR 9272 władze koalic-yjne plebiscytowe
-8533	rotmistrz	P	9234	9234 porucznika lub rotmistrz-a; 6550 dowódca eskadry rotmistrz Ga..; 6403 z rotmistrz-em; 6389 rotmistrz-owi
+8533	podporucznik	P	9234	version 2: 9234 "a lub [] a .."; 9377 "dat ek [] a bo"; 9268 "r generał [] - depesz"; 9286 "[] si kor"; version 1: rotmistrz
 1845	ść	P	9237	6575 przej-ść Dniestr; 9237 do-nie-ść (second unit for ść)
 5743	pogłos	P	9234	9234 Są tu pogłos-ki o; 6307 naj[nowsze] pogłos(ki) o zamiarach polskich
 9823	Irkuck	S	9235 9237	9237 generała Janina w Irkuck-u; 9235 misja .. do Irkuck(a); Janin was at Irkutsk in Jan 1920; two places in this batch, both natural
-7612	jan	C	9235 9237	9237 generała Jan-in(a); conflicts with 9235 zmian-<7612>-y
+7612	jan	P	9235 9237	version 2: 9235 "czy zmian [] y za"; 9237 "em generała [] in w"; 9463 "je al [] .. opuśc"; 9300 "bez zmian [] .."; 44113 ". w [] owie wziąć"
 5351	przybędzie (cut ^7 przybęd)	S	9234	9234 kiedy te wojska przybęd-ą; 6375 następca .. przybędzie
-3353	nadto	C	9235	9235 nadto donieść; 6476 nadto ataki nieprzyjaciela; OCR 9403 nadto bolszewicy atakują
+3353	nadto	P	9235	version 2: 9235 "y . [] do nie"; 9462 "zajmu jąc [] moż ej"; 9350 "urzęd amy [] protest energiczn"; sheet 95.1 "ę cie [] rokowania ^7"
 5008	woli	S	9237	9237 do nie-woli
-2241	telegraf	C	9235	9235 za-telegraf-ować; 6507 proszę telegraf-ować jaką drogą; komunik- also fits
-4065	kontakt|łączność (sense settled, word open)	P	9250	9250 nawiązania bezpośredniego <4065> z Łotyszami; 6465 konieczne nawiązanie <4065> przy pomocy kurjerów, zgodę władz łotewskich na .. <4065> i zawarcie; c6301 w <4065> z ..; OCR 9242 <4065> tych wojsk z ..; 7062 .. <4065> obu armji
+2241	telegraf	P	9235	version 2: 9235 "nie za [] ować czy"; 9263 ". proszę [] ować potwierdz"; 9392 "l y [] major a"; 7022 ". odpowiedź [] ować do"
+4065	łączność	P	9250	version 2: 9250 "pośredni ej [] z ło"; 9242 "utrzymani a [] tych wojsk"; 6297 "i rodzaj [] z Persj"; 8994 "nawiązan ia [] -? owej"; version 1: kontakt|łączność (sense settled, word open)
 8626	wyjech	P	9235	9235 misja .. wyjech-a(ła) do Irkucka; 6744 czy wyjech-a z Rygi do Moskwy; 6749 wyjech-o 3 kurjerów; 6566 poselstwo litewskie do Kowna wyjech(ało); 7019 z transportem jeńców; OCR 9265 Denikin wyjech(ał) do Konstantynopola
 9289	spokój	P	9250	9250 pozostała linja frontu - spokój; 6431 od Prypeci do Kijowa spokój; OCR 9244 (3 pp.) i 9400 na froncie bolszewickim naogół spokój
 0710	linj (cut ^5)	P	9250	9250 pozostała linj(a) frontu; 9250 na zachód od linji Grodno-Wilno-Dźwińsk; OCR 9247 (3 pp.) celem obrony linji Płoskirów-..; OCR 9384 linji Bug
 8490	włącz (cut ^5)	P	9236	9236 nie należy włącz-ać do onego frontu; 7037 mogą oni być włącz-eni do armji
 9091	litw (cut ^4)	P	9236	9236 ani Litw-in-ów; 6810 Litwa udziału nie będzie; OCR 9265 porozumienie Litw(y) z ..ami
-4681	^11 (length sign)	C	9236	9236 czechosłowa(c) + sign + ków = Czechosłowaków; 6289 and 6848 both follow unit 8263
+4681	^11	P	9236	version 2: 9236 "^3 czechosłowac [] kow ,"; 9461 "^4 Płoskirów? [] , pocz"; 9463 "na Płoskirów? [] , .."; 9435 "linji ofensyw [] y ."
 1186	ani (cut ^3)	S	9236	9236 ani Czechosłowaków, ani Litwinów
 0148	rzeka (rz.)	P	9250	OCR 9383 rz. Ryta, Uhrynów; OCR 9265 (3 pp.) rz. Siniucha; c6755 rz. Berezyna; c6793 rz. Siniucha; 9325 linja biegnie: rz. .. rz. ..; 9250 rz. Dubna
 3726	linj (cut ^5)	P	9250	OCR 9239 pp.29,30 obsadzić linj(ę) już wykreśloną; OCR 9255 linja: rz. .., Płoskirów; c6728 osiągnęły linj(ę), zajęliśmy linj(ę) rz.; 9250 zajęliśmy linj(ę): rz. Dubna
@@ -50,25 +50,25 @@ unit	value	tier	telegram	evidence
 2348	ano	P	9235	6425 <1989>-ano w Mińsku; 6420 ..^4-ano tylko informacje; 9235 generała Bar-ano-w-ski; a mission headed by Baranowski reached the Far East from Poland in Feb 1920 (Łódź, Acta Univ. Lodz. Folia Hist.)
 3045	ant(y)	S	9236	9236 wspólnego ant-y-bolszewickiego frontu (forced by the split)
 0593	pełn	S	9235	9235 w pełn-y-m skład-zie; c6582 z pełn-em ..
-5328	oma	C	9236	9236 przy oma-wi-an-iu (omawianiu); ustana- also fits
+5328	oma	S	9236	version 2: 9236 "przy [] wi an"; 38933 "e dość [] s um"
 0189	obsadz|okupow	S	9234	9234 będą ..-ać Śląsk
 9274	śląsk	P	9234	c6837 Na Śląsk-u ..y trwają. Komisja koalicyjna ..; 9234 jakie wojska koalicyjne będą ..ać Śląsk
 3258	komender|kier	S	9234	9234 nazwisko komender-ując-ego
-9195	targow	C	9235	9235 misja ..a Targow-skiego (Józef Targowski, Polish commissioner in Siberia)
-0959	krasno	C	9237	9237 od Krasno-jar-(s)ka
+9195	targow	S	9235	version 2: 9235 "komisarz a [] ski i"
+0959	krasno	P	9237	version 2: 9237 "ch od [] jar ka"; 9459 "m przez [] ar mi"; 6552 "moż liw [] ruch transport"; o9377 p.6 "Sochaczew .. [] .. tami"
 7926	otoczo	C	9237	9237 dywizję polską otoczo-n-ą
 3389	imie	P	9234	6395 kapitana [K]elly .. 7-go eskadry imie-nia Kościuszki; 9234 co do imie-nia i przydziału (rank itself uncertain: porucznika lub rotmistrza)
-6099	stacj	P	9237	7167 władze rumuńskie na stacj(i) granic(znej); 9237 na stacj(i) Ba-<1369>
+6099	stacji	P	9237	version 2: 9237 "ach na [] ba (station name)?"; 9457 "en ie [] Rad .."; 9372 "w kierunku [] or any"; 37524 "nie .. [] w gdańsk"; version 1: stacj
 8450	eszelon	C	9237	9237 w <digit> eszelon-ach (the 5th Division moved in 57 echelons)
 1369	(station name)	C	9237	9237 na stacji Ba-<1369> (Bazaicha? the surrender was at Klukvennaya)
 9009	wysz	P	9250	6363 starać się .. a wysz-ła ze strony Rumunji; 9250 linja: rz. Dubna – Wysz-ki (operation Zima: right column to the Dubna near Wyszki)
-6230	ry	P	9250	OCR 9240 p.32 (margin 118) czte-ry tysięcy; 9250 od Me-ry-za
+6230	rec	P	9250	version 2: 9250 "od me [] za do"; 9254 "– me [] z ,"; 9240 "cz te [] h ty"; o9383 p.90 ".. .. [] .. .."; version 1: ry
 4732	śmierci?	C	9234	9234 pogłoski o ..j <4732> i porucznika lub rotmistrza ..; 6395 <4732> kapitana [K]elly .. zwłoki po ekshumacji .. pochowano
-5772	(a digit; key: nr)	R	9237	key value nr (grade C) rejected: "z dnia [..]-go czerwca" (7032), "z [..] lipca" (6653), "na [..]0 tysięcy" (c6469): a single digit, not known which
+5772	17	P	9237	version 2: 9237 "ą w [] eszelon? ach"; 9460 ".. z [] 1 1"; 9462 "ki . [] / 11"; 36982 ". i [] -go dywizja"
 8509	·	K	9250	key grade C; fits here (generic ending after place names) and in the key's own places
 2267	·	K	9235 9250	key grade C; fits here (generic ending after Irkuck-) and in the key's own places
 3693	ować	K	9235	key grade C; fits here (za-[..] after a stem: zatelegrafować/zakomunikować) and in the key's own places
-9473	następując	K	9235	key grade C; fits here (następując-e) and in the key's own places
+9473	dotyczące	P	9235	version 2: 9235 "ie , [] ej wojsk"; 9388 "sił ta [] ^6 y"; 6289 "ru oile [] ^7 Wołyń"; 7163 "· szczegóły [] e form"; version 1: następując
 6993	los	K	9235	key grade C; fits here (los-y (dalsze losy)) and in the key's own places
 9667	m	K	9235	key grade C; fits here (pełn-y-m skład-zie) and in the key's own places
 3846	an	K	9236	key grade C; fits here (om-a-wi-an-iu) and in the key's own places
@@ -78,3 +78,15 @@ unit	value	tier	telegram	evidence
 1114	cie	K	9237	key grade C; fits here (rezulta(^7)-cie) and in the key's own places
 8230	natychmiast	K	9237	key grade C; fits here (natychmiast donieść) and in the key's own places
 3779	j	K	9234	key grade C; fits here (adjectival ending -j, as in sowieck-ie-j, łotewsk-ie-j) and in the key's own places
+9167	ki	P	9234	version 2: 9234 "a .. [] ( .."; 8988 "na nad? [] po ul"; 9296 "do wal [] z pol"; 9297 ".. ^6 [] i .."; version 1: i
+4705	komisarz	P	9235	version 2: 9235 "czy misja [] a targow"; 9462 "el .. [] a i"; 9464 "j woli [] a .."; 9468 "y m [] u podczas"
+5716	ej	P	9235 9250	version 2: 9250 "bez pośredni [] łączność z"; 9235 ", dotyczące [] wojsk polsk"; 8989 "linji demarkacyjn [] pas a"; 9295 "w r [] jon ie"; 9296 "uje prawdziw [] opinj ji"; version 1: e
+0915	ak	P	9250	version 2: 9250 "ska - [] icz n"; 9457 "pułkownik ryb [] postęp uje"; 9458 "pułkownik ryb [] złoż ył"; 9460 "a ryb [] a komunikacyj"
+0569	st.	P	9250	version 2: 9250 "ki - [] .. .."; 9458 ".. j [] Rad osz(czędn)"; 9459 "um radjo []" .."; 9265 "a - [] pyta ło"
+5548	cho	P	9250	version 2: 9250 "za do [] .. ^4"; 10719 "ę ti [] rec ka"; 38308 "rec , [] ze le"; 6834 "ani ^3 [] wa ci"
+2162	Niemen	P	9250	version 2: 9250 "i wzdłuż [] · ,"; 44064 "s my [] pod h"; 6291 "sk po [] . na"
+6879	Sejny	P	9250	version 2: 9250 "wschód od [] · i"; 9314 "liś my [] - kop?"; 9254 "wschód od [] ^4 do"; 46780 "wicz w [] · ."
+6422	Suwałk	P	9250	version 2: 9250 "północ od [] ·"; 9294 "August(ów) - [] , delegacja"; 9295 "na linji [] - August(ów)"; 9296 "ą w [] ^5 .."
+9739	stwo	P	9234	version 2: 9234 ".. .. [] lub .."; 9363 "za zastęp [] i proszę"; 9372 "piecz en [] miast(o) a"; o9372 p.26 "piecz .. [] miast(o) a"
+7540	lub	P	9234	version 2: 9234 ".. stwo [] .. ^7"; 6569 "fo wa [] saw inko.."; sheet p47.0 "27 . [] w raz"; 6651 "w skie [] inne rosyjsk"
+8770	ły	P	9235	version 2: 9235 ", zosta [] przyjęt e"; 9299 "nasze zdoby [] kry st"; 9303 "cha zosta [] przerw- n"; 9314 "mo ciąg [] ch zapewn"; version 1: ną

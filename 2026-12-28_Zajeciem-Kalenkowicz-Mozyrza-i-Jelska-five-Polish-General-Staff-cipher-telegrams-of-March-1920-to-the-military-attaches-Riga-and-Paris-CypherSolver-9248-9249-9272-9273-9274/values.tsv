@@ -16,7 +16,6 @@ unit	value	tier	evidence
 1225	dz	P	o9392 zga-dz-a się; o9278 cho-dz-ą
 1280	ron	S	ob-ron-y
 1475	wziąć	A	CypherSolver PR 3597, new row
-1575	ewaku(acja)	P	6565, 7023; here ewaku-je
 1588	wer ^3	S	Sir To-wer (Sir Reginald Tower, Danzig)
 1680	przeznaczenie ^5	P	6651 z jakiem przeznaczenie-m; here przez
 1688	ukraina	P	6660, 7018 na Ukrainę; 6659 niepowodzenia ukrain-
@@ -144,7 +143,6 @@ unit	value	tier	evidence
 9202	aby	P	6363 starać się, aby; 7160
 9228	polesi(e) ^5	S	key C none; 6809 na odcinku poles-kim; same formula as 10189 pole-sk
 9274	śląsk	P	6837 na Śląsku rozruchy trwają. Komisja koalicyjna
-9279	landzk	S	z delegacją fin-landzk-
 9289	spokój	P	6431 od Prypeci do Kijowa spokój; 6574 w centrum spokój; o9395
 9318	jął	P	6690 ob-jął dowództwo, ob-jął Frunze; o9362 że ob-jął-em szefostwo sztabu
 9351	piln	A	CypherSolver PR 3597, confirmation of a grade C entry
@@ -160,3 +158,29 @@ unit	value	tier	evidence
 9869	go	A	CypherSolver PR 3597, confirmation of a grade C entry
 9930	kas	S	generał La-tu-kas (Liatukas, Lithuanian commander-in-chief to Feb 1920)
 9941	ro	S	Staw-ro-pol
+2074	własna	W	version 2: 10719 "[] kontr… ^5"; 9459 "8 dywizj [] .. zosta"; 6809 "m wzmożon [] akcja wypad"; 6289 "j na [] ^5 ośc"
+8770	ły	W	version 2: 10112 "ich strze(g) ^5 [] .. i"; 9299 "nasze zdoby [] kry st"; 9303 "cha zosta [] przerw- n"; 9314 "mo ciąg [] ch zapewn"; version 1: ną
+8884	:	W	version 2: 9157 "enie ) [] na front"; 8988 ". obecnie [] w kamieniec"; 9297 "na południu [] pomyśln e"; 9298 "z wojskowych [] 1 generał"
+7092	.	W	version 2: 10189 "n ską [] delegacja ło"; 8989 "bolszewik ów [] komunikat ^7"; 9297 "ny m [] do naczdow"; 9298 "[] oczekiwa(ne) ^5"
+0780	ul	W	version 2: 10719 ", in [] a"; 8988 "ki po [] kow icz"; 9460 "ka s [] ży n"; 9381 "do .. [] a -"
+9870	oddziały	W	version 2: 9157 "i przez [] es e"; 10189 "ki na [] es e"; 40718 "duż e [] bolszewick ie"
+7959	wojnę	W	version 2: 9157 ".. ł [] gruz ji"; 9464 "ro i [] prowadz .."; 9465 "wy w [] z żel"; 9408 "^7 uje [] lud ow"
+5552	starokonstantynów	W	version 2: 9157 "płoskirów - [] , własne"; 9458 "ów , [] dost .."; 9459 "ni .. [] · i"; 9460 "ce ; [] ; h"
+5968	latyczów	W	version 2: 9157 "wa - [] - de"; 9460 "dniu tym [] i okolic"; 9461 "Chmielnik - [] , dokład"; 44131 "bar - [] - starokonstantynów"
+7223	be	W	version 2: 9157 "nia - [] .. .."; 9381 "- no [] l -"; sheet p51.0 "- be [] chy ."; sheet p53.0 "- be [] .. ."
+4968	23	W	version 2: 9157 ".. . [] -go lutego"; 8988 ". nr [] 26 /"; 8989 "94? -go [] z dnia"; 9457 "nr 51 [] 0 /"
+8906	·	W	version 2: 9157 "w warszaw [] rokowania z"; 9986 "i ukraina [] , .."; 8986 "w .. [] wysłan dotychczas"; 9460 "z naczdow [] , co"; 9461 ".. wiln [] . wycofa(ć)"
+8101	·	W	version 2: 9157 "w rosj [] . mog"; 9986 "w warszaw [] w najbliż"; 8975 "w moskw [] przez misj"; 8979 "do Lwów [] .. jąc"; 8989 "3 grudnia [] roz pocz"
+3122	·	W	version 2: 9986 "z rumunj [] , finland"; 10189 "na syberja [] generała bar"; 9296 "y litw [] przez bolszewik"; 9457 "w kown [] .. oświadcz"; 9460 "ego grudnia [] w który"
+2064	·	W	version 2: 9986 ", finland [] , ło"; 8986 "ie wiln [] . komisja"; 9296 "z bolszewicy [] . me"; 9297 "do naczdow [] używać spe"
+9758	ewakuacj	W	version 2: 9986 "i cz [] ^3 n"; 9457 "zosta ło [] ^5 owa"; 9460 "konieczn ośc [] ^5 owa"; 9463 "granic(ę) . [] odby ła"
+4468	ły	W	version 2: 10189 ".. ^7 [] do kontratak"; 9350 "ka zal [] naszej jeźdz"; 9354 "zię l [] .. jeńc"; 6742 "obsadzi ^8 [] nowe granic"
+1671	fi	W	version 2: 10189 "delegac ją [] n ską"; 27375 "pe r [] d ia"; 9446 "la ni [] ci um"; 37524 ". 19 [] r m"
+9242	6	W	version 2: 10189 "a dzisiaj [] -go marca"; 9296 "[] ) polsc"; 9457 "obecnie : [] -go armja"; 9458 "prośb y [] . dywizj"
+0972	syberyjsk	W	version 2: 10189 "dywizj i [] iej pod"; 9377 ".. .. [] .. ż"; 6580 "legjon ów [] ich są"; 6835 "sprawa ch [] i ch"
+8921	cha	W	version 2: 10189 "się na [] ·"; 9371 "ka fo [] zawart e"; 9420 "zan ie [] ć akcj"; o9405 p.111 "cie nieprzyjaciel [] ją zawiadamiam?"
+2624	·	W	version 2: 10189 "na cha []"; 9296 ". Pol [] w stosunk"; 9457 "pułkownik r [] roz pocz"; 9465 "na żel [] pomyśln a"
+9522	wypowiedzia	W	version 2: 9157 "Denikin []-ł wojnę Gruzji"; 9464 "rząd Wrangla nie []-ł się ani razu w sprawach żywotnych"
+3086	wykaz	W	version 2: 9157 "przesłać [] sił wojskowych polskich"; 8986 "komunikuje się [] internowanych"
+9279	ską	W	version 2: 8983 "sprowokować pol[] interwencję"; 9462 "ukraiń[]"; 10189 "z delegacją fiń[]"; version 1: landzk
+1575	kierunek	W	version 2: 10189 "[]^5-je się na Cha·"; 9382 "[]^5-jąc się do granicy"; 7023 "2-go dywizji i [] przerzucenia"; 6565 "oraz [] ..^5-portów"; version 1: ewaku(acja)

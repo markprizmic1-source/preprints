@@ -3,65 +3,65 @@ Kod St I, six telegrams: recount at /home/claude/cs/targets/kodst1920
 == 8975 (part 2, PDF 81, to Militpologne, Reval, 15 Dec 1920)
    fit.py: order 6081759342 = stated, margin 37.0, 54.3 above best shuffle: passes the acceptance rule
    key A/B hits: real order 21; 2000 random orders max 15, reaching real 0
-   units 35: key 21 (60.0%), +others 30 (85.7%), +new = read 30 (85.7%); conjecture 0, open 5
-   words 20: read 15 (75.0%), from the key alone 10
-   prosi się powiad+om+ić czy <..>+an+a jest pomoc amunicj+<..> <..> <..> w moskw+· przez misj+ę estonja+^5+ską względn+ie wsk+anie po+czyn+o+<..>+ch staran ską
+   units 35: key 21 (60.0%), +others 31 (88.6%), +new = read 31 (88.6%); conjecture 0, open 4
+   words 20: read 16 (80.0%), from the key alone 10
+   prosi się powiad+om+ić czy <..>+an+a jest pomoc amunicj+<..> urzęd <..> w moskw+· przez misj+ę estonja+^5+ską względn+ie wsk+anie po+czyn+o+<..>+ch staran ską
 
 == 8979 (part 2, PDF 86, to D.O.Gen. Lwów, 28 Dec 1920)
    fit.py: order 5198260437 = stated, margin 102.4, 151.6 above best shuffle: passes the acceptance rule
    key A/B hits: real order 46; 2000 random orders max 22, reaching real 0
-   units 67: key 46 (68.7%), +others 57 (85.1%), +new = read 59 (88.1%); conjecture 0, open 8
-   words 34: read 26 (76.5%), from the key alone 15
-   należy natychmiast <..>+ać rumuńsk+iego oficer+a mar+ga+ni który <..>+^5+nie <..> <..> duż+ą s+um+ę i przeszkód+^6+ed+ł pod+<..>+em na stron+ę pol+ską . w raz+ie za+areszt+owa+nia od+staw+ić do Warszaw+· <..>+jąc naczdow . o poczyni+ony+ch krok+ach <..>+^4+e <..> oddział+owi 2 naczdow
+   units 67: key 46 (68.7%), +others 60 (89.6%), +new = read 62 (92.5%); conjecture 0, open 5
+   words 34: read 29 (85.3%), from the key alone 15
+   należy natychmiast <..>+ać rumuńsk+iego oficer+a mar+ga+ni który <..>+^5+nie wierz ył duż+ą s+um+ę i przeszkód+^6+ed+ł pod+Śniatyn+em na stron+ę pol+ską . w raz+ie za+areszt+owa+nia od+staw+ić do Lwów+· <..>+jąc naczdow . o poczyni+ony+ch krok+ach <..>+^4+e <..> oddział+owi 2 naczdow
 
 == 8983 (part 2, PDF 97, to D.O.G. Pomorze, 7 Dec 1920)
    fit.py: order 0813495267 = stated, margin 188.5, 263.1 above best shuffle: passes the acceptance rule
    key A/B hits: real order 68; 2000 random orders max 29, reaching real 0
-   units 115: key 68 (59.1%), +others 96 (83.5%), +new = read 98 (85.2%); conjecture 1, open 16
-   words 62: read 47 (75.8%), from the key alone 29
-   według <..>+ch inform+ji otrzyman+^8+ych ze źródł+^4+eł polsk+ich <..>+e <..>+y niemieck+e w gdańsk+u przygotow+ują w najbliż+szy+m czas+ie zbro+j+n rozruch+y w celu za+entry beginning szko-, not szk-+ze+nia interes+om polsk . ruch ma wybuch+<..> na tle <..>+^3+<..>+y i <..>+en+<..>+yjny+ch a <..> cel je+go byłby sprowadz+^5+ok+ować <..>+landzk interwen+cję, cje zbro+j+n+ą . komunikat+^7+ując dla wiadomości i zaznacz+ając że interwen+<..> zbro+j+n z naszej stron+y nie jest przewidyw+an+ą <..> by <..> <..> <..> <..>+ła do <..>+^4+jad
+   units 115: key 68 (59.1%), +others 97 (84.3%), +new = read 101 (87.8%); conjecture 1, open 13
+   words 62: read 50 (80.6%), from the key alone 29
+   według <..>+ch inform+ji otrzyman+^8+ych ze źródł+^4+eł polsk+ich <..>+e <..>+y niemieck+e w gdańsk+u przygotow+ują w najbliż+szy+m czas+ie zbro+j+n rozruch+y w celu za+entry beginning szko-, not szk-+ze+nia interes+om polsk . ruch ma wybuch+nąć na tle <..>+^3+<..>+y i <..>+en+<..>+yjny+ch a <..> cel je+go byłby sprowadz+^5+ok+ować Pol+ską interwen+cję, cje zbro+j+n+ą . komunikat+^7+ując dla wiadomości i zaznacz+ając że interwen+<..> zbro+j+n z naszej stron+y nie jest przewidyw+an+ą <..> by <..> <..> <..> <..>+ła do tego+^4+jad
 
 == 8986 (part 2, PDF 67, to Matuszewski, Riga, 17 Dec 1920)
    fit.py: order 9073185246 = stated, margin 219.6, 339.2 above best shuffle: passes the acceptance rule
    key A/B hits: real order 94; 2000 random orders max 34, reaching real 0
-   units 137: key 94 (68.6%), +others 110 (80.3%), +new = read 115 (83.9%); conjecture 4, open 18
-   words 73: read 53 (72.6%), from the key alone 38
-   na tam nr 27+<..>+-go 25 . <..>+<..>+je porozumienie litewsk+o - bolszewick+ie w spraw+ie wiln+· . komisja <..> <..> za+nie+pokoj+ona moż+liw+<..> bolszewick+iej interwen+c+i . delegacja litewsk+a w warszaw+· nie ma dostateczn+ych pełnomocnictw i zw+<..>+^4 . b+ir+ży+<..>+^3+a nie przyjechał . porozumienie polsk+^5+o+litew+skie <..>+ton+e . komunik+^7+uje się <..> intern+owa+ny+ch <..>+j armj ba+łach+owi+cz+^3 : razem / ogółem <..> intern+owa+n+ch <..> <..> 2 oficerów i 57 <..> żołnierz+y <..> do oboz+u w <..>+· wysłan dotychczas <..>+4 oficer+ów i <..>+<..> żołnierz+y ; (separator) <..> pozosta+ła zaś w oboz+ie w <..>+in+cu
+   units 137: key 94 (68.6%), +others 114 (83.2%), +new = read 124 (90.5%); conjecture 3, open 10
+   words 71: read 59 (83.1%), from the key alone 38
+   na tam nr 27+<..>+-go 25 . <..>+istnie+je porozumienie litewsk+o - bolszewick+ie w spraw+ie wiln+· . komisja Lig narod za+nie+pokoj+ona moż+liw+ością bolszewick+iej interwen+c+i . delegacja litewsk+a w warszaw+· nie ma dostateczn+ych pełnomocnictw i zw+<..>+^4 . b+ir+ży+<..>+^3+a nie przyjechał . porozumienie polsk+^5+o+litew+skie mało+możliw+e . komunik+^7+uje się wykaz intern+owa+ny+ch <..>+j armj ba+łach+owi+cz+^3 : razem / ogółem <..> intern+owa+n+ch : <..> 2 oficerów i 57 <..> żołnierz+y ; do oboz+u w <..>+· wysłan dotychczas <..>+4 oficer+ów i <..>+<..> żołnierz+y ; (separator) <..> pozosta+ła zaś w oboz+ie w Łun+in+cu
 
 == 8988a (part 2, PDF 69, to Matuszewski, Riga, 15 Dec 1920)
    fit.py: order 9467013825 = stated, margin 195.0, 298.4 above best shuffle: passes the acceptance rule
    key A/B hits: real order 79; 2000 random orders max 28, reaching real 0
-   units 105: key 79 (75.2%), +others 94 (89.5%), +new = read 97 (92.4%); conjecture 2, open 6
-   words 49: read 41 (83.7%), from the key alone 26
-   na tam+. nr 23+26+/+<..> . 1 ) <..> <..> zwróc+ił <..> się oficer+^4+ja+l+nie do rządu kow+ie+n+ski z zapytan+iem jak za+<..>+^4+uje na piln+e wystąpi+en+ie bolszewik+ów który+^4+e u+nie+moż+liw+ił+oby przeprowadz+en+ie plebiscyt+u w wiln+· . ze źródł+a francusk+iego <..>+y wiadomości że lit+wi+ni koncentruj+ą wojsk celem nie+spo+dzia+neg+o napadu na żel+i+go+w+ski do czego <..>+ją pierwsz+ego <..>+u . f+e+r+ita+s+ło
+   units 105: key 79 (75.2%), +others 94 (89.5%), +new = read 98 (93.3%); conjecture 1, open 6
+   words 49: read 42 (85.7%), from the key alone 26
+   na tam+. nr 23+26+/+32 . 1 ) <..> <..> zwróc+ił <..> się oficer+^4+ja+l+nie do rządu kow+ie+n+ski z zapytan+iem jak za+<..>+^4+uje na piln+e wystąpi+en+ie bolszewik+ów który+^4+e u+nie+moż+liw+ił+oby przeprowadz+en+ie plebiscyt+u w wiln+· . ze źródł+a francusk+iego <..>+y wiadomości że lit+wi+ni koncentruj+ą wojsk celem nie+spo+dzia+neg+o napadu na żel+i+go+w+ski do czego <..>+ją pierwsz+ego <..>+u . f+e+r+ita+s+ło
 
 == 8988b (part 2, PDF 69, to Matuszewski, Riga, 15 Dec 1920)
    fit.py: order 8720945613 = stated, margin 224.7, 410.8 above best shuffle: passes the acceptance rule
    key A/B hits: real order 109; 2000 random orders max 37, reaching real 0
-   units 157: key 109 (69.4%), +others 136 (86.6%), +new = read 142 (90.4%); conjecture 2, open 13
-   words 85: read 71 (83.5%), from the key alone 46
-   2 ) według inform+i z różn+ych źródł+^4+eł dow. frontu południowo-zachodni+ego entry beginning wyda-+^4+ło rozkaz s+koncentrow+an+ia przeważając+ch sił na granic+y rumuńsk+iej . dotychczas obsadz+ono ważn+iej+szef+^3 węzł+y kolej+owe i stacj+e <..> czech+^3 co+wsk+<..>+oby na przygotowan+ie koncentrac+i . obecnie : w kamieniec+· grupa besarab+^7+ska , w ryb+<..> <..> . <..>+a brygad+^6 <..> , w tera+pol siln+e oddziały lokaln+e – (separator, dash/colon) w ode+sie 14 dywizja strzelc+ów i lokaln+e oddziały do <..>+· ode+s+<..>+ła podobno <..> dywizja strzelc+ów – (separator, dash/colon) do r+ej+on+u <..> <..> <..> przybyc+cał(y) (^3) 1+2 armja . <..> rezerw+ą front+u rumuńsk+ie+go może być 1 armja konn+a kto+ra przybył+a do <..>+i+za+<..>+gra+d+u . p+lu+v+ia
+   units 157: key 109 (69.4%), +others 137 (87.3%), +new = read 144 (91.7%); conjecture 1, open 12
+   words 85: read 72 (84.7%), from the key alone 46
+   2 ) według inform+i z różn+ych źródł+^4+eł dow. frontu południowo-zachodni+ego entry beginning wyda-+^4+ło rozkaz s+koncentrow+an+ia przeważając+ch sił na granic+y rumuńsk+iej . dotychczas obsadz+ono ważn+iej+szef+^3 węzł+y kolej+owe i stacj+e <..> czech+^3 co+wsk+ywał+oby na przygotowan+ie koncentrac+i . obecnie : w kamieniec+· grupa besarab+^7+ska , w ryb+<..> <..> . <..>+a brygad+^6 <..> , w tera+pol siln+e oddziały lokaln+e – (separator, dash/colon) w ode+sie 14 dywizja strzelc+ów i lokaln+e oddziały do <..>+· ode+s+<..>+ła podobno <..> dywizja strzelc+ów – (separator, dash/colon) do r+ej+on+u <..> <..> <..> przybyc+cał(y) (^3) 1+2 armja . <..> rezerw+ą front+u rumuńsk+ie+go może być 1 armja konn+a kto+ra przybył+a do el+i+za+<..>+gra+d+u . p+lu+v+ia
 
 == 8988c (part 2, PDF 69, to Matuszewski, Riga, 15 Dec 1920)
    fit.py: order 0645928731 = stated, margin 138.0, 233.5 above best shuffle: passes the acceptance rule
    key A/B hits: real order 70; 2000 random orders max 27, reaching real 0
-   units 107: key 70 (65.4%), +others 86 (80.4%), +new = read 88 (82.2%); conjecture 3, open 16
-   words 61: read 44 (72.1%), from the key alone 30
-   3 ) odcinku 11 dywizj dnia 13 bolszewicy osiągnęli linj+ę pas+a neutraln+go oraz granic+ę państwa polsk+<..>+li na <..>+i po+ul+kow+icz+i <..>+li czem+^3 10 kilometr+ów na <..> od <..>+c+ka <..>+jąc je <..> , następnie zaję+li <..>+^4+<..>+<..>+o <..> 12 kilometr+ów na wschód od k+<..>+ka , obsadz+<..>+ją 2 <..>+mi i 2 karabin+ami maszyn , mińsk+<..>+e . na miejsce+m ło+dzia+no w sam+<..>+k+le <..> gdyż odpowiedni <..>+szy od <..>+y+na . czy zgo+da
+   units 107: key 69 (64.5%), +others 87 (81.3%), +new = read 91 (85.0%); conjecture 1, open 15
+   words 61: read 46 (75.4%), from the key alone 30
+   3 ) odcinku 11 dywizj dnia 13 bolszewicy przekroczyli linj+ę pas+a neutraln+go oraz granic+ę państwa polsk+<..>+li na <..>+ki po+ul+kow+icz+i <..>+li czem+^3 10 kilometr+ów na wschód od Kle+c+ka <..>+jąc je <..> , następnie zaję+li <..>+^4+<..>+aw+o <..> 12 kilometr+ów na wschód od k+<..>+ka , obsadz+<..>+ją 2 <..>+mi i 2 karabin+ami maszyn , mińsk+<..>+e . na miejsce+m ło+dzia+no w sam+<..>+k+le <..> gdyż odpowiedni <..>+szy od <..>+y+na . czy zgo+da
 
 == 8989a (part 2, PDF 70, to Matuszewski, Riga, 2 Dec 1920)
    fit.py: order 4276130859 = stated, margin 274.7, 417.4 above best shuffle: passes the acceptance rule
    key A/B hits: real order 111; 2000 random orders max 38, reaching real 0
-   units 148: key 111 (75.0%), +others 137 (92.6%), +new = read 141 (95.3%); conjecture 2, open 5
-   words 80: read 73 (91.2%), from the key alone 53
-   na tam+. nr 26+<..>+-go+23 z dnia 29 bm . porusza+nie przez bolszewik+ów spraw+y przedłuż-+<..>+a termin+u trwani+a rozejmu wsk+uje na chęć przewodn+^5+lek+an+ia rokow+an . zgo+d+ę nasz+ą należy <..>+ać <..>+gwaranc ją, ja+militar+^7 (keep first 7 letters)+ne+mi oraz rektyfik+<..>+granic . <..> zaznacz+a się że zasadnicz+o zgadz się naczdow na 3 warunk staw+ia+ne przez pan+a , co się tycz+y pas+a neutraln+iego to naczdow z+rzeka się obsadz+en+ia tako+w+go przez straż pogranicz+n+ą , uważ (^4)+^4+ając że może to być wykorzy+^6+y+stan+e przez stron+ę przeciwn+ą celem <..>+en+ia na ten teren większe+j sił i wojsk , kont+z który+mi jest nie+po+żądan+y . f+emi+na
+   units 148: key 111 (75.0%), +others 138 (93.2%), +new = read 143 (96.6%); conjecture 2, open 3
+   words 80: read 75 (93.8%), from the key alone 53
+   na tam+. nr 26+<..>+-go+23 z dnia 29 bm . porusza+nie przez bolszewik+ów spraw+y przedłuż-+<..>+a termin+u trwani+a rozejmu wsk+uje na chęć przewodn+^5+lek+an+ia rokow+an . zgo+d+ę nasz+ą należy warunków+ać <..>+gwaranc ją, ja+militar+^7 (keep first 7 letters)+ne+mi oraz rektyfik+<..>+granic . <..> zaznacz+a się że zasadnicz+o zgadz się naczdow na 3 warunk staw+ia+ne przez pan+a , co się tycz+y pas+a neutraln+iego to naczdow z+rzeka się obsadz+en+ia tako+w+go przez straż pogranicz+n+ą , uważ (^4)+^4+ając że może to być wykorzy+^6+y+stan+e przez stron+ę przeciwn+ą celem wprowadz+en+ia na ten teren większe+j sił i wojsk , kont+z który+mi jest nie+po+żądan+y . f+emi+na
 
 == 8989b (part 2, PDF 70, to Matuszewski, Riga, 2 Dec 1920)
    fit.py: order 5647138029 = stated, margin 227.5, 344.2 above best shuffle: passes the acceptance rule
    key A/B hits: real order 92; 2000 random orders max 35, reaching real 0
-   units 138: key 91 (65.9%), +others 120 (87.0%), +new = read 121 (87.7%); conjecture 1, open 16
-   words 85: read 70 (82.4%), from the key alone 45
-   proszę więc spraw+ę postaw <..> aby w pas+ie neutraln+em po+<..> <..> <..> i <..> , piln+ie nie+wielkie oddziały wojskow tylko dla ochron+y ważn+iej+szy+ch punkt+ów na <..>+ch i most+ach , jak również <..> na tem teren mo+g+ły znajd+ować się <..> kolej+owe o+ile <..> nie będzie można <..> <..> <..> . straż pogranicz+na pow (^3)+a <..>+<..>+<..>+kor do+n wzdłuż linji demarkacyjn+ej (key.tsv says e) pas+a neutraln+go . należy te+go <..> od bolszewik+ów . komunikat+^7+uje się że cały od+marsz wojsk polsk+ch odby+wał się zgodnie z poda+ny+m pla+^3+n+m miał przebieg zupełnie pomyśln+y i nie wywoła+ł na froncie żaden+^3+ny+ch star+ć . <..>+ti+o
+   units 138: key 91 (65.9%), +others 121 (87.7%), +new = read 123 (89.1%); conjecture 0, open 15
+   words 85: read 71 (83.5%), from the key alone 45
+   proszę więc spraw+ę postaw <..> aby w pas+ie neutraln+em po+<..> <..> <..> i <..> , piln+ie nie+wielkie oddziały wojskow tylko dla ochron+y ważn+iej+szy+ch punkt+ów na <..>+ch i most+ach , jak również <..> na tem teren mo+g+ły znajd+ować się <..> kolej+owe o+ile <..> nie będzie można <..> <..> kolei . straż pogranicz+na pow (^3)+a <..>+^7+<..>+kor do+n wzdłuż linji demarkacyjn+ej (key.tsv says e) pas+a neutraln+go . należy te+go <..> od bolszewik+ów . komunikat+^7+uje się że cały od+marsz wojsk polsk+ch odby+wał się zgodnie z poda+ny+m pla+^3+n+m miał przebieg zupełnie pomyśln+y i nie wywoła+ł na froncie żaden+^3+ny+ch star+ć . <..>+ti+o
 
 == 8989c (part 2, PDF 70, to Matuszewski, Riga, 2 Dec 1920)
    fit.py: order 4592803167 = stated, margin 216.8, 312.5 above best shuffle: passes the acceptance rule
@@ -79,12 +79,12 @@ Kod St I, six telegrams: recount at /home/claude/cs/targets/kodst1920
    <..> <..>+<..>+<..> <..>+<..> <..> <..> <..> <..>+<..> <..>+<..> <..> <..>
 
 PER TELEGRAM:
-   8975: units 35, key 60.0%, +others 85.7%, read 30 (85.7%); words 15/20 (75.0%)
-   8979: units 67, key 68.7%, +others 85.1%, read 59 (88.1%); words 26/34 (76.5%)
-   8983: units 115, key 59.1%, +others 83.5%, read 98 (85.2%); words 47/62 (75.8%)
-   8986: units 137, key 68.6%, +others 80.3%, read 115 (83.9%); words 53/73 (72.6%)
-   8988: units 369, key 69.9%, +others 85.6%, read 327 (88.6%); words 156/195 (80.0%)
-   8989: units 412, key 69.9%, +others 86.9%, read 366 (88.8%); words 190/229 (83.0%)
+   8975: units 35, key 60.0%, +others 88.6%, read 31 (88.6%); words 16/20 (80.0%)
+   8979: units 67, key 68.7%, +others 89.6%, read 62 (92.5%); words 29/34 (85.3%)
+   8983: units 115, key 59.1%, +others 84.3%, read 101 (87.8%); words 50/62 (80.6%)
+   8986: units 137, key 68.6%, +others 83.2%, read 124 (90.5%); words 59/71 (83.1%)
+   8988: units 369, key 69.6%, +others 86.2%, read 333 (90.2%); words 160/195 (82.1%)
+   8989: units 412, key 69.9%, +others 87.4%, read 370 (89.8%); words 193/229 (84.3%)
 
-ALL: units 1135: key 775 (68.3%), +others 967 (85.2%), read 995 (87.7%); conjecture 16, open 124
-ALL: words 613: read 487 (79.4%), from the key alone 326
+ALL: units 1135: key 774 (68.2%), +others 980 (86.3%), read 1021 (90.0%); conjecture 10, open 104
+ALL: words 611: read 507 (83.0%), from the key alone 326

@@ -21,7 +21,7 @@ for k, tau in TAU.items():
     n = dict.fromkeys(cols, 0); out = []
     for x in T[k][1:]:
         u = ''.join(tau[int(d)] for d in x); r = K.get(u, {}); val = r.get('value') or ''; v = V.get(u)
-        if val and r['grade'] in 'AB': c, w = 'ab', val
+        if val and r['grade'] in 'AB' and not v: c, w = 'ab', val   # values.tsv goes first (version 2)
         elif v and v['tier'] in 'PXSK': c, w = {'P': 'p', 'X': 'x', 'S': 's', 'K': 'kc'}[v['tier']], '{' + v['value'].split(' ')[0] + '}'
         elif v and v['tier'] == 'C': c, w = 'u', '[' + v['value'].split(' ')[0] + '?]'
         else: c, w = 'u', '<' + u + '>'

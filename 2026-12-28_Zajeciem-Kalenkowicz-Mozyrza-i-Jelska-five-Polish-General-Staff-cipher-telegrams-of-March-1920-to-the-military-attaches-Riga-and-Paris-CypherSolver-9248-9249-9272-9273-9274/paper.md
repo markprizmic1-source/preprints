@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 1"
+date: "29 December 2026 · working paper, version 2 (version 1: 28 December 2026)"
 ---
 
 # Summary
@@ -13,11 +13,13 @@ Five outgoing cipher telegrams of the Polish Supreme Command, 1–22 March 1920,
 
 * **9248** (9157/II, 1 March): raids in Polesie; the mutiny of the Kaunas garrison and the change of the Lithuanian commander-in-chief; Georgia against Denikin. Bern and London each get an extra passage.
 * **9249** (9986/II, 4 March): Romania has received a Soviet peace proposal; talks with Romania, Finland, Latvia and Ukraine on a common position will open in Warsaw.
-* **9273** (10189/II, 8 March): fighting in Polesie and Volhynia; the Finnish and Latvian delegations; the Baranowski mission in Shanghai; a unit of the Siberian Division under Colonel Rumsza in Manchuria.
+* **9273** (10189/II, 8 March): fighting in Polesie and Volhynia; the Finnish and Latvian delegations; the Baranowski mission in Shanghai; a unit of the Siberian Division under Colonel Rumsza has got through to Manchuria and is making for Harbin.
 * **9274** (10719/II, 12 March): the capture of Kalenkowicze, Mozyrz and Jelsk; Chicherin's peace note; disorder in Silesia.
 * **9272** (10112/II, 22 March, to Rozwadowski): ask Marshal Foch that Polish or Allied troops, and not the German *Sicherheitswehr*, guard the Vistula bridges at Tczew and Kwidzyn.
 
-Of 978 code units, 733 (74.9%) read with values of grade A or B in the published key, and 925 (94.6%) when further values are added; every telegram is read to at least 93.4%. Without the 46 units whose value rests on a single place, the total is 89.9%, and 9272 and 9274 fall to 88.7% and 88.2%.
+Of 978 code units, 732 (74.8%) read with values of grade A or B in the published key, and 956 (97.8%) when further values are added; every telegram is read to at least 95.8%. Without the 45 units whose value rests on a single place, the total is 93.1%, and 9272 falls to 89.4%.
+
+**Changes in version 2.** One statement of version 1 was wrong. Colonel Rumsza's unit is not "being evacuated to […]"; it "is heading for Cha[rbin]" (*kieruje się na Cha·*): unit 1575 is *kierunek*, cut to *kieru-*, as in 9382 (*kierując się do granicy*), and unit 8921 is *cha*, as in *Fo-cha*. The Finnish delegation is *fińska* (*fi-n-ską*); unit 9279 is *-ską*, as in *ukraiń-ską* and *pol-ską*, and not *-landzk-*. In 9272 the Allied units are to *guard* the bridges with the verb now regular (*strzegły*, 8770 *-ły*; key: *-ną*). Values settled in telegrams read since version 1 fill open places: the Latvian delegation arrived on 6 March; the talks with the Germans and Danzig were to open on 23 February; the railway is Płoskirów – Starokonstantynów; and *oddziały* (bands), *wypowiedział wojnę* (declared war), *wykaz* (a list), *własna* (our own) and *Latyczów* are no longer conjectures. Open units fall from 53 to 22. The digit orders and transcriptions are unchanged.
 
 **Status.** These are not first decipherments: the key is not ours. CypherSolver has shown rough machine look-ups of these pages, made from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`), and that audit already had the digit order of the first block of most copies. The key's note to unit 8039 cites p. 96. As far as checked, no full text of any of the five has been published; two printed collections in which one might stand have not been seen (see "Search for earlier work"). The numbers are those of the CypherSolver audit.
 
@@ -64,16 +66,16 @@ In *Kod St I* a four-figure unit stands for a word, stem, ending, syllable, numb
 
 **The order changes inside the telegram.** The longer telegrams change the digit order part-way. A group of one repeated digit (2222, 3333, 4444 or 5555) marks the place; the Riga copies of 10189 and 10719 once each leave it out. Just before the change a Latin or Greek word that is not part of the message is spelled in syllables: *bellum* and *gloria* (9157), *Tamesis* (10112), *interregnum* and *Epitagoras* (10189), *fortitudo* (10719), and in the Riga copies *locus* and *insula*. When Bern or London gets an extra passage, the four units of the word are still in the order of the common part. The word names the next order. *Bellum* stands before 5243179680 in 9248 as in 6431 and 9391, and *(E)pitagoras* before 2019546378 in 9273 as in 9372; the parallels in 9391 and 9372 were read separately (Prizmic 2026, doi:10.5281/zenodo.25713049 and doi:10.5281/zenodo.25712871). The change is why a fit to a whole sheet can fail: in the December audit two pages of 10189 had margins of only 3 and 1. Such a sheet should be fitted in windows.
 
-**Counting.** A unit counts as read if its key value is grade A or B; if a value was proposed earlier by agp1p7 (CypherSolver PR 3597) or found in the author's work on other telegrams of the series (column "Earlier"); if it has a value found here that also makes sense in at least one independent telegram (P); or if its value is found here in one place only and is forced by the word (S). Key values of grade C that were not confirmed in one of these ways count as unread. Of the 978 units, 28 spell such key words; they are included.
+**Counting.** A unit counts as read if its key value is grade A or B (a value listed in `values.tsv` goes first; this concerns one unit, 8770); if a value was proposed earlier by agp1p7 (CypherSolver PR 3597) or found in the author's work on other telegrams of the series (column "Earlier"); if it has a value found here that also makes sense in at least one independent telegram (P); or if its value is found here in one place only and is forced by the word (S). Key values of grade C that were not confirmed in one of these ways count as unread. Of the 978 units, 28 spell such key words; they are included.
 
 | Text | Units | Key A/B | % | + Earlier | + P | + S | Read | % | % without S |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 9248 | 355 | 269 | 75.8 | 21 | 30 | 14 | 334 | 94.1 | 90.1 |
-| 9249 | 106 | 81 | 76.4 | 6 | 9 | 3 | 99 | 93.4 | 90.6 |
-| 9272 | 142 | 105 | 73.9 | 5 | 16 | 9 | 135 | 95.1 | 88.7 |
-| 9273 | 205 | 153 | 74.6 | 12 | 22 | 8 | 195 | 95.1 | 91.2 |
-| 9274 | 170 | 125 | 73.5 | 6 | 19 | 12 | 162 | 95.3 | 88.2 |
-| All | 978 | 733 | 74.9 | 50 | 96 | 46 | 925 | 94.6 | 89.9 |
+| 9248 | 355 | 269 | 75.8 | 33 | 30 | 14 | 346 | 97.5 | 93.5 |
+| 9249 | 106 | 81 | 76.4 | 11 | 9 | 3 | 104 | 98.1 | 95.3 |
+| 9272 | 142 | 104 | 73.2 | 7 | 16 | 9 | 136 | 95.8 | 89.4 |
+| 9273 | 205 | 153 | 74.6 | 23 | 21 | 7 | 204 | 99.5 | 96.1 |
+| 9274 | 170 | 125 | 73.5 | 10 | 19 | 12 | 166 | 97.6 | 90.6 |
+| All | 978 | 732 | 74.8 | 84 | 95 | 45 | 956 | 97.8 | 93.1 |
 
 A unit that is read is not always certain: the column "Key A/B" is the part that rests on the published key alone.
 
@@ -83,19 +85,19 @@ Words in square brackets are conjectures for unread units, and are not counted; 
 
 ## 9248: no. 9157/II, 1 March 1920
 
-*Na odcinku poleskim szeregiem wypadów rozbiliśmy brygadę bolszewicką. Nieprzyjaciel koncentruje nowe siły. Na reszcie frontu bez zmian. W Kownie wybuchł bunt załogi, o bolszewickiem zabarwieniu. Rozruchy chwilowo stłumione. Oczekiwane są dalsze [wystąpienia] oddziałów. Głównodowodzący generał Latukas ustąpił. Dowództwo objął ponownie generał Żukowski. Gruzini, [podburz]ani przez [oddziały] eserów, zaatakowali denikinowców w kierunku Soczi. Denikin [wypowiedział wojnę] Gruzji.*
+*Na odcinku poleskim szeregiem wypadów rozbiliśmy brygadę bolszewicką. Nieprzyjaciel koncentruje nowe siły. Na reszcie frontu bez zmian. W Kownie wybuchł bunt załogi, o bolszewickiem zabarwieniu. Rozruchy chwilowo stłumione. Oczekiwane są dalsze [wystąpienia] oddziałów. Głównodowodzący generał Latukas ustąpił. Dowództwo objął ponownie generał Żukowski. Gruzini, [podburz]ani przez oddziały eserów, zaatakowali denikinowców w kierunku Soczi. Denikin wypowiedział wojnę Gruzji.*
 
-"In the Polesie sector we broke up a Bolshevik brigade in a series of raids. The enemy is concentrating new forces. No change on the rest of the front. In Kaunas a mutiny of the garrison has broken out, Bolshevik in colour. The riots are put down for the moment; further [outbreaks] among the troops are expected. The commander-in-chief, General Latukas, has resigned. General Żukowski has taken command again. The Georgians, [stirred up] by [bands] of Socialist Revolutionaries, have attacked Denikin's men towards Sochi. Denikin has [declared war on] Georgia."
+"In the Polesie sector we broke up a Bolshevik brigade in a series of raids. The enemy is concentrating new forces. No change on the rest of the front. In Kaunas a mutiny of the garrison has broken out, Bolshevik in colour. The riots are put down for the moment; further [outbreaks] among the troops are expected. The commander-in-chief, General Latukas, has resigned. General Żukowski has taken command again. The Georgians, [stirred up] by bands of Socialist Revolutionaries, have attacked Denikin's men towards Sochi. Denikin has declared war on Georgia."
 
 *Latukas* and *Żukowski* are the Lithuanian generals Pranas Liatukas and Silvestras Žukauskas. The soldiers' rising in the Kaunas garrison took place on 21–23 February 1920 (Kilinskas 2026); Liatukas gave up the command on the 23rd and Žukauskas returned to it. These facts were looked up after the names had been read.
 
-**Added for Bern.** *(Powtórzenie): Na froncie podolskim, celem lepszej obrony linji kolejowej Płoskirów–[…], własne zajęły linję Stara Sieniawa–[Letyczów]–Deraźnia–[…]. […]-go lutego rozpoczynają się w Warszawie rokowania z Niemcami i w. m. Gdańskiem co do wszelkiego tranzytu przez terytorjum polskie.*
+**Added for Bern.** *(Powtórzenie): Na froncie podolskim, celem lepszej obrony linji kolejowej Płoskirów–Starokonstantynów, własne zajęły linję Stara Sieniawa–Latyczów–Deraźnia–Be[…]. 23-go lutego rozpoczynają się w Warszawie rokowania z Niemcami i w. m. Gdańskiem co do wszelkiego tranzytu przez terytorjum polskie.*
 
-"(Repeat:) On the Podolian front, to defend the Płoskirów–[…] railway better, our troops have taken the line Stara Sieniawa–[Letyczów]–Deraźnia–[…]. On […] February talks open in Warsaw with the Germans and the Free City of Danzig on all transit through Polish territory."
+"(Repeat:) On the Podolian front, to defend the Płoskirów–Starokonstantynów railway better, our troops have taken the line Stara Sieniawa–Latyczów–Deraźnia–Be[…]. On 23 February talks open in Warsaw with the Germans and the Free City of Danzig on all transit through Polish territory."
 
-**Added for London.** *(Powtórzenie): Na [całym] froncie bolszewickim naogół spokój. Bolszewicy na froncie kaukaskim mają [rozpocząć] generalną ofensywę na Stawropol. Grupa Szyllinga [zepchnię]ta do granicy rumuńskiej wzdłuż Dniestru. Bolszewicy naciskają ją pod Tyraspolem. Rumuni zabraniają przejścia denikinowcom na własne terytorjum. Doszło do zbrojnego starcia pod Majakami Rumunów z denikinowcami. Przesłać [wykaz] sił wojskowych polskich [byłych] i obecnie przebywających w Rosji. Mogą być wiadomości oficjalne.*
+**Added for London.** *(Powtórzenie): Na [całym] froncie bolszewickim naogół spokój. Bolszewicy na froncie kaukaskim mają [rozpocząć] generalną ofensywę na Stawropol. Grupa Szyllinga [zepchnię]ta do granicy rumuńskiej wzdłuż Dniestru. Bolszewicy naciskają ją pod Tyraspolem. Rumuni zabraniają przejścia denikinowcom na własne terytorjum. Doszło do zbrojnego starcia pod Majakami Rumunów z denikinowcami. Przesłać wykaz sił wojskowych polskich [byłych] i obecnie przebywających w Rosji. Mogą być wiadomości oficjalne.*
 
-"(Repeat:) On the [whole] Bolshevik front it is generally quiet. On the Caucasus front the Bolsheviks are to [begin] a general offensive on Stavropol. Schilling's group has been [pushed back] to the Romanian border along the Dniester; the Bolsheviks are pressing it at Tiraspol. The Romanians forbid Denikin's men to cross into their territory. At Mayaki it came to an armed clash between Romanians and Denikin's men. Send [a list] of the Polish military forces [formerly] and now in Russia. Official information will do."
+"(Repeat:) On the [whole] Bolshevik front it is generally quiet. On the Caucasus front the Bolsheviks are to [begin] a general offensive on Stavropol. Schilling's group has been [pushed back] to the Romanian border along the Dniester; the Bolsheviks are pressing it at Tiraspol. The Romanians forbid Denikin's men to cross into their territory. At Mayaki it came to an armed clash between Romanians and Denikin's men. Send a list of the Polish military forces [formerly] and now in Russia. Official information will do."
 
 ## 9249: no. 9986/II, 4 March 1920
 
@@ -105,17 +107,17 @@ Words in square brackets are conjectures for unread units, and are not counted; 
 
 ## 9273: no. 10189/II, 8 March 1920
 
-*Na odcinku poleskim nieprzyjaciel zaatakował nas znacznemi siłami. Po odparciu ataku [przeszliśmy] do kontrakcji. Walki w toku. Na froncie wołyńskim nieprzyjaciel zachowuje się aktywnie i ostrzeliwuje artylerją Zwiahel. Celem zajęcia wspólnego stanowiska wobec Sowdepji i pilnego zawarcia konwencji rozpoczęły się obrady z delegacją finlandzką. Delegacja łotewska przybyła dzisiaj, […]-go marca. Na froncie przeciw denikinowcom bolszewicy zajęli Stawropol. Na tyłach Denikina [oddziały] eserów zajęły Tuapse. Polska misja na Syberję generała Baranowskiego przybyła 9. lutego do Szanghaju. Dalej jedzie do Charbinu. Oddział z dywizji [syberyjskiej] pod dowództwem pułkownika Rumszy przedostał się do Mandżurji i ewakuuje się na […].*
+*Na odcinku poleskim nieprzyjaciel zaatakował nas znacznemi siłami. Po odparciu ataku [przeszliśmy] do kontrakcji. Walki w toku. Na froncie wołyńskim nieprzyjaciel zachowuje się aktywnie i ostrzeliwuje artylerją Zwiahel. Celem zajęcia wspólnego stanowiska wobec Sowdepji i pilnego zawarcia konwencji rozpoczęły się obrady z delegacją fińską. Delegacja łotewska przybyła dzisiaj, 6-go marca. Na froncie przeciw denikinowcom bolszewicy zajęli Stawropol. Na tyłach Denikina oddziały eserów zajęły Tuapse. Polska misja na Syberję generała Baranowskiego przybyła 9. lutego do Szanghaju. Dalej jedzie do Charbinu. Oddział z dywizji syberyjskiej pod dowództwem pułkownika Rumszy przedostał się do Mandżurji i kieruje się na Cha[rbin].*
 
-"In the Polesie sector the enemy attacked us in considerable strength. After beating off the attack we [went over] to a counter-attack. The fighting goes on. On the Volhynian front the enemy is active and is shelling Zwiahel. Talks have begun with the Finnish delegation, to take a common position towards Soviet Russia and to conclude a convention quickly. The Latvian delegation arrived today, […] March. On the front against Denikin's men the Bolsheviks have taken Stavropol. In Denikin's rear [bands] of Socialist Revolutionaries have taken Tuapse. General Baranowski's Polish mission to Siberia reached Shanghai on 9 February. It travels on to Harbin. A unit of the [Siberian] Division under Colonel Rumsza got through to Manchuria and is being evacuated to […]."
+"In the Polesie sector the enemy attacked us in considerable strength. After beating off the attack we [went over] to a counter-attack. The fighting goes on. On the Volhynian front the enemy is active and is shelling Zwiahel. Talks have begun with the Finnish delegation, to take a common position towards Soviet Russia and to conclude a convention quickly. The Latvian delegation arrived today, 6 March. On the front against Denikin's men the Bolsheviks have taken Stavropol. In Denikin's rear bands of Socialist Revolutionaries have taken Tuapse. General Baranowski's Polish mission to Siberia reached Shanghai on 9 February. It travels on to Harbin. A unit of the Siberian Division under Colonel Rumsza got through to Manchuria and is heading for Harbin."
 
-*Zwiahel* is Nowograd Wołyński. The figure 9 in "9 February" could also be 8 (unit 8819).
+*Zwiahel* is Nowograd Wołyński. The figure 9 in "9 February" could also be 8 (unit 8819). The last word is spelled *cha·*, with the code's abbreviation sign; *Harbin* follows from *cha-r-b-i-n-u* two sentences earlier. The dispatch is registered on 8 March and says "today, 6 March": it was presumably drafted two days before.
 
 ## 9274: no. 10719/II, 12 March 1920
 
-*[Nasza] kontrakcja na odcinku poleskim zakończyła się zajęciem Kalenkowicz, Mozyrza i Jelska. 2 dywizje bolszewickie zupełnie rozbite. Wzięto olbrzymią zdobycz. Rząd otrzymał [nową] notę pokojową bolszewików. Cziczerin wystosował ją w imieniu republiki i rosyjskiej i ukraińskiej. […] nie zawiera ona nic nowego. Na Śląsku […] urządzili [pogrom] Polaków. Czesi, przebrani po cywilnemu, są żołnierzami. Komisja koalicyjna bezsilna.* (Riga copy only:) *Do Warszawy, celem obrad w sprawie pokoju z Sowdepją, wyjechała delegacja rumuńska.* (Both:) *Na froncie przeciw denikinowcom bolszewicy zajęli stację Tichoreckaja.*
+*Własna kontrakcja na odcinku poleskim zakończyła się zajęciem Kalenkowicz, Mozyrza i Jelska. 2 dywizje bolszewickie zupełnie rozbite. Wzięto olbrzymią zdobycz. Rząd otrzymał [nową] notę pokojową bolszewików. Cziczerin wystosował ją w imieniu republiki i rosyjskiej i ukraińskiej. […] nie zawiera ona nic nowego. Na Śląsku […] urządzili [pogrom] Polaków. Czesi, przebrani po cywilnemu, są żołnierzami. Komisja koalicyjna bezsilna.* (Riga copy only:) *Do Warszawy, celem obrad w sprawie pokoju z Sowdepją, wyjechała delegacja rumuńska.* (Both:) *Na froncie przeciw denikinowcom bolszewicy zajęli stację Tichoreckaja.*
 
-"[Our] counter-attack in the Polesie sector ended with the capture of Kalenkowicze, Mozyrz and Jelsk. Two Bolshevik divisions completely broken up. Huge booty was taken. The government has received a [new] peace note from the Bolsheviks. Chicherin sent it in the name of both the Russian and the Ukrainian republic. […] it contains nothing new. In Silesia […] staged a [pogrom] of Poles. The Czechs, in civilian dress, are soldiers. The Allied commission is powerless. (Riga copy only:) A Romanian delegation has left for Warsaw for talks on peace with Soviet Russia. (Both:) On the front against Denikin's men the Bolsheviks have taken Tikhoretskaya station."
+"Our counter-attack in the Polesie sector ended with the capture of Kalenkowicze, Mozyrz and Jelsk. Two Bolshevik divisions completely broken up. Huge booty was taken. The government has received a [new] peace note from the Bolsheviks. Chicherin sent it in the name of both the Russian and the Ukrainian republic. […] it contains nothing new. In Silesia […] staged a [pogrom] of Poles. The Czechs, in civilian dress, are soldiers. The Allied commission is powerless. (Riga copy only:) A Romanian delegation has left for Warsaw for talks on peace with Soviet Russia. (Both:) On the front against Denikin's men the Bolsheviks have taken Tikhoretskaya station."
 
 The attack on Mozyrz and Kalenkowicze on 5–6 March 1920, with its large booty, is known from the literature (Przybylski 1997), and Chicherin's note to Poland is dated 6 March. The Silesia of the last lines, with Czechs and an Allied commission, must be Teschen Silesia.
 
@@ -129,18 +131,18 @@ Tower was the Allied administrator of Danzig. Tczew and Kwidzyn are the German D
 
 # New values
 
-The file `values.tsv` lists 160 entries used beyond grades A and B of the key: 24 proposed earlier by agp1p7, 10 from the author's work on other telegrams, and 126 found here (85 P, 41 S), each with its evidence. Several of the 126 were reached again, independently, in the author's parallel work on other telegrams of the series. Those most useful elsewhere: *nieprzyjaciel* 9164, *koncentruj-* 9387, *rozbi-* 3635, *rozbit-* 6291, *załog-* 0051, *rozruch-* 8114, *chwilow-* 3870, *ustąpi-* 8954, *ponownie* 2054, *własne* 5937, *spokój* 9289, *Rumuni* 4807, *umacn-* 8577, *otrzymał* 5087, *propozycj-* 2999, *obrad-* 7099, *Ukrain-* 1688, *wspólne* 8813, *wschodn-* 5827, *przedstawić* 3663, *utrzymani-* 3479, *punkt* 3659, *widz-* 7893, *interwen-* 3490, *uzysk-* 0583, *odpar-* 8635, *wołyński* 6273, *ewaku-* 1575, *kontr-* 4229, *zakończy-* 3593, *dywizj-* 5544, *not-* 0580, *Śląsk* 9274, *Polak-* 8945, *stacj-* 0325, *wyjechał* 8626. Some parallels come from OCR rows of the CypherSolver audit, which are noisy; these are marked *o* before the number.
+The file `values.tsv` lists 184 entries used beyond grades A and B of the key: 24 proposed earlier by agp1p7, 36 from the author's work on other telegrams (26 of them added in version 2 and marked so), and 124 found here (84 P, 40 S), each with its evidence. Several of the 124 were reached again, independently, in the author's parallel work on other telegrams of the series. Those most useful elsewhere: *nieprzyjaciel* 9164, *koncentruj-* 9387, *rozbi-* 3635, *rozbit-* 6291, *załog-* 0051, *rozruch-* 8114, *chwilow-* 3870, *ustąpi-* 8954, *ponownie* 2054, *własne* 5937, *spokój* 9289, *Rumuni* 4807, *umacn-* 8577, *otrzymał* 5087, *propozycj-* 2999, *obrad-* 7099, *Ukrain-* 1688, *wspólne* 8813, *wschodn-* 5827, *przedstawić* 3663, *utrzymani-* 3479, *punkt* 3659, *widz-* 7893, *interwen-* 3490, *uzysk-* 0583, *odpar-* 8635, *wołyński* 6273, *kierunek* 1575, *kontr-* 4229, *zakończy-* 3593, *dywizj-* 5544, *not-* 0580, *Śląsk* 9274, *Polak-* 8945, *stacj-* 0325, *wyjechał* 8626. Some parallels come from OCR rows of the CypherSolver audit, which are noisy; these are marked *o* before the number.
 
 # Weak points
 
 * After *Rumsz(y)* stands one more unit, *k*, which we cannot explain. After "2" in 9274 the key gives *-go*, where an ending of *dwie* is wanted.
 * *Nieprzyjaciel* stands twice in one copy of 9273 and *republik-* twice in the Riga copy of 9274; we take both as clerk's slips.
-* *Es(erów)*, the Socialist Revolutionaries, rests on one S value (8464) in two telegrams; the unit before it is open.
+* *Es(erów)*, the Socialist Revolutionaries, rests on one S value (8464) in two telegrams; the unit before it, 9870, is *oddziały* (also 40718, "duże oddziały bolszewickie").
 * The second bridge place in the first sentence of 9272 is unread; that it is Kwidzyn again is likely, but the unit is a different one.
 
 # Search for earlier work
 
-Checked on 28 December 2026: CypherSolver at commit 91c49c6 (all files, by register number and by runs of cipher groups), its issues and pull requests; public repositories of other solvers; Zenodo; the AI Decipherment Register; and web searches on the contents. No other reading was found. **Not checked:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II (1961) and III (1964); the General Staff's printed press communiqués of March 1920; the files of the Piłsudski Institute of America, which hold clear copies of some other telegrams of this series. A clear copy or an earlier print may therefore exist.
+Checked on 28 December 2026: CypherSolver at commit 91c49c6 (all files, by register number and by runs of cipher groups), its issues and pull requests; public repositories of other solvers; Zenodo; the AI Decipherment Register; and web searches on the contents. The CypherSolver (commit 7b7478d5), GitHub code, solver-repository, Register, Zenodo and web searches were repeated on 29 December 2026 for version 2, with the same result. No other reading was found. **Not checked:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II (1961) and III (1964); the General Staff's printed press communiqués of March 1920; the files of the Piłsudski Institute of America, which hold clear copies of some other telegrams of this series. A clear copy or an earlier print may therefore exist.
 
 # Data and credits
 
@@ -151,6 +153,7 @@ The transcriptions, values and `check.py`, which recounts every figure above, ac
 * CAW-WBH, Warsaw, Naczelne Dowództwo WP, Oddział II, I.301.8.652, part 2 (scan of the Wojskowe Biuro Historyczne, archived by the Internet Archive, 6 July 2020).
 * Kilinskas, K., "The Kaunas Garrison Soldiers' Uprising on 21–23 February 1920: Historiographical Versions and the Reconstruction of Events", *Lietuvos istorijos studijos* 57 (2026), pp. 28–46, doi:10.15388/LIS.2026.57.2 (abstract used).
 * Przybylski, J., "Flotylla Pińska i jej udział w wojnie polsko-rosyjskiej 1919–1920", *Słupskie Studia Historyczne* 5 (1997), pp. 109–117.
+* Prizmic, M. V., version 1 of this paper, 28 December 2026, doi:10.5281/zenodo.25714422.
 * Prizmic, M. V., "Ukraińska grupa powstańcza kapitana Jaraszczuka": four Polish General Staff cipher telegrams of March 1920, 2026, doi:10.5281/zenodo.25708345.
 * Prizmic, M. V., "Komendant Piłsudski będzie 26.I": the Polish General Staff's cipher telegram of 22 January 1920, 2026, doi:10.5281/zenodo.25707728.
 * Prizmic, M. V., "Interwenjować … u marszałka Focha": five Polish General Staff cipher telegrams of January and March 1920, 2026, doi:10.5281/zenodo.25712820.

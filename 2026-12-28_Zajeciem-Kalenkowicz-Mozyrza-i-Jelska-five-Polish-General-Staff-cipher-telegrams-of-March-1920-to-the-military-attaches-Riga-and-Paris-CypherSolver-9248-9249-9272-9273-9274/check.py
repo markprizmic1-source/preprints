@@ -41,8 +41,8 @@ for t,a,b in (('9157',['9157A'],['9157R']),('9986',['9986A'],['9986R']),('10189'
         if o[0]!='equal': print('   ',o[0],x[o[1]:o[2]],y[o[3]:o[4]])
 def cls(u):
     r=K.get(u)
+    if u in V: return V[u]['tier'],V[u]['value']   # values.tsv goes first (version 2)
     if r and r['value'] and r['grade'] in 'AB': return 'ab',r['value']
-    if u in V: return V[u]['tier'],V[u]['value']
     return 'u','<'+u+(':'+r['value']+'?' if r and r['value'] else '')+'>'
 TEL=[('9248 = 9157/II',[('common',['9157A']),('Bern',['9157B.pad','9157B']),('London',['9157C.pad','9157C'])]),('9249 = 9986/II',[('',['9986A'])]),('9272 = 10112/II',[('',['10112.1','10112.2'])]),
 ('9273 = 10189/II',[('',['10189A.1','10189A.2','10189A.3'])]),('9274 = 10719/II',[('Riga copy',['10719R.1','10719R.2'])]),('(9274, copy A)',[('',['10719A.1','10719A.2'])])]

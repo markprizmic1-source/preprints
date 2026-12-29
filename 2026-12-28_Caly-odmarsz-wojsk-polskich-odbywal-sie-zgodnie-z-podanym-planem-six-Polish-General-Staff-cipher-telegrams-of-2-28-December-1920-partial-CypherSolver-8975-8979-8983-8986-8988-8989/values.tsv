@@ -2,11 +2,11 @@
 # tier P = value published earlier (source named) that fits here; N = new here, with two or more independent places (B in the evidence: one other place plus the word or a clear copy);
 # C = conjecture, U = open: neither is counted as read. A row here overrides the key. [] in the evidence is the unit. a/b = CypherSolver kodst1920/kodst1920b texts; C1 = the author's sheets of 640/2 (old catalogue numbers).
 unit	value	tier	source / evidence
-0048		U	open
+0048	urzęd	P	companion paper 9457; 8975 "amunicj .. [] .. w"; 9460 "ował a [] y przy"; 9350 "u . [] amy nadto"; 6290 "ewakuacj · [] owymi przy"
 0067	lu	P	paper 10.5281/zenodo.25731930
 0136	g	P	working notes B14
 0148	rzeka	P	working notes B19, companion paper 9234, companion paper 9263, companion paper 9285, companion paper 9325.py
-0196		U	open
+0196	:	N	8986 "n ch [] .. 2"; 9458 "row ni [] 32 0"; 45536 "icza? ch [] 36 karabin"
 0215		C	conjecture (key grade C or one place)
 0222		U	open
 0224	przybyc	P	working notes B3, companion paper 9241, companion paper 9390
@@ -29,8 +29,8 @@ unit	value	tier	source / evidence
 0732	cały	P	paper 10.5281/zenodo.25732479
 0780	ul	P	companion paper 9363
 0805		C	conjecture (key grade C or one place)
-0826		U	open
-0829		U	open
+0826	wierz	N	8979 "^5 nie [] ył duż"; 36956 "; naród [] y że"
+0829	wprowadz	N	8989 "ą celem [] en ia"; 8984 "ą być [] one do"; 6414 "proponowa ł [] enie stał"; o9403 p.99 "nie nieprzyjaciel [] ił do"
 0842		U	open
 0870		C	conjecture (key grade C or one place)
 0889		U	open
@@ -50,12 +50,12 @@ unit	value	tier	source / evidence
 1789	pomyśln	P	working notes B14, working notes B17, companion paper 9362, companion paper 9367
 1820	– (separator, dash/colon)	P	companion paper 6832.py, companion paper 9241, paper 10.5281/zenodo.25731807, companion paper 9275, companion paper 9285, companion paper 9390, companion paper 9395
 1864		U	open
-1893		C	conjecture (key grade C or one place)
+1893	32	N	8988 "26 / [] . 1"; 9458 "ni : [] 0 tysięcy"; 36982 "jeńców , [] działa i"; 9445 "owa no [] .. oficerów"
 1923	znajd	P	companion paper 9241, companion paper 9263, paper 10.5281/zenodo.25731807
 2003	naczdow	P	paper 10.5281/zenodo.25732479
 2061	cz	N	C1 8986 "armji Bałachowi-[]^3"; a6423 "dywizja Bałachowi-[]^3"; b6421 "oddziałami Bałachowi-[]^3"
 2064	·	P	companion paper 6832.py, companion paper 9241, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9390, paper 10.5281/zenodo.25731557
-2089		U	open
+2089	ością	N	8986 "moż liw [] bolszewick iej"; 50285 "ą odpowiedzialn [] wydaw anie"; 6420 "z rzeczywist [] i potwierdz"
 2206	areszt	N	C1 8979 "w razie za-[]-owania odstawić do Warszawy"; a6739 "podobno w końcu <7475> []-owany z kilkoma oficerami"
 2215	ch	P	working notes B12, companion paper 6832.py, companion paper 9234, companion paper 9241, companion paper 9248, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9358, companion paper 9363, companion paper 9369, companion paper 9383, companion paper 9395, companion paper 9405, paper 10.5281/zenodo.25731557, companion paper 9417, companion paper 9427
 2218	byłby	P	paper 10.5281/zenodo.25732479
@@ -68,7 +68,7 @@ unit	value	tier	source / evidence
 2401	państwo	N	C1 8989.2 "na granicy []-w-ej"; b6837 "Ministrem Obrony []-w-ej"; b6421 "granicę []-wą"
 2436	otrzyman	P	working notes B12, working notes B2, companion paper 9238, companion paper 9405
 2476		U	open
-2513		U	open
+2513	tego	N	8983 "ła do [] ^4 jad"; 9460 "em wobec [] ^4 że"; 46780 "^4 kami [] ^4 kraj"; 6749 ". powod(u), powod-ze-niem [] ^4 są"
 2612	ży	P	working notes B9, companion paper 9417, companion paper 9427
 2634		U	open
 2701	który	P	working notes B12, companion paper 9405
@@ -79,9 +79,8 @@ unit	value	tier	source / evidence
 2861	tycz	P	working notes B13, companion paper 9358, companion paper 9383
 2916	koncentrac	P	paper 10.5281/zenodo.25730215 (values.tsv)
 3022	wykorzy	P	paper 10.5281/zenodo.25731930
-3086		U	open
 3102	6	P	companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9383, companion paper 9390, companion paper 9395
-3119		U	open
+3119	warunków	P	companion paper 9300; 8989 "ą należy [] ać .."; 44126 "i .. [] skuteczn ie"; 9316 "nowy ch [] z głos"; 8985 "ia ny [] w jak"
 3148	następnie	N	key C raised: C1 8988.2 "[] zajęli"; b6741
 3199	straż	N	C1 8989.0 "przez [] pograniczną"; 8989.1 "[] pograniczna"; M9290 "[]-y kresowej"
 3286	jad	P	companion paper 9369
@@ -107,10 +106,9 @@ unit	value	tier	source / evidence
 3659	punkt	P	working notes B7, companion paper 9248
 3779	j	P	companion paper 9234, companion paper 9241, companion paper 9248, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9363, companion paper 9369, companion paper 9383, paper 10.5281/zenodo.25731557, companion paper 9417, companion paper 9427
 3788	niemieck	N	C1 8983 "<2634>-e <0516>-y []-e w Gdańsku przygotowują zbrojne rozruchy"; b6421 "organizowane komitety []-e"
-3816		U	open
+3816	Łun	N	8986 "ie w [] in cu"; 38933 "ano icze [] in ie"; 9448 "a na [] in rec"; 44088 "liś my [] n ą"
 3828	zezwolen	P	working notes B6, companion paper 9244
 3846	an	P	companion paper 9234, companion paper 9248, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9363, companion paper 9390, companion paper 9395, companion paper 9417, companion paper 9427
-3885	ton	P	working notes B2, companion paper 9238
 3897		U	open
 3905		U	open
 3907		U	open
@@ -131,7 +129,7 @@ unit	value	tier	source / evidence
 4421	11	P	working notes B13, companion paper 9358, companion paper 9383, companion paper 9390
 4434		U	open
 4451	podobno	P	companion paper 9263
-4463		U	open
+4463	;	P	companion paper 9457; 8986 "żołnierz y [] do oboz"; 9458 "cz kę [] stara ć"; 9460 "; starokonstantynów [] h .."; 9463 "całej linji [] południow a"
 4494	przewidyw	P	companion paper 9275
 4539	wystąpi	N	key C raised: C1 8988.0 "na pilne []-enie bolszewików"; b6438 "energiczne []-enie leży"; a6559 "aby Finlandja []-ć przeciwko bolszewikom"; b6729 "na wypadek []-enia"
 4550	ę	P	working notes B13, companion paper 9234, companion paper 9241, companion paper 9248, companion paper 9263, companion paper 9358, companion paper 9369, companion paper 9390, companion paper 9395
@@ -142,15 +140,14 @@ unit	value	tier	source / evidence
 4745		U	open
 4769	ne	P	working notes B12, paper 10.5281/zenodo.25730215, companion paper 9248, companion paper 9363, companion paper 9369, companion paper 9390, companion paper 9405, paper 10.5281/zenodo.25731557
 4819	interes	P	paper 10.5281/zenodo.25730215 (values.tsv)
-4873	osiągnęli	N	key C raised: C1 8988.2 "bolszewicy [] linję pasa neutralnego"; f9377 "[] linję"
 4968	23	P	working notes B6, companion paper 9244, paper 10.5281/zenodo.25731557
 4971	litew	P	working notes B14, companion paper 9241, companion paper 9362
 4991		U	open
 5002	sie	P	working notes B7, companion paper 9241, companion paper 9248, companion paper 9369, companion paper 9383, companion paper 9395
 5016	kor	P	paper 10.5281/zenodo.25730215, companion paper 9390
 5025	postaw	P	paper on CypherSolver 9445, 9446 (github.com/markprizmic1-source/preprints, commit 557e835)
-5041		C	conjecture (key grade C or one place)
-5100		C	conjecture (key grade C or one place)
+5041	el	P	companion papers 9266, 9300, 9457; 8988 "a do [] i za"; 9459 "6 tysięcy [] i sto"; 9462 "roz .. [] .. komisarz"; 9463 "- .. [] . wydan"
+5100	^7	P	companion paper 9445; 8989 "a .. [] .. kor"; 46780 "ami patrjot.. [] yzm u"; 9445 "major .. [] e wicz"; 35441 "e komunik [] uje się"
 5128		U	open
 5153		C	conjecture (key grade C or one place)
 5210	)	P	companion paper 9234, companion paper 9241, companion paper 9285
@@ -174,7 +171,7 @@ unit	value	tier	source / evidence
 5755	dywizj	P	paper 10.5281/zenodo.25731807
 5857		U	open
 5885		U	open
-5921		U	open
+5921	kolei	N	8989 ".. .. [] . straż"; 6265 "wi t [] ga ."; 6324 "polsk .. [] .. ych"; o9403 p.99 "jest wzdłuż [] połock -"
 5973	cał(y) (^3)	P	working notes B14, companion paper 9362
 6014	ują	P	paper 10.5281/zenodo.25732479
 6051		U	open
@@ -186,16 +183,16 @@ unit	value	tier	source / evidence
 6487	wywoła	P	companion paper 9263
 6558	dziś	P	working notes B2, companion paper 9238, companion paper 9363, companion paper 9369, companion paper 9383
 6574	przeważając	P	paper 10.5281/zenodo.25731807
-6632		U	open
+6632	mało	P	companion paper 9293; 8986 "litew skie [] możliw e"; 9297 "y na [] ryt y"; 9298 "jon ie [] ry t"; 9460 "ę : [] mo linj"
 6641	przeciwn	N	C1 8989.0 "przez stronę []-ą"; b6414 "do wiadomości strony []-ej"
 6642	10	P	companion paper 9263, companion paper 9285, companion paper 9395
-6650		U	open
+6650	ywał	N	8988 "co wsk [] oby na"; 46780 "patrz ^3 [] się wy"; 6797 "budapeszt otrzym [] poczta ^5"
 6719		U	open
 6783	om	P	paper 10.5281/zenodo.25732479
 6857		U	open
-6889		U	open
+6889	Pol	P	companion papers 9293, 9457; 8983 "ok ować [] ską interwen"; 9296 "ie . [] · w"; 9460 "an no [] do ł"; 6851 "stron ę [] .. a number?"
 6890	przedłuż-	P	working notes B17, companion paper 9367
-6891		U	open
+6891	Śniatyn	P	companion paper 6503; 8979 "ł pod [] em na"; 6509 ". linja [] również nie"; 1753 "przyjechał do [] · .."; 7160 "any w [] ie z"
 6918	4	P	companion paper 6832.py, paper 10.5281/zenodo.25730215, companion paper 9241, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9363, companion paper 9383, companion paper 9390, companion paper 9395, companion paper 9417, companion paper 9427
 6960		U	open
 6981		U	open
@@ -215,25 +212,25 @@ unit	value	tier	source / evidence
 7473		U	open
 7479	czas	P	companion paper 9241, companion paper 9248, paper 10.5281/zenodo.25731807
 7486		U	open
-7541		U	open
+7541	ył	P	companion paper 9457; 8979 "nie wierz [] duż ą"; 9458 "ak złoż [] protest przeciw"; 9322 "m .. [] em rano"; 7030 ".. .. [] w Spa"
 7592	spo	P	companion paper 6743, companion paper 9241, companion paper 9367
 7608	^8	P	working notes B12, working notes B7, companion paper 9248, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9383, companion paper 9405, paper 10.5281/zenodo.25731557
 7609	ją, ja	P	paper 10.5281/zenodo.25731807
-7636		U	open
+7636	nąć	P	companion papers 6297, 6503, 9293; 8983 "ma wybuch [] na tle"; 9296 "rozwi ^5 [] w pras"; 9458 "wpływ ^4 [] na ło"; 9464 "ze .. [] bolszewik om"
 7783		C	conjecture (key grade C or one place)
 7791	natomiast	P	companion paper 9363
 7820		U	open
 7827	ch	P	working notes B12, companion paper 9241, companion paper 9248, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9363, companion paper 9383, companion paper 9390, companion paper 9395, companion paper 9405, paper 10.5281/zenodo.25731557, companion paper 9417, companion paper 9427
 7872	besarab	N	key C raised: C1 8988.1 "w Kamieńcu grupa []^7-ska"; a7035 "w []·"
 7949	już	P	companion paper 9369
-7981		U	open
+7981	Lig	P	companion papers 9420, 9457; 8986 ". komisja [] narod za"; 9458 "decyz i [] narod ów"; 9464 "pi .. [] .. blokad"; 9465 "konferencj i [] narod ów"
 8097		U	open
 8101	·	P	companion paper 6832.py, companion paper 9234, companion paper 9241, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9369, companion paper 9390, companion paper 9395, companion paper 9417, companion paper 9427
 8108		U	open
 8114	rozruch	P	working notes B7, companion paper 9248
 8157	przybył	P	working notes B12, companion paper 9248, companion paper 9263, companion paper 9405
 8181	wybuch	P	working notes B7, companion paper 9248
-8191	Warszaw	N	C1 8979 "odstawić do []·"; a6753 "łącznikowego do []·", "łącznikowym w []· jest major"; a6395 "pochowano w []"
+8191	Lwów	P	companion papers 9293, 9317; 8979 "ić do [] · .."; 9297 "wschód od [] . w"; 36971 "ki około [] · ,"; 36982 "jon ie [] a przybiera"; version 1: Warszaw
 8208		U	open
 8230	natychmiast	P	companion paper 9234, paper 10.5281/zenodo.25731557
 8258		U	open
@@ -241,7 +238,7 @@ unit	value	tier	source / evidence
 8313		U	open
 8376	koncentrow	N	C1 8988.1 "rozkaz s-[]-ania"; a6681 "ma być s-[]-ana 2 armja"; b6374 "ma się []-ać większe siły"
 8386	ne	P	working notes B6, working notes B7, companion paper 9244, companion paper 9248
-8418		U	open
+8418	narod	P	companion paper 9293; 8986 "komisja Lig [] za nie"; 9296 "opinj ji [] litew ski"; o9402 p.95 "ch sił []"
 8469	demarkacyjn	P	working notes B3, companion paper 9241
 8500	en	P	companion paper 9248, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9363, companion paper 9369, companion paper 9390, companion paper 9395
 8574	owi	P	working notes B14, working notes B6, companion paper 9244, companion paper 9362, companion paper 9417, companion paper 9427
@@ -252,25 +249,24 @@ unit	value	tier	source / evidence
 8631		U	open
 8643		U	open
 8682		U	open
-8687		C	conjecture (key grade C or one place)
+8687	istnie	P	companion paper 9325; 8986 ". -? [] je porozumienie"; 9461 "bolszewick im [] je tam"; 40718 "[] je pewn"; 9333 "tako w [] je ."
 8739	12	P	companion paper 9241, paper 10.5281/zenodo.25731807, companion paper 9369, companion paper 9390, paper 10.5281/zenodo.25731557
 8749	ach	P	working notes B3, companion paper 9241, companion paper 9363
 8807		U	open
 8858	da	P	working notes B19, companion paper 9325.py, companion paper 9363
 8884	:	P	companion paper 9234, companion paper 9241, companion paper 9263, paper 10.5281/zenodo.25731807, companion paper 9285, companion paper 9363, companion paper 9395, companion paper 9417, companion paper 9427
 8906	·	P	working notes B12, paper 10.5281/zenodo.25730215, companion paper 9263, companion paper 9369, companion paper 9390, companion paper 9395, companion paper 9405, paper 10.5281/zenodo.25731557, companion paper 9417, companion paper 9427
-8933		C	conjecture (key grade C or one place)
+8933	aw	P	companion papers 8984, 9275; 8988 "^4 .. [] o .."; 9254 "^3 cz [] y ,"; 8984 "2 ) [] .. owane"; 36140 "na żołd [] an s"
 8944		U	open
 8980	57	P	paper on CypherSolver 9445, 9446 (github.com/markprizmic1-source/preprints, commit 557e835)
-9024		C	conjecture (key grade C or one place)
+9024	wschód	N	8988 "ów na [] od Kle"; 44064 "się na [] . zaję"; 44088 "uje na [] od równe"; 6417 "zna ( [] od nie"
 9044		U	open
 9047	strzelc	N	key C raised: C1 8988.1 "14 dywizja []-ów", "dywizja []-ów"; a6651 "1-go dywizja []-ów sowieckich"
 9098	ni	P	paper 10.5281/zenodo.25732163
 9173	ił	P	companion paper 9363, companion paper 9383
 9243	ra	P	companion paper 6832.py, companion paper 9241, companion paper 9358, companion paper 9417, companion paper 9427
 9256		U	open
-9269		U	open
-9279	landzk	P	working notes B7, companion paper 9248
+9269	Kle	P	companion paper 9293; 8988 "wschód od [] c ka"; 9303 "Dubn(o) , [] wa n"; 9459 "ie i [] b? w"; 9421 "rec - [] c k"
 9351	piln	P	companion paper 9248, paper 10.5281/zenodo.25731557
 9381	zupełnie	P	working notes B12, paper 10.5281/zenodo.25731807, companion paper 9405, paper 10.5281/zenodo.25731557
 9387	koncentruj	P	working notes B12, working notes B7, companion paper 9248, companion paper 9405
@@ -291,3 +287,8 @@ unit	value	tier	source / evidence
 9938	27	P	working notes B11, working notes B12, paper 10.5281/zenodo.25731807, companion paper 9395, companion paper 9405
 9960	porusza	P	paper 10.5281/zenodo.25732479
 9991	większe	P	working notes B12, companion paper 9241, companion paper 9263, companion paper 9405
+9167	ki	N	8988 "na nad? [] po ul"; 9296 "do wal [] z pol"; 9297 ".. ^6 [] i .."; 9460 "broń ni [] , .."; version 1: i
+3885	możliw	N	8986 "porozumienie polsko-litewskie mało []e"; 9381 "zawarcie rozejmu []e"; 7027 "stąd nie []e"; version 1: ton
+3086	wykaz	N	9157 "przesłać [] sił wojskowych polskich"; 8986 "komunikuje się [] internowanych"
+9279	ską	N	8983 "sprowokować pol[] interwencję"; 9462 "ukraiń[]"; 10189 "z delegacją fiń[]"; version 1: landzk
+4873	przekroczyli	N	9296 "Litwini [] ją zbrojnie, są więc stroną zaczepną"; 8988 "bolszewicy [] linję pasa neutralnego oraz granicę państwa"; 9381 "[] linję Clemenceau"; 9377 "bolszewicy [] linję Wilji"; 44131, 44132 "[]-śmy linję" (obsadzili not excluded)

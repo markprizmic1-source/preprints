@@ -12,7 +12,7 @@ unit	value	tier	source / evidence
 0256	Zborów	N	M9301 "pod [] i Załoźce"; M9303 "zajęliśmy [], Załoźce, Dubno"; two telegrams: M9301 "stoją pod [] i Załoźcami", M9303 "zajęliśmy [], Załoźce, Dubno"
 
 0267	ia	P	companion papers 9248, 9358, 9383 (key: "ia", grade C)
-0268	łem	C	M9314 "z materja-[] wojennym"
+0268	łem	P	companion paper 6385; 9314 "z materia [] wojenn m"; 6386 "ści s [] porozumieniu z"
 
 0301	walka	N	9393 "w []ch na wschód od Berezyny"; 9269 "[]mi"; M9295 "w pomyślnych []ch". Replaces "miejsca" (p9263)
 
@@ -22,7 +22,7 @@ unit	value	tier	source / evidence
 0472	parowoz	P	companion paper 9363
 0489	x	C	M9296 key word pu-me-[] = pumex
 
-0501		U	
+0501	ura	P	companion paper 9266; 9304 "is e [] nie zezwal(a)"; 9276 "rządu , [] nia"; 9435 "y . [] nia"; 6431 "naprzód . [] nia na"
 0510	kr	P	companion paper 9325
 0555	m	P	companion papers 9241, 9248, 9263, 9285, 9390, 9405, 9417, 9427 (key: "m", grade C)
 0590	Kowel	C	M9299 "w rejonie []" (12-13 Sep); a6560 "za Bug w kierunku []"; a6510 "opuszczając []"
@@ -33,7 +33,7 @@ unit	value	tier	source / evidence
 0616	00	P	companion paper 9395
 0634	tam	P	companion papers 6832, 9369, 9417, 9427 (key: "tam", grade C)
 0684	m	P	companion papers 9241, 9248, 9285, 9363, 9369, 9383, 9390, 9395, 9405, 9417, 9427 (key: "m", grade C)
-0719	młod	C	M9298 "10 []szych, 30 żołnierzy"
+0719	niż	P	companion paper 9457; 9298 "ch 10 [] szy ch"; 9460 ".. j [] był o"; 50285 "po [] szy rozkaz"; 7031 "[] ej poda"; version 1: młod
 
 0736	tu	N	a6368 "po powro-[] do kraju"; b6838 "napotka [] na przeszkody"; M9296 key word me-[]-s; M9287 "od słowa me-[]-s"
 
@@ -56,7 +56,7 @@ unit	value	tier	source / evidence
 0978	się	P	companion papers 9395, 9417, 9427 (key: "się", grade C)
 1044	jest	N	a6682 "Wilno [] obecnie ważnym punktem"; M9297 "szyfr ze znakiem 50 [] szyfrem"; M9414 "którego ...ym [] Borys Sawinkow"; b6422 "rada zmuszona [] do"
 
-1059		U	
+1059	28	P	companion papers 6297, 6466, 6503; 9314 ".. jeńców [] dział kilkaset"; 9460 "państwa . [] listopad sta"; 6268 "cz wyjechał [] 1 ,"; 9318 ".. · [] dział oraz"
 1068	uzna	C	M9303 "wobec nie-[]-ania przez Litwinów linji demarkacyjnej Focha"
 
 1083	strat	P	companion papers 9390, 9405
@@ -72,7 +72,7 @@ unit	value	tier	source / evidence
 
 1541		U	
 1600		U	
-1655		U	
+1655	udan	P	companion paper 9266; 9297 "centrum : [] e wypad"; 9432 "po nie [] ej akcj"
 1750	jak	P	companion papers 9248, 9369 (key: "jak", grade C)
 1763		U	
 1789	pomyśln	P	companion papers 9362, 9367, 9383
@@ -85,9 +85,9 @@ unit	value	tier	source / evidence
 2064	·	P	companion papers 6832, 9241, 9263, 9390 (key: "·", grade C)
 2065	prowokacyjn	C	M9314 "[]e zachowanie się Litwinów"
 
-2137	kierować	C	M9302 "należy nadal [] się dyrektywami"
+2137	kierować	N	9302 "należy nadal [] się dyrekt"; 78086 "galicja · [] na e"; 9419 "wojny i [] ich do"
 
-2143		U	
+2143	400	N	9293 "bior jąc [] jeńców i"; 44131 "kulomiot ów [] wagonów i"; o9404 p.109 "^3 lu [] tysięcy ("
 2176	em/im (ending)	P	companion paper 9248
 2185	ostrzeliw	P	companion paper 9248
 2215	ch	P	companion papers 6832, 9234, 9241, 9248, 9263, 9285, 9358, 9363, 9369, 9383, 9395, 9405, 9417, 9427 (key: "ch", grade C)
@@ -99,7 +99,7 @@ unit	value	tier	source / evidence
 2390		U	
 2516	nieprzyjacielski	P	companion paper 9390
 2624	· (abbreviation)	P	companion paper 9263
-2627	zię	C	M9295 "w-[]-liśmy" = wzięliśmy; one place
+2627	zię	N	9295 "ch w [] liś my"; 36920 ". w [] to 2000??"; 9354 "m w [] l ły"; 36956 ". w [] to przeszło"
 
 2662	ywa	N	M9302 "dyrekt-[]-mi"; a6423 "nie ...[]"
 
@@ -110,7 +110,7 @@ unit	value	tier	source / evidence
 2789	mieli	C	M9314 "Litwini [] rozpocząć dziś"
 
 2834		U	
-2912	Kalwarj	C	M9303 "przerwane rokowania z Litwinami w []" (Kalwarja talks, Sep 1920)
+2912	Kalwarj	N	9303 "mi w [] · grup(a)"; 44126 "linj ji [] - pol"
 
 2925	.	N	abbreviation point: M9294 "Bu[] wycofał się"; M8991 "do h[]"; a6429 "Me[] musi się zgłosić"; a6566 "pułkownik Ma[] posiada"; a6584 "w g[] czeka"; b6738 "ukraińsk[]"
 
@@ -139,7 +139,7 @@ unit	value	tier	source / evidence
 
 3226	przyj	N	M9296 "[]-ę-ła Rada Najwyższa"; 9254 "[]-i-ęcie tej linji było konieczne". Replaces "za" (B3, p9241)
 
-3250		U	
+3250	tajn	N	9314 "jest ściśl [] ą"; 37798 "ą ściśl [] ą depesz"
 3313		U	
 3339	dotychczas	P	companion papers 9325, 9390, 9395, 9405, 9417, 9427
 3371		U	
@@ -156,7 +156,7 @@ unit	value	tier	source / evidence
 3779	j	P	companion papers 9234, 9241, 9248, 9263, 9285, 9363, 9369, 9383, 9417, 9427 (key: "j", grade C)
 3848	traktat (2nd unit)	P	companion papers 9241, 9285, 9390
 3855		U	
-3945	ste	C	key grade C; M9301 "bere^4-[]-cz-ko" = Beresteczko
+3945	ste	P	companion paper 6297; 9301 "berezyn ^4 [] cz ko"; 6310 "h pol [] na"; 6736 "^4 ca [] k do"; 6576 "wi .. [] r n"
 
 3977	teren	P	companion paper 9405
 4043	szym	P	companion papers 9417, 9427
@@ -164,8 +164,8 @@ unit	value	tier	source / evidence
 4069	łu	P	companion papers 9244, 9362, 9363, 9390
 4098	pu	N	a6371 "fabryki []-ti-ło-wsk-ie" = Putiłowskie; a6418 twice "[]-d-ów" = pudów; M9296 key word []-me-x
 
-4131	Prypec	C	proposed in 9395
-4140		U	
+4131	Prypec	P	companion paper 9395; 9314 "aż? do [] · oczyszczamy?"; 9460 "row rzeka [] cze ka"; 27344 "północ od [] i oddziały"
+4140	Kamieniec	N	9293 ". w [] litewsk em/im"; 38933 "na i [] · kto"
 4236	ki	P	companion papers 9241, 9248, 9395 (key: "ki", grade C)
 4291	przekroczył	N	M9301 "armja ukraińska ... []a Seret"; a6423 "[]a granicę"; b6421 "[] granicę w rejonie"
 
@@ -175,7 +175,7 @@ unit	value	tier	source / evidence
 
 4351	s	N	b6564 "biały-[]-toku"; M9300 "S-[]..[]-ów" (Strusów, beside Mikulińce); names M9291, a6314, a6398 
 
-4414		U	
+4414	35	N	9315 "jeńców i [] karabin ."; 36920 "dział i [] karabin ów"; 6514 "idzie o [] ty się"; 6564 "dział i [] karabin ów"
 4441	7	P	companion papers 9275, 9358, 9369
 4482	praw	N	b6291 "na []ym skrzydłem"; b6431 "na []ym skrzydle bez zmian"; b6574 "niema []a wychodzenia"; M9296 "sprzecznego z []ami Polski", "[]a narodu litewskiego ... uszanowane"
 
@@ -187,14 +187,13 @@ unit	value	tier	source / evidence
 
 4583	zeznaj	C	M9314 "jeńcy []ą, że"
 
-4615	zewnątrz	C	M9296 only
+4615	zewnątrz	P	companion paper 9445; 9296 "zająć na [] następując e"; 9446 "m na [] . co"; o9408 p.121 ".. .. []"
 
 4669	Kobryń	N	M9300 "ataki bolszewików na [] odparto" (19 Sep); M9299 (13-14 Sep) line "Krystynopol-Uściług-..-[]"; b6586 line "kanał Dniepr-Bug, []" (Kobryń taken 12 Sep 1920)
 
 4684	seret	P	companion papers 9363, 9383
 4700		U	
 4850	rządem	P	companion papers 9275, 9362
-4873	przekracza	N	M9296 "Litwini []ją zbrojnie"; f9377 "Mińsk, front [] linję Wilejki"; f9381 "Sokółkę. [] linję". Replaces "osiągnęli" (C, B13)
 
 4948		U	
 4953	jeńc	P	companion paper 9275
@@ -205,7 +204,7 @@ unit	value	tier	source / evidence
 
 5121	dwó(ch)	P	companion paper 6832
 5125	skie	P	companion paper 9358
-5174		U	
+5174	6	P	companion paper 9266; 9314 "t , [] .. armja"; 9422 "27 września [] armj sowiec"; 6690 "utworzon a [] armja –"; 6417 "będzie 1 [] armj a"
 5210	)	P	companion papers 9234, 9241, 9285 (key: ")", grade C)
 5317	Grod	N	key grade C; M9296 "linją Wilno-[]no"; b6421 "Wilnu, []..."; a6480 "pod []n"
 
@@ -218,12 +217,12 @@ unit	value	tier	source / evidence
 5569	trzyma	N	key grade C; M9437 "w-s-[]-nie akcji" = wstrzymanie; a6425 "prze-[]-ni"
 
 5631	; (separator)	P	companion papers 9238, 9325, 9363
-5639		U	
+5639	spe	P	companion paper 6427; 9297 "· używać [] .. l"; 7036 "ć generała [] a e"
 5652	ch	P	companion papers 9241, 9263, 9285, 9383, 9390, 9395, 9405, 9417, 9427 (key: "ch", grade C)
 5685	Stochód	P	companion papers 9362, 9383
 5716	ej (key.tsv says e)	P	companion paper 9325 (key: "e", grade B)
 5750	ami	P	companion papers 9241, 9263, 9390, 9395, 9417, 9427 (key: "ami", grade C)
-5755	korpus	N	key grade C; M9315 "..-go []u sowieck."; b6422 "11 [] wojsk polskich"; b7023 "2-go []"
+5755	dywizj	P	companion papers 8975, 9266, 9330; 9315 ".. -go [] sowiec ską"; 8988 "odcinku 11 [] dnia 13"; 9459 "odcinku 8 [] własna .."; 9380 ".. -go [] sowiec ."; version 1: korpus
 
 5768	9	N	key grade C; M9306 same; b6384 "z [] października"; a6303 "na nr ..[]"
 
@@ -241,7 +240,7 @@ unit	value	tier	source / evidence
 
 6047	motyw	C	M9296 twice, one telegram
 
-6077	zmus	C	M9314
+6077	zmus	N	9314 "ości – [] ił o"; 9464 "go już [] .. o"; 37907 "Lwów . [] ił a"; o9395 p.50 "atak je [] w ej"
 
 6161		U	
 6181		U	
@@ -257,7 +256,7 @@ unit	value	tier	source / evidence
 6400	obserw	P	companion paper 8992-9411 (10.5281/zenodo.25730215); M9411 "należy ściśle []ować przybycie oddziałów"; M9411b "bacznie []ować ruch transportów"; a6361 "sprawdzić i []ować"
 
 6405	wysłan	P	companion papers 6832, 9241, 9275
-6412	pragni	C	M9296 "ogół litewski []e porozumienia z Polską"
+6412	chce	N	9296 "lit ski [] porozumieni a"; 44126 "yć nie [] ^3 ą"; 37524 "cy nie [] ^3 ą"; 6583 ".. ch [] ^3 ą"; version 1: pragni
 
 6422	Suwałk	N	M9295 "na linji []-9865 odrzucono atakujące oddziały litewskie"; M9294 "linję 9865-[]"; ^3 = suw: 9399 "władzę []^3-e-ren-ną" = suwerenną; a6357 "zupełnej []^3-e-ren-ności wolnego miasta". Replaces "zupełn" (B11, p9395)
 
@@ -266,18 +265,18 @@ unit	value	tier	source / evidence
 6558	dziś	P	companion papers 9238, 9363, 9369, 9383
 6604	ter	P	companion papers 6832, 9248, 9275, 9285
 6614	wypad	P	companion papers 9248, 9263, 9285, 9363, 9417, 9427 (key: "wypad", grade C)
-6632	mało	C	M9297, M9298 before "ryt" (Małoryta)
+6632	mało	N	9297 "y na [] ryt y"; 9298 "jon ie [] ry t"; 8986 "litew skie [] możliw e"; 9460 "ę : [] mo linj"; 9254 ".. ponieważ [] .. ła"
 
 6638	kuźnic	P	companion paper 9363
 6640	Ryg	P	companion paper 8992-9411 (10.5281/zenodo.25730215); key grade C; M8994 "do [] przez Dźwińsk"; a6267 "wyjeżdżam do [] 9 bm."; a6265 "łączność z []"; a6308 "z Łotwą w []"
 
 6642	10	P	companion papers 9263, 9285, 9395 (key: "10", grade C)
-6662	uwzględniając	C	M9304
+6662	ze względu na	P	companion paper 6472; 9304 "naczdow , [] znaczne koszt"; 9283 "[] konieczn ości"; 6848 "moż .. [] ^8 ów"; o9435 p.118 "uzysk .. [] .. .."; version 1: uwzględniając
 
 6750		U	
 6771	są	P	companion paper 9275
-6812		U	
-6826	43	C	M9306 "szyfrogram nr []-21-9 z 19 września" = register 43219 of 19 Sep (M9300)
+6812	Brzo(s)	P	companion paper 9300; 9314 "onie ^4 [] etów i"; 9315 "onie ^4 [] etów i"; 9305 "ś my [] ^4 sto"; 44064 "jon ie [] to wic"; o9387 p.109 "depesz(e) . [] ^4 ej"
+6826	43	P	companion paper 9445; 9306 "ie nr [] 21 9"; 50285 "2 nr [] .. -go"; 9445 "nr 57 [] 3 i"; 6393 "c , [] -? ."
 
 6877	ustal	N	M9314 key word in-d-[]^3-r-ia = industria; b6291 "[]enia terminu"
 
@@ -297,16 +296,16 @@ unit	value	tier	source / evidence
 7123	sposób	P	companion papers 9244, 9325, 9363
 7146	krotn	P	companion paper 9263
 7155	pn	P	companion paper 9390
-7190		U	
-7264	nic	C	M9297 ku-ź-[]
+7190	3000	P	companion papers 9317, 9330; 9297 "liś my [] jeńców 2"; 9315 "bior jąc [] jeńców i"; 9318 "my : [] jeńców 3"; 36956 "ji przeszło [] jeńców .."; 9330 "dalsz ych [] jeńców i"
+7264	nic	N	9297 "ku ź? [] . w"; 9463 "go spraw [] . zarz"; 36920 "wi sz? [] , Międzyrzec"
 
 7288		U	
-7408	sprzeczn	C	M9296 "traktatu ... []ego z prawami Polski"
+7408	sprzeczn	P	companion paper 6503; 9296 "bolszewick iego [] ego z"; 6515 "y bez [] e ."; o9333 p.18 "^3 kr [] t związan"
 
 7495	odrzuc	P	companion paper 9362
 7496	wagonów	N	key grade C; M9314 "1500 []"; a6324, a7162
 
-7542	dziś	C	M9299 "[] wyjeżdża nasza delegacja pokojowa do Rygi"
+7542	dziś	N	9299 "spokój . [] wyjeżdża nasza"; 9461 "n ą [] poda ne"; 1753 "na . [] .. .."; 6288 "cz e [] o .."
 
 7587	niechęć	C	M9296 "wyraźna [] do walki z Pol."
 
@@ -333,7 +332,7 @@ unit	value	tier	source / evidence
 8106	jon	P	companion papers 9383, 9390, 9395 (key: "jon", grade C)
 8191	Lwów	N	M9297 "walki na Dniestrze i na wschód od []"; a6395 "pochowano w []ie dnia 13 (pilots)"; a6753 "oficera łącznikowego do []"
 
-8194		U	
+8194	15	P	companion paper 9266; 9314 "liś my [] 00 jeńców"; 9458 "^6 uje [] 0 tysięcy"; 9422 "y , [] i ł"; 6516 "10 i [] armj ^3"
 8260	licz	N	M9314 "nieprze-[]-ona"; a6398 "Stan-s-[]-ki" (Stanslicki)
 
 8277	narzuc	C	M9296 "chcą siłą []ić Polsce uznanie traktatu"
@@ -367,7 +366,7 @@ unit	value	tier	source / evidence
 
 8871	zmusza	P	companion paper 9395
 8884	:	P	companion papers 9234, 9241, 9263, 9285, 9363, 9395, 9417, 9427 (key: ":", grade C)
-8947		U	
+8947	kilkaset	N	9314 "28 dział [] k ."; 36918 "ę to [] jeńców i"; 6498 "ę to [] jeńców i"
 8975	lecz	P	companion papers 9417, 9427
 9091	litw (cut ^4)	P	companion papers 9234, 9241, 9263
 9098	ni	N	key grade C "n"; M9314 "z []-ch 120"; a6423 "od []-ch"; a6668 "ochot-[]-ków"
@@ -384,7 +383,7 @@ unit	value	tier	source / evidence
 
 9242	6	N	M9296 point []) between 5 and 7; a6272 "[] armja wycofuje się"; a6290 "2, 4 i [] armja". Settles "3 or 7" (p9263)
 
-9269	Kle	C	M9303 "[]-wa-n" = Klewań
+9269	Kle	N	9303 "Dubn(o) , [] wa n"; 8988 "wschód od [] c ka"; 9459 "ie i [] b? w"; 9421 "rec - [] c k"
 
 9277		U	
 9289	spokój	P	companion papers 9234, 9244, 9248, 9383, 9390, 9395
@@ -408,8 +407,8 @@ unit	value	tier	source / evidence
 
 9709	może	C	M9296 "teren ... nie [] być terenem działań wojennych"
 
-9715	29	C	key grade C
-9724	podda	C	M9296 "żołnierze []ją się"
+9715	29	P	companion papers 6472, 6832, 8975; 9314 "m nr [] jest ściśl"; 8989 "z dnia [] bm ."; 9460 "lu .. [] bm na"; 44126 "polsk dnia [] września roz"
+9724	podda	N	9296 "żołnierz e [] ją się"; 44126 "ą i [] ją się"; 6835 "2 8 [] . .."; o9372 p.25 ".. .. [] .. .."
 
 9861		U	
 9865	August(ów)	N	M9295, M9294 line with Suwałki; b6574 (31 Aug) "na północy ... []" 
@@ -420,4 +419,5 @@ unit	value	tier	source / evidence
 9923		U	
 9968		U	
 9994	pu	N	a6651 "[]-ti-ło-w-skie" (Putilov works); M9314 key word []-l-v-in-u-s = pulvinus
-
+9167	ki	N	9296 "do wal [] z pol"; 9297 ".. ^6 [] i .."; 8988 "na nad? [] po ul"; 9460 "broń ni [] , .."; 9462 "i ludz [] . 17"; version 1: i
+4873	przekroczyli	N	9296 "Litwini [] ją zbrojnie, są więc stroną zaczepną"; 8988 "bolszewicy [] linję pasa neutralnego oraz granicę państwa"; 9381 "[] linję Clemenceau"; 9377 "bolszewicy [] linję Wilji"; 44131, 44132 "[]-śmy linję" (obsadzili not excluded)

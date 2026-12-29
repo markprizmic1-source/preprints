@@ -5,7 +5,7 @@
 unit	value	tier	source	evidence
 0391	wro	B	this paper	6389 rozkaz do ..ego po-[..]-tu i zgłoszenia; 6368 po-[..]-(tu) do kraju; 9381 od-[..]-cie
 0472	parowoz	A	this paper	6324 by [..]-y te nie zostały; 7162 przez [..]-y do; 9382 [..]-ów; reply of 29 Jun (PIA 701-002-025-036): "wydostanie parowozów"
-0583	wydost	B	this paper	b7026 w celu [..]-anie zezwolenia na przejazd; 9382 [..]-anie parowozów; reply of 29 Jun has "wydostanie parowozów"
+0583	uzysk	A	version 2	9382 "m jest [] anie 4"; 9458 "należy o [] anie .."; 10112 "liw ości [] an ia"; 8985 "nadto na [] an ie"; version 1: {wydost}
 0797	chodz	A	this paper	6323 nie [..]-i tu o przedstawiciela; o9427 pp.88-89 roz-[..]-i się; 9380 od-[..]-ą na front
 0891	przewiez	A	this paper	b6416 [..]-ono; b6575.2, b6838, b6842 [..]-ie-nia koleją / z bronią; 9382 [..]-ie-ni będą
 0916	s(ku)	S	this paper	9380 [..][..]-l-ski = Skulski, minister of the interior from 24 Jul 1920; split between 0916 and 9541 open
@@ -14,7 +14,7 @@ unit	value	tier	source	evidence
 1495	iać	S	this paper	9363 we Francji załatw-[..] ma na razie
 1575	kierunek	A	this paper	b7023 liczebność .. i [..] przerzucenia; 9382 [..]^5-jąc się do granicy
 1696	nr	A	this paper	6395 [..] 44..; 6418 [..] 51263; b6416 [..] 5840 9/2; 9365
-1704	żąda	A	this paper	(agp1p7 proposal C, credit): b6414 za-żąda-ł twice; b6810 za-żąda-no; o9428 za-żąda-ł twice; 9381 żąda-ne
+1704	proponowa	A	version 2	9381 "e ; [] ne przez"; 9460 "j i [] ł termin"; 9463 "bolszewicy za [] li w"; 9235 "y za [] n przez"; version 1: {żąda}
 1848	yli	S	this paper	9381 przekrocz-[..] Zbrucz
 1859	przerwani	B	this paper	b6294 [..]-e frontu w kierunku; b7062 przeciwdziałać [..]-u łączności obu armji; 9380 Na linji Niemna [..]-e naszego frontu
 201?	i	B	this paper	(hole rule, as batch 10 for 8004): 9365 group 326? under a punch hole = frame 201x; of 2010-2019 only 2010 (i, key B) fits "Zal-esk-[i] łącznikowi" (2011 ż, 2013 prasow, 2015 nawiązan, 2017 świ do not; the rest have no value)
@@ -30,7 +30,6 @@ unit	value	tier	source	evidence
 3612	stał	A	this paper	6684 celem zorganizowania [..]-ego (kurjera), 2 razy; 6267 zorganizować [..]-e i ..-e dostarczanie; 6682 można na [..]-e; 9365 z posłem [..]-y kont(akt)
 3669	cy	A	this paper	o9404 pp.109-110 czterysta ty-się-[..]) karabinów; 9382 Bre-dow-[..]
 3807	oficerami	S	this paper	9363 zostają nadal [..] łącznikowymi
-3885	możliw	B	this paper	b7027 ..enia stąd nie [..]-e; 9381 zawarcie rozejmu [..]-e. Differs from B2 (ton, S)
 4316	baterj	B	this paper	(crib): 9380 zdobyto [..]-ę, tabory; communiqué 605 "zdobywając całą baterję z zaprzęgiem"; 6426 ..ów ..ów i [..]-i
 4329	popłoch	B	this paper	(crib): 9380 cofa się w [..]-u; communiqué 605 (24 Jul): "Nieprzyjaciel cofa się w popłochu za Styr"
 4684	seret	B	this paper	b6586 frontu biegnie wzdłuż [..]-u; o9383 wzdłuż [..]-u; 9381 Styr - [..]; communiqué 609: "Nad Styrem i Seretem"
@@ -67,7 +66,7 @@ unit	value	tier	source	evidence
 0619	francj	O	companion reading	batch 3 P, batch 18 A (both cite 9363); corrects key C "pro"
 0695	posł	O	companion reading	batch 13 B
 0896	żąda	O	companion reading	batch 8, batch 14
-1562	zagranicznych	O	companion reading	batch 5 A, batch 9 K (MS[Z])
+1562	spraw zagranicznych	A	version 2	9380 "ski , [] sap ie"; 9457 "a ministerstw [] decyz ja"; 9460 "do ms [] z 19"; 9463 "e ms [] jest już"; version 1: zagranicznych
 1574	ogiń	O	companion reading	batch 14 S; here a 2nd place
 1595	kapitan	O	companion reading	batch 13 B, batch 18 A
 1599	ił	O	companion reading	batch 14 P
@@ -85,7 +84,7 @@ unit	value	tier	source	evidence
 5207	przy	O	companion reading	batch 5 A, batch 6 A
 5631	;	O	companion reading	batch 2 P, batch 19 A
 5902	podwołoczysk	O	companion reading	batch 13 B
-5937	nasze	O	companion reading	batch 5, batch 6 A (6380 szyfru nasze-go; 7007 nasze-mi okrętami)
+5937	własne	A	version 2	7032 imiona [] osób, miejscowości; 6380 szyfru []go; 9464 nie posiada jeszcze []go portu wojennego; 9244 na [] terytorjum; version 1: nasze
 6184	linja	O	agp1p7 proposal (CypherSolver PR 3597)	agp1p7 proposal, batch 19 X
 6424	wadow	O	companion reading	batch 13 B (cites ocr9363)
 6479	rzeki	O	companion reading	batch 14 P
@@ -129,10 +128,24 @@ unit	value	tier	source	evidence
 1217	moją	C	conjecture	9363 Zwijając [..] misję
 1226	rozbic|okrąż	C	conjecture	9380 doprowadziła do [..]-ia części
 1290	przynajmniej	C	conjecture	9382 do ..owania [..] pewnej części
-2049	oraz|także	C	conjecture	9362 z marszałkiem [..] do .. dyspozycji; 6584 telegram wysłany [..] do Gdańska; 7030 [..] przez Berlin
-2308	2 or 5	C	conjecture	batch 11 A reads 2 (9398 cites our 27307 as Ew/2), batch 6 A reads 5: the two readings disagree; not counted
-3148	następne	C	conjecture	9382 [..] odchodzić będą w ..ach
-4873	osiągnęli	C	conjecture	batch 13 C
-5755	korpus	C	conjecture	b7023 skład i liczebność 2-go [..]
+2049	bezpośrednio	A	version 2	9363 "łącznik owymi [] przy marszał"; 7036 "jad ę [] przez Berl(in)"; 9362 "marszał kiem [] do moj"; 9419 "gl a [] . proszę"
+2308	5	A	version 2	9382 ".. może [] -go lipca"; 9296 "[] ) rząd"; 9314 "e ataki [] dywizj i"; 9460 "z dnia [] listopad w"
+3148	następnie	A	version 2	9382 "u , [] od chodz"; 8988 ".. , [] zaję li"; 36140 "go a [] .. bli"; 6360 "ły by [] wymienion e"
+4873	przekroczyli	A	version 2	9381 "bo . [] linj ję"; 8988 "13 bolszewicy [] linj ę"; 9296 "win… ^4 [] ją zbro"; 9377 "północnym bolszewicy [] linję wile"
+5755	dywizj	A	version 2	9380 ".. -go [] sowiec ."; 8988 "odcinku 11 [] dnia 13"; 9315 ".. -go [] sowiec ską"; 9459 "odcinku 8 [] własna .."
 6865	?	C	conjecture	do w-[..] in 9363 and 9365
 8434	?	C	conjecture	
+5716	ej	A	version 2	9380 "armj ochotnicz [] od chodz"; 8989 "linji demarkacyjn [] pas a"; 9295 "w r [] jon ie"; 9296 "uje prawdziw [] opinj ji"; version 1: e
+7994	owco	A	version 2	9363 "roz wadow []"; 10189 "deni kin [] m bolszewicy"; 7038 "roz wadow [] wyjechał 2"; 6308 "i .. [] zawier ją"
+1487	porozumieniu	A	version 2	9382 "w [] z porucznik"; 9358 "ć w [] z posł"; 9379 "naczdow po [] się z"; 6386 "s łem [] z generał"; version 1: związku
+9749	ofiar	A	version 2	9382 "ą do [] ^5 owa"; 6466 "bardzo na [] ^5 no"; 6844 ".. państwa [] ^5 owa"
+9586	lot	A	version 2	9382 "e . [] o s"; 36140 "eskadr y [] nicz e"; 9333 "o ruch [] ni czy"; 6584 ", pi [] i d"; version 1: t
+0555	m	A	version 2	9382 "konieczn y [] jest uzysk"; 8988 "na miejsce [] ło dzia"; 9297 "^5 y [] , druga"; 9314 "k . [] . 12"
+0380	.	A	version 2	9382 "do galac [] , w"; 9381 "kę bo [] przekroczyli linj"; 9296 ") li [] ch c"; 9463 "li w [] krajow? ie"; 9464 "rząd w [] nie .."
+7214	dniow	A	version 2	9382 ".. ^3 [] ych ."; 9265 ".. ^3 [] ego opóźn"; 9435 "nim kilko [] y m"; 9257 "5 · [] ego opóźn"
+5941	Sokółk	B	version 2	9381 "zaję li [] , kuźnic"; 9346 "zaję ły [] . na"
+7084	Pińsk	A	version 2	9381 "kuźnic , [] . na"; 44131 "liś my [] od południ"; 44132 "liś my [] bior jąc"; 45536 "wschód od [] · wziąć"
+2683	zajmu	A	version 2	9381 "zbrucz . [] jąc so"; 9462 "etów , [] jąc nadto"; 9422 "6 armja [] e na"
+4482	praw	A	version 2	9381 ".. ^3 [] a ,"; 9296 "ego z [] ami polsk"; 9463 "cia i [] o wyjazd"; 36140 "ch według [] a francusk"
+3407	delegac	A	version 2	9365 "?? wojskow [] .. przy"; 9446 "y należ [] ji cywiln"; o9365 p.88 "łącznik wojskow [] kont utrzymyw"
+3885	możliw	B	this paper	b7027 ..enia stąd nie [..]-e; 9381 zawarcie rozejmu [..]-e. Differs from B2 (ton, S)
