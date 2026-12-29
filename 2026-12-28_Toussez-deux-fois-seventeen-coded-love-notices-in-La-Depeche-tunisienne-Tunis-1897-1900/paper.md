@@ -1,9 +1,9 @@
 ---
-title: "« Toussez deux fois »: twenty-one coded love notices in *La Dépêche tunisienne*, Tunis, 1897–1900"
+title: "« Toussez deux fois »: thirty-seven coded love notices in *La Dépêche tunisienne*, Tunis, 1897–1900"
 author: "Mark Vladimir Prizmic`\\\\`{=latex}`\\small`{=latex} Independent Researcher, Anaheim, CA; ORCID 0009-0005-7729-3029"
 header-includes:
   - \usepackage{xurl}
-date: "Working paper, version 2, 28 December 2026"
+date: "Working paper, version 3, 28 December 2026"
 geometry: margin=2.2cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -11,7 +11,7 @@ mainfont: DejaVu Serif
 
 ## Abstract
 
-*La Dépêche tunisienne*, the main French daily of Tunis, printed coded private messages in its *Petite correspondance* column. This paper gives the text, a reading and an English translation of twenty-one notices of 1897–1900 read here for the first time or more fully than before, and of three more already read by others. They are taken from the page images on Gallica. The keys are simple: two shifts in an alphabet without W, one shift in the full alphabet, two substitution alphabets, a number alphabet and words written backwards. Of the 1,050 words of the twenty-one notices, 1,028 (97.9%) are read; every notice is read at 90% or more. Most come from a few correspondents: a man who signs Albert, writing to "adorée" and "mignon" in 1897–99 (his notices mention Médenine, Tataouine, Versailles, Paris and Sfax); a man who signs Albert in July 1897 and arranges to pass letters at the band concert without her brother noticing; an "I." writing to "J."; a "V." or "A." writing to Vanda; and a Vercingétorix writing to Marguerite.
+*La Dépêche tunisienne*, the main French daily of Tunis, printed coded private messages in its *Petite correspondance* column. This paper gives the text, a reading and an English translation of thirty-seven notices of 1897–1900 read here for the first time or more fully than before, and of four more already read by others. They are taken from the page images on Gallica. The keys are simple: two shifts in an alphabet without W, one shift in the full alphabet, two substitution alphabets, a number alphabet and words written backwards. Of the 1,686 words of the thirty-seven notices, 1,636 (97.0%) are read; 31 notices are read at 90% or more and every notice at 84% or more, counting each unread figure sign as an unread word. Most come from a few correspondents: a man who signs Albert, writing to "adorée" and "mignon" in 1897–99 (his notices mention Médenine, Tataouine, Versailles, Paris and Sfax); a man who signs Albert in July 1897 and arranges to pass letters at the band concert without her brother noticing; an "I." writing to "J."; a "B15" writing to Berthe from Béja and Tunis in 1897 and 1900 in a figure cipher with word signs; a man writing backwards to Henriette in 1898; a "V." or "A." writing to Vanda; and a Vercingétorix writing to Marguerite.
 
 ## 1. Source and prior work
 
@@ -19,12 +19,12 @@ The column appears on page 4 of the paper, three times a week. The issues used a
 
 **Prior work.** CypherSolver's French newspaper audit of 13 December 2026 (<https://github.com/dbourdeau/cyphersolver>, folder research/audit\_2026-12-13\_french\_shifts, checked at commit e4a8eb4, 28 December 2026) lists 38 notices of this paper with machine-shifted text, publishes the substitution key of the "Nakz" series with partial readings of nine notices (10471, 10477, 10480, 10487, 10499, 10510, 10511, 10512, 10513), reads the "bonjour mignon" series by shift, and partly reads the number notice 10501 ("chère Vanda … amour"). Its listing is credited here. Of the notices in this paper:
 
-- fourteen are not in that listing (T01–T07, T13, T15, T16, T18–T21);
-- five are listed but not read there (the July 1897 series, CypherSolver 10482, 10498, 10490, 10476, 10494);
+- twenty-five are not in that listing (T01–T07, T13, T15, T16, T18–T21, T23, T25, T26, T29, T31–T37);
+- ten are listed but not read there (the July 1897 series, CypherSolver 10482, 10498, 10490, 10476, 10494; and five of the Berthe series, T22 = 10502, T24 = 10504, T27 = 10463, T28 = 10496, T30 = 10495);
 - two are read there in part and are read in full here (T14 = 10501, T17 = 10506);
-- three are already read there and are given only as a checked edition (E01 = 10499, E02 = 10477, E03 = 10483).
+- four are already read there and are given only as a checked edition (E01 = 10499, E02 = 10477, E03 = 10483, E04 = 10513).
 
-The Nakz notices T01–T05, T18 and T19 use CypherSolver's published key: they are first readings, not a new key.
+The Nakz notices T01–T05, T18 and T19 (and E04) use CypherSolver's published key: they are first readings, not a new key.
 
 No other reading was found (searches of 28 December 2026: Zenodo; GitHub code, issues and pull requests; the AI Decipherment Register; the web). Printed works on the Tunisian press were not seen.
 
@@ -38,9 +38,12 @@ No other reading was found (searches of 28 December 2026: Zenodo; GitHub code, i
 | "Nakz" (T01–T05, T18, T19, E01, E02) | a=u b=p c=k d=f e=a f=v g=q h=l i=g j=b k=x l=r m=m n=h o=c p=y q=s r=n s=i t=d u=z v=t x=o y=j z=e (CypherSolver's key) |
 | "QQ", 1900 (T17) | each letter 13 places on in the 25-letter alphabet without W |
 | Vanda (T14) | numbers: a=30, b=29, c=28 … (30 minus the letter's place, a = 0) |
-| Backwards (T13, T16) | each word written backwards; T13 also reverses the word order |
+| Backwards (T13, T16, T35, T36) | each word written backwards; T13, T35 and T36 reverse the whole text; T35 and T36 end with a line printed forwards (T36 in vowel-less shorthand) |
+| "20 avril" / "20 février", B15 (T22–T34) | a=y (or 4, 7) b=k c=v d=o e=r f=u g=x h=a i=2 (or 3) j=z l=d m=p n=l o=s p=w q=b r=f s=6 t=h u=j v=i z=m; and word signs (below) |
 
 The "Nakz" writer abbreviates heavily and runs words together; expansions are in square brackets. The two "18 juin" keys belong to one writer: the May–June notices sign "ton Albert" and "ton amant", mention Médenine and Tataouine, and carry the same "18 JUIN" heading as the later "bonjour mignon" notices (Versailles, Sousse, Sfax; "promu capitaine" in 1899). The July 1897 Albert uses another key and another heading; whether he is the same man is not settled.
+
+**The Berthe series (T22–T34).** The man who signs "B15" (and sometimes "B25A") writes to "très chère Berthe" in September–October 1897 under the heading "20 avril", from Béja and Tunis, and again in July–October 1900 under "20 février"; T31 recalls "15 août 1896". Besides the letter key he uses figure groups as word signs. Their values follow from repeated contexts: 12 = vous, 2b = aime, 3d = je, m4 = à, z2 = ma, g8 = si, v4 = me, s6 = la, x3 = ce, zx = de, bn = ai, ln = mon; 28 is read "des nouvelles", which fits each use but is counted as doubtful. "15" stands for her name or a pet name ("chère 15", "ma 15") and is left unread, in brackets; so are 3b and the signature signs B15 and B25A. In the counts, each unread figure sign (other than the signatures) is counted as one unread word. Misprints are common: the printer often set cipher *h* as *r*, and some figures and letters are confused (2 for k).
 
 ## 3. The notices
 
@@ -172,6 +175,102 @@ Good morning, mignon. Today is our anniversary; I know you must have thought of 
 
 Good morning, mignon. Received your two kind letters. I knew you would write for my name-day and I was waiting, all the more since it fell on yours. I wish you health first, then, my darling, more happiness than you have had until now. Love me well as I love you. You are still my little adored mignon. I was truly grieved at all that has happened to you. Write more often, for I am uneasy when I wait too long for your news. A thousand tender kisses, my dear mignon, and a thousand more still tenderer if that is possible, on your name-day. I love you sincerely, I adore you, yours, yours alone. Ami.
 
+**T22. 1897-09-11**, heading *20 avril*, 20 avril / B15; first reading, CypherSolver 10502; 100.0% of words read. Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k579404x>, page 4.
+
+> Croirez-vous maintenant mon amour, très chère Berthe? Refusez-vous encore? Vous aime de toute mon âme.
+
+Will you believe in my love now, dearest Berthe? Do you still refuse? Love you with all my soul.
+
+**T23. 1897-09-16**, heading *20 avril*, 20 avril / B15; first reading; 100.0% of words read. Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k579406p>, page 4.
+
+> N'aime que vous, de toute mon âme, plus que ma vie.
+
+Love only you, with all my soul, more than my life.
+
+**T24. 1897-09-18**, heading *20 avril*, 20 avril / B15; first reading, CypherSolver 10504; 100.0% of words read. Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k579408f>, page 4.
+
+> Mercredi heureux infiniment; mourais d'émotion sous votre regard. Vous aime follement.
+
+Wednesday infinitely happy; I was dying of emotion under your gaze. Love you madly.
+
+**T25. 1897-09-28**, heading *20 avril*, 20 avril / B15; first reading; 100.0% of words read. Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k579418s>, page 4.
+
+> Vous aime toujours de toute mon âme, plus que ma vie.
+
+Love you still with all my soul, more than my life.
+
+**T26. 1897-10-12**, heading *20 avril*, 20 avril / B15; first reading; 95.0% of words read (90.5% counting unread signs). Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k579421g>, page 4.
+
+> Suis à Béja, souffre loin de vous, ai désir fou vous revoir. Pensez à moi qui [B25A], chère [15], à en mourir. [B15.]
+
+Am at Béja, suffering far from you, have a mad desire to see you again. Think of me, who [love you?], dear [15], to the point of dying. [B15.]
+
+**T27. 1897-10-14**, heading *20 avril*, 20 avril / B15; first reading, CypherSolver 10463; 90.7% of words read. Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k5794237>, page 4.
+
+> Ce moment où vous écris à Béja meurs de tristesse loin de vous. Quand lirez ces lignes serais à Tunis et pouvez savoir comme je souffre et [fr?] avoir des nouvelles. De grâce, vous en supplie, écrivez-moi quelques mots. Vous aime avec adoration. [B25A.]
+
+As I write to you at Béja I am dying of sadness far from you. When you read these lines I shall be in Tunis, and you can know how I suffer and [long?] to have news. For pity's sake, I beg you, write me a few words. Love you with adoration. [B25A.]
+
+**T28. 1897-10-19**, heading *20 avril*, 20 avril / B15; first reading, CypherSolver 10496; 94.4% of words read (89.5% counting unread signs). Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k5794284>, page 4.
+
+> Espère, chère [15], avoir des nouvelles de vous. La prochaine fois vous verrez seule. Vous aime plus que jamais. [B25A.]
+
+Hope, dear [15], to have news of you. Next time I shall see you alone. Love you more than ever. [B25A.]
+
+**T29. 1897-10-23**, heading *20 avril*, 20 avril / B15; first reading; 97.5% of words read (96.3% counting unread signs). Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k5794326>, page 4.
+
+> Comme ai souffert depuis neuf jours, mais ai encore plus souffert de vous voir souffrir. Puissent ces mots chasser votre tristesse. [B25A.] Vous seule vous aimerai toujours de toute mon âme. Si vous me pardonnez, souriez-moi tendrement, et mes baisers vous diront je vous aime plus que ma vie. Pendant que je serai chez vous ce soir, frappez avec un couteau sur un verre: je saurai que vous [ai?] a la correspondance, que je suis pardonné. Vous aime, chère [15], à en mourir. [B15.]
+
+How I have suffered these nine days, but I have suffered still more to see you suffer. May these words drive away your sadness. [B25A.] You alone I shall love always with all my soul. If you forgive me, smile at me tenderly, and my kisses will tell you I love you more than my life. While I am at your house this evening, tap a glass with a knife: I shall know that you [?] have the letters, that I am forgiven. Love you, dear [15], to the point of dying. [B15.]
+
+**T30. 1900-07-19**, heading *20 février*, 20 avril / B15; first reading, CypherSolver 10495; 98.2% of words read (96.5% counting unread signs). Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k580011n>, page 4.
+
+> Ma [15]. Par moment je désespère. À présent me semble vous voir promenant si simplement, toute pleine de votre amour pour moi, retourner la tête doucement, tendrement me regarder. J'espère... je voudrais être près de vous, prendre votre main dans ma main, vous dire doucement, bien doucement: je vous aime, je vous aime. 16 juillet, 9 heures et demie [du soir]. [B15.]
+
+My [15]. At moments I despair. Now I seem to see you walking so simply, all full of your love for me, turning your head gently, looking at me tenderly. I hope... I should like to be near you, take your hand in my hand, tell you softly, very softly: I love you, I love you. 16 July, half past nine [in the evening]. [B15.]
+
+**T31. 1900-08-14**, heading *20 février*, 20 avril / B15; first reading; 94.7% of words read (87.8% counting unread signs). Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k580035v>, page 4.
+
+> Souvenez-vous, [15], 15 août 1896. Pensez, chère aimée, à celui que vous aimez tant. Serai si heureux si m'écriviez, chère [15] adorée. Souvenez-vous, ma bien-aimée, ma [15]. Souvenez-vous que je vous aime jusqu'à la folie. Il vous aime. [B25A.] 15 août. [B15.]
+
+Remember, [15], 15 August 1896. Think, dear beloved, of the one you love so much. Should be so happy if you wrote to me, dear adored [15]. Remember, my beloved, my [15]. Remember that I love you to madness. He loves you. [B25A.] 15 August. [B15.]
+
+**T32. 1900-09-13**, heading *20 février*, 20 avril / B15; first reading; 90.7% of words read (86.7% counting unread signs). Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k580053s>, page 4.
+
+> Suis dans [la] ville que vous habitez et craignez rien, quoique vous puissiez penser, chère [15]. Vous aime. Rien ne diminuera mon amour. Vous [avez] peur, chère adorée? Non, ma [15], pourquoi trembler? Je vous adore malgré tout. Je vous aime, vous aimerai toujours, vous seule. 11 septembre. [B15.]
+
+Am in the town where you live, and fear nothing, whatever you may think, dear [15]. Love you. Nothing will lessen my love. You are afraid, dear adored one? No, my [15], why tremble? I adore you in spite of everything. I love you, shall love you always, you alone. 11 September. [B15.]
+
+**T33. 1900-10-06**, heading *20 février*, 20 avril / B15; first reading; 92.9% of words read (88.6% counting unread signs). Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k5800757>, page 4.
+
+> Pourquoi me laisser sans nouvelles, chère [15]? Je vis si seul. Comme ce serait doux pour moi de recevoir des nouvelles de vous! Hélas, désespoir s'empare de moi. Je vous aime, chère [15]. Comme je suis triste, chère bien-aimée. Je vous aime. 2 octobre. [B15.]
+
+Why leave me without news, dear [15]? I live so alone. How sweet it would be for me to receive news of you! Alas, despair takes hold of me. I love you, dear [15]. How sad I am, dear beloved. I love you. 2 October. [B15.]
+
+**T34. 1900-09-20**, heading *20 février*, 20 avril / B15; first reading; 93.3% of words read (84.0% counting unread signs). Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k5800600>, page 4.
+
+> Vous pensez à [B15]? Chère bien-aimée, vous êtes triste, chère adorée, ma [15]. Je souffre aussi, être loin de vous. Que ces mots si doux, je vous aime, vous donnent un peu de joie. Je vous aime, ma tendre [3b], ma [15]. Je vous aime [3b]. [B25A.] Vous, [15], seule. 18 septembre. [B15.]
+
+Do you think of [B15]? Dear beloved, you are sad, dear adored one, my [15]. I suffer too, being far from you. May these sweet words, I love you, give you a little joy. I love you, my tender [3b], my [15]. I love you [3b]. [B25A.] You, [15], alone. 18 September. [B15.]
+
+**T35. 1898-02-12**, heading *7254. Crypto quat. mardi*, backwards; first reading; 99.1% of words read. Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k579503v>, page 4.
+
+> Crypto quat[orze?], mardi. [Read backwards:] Voici la quatrième fois que je t'écris. Pourquoi me laisser dans cette inquiétude? Je ne puis croire que ce soit volontairement que tu fais souffrir ton pauvre ami. Serais-tu malade? Je t'en supplie, un mot. Si dans 8 jours je n'ai rien reçu, j'écrirai aux voisins et je tâcherai bien de leur tirer quelque chose. Encore une fois, écris-moi vite, sinon je suis capable d'aller moi-même chercher de tes nouvelles. Je t'adore, Henriette, et tu sembles l'oublier! Les absents auraient-ils tort? Dis-moi non et donne-moi tes lèvres chéries; donne que je boive une caresse dont le souvenir seul me met hors de moi. [A. A.] [Forwards:] Réponse vite, inquiet.
+
+Crypto [fourteen?], Tuesday. This is the fourth time I have written to you. Why leave me in this anxiety? I cannot believe you are making your poor friend suffer on purpose. Are you ill? I beg you, a word. If in 8 days I have received nothing, I shall write to the neighbours and do my best to get something out of them. Once more, write to me quickly, or I am capable of going myself to look for news of you. I adore you, Henriette, and you seem to forget it! Are the absent in the wrong? Tell me no, and give me your dear lips; let me drink a caress whose memory alone puts me beside myself. [A. A.] Answer quickly, anxious.
+
+**T36. 1898-07-12**, heading *7254. Crypto quinz. jeudi sept juillet*, backwards; first reading; 94.9% of words read. Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k579580g>, page 4.
+
+> Crypto quinz[e], jeudi sept juillet. [Read backwards:] Ta bonne fête, amie chérie: souhaits bien sincères. Pense à toi toujours sans pouvoir oublier; traits sont gravés dans mon cœur. Voudrais avoir nouvelles, hélas! Adieu, j'embrasse tes cheveux, t'envoie ma meilleure caresse dans ce baiser, fais vœux pour heureuse issue. [Forwards, without vowels:] [T'ai]me tjrs cmm o prmrs jrs [= toujours comme aux premiers jours]. Réponse vite, impat[ient] nouvel[les]. Ad[ieu?]. [H. H.]
+
+Crypto fifteen, Thursday seventh of July. For your name-day, dear friend, my most sincere wishes. I think of you always without being able to forget; your features are engraved in my heart. Should like to have news, alas! Farewell; I kiss your hair, send you my best caress in this kiss, and pray for a happy outcome. Love you always as in the first days. Answer quickly, impatient for news. Farewell? [H. H.]
+
+**T37. 1900-09-25**, heading *39 à 24*, QQ; first reading; 88.9% of words read. Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k580065w>, page 4.
+
+> Chérie, retirez lettre. Vu da courte causerie sur visite bo rc, pas sur voyage Bizerte, ignorant si avez parlé. T'adore et te couvre des plus chauds baisers.
+
+Darling, collect letter. Saw [?] short talk about visit [? ?], not about trip to Bizerta, not knowing whether you had spoken. Adore you and cover you with the warmest kisses.
+
 **E01. 1897-07-03**, heading *(none)*, Nakz; edition only, CypherSolver 10499; 100.0% of words read. Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k579350t>, page 4.
 
 > Lu mot dép[êche]. Merci mille f[ois], ador[ée]. Comb[ien] triste ici s[an]s toi. Serai d[an]s 4 mois env[iron à] Tun[is]. Te préviendr[ai]. Ai hâte savoir si ressens enc[ore] sympt[ômes]. Tâche être heur[euse], aim[ée]. Je t'ador[e] plus que jam[ais]. À toi t[ou]t. Bais[ers] pass[ionnés].
@@ -190,17 +289,24 @@ My thoughts never leave you, lovely adored one. When shall I at last fully enjoy
 
 [Shall I have] the happiness of setting a soft kiss on your lips??? E.
 
+**E04. 1897-04-29**, heading *Nak.*, Nakz; edition only, CypherSolver 10513; 91.9% of words read. Issue: <https://gallica.bnf.fr/ark:/12148/bpt6k579290w>, page 4.
+
+> Reç[u]. Mard[i] m[atin?]. Moi imp[ossible] auj[ourd'hui] fix[er] date. Imp[ossible] quatre, ai demandé onze, tâcherai huit. Aband[onne] proj[et], risq[ue] [de] te perdre. [Tu] auras date sam[edi]. Ne fixe r[ien?] av[ant?]. Pleure regr[et]. À toi cœur et mon sang, ador[ée].
+
+Received. Tuesday morning. Impossible for me to fix a date today. Four impossible; have asked for eleven, shall try for eight. Give up the plan, risk of losing you. You will have the date on Saturday. Fix nothing before then. Weeping with regret. My heart and my blood are yours, adored one.
+
+
 ## 4. Counts
 
-`check.py` recounts every figure from `readings.tsv`: 24 notices; 21 claimable (19 first readings, 2 fuller readings); 1,050 words in the 21, 22 doubtful, 1,028 read (97.9%); lowest single notice 90.0% (T03). The three edition-only notices have 88 words, 2 doubtful.
+`check.py` recounts every figure from `readings.tsv`: 41 notices; 37 claimable (35 first readings, 2 fuller readings); 1,686 words in the 37, 50 doubtful, 1,636 read (97.0%); with the 16 unread figure signs counted as words, 96.1%. 31 notices are read at 90% or more; the lowest is T34 at 84.0% (strict count). The four edition-only notices have 125 words, 5 doubtful.
 
 ## 5. Limits
 
-- Version 2 adds T18–T21. In T19 the printer has set the cipher letter *h* (plain *n*) as *r* (plain *l*) throughout, so the cipher gives *vielt* and *cabile*; the reading takes them as *vient* and *cabine*.
+- Version 3 adds T22–T37 and E04 and lowers the bar for inclusion from 90% to 80% of words read; six notices are between 84% and 90% (T28, T31–T34, T37). Version 2 added T18–T21. In T19 the printer has set the cipher letter *h* (plain *n*) as *r* (plain *l*) throughout, so the cipher gives *vielt* and *cabile*; the reading takes them as *vient* and *cabine*.
 
 - The share read is a count of words judged sound by sense; misprints of single letters (common in this paper) are corrected in the reading and listed in the data file, not counted as unread.
 - Only issues present in the PleIAs text set (1,136 of 1896–1900) were searched; the full run on Gallica was not.
-- About forty further coded notices of the same column are not given here: those still below 90% (chiefly a series of 1897 and 1900 to "Berthe" that uses figures as word signs) and the "bonjour mignon" and "Nakz" notices already read by CypherSolver. They are to follow.
+- Twenty-two further coded notices of the same column are not given here: one still below 80% (QQ, 27 October 1900) and the "bonjour mignon" and "Nakz" notices already read by CypherSolver, not yet checked on the images. They are to follow.
 - No newspaper images are included; each notice gives its Gallica address.
 
 ## Data
