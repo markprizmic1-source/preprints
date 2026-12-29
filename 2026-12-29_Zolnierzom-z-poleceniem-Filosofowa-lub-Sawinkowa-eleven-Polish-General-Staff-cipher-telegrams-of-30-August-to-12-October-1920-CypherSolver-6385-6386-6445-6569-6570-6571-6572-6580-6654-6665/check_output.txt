@@ -1,0 +1,37 @@
+FITS: search over all 10! digit orders; rule margin >= 12 and >= 15 above the best of 10 shuffled texts; then 2000 random orders
+6385       n= 60 order=9507613842 margin=91.8 above_null=145.4 keyAB=38 random_max=19 (>=real 0/2000)
+6572       n= 32 order=3914780526 margin=53.0 above_null=63.2 keyAB=22 random_max=12 (>=real 0/2000)
+6654       n= 38 order=8702413569 margin=54.4 above_null=89.2 keyAB=24 random_max=14 (>=real 0/2000)
+6386       n= 77 order=2804361759 margin=153.7 above_null=206.3 keyAB=53 random_max=21 (>=real 0/2000)
+6386p      n= 58 order=5260748139 margin=103.3 above_null=137.4 keyAB=40 random_max=19 (>=real 0/2000)
+6571       n= 55 order=4570218369 margin=88.4 above_null=130.5 keyAB=39 random_max=17 (>=real 0/2000)
+6569       n= 46 order=6350974128 margin=62.0 above_null=89.4 keyAB=31 random_max=14 (>=real 0/2000)
+6580       n= 61 order=8346719052 margin=74.1 above_null=126.3 keyAB=30 random_max=18 (>=real 0/2000)
+6445       n= 20 order=5471632089 margin=7.1 above_null=26.0 keyAB=16 random_max=9 (>=real 0/2000)  FAILS THE RULE
+6570       n= 15 order=3417268095 margin=12.6 above_null=10.3 keyAB=11 random_max=7 (>=real 0/2000)  FAILS THE RULE
+6665       n= 20 order=1672348590 margin=18.4 above_null=17.5 keyAB=11 random_max=10 (>=real 0/2000)
+COUNTS  P key A/B; X earlier work; N new, two or more places or outside support; S new, one place, fixed by spelling or print; C conjecture; U open. Words with a hole or a conjecture count as unread.
+6385    units 58/59 (98.3%) key alone 64.4% {'P': 38, 'X': 16, 'N': 4, 'S': 0, 'C': 0, 'U': 1}; words 30/31 (96.8%)
+6572    units 32/32 (100.0%) key alone 68.8% {'P': 22, 'X': 8, 'N': 2, 'S': 0, 'C': 0, 'U': 0}; words 20/20 (100.0%)
+6654    units 35/38 (92.1%) key alone 63.2% {'P': 24, 'X': 8, 'N': 3, 'S': 0, 'C': 0, 'U': 3}; words 15/17 (88.2%)
+6386    units 74/77 (96.1%) key alone 67.5% {'P': 52, 'X': 16, 'N': 6, 'S': 0, 'C': 1, 'U': 2}; words 35/38 (92.1%)
+6386p   units 55/58 (94.8%) key alone 67.2% {'P': 39, 'X': 13, 'N': 3, 'S': 0, 'C': 3, 'U': 0}; words 36/39 (92.3%)
+6571    units 51/54 (94.4%) key alone 72.2% {'P': 39, 'X': 9, 'N': 3, 'S': 0, 'C': 1, 'U': 2}; words 25/27 (92.6%)
+6569    units 44/46 (95.7%) key alone 67.4% {'P': 31, 'X': 8, 'N': 3, 'S': 2, 'C': 1, 'U': 1}; words 22/24 (91.7%)
+6580    units 55/61 (90.2%) key alone 49.2% {'P': 30, 'X': 15, 'N': 10, 'S': 0, 'C': 1, 'U': 5}; words 31/36 (86.1%)
+6445    units 19/19 (100.0%) key alone 84.2% {'P': 16, 'X': 2, 'N': 1, 'S': 0, 'C': 0, 'U': 0}; words 11/11 (100.0%)
+6570    units 13/14 (92.9%) key alone 78.6% {'P': 11, 'X': 2, 'N': 0, 'S': 0, 'C': 0, 'U': 1}; words 10/11 (90.9%)
+6665    units 18/19 (94.7%) key alone 57.9% {'P': 11, 'X': 5, 'N': 2, 'S': 0, 'C': 1, 'U': 0}; words 9/10 (90.0%)
+ALL units 454/477 (95.2%), key A/B alone 65.6%, with earlier work 87.0%, new N 7.8%, new S 0.4%, without S 94.8%; {'P': 313, 'X': 102, 'N': 37, 'S': 2, 'C': 8, 'U': 15}; words 244/264 (92.4%), conjectures 0
+READINGS, unit by unit
+[6385] w | uzupełnieniu | tutejsz | . | nr | 46 | 30 | 3 | / | 2 | z | 7 | / | 1 | . | zapytan | ^6 | ć | w | sztab | ie | belgijsk | im | szczegół | ow | o | dokąd |  | ły | wojsk | niemieckie | z | nad | ren | i | . | paryż | dem.. (^3) | ^3 | en | tu | je | ich | wy | marsz | ku | granic | y | polskiej | . | miał | y | ode | j | ść | tylko | w | głąb | niemiec
+[6572] na tamt. nr | 30 | 5 | z | 29 | sierpnia | : | wysy | ł | ka | rosj | n | do | polsk | zosta | ła | uregulow | an | a | tutejsz | em | nr | em | 39 | 18 | 9 | / | 2 | z | dnia | 30 | sierpnia
+[6654] zaprz | e | czy | ć | stanowczo | pogłosk | om | szef | ^3 | rz | ony | m | przez | tam | t | . | gaze | ty | o | usun | ie | ci | u | generała | hall | e | ra | i |  |  | a | i |  | iu | społeczeństw | a | polsk | go
+[6386] na | tam | . | nr | 11 |  | z | 7 | / | 9 | i | 11 |  | z | 27 | / | 8 | : | ze | ch | ce | pan | major | przeprowadz | ać | piln | ą | akcj | ę | kup | u | materia | ł | ów | wojenn | ch | w | Belgj | · | w | ści | s | łem | porozumieniu | z | generał | em | pomia.. (^5) | ^5 | n | kow | sk | w | paryż | · | który | ułatwi | pokonan/usunięc? | ie | trudność | i | otrzym | an | ia | kredyt | ów | . | generał | pomia.. (^5) | ^5 | n | kow | sk | powiad | om | o | n
+[6386p] w | porozumieniu | z | ministerstw | em | wojsk | naczdow | prosi | o | umożliwienie/ułatwienie? | nowemu | attaché | · | w | Bruksel | · | otrzym | anie | kredyt | ów | na | piln | e | kup | ienie | broń | i | w | Belgj | · | , | o | moż | liw | ości | ach | czego | attaché | verb of reporting? | wciąż / nadal? | . | attaché | otrzymał | rozkaz | działa | nia | li | tylko | w | ścisł | em | porozumie | u | z | pan | em | generał | em
+[6571] do | rew.. (^3) | ^3 | la | jed | ie | od | b | . | w | , | oddział | u | 2 | świ.. | ^4 |  | nik |  | m | w | charakter | ze | handl | ow | ca | . | niezb | ^5 | ę | dn | a | interwen | cja | z | rew | ^3 | la | do | misj | estonja | ^5 | ski | j | w | warszaw | o | udziel | enie | mu / emu | visa (^4)? | ^4 | na | przejazd
+[6569] na tamt. nr | 30 | 5 | . | zezwol | ^6 | enie | na | wjazd |  | ano | w | ski | udziel | ić | . | żołnierz | om | z | polecen | iem | fil | oso.. (^3) | ^3 | fo | wa | lub | saw | inko.. (^4) | ^4 | wa | udzielać | wiz | y | do | polsk | . | autentyczn/ważn? | ości | podpis | u | upoważnienia | dokład | nie | stwierdz | ać
+[6580] 7 | · | 8 | -go | 9 | . | pułk | legjon | ów | syberyjsk | ich | są | prawdopodobnie | nowo | utworzon | ą | 3 | -go | dywizj | ą | syberja |  | yjsk(i) | ^4 | ą | z | dowództw | em | w |  |  | . | stwierdz | ono? | że | 0 | -go/-ej (ordinal) | bataljon | 7 | -a (ordinal) | pułku | wysłan | do | ni | try.. (^3) | ^3 | i | pół |  | u | 7 | szwadron | u | do | topol | cz | an | w |  | ie | sierpnia
+[6445] dlaczego | radjo | a | do | Waszyngton | u | są | do | ręcz | za | n | pan | u | i | idą | dalej | pocz | t | ą
+[6570] na tamt. nr | 17 |  | . | na | północ | od | dniestr | u | oddział | ów | bolszewick | ich | niema
+[6665] na | nr | 5 | 13 | z | 11 | września | stwierdz | a | się | ide/aute? | n | tycz | ność | zasad | ^3 | t | kow | ski

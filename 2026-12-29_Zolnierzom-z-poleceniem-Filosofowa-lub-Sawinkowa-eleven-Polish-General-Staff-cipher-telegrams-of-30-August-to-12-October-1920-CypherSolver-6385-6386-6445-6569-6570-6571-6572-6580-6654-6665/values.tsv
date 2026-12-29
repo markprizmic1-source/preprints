@@ -1,0 +1,143 @@
+unit	value	tier	evidence
+0012	upoważnienia	N	6569 "podpisu [] dokładnie stwierdzać" (check the signature of the authorisation); a6660 "z [] Lloyd George'a prowadzą się rokowania"; 9362 "z [] Anglji zwrócić się do Sowietów"; 6428 "Naczdow zezwala na wydanie [] chorążemu .. na przewiezienie 200 miljonów". Was inicjatywy (9362), which does not fit 6569 or 6428
+0071		U	6386 "nr 11[]"
+0109	ułatwi	N	6386 "który [] ..ie trudności otrzymania kredytów"; a6588 "przejazd przez Gdańsk będzie []-ony"; a6363 "bo to [] ..enie umowy"
+0145	oso.. (^3)	S	6569 Fil-[]^3-fo-wa: Dmitri Filosofov, Savinkov's deputy
+0209	ości	X	in earlier work: p8984, p9266; P | paper 10.5281/zenodo.25731807
+0213		U	6654; b6413 and 8987 "stan-[]-a"; b6421 "linj-[]-e"
+0268	łem	N	6386 ścis-[]; 9314 "materja-[] wojennym" (was C, one place)
+0291	-go/-ej (ordinal)	N	1753a "w nocy 23-[] na 24"; a6809 "21-[] lutego"; 9460 "oddziałów 6-[] armji"; 6580 "0-[] bataljon"
+0384	szwadron	X	in earlier work: p9325; pułków piechoty i .. [..]ów jazdy; 6266 w sile .. i 2 [..]ów
+0632	nowemu	N	6386p "prosi o .. [] attaché"; 40905
+0634	tam	X	in earlier work: p6297, p8975, p8984, p9266, p9293, p9369, p9416, p9457; the author's papers of 29 December 2026; P | companion paper 6832.py, paper 10.5281/zenodo.25731807, companion paper 9369, paper 10.5281/zenodo.25731557, companion paper 9417, companion paper 9427
+0736	tu	X	in earlier work: p9266, p9293, p9445; N | a6368 "po powro-[] do kraju"; b6838 "napotka [] na przeszkody"; M9296 key word me-[]-s; M9287 "od słowa me-[]-s"
+0793	0	N	6580 "0-go bataljon" [sic]
+0815	ści	N	6386 "w []-s-łem porozumieniu" (ścisłem); b6845 "miejsce przej-[]-a"; b6440 "w mie-[]-e i okolicy" (mieście)
+0895	Bruksel	N	6386p "nowemu attaché w []·" (the same register went to the attaché in Brussels); a7030 "jadę 30/6 do []· - przez Berlin"
+0968	ność	X	in earlier work: p9457; N | b7023 "sprawdzić liczeb[]"; b6414 "liczeb[] oddziałów"
+0972	syberyjsk	N	key C; 6580 "legjonów []-ich"; 10189A "dywizji []-iej"; a6835 "we wszystkich sprawach []-ich"
+0992	5	N	6569, 6572 "nr 30[]"; a6500 "[] korpusów", a6516 "[] brygad": the genitive plural needs 5-9; 5 is the only digit with a single other unit (2308); 9278 "1[] marca". CypherSolver has 5 as grade C
+0996	nowo	X	in earlier work: p9266, p9390, p9405, p9457; P | 9422 9376 | companion paper 9390; companion paper 9405
+1065	ide/aute	C	6665 "[]-n-tycz-ność"
+1185		U	6654 "[]-iu społeczeństwa polskiego" (oburzen, rozgoryczen?)
+1190	major	X	in earlier work: p9390, p9445, p9457; the author's papers of 29 December 2026; P | companion paper 9390
+1343	wjazd	X	in earlier work: p9416; N | key C; sheet 9419 "zezwoleń na [] do Polski"; a6388 "udzielenie wizy na [] do Polski"; a6399 "na udzielanie []u do Polski"
+1487	porozumieniu	X	in earlier work: p8992, p9358, p9367, p9416; the author's papers of 29 December 2026; P | companion paper 9358; companion paper 9367; companion paper, Kod St I batch 13
+1489	enie	X	in earlier work: p8984; N | C1 8984.0 "pozostawi-[] nadal na froncie", "tworz-[] nowych"; 8984.1 "w-<0468>-[] do Czerwonej armji"; b7059 "wielkie zna-cz-[]"
+1531	kredyt	X	in earlier work: the author's papers of 29 December 2026; N | 36140 "by rząd fr. []ował tę sumę"; b6392 "a-[]-owany"; b7018 "[]ów"
+1624		U	6569 "wjazd []-ano-w-ski" (Iwanowski?)
+1681	niema	X	in earlier work: p9390; A | 6581 [..] żadnych wiadomości; 6750 [..] mandatu; 6294 [..] ściślejszych danych; 6574 gdyż [..]; 9391, 9393 strat [..]
+1682	ren	X	in earlier work: p9416; N | sheet 9425 "z nad []u na wschód"; a6656 "de-[]-ta-l" and b6577 "pan de-[]-ta-l" = Derental (Savinkov's aide). Earlier batch value "ł" is wrong
+1896	verb of reporting	C	6386p "o możliwościach czego attaché [] .."
+1936	mu / emu	N	6571 "o udzielenie [] ..na przejazd"; b7018 "ministrowi wojskow-[]"; a6576 "polsk-[] attaché"
+1960		U	6570 "nr 17[]"
+2017	świ..	X	in earlier work: p9275; S | 9279 | Świ(^3)-r-ski
+2035	głąb	N	6385 "w [] Niemiec"; a6423 "odtransportowano w [] kraju"; 9446a "w [] Rosji"
+2207	umożliwienie/ułatwienie	C	6386p "prosi o [] nowemu attaché otrzymanie kredytów"; a6478 "o [] powrotu do kraju"
+2209	sierpnia	X	in earlier work: p9325, p9369, p9383; the author's papers of 29 December 2026; O | companion reading (Batch 19) | always after a day number, August 1920 only (6506, 6513)
+2215	ch	X	in earlier work: p6297, p8975, p8984, p9234, p9241, p9248, p9263, p9266, p9285, p9293, p9300, p9358, p9363, p9369, p9405, p9416, p9445, p9457; the author's papers of 29 December 2026; K | 
+2267	·	X	in earlier work: p8975, p8984, p9234, p9263, p9266, p9293, p9317, p9390, p9405, p9457; the author's papers of 29 December 2026; K | 
+2308	5	X	in earlier work: p8974, p8984, p8992, p9241, p9244, p9266, p9285, p9293, p9320, p9445, p9457; the author's papers of 29 December 2026; O | author, companion batches: next95 batch 6
+2315	nad	X	in earlier work: p8984, p8992, p9317, p9416, p9445, p9457; the author's papers of 29 December 2026; P | 9322,9357 | published: 2026 12 28_Fakt demobilizacji bolszewickiej bylby najlepszym
+2546	polskiej	X	in earlier work: p9241, p9266, p9367, p9420, p9445, p9457; P | companion paper 9241; companion paper 9367
+2556	attaché	X	in earlier work: p8974, p9263, p9405; the author's papers of 29 December 2026; A | 6360 polskiego [..] w; 6415 przez naszego [..]; 6840 [..] w Wiedniu; 9265
+2570	broń	X	in earlier work: p9405, p9457; the author's papers of 29 December 2026; P | 9409 | 6415 "kupują w Niemczech [..] i niewiadomą drogą"; 9409 "ładują [..] i amunicję"
+2753		U	6654 "i [][0213]-a i [1185]-iu społeczeństwa"
+2792	ono	C	6580 "stwierdz-[], że"
+2816	idą	X	in earlier work: the author's papers of 29 December 2026; N | 37524 "[]cymi do Polski"; a6308 "transporty [] przez morze"; b6565 "[] przez Rygę i Rewel"; b7062
+2861	tycz	X	in earlier work: p8975, p9358, p9383, p9445; P | the author's working notes B13, companion paper 9358, companion paper 9383
+2867	wy	X	in earlier work: p9275, p9457; the author's papers of 29 December 2026; P | 9275 9279 | wy-świetleniu, wy-starać; 6390 Lit-wy z Polską; 6680 wy-syła się
+2891		U	6580 "Syberja []-yjsk-ą", "pół []-u 7 szwadronu"
+2933	inko.. (^4)	S	6569 "Saw-[]^4-wa" (Sawinkowa)
+3021	7	X	in earlier work: p9266, p9293, p9363; P | companion papers 9363, 9395 (key: "7", grade C)
+3175	pokonan/usunięc	C	6386 "ułatwi []-ie trudności"; f9254
+3191		U	6580 "w [][6149]"; a6265 "możliwościach []-cy przez Helsingfors"
+3309	pół	N	6580 "i [] .."; a6418 "1 i [] miljona"; a7162 "w działa .. i [] cala"; b6735 "umocnień []-stałych i stałych"
+3490	interwen	X	in earlier work: p8975, p9248, p9362; P | the author's working notes B14, the author's working notes B7, companion paper 9248, companion paper 9362
+3526	cja	N	6571 "interwen-[]"; 38933
+3558	topol	X	in earlier work: p9263, p9457; A | ocr9383 Styr przez .. - [..]^4-rów (Toporów); 9263 Sewas-[..]-u
+3625	.	X	in earlier work: p8975, p9248, p9266, p9457; the author's papers of 29 December 2026; P | the author's working notes B7, companion paper 9248, paper 10.5281/zenodo.25731807
+3714	uregulow	X	in earlier work: the author's papers of 29 December 2026; N | 46780 "aż do ostatecznego []ania losów kraju"; b6514 "korzystne []anie granic"
+3779	j	X	in earlier work: p8975, p8984, p9234, p9248, p9263, p9266, p9293, p9317, p9363, p9369, p9416, p9445, p9457; the author's papers of 29 December 2026; K | 
+3846	an	X	in earlier work: p8974, p8975, p8984, p9234, p9248, p9263, p9266, p9363, p9390, p9457; the author's papers of 29 December 2026; K | 
+3898	rew.. (^3)	N	6571 "do []^3-la"; b6663; b6727 "w []^3-lu"; clear received copy of 9404 "miejsce przeznaczenia []^3-el": "Rewel"
+3929	ły	X	in earlier work: p9248, p9362, p9390, p9457; the author's papers of 29 December 2026; A | 9393 zosta[..] rozbite; 6295 Sowiety stawia[..] termin; 6360, 6425 zaję[..]; 7162 posiada[..]
+4055	wciąż / nadal	C	conjecture of the author's paper on 9244; 6386p "attaché [1896] []" does not settle it
+4359		U	6386 "nr 11[]"
+4421	11	X	in earlier work: p8975, p9317, p9330, p9358, p9383, p9390, p9445, p9457; the author's papers of 29 December 2026; P | 9317 | published: 2026 12 28_Delegacja nasza wraca z Baranowicz five Polish Ge
+4441	7	X	in earlier work: p8984, p9275, p9293, p9358, p9369, p9457; the author's papers of 29 December 2026; P | the author's working notes B13, companion paper 9275, companion paper 9358, companion paper 9369
+4477	polecen	X	in earlier work: p9457; N | M9457 "wydano wczoraj 4. armji []ie opuszczenia"; a6846 "otrzymał []ie"; a6324 "attachés []iem jaknajpilniej"
+4497	generał	X	in earlier work: p9248, p9263, p9266, p9293, p9317, p9363, p9369, p9416; the author's papers of 29 December 2026; K | 
+4607	ministerstw	X	in earlier work: p9317, p9383; the author's papers of 29 December 2026; P | 9350 | published: 2026 12 28_Delegacja nasza wraca z Baranowicz five Polish Ge
+4616	usun	X	in earlier work: p9457; N | M9461 "nieporozumienia są []ięte"; M9460 "dążąc do []ięcia wszelkich"; a6425 "będą stąd []ięci"; a6488 "o []ięciu"
+4673	8	N	6386 "z 27/[]"; 9352 "z 31 []" (31 August); a6656 "24/[]"
+4757		U	6580 "w []-ie sierpnia"; 36956 "silnie []-ar-pan-a"
+4843	46	X	in earlier work: p9266; N | 9422 | key C; a6388, a6408 "rozkaz naczdow nr []792/2": register 46792 is the circular of 12 Oct 1920 (old no. 9419); a6402 "[]797/2"
+4941	są	X	in earlier work: p8984, p9457; the author's papers of 29 December 2026; N | C1 8984.0 "bolszewicy gotowi [] pójść na demobilizację"; a6583 "czy [] specjal(ne)"
+5087	otrzymał	X	in earlier work: p9248, p9266, p9293, p9358, p9369, p9457; the author's papers of 29 December 2026; P | companion papers 9248, 9358, 9369
+5162		U	6571 name; 1753a "w ciągu cofa-[]-nia się"
+5239	dn	X	in earlier work: p9241, p9275, p9285, p9320, p9325, p9390, p9445, p9457; the author's papers of 29 December 2026; P | 9285 nie-zb-ę-[dn]-e jest; 6651 niezb^5 ę [dn] a jest wiadomość; ocr9275 (652/2 p.126) [zb] ę [dn]
+5249	Waszyngton	N	6445 "radja do []-u są doręczane panu"; a6491 "250 tysięcy dolarów wysłano do poselstwa w []" (cost of volunteers from New York); a6395 "major pilot Fauntleroy .. do []-u na urlop"
+5342	je	X	in earlier work: p6832, p8975, p8984, p9266, p9390, p9457; the author's papers of 29 December 2026; P | companion paper 6832.py, paper 10.5281/zenodo.25731807, companion paper 9390, companion paper 9395, companion paper 9417, companion paper 9427
+5397	prawdopodobnie	X	in earlier work: p9457; the author's papers of 29 December 2026; N | M9457 "delegacja jest [] .. informowana", "zastępstwo obejmie [] pułkownik Hempel"; b6507 "co [] nastąpi w pierwszych"; b6793; a6653
+5532	autentyczn/ważn	C	6569 "[]-ości podpisu"; a6680 "stwierdzenia []-ości"; 9398 "karabinów []-ych 9" does not help
+5542	pułku	N	6580 "bataljon 7-a []"; a7029 "stawić się w ..· 13· [] piechoty, którego dowództwo pan obejmie"
+5652	ch	X	in earlier work: p8974, p8975, p8984, p9263, p9266, p9293, p9300, p9317, p9390, p9405, p9416, p9420, p9445, p9457; the author's papers of 29 December 2026; K | 
+5703	czego	X	in earlier work: p8975, p9244, p9416, p9457; the author's papers of 29 December 2026; P | the author's working notes B6, companion paper 9244, paper 10.5281/zenodo.25731557
+5720	legjon	N	6580 "pułk []-ów"; b6746 "przerzucenie 3-go dywizji []-ów na południowy brzeg Dźwiny" (3rd Legions Division); 6585 "organizować własny []"
+5743	pogłosk	X	in earlier work: p9234, p9263; B | 9234 są tu [..]i o; 6307 [..]i o zamiarach Polski; 9267
+5768	9	X	in earlier work: p9293; N | key grade C; M9306 same; b6384 "z [] października"; a6303 "na nr ..[]"
+6076	Belgj	N	6386 "akcję kupu materjałów wojennych w []·"; 6386p "kupienie broni w []·"; a7162 "od misji polskiej (w) Anglji [] posiadają", "gdyby Anglja, Francja lub [] posiadały pociągi pancerne"
+6138	ścisł	X	in earlier work: the author's papers of 29 December 2026; N | 37524 "[]ą neutralność"; 50285 "do []ego wykonania"; 8985 "zdają się być nie[]e"; b7062 "nawiązać []ą łączność"
+6149		U	6580; 9285 "kolej-[] gdańskiej" (kolejowej)
+6164	39	N	6572 "tutejszym numerem [] 18 9 / 2 z dnia 30 sierpnia" = dispatch 39189a of 30 Aug to the same attaché (cat. 6569); 50285 "17[]", "[]02/2"
+6307	społeczeństw	X	in earlier work: p9395, p9457; A | ocr9402 pp. 95, 98 (clear: "wszystkie warstwy społeczeństwa"); 9399 "sił [..]-a"
+6449	bataljon	N	6580 "[] 7-a pułku"; b6421 "jednym []-em piechoty, jednym szwadronem kawalerji"
+6493	tylko	N	6385 "miały odejść [] w głąb Niemiec"; a7057 "zgodzi się na rokowania [] razem z Polską"; a6444 "wiz do Polski [] za uprzedniem porozumieniem"; a6303 "[] lokalne"; a6359
+6589	om	N	6654 "pogłosk-[]"; 6466 and a6307 "zaprzeczyć pogłosk-[]"
+6624	dokąd	N	6385 "zapytać szczegółowo, [] ..ły wojska niemieckie"; a6802 "zbadać, czy oddziały były notowane w portach i [] zostały skierowane"
+6716	3	X	in earlier work: p9417, p9427; the author's papers of 29 December 2026; P | batch 8 (NEW_KODST_VALUES.md), grade A: 6400 "3 (trzy)"
+6783	om	X	in earlier work: p8975, p8984, p9457; the author's papers of 29 December 2026; P | paper 10.5281/zenodo.25732479
+6828	ienie	X	in earlier work: p8974, p9263, p9300, p9457; the author's papers of 29 December 2026; K | 
+7056	visa (^4)	C	6571 "o udzielenie mu []^4 na przejazd"
+7079	try.. (^3)	N	6580 "Ni-[]^3" (Nitry; next stop Topolczany, 30 km away); a6504 "berlinki z „[]^3-ton-a" (the ship Tryton)
+7109	yjsk(i)	N	published "syjs" (C) is wrong: a6400 "artyler-[]-ej", b6507 "kawaler-[]-ch"; a6442, 9414 ro(s)-[]
+7147	pomia.. (^5)	X	in earlier work: p9241, p9358, p9362; O | Batch 13 | 
+7185	stanowczo	N	6654 "zaprzeczyć [] pogłoskom"; 9440 "stale i [] przeciwdziałać"; b6441 "zapewniono wydanie broni zupełnie []"; b6792 "porozumienie z temi państwami [] .."
+7239	jed	X	in earlier work: p9248, p9317; P | 9355 | published: 2026 12 28_Zajeciem Kalenkowicz Mozyrza i Jelska five Polish
+7344	sierpnia	X	in earlier work: p9369; the author's papers of 29 December 2026; K | agp1p7 PR 3597
+7416	pomia.. (^5)	N	6386 "generał []^5-n-kow-sk", the name spelled with the known unit 7147 forty places earlier (Pomiankowski)
+7492		U	6571 name; b6319
+7538	-a (ordinal)	X	in earlier work: the author's papers of 29 December 2026; N | 62 "10-[] dywizji"; 1753a "17-[]"; 9457 "6-[] armję"; a6272 "3-[] armji"
+7540	lub	X	in earlier work: p9244; B | 6735 przez ... lub ... władze wojskowe; 6651; 7908
+7790	18	X	in earlier work: p9363, p9457; B | this paper | b6574 mobilizację powszechną od [..] do 50 lat; 9365 nr 3-[..]-07/2 = 31807 (= 9363, to the same mission)
+7812	/	X	in earlier work: p9457; the author's papers of 29 December 2026; N | M9457 "26 86 [] 19"; a6841 "nr 17 94 [] 2"; a6573 "nr 24 79 4 [] 2"
+7849		U	6385 "dokąd []-ły wojska" (odesz/wyjecha)
+7962	rz	N	6654 "sze-[]-onym"; 9458 "Fochowi powie-[]-ono decyzję Ligi"; 9465 and b6291 "powie-[]-ono"
+7986	b	X	in earlier work: p9367; the author's papers of 29 December 2026; A | 9367 [ślu]-b; 6432 fi-b-ich; 6390 B-irnbaum
+8142	29	X	in earlier work: p9369; A | same proof; 7172
+8210	8	N	6580 "7., []-go, 9. pułk"; dates "do dnia [] października" (9420), "[] dywizja", "[] dział" allow it
+8325	13	N	clear received copy of 9403 (28358/II, 640/4 p. 99) "wprowadził do walki [] dywizyj" = received copy, Piłsudski Inst. 701-003-002-013 p. 42 "13 dywizyj"; 6665 "nr 5[]", 6832a "nr 9[]", b6271 "nr 10[]" allow it
+8467	ku	X	in earlier work: p9457; N | M9458 "w zwiąż[] z"; M8991 "w zwiaz[] z"
+8500	en	X	in earlier work: p6297, p8975, p8984, p9248, p9263, p9266, p9300, p9317, p9363, p9369, p9390, p9445, p9457; the author's papers of 29 December 2026; K | 
+8628	ka	X	in earlier work: p6832, p8975, p9362, p9369, p9445, p9457; the author's papers of 29 December 2026; P | companion paper 6832.py, companion paper 9362, companion paper 9369, companion paper 9395
+8669	fil	N	6569 "[]-oso-fo-wa" (Filosofowa); b6436 "germano-[]-em"
+8714	dem.. (^3)	X	in earlier work: the author's papers of 29 December 2026; N | 36918 "z linji []^3-b-lin" Demblin; b6469 "[]^3-en-etów-ać w prasie" dementować
+8862	30	X	in earlier work: p9263; the author's papers of 29 December 2026; B | 9265 [..]/1 at Cieszyn: the commission arrived on 30 Jan 1920 (Pałys 2021); 7022 a number before miljonów
+9079	handl	X	in earlier work: p9445; N | here 9446b "ruch []owy przed podpisaniem pokoju"; a6418 "stosunki []owe sowieców"; a6739; a6312; b6748
+9098	ni	X	in earlier work: p8975, p9293, p9445, p9457; the author's papers of 29 December 2026; P | paper 10.5281/zenodo.25732163
+9218	ręcz	X	in earlier work: p9417, p9427; the author's papers of 29 December 2026; P | [B] 9417 "przed doręczeniem"; 6381 "na [do]ręcz-e"
+9243	ra	X	in earlier work: p8975, p9241, p9317, p9330, p9358, p9445, p9457; the author's papers of 29 December 2026; P | 9354 | published: 2026 12 28_Nalezy to uwazac jako litewska wspolprace z bolsz
+9260	hall	X	in earlier work: p9241, p9263, p9266; A | 9268 [..]-er; 9241 b. armji generała [..]; 6491 [..]-er-czyk-ów
+9273	paryż	X	in earlier work: p9263, p9266, p9275, p9358, p9362, p9367, p9369; A | 6360 attaché w [..]; ocr9360 and ocr9370 (both to Paris) wyjechał do [..]a; 6846; 9265
+9306	północ	X	in earlier work: the author's papers of 29 December 2026; N | 37907 "na [] i wschód od Lwowa"; 40718 "[] od Włodawy i na zachód od"; 36971; a6425 "[] Kojdanowa"
+9351	piln	X	in earlier work: p8975, p9248, p9317, p9416, p9445; P | 9350 | published: 2026 12 28_Militpologne nine Polish General Staff cipher tel
+9423	zasad	N	6665 "[]^3-t-kow-ski" (Zastkowski); a6411 "naszego poglądu []-niczego"
+9434	stwierdz	X	in earlier work: p6297, p9263, p9293, p9367, p9390, p9457; the author's papers of 29 December 2026; A | 6653, 6266 [..]ono; ocr9387 [..]ając iż; 6680 [..]enia; 9265
+9474	1	N	6385 "z 7/[]": the date must be 7/10 (telegram 46303 of 7 Oct, cat. 9425); the clerk left out the 0
+9584	zapytan	X	in earlier work: p8975; N | C1 8988.0 "z []-iem jak"; b7059 "kurjera z []-iem, jakie stanowisko"
+9659	j	X	in earlier work: p8975, p8984, p9266, p9293, p9317, p9369, p9390, p9405, p9416, p9445, p9457; the author's papers of 29 December 2026; P | 9322 | published: 2026 12 28_Fakt demobilizacji bolszewickiej bylby najlepszym
+9667	m	X	in earlier work: p8974, p8975, p8984, p9234, p9248, p9266, p9293, p9300, p9317, p9358, p9363, p9369, p9390, p9405, p9416, p9445, p9457; the author's papers of 29 December 2026; P | 9322,9357 | published: 2026 12 28_Fakt demobilizacji bolszewickiej bylby najlepszym
+9868	iem	X	in earlier work: p9293, p9300, p9320, p9358, p9457; P | companion paper 9358 (key: "iem", grade C)
+9869	go	X	in earlier work: p6297, p8974, p8975, p8984, p8992, p9234, p9241, p9248, p9263, p9266, p9285, p9293, p9300, p9317, p9358, p9369, p9390, p9405, p9457; the author's papers of 29 December 2026; K | 
+9938	27	X	in earlier work: p8975, p8984, p9266, p9395, p9405, p9457; proof: 9409 supplements "nr []86-1/II z 9.VII" = no. 27861/II of 9 July 1920. Two papers (9417, 9427) had 30
