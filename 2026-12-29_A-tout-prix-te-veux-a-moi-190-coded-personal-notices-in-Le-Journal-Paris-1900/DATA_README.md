@@ -1,6 +1,6 @@
-# Data for "194 coded personal notices in Le Journal (Paris), 1900, that are not in earlier lists"
+# Data for "193 coded personal notices in Le Journal (Paris), 1900, that are not in earlier lists"
 
-Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029), working paper v4, 29 December 2026. Licence CC BY 4.0.
+Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029), working paper v5, 29 December 2026. Licence CC BY 4.0.
 
 | File | What it is |
 |---|---|

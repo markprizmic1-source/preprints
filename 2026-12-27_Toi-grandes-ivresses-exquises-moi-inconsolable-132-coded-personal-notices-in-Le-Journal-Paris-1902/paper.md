@@ -1,9 +1,9 @@
 ---
-title: "\"Toi grandes ivresses exquises, moi inconsolable\": 132 coded personal notices in *Le Journal* (Paris), 1902, that are not in CypherSolver's list, read from the page images"
+title: "\"Toi grandes ivresses exquises, moi inconsolable\": 131 coded personal notices in *Le Journal* (Paris), 1902, that are not in earlier lists, read from the page images"
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v2, 27 December 2026
+  Working paper v3, 29 December 2026
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -16,13 +16,13 @@ header-includes: |
 
 # Abstract
 
-The Paris daily *Le Journal* printed private messages in its "Petite correspondance" column, many of them in simple ciphers. CypherSolver's audit of 13 December 2026 lists 183 coded notices from 1902, with machine-shifted text. This paper adds the ones that list does not hold. A program run over the newspaper's full text for every day of 1902 marked 144 further candidates. Each was then read from a crop of the Gallica page image.
+The Paris daily *Le Journal* printed private messages in its "Petite correspondance" column, many of them in simple ciphers. CypherSolver's audit of 13 December 2026 lists 183 coded notices from 1902, with machine-shifted text. Malcolm Werchota published readings of the "D. 11." notices on 22 December 2026. This paper adds the ones that neither holds. A program run over the newspaper's full text for every day of 1902 marked 144 further candidates. Each was then read from a crop of the Gallica page image.
 
-Of the 144 candidates, 5 turned out to be plain abbreviated French and 6 are repeats or parts of other notices. Three of the repeats (ads 15, 19 and 20) are reprints of a notice CypherSolver has already read. That leaves **132 coded notices**. One of them (ad 35) could not be imaged.
+Of the 144 candidates, 5 turned out to be plain abbreviated French and 7 are repeats or parts of other notices. Three of the repeats (ads 15, 19 and 20) are reprints of a notice CypherSolver has already read. One more (ad 96) was read earlier by Werchota. That leaves **131 coded notices**. One of them (ad 35) could not be imaged.
 
-**110 of the 132 are read to 90% or more** by a word count. The count removes every word that either of two independent readings marks as doubtful. On a stricter score, the lower of the two readers' own estimates by sense, 77 reach 90%.
+**109 of the 131 are read to 90% or more** by a word count. The count removes every word that either of two independent readings marks as doubtful. On a stricter score, the lower of the two readers' own estimates by sense, 76 reach 90%.
 
-Most keys are simple. **71 notices use one fixed shift**, usually back one letter in an alphabet without W. Others write the words or the whole notice backwards, swap the halves of each word, or replace vowels. Three key types do not appear in the earlier list:
+Most keys are simple. **70 notices use one fixed shift**, usually back one letter in an alphabet without W. Others write the words or the whole notice backwards, swap the halves of each word, or replace vowels. Three key types do not appear in CypherSolver's list:
 
 - a three-way letter interleave (ad 88);
 - a mixed-alphabet substitution (ad 123);
@@ -34,7 +34,7 @@ The notices are love letters, arrangements to meet, and quarrels. All readings, 
 
 *Le Journal* (1892–1944) ran its personal column among the small advertisements, under the heading "Petite correspondance". Each notice opens with a signature: initials, a pseudonym ("Nice", "May", "Lotte", "Hélène") or a short code ("L.X.O.", "E.F.64", "D.11"). Writers kept their signature for months, so their notices form series.
 
-On 17 December 1902 the column opened with an "Avis important": from then on the paper would refuse, in the "Petite correspondance" and every other rubric, notices whose text was made of words with no apparent meaning or of rearranged letters (Gallica bpt6k7626167s). None of the 132 notices here is later than 5 December 1902.
+On 17 December 1902 the column opened with an "Avis important": from then on the paper would refuse, in the "Petite correspondance" and every other rubric, notices whose text was made of words with no apparent meaning or of rearranged letters (Gallica bpt6k7626167s). None of the 131 notices here is later than 5 December 1902.
 
 The writers were private people. No attempt was made to identify them.
 
@@ -47,7 +47,8 @@ The writers were private people. No attempt was made to identify them.
   - This paper uses CypherSolver's published B.G.7 key for ads 38 and 124 and credits it there.
   - The Lotte and "1900" notices (ads 45, 47, 49, 50, 55) are reprints of entries 9825, 9807 and 10281, which `review.tsv` lists but does not read; the shift test cannot open a vowel-only key.
   - Ads 15, 19 and 20 repeat notice 9669 ("Suis toujours tout à vous et davantage"), which CypherSolver reads. They are not counted as new.
-- **Other searches.** None found any reading of these notices. They were made on 27 December 2026 (19:00–19:20 UTC, repeated at 23:20 UTC) and covered:
+- **Malcolm Werchota** published readings of 60 "D. 11." notices from *Le Journal* (1899–1902) on 22 December 2026 (https://github.com/werchota-ai/discoveries, `cipher-ads-paris-marseille-1893-1905`). One of them, 25 August 1902, is also read here (ad 96). I found his work only after version 2; his reading came first, and the notice is no longer counted as new.
+- **Other searches.** None found any reading of the notices counted here. They were made on 27 December 2026 (19:00–19:20 UTC, repeated at 23:20 UTC) and covered:
   - Zenodo, by topic and by solver name;
   - CypherSolver's issues and pull requests;
   - the repositories cipher-lab, historical-cipher-decipherment-lab, computational-philology-cryptanalysis, verified-archival-ciphers-oeis-2026 and misc-crypto-mysteries;
@@ -95,10 +96,11 @@ The word count treats a plain abbreviation, such as "q." for *que*, as read. The
 | Candidates found | 144 |
 | Plain abbreviated French, not cipher (39, 93, 113, 119; 79 probably plain Breton) | 5 |
 | Reprints of CypherSolver 9669, already read (15, 19, 20) | 3 |
+| Read earlier by Werchota (96) | 1 |
 | Repeats or parts of another notice here (42, 43 = 41; 47 = 45; 50 = 49) | 4 |
-| **Coded notices counted** | **132** |
-| Read to 90% or more, word count | **110** |
-| Read to 90% or more, strict | 77 |
+| **Coded notices counted** | **131** |
+| Read to 90% or more, word count | **109** |
+| Read to 90% or more, strict | 76 |
 | Below 90% (word count), including ad 35, not imaged | 22 |
 
 `check.py` recomputes every figure in this section from the table.
@@ -107,7 +109,7 @@ The word count treats a plain abbreviation, such as "q." for *que*, as read. The
 
 | Key | Notices |
 |---|---|
-| Shift back one letter, alphabet without W (sometimes *z* for *a*) | 44 |
+| Shift back one letter, alphabet without W (sometimes *z* for *a*) | 43 |
 | Other fixed shifts (3 in 26 letters; 7, 9, 17, 18, 19 without W) | 18 |
 | "Nice": shift back two without W, then each word reversed | 9 |
 | Words written backwards (incl. vowel-less shorthand of "May") | 16 |
@@ -168,7 +170,7 @@ Their doubtful words are listed in the table.
 
 # Data
 
-`Prizmic_2026_Le_Journal_1902_coded_notices_data_v2.zip`:
+`Prizmic_2026_Le_Journal_1902_coded_notices_data_v3.zip`:
 
 - `readings_1902.tsv` — the table. Columns: notice number, date, Gallica identifier, transcription from the image, reading, first-reading score, second-reading score, strict score, status, word-count score, doubtful words.
 - `candidates_1902.tsv` — the 144 candidates with their OCR text and position.
@@ -180,12 +182,15 @@ Their doubtful words are listed in the table.
 
 # Versions
 
-v2 (27 December 2026) adds the paper's notice of 17 December 1902 refusing coded notices (section 1). Nothing else has changed since v1 (10.5281/zenodo.25700804).
+v3 (29 December 2026) credits Malcolm Werchota's earlier reading of ad 96 (section 2) and no longer counts that notice as new. The counts are one lower: 131 notices, 109 and 76. No reading has changed. The abstract now gives the repeats as 7, as in the table (it said 6). v2: 10.5281/zenodo.25700850.
+
+v2 (27 December 2026) adds the paper's notice of 17 December 1902 refusing coded notices (section 1). Nothing else changed from v1 (10.5281/zenodo.25700804).
 
 # References
 
 - Bourdeau, D., and contributors. CypherSolver, `research/audit_2026-12-13_french_shifts/` (13 December 2026), commit f4bbf4ce3b. https://github.com/dbourdeau/cyphersolver
 - *Le Journal* (Paris), 1902. Bibliothèque nationale de France, Gallica. https://gallica.bnf.fr
+- Werchota, Malcolm. "Paris 1905": 252 coded advertisements in *L'Écho de Paris*, *Le Journal* and *Le Petit Marseillais*, 1893–1905. GitHub, werchota-ai/discoveries, `cipher-ads-paris-marseille-1893-1905`, commit 8f685c1, 22 December 2026. https://github.com/werchota-ai/discoveries
 - PleIAs. French-PD-Newspapers (dataset). Hugging Face, huggingface.co, dataset PleIAs/French-PD-Newspapers.
 - Bae, Ji Ho. Research archive for the V.T.A. notices in *Le Figaro*, 1877. Zenodo, 12 December 2026. https://doi.org/10.5281/zenodo.25125054
 - Lorin, Louis-Marie. Transcriptions d'annonces de presse, 1878-1904. Zenodo, 27 December 2026 (files embargoed). https://doi.org/10.5281/zenodo.25693905

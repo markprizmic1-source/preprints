@@ -76,7 +76,7 @@ def pct(r):
 
 print('rows:', len(R))
 new = [r for r in R if r['status'].startswith('new')]
-print('new coded notices (not in the CypherSolver lists or the Adams sweep):', len(new))
+print('new coded notices (not in the CypherSolver lists, the Adams sweep or the Werchota collection):', len(new))
 hi = [r for r in new if pct(r) >= 90]
 print('read to 90% or more (by sense):', len(hi))
 hi80 = [r for r in new if pct(r) >= 80]
