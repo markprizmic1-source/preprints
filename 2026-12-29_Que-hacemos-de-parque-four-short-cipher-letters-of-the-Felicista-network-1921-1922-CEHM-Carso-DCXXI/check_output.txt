@@ -1,0 +1,5 @@
+20 runs; 20 agree with readings.tsv
+DCXXI.4.424.1 {'read': 5}
+DCXXI.4.352.2 {'read': 8, 'hole': 1}
+DCXXI.5.438.2 {'read': 3}
+DCXXI.3.249.2 {'read': 3}
