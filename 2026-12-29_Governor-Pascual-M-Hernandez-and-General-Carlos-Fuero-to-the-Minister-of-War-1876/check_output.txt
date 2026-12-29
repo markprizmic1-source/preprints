@@ -1,0 +1,25 @@
+
+== @H22 key=hernandez | Gov. Pascual M. Hernández, Potosí, 22 Sept 1876, 9.10 pm, to the Minister of War | exp. 11364 pp. 32-33
+   words 61: exact from the key 42 (69%), with a slip mended 16, open 3; read 95%
+   De aquí salió la *unica* *fuerza* *confianza*{cenfianza} quedando *reclutas* y *del* *valle*{vlle} *los* 250. = Yo hice salir rumbo á Ojuelos 30 dragones y he mandado escoltas con parque á otros puntos, *teniendo* que *enviar* *a* *charcas* 25 gendarmes *que* *me* *quedan* . = En estas *circunstancias* *habiendo*{hachiendo} *presos* *politicos* en numero considerable *me* *exigen*{excien} hasta *relevo* *de* *guardia*{cuardiy} . = Ruego á V. me diga si es posible que *dando* *todos* *elementos*{elemenfoo} *de* *estado*{ustado} *se* *me* *abandona*{chandona} <ai?> y *obligue*{ochl·ue} *a* *imposibles*{ilposichles} . = *por* <dhia?> este Estado *siempre*{simpre} *se* *ha* *desatendido* *por* <rdfd?> federacion siendo el punto de mira, cuando *golpes*{colles} *que* *sufra* *son* *irreparables*{irreparachles} . = Yo ya *no* *puedo* *hacer*{haper} *mas* ; anoche me dicen de Matehuala que pronunciados en Santa Maria amagan Catorce ó Charcas y *no* *se* *me* *dan* *ningunos*{nincunos} *auxilios*{aucilios} pues dije á V. que Zabala *no* *tiene* *fuerza*
+
+== @H06 key=hernandez | TEST: Hernández, Potosí, 6 Oct 1876; clear copy of the time on p. 72 | exp. 11364 p. 73
+   words 9: exact from the key 7 (78%), with a slip mended 2, open 0; read 100%
+   Conducto particular me informa Canales está hoy al frente de Tula y que Ramirez salió á batirlo, ayer me informó este gefe *que* *su* *fuerza* *no* *tenia* *haberes*{haceres} Creo necesario *se* *le* *procuren*{protaept}
+
+== @H20 key=hernandez | Hernández, Potosí, 20 Oct 1876, 11.29 am, to the Minister of War | exp. 11364 p. 152
+   words 9: exact from the key 9 (100%), with a slip mended 0, open 0; read 100%
+   Aquí no está mas *que* *ortiz* para que provicionalmente *remplace* *a* *ramirez* mientras si Ud. lo aprueba, *viniera* *ornelas* el mas apropósito para esa expedicion que es conocido de fuerza *de* *tula* , y contará con la misma cooperacion que Ramirez = El gral Condey está bastante enfermo
+
+== @H28 key=hernandez | Hernández, Potosí, 28 Oct 1876, 11.50 am, to the Minister of War | exp. 11364 p. 202
+   words 5: exact from the key 3 (60%), with a slip mended 2, open 0; read 100%
+   Me dice Araujo que el gral Martinez le comunica para que por mi conducto lo diga á V. que *no* *emprendera*{emprenderp} operaciones *sin* *mas* *refuerzo*{refuerño} y pertrechos que necesita. Ignoro por que no lo ha dicho directamente.
+
+== @H30 key=hernandez | Hernández, Potosí, 30 Oct 1876, received the 31st, to the Minister of War | exp. 11364 p. 211
+   words 14: exact from the key 11 (79%), with a slip mended 3, open 0; read 100%
+   El Gefe Politico Rangel me dice hoy lo siguiente, que extracto y que ya se comunicó á V., tambien se ha confirmado la *infausta* *noticia* *de* *la* *muerte*{luerte} *de* *jose* *martinez* Gobor y Comandante militar *de* *tamaulipas* Convendria que este nombramiento recayera en *el*{de} *general* *pedro* *martinez*{martinef} reforzandolo convenientemente con fuerzas que vienen de Celaya
+
+== @F16 key=fuero | Gen. C. Fuero, Monterrey, 16 Oct 1876, received the 17th, to the Minister of War | exp. 11364 p. 129
+   words 24: exact from the key 12 (50%), with a slip mended 12, open 0; read 100%
+   Se hace indispensable ó que se den ordenes terminantes á *administrador* *aduana* *de* Matamoros *no*{do} *haga*{hfgf} *negocios* *con* *el* comercio sin que sean autorizadas por mi, ó que se *nombre*{dombre} *cuanto*{cuango} *antes* *otra* *persona*{persoa} de mas energia y que sepa *cuidar* *los* *intereses*{cdteres} *de*{ne} *la* *nacion*{cioh} pues mientras yo estoy *luchando*{luchand} con la mas absoluta *miseria*{mcseria} en aquella plaza se estan *derrochando* *grandes*{grundes} *cantidades*{cantdades} sin que hasta hoy haya podido remitirseme un solo real.
+Counter({'ex': 77, 'sl': 33, 'op': 3}) 113

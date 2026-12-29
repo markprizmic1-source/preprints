@@ -1,0 +1,21 @@
+
+== @D09 key=davalos | R. Dávalos, Aguascalientes, 9 Nov 1876, 4.07 pm, to Gen. J. Ceballos; "Clave del Sr. Sagredo" | exp. 11353 p. 422
+   words 22: exact from the key 13 (59%), with a slip mended 9, open 0; read 100%
+   *para* *encargarme*{engagarme} *del* *mando* *de* *fuerzas*{fgebas} *y* *organizar*{organisar} *encuentro*{encgentenrro} *el* *obstaculo*{obsracglo} *legal* *de* *que*{qte} *el* *estado* *se* *haya* *en* *pleno*{plero} *orden*{order} *constitucional*{contitucioral}
+
+== @P04 key=jalisco | C. Paz, Ocotlán 3 Dec 1876, sent on from Zapotlanejo on the 4th, to Gen. José Ceballos | exp. 10833 p. 51
+   words 32: exact from the key 17 (53%), with a slip mended 15, open 0; read 100%
+   Trascribo á V. el parte que me pone la autoridad politica de la Barca = "C. Coronel Paz = *ayer* *salio* *de* *zamora*{camora} *rumbo*{rumb} de *morelia*{mqrelia} *franco* *dicese*{chicese} *que* *va*{·a} *al* *encuentro*{efcueftr·} *de*{se} *escobedo*{rscobecho} *quien* *trae* *mil* *y* *tantos* *hombres*{hambres} G. Orozco" = *con* *hoy* *son*{s·n} *tres* *dias*{chias} *que* *la* *fuerza* *tiene*{tiefe} *socorros*{socorr·s} *espero*{esp·r·} *ordenes*{orchefes}
+
+== @J03 key=jalisco | Juan A. Carranza, Sayula, 3 Nov 1876, 11.05 am, to Gen. J. Ceballos | exp. 10833 p. 928
+   words 12: exact from the key 11 (92%), with a slip mended 1, open 0; read 100%
+   Sirvase decirme ¿ *a* *como* *puedo* *pagar* *armamento* *para* *la* *fuerza* *que* *tengo* *que* *organizar*{qrganizar}
+
+== @T23 key=jalisco | Bernardino Topete, Zapotlán, 23 Nov 1876, 8.18 pm, to Gen. J. Ceballos | exp. 10833 p. 1341
+   words 18: exact from the key 15 (83%), with a slip mended 3, open 0; read 100%
+   Gobor Colima *ayer* *mando* *cincuenta*{cincuenti} *mil* *capsulas*{capsules} *para* *mandarselos* a V. *sirvase* *desirme* *el* *conducto* *seguro* *para* *remitirlos* *por* *no*{ao} *tener* *fuerza*
+
+== @C16 key=ceballos | Cañedo, México, 16 June 1876, 5.25 pm, to Gen. J. Ceballos | exp. 10831 p. 1159
+   words 16: exact from the key 15 (94%), with a slip mended 0, open 1; read 94%
+   Llamadose Senadores aucentes para completar quorum lunes proximo. Todo *va* *bien* agradecerele no acceda á pretension *de* *casarse* *que* contra voluntad *de* *padres* tiene *en* <·?> *la* *hija* menor *de* *edad* *de* German *barba* *mi* amigo
+Counter({'ex': 71, 'sl': 28, 'op': 1}) 100

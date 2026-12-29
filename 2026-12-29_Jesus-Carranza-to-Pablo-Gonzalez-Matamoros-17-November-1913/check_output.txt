@@ -1,0 +1,5 @@
+
+== @X13 key=extra3 | Gen. Jesús Carranza, Matamoros, 17 Nov 1913, to Gen. Pablo González, C. Victoria | CEHM LXVIII-1.7.819.1
+   words 14: exact from the key 13 (93%), with a slip mended 1, open 0; read 100%
+   Ayer salieron autos conduciendo mercancias á que se refiere el Gral Caballero. Ya sigo agenciando con los proveedores tener una existencia de la misma para seguir haciendo remisiones. Espero como me dice en su mensaje de anoche, tener hoy la grata nueva de la toma de esa plaza para hacerlo saber á nuestro primer Jefe. Conviene *que* *al* *tomar* la *plaza* se sirva ordenarme la salida *para* *esta* el coronel *ricaut* para *poder* *garantizr*{garantizr} *las* *operaciones* *en* *este* *lugar* . Póngame mensaje inmediatamente sobre si lo espero en esta para mandarle auto ó ir á encontrarlo - buenos amigos desean acompañarme. Salúdalo afectuosamente
+Counter({'ex': 13, 'sl': 1, 'op': 0}) 14

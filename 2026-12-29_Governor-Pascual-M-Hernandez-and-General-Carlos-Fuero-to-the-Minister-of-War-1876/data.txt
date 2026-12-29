@@ -1,0 +1,170 @@
+# R6-2A Mexican telegrams. One cipher word per line:  signs | reading | note
+# UPPER-CASE lines starting ">" are the clear text of the form (as written). [] = restored; ? = open.
+# "ch" as one sign = v in Hernández's key, p in the Jalisco key. 2d, 1q, b3 are single signs in the Dávalos key.
+@H22 key=hernandez | Gov. Pascual M. Hernández, Potosí, 22 Sept 1876, 9.10 pm, to the Minister of War | exp. 11364 pp. 32-33
+> De aquí salió la
+b j ll t h | unica
+r b d f z h | fuerza
+t d j r ll h j z h | confianza | d for x
+> quedando
+f d t g b c h ñ | reclutas
+> y
+e d g | del
+ch i d | valle | h missing; written c h i d
+g x ñ | los
+> 250. = Yo hice salir rumbo á Ojuelos 30 dragones y he mandado escoltas con parque á otros puntos,
+c d j ll d j e x | teniendo
+> que
+d j ch ll h f | enviar
+h | a
+v h f t h ñ | charcas
+> 25 gendarmes
+m b d | que
+q d | me | blind pass and image: q (no joining stroke), so not g
+m b d e h j | quedan
+> . = En estas
+t ll f t b j ñ c h j t ll h ñ | circunstancias
+a h v ll d j e x | habiendo | v for u
+p f d ñ x ñ | presos
+p x g ll c ll t x ñ | politicos
+> en numero considerable
+q d | me | read q on the image (blind pass: g or q); earlier taken as g
+d o t ll d j | exigen | t ll for ll l
+> hasta
+f d g d ch x | relevo
+e d | de
+t b h f e ll y | guardia | t for l, y for h
+> . = Ruego á V. me diga si es posible que
+e h j e x | dando
+c x e x ñ | todos
+d g d q d j r x x | elementos | r x for c, ñ (r x x for c x ñ)
+e d | de
+b ñ c h e x | estado | b for d
+ñ d | se
+q d | me
+v h j e x j h | abandona | first h missing, v for u
+h ll | ? | key: ai; ahí or así
+> y
+x v g 5 b d | obligue | v for u; the form has 5 where ll l is needed
+h | a
+ll g p x ñ ll v g d ñ | imposibles | g for q, v for u
+> . =
+p x f | por
+e a ll h | ? | key: dhia; desdicha would need e d ñ e ll v h
+> este Estado
+ñ ll q p f d | siempre | d (e) missing
+ñ d | se
+a h | ha
+e d ñ h c d j e ll e x | desatendido
+p x f | por
+f e r e | ? | key: rdfd; perhaps a clear false start for "fede-", the next word
+> federacion siendo el punto de mira, cuando
+t x g g d ñ | golpes | t for l, g for p
+m b d | que
+ñ b r f h | sufra
+ñ x j | son
+ll f f d p h f h v g d ñ | irreparables | v for u
+> . = Yo ya
+j x | no
+p b d e x | puedo
+a h p d f | hacer | p for t
+q h ñ | mas
+> ; anoche me dicen de Matehuala que pronunciados en Santa Maria amagan Catorce ó Charcas y
+j x | no
+ñ d | se
+q d | me
+e h j | dan
+j ll j t b j x ñ | ningunos | t for l
+h b t ll g ll x ñ | auxilios | t for o
+> pues dije á V. que Zabala
+j x | no
+c ll d j d | tiene
+r b d f z h | fuerza
+@H06 key=hernandez | TEST: Hernández, Potosí, 6 Oct 1876; clear copy of the time on p. 72 | exp. 11364 p. 73
+> Conducto particular me informa Canales está hoy al frente de Tula y que Ramirez salió á batirlo, ayer me informó este gefe
+m b d | que
+ñ b | su
+r b d f z h | fuerza
+j x | no
+c d j ll h | tenia
+a h t d f d ñ | haberes | t for u
+> Creo necesario
+ñ d | se
+g d | le
+p f x c h d p c | procuren | badly garbled; word from the clear copy
+@H20 key=hernandez | Hernández, Potosí, 20 Oct 1876, 11.29 am, to the Minister of War | exp. 11364 p. 152
+> Aquí no está mas
+m b d | que
+x f c ll z | ortiz
+> para que provicionalmente
+f d q p g h t d | remplace
+h | a
+f h q ll f d z | ramirez
+> mientras si Ud. lo aprueba,
+ch ll j ll d f h | viniera
+x f j d g h ñ | ornelas
+> el mas apropósito para esa expedicion que es conocido de fuerza
+e d | de
+c b g h | tula
+> , y contará con la misma cooperacion que Ramirez = El gral Condey está bastante enfermo
+@H28 key=hernandez | Hernández, Potosí, 28 Oct 1876, 11.50 am, to the Minister of War | exp. 11364 p. 202
+> Me dice Araujo que el gral Martinez le comunica para que por mi conducto lo diga á V. que
+j x | no
+d q p f d j e d f p | emprendera | p for h
+> operaciones
+ñ ll j | sin
+q h ñ | mas
+f d r b d f s x | refuerzo | s for z
+> y pertrechos que necesita. Ignoro por que no lo ha dicho directamente.
+@H30 key=hernandez | Hernández, Potosí, 30 Oct 1876, received the 31st, to the Minister of War | exp. 11364 p. 211
+> El Gefe Politico Rangel me dice hoy lo siguiente, que extracto y que ya se comunicó á V., tambien se ha confirmado la
+ll j r h b ñ c h | infausta
+j x c ll t ll h | noticia
+e d | de
+g h | la
+g b d f c d | muerte | g for q
+e d | de
+n x ñ d | jose
+q h f c ll j d z | martinez
+> Gobor y Comandante militar
+e d | de
+c h q h b g ll p h ñ | tamaulipas
+> Convendria que este nombramiento recayera en
+e d | el | e d (de) for d g
+l d j d f h g | general
+p d e f x | pedro
+q h f c ll j d r | martinez | r for z
+> reforzandolo convenientemente con fuerzas que vienen de Celaya
+@F16 key=fuero | Gen. C. Fuero, Monterrey, 16 Oct 1876, received the 17th, to the Minister of War | exp. 11364 p. 129
+> Se hace indispensable ó que se den ordenes terminantes á
+h l s ñ t ñ z a r h l o r | administrador
+h l b h t h | aduana
+l e | de
+> Matamoros
+l o | no | l for t
+n p m p | haga | p for h (twice)
+t e m o f ñ o z | negocios
+f o t | con
+e q | el
+> comercio sin que sean autorizadas por mi, ó que se
+l o s i r e | nombre | l for t; the clerk took l o s for the clear word "los"
+f b h t m o | cuanto | m for a
+h t a e z | antes
+o a r h | otra
+x e r z o h | persona | t missing
+> de mas energia y que sepa
+f b ñ l h r | cuidar
+q o z | los
+f l a e r e z | intereses | f l for ñ t; e z missing
+t e | de | t for l
+q h | la
+f ñ o n | nacion | t h missing at the start; n for t
+> pues mientras yo estoy
+q b f n h t l | luchando | o missing
+> con la mas absoluta
+s f z e r ñ h | miseria | f for ñ
+> en aquella plaza se estan
+l e r r o f n h t l o | derrochando
+m r b t l e z | grandes | b for h
+f h t a l h l e z | cantidades | ñ missing
+> sin que hasta hoy haya podido remitirseme un solo real.

@@ -1,0 +1,121 @@
+# R6-2A Mexican telegrams. One cipher word per line:  signs | reading | note
+# UPPER-CASE lines starting ">" are the clear text of the form (as written). [] = restored; ? = open.
+# "ch" as one sign = v in Hernández's key, p in the Jalisco key. 2d, 1q, b3 are single signs in the Dávalos key.
+@D09 key=davalos | R. Dávalos, Aguascalientes, 9 Nov 1876, 4.07 pm, to Gen. J. Ceballos; "Clave del Sr. Sagredo" | exp. 11353 p. 422
+h 2d ñ 2d | para
+1q i e 2d e 2d ñ x 1q | encargarme | e for a; ñ missing
+c 1q p | del
+x 2d i c j | mando
+c 1q | de
+w e 1q z 2d r | fuerzas | e for l; one sign missing
+v | y
+j ñ e 2d i b3 r 2d ñ | organizar | r where a sign for z is needed
+1q i a e 1q i u 1q i n ñ j | encuentro | e for l; 1q i n written in excess
+1q p | el
+j z r n 2d a e p j | obstaculo | n for u, e for l
+p 1q e 2d p | legal
+c 1q | de
+o u 1q | que | u for l
+1q p | el
+1q r u 2d c j | estado
+r 1q | se
+y 2d v 2d | haya | = halla
+1q i | en
+h p 1q ñ j | pleno | ñ for i
+j n c 1q ñ | orden | ñ for i
+a j i u b3 u l a b3 j ñ 2d p | constitucional | r missing; ñ for i
+@P04 key=jalisco | C. Paz, Ocotlán 3 Dec 1876, sent on from Zapotlanejo on the 4th, to Gen. José Ceballos | exp. 10833 p. 51
+> Trascribo á V. el parte que me pone la autoridad politica de la Barca = "C. Coronel Paz =
+o ll t f | ayer
+h o z a b | salio
+s t | de
+j o w b f o | zamora | j for i
+f y w k | rumbo | b missing
+> de
+w d f t z a o | morelia | d for b
+u f o v j b | franco
+x a j t h t | dicese | x for s
+d y t | que
+e o | va | e for k
+o z | al
+t u j y t u g f l | encuentro | u for v twice, l for b
+h t | de | h for s
+f h j b k t x b | escobedo | F for t, x for s
+d y a t v | quien
+g f o t | trae
+w a z | mil
+ll | y
+g o v g b h | tantos
+p o w k f t h | hombres | o for b
+> G. Orozco" =
+j b v | con
+p b ll | hoy
+h l v | son | l for b
+g f t h | tres
+x a o h | dias | x for s
+d y t | que
+z o | la
+u y t f i o | fuerza
+g a t u t | tiene | u for v; "no" must have stood before it, the form has only "="
+h b j b f f l h | socorros | l for b
+t h ch l f l | espero | l for t, l for b
+b f x t u t h | ordenes | x for s, u for v
+@J03 key=jalisco | Juan A. Carranza, Sayula, 3 Nov 1876, 11.05 am, to Gen. J. Ceballos | exp. 10833 p. 928
+> Sirvase decirme ¿
+o | a
+j b w b | como
+ch y t s b | puedo
+ch o m o f | pagar
+o f w o w t v g b | armamento
+ch o f o | para
+z o | la
+u y t f i o | fuerza
+d y t | que
+g t v m b | tengo
+d y t | que
+d f m o v a i o f | organizar | d for b
+@T23 key=jalisco | Bernardino Topete, Zapotlán, 23 Nov 1876, 8.18 pm, to Gen. J. Ceballos | exp. 10833 p. 1341
+> Gobor Colima
+o ll t f | ayer
+w o v s b | mando
+j a v j y t v g a | cincuenta | a for o
+w a z | mil
+j o ch h y z t h | capsulas | t for o
+ch o f o | para
+w o v s o f h t z b h | mandarselos
+> a V.
+h a f k o h t | sirvase
+s t h a f w t | desirme
+t z | el
+j b v s y j g b | conducto
+h t m y f b | seguro
+ch o f o | para
+f t w a g a f z b h | remitirlos
+ch b f | por
+o b | no | o for v
+g t v t f | tener
+u y t f i o | fuerza
+@C16 key=ceballos | Cañedo, México, 16 June 1876, 5.25 pm, to Gen. J. Ceballos | exp. 10831 p. 1159
+> Llamadose Senadores aucentes para completar quorum lunes proximo. Todo
+93 53 | va
+60 65 54 73 | bien
+> agradecerele no acceda á pretension
+102 | de
+70 53 4 53 51 4 54 | casarse
+23 | que
+> contra voluntad
+102 | de
+89 53 81 51 54 4 | padres
+> tiene
+22 | en
+37 | ? | word code, probably a place
+5 | la
+52 65 82 53 | hija
+> menor
+102 | de
+54 81 53 81 | edad
+102 | de
+> German
+60 53 51 60 53 | barba
+67 65 | mi
+> amigo

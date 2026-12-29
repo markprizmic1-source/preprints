@@ -1,0 +1,24 @@
+# R6-2A Mexican telegrams. One cipher word per line:  signs | reading | note
+# UPPER-CASE lines starting ">" are the clear text of the form (as written). [] = restored; ? = open.
+# "ch" as one sign = v in Hernández's key, p in the Jalisco key. 2d, 1q, b3 are single signs in the Dávalos key.
+@X13 key=extra3 | Gen. Jesús Carranza, Matamoros, 17 Nov 1913, to Gen. Pablo González, C. Victoria | CEHM LXVIII-1.7.819.1
+> Ayer salieron autos conduciendo mercancias á que se refiere el Gral Caballero. Ya sigo agenciando con los proveedores tener una existencia de la misma para seguir haciendo remisiones. Espero como me dice en su mensaje de anoche, tener hoy la grata nueva de la toma de esa plaza para hacerlo saber á nuestro primer Jefe. Conviene
+99 | que
+20 40 | al
+69 45 48 10 42 | tomar
+> la
+44 40 10 63 10 | plaza
+> se sirva ordenarme la salida
+87 | para
+26 60 69 10 | esta
+> el coronel
+42 12 18 10 68 59 | ricaut
+> para
+44 45 27 16 32 | poder
+24 10 42 20 47 69 12 63 42 | garantizr | 10 (a) missing before the last sign
+91 60 | las
+45 44 16 42 10 18 12 45 47 16 50 | operaciones
+16 47 | en
+26 60 69 16 | este
+40 68 24 10 42 | lugar
+> . Póngame mensaje inmediatamente sobre si lo espero en esta para mandarle auto ó ir á encontrarlo - buenos amigos desean acompañarme. Salúdalo afectuosamente
