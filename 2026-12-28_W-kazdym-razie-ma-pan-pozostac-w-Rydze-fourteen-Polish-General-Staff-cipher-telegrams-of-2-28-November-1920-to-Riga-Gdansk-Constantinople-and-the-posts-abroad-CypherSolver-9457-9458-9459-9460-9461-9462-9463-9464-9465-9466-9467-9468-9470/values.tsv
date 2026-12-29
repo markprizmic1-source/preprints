@@ -73,7 +73,6 @@ unit	value	tier	source / evidence
 1393	now	P	companion paper 9390
 1395	południow	N	M9463 "[]a grupa"; a6691 "z rządem []ej Rosji"; a6681 "wysłana do []ej Rosji"; a6690 "w skład []ego frontu"
 1421	il	P	companion paper 9263
-1433	·	N	abbreviation point: M9460 "17 i 18 list[]" (listopada), "dowództwo 6 ar[] wyjaśniło"; b6726; five places in all
 1443	gdyż	P	companion paper 9275
 1475	wziąć	P	companion paper 9234; companion paper 9238; companion paper 9248; companion paper 9325; companion paper 9358; companion paper 9369; companion paper 9390; companion paper, Kod St I batch 13; companion paper, Kod St I batch 19; companion paper, Kod St I batch 2
 1561	ministerstw	P	companion paper 9263
@@ -191,7 +190,6 @@ unit	value	tier	source / evidence
 3874	wspomnian	N	M9457 "jak było []e tutejszym nr-em", "przez bolszewików []ej podkomisji"; a6272 "dotychczas nie otrzyman(o) []ego w tam."
 3929	ły	P	companion paper 9248; companion paper 9362; companion paper 9390; companion paper 9395; companion paper, Kod St I batch 14; companion paper, Kod St I batch 7
 3942	żu	P	companion paper 9248; companion paper, Kod St I batch 7
-3954	list	N	6517 "[] z 17/7, 10/8"; 9285 "tekst []-u do misji"; b6726 "z []-y oficerów"; 9460 "17 i 18 []." (listopada); 36140a "[] dłużny"
 3970	tle	P	companion paper 9275
 3977	teren	P	companion paper 9405; companion paper, Kod St I batch 12
 3987	wąt ^3	P	companion paper 9248; companion paper, Kod St I batch 7
@@ -259,7 +257,7 @@ unit	value	tier	source / evidence
 5696	rozpocz	P	companion paper 9362; companion paper, Kod St I batch 14
 5703	czego	P	companion paper 9244; companion paper, Kod St I batch 6
 5716	ej (key.tsv says e)	P	companion paper 9325; companion paper, Kod St I batch 19
-5755	korpus	N	sheet: key grade C; M9315 "..-go []u sowieck."; b6422 "11 [] wojsk polskich"; b7023 "2-go []"
+5755	dywizj	P	companion papers 8975, 9266, 9330; 9459 "odcinku 8 [] własna .."; 8988 "odcinku 11 [] dnia 13"; 9315 ".. -go [] sowiec ską"; 9380 ".. -go [] sowiec ."; version 1: korpus
 5760	cki	P	companion paper 9417; companion paper 9427; companion paper, Kod St I batch 9
 5769	złoż	N	M9458 "[]-ył protest"; a6423, a6418 "[]ono protest"; a6417 "[]yli protest"
 5771	donosić	P	companion paper 9417; companion paper 9427; companion paper, Kod St I batch 9
@@ -268,7 +266,7 @@ unit	value	tier	source / evidence
 5889	przy	P	companion paper 9390
 5899	przeznacz (2nd unit)	P	companion paper 9241; companion paper, Kod St I batch 3
 5922	działalności	N	M9457 "całej jego dotychczasowej []"; a6377 "co do .. i [] i dotychczasowej"; a6668
-5937	nasz(e)	P	companion paper 9244; companion paper, Kod St I batch 6
+5937	własne	P	companion papers 9248, 9285; 9462 "placówk i [] pod druga"; 9464 "posiada jeszcze [] go .."; 9382 "^3 kami [] mi ."; 9157 "starokonstantynów , [] zaję ły"; 9986 "cał front [] lokaln e"; version 1: nasz(e)
 5939	woł	N	M9468b "od[]uje się pana pułkownika z Gdańska"; a6399 "od[]uje się tu t.."
 5943	decyz	P	companion paper 9369
 5968	Latyczów	P	companion paper 9244; companion paper, Kod St I batch 11; companion paper, Kod St I batch 6
@@ -277,11 +275,9 @@ unit	value	tier	source / evidence
 5999	zobowiązan	P	companion paper 9275
 6011	likwidow	N	M9457 "został z[]any"; a6417 "armja zostaje z[]aną"; b6293 "sprawa Krymu z[]ana"; a6690
 6014	ują	N	M9457 "przegru.. [] się"; M9458 "znajd[] się"; a6442 "prac[]"; a6307 "inform^6[]"
-6099	po	P	companion paper 9362; companion paper, Kod St I batch 14
 6146	ż (2nd unit)	P	companion paper 9241; companion paper 9275; companion paper, Kod St I batch 3
 6184	linja	P	companion paper 9325; companion paper 9362; companion paper 9363; companion paper 9383; companion paper 9390; companion paper, Kod St I batch 19
 6187	cu	P	companion paper 9263
-6200	należy	N	6554 "[] starać się uzyskać"; 9458 "starać się [] o uzyskanie"; 9263 "długie depesze szyfrow(ać) [], zmieniając kilkakrotnie słowo"; 6549 (10.5281/zenodo.25753027). Corrected: earlier ane
 6201	wynik	P	companion paper 6832
 6219	kto	P	companion paper 9369
 6250	że	P	companion paper 9263
@@ -289,7 +285,6 @@ unit	value	tier	source / evidence
 6307	społeczeństw	P	companion paper, Kod St I batch 11
 6337	według	P	companion paper Militpologne (10.5281/zenodo.25731557)
 6349	owe	P	companion paper 9248; companion paper, Kod St I batch 7
-6360	przesłać	N	M9460 "[]^7-ła tymże armjom" (przesłała); b6648 "należy [] dalsze wiadomości"; b6257; a7013 "[] raport szczegółowy"
 6432	ując	N	sheet: key grade C; M9313 "[..]-[] komunikaty"; a6405 "znajd-[]-e się"
 6466	53	N	sheet: a6290 "nr []0[24] z 18 bm": sheet 9462 is register 53024, 19 Nov, to Riga; M9432 "12., 18. i [] dywizje sowieckie"; b6727 "dywizji, 3-go b ich, []"; print no. 557 (7 June): the 53rd and 12th Soviet divisions broken in this battle
 6517	prośb	P	companion paper 9238; companion paper, Kod St I batch 2
@@ -391,7 +386,6 @@ unit	value	tier	source / evidence
 8386	ne	P	companion paper 9244; companion paper 9248; companion paper, Kod St I batch 6; companion paper, Kod St I batch 7
 8396	sto	N	M9460 "2 armja []i na linji państwowej", "Naczdow []i na stanowisku"; a6289 "nie []imy na 15"
 8430	przerw-	P	companion paper 9367; companion paper, Kod St I batch 17
-8444	dłu(g) (^3)	N	dłuższy, wzdłuż, dłużny: 8974 "zawieszenie broni na czas []^3-ż-szy"; 9461 "od(?) []^3-ż-szego czasu"; 9398 "przy []^3-ż-szym"; 47525 "w-z-[]^3-ż Rybczanki i Ilii"; 36140a "list []^3-ż-ny". Corrected: earlier read as bli, which gives no word in 47525 and 36140a
 8467	ku	N	M9458 "w zwiąż[] z"; M8991 "w zwiaz[] z"
 8482	gdy	P	companion paper Militpologne (10.5281/zenodo.25731557)
 8498	bior	P	companion paper 9383
@@ -435,7 +429,6 @@ unit	value	tier	source / evidence
 9220	wina	N	M9457 "[] leży w tem, że", ". [] więc i .. nie leży po stronie polskiej"; a6417
 9242	6	N	sheet: M9296 point []) between 5 and 7; a6272 "[] armja wycofuje się"; a6290 "2, 4 i [] armja". Settles "3 or 7" (p9263)
 9243	ra	P	companion paper 9241; companion paper 9358
-9279	landzk	P	companion paper 9248; companion paper, Kod St I batch 7
 9319	ona	N	M8993 "w rej[]ch" = rejonach; M9457 "zawiadomi[] zostanie"; a6402 "[] broń"
 9381	zupełnie	P	companion paper 9405; companion paper, Kod St I batch 12
 9406	ostro	P	companion paper, Kod St I batch 11
@@ -467,3 +460,90 @@ unit	value	tier	source / evidence
 9977	powod(u), powod-ze-niem	P	companion paper 9325; companion paper, Kod St I batch 19
 9991	większe	P	companion paper 9241; companion paper 9263; companion paper 9405; companion paper, Kod St I batch 12
 9994	pu	N	M9458 "20 tysięcy []dów"; a6651 "[]-ti-łow-skie"
+2513	tego	N	9460 "em wobec [] ^4 że"; 8983 "ła do [] ^4 jad"; 46780 "^4 kami [] ^4 kraj"; 6749 ". powod(u), powod-ze-niem [] ^4 są"
+8687	istnie	P	companion paper 9325; 9461 "bolszewick im [] je tam"; 8986 ". -? [] je porozumienie"; 40718 "[] je pewn"; 9333 "tako w [] je ."
+6632	mało	P	companion paper 9293; 9460 "ę : [] mo linj"; 9460 ".. linji [] .. linj"; 8986 "litew skie [] możliw e"; 9297 "y na [] ryt y"; 9298 "jon ie [] ry t"
+0196	:	N	9458 "row ni [] 32 0"; 8986 "n ch [] .. 2"; 45536 "icza? ch [] 36 karabin"
+1893	32	N	9458 "ni : [] 0 tysięcy"; 8988 "26 / [] . 1"; 36982 "jeńców , [] działa i"; 9445 "owa no [] .. oficerów"
+9167	ki	N	9460 "broń ni [] , .."; 9460 "y r [] , do"; 8988 "na nad? [] po ul"; 9296 "do wal [] z pol"; 9297 ".. ^6 [] i .."; version 1: i
+9269	Kle	P	companion paper 9293; 9459 "ie i [] b? w"; 8988 "wschód od [] c ka"; 9303 "Dubn(o) , [] wa n"; 9421 "rec - [] c k"
+4991	wykona	N	9460 ".. do [] nia ,"; 8989 "ie artylerji [] .. kompromit"; 50285 "ścisł ego [] nia :"; 6664 "iu i [] niu zakomunikować?"
+7542	dziś	P	companion paper 9293; 9461 "n ą [] poda ne"; 9299 "spokój . [] wyjeżdża nasza"; 1753 "na . [] .. .."; 6288 "cz e [] o .."
+6077	zmus	P	companion paper 9293; 9464 "go już [] .. o"; 9314 "ości – [] ił o"; 37907 "Lwów . [] ił a"; o9395 p.50 "atak je [] w ej"
+4131	Prypec	P	companion papers 9293, 9395; 9460 "row rzeka [] cze ka"; 9314 "aż? do [] · oczyszczamy?"; 27344 "północ od [] i oddziały"
+1059	28	P	companion papers 6297, 6466, 6503; 9460 "państwa . [] listopad sta"; 9314 ".. jeńców [] dział kilkaset"; 6268 "cz wyjechał [] 1 ,"; 9318 ".. · [] dział oraz"
+8194	15	P	companion paper 9266; 9458 "^6 uje [] 0 tysięcy"; 9314 "liś my [] 00 jeńców"; 9422 "y , [] i ł"; 6516 "10 i [] armj ^3"
+6553	Słuck	N	9457 "miast(o) o [] zosta ło"; 47525 "owa , []"; 8985 "i ze [] · ."; 48408 "o , [] , nie"
+8148	um	N	9457 "la ti [] .. sił"; 9459 "ti gi [] radjo st."; 38933 "oma s []"; 8985 "la ti [] .."; 9446 "fi ci [] .."
+9306	północ	P	companion paper 6385; 9457 "m na [] od nie"; 6570 ". na [] od dniestr"; 37907 "nasza na [] i wschód"; 40718 ". jąc [] od Włodaw?"
+1105	kown	P	companion paper 9263; 9457 "stara się [] .. informacje"; 9457 "^3 w [] · .."; 9265 "attaché w [] · depeszować"; 6685 "przybył do [] · pułkownik"; 6307 "zaję cia [] , .."
+1295	one	P	companion paper 6297; 9457 "być .. [] .. ie"; 9458 "będzie doprowadz [] do obecn"; 9254 "były przeprowadz [] 12 /"; 44126 "wobec stwierdz [] go wielo?"; 6372 "czy robi [] przygotowan ia"; version 1: ty
+7538	-a	P	companion paper 6385; 9457 "przez 6 [] armj ę"; 9462 "a 6 [] dywizj i"; 6580 "bataljon 7 [] pułku wysłan"; sheet 62h.0 "y 10 [] dywizj i"; 1753 "y 17 [] przyjechał do"
+7521	patrz	N	9457 "otrzyman ( [] tutejsz y"; 46780 "ie przy [] ^3 ywał"; 6805 ". szczegóły [] .. .."; o9379 p.13 ".. a number? [] .. .."
+2218	byłby	P	companion papers 8975, 8984; 9457 "^4 any [] za ca"; 8983 "je go [] sprowadz ^5"; 8985 "bolszewick iej [] najlep ^6"; 36140 "polsk nie [] w stan"
+8325	13	P	companion paper 6385; 9457 "depesz 26 [] / 2"; 6665 "nr 5 [] z 11"; 6832 "nr 9 [] z 29"; 6271 "nr 10 [] . ms"
+9360	Smoleńsk	P	companion paper 6503; 9458 "( w [] u )"; 6665 "kow ski []"; 9445 "psków Witebsk [] zgromadz ą"; 6549 "nie i [] ^7 z"
+7139	podanie	P	companion paper 6427; 9458 "a - [] dal szy"; 7036 "yć . [] pułkownik a"; 6733 "proszę o [] te j"
+6618	powie	N	9458 "ch owi [] rz on"; 9465 ", szczegóły [] rz ono"; 9447 "działa ć [] cze niu"; 6291 "szczegół ów [] rz ono"
+7962	rz	P	companion paper 6385; 9458 "owi powie [] on o"; 9465 "szczegóły powie [] ono sowi"; 6654 "szef ^3 [] ony m"; o9332 p.17 "się cy [] armj je"
+6468	cu	N	9458 "ja tych [] k row"; 9459 "się do [] k r"; 6418 "d ów [] k ru"; 6837 "r i [] m dziś"; o9248 p.83 "^3 stara [] w gdańsk"
+6200	należy	P	companion paper 6503; 9458 "ć się [] o uzysk"; 9263 "e szyfrow [] zmien ia"; 6549 "ź nie [] przyśpieszyć? i"; 6554 "[] stara ć"
+9668	zakoń	N	9458 "sil enie [] czy się"; 8985 "to w [] ^3 res"; 37798 "Śląsk ^3 [] ^4 m"; 6290 "mi a [] czy .."; version 1: koń
+7067	cją	N	9458 "się .. [] ga b"; 38933 "ą ak [] zacz e"; 6293 "nad .. [] . .."
+4200	urzęd	N	9459 "sowiec kich [] ów cu"; 9459 "al u [] ow m"; 78086 "we go [] u dla"
+4677	kre	P	companion paper 9266; 9459 "· i [] ^3 m"; 9422 "zasadnicz y [] ^3 mien"; o9380 p.58 ".. .. [] .. na"
+9085	Żytomierz	P	companion paper 9266; 9459 "o w [] u w"; 9435 "kierunku na [] . pa"; 6793 "zaję cie [] · .."
+9180	al	P	companion paper 6503; 9459 "w lok [] u urzęd"; 6568 "idzie norm [] nie"; 6691 "e , [] b? za"; 6440 "dyspozycj i [] jan t"
+0959	krasno	P	companion paper 9234; 9459 "m przez [] ar mi"; 9237 "ch od [] jar ka"; 6552 "moż liw [] ruch transport"; o9377 p.6 "Sochaczew .. [] .. tami"
+2074	własna	N	9459 "8 dywizj [] .. zosta"; 10719 "[] kontr… ^5"; 6809 "m wzmożon [] akcja wypad"; 6289 "j na [] ^5 ośc"
+6449	bataljon	P	companion paper 6385; 9459 "rozbro .. [] ów ,"; 6580 "0 -go [] 7 -a"; 6421 "y m [] em piechot"
+9322	sto	P	companion paper 6297; 9459 "el i [] karabin maszyn"; 6315 "100 ( [] ) tysięcy"; 9305 "h ry [] kami ."; 9356 "jąc 1 [] jeńców"
+6804	natomiast	P	companion paper 6503; 9459 "maszyn . [] 2 -go"; 9460 "a , [] przy .."; 36140 "żołnierz om [] żołd 20"; 8974 "iej . [] bolszewicy wykorzy"; 6515 "e . [] patrjot.. ^7"
+5772	17	P	companion paper 6503; 9460 ".. z [] 1 1"; 9462 "ki . [] / 11"; 9237 "ą w [] eszelon? ach"; 36982 ". i [] -go dywizja"; 37907 "jeńców sztab [] dział duż"
+6360	przesłać	P	companion paper 6427; 9460 ".. .. [] ^7 ła"; 7036 "ski . [] tam bu"; 8977 "/ t [] szy .."; 6554 "naj .. [] do Halicz?"
+0291	-go	N	9460 "ów 6 [] armj odby"; 6580 "że 0 [] bataljon 7"; 9422 "i 46 [] -? fr"; 1753 "nocy 23 [] na 24"
+1360	wyjści	N	9460 ".. łość? [] o wy"; 37524 "jedyn? em [] em celem"; 6431 "je go [] o wy"; 6842 "się bez [] ia ."
+6045	san	N	9460 "^6 y [] ita r"; 6408 "owi de [] ta an"; 7007 "^4 ce [] ita r"
+5753	ponieważ	N	9460 ".. e [] : w"; 9460 "Listo(wski) .. [] .. en"; 9254 "przyjęt .. [] mało .."; 1753 ".. . [] paw ^3"; 6289 "ści , [] cukr ^3"
+8754	nawet	N	9460 "ia mi [] 18 1"; 38933 ".. a [] gro.. ^3"; 46780 "ia się [] na ziem"; 6298 "pomoc lecz [] -? nie"
+3551	pełn	N	9460 "o brać [] ie i"; 9464 "bolszewick i [] ie nie"; 6430 "gdy w [] ej treśc"; o9361 p.32 "niemiec w [] y m"
+6138	ścisł	P	companion paper 6385; 9460 "e bardzo [] e zarząd"; 9460 "go i [] eg o"; 6386 "tylko w [] em porozumie"; 8985 "być nie [] e lub"; 50285 "się do [] ego wykona"
+6986	niu	N	9460 "znajd owa [] się Polak"; 46780 "mord? owa [] z gór"; 36920 "naszym posiada []"; 9321 "grup owa [] .. ego"
+1413	wiadomo	N	9460 "nic nie [] , natomiast"; 9425 "t ę [] ść w"; 35441 "dowództw u [] .. ^3"; 6564 ". czy [] jest .."
+6358	komunikacyj	P	companion paper 8984; 9460 "ak a [] ^7 uje"; 9460 "stosunk ów [] n ch"; 8984 "ych linji [] ny ch"; 6793 "linj je [] ne nieprzyjaciela"
+2320	unikn	P	companion paper 9266; 9460 "i ą [] i ęcia"; 9432 "y celem [] i ęcia"
+4708	odpowiedzialn	N	9460 "a że [] ośc za"; 50285 "n ą [] ością wydaw"; 9446 "nie jest [] e i"
+9578	państwo	N	9460 "granic y [] we j"; 9460 "granic y [] we j"; 78086 "ta p [] we go"
+5996	by	P	companion paper 9445; 9460 "d y [] k ona"; 9464 "na nie [] ła .."; 36140 "jeżeli [] nie da"; 8974 "a który [] mu przedstaw"; 9446 ".. groż [] piln ego"
+0400	Horyń	N	9460 ", rzeka [] - sław"; 9460 ", rzeka [] do .."; 44131 ". na [] iu nieprzyjaciel"; 9446 "nie nad [] · celem"; 7024 "ma kapitan [] ^3 ma"
+7872	besarab	P	companion paper 8975; 9461 "spraw dat [] · oraz"; 8988 "· grupa [] ^7 ska"; 6750 "przyszłość i [] pow a"; 7035 "i w [] · ."
+7773	miesiąc	P	companion paper 8984; 9461 ".. m [] u celem"; 8984 "do 2 [] ^5 .."; 1232 "raz na [] . proszę"; 6749 ".. m [] u wyjechał"
+2647	Chmielnik	N	9461 "do linji [] - latyczów"; 48408 "nia - [] - zwia"; 6383 "Podwołoczyska - [] i jako"; o9397 p.63 "wojskow polesiu [] .. .."
+9156	ość	P	companion paper 6297; 9461 "ą il [] do granic"; 6372 "i autentyczn/ważn? [] mow y"; 9446 "nie ufn? [] jak ą"
+4301	wymaga	P	companion paper 6503; 9461 ".. ^8 [] bli ^3"; 8985 "lecz nie [] ne m"; 6503 "naszym front [] przyśpieszen ia"; 6424 "we j [] ła by"
+7906	ście	P	companion paper 6466; 9462 "n przej [] przeważając ch"; 46780 "mieć ^3 [] . do"; 6492 "ode j [] transport u"; 6422 ".. ^5 [] na? ia"
+4739	ludz	P	companion paper 6472; 9462 "wy i [] ki ."; 6479 ". werbować [] i i"
+5283	par	N	9462 "litewsk ich [] ty zan"; 36918 "ę to [] cz e"; 6843 "ej jak [] ę dni"; 6741 "· generał [] r is"
+0908	pułk	P	companion papers 6466, 9383; 9462 "55 -go [] .. ."; 6490 "36 -go [] . są"; sheet 102.0 "my .. [] sowiec ckie"; 6851 ".. a number? [] , na"
+4705	komisarz	N	9462 "el .. [] a i"; 9464 "j woli [] a .."; 9235 "czy misja [] a targow"; 37524 "wysokie? go [] a aby"; 6845 "5 6 [] do spraw zagranicznych"
+8128	wartośc	P	companion paper 6318; 9463 "ne j [] i ."; 6318 "ł bez [] o wy"; 6478 "zbad ać [] wymienion e"; 6792 "wiadomości o [] ^6 .."
+4515	Ukraińcy	N	9463 "krym . [] cofa ^4"; 44132 "[] zaję li"; 44153 "el a [] de raz"; 9319 "[] przekrocz/przekracz a"
+7082	ustali	N	9463 "i i [] pułkownik ryb"; 36140 "wraz z [] ć się"; 6295 "pokoj u [] ć .."; 6682 "e i [] ć z"
+8036	przyjmow	N	9463 "o .. [] ^6 uje"; 50285 "20 . [] anie kontratak"; 6657 "podać warunk [] an ia"; 6380 "sztab polsk [] ^6 ie"
+7403	ące	N	9464 "pism(a) wych [] na krym"; 46780 "ty si [] ochotn ik"; 8985 "od chodz [] mi polsk"; 6516 "i stanowi [] 1 konn"
+0731	star	N	9464 "ał y [] e tendenc"; 38933 "st nie [] e okopy?"; o9377 p.6 "strat(a) .. [] fi? .."
+1040	Chełm	N	9464 "· i [] szcz y"; 36982 "owa i [] a akcja"; 9356 "wschód od [] a i"
+4868	dawne	N	9464 "interes ów [] j ro"; 47525 "północ wzdłuż [] j granic"; o9248 p.84 "ów .. [] liś my"
+8102	dano	N	9464 "który m [] możność wal"; 47525 "ko j [] wa odpar"; 45998 "ko j [] w i"; 9446 "odpowiedni o [] zrozum .."
+8370	iż	N	9464 "jednak należy [] naczdow posiada"; 9464 "yć należ [] zawarc ie"; 44126 "raz niej [] wojsk l"; 9278 "wynik a [] przez ter"; sheet 62h.0 "n(i) się [] bolszewicy .."
+9901	oficersk	P	companion papers 9285, 9445; 9464 "korpus u [] iego rosyjsk"; 46780 "także korpus [] i ."; 9446 "że w [] ^4 ja"; 9257 "an przez [] i .."
+7464	jeżeli	N	9464 "n będzie [] .. się"; 8985 "– a [] wy ja"; 6512 "[] staran ia"; 6323 "w . [] chce ^3"
+0182	Spa	P	companion paper 6427; 9464 "etów w [] a .."; 7036 "Berl(in) do [] . generał"; 7038 "lipca do [] . należy"; 7030 "ył w [] , .."
+1883	neutralnoś(ć)	N	9465 "zach owa [] . naogół"; 44126 "ie nie [] i lit"; 37524 "ścisł ą [] na teren"; o9386 p.106 ".. owy []"
+4446	pełnomocnik	P	companion paper 9369; 9468 "zastęp cy [] a wojskow"; 9309 "· przez [] ów obu"
+9522	wypowiedzia	N	9157 "Denikin []-ł wojnę Gruzji"; 9464 "rząd Wrangla nie []-ł się ani razu w sprawach żywotnych"
+9279	ską	N	8983 "sprowokować pol[] interwencję"; 9462 "ukraiń[]"; 10189 "z delegacją fiń[]"; version 1: landzk
+6099	stacji	N	9457 "obsadzenie [] Radoszkowicz", "mostów, [] kolejowych, miast"; 9237 "na [] Ba.."; 9372 "w kierunku [] Orany"; 7167 "na [] granicznej"; version 1: po
+1433	·	N	abbreviation point: M9460 "17 i 18 list[]" (listopada), "dowództwo 6 ar[] wyjaśniło"; b6726; five places in all
+3954	list	N	6517 "[] z 17/7, 10/8"; 9285 "tekst []-u do misji"; b6726 "z []-y oficerów"; 9460 "17 i 18 []." (listopada); 36140a "[] dłużny"
+8444	dłu(g) (^3)	N	dłuższy, wzdłuż, dłużny: 8974 "zawieszenie broni na czas []^3-ż-szy"; 9461 "od(?) []^3-ż-szego czasu"; 9398 "przy []^3-ż-szym"; 47525 "w-z-[]^3-ż Rybczanki i Ilii"; 36140a "list []^3-ż-ny". Corrected: earlier read as bli, which gives no word in 47525 and 36140a

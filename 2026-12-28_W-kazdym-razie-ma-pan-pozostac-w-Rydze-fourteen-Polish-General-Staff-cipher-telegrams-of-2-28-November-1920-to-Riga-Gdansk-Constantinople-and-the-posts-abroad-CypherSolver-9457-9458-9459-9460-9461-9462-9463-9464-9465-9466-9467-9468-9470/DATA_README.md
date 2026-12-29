@@ -1,13 +1,15 @@
 # Data for: fourteen Polish General Staff cipher telegrams of 2-28 November 1920 (Kod St I), old CypherSolver catalogue 9457-9468 and 9470
 
-Mark Vladimir Prizmic, 28 December 2026 (working paper v2; v2 corrects unit 8444 to dłu- and adds 6200, 3954, 1433 and 6360). CC BY 4.0.
+Mark Vladimir Prizmic, 29 December 2026 (working paper, version 3; version 1: https://doi.org/10.5281/zenodo.25733646, version 2: https://doi.org/10.5281/zenodo.25754808). CC BY 4.0.
+
+Changes in version 3: values.tsv (corrected and added values, see the evidence column), readings and counts: 9457-9465 and 9468/9468b; list in the paper. Transcriptions and digit orders are unchanged.
 
 | File | Content |
 |---|---|
 | telegrams.txt | Cipher groups from the official WBH scans of CAW-WBH I.301.8.640, part 1, with digit orders of every key section, word divisions and notes |
 | values.tsv | Values used beyond the grade A/B entries of the CypherSolver key, each with its tier and its source or evidence |
 | check.py | Re-derives each digit order with the CypherSolver `fit.py`, decodes, prints the readings and the counts, and runs a 2000-random-order control |
-| check_output.txt | Output of check.py at CypherSolver commit e4a8eb43 |
+| check_output.txt | Output of check.py at CypherSolver commit b493608da0 |
 | paper.md | Source of the paper |
 
 Run: `git clone https://github.com/dbourdeau/cyphersolver` then `KODST=cyphersolver/targets/kodst1920 python3 check.py` (Python 3, NumPy; about an hour for the 34 key sections), or add `--quick` to skip the 10! searches.
