@@ -1,5 +1,12 @@
 # Rational 6-cycles of x² + c after the BSD papers of December 2026
 
+> **Update, 29 December 2026: (H1) is now supplied. The case N = 6 is settled, conditional only on two unrefereed Lean developments.**
+>
+> - The anonymous Lean library [constantterm/gln](https://github.com/constantterm/gln) proves, inside `Results.purity_and_riemann_hypothesis` (the conjunct `FontaineMazurTheory.HasseWeilWithTrueFactors`), that the L-function of every geometric ℓ-adic representation is entire and satisfies a functional equation. Applied to H¹ of X₀^dyn(6), this gives (H1).
+> - The remaining step, L'''(J,1) ≠ 0, is now done rigorously with ball arithmetic: L'''(J,1) = 0.836013594… ± 4·10⁻¹⁰.
+>
+> Paper: [oeis-conjecture-proofs/paper/poonen_period6.pdf](https://github.com/markprizmic1-source/oeis-conjecture-proofs/blob/main/paper/poonen_period6.pdf). Code: [scripts/poonen_period6](https://github.com/markprizmic1-source/oeis-conjecture-proofs/tree/main/scripts/poonen_period6). The text below is the 27 December note, kept as it was.
+
 Mark Vladimir Prizmic, 27 December 2026
 
 ## Summary
