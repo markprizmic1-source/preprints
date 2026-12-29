@@ -8,5 +8,5 @@
 
 No images are included; the scans are linked in the paper.
 Transcription, decipherment and drafting were done with Claude (Anthropic) under the author's direction. The second reading of the ten telegrams without a clear copy was made by the same Claude session, not blind.
-Known keys are credited in the paper: Narváez 2015; CypherSolver contributors B. Dudout, A. Beling and tox5tox5.
+Known keys are credited in the paper: Narváez 2015; CypherSolver contributors B. Dudout, A. Beling, agp1p7 and tox5tox5.
 Licence CC BY 4.0.

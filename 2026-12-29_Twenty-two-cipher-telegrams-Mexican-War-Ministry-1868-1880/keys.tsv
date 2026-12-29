@@ -276,32 +276,32 @@ R	240	REVOLUCION	rocha1873 (CypherSolver, A. Beling)
 R	253	SE	rocha1873 (CypherSolver, A. Beling)
 R	309	ULTIMA	rocha1873 (CypherSolver, A. Beling)
 R	320	VIGILANCIA	rocha1873 (CypherSolver, A. Beling)
-R	1	z	rebuilt here: S21 and the ministry decipherment, pp. 8-9
-R	2	y	rebuilt here: S21 and the ministry decipherment, pp. 8-9
-R	3	x	rebuilt here: S21 and the ministry decipherment, pp. 8-9
-R	11	q	rebuilt here: S21 and the ministry decipherment, pp. 8-9
-R	17	ll	rebuilt here: S21 and the ministry decipherment, pp. 8-9
-R	20	h	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	1	z	olvera1876 (CypherSolver, agp1p7, 28 Dec 2026); also from S21
+R	2	y	olvera1876 (CypherSolver, agp1p7, 28 Dec 2026); also from S21
+R	3	x	olvera1876 (CypherSolver, agp1p7, 28 Dec 2026); also from S21
+R	11	q	olvera1876 (CypherSolver, agp1p7, 28 Dec 2026); also from S21
+R	17	ll	olvera1876 (CypherSolver, agp1p7, 28 Dec 2026); also from S21
+R	20	h	olvera1876 (CypherSolver, agp1p7, 28 Dec 2026); also from S21
 R	25	y	rebuilt here: S21 and the ministry decipherment, pp. 8-9
-R	27	b	rebuilt here: S21 and the ministry decipherment, pp. 8-9
-R	19	j	rebuilt here: S21 and the ministry decipherment, pp. 8-9
-R	29	AL	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	27	b	olvera1876 (CypherSolver, agp1p7, 28 Dec 2026); also from S21
+R	19	j	olvera1876 (CypherSolver, agp1p7, 28 Dec 2026); also from S21
+R	29	AL	olvera1876 (CypherSolver, agp1p7, 28 Dec 2026); also from S21
 R	33	ACABO	rebuilt here: S21 and the ministry decipherment, pp. 8-9
 R	37	ATRAS	rebuilt here: S21 and the ministry decipherment, pp. 8-9
 R	58	CABALLERIA	rebuilt here: S21 and the ministry decipherment, pp. 8-9
 R	59	CAMINO	rebuilt here: S21 and the ministry decipherment, pp. 8-9
 R	73	CARGA	rebuilt here: S21 and the ministry decipherment, pp. 8-9
-R	76	DE	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	76	DE	olvera1876 (CypherSolver, agp1p7, 28 Dec 2026); also from S21
 R	82	DESDE	rebuilt here: S21 and the ministry decipherment, pp. 8-9
 R	84	DAR	rebuilt here: S21 and the ministry decipherment, pp. 8-9
 R	86	SU(?)	rebuilt here: S21 and the ministry decipherment, pp. 8-9
 R	88	DERROTA	rebuilt here: S21 and the ministry decipherment, pp. 8-9
-R	95	EL	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	95	EL	olvera1876 (CypherSolver, agp1p7, 28 Dec 2026); also from S21
 R	96	ES	rebuilt here: S21 and the ministry decipherment, pp. 8-9
 R	110	ESTADO	rebuilt here: S21 and the ministry decipherment, pp. 8-9
-R	121	FUERZA	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	121	FUERZA	olvera1876 (CypherSolver, agp1p7, 28 Dec 2026); also from S21
 R	125	GRANDE	rebuilt here: S21 and the ministry decipherment, pp. 8-9
-R	127	GENERAL	rebuilt here: S21 and the ministry decipherment, pp. 8-9
+R	127	GENERAL	olvera1876 (CypherSolver, agp1p7, 28 Dec 2026); also from S21
 R	162	MAS	rebuilt here: S21 and the ministry decipherment, pp. 8-9
 R	168	MARCHA	rebuilt here: S21 and the ministry decipherment, pp. 8-9
 R	176	MUERTE	rebuilt here: S21 and the ministry decipherment, pp. 8-9
@@ -330,3 +330,7 @@ R	201	PERO	by sense from S20; confirmed by the ministry decipherment of S22
 R	98	EN	by sense and by its place between 96 ES and 109 EJERCITO in the word list
 R	156	LUEGO	ministry decipherment of S22
 R	360	MORELIA	ministry decipherment of S22
+R	252	SI	rebuilt here: S20 and Olvera's telegram of 8 June 1876 and Valle's of 29 May 1876 (11355 pp. 161, 178-179)
+R	77	DEL	rebuilt here: Olvera's telegram of 8 June 1876 and Valle's of 29 May 1876 (11355 pp. 161, 178-179)
+R	99	ESTA(N)	rebuilt here: Olvera's telegram of 8 June 1876 and Valle's of 29 May 1876 (11355 pp. 161, 178-179)
+R	149	LE	rebuilt here: Olvera's telegram of 8 June 1876 and Valle's of 29 May 1876 (11355 pp. 161, 178-179)

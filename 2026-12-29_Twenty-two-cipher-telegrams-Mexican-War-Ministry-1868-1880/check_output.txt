@@ -28,8 +28,8 @@ S15   K     17     0      2   1
 S16   K     64     0      8   2
       yncorporacioñregimientossinnpvedadmanañaquere{43}etaro  ->  yncorporacion regimiento sin novedad mañana Queretaro  (7)
       tequisquiapap  ->  Tequisquiapan  (1)
-S17   K     26     0      4   1
-      hoytengouresniassiñhaberes  ->  hoy tengo urensia sin haberes  (4)
+S17   K     26     0      3   1
+      hoytengouresniassiñhaberes  ->  hoy tengo tres dias sin haberes  (3)
 S18   O     66     0      1   5
       tresdiaidehaberes  ->  tres dias de haberes  (1)
 S19   M    364     0     47   7
@@ -40,7 +40,7 @@ S19   M    364     0     47   7
       marasselastienefuraedeeutalodalbdadnuechcreopopoddicarquelaalejaar  ->  miras si las tiene fuera de esta localidad pues creo poder indicar que la aleja  (17)
       acontecibientoulteriorpuesesraro  ->  acontecimiento ulterior pues es raro  (1)
       quieraconn{15}servarasuladocreod{77}rrfsponderdelosbuquesycontinuajiaosiendossternapesadilla  ->  quiera conservar a su lado creo responder de los buques y continuar yo siendo eterna pesadilla  (11)
-S20   R    412     4     30   22
+S20   R    412     3     30   22
       DEgrtambienm DAR   ->  DE QUE tambien m DAR  (2)
       SEconformacondeeirme QUE ya  ->  SE conforma con decirme QUE ya  (1)
       para QUE dichhsum  ->  para QUE dicha sum  (1)
@@ -69,4 +69,4 @@ S21   R    367     0     34   34
       ELinvadido LO(S) e MODO   ->  es invadido LO(S) es MODO  (3)
 S22   R     35     0      1   8
       otray FUERZA  QUE   ->  otras FUERZA QUE  (1)
-all: signs 2396 | signs whose value is not proved 4 | slips mended 168
+all: signs 2396 | signs whose value is not proved 3 | slips mended 167
