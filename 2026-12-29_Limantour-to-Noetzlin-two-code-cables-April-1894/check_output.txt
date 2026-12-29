@@ -1,0 +1,4 @@
+Libro7.584: 5 words; {'exact': 4, 'clear': 1}; code words 4, exact 4, bracketed 0
+   reçu dépêche répondrai télégraphiquement dans quelques jours
+Libro7.492: 13 words; {'exact': 6, 'clear': 3, 'bracketed': 4}; code words 10, exact 6, bracketed 4
+   attendre lettre fait perdre temps vu que [a date, late May or 1 June] faudra savoir quoi s'en tenir télégraphiez
