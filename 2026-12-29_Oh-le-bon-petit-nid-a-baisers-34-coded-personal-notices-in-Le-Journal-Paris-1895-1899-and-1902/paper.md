@@ -1,9 +1,9 @@
 ---
-title: "\"Oh ! le bon petit nid à baisers\": 39 coded personal notices in *Le Journal* (Paris), 1895–1899 and 1902, read from the page images"
+title: "\"Oh ! le bon petit nid à baisers\": 42 coded personal notices in *Le Journal* (Paris), 1895–1899 and 1902, read from the page images"
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v2, 29 December 2026
+  Working paper v3, 29 December 2026
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -16,9 +16,9 @@ header-includes: |
 
 # Abstract
 
-The Paris daily *Le Journal* printed private messages in its "Petite correspondance" column, many of them in simple ciphers. This paper gives 39 coded notices from 28 issues of 1895 to 1899 and of 15 October 1902 for which no earlier listing or reading was found. Each was read from the Gallica page image.
+The Paris daily *Le Journal* printed private messages in its "Petite correspondance" column, many of them in simple ciphers. This paper gives 42 coded notices from 31 issues of 1895 to 1899 and of 15 October 1902 for which no earlier listing or reading was found. Each was read from the Gallica page image.
 
-**631 of the 643 coded words are read (98.1%).** 35 notices are read in full, 36 to at least 90% of their words, and all 39 to at least 80%. 70 of the words read contain a printer's or writer's slip that the sense settles; without them, 561 words (87.2%) decode letter for letter.
+**645 of the 657 coded words are read (98.2%).** 38 notices are read in full, 39 to at least 90% of their words, and all 42 to at least 80%. 73 of the words read contain a printer's or writer's slip that the sense settles; without them, 572 words (87.1%) decode letter for letter.
 
 The keys are simple: fixed shifts of 1, 2, 3, 7, 11, 13, 15 and 17 letters, words written backwards, a whole notice written backwards in a reversed alphabet, figures for letters, and in one notice vowels and consonants shifted separately. The longest message is a 99-word declaration of 21 November 1896 from "K. P." to a married woman. A second message to "Madame Hairel" (2 November 1898) follows the one that Bryce Adams published on 29 December 2026; his is reprinted here, credited and not counted.
 
@@ -26,7 +26,7 @@ The keys are simple: fixed shifts of 1, 2, 3, 7, 11, 13, 15 and 17 letters, word
 
 The column stood among the small advertisements. Each notice opens with a signature: initials, a pseudonym ("Néva", "Mimi") or a number ("25 C.", "42."). The writers were private people. No attempt was made to identify them.
 
-The notices are 29 from a list of candidates found in the newspaper's OCR text, numbered in order of date with Adams's among them (1 to 30), and ten more, numbered S1 to S10, nine of them found beside the others on the same pages. S6 to S10 are new in version 2. Only notices read to at least 80% of their coded words are included. The set is a sample of these years, not a full search of them.
+The notices are 29 from a list of candidates found in the newspaper's OCR text, numbered in order of date with Adams's among them (1 to 30), and thirteen more, numbered S1 to S13: nine found beside the others on the same pages, one from the list, and three by "B. J. M." found while checking S10. S6 to S10 were added in version 2 and S11 to S13 in version 3. Only notices read to at least 80% of their coded words are included. The set is a sample of these years, not a full search of them.
 
 # 2. Earlier work
 
@@ -34,16 +34,16 @@ The notices are 29 from a list of candidates found in the newspaper's OCR text, 
   - **No. 12, Madame Hairel, 26 October 1898,** is in #5003, with its key: the whole notice reversed, then a reversed alphabet. It is his reading first. The transcription here was made separately and is given for comparison. No. 13 uses the same key; it is not in his list.
   - His key for "25 C." and "D. 11." (a shift of one without W, #4886) is the key of nos. 15, 18, 19, 25 and 29. His notices in those series have other dates.
   - The figure alphabet of S2 (1 to 9 = a e i o u l m n r) is the one he describes in #4972.
-- **CypherSolver** (D. Bourdeau and contributors), `research/audit_2026-12-13_french_shifts/`, 13 December 2026, checked at commit 7b7478d52, lists 853 *Le Journal* notices with shifted text. It lists other notices from some of these issues; none of the 39 is among them.
+- **CypherSolver** (D. Bourdeau and contributors), `research/audit_2026-12-13_french_shifts/`, 13 December 2026, checked at commit 7b7478d52, lists 853 *Le Journal* notices with shifted text. It lists other notices from some of these issues; none of the 42 is among them.
 - **Malcolm Werchota** (github.com/werchota-ai/discoveries, 22 December 2026, commit 801eb0c) read 60 "D. 11." notices. One is from the same issue as no. 29 (27 December 1899, page 4), but it is a different notice.
 - **Mark V. Prizmic**, the same column in 1900 (10.5281/zenodo.25751125), January to June 1901 (10.5281/zenodo.25754556), July to December 1901 (10.5281/zenodo.25753131) and 1902 (10.5281/zenodo.25751122). "25 C.", "Néva", "Iris" and "B. J. M." also write in 1900.
-- **Searches,** 29 December 2026, 11:20 to 13:12 UTC: Zenodo (over twenty queries), CypherSolver files and issues, the AI Decipherment Register, seven other solvers' repositories, GitHub code search and the web. Zenodo 25693905 (L.-M. Lorin, transcriptions of small advertisements in the French press, 1878–1904) is under embargo until 14 February 2027 and could not be checked.
+- **Searches,** 29 December 2026, 11:20 to 13:50 UTC: Zenodo (over twenty queries), CypherSolver files and issues, the AI Decipherment Register, seven other solvers' repositories, GitHub code search and the web. Zenodo 25693905 (L.-M. Lorin, transcriptions of small advertisements in the French press, 1878–1904) is under embargo until 14 February 2027 and could not be checked.
 
 # 3. Method
 
 **Text and images.** Candidates came from the OCR text in the dataset PleIAs/French-PD-Newspapers (Hugging Face). Every transcription was then checked against the Gallica page image at reading resolution.
 
-**Blind second pass.** The notices were transcribed and solved a second time from the images alone, without the first transcription or its keys. The two passes agree on 584 of 598 coded words, a total that includes no. 12 and one notice left out here but not the S notices. For those the second pass gave the same texts, and the same keys except for S7, where it found none. The 14 differences, mostly single letters, were settled on the image. The second pass found the same keys and corrected the order of the two Hairel notices, which are written backwards from the last letter.
+**Blind second pass.** The notices were transcribed and solved a second time from the images alone, without the first transcription or its keys. The two passes agree on 584 of 598 coded words, a total that includes no. 12 and one notice left out here but not the S notices. For S1 to S10 the second pass gave the same texts, and the same keys except for S7, where it found none. S11 to S13 were read once, from the image. The 14 differences, mostly single letters, were settled on the image. The second pass found the same keys and corrected the order of the two Hairel notices, which are written backwards from the last letter.
 
 **Score.** `check.py` decodes every transcription by its key and counts words.
 
@@ -56,15 +56,15 @@ The notices are 29 from a list of candidates found in the newspaper's OCR text, 
 | | Notices | Coded words | Read | Letter-exact |
 |---|---|---|---|---|
 | From the list | 29 | 514 | 514 (100%) | 456 (88.7%) |
-| S1 to S10 | 10 | 129 | 117 (90.7%) | 105 (81.4%) |
-| **New** | **39** | **643** | **631 (98.1%)** | **561 (87.2%)** |
+| S1 to S13 | 13 | 143 | 131 (91.6%) | 116 (81.1%) |
+| **New** | **42** | **657** | **645 (98.2%)** | **572 (87.1%)** |
 | *No. 12, Adams, not counted* | *1* | *80* | *79* | *74* |
 
-By year, the 39 are 11 from 1895, 1 from 1896, 1 from 1897, 3 from 1898, 20 from 1899 and 3 from 1902.
+By year, the 42 are 11 from 1895, 1 from 1896, 1 from 1897, 3 from 1898, 23 from 1899 and 3 from 1902.
 
-| Key of the 39 notices | Notices |
+| Key of the 42 notices | Notices |
 |---|---|
-| Shift of 1, alphabet of 25 letters (no W) | 14 |
+| Shift of 1, alphabet of 25 letters (no W) | 17 |
 | Shift of 1, 26 letters | 5 |
 | Each word written backwards ("Néva", "Iris") | 7 |
 | Shift of 17, 26 letters | 2 |
@@ -161,6 +161,12 @@ Each entry gives the date, the Gallica identifier, the key, and the coded words 
 
 **S10. B. J. M.** 1899-11-11 · bpt6k76226767 · shift 1, 25 letters · 2/2. « Rien ! Amiens et non « amie » dans Journal du 4 » Nothing! "Amiens" and not "friend" in the Journal of the 4th.
 
+**S11. B. J. M.** 1899-11-04 · bpt6k76226693 · shift 1, 25 letters · 11/11. « Tiens ferme. Je t'ad[ore]. Suis Paris pour Amiens [printed: amie]. Reçu velours. Pl[us] q[ue] j[amais] je suis à toi » Hold firm. I adore you. I am in Paris, for Amiens. Velvet received. More than ever I am yours.
+
+**S12. B. J. M.** 1899-11-08 · bpt6k76226730 · shift 1, 25 letters · 1/1. « Prends lettre tr[ès] urg[ente] gare. B. J. M. 20 » Collect a very urgent letter at the station. B. J. M. 20.
+
+**S13. B. J. M.** 1899-11-15 · bpt6k76226804 · shift 1, 25 letters · 2/2. « Courage, va, je t'ad[ore] si bien. Lett[re] attendra » Courage, I adore you so well. The letter will wait.
+
 # 6. What is open
 
 - **No. 25.** The print gives *bjmff*, "ailée" (winged). "Aimée" (beloved) would be *bjnff*, one letter away.
@@ -169,13 +175,14 @@ Each entry gives the date, the Gallica identifier, the key, and the coded words 
 - **S8.** "med. vuos. rec." gives *dem. souv. cer.*, whose expansion is not settled.
 - **S9.** The end, "s. lundi m. err. a emp. éc. merc.", is only partly understood.
 
-# 7. How the notices added in version 2 were read
+# 7. How the later notices were read
 
 - **S1.** "irttli" is *irjjli* with two letters misprinted: *rassur[e]-toi*. Version 1 left it open.
 - **S6.** The print has "2 wvn", *2 dem*. In the reversed alphabet *i* is written *r*, and a handwritten *r* is easily set as 2: *rwvn* is *idem*, and the phrase is *semper idem*.
 - **S7.** "Kuj xiuqop" becomes *mil baiser* when each vowel moves two places back in a, e, i, o, u and each consonant two places forward among the nineteen consonants without W and Y. "Mille baisers" is the commonest phrase of the column. The key rests on these nine letters only.
 - **S8 and S9.** "Iris" writes in the same way in 1900, where "tep. rP." is *pet[it] pr[ince]* for the writer. That settles "tep. rp." and "P. rp." here.
-- **S10.** The notice corrects one of 4 November 1899, which in the scanned text of that issue (bpt6k76226693) reads "Suis Qbsjt pour bnjf, sfdfv. xfmpvst": *Suis Paris pour amie, reçu velours*. The corrected word, "bnjfst", decodes as *amiers*; with one letter changed (*bnjfot*) it is *Amiens*, a town known for its velvet. That notice was not checked on the image and is not counted.
+- **S10.** The notice corrects S11, printed on 4 November 1899: "Suis Qbsjt pour bnjf, sfdfv. xfmpvst", *Suis Paris pour amie, reçu velours*. The corrected word, "bnjfst", decodes as *amiers*; with one letter changed (*bnjfot*) it is *Amiens*, a town known for its velvet.
+- **B. J. M.** has one more coded notice this month, on 22 November ("Reçu. Jeudi p[ar] poste de Reims 3 savons av[ec] mot"). CypherSolver lists it with its shifted text (no. 10171), so it is not counted here.
 
 # 8. Limits
 
@@ -189,5 +196,7 @@ Each entry gives the date, the Gallica identifier, the key, and the coded words 
 `readings_1895-1902.tsv` holds the coded words, keys, mended and open words, readings and translations; `check.py` recomputes every figure in section 4.
 
 # Versions
+
+v3 (29 December 2026): three notices by "B. J. M." added (S11 to S13); S10 now rests on the page image of 4 November. No reading has changed. v2: 10.5281/zenodo.25755452.
 
 v2 (29 December 2026): five notices added (S6 to S10) and S1 completed; no other reading has changed. v1: 10.5281/zenodo.25755017.
