@@ -1,0 +1,26 @@
+FITS: search over all 10! digit orders; rule margin >= 12 and >= 15 above the best of 10 shuffled texts; then 2000 random orders
+6503       n= 44 order=0123456789 margin=81.9 above_null=94.1 keyAB=30 random_max=15 (>=real 0/2000)
+6509       n= 15 order=3026718495 margin=14.7 above_null=11.2 keyAB=6 random_max=7 (>=real 20/2000)  FAILS THE RULE
+6515       n= 32 order=6247398051 margin=38.8 above_null=48.5 keyAB=21 random_max=14 (>=real 0/2000)
+6549       n= 47 order=3912476805 margin=73.3 above_null=108.7 keyAB=33 random_max=16 (>=real 0/2000)
+6558       n= 33 order=6097834521 margin=59.5 above_null=77.0 keyAB=22 random_max=11 (>=real 0/2000)
+6568       n= 30 order=3784926015 margin=34.9 above_null=60.4 keyAB=21 random_max=11 (>=real 0/2000)
+COUNTS  P key A/B; X earlier work; N new, two or more places or outside support; S new, one place, fixed by spelling or print; C conjecture; U open. Words with a hole or a conjecture count as unread.
+6503    units 44/44 (100.0%) key alone 70.5% {'P': 31, 'X': 10, 'N': 3, 'S': 0, 'C': 0, 'U': 0}; words 22/22 (100.0%)
+6509    units 14/15 (93.3%) key alone 40.0% {'P': 6, 'X': 7, 'N': 1, 'S': 0, 'C': 1, 'U': 0}; words 11/12 (91.7%)
+6515    units 31/32 (96.9%) key alone 68.8% {'P': 22, 'X': 6, 'N': 2, 'S': 1, 'C': 1, 'U': 0}; words 17/18 (94.4%)
+6549    units 45/47 (95.7%) key alone 70.2% {'P': 33, 'X': 8, 'N': 3, 'S': 1, 'C': 2, 'U': 0}; words 20/22 (90.9%)
+6558    units 33/33 (100.0%) key alone 66.7% {'P': 22, 'X': 10, 'N': 0, 'S': 1, 'C': 0, 'U': 0}; words 17/17 (100.0%)
+6568    units 29/30 (96.7%) key alone 70.0% {'P': 21, 'X': 5, 'N': 2, 'S': 1, 'C': 1, 'U': 0}; words 14/15 (93.3%)
+ALL units 196/201 (97.5%), key A/B alone 67.2%, with earlier work 90.0%, new N 5.5%, new S 2.0%, without S 95.5%; {'P': 135, 'X': 46, 'N': 11, 'S': 4, 'C': 5, 'U': 0}; words 101/106 (95.3%), conjectures 5
+READINGS, unit by unit
+[6503] z dnia | 28 | lipca | nr | 15 | 44 | naogół | na | naszym | front | wymaga | przyśpieszen | ia | wymieni | an | j | akcj | ji | . | pomoc | finans | owa | zapewn | ^5 | n | i | o | na | . | śmy | r | no | wa | wciąg | ^4 | g | nąć | do | akcj | ji | part | ty | zan | etów
+[6509] na tamt. nr | 16? | 56 | z | 5 | sierpnia | . | linja | Śniatyn | również | nie | zagroż | ^5 | żo | na
+[6515] wiadomości | o | roz | ruch | ach | w | warszaw | zupełnie | fałszyw | e | . | natomiast | patrjot.. (^7) | ^7 | yczne | nastrój? | i | s | mobilizac | owania | sił | w | celu | obron | y | bez | sprzeczn | e | . | s | prosto | wać
+[6549] zawiadomi | ć | w | jak | m | sta | d | ju | m | znajd | uje | się | akcja | part | y | zan | etów | w | Witebsk | ^6 | z | czyź | nie | i | Smoleńsk | ^7 | z | czy | ź | nie | należy | przyśpieszyć? | i | popierać/działać? | . | fundusz | będzie | . | porozumie | ć | się | z | my | szko.. (^4) | ^4 | w | sk
+[6558] na | raport | nr | 15 | 24 | . | zasięg | nąć | dal | szy | ch | i | ściśl | j | szy | ch | inform | i | w | spraw | ie | wydan | a | przez | lit | wi | n | ów | oficerów | polsk | ch | bolszewik | om
+[6568] na | depesz | ę | nr | 17 | 0 | 5 | . | w | tutejsz | . | depesz | 38 | 30 | 1 | należ | opuścić? | 15 | -go | grup | ę | ( | 55 | 34 | 9 | ) | idzie | norm | al | nie
+CONTROL: the correction in 6568 applied to dispatch 38301 (old catalogue 9328), order 5436729180
+group 15 of the sheet: 55349
+as sent: best cut offset 1, frequency score 170.0, key A/B units 93/141
+group 15 left out: best cut offset 0, frequency score 239.5, key A/B units 103/140
