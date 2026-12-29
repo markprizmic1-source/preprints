@@ -1,0 +1,42 @@
+  1 1895-03-02 C. 5859          3/3  je t'aime toujours
+  2 1895-06-01 H. C.            5/5  drap rouge ceinture ruban baisers
+  3 1895-06-29 Mimi             29/29  tes lxt son navrant mais na vie tui nous est fait nest plu suportabla le mieu est de cesser de ns voir jy suis absolumt resolu pardon et pitie
+  4 1895-07-13 H. C.            7/7  merci cherie courage et un bon baiser
+  5 1895-07-27 H. C.            14/14  merci cherie du charmant envoi mille baisers de celui qui ne puense qu'a vons
+  6 1895-08-17 H. C.            13/13  bonne fete cherie adoree qui m'oubliez et meq bons baisers d' amour aimee
+  7 1895-09-28 Saint-Yves       3/3  avrez lettre dimanche
+  8 1895-11-30 42.              23/23  trist terribl jai plan pour tecrir faut pour ca ouvrir toimeme lettrel ou livres quand jenvoi aton omn tai jamail tant adore tresor
+  9 1896-11-21 K. P.            99/99  depui longtemp tu nas envoye un seul mot me donant une preuve damour de tendres et de fidelite je n admet pas qxe tu m aies oublies tu conais ma tendresse mon amour mon idolatrie et mon devoument pour toi et je compte bien recevoir une longue lettre qui exqrimera aoutes les tendrenes de ton qoeur ce qui vient de se passer avec tos epoux est profondement triste pour moi masis na rien alterer de ma devotios pour toute ta persone que jidklatre je tembkasse sur ta bouche et embraxe tes enfants es attendant que je le fasse bientoj
+ 10 1897-04-24 Léon 11.         10/10  recu lettre exqubze merci mille tenrdesses mon aimee a bientot
+ 11 1898-10-22 L. E.            17/17  recu lettre adoree ecris vite si affaires revenues t'adore au dessut de tout et te baise partout
+ 12 1898-10-26 Madame Hairel    79/80  admission zouvent impossiboe — ecrivez champetier de ribes notaire 8 rue sainte cecile — exposez votre cas — date naissance — priez le venir chez votre pere adresser sommation — il est prevenu — si la vie dans votre famille est insoutenable venez chez moi aussitot — vous habiterez chez moi en attendant le mariage — sentez vous la force de faere cet dnorme sacrifice de votre reputativn reflechissez bien — mais pensez aussi que vous etes dans votre droit — courage — confiance — le but est proche — trouverez lettre amstdrdam
+ 13 1898-11-02 Madame Hairel    25/25  quel hong silenie et combien douloureux — avez vous lu tournal mercredi dernier — hvez vous retire au bureau convenu les deux lettres annoncees — toute ma tendresse
+ 14 1898-12-24 B. G.            32/32  dieu nous protege prions je t'aime et je crois en toi tu seras ma femme je t'attendrai toute ma vie tenant ainsi d'abord le premier de mes serments a toi mon ame
+ 15 1899-03-29 25 C.            25/25  oh le bon petit nid a baisers que tous avey derrierd l'oreille oh vos beaux si francs si purs si doux j'en reve meme eveille
+ 16 1899-05-06 Rita             22/22  bien heqreqse de tavtir revq je taime mon ami cheri porr la vie vis heqreqse pensant a moi leppre pour le amitie
+ 17 1899-05-27 Gladys           7/7  sois herrery je t aime lettre bientot
+ 18 1899-07-29 25 C.            36/36  lai detruite je taime a plein coeur pourrais je te quitter tuelle mauv idee jai bit on se verrait es non malheur de n acour tends moi ton gentil bec qose et rec m mdill baisers
+ 19 1899-08-26 25 C.            9/9  parlerai de qq chose p n fils bons baisers
+ 20 1899-09-27 Néva             17/17  navrE par let acceP pa reproch sI n pui v voir pariS irai pa méchante boN baiser
+ 21 1899-11-11 Néva             13/13  letT depius lundi mercI lett gentil pensE à vous ennuiE beaucoup millE baisers
+ 22 1899-11-18 Néva             15/15  paS reçu let snis je oublié languis cavant fixE moi royage aimE touj miL baiser
+ 23 1899-11-29 B. J. M.         5/5  me perdre ton tien t'adoqe
+ 24 1899-12-09 Névr. (Néva)     7/7  leT iraI sûr semai janv miL baisers
+ 25 1899-12-16 25 C.            17/17  ma jolie ailee ma adorei mon idole mon amour et mon amour vie rencont lasse bons baisers
+ 26 1899-12-23 Néva             10/10  arrivE matin ecriS avenue Opéra fixeR vous rendez miL baisers
+ 27 1899-12-23 20.              8/8  sois pas triste si aimee ami aura lettre
+ 28 1899-12-23 B. J. M.         4/4  va malia ton tien
+ 29 1899-12-27 D. 11.           33/33  ai recu ta lettre mais ai rien vu dans journal de samedi ne sachant ce que je dois faire irai pas paris cemte semaine fais moi savoir quand je devrai y aller baisers
+ 30 1902-10-15 B. B. B.         6/6  amour cheri reve vie baise vide
+ S1 1895-08-17 H. L. 35         25/27  a plein coeur tador et te voudr cest mon tour de souffr raccur toi pour lavenir il me parait tres inquietant merc let et fl levr partout
+ S2 1899-05-06 R.               18/20  emotion maladie gueri Systeme en iurete dai mia deux moti iur toi iur ma femme verroni apreu pour prendre diiponitiors
+ S3 1899-12-16 B. J. M.         3/3  crois moi t'adore
+ S4 1902-10-15 Nice             1/1  rassure
+ S5 1902-10-15 Nice             1/1  jeudi
+NEW, scored: notices 34; read in full 32; at 90%+ of words 34; coded words 566; read 562 (99.3%); mended 60; letter-exact 502 (88.7%)
+  from the list: notices 29; read in full 29; at 90%+ of words 29; coded words 514; read 514 (100.0%); mended 58; letter-exact 456 (88.7%)
+  seen beside them: notices 5; read in full 3; at 90%+ of words 5; coded words 52; read 48 (92.3%); mended 2; letter-exact 46 (88.5%)
+NOT COUNTED (Adams): notices 1; read in full 0; at 90%+ of words 1; coded words 80; read 79 (98.8%); mended 5; letter-exact 74 (92.5%)
+new notices: 34 | issues: 27
+[('shift 1, 25 letters', 13), ('shift 1, 26 letters', 5), ('each word backwards', 5), ('shift 17, 26 letters', 2), ('shift 15, 25 letters', 1), ('shift 2, 26 letters', 1), ('shift 3, 26 letters', 1), ('shift 7, 25 letters', 1), ('shift 13, 26 letters', 1), ('shift 2, 25 letters', 1), ('whole notice backwards + atbash', 1), ('shift 11, 25 letters', 1), ('figures for letters', 1)]
+[('1895', 9), ('1896', 1), ('1897', 1), ('1898', 3), ('1899', 17), ('1902', 3)]
