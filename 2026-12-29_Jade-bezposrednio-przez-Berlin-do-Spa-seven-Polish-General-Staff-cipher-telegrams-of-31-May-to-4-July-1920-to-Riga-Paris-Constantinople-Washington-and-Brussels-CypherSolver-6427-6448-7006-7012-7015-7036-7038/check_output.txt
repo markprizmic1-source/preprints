@@ -1,0 +1,32 @@
+FITS: search over all 10! digit orders; rule of the target: margin >= 12 and >= 15 above the best of 10 shuffled texts; then 2000 random orders
+6427       n= 30 order=5680491732 margin=49.8 above_null=61.9 keyAB=23 random_max=11 (>=real 0/2000)
+6448       n= 58 order=5038126974 margin=91.8 above_null=150.4 keyAB=42 random_max=19 (>=real 0/2000)
+7006       n= 11 order=6754193208 margin=4.5 above_null=0.9 keyAB=9 random_max=7 (>=real 0/2000)  SEARCH GIVES 1980364257  FAILS THE RULE
+7015       n= 26 order=9184035726 margin=42.8 above_null=46.7 keyAB=20 random_max=9 (>=real 0/2000)
+7012       n= 14 order=8301974625 margin=11.6 above_null=10.6 keyAB=12 random_max=7 (>=real 0/2000)  FAILS THE RULE
+7036       n= 58 order=7802391564 margin=99.1 above_null=147.6 keyAB=32 random_max=21 (>=real 0/2000)
+7038       n= 15 order=6018732954 margin=9.1 above_null=5.6 keyAB=8 random_max=9 (>=real 3/2000)  FAILS THE RULE
+7006: digit orders with 9 or more of 11 units in the key (grade A/B): 6 of 3628800; largest number 9
+   4692015837 " | [0949] | chciał | północ | -go | września | utrudni | [3181] | kow | podpis | udział
+   6354197208 car | ^6 | ir | owi | [4386] | ić | [9291] | termin | owej | wiz | naszej
+   6754193208 [9768] | ^6 | ir | owi | udziel | ić | [9291] | termin | owej | wiz | y
+   7631295804 zwi | starsz | [8139] | [1399] | " | aż | wyjeżdża | ują | wi | ia | wspólnie
+   7980563241 szyfrow | jeszcze | r | do | war | krok | / | [4626] | ni | ując | [7975]
+   8927156403 cu | rzecz | ed | powstań | zastrzeż | jedn | [5451] | dla | rosj | kapitan | [8981]
+COUNTS  P key A/B; X earlier work; N new, two or more places or outside support; S new, one place, fixed by spelling or print; C conjecture; U open. Words with a hole or a conjecture count as unread.
+6427    units 30/30 (100.0%) key alone 76.7% {'P': 23, 'X': 3, 'N': 4, 'S': 0, 'C': 0, 'U': 0}; words 21/21 (100.0%)
+6448    units 56/58 (96.6%) key alone 72.4% {'P': 42, 'X': 10, 'N': 4, 'S': 0, 'C': 1, 'U': 1}; words 27/29 (93.1%)
+7006    units 11/11 (100.0%) key alone 81.8% {'P': 9, 'X': 0, 'N': 0, 'S': 2, 'C': 0, 'U': 0}; words 4/4 (100.0%)
+7015    units 24/26 (92.3%) key alone 76.9% {'P': 20, 'X': 2, 'N': 1, 'S': 1, 'C': 0, 'U': 2}; words 14/15 (93.3%)
+7012    units 14/14 (100.0%) key alone 85.7% {'P': 12, 'X': 2, 'N': 0, 'S': 0, 'C': 0, 'U': 0}; words 8/8 (100.0%)
+7036    units 57/59 (96.6%) key alone 54.2% {'P': 32, 'X': 14, 'N': 9, 'S': 2, 'C': 0, 'U': 2}; words 27/30 (90.0%)
+7038    units 14/15 (93.3%) key alone 53.3% {'P': 8, 'X': 4, 'N': 2, 'S': 0, 'C': 1, 'U': 0}; words 11/12 (91.7%)
+ALL units 206/213 (96.7%), key A/B alone 68.5%, with earlier work 85.0%, new N 9.4%, new S 2.3%, without S 94.4%; {'P': 146, 'X': 35, 'N': 20, 'S': 5, 'C': 2, 'U': 5}; words 112/119 (94.1%), conjectures 0
+READINGS, unit by unit
+[6427] z dnia | 24 | maja | nr | 12 | 24 | naczdow | zezwala | na | deleg | owania | do | naszej | 1 | armj | porucznik | ło | te | w | skie | służb | y | klub | ^3 | ge | jako | oficer | łącznik | owe | go
+[6448] na | nr | 21 | 0 | / | a | z | 7 | kwietni | komunik | ^7 | uje | się | że | bu | r | dze | zosta | ł | z | odnośn | y | mi | akta | mi | przekaza | ny | do | dyspozycj | i | sędzi | a | sąd | u | okręg | owe | go | warszawsk | iego | . | dokument | a | i | <2966> | je | wymienion | e | go | przes.. / nades..? | ^5 | ła | ć | do | te | go | ż | sędzi | a
+[7006] dragom.. | ^6 | ir | owi | udziel | ić | krótko | termin | owej | wiz | y
+[7015] na | nr | <4561> | <6786> | . | wy | jaśn | ić | czy | w | listopad | ie | misja | wojskow | amerykańsk | a | w | warszaw | zosta | nie | zastąp | o | na | in | n | ą
+[7012] . | o | niezwłoczn | e | wys | ła | nie | pieniędz | dla | placówk | i | są | staran | ia
+[7036] jad | ę | bezpośrednio | przez | Berl(in) | do | Spa | . | generał | roz | wa | dowód | ^3 | ski | . | przesłać | tam | bu | ci | ki | , | ang | le | s | i | ża | kie | <7--0> | e | ubr.. | anie | . | zawiadomi | ć | generała | spe | a | e | r | sa | że | pragn | ę | go | natychmiast | tam | zobacz | yć | . | podanie | pułkownik | a | pis | kor | ski | <6696> | od | pa | e
+[7038] generał | roz | wadow | owco | wyjechał | 2 | lipca | do | Spa | . | należy | okaza../udziel..? | mu | wszelką | pomoc
