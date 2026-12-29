@@ -1,0 +1,5 @@
+# Intended text of each cipher passage, in the order of data.txt, passages divided by " / ".
+T1 gobierno del Estado reconcentra / distritos y / denunciado / pronunciarse con / medida urgente
+T2 ayer á la una y media Garcia Cadena tomó la plaza / quitado dos piezas al gobierno / mismo salió / haber cometido infinidad de abusos
+T3 no pudo salir / dicen que gobernador escondido en / se escapó / el coronel Cabrera escapó solo / ventana de la ciudadela / las fuerzas federales y del Estado prisioneras / parte de la fuerza de Cadena / rumbo al Fresnillo en persecucion de coronel / en Zacatecas / en Guadalupe
+T4 Lagos ciento veinte hombres / convoy / artilleria / escolta

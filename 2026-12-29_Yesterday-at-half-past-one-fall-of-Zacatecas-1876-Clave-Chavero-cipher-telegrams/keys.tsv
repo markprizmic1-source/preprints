@@ -1,0 +1,70 @@
+key	cipher	plain	source
+E	xx	a	Narváez 2015 (escobedo1876, CypherSolver)
+E	yx	b	Narváez 2015 (escobedo1876, CypherSolver)
+E	kx	c	Narváez 2015 (escobedo1876, CypherSolver)
+E	bx	d	Narváez 2015 (escobedo1876, CypherSolver)
+E	zx	e	Narváez 2015 (escobedo1876, CypherSolver)
+E	xb	f	Narváez 2015 (escobedo1876, CypherSolver)
+E	yb	g	Narváez 2015 (escobedo1876, CypherSolver)
+E	kb	h	Narváez 2015 (escobedo1876, CypherSolver)
+E	bb	i	Narváez 2015 (escobedo1876, CypherSolver)
+E	zb	j	Narváez 2015 (escobedo1876, CypherSolver)
+E	xy	l	Narváez 2015 (escobedo1876, CypherSolver)
+E	yy	m	Narváez 2015 (escobedo1876, CypherSolver)
+E	ky	n	Narváez 2015 (escobedo1876, CypherSolver)
+E	by	ñ	Narváez 2015 (escobedo1876, CypherSolver)
+E	zy	o	Narváez 2015 (escobedo1876, CypherSolver)
+E	xz	p	Narváez 2015 (escobedo1876, CypherSolver)
+E	yz	q	Narváez 2015 (escobedo1876, CypherSolver)
+E	kz	r	Narváez 2015 (escobedo1876, CypherSolver)
+E	bz	s	Narváez 2015 (escobedo1876, CypherSolver)
+E	zz	t	Narváez 2015 (escobedo1876, CypherSolver)
+E	xk	u	Narváez 2015 (escobedo1876, CypherSolver)
+E	yk	v	Narváez 2015 (escobedo1876, CypherSolver)
+E	kk	x	Narváez 2015 (escobedo1876, CypherSolver)
+E	bk	y	Narváez 2015 (escobedo1876, CypherSolver)
+E	zk	z	Narváez 2015 (escobedo1876, CypherSolver)
+V	a	b	bandala1876 (CypherSolver, issue 4021)
+V	b	a	bandala1876 (CypherSolver, issue 4021)
+V	c	m	bandala1876 (CypherSolver, issue 4021)
+V	m	c	bandala1876 (CypherSolver, issue 4021)
+V	d	s	bandala1876 (CypherSolver, issue 4021)
+V	s	d	bandala1876 (CypherSolver, issue 4021)
+V	e	f	bandala1876 (CypherSolver, issue 4021)
+V	f	e	bandala1876 (CypherSolver, issue 4021)
+V	g	t	bandala1876 (CypherSolver, issue 4021)
+V	t	g	bandala1876 (CypherSolver, issue 4021)
+V	h	r	bandala1876 (CypherSolver, issue 4021)
+V	r	h	bandala1876 (CypherSolver, issue 4021)
+V	i	x	bandala1876 (CypherSolver, issue 4021)
+V	x	i	bandala1876 (CypherSolver, issue 4021)
+V	j	l	bandala1876 (CypherSolver, issue 4021)
+V	l	j	bandala1876 (CypherSolver, issue 4021)
+V	n	v	bandala1876 (CypherSolver, issue 4021)
+V	v	n	bandala1876 (CypherSolver, issue 4021)
+V	o	p	bandala1876 (CypherSolver, issue 4021)
+V	p	o	bandala1876 (CypherSolver, issue 4021)
+V	u	z	bandala1876 (CypherSolver, issue 4021)
+V	z	u	bandala1876 (CypherSolver, issue 4021)
+V	á	b	accent dropped
+V	é	f	accent dropped
+V	ó	p	accent dropped
+V	ú	z	accent dropped
+V	q	q	this file
+V	y	y	this file, clear copy p. 151
+N	51	r	clear copy 11516 p. 67
+N	53	a	clear copy 11516 p. 67
+N	54	e	clear copy 11516 p. 67
+N	4	s	clear copy 11516 p. 67
+N	65	i	clear copy 11516 p. 67
+N	73	n	clear copy 11516 p. 67
+N	67	m	clear copy 11516 p. 67
+N	60	b	clear copy 11516 p. 67
+N	70	c	clear copy 11516 p. 67
+N	93	v	clear copy 11516 p. 67
+N	90	t	clear copy 11516 p. 67
+N	50	o	clear copy 11516 p. 67
+N	10	l	clear copy 11516 p. 67
+N	19	ll	clear copy 11516 p. 67
+N	96	y	clear copy 11516 p. 67
+N	12	lagos	clear copy 11516 p. 67 (word sign)

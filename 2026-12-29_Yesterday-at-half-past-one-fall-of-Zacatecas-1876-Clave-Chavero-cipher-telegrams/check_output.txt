@@ -1,0 +1,28 @@
+T1  key E  signs 74  slips 10  exact from the key 86%
+   gobiernoselpftadoheconcentra  ->  gobierno del Estado reconcentra  (4)
+   distritsy  ->  distritos y  (1)
+   denuncipdo  ->  denunciado  (1)
+   prsnunciarsenon  ->  pronunciarse con  (2)
+   medidprgente  ->  medida urgente  (2)
+T2  key V  signs 105  slips 0  exact from the key 100%
+   ayeralaunaymediagarciacadenatomolaplaza  ->  ayer á la una y media Garcia Cadena tomó la plaza
+   quitadodospiezasalgobierno  ->  quitado dos piezas al gobierno
+   mismosalio  ->  mismo salió
+   habercometidoinfinidaddeabusos  ->  haber cometido infinidad de abusos
+T3  key V  signs 216  slips 4  exact from the key 98%
+   nopudosalir  ->  no pudo salir
+   dicenquegobernadorescondidoen  ->  dicen que gobernador escondido en
+   seescapo  ->  se escapó
+   elcoronelcabreraescaposolo  ->  el coronel Cabrera escapó solo
+   ventanadelaciudadelaa  ->  ventana de la ciudadela  (1)
+   lasfuerzasfederalesydelestadoprisioneras  ->  las fuerzas federales y del Estado prisioneras
+   partedelafuerzadecadena  ->  parte de la fuerza de Cadena
+   rumboafrsnilloenpersecuciondecoronel  ->  rumbo al Fresnillo en persecucion de coronel  (2)
+   enzacaaecas  ->  en Zacatecas  (1)
+   enguadalupe  ->  en Guadalupe
+T4  key N  signs 42  slips 3  exact from the key 93%
+   lagoscientoveinteeombres  ->  Lagos ciento veinte hombres  (1)
+   co?noy  ->  convoy  (2)
+   artilleria  ->  artilleria
+   escolta  ->  escolta
+all: signs 437 | slips mended 17
