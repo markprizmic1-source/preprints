@@ -79,10 +79,12 @@ new = [r for r in R if r['status'].startswith('new')]
 print('new coded notices (not in the CypherSolver lists or the Adams sweep):', len(new))
 hi = [r for r in new if pct(r) >= 90]
 print('read to 90% or more (by sense):', len(hi))
-print('read 1-89%:', sum(0 < pct(r) < 90 for r in new), '  not read (0%):', sum(pct(r) == 0 for r in new))
-print('by month (new / 90%+):')
+hi80 = [r for r in new if pct(r) >= 80]
+print('read to 80% or more (by sense):', len(hi80))
+print('read 1-79%:', sum(0 < pct(r) < 80 for r in new), '  read 1-89%:', sum(0 < pct(r) < 90 for r in new), '  not read (0%):', sum(pct(r) == 0 for r in new))
+print('by month (new / 80%+ / 90%+):')
 for m in sorted({r['date'][:7] for r in new}):
-    a = [r for r in new if r['date'][:7] == m]; print('  %s %3d %3d' % (m, len(a), sum(pct(r) >= 90 for r in a)))
+    a = [r for r in new if r['date'][:7] == m]; print('  %s %3d %3d %3d' % (m, len(a), sum(pct(r) >= 80 for r in a), sum(pct(r) >= 90 for r in a)))
 tot = ok = kd = pl = 0; weak = []
 for r in hi:
     n, o, k, p = score(r); tot += n; ok += o; kd += k; pl += p
@@ -96,7 +98,7 @@ print('read to 90%% or more by sense AND by word count: %d' % sum(wc[r['no']] >=
 print('notices where under 80% of printed words are accounted for (abbreviations, misprints):', len(weak))
 for w in weak: print('   %s %d/%d' % (w[0], w[2], w[1]))
 fam = collections.Counter()
-for r in hi:
+for r in hi80:
     k = r['key'].lower()
     if 'whole notice' in k: fam['whole notice written backwards'] += 1
     elif 't. 2' in k or 'swap' in k: fam['T. 2 letter swaps'] += 1
@@ -108,7 +110,7 @@ for r in hi:
     elif 'backwards' in k or 'reversed' in k: fam['words written backwards'] += 1
     elif 'scrambled' in k: fam['letters scrambled within words'] += 1
     else: fam['other'] += 1
-print('keys of the 90%+ notices:'); [print('  %-36s %d' % kv) for kv in fam.most_common()]
+print('keys of the 80%+ notices:'); [print('  %-36s %d' % kv) for kv in fam.most_common()]
 # sample key tests
 print('sample  shift 1, no W   :', ' '.join(shift(w, -1, A25) for w in 'npo bnpvs'.split()))
 print('sample  T. 2 swaps      :', t2('ebafgr plbuc'))

@@ -1,9 +1,9 @@
 ---
-title: "\"À tout prix te veux à moi\": 190 coded personal notices in *Le Journal* (Paris), 1900, that are not in earlier lists, read from the page images"
+title: "\"À tout prix te veux à moi\": 194 coded personal notices in *Le Journal* (Paris), 1900, that are not in earlier lists, read from the page images"
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v1, 29 December 2026
+  Working paper v2, 29 December 2026
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -18,11 +18,11 @@ header-includes: |
 
 The Paris daily *Le Journal* printed private messages in its "Petite correspondance" column, many of them in simple ciphers. CypherSolver's audit of 13 December 2026 lists 248 coded notices from 1900 with machine-shifted text. A sweep posted by Bryce Adams on 29 December 2026 reads several more from a sample of issues. This paper adds the notices of 1900 that neither holds.
 
-Every issue of 1900 in the newspaper's full text was searched, and every candidate in the column was read from a crop of the Gallica page image. **190 coded notices** in 124 issues are not in either list. Six more were found but also appear in the Adams sweep; they are given in the data and not counted.
+Every issue of 1900 in the newspaper's full text was searched, and every candidate in the column was read from a crop of the Gallica page image. **194 coded notices** in 125 issues are not in either list. Six more were found but also appear in the Adams sweep; they are given in the data and not counted.
 
-**128 of the 190 are read to 90% or more** by sense. A script re-applies each notice's key to its transcription and counts the printed words that the reading accounts for. On that test, 100 of the 128 also reach 90% of their words. 51 notices are read in part, and 11 not at all.
+**172 of the 194 are read to 80% or more** by sense, and **156 to 90% or more**. A script re-applies each notice's key to its transcription and counts the printed words that the reading accounts for; on that test 124 of the 156 also reach 90% of their words. 12 notices are read in part (below 80%), and 10 not at all.
 
-Almost all the keys are simple: a shift of one letter back in an alphabet without W (46 of the 128), the whole notice written backwards (39), each word written backwards (17), other fixed shifts (11), a shift combined with reversed words (6), a set of six letter swaps (4), atbash (2) and scrambled letters (2). One writer announces his own key change in cipher: on 16 May 1900 "8 D." tells his correspondent that he will now "skip three letters instead of one", and gives *je t'aime* as "Mh X'dlph".
+Almost all the keys are simple. Of the 172 notices read to 80% or more: a shift of one letter back in an alphabet without W (57), the whole notice written backwards (39), each word written backwards (25), other fixed shifts (15), a shift combined with reversed words (14), a set of six letter swaps (5), atbash (2) and scrambled letters (3). Three writers use keys recovered here by pooling their notices: "Gosse" (a full substitution alphabet, in which his recurring "Fugao" decodes as *je t'ad[ore]*), "E. U. B. M." (an alphabet shared with a notice CypherSolver lists unread) and "Cym." (a shift of two in a 24-letter alphabet with dummy letters). One writer announces his own key change in cipher: on 16 May 1900 "8 D." tells his correspondent that he will now "skip three letters instead of one", and gives *je t'aime* as "Mh X'dlph".
 
 The notices are love letters, arrangements to meet, and quarrels. All transcriptions, keys, readings, English translations and code are in the data file.
 
@@ -37,7 +37,7 @@ The writers were private people. No attempt was made to identify them.
 - **CypherSolver** (D. Bourdeau and contributors), `research/audit_2026-12-13_french_shifts/`, 13 December 2026, checked at commit 94d63e5 (29 December 2026; the audit files are unchanged since 62b7de7).
   - `review.tsv` lists 853 *Le Journal* notices, 248 of them from 1900, each with its issue, its position in the text, the best Caesar shift and the shifted text. Further files publish harder keys (B.G.7, several substitutions, transpositions, and the El Biar 31 number alphabet).
   - The audit was made from the same text set used here.
-  - **Test of overlap.** Each notice here was located in the OCR text of its issue and compared with the text positions of every CypherSolver row for that issue (`review.tsv`, `bg7.tsv`, `substitutions.tsv`, `transpositions.tsv`). None of the 190 falls inside a listed slice. 110 of them are in issues where CypherSolver lists other notices; those other notices are credited by number in `NOTES_1900.md` and are not counted here.
+  - **Test of overlap.** Each notice here was located in the OCR text of its issue and compared with the text positions of every CypherSolver row for that issue (`review.tsv`, `bg7.tsv`, `substitutions.tsv`, `transpositions.tsv`). None of the 194 falls inside a listed slice. 111 of them are in issues where CypherSolver lists other notices; those other notices are credited by number in `NOTES_1900.md` and are not counted here.
 - **Bryce Adams** (with Gemini), CypherSolver issues #4886 (sweep of six Paris dailies) and #4918 (seven solutions), 29 December 2026. The sweep sampled 32 issues of *Le Journal* from 1899–1902; dbourdeau holds those papers for him in the CypherSolver catalogue until 12 January 2027.
   - Six notices found here are also in that sweep (10 February, 2 May and 18 October 1900): B. 301, B. J. M. and a "16" of 10 February; a "16" and an L. F. of 2 May; a "16" of 18 October. They are in the data file with that status and are **not counted**.
   - His "A. T. 2." notice of 19 July 1899 is in the same six-pair letter swap that the "T. 2" writer uses in 1900 (section 5). The key was found here independently from the 1900 notices, but his publication is earlier and is credited.
@@ -57,42 +57,55 @@ The writers were private people. No attempt was made to identify them.
 
 **Scores.**
 
-- *By sense:* the share of the notice's content recovered, as judged in reading. This is the figure in the `pct` column, and the one behind the count of 128.
-- *By word count:* `check.py` splits each transcription into words, applies the stated key to each, and counts a word as accounted for if the result, or the word as printed, appears in the reading. Plain words left out of a shortened reading count if they are ordinary French (a list from the same newspaper is supplied). The script reports 100 of the 128 at 90% or more, and lists the ones below 80%. Misprints and abbreviations are the usual reason a word fails.
+- *By sense:* the share of the notice's content recovered, as judged in reading. This is the figure in the `pct` column, and the one behind the counts of 172 and 156.
+- *By word count:* `check.py` splits each transcription into words, applies the stated key to each, and counts a word as accounted for if the result, or the word as printed, appears in the reading. Plain words left out of a shortened reading count if they are ordinary French (a list from the same newspaper is supplied). The script reports 124 of the 156 at 90% or more, and lists the ones below 80%. Misprints and abbreviations are the usual reason a word fails.
 
 # 4. Counts
 
 | | Notices |
 |---|---|
-| Coded notices found in 1900 and read from the image | 196 |
+| Coded notices found in 1900 and read from the image | 200 |
 | Also in the Adams sweep, not counted | 6 |
-| **New coded notices** | **190** |
-| Read to 90% or more by sense | **128** |
-| … of which also 90% or more by word count | 100 |
-| Read in part (1–89%) | 51 |
-| Not read | 11 |
+| **New coded notices** | **194** |
+| Read to 80% or more by sense | **172** |
+| … of which 90% or more by sense | 156 |
+| … of which also 90% or more by word count | 124 |
+| Read in part (1–79%) | 12 |
+| Not read | 10 |
 
-By month (new / read to 90%): January 9 / 9, February 11 / 6, March 17 / 13, April 12 / 9, May 22 / 16, June 20 / 15, July 14 / 8, August 21 / 12, September 24 / 12, October 11 / 8, November 12 / 8, December 17 / 12.
+By month (new / read to 80% / to 90%): January 9 / 9 / 9, February 11 / 10 / 8, March 17 / 16 / 16, April 12 / 12 / 11, May 22 / 19 / 18, June 20 / 17 / 15, July 15 / 12 / 11, August 22 / 17 / 14, September 24 / 20 / 18, October 12 / 12 / 10, November 13 / 12 / 11, December 17 / 16 / 15.
 
 `check.py` recomputes every figure in this section from the table.
 
 # 5. The keys
 
-Keys of the 128 notices read to 90% or more:
+Keys of the 172 notices read to 80% or more:
 
 | Key | Notices |
 |---|---|
-| Shift back one letter (mostly in the alphabet without W), for the whole notice or some words | 46 |
+| Shift back one letter (mostly in the alphabet without W), for the whole notice or some words | 57 |
 | Whole notice written backwards ("16", "61", "P.") | 39 |
-| Each word written backwards ("Iris", "Néva", "E. A. L.", "LASS") | 17 |
-| Other fixed shifts: 2 back ("M. A. C."), 3 ("30 D." after May), 4 back without W (the "Ro / Li" writer), 6 and 7 forward without W, 1 forward | 11 |
-| Shift back one letter and each word reversed (from July: "25 C.", "30 D.", "50 D.", "8. M. E.") | 6 |
-| Six letter swaps a↔b, c↔e, d↔i, f↔o, g↔u, h↔y, short words left plain ("T. 2"; same key as A. T. 2., Adams) | 4 |
+| Each word written backwards ("Iris", "Néva", "E. A. L.", "LASS", "J. L.") | 25 |
+| Other fixed shifts: 2 back ("M. A. C."), 3 ("30 D." after May), 4 back without W (the "Ro / Li" writer), 6 and 7 forward without W, 6 forward in 26 letters ("A. D. 25"), 1 forward | 15 |
+| Shift back one letter and each word reversed (from July: "25 C.", "30 D.", "50 D.", "8. M. E.") | 14 |
+| Full substitution alphabets ("Gosse"; "E. U. B. M.") | 7 |
+| Six letter swaps a↔b, c↔e, d↔i, f↔o, g↔u, h↔y, short words left plain ("T. 2"; same key as A. T. 2., Adams) | 5 |
+| Letters scrambled within each word ("83", "62 / B. C.") | 3 |
 | Atbash, 26 letters ("V. D. 34 / Z. V. 52") | 2 |
-| Letters scrambled within each word ("83", "62 / B. C.") | 2 |
+| Shift 2 forward in a 24-letter alphabet without J and W, k y z as dummy letters ("Cym.") | 2 |
 | Reversed alphabet without W, a = z ("B. 301") | 1 |
+| Vowels written as their number in the alphabet, a = 1, e = 5, i = 9 ("Ary.", one word) | 1 |
+| First letter of each word left out ("Mad. 25") | 1 |
+
+`check.py` counts the Cym. key with the other fixed shifts (17) and the substitution, vowel-number and first-letter notices together as "other" (9).
 
 **A key change announced in cipher.** On 16 May the writer "8 D." wrote in a shift of one: "Pour te dire choses trop personnelles, je sauterai trois lettres au lieu d'une. Ainsi pour dire je t'aime, je mettrai : Mh X'dlph." From then on the notices signed "30 D.", very likely the same writer, use a shift of three on 21 and 29 May for their most private words.
+
+**Three keys recovered by pooling a writer's notices.**
+
+- *Gosse.* One fixed substitution alphabet (cipher to plain a a, c i, e c, f j, g t, h r, i o, k u, m p, o d, p n, q s, r l, s v, t m, u e, v b, x x), found by a hill-climbing search that scores candidate alphabets on French four-letter sequences and on whole words, run on the series pooled together. The word "Fugao", which closes most of his notices and looks like a signature, decodes as *je t'ad[ore]*. The alphabet reads "Je t'ad[ore], je crois que je ne t'ai jamais tant aimée" (24 October) and, in an unsigned notice of 16 September, "suis jaloux même de tes sourires". It also opens CypherSolver's listed but unread Gosse notices 9797 and 10535 ("Offre tes bras et prends tout ton amant amoureux"); those are credited to their list and not counted.
+- *E. U. B. M.* A second alphabet, found the same way, is shared by "E. U. B. M." (30 September) and CypherSolver's unread 10428 (N'J., 22 September): "Forcé aller avec parent … Saunier samedi"; "je t'adore, je t'appartiens".
+- *Cym.* A shift of two forward in a 24-letter alphabet without J and W, with k, y and z inserted as dummy letters. Checked on all of Cym.'s notices from 1899 to 1901 ("Kcfqtcvlqpu" = adorations, 1899; "désolée, tout espoir nous revoir à jamais perdu", 1901). It reads the notice of 18 September ("Serai seule constant[e] 1, 2, 3 octo[bre]") and led to a further notice of 23 November that the search had missed: "Vis depuis 2 mois à cause conduite de mon fils … qui me tue. Pardonne."
 
 # 6. Some readings
 
@@ -107,12 +120,12 @@ Square brackets expand abbreviations.
 - **V. D. 34 / Z. V. 52** (15 September), atbash: "Très inquiète. Partons Paris le vingt-deux. Donne nouvelles avant."
 - **E. A. L.** (10 November), words backwards: "Mille fois merci chérie — mille baisers sur lèvres adorées de ma mignonne."
 
-# 7. What is not read to 90%
+# 7. What is not read to 80%
 
-62 notices, most of them in a few series:
+22 notices, most of them in a few series (the 16 notices at 80–89% are listed in the table with the words still in doubt):
 
-- **No key found:** "Triel" (CypherSolver also lists Triel notices without a reading), "Cym.", "A. 51", "J. Bleuet", "J. P. A. T.", "EDD", "21." and "22.", and the signature words of the "Gosse / Fugao" series (CypherSolver 9797, 10535).
-- **Mixed systems:** "A. B. R." on 5 September writes words in a shift of one and other words as pairs of numbers, probably from a book; "L 5" and its like mix letters and figures; "A. D. 25" is a shift of 6 forward in 26 letters with the writer's own slips, read to about 75%.
+- **No key found:** "Triel" (CypherSolver also lists Triel notices without a reading; single and pooled substitution and periodic shifts of period 1 to 7 were tried), "A. 51", "J. Bleuet", "J. P. A. T.", "EDD", "21." and "22.". In Cym.'s notice of 26 September two words decode to near-French ("keu", "taimeu") and are not counted.
+- **Mixed systems:** "A. B. R." on 5 September writes words in a shift of one and other words as pairs of numbers, probably from a book; "L 5" and its like mix letters and figures; the A. B. R. numbers never exceed 46 in the second place, which suggests a page and entry in a dictionary-like book.
 - **Private abbreviations:** "Iris", "Don" and "Bel A." write abbreviated words backwards; the reversal is certain, many expansions are not.
 - **One or two words, or a line cut at the edge of the crop.**
 
@@ -124,16 +137,22 @@ Their transcriptions are in the table for anyone to continue.
 - **Expansions** in square brackets are proposals, firm only where a series confirms them.
 - **Completeness.** Eight days are missing from the text set. The finder works on OCR, so notices whose OCR is badly damaged may have been missed. The total is a lower bound.
 - **Overlap.** The embargoed dataset of Lorin (Zenodo 25693905) could not be checked. GitHub-wide code search was not available.
-- **No second reader.** Unlike the 1902 paper, the readings were not repeated blind; `check.py` stands in for that check on the keys.
+- **Second readers.** The notices under 90% after v1 were given to two independent readers working from the transcriptions only; their proposals were taken only where a key, another notice of the same writer or the image supports them. The notices read to 90% in v1 were not re-read blind; `check.py` stands in for that check on the keys.
 - **Images.** No newspaper images are reproduced. Every notice can be checked on Gallica from the identifier in the table.
+
+# Versions
+
+v2 (29 December 2026): further passes on the notices under 90%, two of them with independent second readers who had not seen the first readings, and re-reading of the page crops. The claim is now made at 80% as well as 90% (172 and 156 notices). Keys recovered for Gosse, E. U. B. M. and Cym. (section 5). Three notices added that the first search had missed ("Ary.", 25 August; a "25 C." of 27 July and a Gosse notice of 19 October, found on wider crops) and one found through the Cym. key (23 November). v1: 10.5281/zenodo.25737316.
 
 # Data
 
-`Prizmic_2026_Le_Journal_1900_coded_notices_data_v1.zip`:
+`Prizmic_2026_Le_Journal_1900_coded_notices_data_v2.zip`:
 
-- `readings_1900.tsv` — the table, one row per notice (196). Columns: no, date, Gallica identifier, signature, transcription from the image, key, French reading, English translation, share read by sense, rating, status.
+- `readings_1900.tsv` — the table, one row per notice (200). Columns: no, date, Gallica identifier, signature, transcription from the image, key, French reading, English translation, share read by sense, rating, status.
 - `check.py`, `check_output.txt` — recompute the counts, test every key, give the word count.
 - `fr_vocab.txt` — the French word list used by `check.py`.
+- `wsub.py` — the word-aware substitution search; `pass.py` — lists unread words with near French matches.
+- `KEY_CYM.md` — the Cym. key and its checks.
 - `NOTES_1900.md` — notes by month, with the CypherSolver notices of the same issues.
 - `tools/` — the code used to read the text set and find the column.
 - `DATA_README.md`.

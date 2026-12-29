@@ -9,7 +9,7 @@ if not os.path.exists('ns.pkl'):
         s=re.sub('[^a-z]','',fold(r['text'][5000:100000]))
         for i in range(len(s)-3):q[s[i:i+4]]+=1
     pickle.dump((dict(q),dict(voc)),open('ns.pkl','wb'))
-Q,V=pickle.load(open('ns.pkl','rb'));N=sum(Q.values());VN=sum(V.values())
+Q,V=json.load(__import__('gzip').open('ns.json.gz','rt')) if os.path.exists('ns.json.gz') else pickle.load(open('ns.pkl','rb'));N=sum(Q.values());VN=sum(V.values())
 LQ={k:math.log(v/N) for k,v in Q.items()};F=math.log(.02/N)
 def qs(s):
     s=re.sub('[^a-z]','',s);return sum(LQ.get(s[i:i+4],F) for i in range(len(s)-3))/max(1,len(s)-3)
