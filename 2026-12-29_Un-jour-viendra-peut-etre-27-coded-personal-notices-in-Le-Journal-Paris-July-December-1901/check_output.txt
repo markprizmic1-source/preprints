@@ -1,29 +1,38 @@
-no	date	signature	coded	read	%	exact from scan	words resting on a repair
+no	date	signature	coded	read	%	exact	not exact
 1	1901-07-04	61.	4	4	100	4	
 2	1901-07-06	H.	5	5	100	5	
-3	1901-07-09	Hugh. 20.	24	22	92	19	chose ma nai
-4	1901-07-26	O. O. O.	24	24	100	21	fete bienaimee baisers
-5	1901-07-28	Numide.	11	11	100	10	bouche
-6	1901-08-02	27. 28.	8	8	100	8	
-7	1901-08-04	H.	10	9	90	8	am
-8	1901-08-15	M. 27.	2	2	100	2	
-9	1901-08-24	A. C. X. Z.	8	8	100	8	
-10	1901-08-30	L. O. 64.	7	7	100	5	post restant
-11	1901-09-18	Jean.	9	9	100	7	rassurez attache
-12	1901-09-22	Z. V. 52.	23	23	100	14	irai avant lim serai ou gue ou ecrire bai
-13	1901-10-26	Rino.	96	95	99	75	souffre toi comme et toucher sur corps quitter embrasser une cache quon pleurais louise nous jamais tembrasse longuement comme pense
-14	1901-11-02	D. 11.	33	33	100	26	poulette aller serai j preciserai taime femme
-15	1901-11-02	A. L. (26 ?), signed B.	78	74	95	60	repond dim dern quoique est pr de troubler conjugal rappelle vs car ai vs
-16	1901-11-02	Rino.	57	56	98	45	vais fou viendras souvent cle serai partir viens mardi je pense
-17	1901-11-03	Rino.	9	9	100	7	rez chaussee
-18	1901-11-10	Nid.	9	9	100	8	triste
-19	1901-11-10	Nice.	3	3	100	3	
-20	1901-11-17	T. 4. L.	17	17	100	16	extension
-21	1901-11-29	T. 4. L.	15	15	100	10	pays des souvenirs envoie bais
-22	1901-12-14	A. R. L.	35	34	97	21	excusez je vous compagnie nos seances ne rien linstant epoque plaisir chanter compagnie
-23	1901-12-22	Nice.	5	5	100	4	envie
-24	1901-12-27	A. R. L.	64	62	97	52	ta bon violettes le pourrais me tu voulais nest pas
-25	1901-12-27	Nice.	6	6	100	4	pars fumer
-26	1901-12-30	(A.) R. L.	86	83	97	64	partirai av fois ton ma pas lan de bons baisers heureux si inst tenvoie baisers quoique un peu triste
-27	1901-12-31	(A. R.) L.	53	53	100	50	ten bras attendrai
-notices 27; at 90% or more 27; coded words 701; read 686 (97.9%); exact from the uncorrected scan text 556 (79.3% of all); resting on a repair 130
+3	1901-07-09	Nid.	4	4	100	3	époifvs > donheur = bonheur
+4	1901-07-09	Hugh. 20.	20	20	100	20	
+5	1901-07-16	P. L.	7	6	86	6	bcér not read
+6	1901-07-24	H. Z. 28.	17	13	76	13	Bna not read; rco not read; fon not read; apest not read
+7	1901-07-26	O. O. O.	24	24	100	23	eufg > fetd = fete
+8	1901-07-28	Numide.	11	11	100	11	
+9	1901-08-02	27. 28.	8	8	100	8	
+10	1901-08-04	H.	10	9	90	8	Rjl not read; cp > an = am
+11	1901-08-15	M. 27.	2	2	100	2	
+12	1901-08-24	A. C. X. Z.	8	8	100	8	
+13	1901-08-30	L. O. 64.	7	7	100	5	ours > pvst = post; dqrszms > erstant = restant
+14	1901-09-18	A. C. X. Z.	7	5	71	5	Gly not read; Pdu not read
+15	1901-09-18	Jean.	9	9	100	7	zerusar > rasurez = rassurez; ehcata > atache = attache
+16	1901-09-22	Z. V. 52.	23	23	100	20	Tlv > goe = gue; vxirv > ecrie = ecrire; gzr > tai = bai
+17	1901-10-07	Jean.	8	8	100	8	
+18	1901-10-25	11516.	8	7	88	7	jt not read
+19	1901-10-26	A. L. M.	18	16	89	15	Jos > soj = soi; Se not read; fi not read
+20	1901-10-26	Rino.	92	91	99	81	ito > oti = toi; rechuot > touhcer = toucher; spéro > oreps = corps; retting > gnitter = quitter; ressearbme > embraesser = embrasser; uq not read; échac > cahce = cache; siarnelp > plenrais = pleurais; Esiolu > uloise = louise; snon > nons = nous; esserbmet > tembresse = tembrasse
+21	1901-11-02	D. 11.	32	32	100	30	ubjvf > taiue = taime; gfuuf > fette = femme
+22	1901-11-02	A. L. (26 ?), signed B.	77	74	96	69	sfqpde > repocd = repond; sfo not read; rpjrvf > qoique = quoique; cejrf not read; fsu > ert = est; uq not read; uspvemfs > troudler = troubler; dpokohbm > conjngal = conjugal
+23	1901-11-02	Rino.	53	53	100	50	ouf > fuo = fou; eritrap > partire = partir; idarm > mradi = mardi
+24	1901-11-03	Nid.	6	5	83	5	bTEsnf not read
+25	1901-11-03	Rino.	10	10	100	10	
+26	1901-11-10	Nid.	9	9	100	8	usptuf > troste = triste
+27	1901-11-10	Nice.	3	3	100	3	
+28	1901-11-17	T. 4. L.	17	17	100	16	noisnetze > eztension = extension
+29	1901-11-29	T. 4. L.	15	15	100	15	
+30	1901-12-14	A. R. L.	35	35	100	32	fydotfa > excnsez = excusez; Oft > nes = nos; qmbjujs > plaitir = plaisir
+31	1901-12-22	Nice.	5	5	100	4	gkxpg > enuie = envie
+32	1901-12-27	A. R. L.	64	64	100	63	bnpos > amonr = amour
+33	1901-12-27	Nice.	6	6	100	6	
+34	1901-12-30	A. R. L.	89	89	100	83	qbsujsbi > partirah = partirai; Ti > sh = si; gbt > fas = pas; ifvsfvk > heureuj = heureux; rvpjrof > quoiqne = quoique; usjtuft > tristes = triste
+35	1901-12-31	A. R. L.	54	54	100	53	Bufoesbj > atendrai = attendrai
+all: 35 notices, 767 coded words, 751 read (97.9%), 706 exact as printed (92.0%), 45 read as misprints, 16 not read
+at 90% or more: 29 notices, 704 coded words, 699 read (99.3%), 655 exact as printed
