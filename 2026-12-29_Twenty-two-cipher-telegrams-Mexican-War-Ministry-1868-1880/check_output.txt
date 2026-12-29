@@ -40,11 +40,11 @@ S19   M    364     0     47   7
       marasselastienefuraedeeutalodalbdadnuechcreopopoddicarquelaalejaar  ->  miras si las tiene fuera de esta localidad pues creo poder indicar que la aleja  (17)
       acontecibientoulteriorpuesesraro  ->  acontecimiento ulterior pues es raro  (1)
       quieraconn{15}servarasuladocreod{77}rrfsponderdelosbuquesycontinuajiaosiendossternapesadilla  ->  quiera conservar a su lado creo responder de los buques y continuar yo siendo eterna pesadilla  (11)
-S20   R    412     3     30   22
+S20   R    412     2     31   22
       DEgrtambienm DAR   ->  DE QUE tambien m DAR  (2)
       SEconformacondeeirme QUE ya  ->  SE conforma con decirme QUE ya  (1)
       para QUE dichhsum  ->  para QUE dicha sum  (1)
-      aSEmantengaendepositoyluyNO{53}nosmnpeo  ->  a SE mantenga en deposito y luy NO {53}nos un peso  (2)
+      aSEmantengaendepositoyluyNO{53}nosmnpeo  ->  a SE mantenga en deposito y luy NO  SE nos un peso  (3)
       loosgefessossficialesyns TROPA DEmi  ->  los gefes los oficiales y TROPA DE mi  (5)
       SUsuborainacionSUdcsiplinaylealtad  ->  SU subordinacion SU disciplina y lealtad  (3)
       unprofundosinencio  ->  un profundo silencio  (1)
@@ -69,4 +69,4 @@ S21   R    367     0     34   34
       ELinvadido LO(S) e MODO   ->  es invadido LO(S) es MODO  (3)
 S22   R     35     0      1   8
       otray FUERZA  QUE   ->  otras FUERZA QUE  (1)
-all: signs 2396 | signs whose value is not proved 3 | slips mended 167
+all: signs 2396 | signs whose value is not proved 2 | slips mended 168

@@ -1,0 +1,5 @@
+# Intended text of each cipher passage, in the order of data.txt, passages divided by " / ". "?" = a sign or word code that is not read.
+T1 forman seccion ? dos b ? belgas montaña veinte artilleros del undecimo batallon doscientos veinticinco hombres del veinticinco doscientos ocho caballeria catorce ochenta i cuatro caballos en ? hay ochenta infantes del setimo en ? doscientos veinte si el general corella / ? temo / unidad / mando / yo / personalmente / ? / general / ? / corella
+T2 toda su / garcia / labastida / cientos / armamento / estricta guarnicion / cortando camino tepatitlan trescientos caballos no hai modo absolutamente / fuerza / caballeria / evitar creces lomeli / grave por / este parte / mi parte
+T3 xacoalcos sorprendi / ? ficama / quiñones / tomandolo prisionero u prisionero / sus / sesenta / parque / caballeria quiñones / libre ure / pierde mejico / compromete zapotlan / lomeli / tepatitlan / grave / tener caballeria / batirlas
+T4 personas fidedignas llegadas anoche / ameca se sabe / llegaron alli ? ? / dia treinta

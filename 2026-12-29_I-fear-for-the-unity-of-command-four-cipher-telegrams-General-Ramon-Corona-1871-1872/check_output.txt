@@ -1,0 +1,48 @@
+T1  key A  signs 267  slips 8  not read 7  exact from the key 94%
+   formansecion?dosb?belgasmontañaveinteartillerosdelundecimobatallondiscie?tosveinticincohombresdelveinticincodosientosochocaballeriacatorseocentaicuatrocaballosen?hayochentainfantesdelsemimoen?doscientorveintesielgeneralcorella  ->  forman seccion ? dos b ? belgas montaña veinte artilleros del undecimo batallon doscientos veinticinco hombres del veinticinco doscientos ocho caballeria catorce ochenta i cuatro caballos en ? hay ochenta infantes del setimo en ? doscientos veinte si el general corella  (8)
+   ?temo  ->  ? temo
+   unidad  ->  unidad
+   mando  ->  mando
+   yo  ->  yo
+   personalmente  ->  personalmente
+   ?  ->  ?
+   general  ->  general
+   ?  ->  ?
+   corella  ->  corella
+T2  key S  signs 169  slips 5  not read 0  exact from the key 97%
+   todasu  ->  toda su
+   garcya  ->  garcia  (1)
+   labastida  ->  labastida
+   cientos  ->  cientos
+   armamento  ->  armamento
+   estrictaguarnicion  ->  estricta guarnicion
+   cortandocaminotepatitlantrescientoscaballosñohaimodoabsolutamente  ->  cortando camino tepatitlan trescientos caballos no hai modo absolutamente  (1)
+   fuersa  ->  fuerza  (1)
+   caballeria  ->  caballeria
+   evitarcreceslomeli  ->  evitar creces lomeli
+   gravepor  ->  grave por
+   estehare  ->  este parte  (2)
+   miparte  ->  mi parte
+T3  key S  signs 120  slips 2  not read 1  exact from the key 98%
+   xacoalcosorprendi  ->  xacoalcos sorprendi  (1)
+   ?ficama  ->  ? ficama
+   quiñones  ->  quiñones
+   tomandoloprisionerouprisionero  ->  tomandolo prisionero u prisionero
+   sus  ->  sus
+   sesenta  ->  sesenta
+   parque  ->  parque
+   caballeriaquiñones  ->  caballeria quiñones
+   libreure  ->  libre ure
+   pierdemejico  ->  pierde mejico
+   comprometezapotlan  ->  compromete zapotlan
+   lomeli  ->  lomeli
+   tepatitlan  ->  tepatitlan
+   grave  ->  grave
+   tenercaballeria  ->  tener caballeria
+   batirlus  ->  batirlas  (1)
+T4  key S  signs 63  slips 3  not read 2  exact from the key 92%
+   personarfidedignasllegadasanocho  ->  personas fidedignas llegadas anoche  (2)
+   amecasesabe  ->  ameca se sabe
+   llegaronalli??  ->  llegaron alli ? ?
+   dyatreinta  ->  dia treinta  (1)
+all: signs 619 | slips mended 18 | not read 10

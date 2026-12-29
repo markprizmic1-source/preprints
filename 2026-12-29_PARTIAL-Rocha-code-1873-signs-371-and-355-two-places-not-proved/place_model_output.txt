@@ -1,0 +1,4 @@
+position only 355 [('Guanajuato', 22), ('Durango', 16), ('Guerrero', 15), ('Hidalgo', 11), ('Jalisco', 9), ('Colima', 8)]
+position only 371 [('Veracruz', 31), ('Yucatan', 25), ('Zacatecas', 16), ('Tlaxcala', 14), ('Tepic', 7), ('Toluca', 5)]
+position and history 355 [('Guanajuato', 40), ('Jalisco', 20), ('Durango', 7), ('Guerrero', 7), ('Guadalajara', 6), ('Colima', 5)]
+position and history 371 [('Tepic', 51), ('Veracruz', 32), ('Yucatan', 6), ('Zacatecas', 4), ('Tlaxcala', 4), ('Toluca', 2)]
