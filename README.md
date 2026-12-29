@@ -2,7 +2,7 @@
 
 Preprints, data and code by Mark Vladimir Prizmic: research notes in mathematics, plus a mirror of every record published on [Zenodo](https://zenodo.org/search?q=creators.name%3APrizmic). For a Zenodo record, the DOI is the citable version of record.
 
-**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (241)](#historical-cryptography-241) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
+**Contents:** [Mathematics and science projects](#mathematics-and-science-projects) · [Historical cryptography (242)](#historical-cryptography-242) · [Astronomy](#astronomy-2) · [Biology](#biology-2) · [License](#license)
 
 ## Mathematics and science projects
 
@@ -25,9 +25,9 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 - [cyclic-latin-transversals](https://github.com/markprizmic1-source/cyclic-latin-transversals) — new terms of A006717/A003111 (orders 27 and 29)
 - [greedy-consecutive-sums](https://github.com/markprizmic1-source/greedy-consecutive-sums) — greedy sequences avoiding consecutive sums: uniform bound (OEIS A394676) and Fibonacci generation layers (A242364)
 
-## Historical cryptography (241)
+## Historical cryptography (242)
 
-229 papers and notes, 214 of them on Zenodo. They are grouped by where the correspondence belongs, and inside each group by the date of the document. The Zenodo records are also gathered in one collection (link below).
+230 papers and notes, 214 of them on Zenodo. They are grouped by where the correspondence belongs, and inside each group by the date of the document. The Zenodo records are also gathered in one collection (link below).
 
 **Type** says how the text was reached, as the paper itself states it: *Key rebuilt* (the key was worked out here, from the text or from a decipherment of the time); *Known key* (read with a key that survives or that someone else published); *Edition* (the letter was deciphered at the time or printed, and is edited here); *Shorthand* (a published shorthand system, read); *Analysis* (not solved); *Decipherment* (the title does not say which). *Partial* marks a reading the paper calls partial, provisional or a draft. The type is not a claim of priority: each paper states its own earlier work.
 
@@ -282,6 +282,7 @@ Each folder has its own README, with the paper (PDF and LaTeX), code and data.
 | Document | Title | Type | DOI | Folder | Posted |
 |---|---|---|---|---|---|
 | 1850 | A Paraguayan Diplomatic Cipher of 1850 Deciphered: Benito Varela to Manuel Moreira de Castro, Asunción, 13 February 1850 | Decipherment | [10.5281/zenodo.24570050](https://doi.org/10.5281/zenodo.24570050) | [`2026-11-26_A-Paraguayan-Diplomatic-Cipher-of-1850-Deciphered-Benito-Varela-to-Man`](2026-11-26_A-Paraguayan-Diplomatic-Cipher-of-1850-Deciphered-Benito-Varela-to-Man) | 2026-11-26 |
+| 1879–1885 | Five added, five taken away: how the Mormon First Presidency's telegraph office chose its daily cipher key, 1879–1885 (Church History Library, CR 1 180; Vigenère with a number word as key: day of the month plus five to the 15th, minus five from the 16th; 28 of 28 dated telegrams, five senders; the telegrams were deciphered in their own time and three also by the CypherSolver project and V. Johansson, so these are not first decipherments; George Q. Cannon's published journal only partly searched) | Analysis | – | [`2026-12-28_Five-added-five-taken-away-how-the-Mormon-First-Presidency-s-telegraph-office-chose-its-daily-cipher-key-1879-1885`](2026-12-28_Five-added-five-taken-away-how-the-Mormon-First-Presidency-s-telegraph-office-chose-its-daily-cipher-key-1879-1885) | 2026-12-28 |
 | 1885 | Del libro de claves al disco cifrador: tres correspondencias cifradas del gobierno mexicano, 1885-1915 | Decipherment | [10.5281/zenodo.24233389](https://doi.org/10.5281/zenodo.24233389) | [`2026-11-14_Del-libro-de-claves-al-disco-cifrador-tres-correspondencias-cifradas-d`](2026-11-14_Del-libro-de-claves-al-disco-cifrador-tres-correspondencias-cifradas-d) | 2026-11-14 |
 | 1886 | One Code for a Quarter-Century: Porfirio Díaz's Telegraph Code to Bernardo Reyes, 1886–1909, Rebuilt from Its Own Decipherments | Key rebuilt | [10.5281/zenodo.24124100](https://doi.org/10.5281/zenodo.24124100) | [`2026-11-10_One-Code-for-a-Quarter-Century-Porfirio-Diaz-s-Telegraph-Code-to-Berna`](2026-11-10_One-Code-for-a-Quarter-Century-Porfirio-Diaz-s-Telegraph-Code-to-Berna) | 2026-11-10 |
 | 1889 | "Any" and "valuation": matching the code groups of two Bering Sea telegrams of Lord Stanley of Preston, 12 March 1889 and 24 February 1890, with their known English texts (Library and Archives Canada, RG 7 G21, vol. 49, file 158; CypherSolver catalogue 5306; not a first reading: the English was printed in 1891 and paired with the code by Undeciphered Canada and prinz-ai) | Analysis | [10.5281/zenodo.25706217](https://doi.org/10.5281/zenodo.25706217) | [`2026-12-27_Any-and-valuation-matching-the-code-groups-of-two-Bering-Sea-telegrams-of-Lord-Stanley-of-Preston-1889-and-1890-CypherSolver-5306`](2026-12-27_Any-and-valuation-matching-the-code-groups-of-two-Bering-Sea-telegrams-of-Lord-Stanley-of-Preston-1889-and-1890-CypherSolver-5306) | 2026-12-27 |
