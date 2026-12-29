@@ -1,0 +1,39 @@
+outline	position	word	seen in	basis
+light dot	2 (line)	and / an	image 18 theorem (CB = CD . DE = BE); all letters	theorem + manual
+heavy dot	1 (raised)	the	image 18; all letters	theorem + manual
+heavy dot	2 (line)	a	all letters	manual
+light tick \	1	of	all	manual
+light tick \	2	to	all	manual
+heavy tick \	1	all	253 218	manual
+heavy tick \	2	two / too	image 18 (two tangents); 219 l.1	theorem + manual
+upright tick	1	or	image 18; 219 218	theorem + manual
+upright tick	2	but	218	manual
+light tick /	1	on	218	manual
+heavy tick /	2	who	254 218	manual
+joined tick on f, n, v, "on"	-	the / a (for the, in the, have a, on the)	219 253 254 218	context
+of-tick + return stroke (>)	1	of the	image 18; 254 218	theorem
+hook open left, heavy	2	would	219 254 236	print (letter 236)
+hook open left, light, low	-	comma	all	context
+x	-	full stop	all	system
+small open or closed circle	1	is (his with h dot)	all	manual
+small open or closed circle	2	as (has with h dot)	all	manual
+small angle v	1	I	all	manual
+small c	1	we (heavy) / with (light)	all	manual
+small c	2	were	219 218	manual
+small arch	2	you	all	manual
+small light n, no hook	1	not	229 253 218	manual
+light th half	1	thought	218	manual
+heavy th half	1	that	all	manual
+heavy th half	2	without	229 218	manual
+heavy th	2	they / them	all	print (letter 236)
+heavy th + s	2	this	all	manual
+heavy v	2	have	all	manual
+heavy hooked v-curve	2	very	all	manual
+f, 3rd position	3	half	image 18; 219 l.6	theorem
+f + down r, heavy long o	-	four	219 l.1 (corrects "five")	vowels
+m + heavy zh, r hook, half	3	measured	image 18	theorem
+double underline	-	capital / proper name	all	system
+wavy underline	-	stress (italic)	236 218	print (letter 236)
+dot before stroke at start	-	con- / com-	219 231 254 264 218	manual
+dot before vowel	-	h	all	manual
+dot at end of stroke	-	-ing	all	manual
