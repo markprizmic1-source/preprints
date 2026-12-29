@@ -1,3 +1,4 @@
-237 words 506 firm 359 tentative 89 unread 58 firm%=71 read%=89
-239 words 200 firm 187 tentative 11 unread 2 firm%=94 read%=99
-245 words 120 firm 99 tentative 8 unread 13 firm%=82 read%=89
+237 words 514 | firm 506 (alike in both readings 398 , settled on review 108 ) tentative 7 unread 1 | firm 98% alike 78%
+239 words 202 | firm 200 (alike in both readings 183 , settled on review 17 ) tentative 2 unread 0 | firm 99% alike 91%
+245 words 121 | firm 120 (alike in both readings 101 , settled on review 19 ) tentative 1 unread 0 | firm 99% alike 83%
+ALL words 837 | firm 826 (alike in both readings 682 , settled on review 144 ) tentative 10 unread 1 | firm 99% alike 82%

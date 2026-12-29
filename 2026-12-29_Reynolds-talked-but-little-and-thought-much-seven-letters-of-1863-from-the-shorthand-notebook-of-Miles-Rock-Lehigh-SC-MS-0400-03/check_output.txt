@@ -1,7 +1,8 @@
-218 words 712 firm 669 tentative 32 unread 11 firm%=94 read%=98
-219 words 125 firm 122 tentative 3 unread 0 firm%=98 read%=100
-229 words 105 firm 103 tentative 2 unread 0 firm%=98 read%=100
-231 words 39 firm 39 tentative 0 unread 0 firm%=100 read%=100
-253 words 82 firm 79 tentative 2 unread 1 firm%=96 read%=99
-254 words 158 firm 155 tentative 3 unread 0 firm%=98 read%=100
-264 words 97 firm 94 tentative 2 unread 1 firm%=97 read%=99
+218 words 714 | firm 676 (alike in both readings 592 , settled on review 84 ) tentative 25 unread 13 | firm 95% alike 84%
+219 words 126 | firm 124 (alike in both readings 123 , settled on review 1 ) tentative 2 unread 0 | firm 98% alike 98%
+229 words 107 | firm 104 (alike in both readings 103 , settled on review 1 ) tentative 3 unread 0 | firm 97% alike 97%
+231 words 40 | firm 39 (alike in both readings 37 , settled on review 2 ) tentative 1 unread 0 | firm 98% alike 92%
+253 words 82 | firm 80 (alike in both readings 79 , settled on review 1 ) tentative 1 unread 1 | firm 98% alike 96%
+254 words 159 | firm 157 (alike in both readings 153 , settled on review 4 ) tentative 2 unread 0 | firm 99% alike 96%
+264 words 101 | firm 99 (alike in both readings 92 , settled on review 7 ) tentative 1 unread 1 | firm 98% alike 91%
+ALL words 1329 | firm 1279 (alike in both readings 1179 , settled on review 100 ) tentative 35 unread 15 | firm 96% alike 89%
