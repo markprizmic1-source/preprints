@@ -1,0 +1,4 @@
+242 words 647 | firm 639 (alike 594 , settled 45 ) tentative 7 unread 1 | firm 98.8% firm+tentative 99.8%
+243 words 420 | firm 418 (alike 397 , settled 21 ) tentative 2 unread 0 | firm 99.5% firm+tentative 100.0%
+244 words 363 | firm 361 (alike 341 , settled 20 ) tentative 2 unread 0 | firm 99.4% firm+tentative 100.0%
+ALL words 1430 | firm 1418 (alike 1332 , settled 86 ) tentative 11 unread 1 | firm 99.2% firm+tentative 99.9%
