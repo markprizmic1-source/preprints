@@ -1,0 +1,5 @@
+received cells 356 (declared 356 )
+reading: predstaviteli centralqnogo komiteta poligraficheskog proizvodstva ?????? x i x mihailov x takje komandirovan ??????? x harin x nastaivawt na nemedlennoi zakupke monotipnoi bumagi v kolichestve dostatochnom dlia mesiachnoi ili dvuhmesiachnoi potrebnosti stop summa zakaza ot sta do dvuhsot piatidesiati tysiach marok stop cena x offerirovannoi bumagi dvadcatq tri marki za kilo telegrafiruite pokupatq li x kopp x
+words 49: as received 13 (26.5%), corrected 34, unread 2; identified 47 (95.9%)
+letters in identified words: 335, given unchanged by the key 266 (79.4%)
+control (Russian Wikipedia 4-grams, CypherSolver stomoniakov1921 sample): key -5.0579, 1000 random orders mean -5.7622 sd 0.0540 max -5.5912, z = 13.0
