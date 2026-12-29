@@ -2,7 +2,7 @@
 
 Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029), working note, 29 December 2026. Licence CC BY 4.0. GitHub only; no DOI.
 
-These are the six coded notices of 1900 that are read in part, below 65% by sense, and so are left out of the claims of the working paper "À tout prix te veux à moi": 194 coded personal notices in *Le Journal* (Paris), 1900 (v3, DOI 10.5281/zenodo.25738945). They are given here as partial readings so that others can continue them. Each was read from a crop of the Gallica page image; the transcriptions are checked against the image. The same rows are in the paper's data file (`readings_1900.tsv`).
+These are the six coded notices of 1900 that are read in part, below 65% by sense, and so are left out of the claims of the working paper "À tout prix te veux à moi": 194 coded personal notices in *Le Journal* (Paris), 1900 (v4, DOI 10.5281/zenodo.25739241). They are given here as partial readings so that others can continue them. Each was read from a crop of the Gallica page image; the transcriptions are checked against the image. The same rows are in the paper's data file (`readings_1900.tsv`).
 
 Why they stop where they do:
 

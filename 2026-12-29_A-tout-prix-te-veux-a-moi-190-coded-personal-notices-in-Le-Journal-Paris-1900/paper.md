@@ -3,7 +3,7 @@ title: "\"À tout prix te veux à moi\": 194 coded personal notices in *Le Journ
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v3, 29 December 2026
+  Working paper v4, 29 December 2026
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -20,7 +20,7 @@ The Paris daily *Le Journal* printed private messages in its "Petite corresponda
 
 Every issue of 1900 in the newspaper's full text was searched, and every candidate in the column was read from a crop of the Gallica page image. **194 coded notices** in 125 issues are not in either list. Six more were found but also appear in the Adams sweep; they are given in the data and not counted.
 
-**177 of the 194 are read to 70% or more** by sense, **173 to 80% or more** and **156 to 90% or more**. A script re-applies each notice's key to its transcription and counts the printed words that the reading accounts for; on that test 124 of the 156 also reach 90% of their words. 7 notices are read in part (below 70%), and 10 not at all.
+**178 of the 194 are read to 70% or more** by sense, **173 to 80% or more** and **156 to 90% or more**. A script re-applies each notice's key to its transcription and counts the printed words that the reading accounts for; on that test 124 of the 156 also reach 90% of their words. 6 notices are read in part (below 70%), and 10 not at all.
 
 Almost all the keys are simple. Of the 173 notices read to 80% or more: a shift of one letter back in an alphabet without W (57), the whole notice written backwards (39), each word written backwards (25), other fixed shifts (15), a shift combined with reversed words (14), a set of six letter swaps (6), atbash (2) and scrambled letters (3). Three writers use keys recovered here by pooling their notices: "Gosse" (a full substitution alphabet, in which his recurring "Fugao" decodes as *je t'ad[ore]*), "E. U. B. M." (an alphabet shared with a notice CypherSolver lists unread) and "Cym." (a shift of two in a 24-letter alphabet with dummy letters). One writer announces his own key change in cipher: on 16 May 1900 "8 D." tells his correspondent that he will now "skip three letters instead of one", and gives *je t'aime* as "Mh X'dlph".
 
@@ -57,7 +57,7 @@ The writers were private people. No attempt was made to identify them.
 
 **Scores.**
 
-- *By sense:* the share of the notice's content recovered, as judged in reading. This is the figure in the `pct` column, and the one behind the counts of 177, 173 and 156.
+- *By sense:* the share of the notice's content recovered, as judged in reading. This is the figure in the `pct` column, and the one behind the counts of 178, 173 and 156.
 - *By word count:* `check.py` splits each transcription into words, applies the stated key to each, and counts a word as accounted for if the result, or the word as printed, appears in the reading. Plain words left out of a shortened reading count if they are ordinary French (a list from the same newspaper is supplied). The script reports 124 of the 156 at 90% or more, and lists the ones below 80%. Misprints and abbreviations are the usual reason a word fails.
 
 # 4. Counts
@@ -67,16 +67,16 @@ The writers were private people. No attempt was made to identify them.
 | Coded notices found in 1900 and read from the image | 200 |
 | Also in the Adams sweep, not counted | 6 |
 | **New coded notices** | **194** |
-| Read to 70% or more by sense | **177** |
+| Read to 70% or more by sense | **178** |
 | … of which 80% or more by sense | 173 |
 | … of which 90% or more by sense | 156 |
 | … of which also 90% or more by word count | 124 |
-| Read in part (1–69%) | 7 |
+| Read in part (1–69%) | 6 |
 | Not read | 10 |
 
-By month (new / read to 70% / to 80% / to 90%): January 9 / 9 / 9 / 9, February 11 / 10 / 10 / 8, March 17 / 16 / 16 / 16, April 12 / 12 / 12 / 11, May 22 / 19 / 19 / 18, June 20 / 19 / 17 / 15, July 15 / 13 / 12 / 11, August 22 / 17 / 17 / 14, September 24 / 22 / 21 / 18, October 12 / 12 / 12 / 10, November 13 / 12 / 12 / 11, December 17 / 16 / 16 / 15.
+By month (new / read to 70% / to 80% / to 90%): January 9 / 9 / 9 / 9, February 11 / 10 / 10 / 8, March 17 / 16 / 16 / 16, April 12 / 12 / 12 / 11, May 22 / 19 / 19 / 18, June 20 / 20 / 17 / 15, July 15 / 13 / 12 / 11, August 22 / 17 / 17 / 14, September 24 / 22 / 21 / 18, October 12 / 12 / 12 / 10, November 13 / 12 / 12 / 11, December 17 / 16 / 16 / 15.
 
-The four notices at 70–79% are "Bel A." (9 June) and "Don" (19 June), both abbreviated words written backwards whose expansions are likely but not certain; "Triel" (13 July), whose plain words are certain and two cipher words unread; and "Cym." (26 September), where two words decode to "keu [K]taimeu", probably *je t'aime*.
+The five notices at 70–79% are "Bel A." (9 June) and "Don" (19 and 29 June), abbreviated words written backwards whose expansions are likely but not certain; "Triel" (13 July), whose plain words are certain and two cipher words unread; and "Cym." (26 September), where two words decode to "keu [K]taimeu", probably *je t'aime*.
 
 `check.py` recomputes every figure in this section from the table.
 
@@ -125,7 +125,7 @@ Square brackets expand abbreviations.
 
 # 7. What is not read to 70%
 
-17 notices, most of them in a few series (the 21 notices at 70–89% are listed in the table with the words still in doubt):
+16 notices, most of them in a few series (the 22 notices at 70–89% are listed in the table with the words still in doubt):
 
 - **No key found:** "Triel" for its fully coded notices (CypherSolver also lists Triel notices without a reading; per-word shifts, single and pooled substitution, Vigenère, Beaufort, Porta and Gronsfeld keys of period 1 to 12, running through the text or restarting at each word, were tried; u and w never occur in the cipher letters, which suggests a reduced alphabet and a long or running key), "A. 51", "J. Bleuet", "J. P. A. T.", "EDD", "21." and "22.".
 - **Mixed systems:** "A. B. R." on 5 September writes words in a shift of one and other words as pairs of numbers, probably from a book; "L 5" and its like mix letters and figures; the A. B. R. numbers never exceed 46 in the second place, which suggests a page and entry in a dictionary-like book.
@@ -145,9 +145,11 @@ Their transcriptions are in the table for anyone to continue.
 
 # Versions
 
-v3 (29 December 2026): two more rounds with independent readers on the notices under 80%; the claim is now also given at 70% (177 notices); "T. 2" of 22 September reaches 80% ("B." = à, "i a o" = d. b., the writer's closing *doux baisers*).
+v4 (29 December 2026): "Don" of 29 June reaches 70% ("Imp. oub. p. pet. qch." read as one phrase, impossible to forget over such a little thing); 178 notices at 70% or more. The six notices below 65% are also given as a separate working note on GitHub.
 
-v2 (29 December 2026): further passes on the notices under 90%, two of them with independent second readers who had not seen the first readings, and re-reading of the page crops. The claim was made at 80% as well as 90% (172 and 156 notices). Keys recovered for Gosse, E. U. B. M. and Cym. (section 5). Three notices added that the first search had missed ("Ary.", 25 August; a "25 C." of 27 July and a Gosse notice of 19 October, found on wider crops) and one found through the Cym. key (23 November). v2: 10.5281/zenodo.25738325. v1: 10.5281/zenodo.25737316.
+v3 (29 December 2026): two more rounds with independent readers on the notices under 80%; the claim was also given at 70% (177 notices); "T. 2" of 22 September reaches 80% ("B." = à, "i a o" = d. b., the writer's closing *doux baisers*).
+
+v2 (29 December 2026): further passes on the notices under 90%, two of them with independent second readers who had not seen the first readings, and re-reading of the page crops. The claim was made at 80% as well as 90% (172 and 156 notices). Keys recovered for Gosse, E. U. B. M. and Cym. (section 5). Three notices added that the first search had missed ("Ary.", 25 August; a "25 C." of 27 July and a Gosse notice of 19 October, found on wider crops) and one found through the Cym. key (23 November). v3: 10.5281/zenodo.25738945. v2: 10.5281/zenodo.25738325. v1: 10.5281/zenodo.25737316.
 
 # Data
 

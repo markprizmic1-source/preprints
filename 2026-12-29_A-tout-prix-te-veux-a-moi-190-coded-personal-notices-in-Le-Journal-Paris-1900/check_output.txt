@@ -2,15 +2,15 @@ rows: 200
 new coded notices (not in the CypherSolver lists or the Adams sweep): 194
 read to 90% or more (by sense): 156
 read to 80% or more (by sense): 173
-read to 70% or more (by sense): 177
-read 1-69%: 7   read 1-79%: 11   read 1-89%: 28   not read (0%): 10
+read to 70% or more (by sense): 178
+read 1-69%: 6   read 1-79%: 11   read 1-89%: 28   not read (0%): 10
 by month (new / 70%+ / 80%+ / 90%+):
   1900-01   9   9   9   9
   1900-02  11  10  10   8
   1900-03  17  16  16  16
   1900-04  12  12  12  11
   1900-05  22  19  19  18
-  1900-06  20  19  17  15
+  1900-06  20  20  17  15
   1900-07  15  13  12  11
   1900-08  22  17  17  14
   1900-09  24  22  21  18
