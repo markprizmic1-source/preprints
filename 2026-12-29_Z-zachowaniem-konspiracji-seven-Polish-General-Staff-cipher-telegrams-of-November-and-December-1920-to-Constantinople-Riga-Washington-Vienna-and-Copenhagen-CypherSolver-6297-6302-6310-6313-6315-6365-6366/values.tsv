@@ -3,9 +3,15 @@ unit	value	tier	evidence
 0232	uge	S	6365 "E-[]-niu-szo-wi" (Eugeniuszowi)
 0336	kurjer	X	in earlier work: p8992, p9445, p9457; P | paper "Przynagla sie nadsylanie wiadomosci", 10.5281/zenodo.25730215
 0339	regularn	N	6313 "wystarczy []-e przesyłanie informacji"; a6324 "[..] i biegły []-ie"; a6684 "poczta winna uwzględnić []-e nadsyłanie wiadomości"
+0371	iego	N	6372 "tranzytu amerykańsk-[]"; b6422 "przeciw zajęciu ..u Słuck-[] przez wojska sowieckie" (same text has Słuck-iego spelled with another iego)
 0634	tam	X	in earlier work: p8975, p8984, p9266, p9293, p9369, p9416, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
 0724	pan (panu)	N	6315 "wypłacenia .. []· Sowskiemu"; a7029 "agendy zdać []· Olek..skiemu"; a6389 ": []· ..ed ministra wojny .., podporucznik"
 0766	se	X	in earlier work: p9263, p9390, p9457; K | 
+0839	robi	N	replaces the conjecture zamierza (9320, 9369): 6372 "sprawdzić, czy []-ty przygotowania"; 6316 "do prze-[]-enia"; 9353 "rząd polski nie []· żadnych trudności"; 9370 "starać się ustalić, co []". zamierza fits neither 6316 nor 6372
+1016	październik	X	in earlier work: p9416, p9445, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+1059	28	N	6268; 9460 "26 bm .. 27 listopada .. [] listopada .. 29 bm" (lines day by day); a6583 "z []/8" (sent 4 Sep); b7031 "Warszawa []/6"; a6395 "z [] września"; b6689 "w dniu [] bm"
+1295	one	N	chat 4: 6433 zarządz-[]; 6372 "robi-[]"
+1453	łam	N	6268 "ab-[]-owicz"; 8978 (to Reval) "[5012]-[]-owicz"; a6403 "kurjera wysy-[]"
 2019	f	S	6297 "ty-[]-lis" (Tyflis)
 2064	·	X	in earlier work: p8975, p9263, p9266, p9293, p9390, p9416, p9445, p9457; K | 
 2215	ch	X	in earlier work: B12, p8975, p8984, p9234, p9241, p9248, p9263, p9266, p9285, p9293, p9300, p9358, p9363, p9369, p9405, p9416, p9445, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
@@ -25,6 +31,7 @@ unit	value	tier	evidence
 4065	łączność	X	in earlier work: p8992, p9234; P | companion paper 9234 ("kontakt or łączność, sense settled"); here the feminine adjective in -owej after it requires łączności
 4116	pilne	N	6313 "[] sprawy depeszować"; b6797 "rzeczy ważne i [] będzie się komunikować telegraficznie"
 4351	s	X	in earlier work: p9293, p9300; N | b6564 "biały-[]-toku"; M9300 "S-[]..[]-ów" (Strusów, beside Mikulińce); names M9291, a6314, a6398 
+4355	źródł	X	in earlier work: p8975; N | key C raised: C1 8988.1 "z różnych []^4-eł"
 4455	ost.. (^3)	N	key C; 6297 "[]-ow-ski"; a6405 "kor^3-[]^3-en zajęto 10 października" (Korosteń)
 4741	zachodn	X	in earlier work: p8984, p9285, p9457; P | 7028 przy [zacho]^5-wa-niu (zachowaniu); 9285 na [zachodn]-iej części terenów plebiscytowych
 4864	przesyła	X	in earlier work: p9285, p9300, p9417, p9427; G | 45460 "[Przesyła] się zawiadomienie kapitana Docenki"
@@ -32,11 +39,19 @@ unit	value	tier	evidence
 5224	szos (^3 szo)	N	6365 "E-ug-niu-[]^3-wi" (Eugeniuszowi); b6293 "na []-ie Nowogradwołyński"; b7164 "Ło-ty-[]^3-w" and 9351 "ty-[]^3-w" (Łotyszów); a6389 "[]^3-fe-row" (szoferów)
 5252	ować	N	6366 "nie daje się od-szyfr^5-[]"; a6739 "po inform^6-[] naczdow" (poinformować)
 5307	100	N	44131 "[] kulomiotów", 44132 "[] karabinów maszynowych" at Pińsk = communiqué 671 "100 nowych karabinów maszynowych"; a6849 "[] wagonów"; 9254 "[] ludzi"
+5342	je	X	in earlier work: p6832, p8975, p8984, p9266, p9390, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
+5370	poprzedni	N	6268 "tak jak []-a depesza z dnia 12 października"; 9254 "[]-a linja demarkacyjna"; 9377 "[]-ch dziennikach" (was Dawn/Pierwsz C)
+5532	autentyczn	N	6372 "źródło i []-[ość] mowy Lenina"; chat 7: 6569 "[]-ości podpisu"; a6680 "stwierdzenia []-ości"
+5597	koncesj	N	6372 "wiadomości []-i Vanderlipa"; 9309 "za []e .. i .. Anglja ma się godzić na"
 5716	ej	X	in earlier work: B19, p8974, p8975, p8984, p8992, p9266, p9293, p9300, p9317, p9325, p9416, p9445, p9457; P | 9351,9354,9356 | published: 2026 12 28_Dotychczas 7 dywizji bolszewickich rozbitych five
 5750	ami	X	in earlier work: p8975, p9263, p9293, p9300, p9317, p9390; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
 6146	ż (2nd unit)	X	in earlier work: B3, p9241, p9275, p9457; P | this paper | b6564 "drogą okrę+[..]+ną"; 9253 wyje+[..]+dż+ających
+6277	co	X	in earlier work: p8984, p9248, p9369, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
 6406	24	X	in earlier work: C3_VALUES, p8984, p9266; P | paper 10.5281/zenodo.25731807
+6471	lip	N	6372 "Va-n-de-r-[]-a" (Vanderlip); b7031, signed 28 June: evacuation to begin in 1 to 2 weeks, "zakończyć w końcu []ca"; 46780 "klęski polskiej w []cu" (July 1920); 9377 "pobory []cowe .. wyjazd 13 lipca". Earlier lists had czerw
 6524	pułkownik	N	key C; 6310 "Dla []·a"; b6293 "[]-a Ry-ba-ka" (Rybak was a colonel); a6306 "dla []-a"
+6533	amerykańsk	N	key C; 6372; a6361; a6796 "w []im ministerstwie wojny"; b6269; b6271 "[]iego czerwonego krzyża"
+6542	jak	X	in earlier work: p9300, p9445, p9457; N | also in the author's working set C7; M9316 "w Mińsku [] i w Rydze"; a6324 "[]najpilniejsze"; b6575 "a) []ą drogą"; b6291 "[] również"
 6593	acj(i)	N	6365 konspir-[]; a6548 "tamtej deleg-[] koalicyjnej"; b6790 "demokr-[]"
 6642	10	X	in earlier work: p8975, p9263, p9293, p9300, p9317, p9457; K | 
 7025	placówk	X	in earlier work: B3, p9241, p9293, p9457; P | companion paper 9241
@@ -44,15 +59,24 @@ unit	value	tier	evidence
 7178	szyfr	X	in earlier work: p9285; P | key.tsv grade C raised: 6314 tym [szyfr]^5-em; 6432 tego [szyfr]^5-u używać; 6449 kod St 2 i [szyfr]^5-em Jota 1; 6655 naraża [szyfr] na kompromitację; 9261
 7299	konspirow (^7 konspir)	N	6365 "z zachowaniem []^7-acji"; a6265 "możliwe za-[]-ać, starać się obsadzić" (zakonspirować)
 7358	ski(emu)	X	in earlier work: B14, p9362; P | 9362 | 6308 Żeligow-[..]
+7584	va	N	6372 "[]-n-de-r-lip-a", "Co []-ski"; 9259 (French) "[]-lab-les"
+7599	lu	X	in earlier work: p8974, p8984, p9457; N | key C raised: C1 8974b "Pet-[]", 8977 "w Rew-[]"; a6576 "w Rew-[]"
 7608	^8	X	in earlier work: B12, B7, p8975, p8984, p9248, p9266, p9293, p9300, p9317, p9405, p9416, p9457; P | 9318,9321,9322 | published: 2026 12 28_Fakt demobilizacji bolszewickiej bylby najlepszym
 7636	nąć	X	in earlier work: p9293, p9317, p9457; P | 9322 | published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 
 8176	wypłac	N	36140 twice "[]ać będzie oficerom żołd"; a6375 "pobory []ić"; 9245
+8381	ab	S	6268 "[]-łam-owicz": Konstanty Abłamowicz of the Reval legation
 8500	en	X	in earlier work: p8975, p8984, p9248, p9263, p9266, p9300, p9317, p9363, p9369, p9390, p9445, p9457; K | 
 8565	ce	X	in earlier work: B2, p9238, p9266, p9457; P | 9240 | corrects key C "icze": 6690 wal+[..] z Wranglem; 7007 opie^4+[..] sanitarnej; here Pols^4+[..]
+8626	wyjechał	X	in earlier work: B13, B19, B7, p9234, p9248, p9263, p9275, p9325, p9330, p9358, p9369, p9416; A | 6744, 6749, 6443, 7008, 7019, 6413, 6564 z Krymu; 9265
+8739	12	X	in earlier work: p8975, p8984, p9266, p9293, p9317, p9369, p9390, p9416, p9457; P | 9321 | published: 2026 12 28_Fakt demobilizacji bolszewickiej bylby najlepszym
+8740	mow	N	6372 "[]-y Len-in-a"; 9316 "porozumienia z Sowietami []-y być nie może"; b6438 "w roz-[]-ie z Wranglem"
 8906	·	X	in earlier work: B12, p8974, p8975, p8984, p8992, p9263, p9320, p9369, p9390, p9405, p9416, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
 9139	56	X	in earlier work: p9363, p9390; K | key.tsv grade C; every use here fits
+9156	ość	S	6372 "autentyczn-[]"
+9243	ra	X	in earlier work: p8975, p9241, p9317, p9330, p9358, p9445, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
 9322	sto	N	6315 "100 ([])"; 9356 "1 []· jeńców"; a6418 "[] tysięcy"; 9305 place name Hry-[]-kami
 9434	stwierdz	X	in earlier work: p9263, p9293, p9367, p9390, p9457; A | 6653, 6266 [..]ono; ocr9387 [..]ając iż; 6680 [..]enia; 9265
 9435	koron	N	key C ko; 6365 "10 tysięcy []·"; a6442 "[]^4-ste-n został zajęty" (Korosteń); a6742 "de-[]-owane"
+9474	1	X	in earlier work: C3_VALUES, p8975, p9266, p9445, p9457; C | key grade C gives 10; every use reads as the digit 1: 6290 '19 [1] 1' = 19.11, 6272, here 30/[1]2 = 30/12 (correction)
 9869	go	X	in earlier work: B12, B13, p8974, p8975, p8984, p8992, p9234, p9241, p9248, p9263, p9266, p9285, p9293, p9300, p9317, p9358, p9369, p9390, p9405, p9457; K | 
 9882	adres	X	in earlier work: p9416; N | b6664 "prze[]ować i wysłać pod"; a6360 "mój [] do misji wojskowej francuskiej"; sheet 9421 = a6447 "[]owym wszystkich wojskowych placówek"

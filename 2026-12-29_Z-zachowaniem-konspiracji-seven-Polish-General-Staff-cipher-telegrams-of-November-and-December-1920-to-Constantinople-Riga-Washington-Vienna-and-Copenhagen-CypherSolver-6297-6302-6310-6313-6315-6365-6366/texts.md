@@ -1,6 +1,10 @@
 # Texts
 [..] = word or part not read; (x) = ending the code leaves out. Case endings are given as sent. PL = Polish as sent, EN = English.
 
+## 6268 | 4 Nov 1920 | Reval; Gen. Rozwadowski | 640/1:53
+PL: Abłamowicz wyjechał 28/1(0), instrukcje tak jak poprzednia depesza z dnia 12 października nr [..]4.
+EN: Abłamowicz left on 28 October; instructions as in the previous dispatch of 12 October, no. [..]4.
+
 ## 6297 | 12 Nov 1920 | Constantinople; Gen. Kuliński | 640/1:78
 PL: Proszę stwierdzić przez Ostrowski, Tyflis, możliwości i rodzaj łączności z Persją.
 EN: Please establish through Ostrowski, Tiflis, the possibilities and the kind of communication with Persia.
@@ -28,3 +32,7 @@ EN: For Sowski. Encipher with the cipher of the post there, since the first disp
 ## 6365 | 27 Dec 1920 | Vienna; Przeździecki | 640/2:26
 PL: Prosi się o natychmiastową wypłatę W-r-n-r-owi Eugeniuszowi 10 tysięcy koron z zachowaniem konspiracji. Adres: [..]kagasse 8, Tür 11.
 EN: Please pay 10 thousand crowns at once to Eugeniusz W-r-n-r, keeping it secret. Address: [..]kagasse 8, door 11.
+
+## 6372 | 28 Dec 1920 | Reval; Gen. Kuliński | 640/2:78
+PL: Dla Wittega. Nr 10 odebrano. Odwrotnie podać źródło i autentyczność mowy Lenina oraz wiadomości koncesji Vanderlipa. Sprawdzić, czy robione przygotowania do tranzytu amerykańskiego. Co Vaski [..] w Rewlu.
+EN: For Witteg. No. 10 received. State by return the source and authenticity of Lenin's speech and of the news of Vanderlip's concession. Check whether preparations are being made for American transit. What [..] Vaski [..] in Reval.

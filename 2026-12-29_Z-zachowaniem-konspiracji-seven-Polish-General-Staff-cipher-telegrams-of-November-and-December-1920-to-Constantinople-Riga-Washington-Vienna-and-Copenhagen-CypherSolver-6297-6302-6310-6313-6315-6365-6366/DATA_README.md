@@ -1,6 +1,6 @@
-# Data for: seven Polish General Staff cipher telegrams of November and December 1920 to Constantinople, Riga, Washington, Vienna and Copenhagen (Kod St I)
+# Data for: nine Polish General Staff cipher telegrams of November and December 1920 to Reval, Constantinople, Riga, Washington, Vienna and Copenhagen (Kod St I)
 
-Mark Vladimir Prizmic, 29 December 2026 (working paper v1). CC BY 4.0.
+Mark Vladimir Prizmic, 29 December 2026 (working paper v2). CC BY 4.0.
 
 | File | Content |
 |---|---|
