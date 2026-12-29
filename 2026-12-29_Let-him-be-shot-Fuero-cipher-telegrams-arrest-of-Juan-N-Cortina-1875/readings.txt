@@ -1,0 +1,7 @@
+# Intended text of every cipher passage, in the order of data.txt; passages separated by " / ". Slips are mended here and counted by check.py.
+T1 diligencia / ayudante / Matamoros / aprender a Cortina / salio de su rancho / gente armada / su muerte / aprendido / gente formara algun motin / Parrat / dificultad / Cristo / Cortina / Matamoros
+T2 violentamente marcho a Saltillo / fuersa / Trece pretende sublevarse / falta de recursos / disgusto / coronel Guiccione / maltrato dejo a / encargado / politica / mientras vu / elvo / situacion / triste / conflicto / se resiste / pues teme a cada paso una revolucion / empeorar mi situacion / peor condicion / mayor miseria / esta situacion / Saltillo / grave / evitarlo volvere
+T3 sea pasado por las armas
+T4 Couttolene Iglesias i Cuellar / a Nochistlan con mil docientos hombres de / armas i cuatro piezas de artilleria fortificada Carbonera i Cuesta Blanca en Oaxaca dos mil
+T5 el enemigo se mueve llego alguna fuerza a / no tengo recursos / moverme
+T6 es indudable que el enemigo se mueve no creo que me ataque pero si que se larga no tengo recursos para perseguirlo

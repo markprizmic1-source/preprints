@@ -1,0 +1,52 @@
+T1  key F  signs 149  slips 10  exact from the key 93%
+   diligenci{23}  ->  diligencia  (1)
+   ayudante  ->  ayudante
+   matamoros  ->  Matamoros
+   aprenderacortina  ->  aprender a Cortina
+   salñcdesurancho  ->  salio de su rancho  (2)
+   ge{29}itearmada  ->  gente armada  (2)
+   sumuerte  ->  su muerte
+   aprendido  ->  aprendido
+   genteformaraalgunmotin  ->  gente formara algun motin
+   parras  ->  Parrat  (1)
+   dificu{22}tad  ->  dificultad  (1)
+   cristo  ->  Cristo
+   cortida  ->  Cortina  (1)
+   matamororos  ->  Matamoros  (2)
+T2  key F  signs 285  slips 7  exact from the key 98%
+   violentamentenarchoasaltillo  ->  violentamente marcho a Saltillo  (1)
+   fuersa  ->  fuersa
+   trecepretendesublevarse  ->  Trece pretende sublevarse
+   faltaderecursos  ->  falta de recursos
+   disgusto  ->  disgusto
+   coronelguiccione  ->  coronel Guiccione
+   maltratodejoa  ->  maltrato dejo a
+   encargado  ->  encargado
+   politica  ->  politica
+   mientrasvu  ->  mientras vu
+   elvt  ->  elvo  (1)
+   situacion  ->  situacion
+   triste  ->  triste
+   conflihto  ->  conflicto  (1)
+   seresiste  ->  se resiste
+   puestemeacadapasounarevolucion  ->  pues teme a cada paso una revolucion
+   empeorarmisituaci{49}i  ->  empeorar mi situacion  (2)
+   peorcondicion  ->  peor condicion
+   mayormiseria  ->  mayor miseria
+   estasituacon  ->  esta situacion  (1)
+   saltillo  ->  Saltillo
+   gra{3}e  ->  grave  (1)
+   evitarlovolvere  ->  evitarlo volvere
+T3  key F  signs 20  slips 0  exact from the key 100%
+   seapasadoporlasarmas  ->  sea pasado por las armas
+T4  key A  signs 161  slips 1  exact from the key 99%
+   couttolene_iglesias_icuellar_  ->  Couttolene Iglesias i Cuellar
+   anochistlan_con_mil_docientos_hombres_de_  ->  a Nochistlan con mil docientos hombres de
+   armas_i_cuatro_piezas_de_artilleriapfortificada_carbonera_icuesta_blanca_en_oaxaca_dos_mil_  ->  armas i cuatro piezas de artilleria fortificada Carbonera i Cuesta Blanca en Oaxaca dos mil  (1)
+T5  key A  signs 68  slips 0  exact from the key 100%
+   el_enemigo_se_mueve_llego_alguna_fuerza_a_  ->  el enemigo se mueve llego alguna fuerza a
+   no_tengo_recursos_  ->  no tengo recursos
+   moverme_  ->  moverme
+T6  key A  signs 113  slips 2  exact from the key 98%
+   es_indudable_que_el_enemigose_mueve_no_creo_que_me_ataque_pero_si_que_se_larga_no_tengorocursos_para_persoguirlo_  ->  es indudable que el enemigo se mueve no creo que me ataque pero si que se larga no tengo recursos para perseguirlo  (2)
+all: signs 796 | slips mended 20
