@@ -1,0 +1,3 @@
+44 runs; 44 agree with readings.tsv
+DCXXI.8.808.2: date gives A=5; 27/27 runs read; best start A=5 (-4.372), next A=15 (-7.448)
+DCXXI.9.832.1: date gives A=8; 17/17 runs read; best start A=8 (-4.699), next A=18 (-7.216)
