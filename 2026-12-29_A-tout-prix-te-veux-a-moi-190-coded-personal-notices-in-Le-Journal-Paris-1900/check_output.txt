@@ -1,12 +1,12 @@
 rows: 196
 new coded notices (not in the CypherSolver lists or the Adams sweep): 190
-read to 90% or more (by sense): 127
-read 1-89%: 52   not read (0%): 11
+read to 90% or more (by sense): 128
+read 1-89%: 51   not read (0%): 11
 by month (new / 90%+):
   1900-01   9   9
   1900-02  11   6
   1900-03  17  13
-  1900-04  12   8
+  1900-04  12   9
   1900-05  22  16
   1900-06  20  15
   1900-07  14   8
@@ -15,9 +15,9 @@ by month (new / 90%+):
   1900-10  11   8
   1900-11  12   8
   1900-12  17  12
-mechanical test of the 90%+ notices: 2286 printed words, 2152 accounted for (94.1%): 428 through the key, 491 plain words not repeated in an elided reading
-word count: notices with 90%+ of printed words accounted for: 135 of 190 new; of the 127 read by sense: 99
-read to 90% or more by sense AND by word count: 99
+mechanical test of the 90%+ notices: 2307 printed words, 2173 accounted for (94.2%): 434 through the key, 492 plain words not repeated in an elided reading
+word count: notices with 90%+ of printed words accounted for: 136 of 190 new; of the 128 read by sense: 100
+read to 90% or more by sense AND by word count: 100
 notices where under 80% of printed words are accounted for (abbreviations, misprints): 6
    1900-02-b 11/15
    1900-03-c 11/14
@@ -26,7 +26,7 @@ notices where under 80% of printed words are accounted for (abbreviations, mispr
    1900-12-e 13/17
    1900-12-n 11/15
 keys of the 90%+ notices:
-  shift 1 back                         45
+  shift 1 back                         46
   whole notice written backwards       39
   words written backwards              17
   other fixed shift                    11

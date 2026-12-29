@@ -20,9 +20,9 @@ The Paris daily *Le Journal* printed private messages in its "Petite corresponda
 
 Every issue of 1900 in the newspaper's full text was searched, and every candidate in the column was read from a crop of the Gallica page image. **190 coded notices** in 124 issues are not in either list. Six more were found but also appear in the Adams sweep; they are given in the data and not counted.
 
-**127 of the 190 are read to 90% or more** by sense. A script re-applies each notice's key to its transcription and counts the printed words that the reading accounts for. On that test, 99 of the 127 also reach 90% of their words. 52 notices are read in part, and 11 not at all.
+**128 of the 190 are read to 90% or more** by sense. A script re-applies each notice's key to its transcription and counts the printed words that the reading accounts for. On that test, 100 of the 128 also reach 90% of their words. 51 notices are read in part, and 11 not at all.
 
-Almost all the keys are simple: a shift of one letter back in an alphabet without W (45 of the 127), the whole notice written backwards (39), each word written backwards (17), other fixed shifts (11), a shift combined with reversed words (6), a set of six letter swaps (4), atbash (2) and scrambled letters (2). One writer announces his own key change in cipher: on 16 May 1900 "8 D." tells his correspondent that he will now "skip three letters instead of one", and gives *je t'aime* as "Mh X'dlph".
+Almost all the keys are simple: a shift of one letter back in an alphabet without W (46 of the 128), the whole notice written backwards (39), each word written backwards (17), other fixed shifts (11), a shift combined with reversed words (6), a set of six letter swaps (4), atbash (2) and scrambled letters (2). One writer announces his own key change in cipher: on 16 May 1900 "8 D." tells his correspondent that he will now "skip three letters instead of one", and gives *je t'aime* as "Mh X'dlph".
 
 The notices are love letters, arrangements to meet, and quarrels. All transcriptions, keys, readings, English translations and code are in the data file.
 
@@ -57,8 +57,8 @@ The writers were private people. No attempt was made to identify them.
 
 **Scores.**
 
-- *By sense:* the share of the notice's content recovered, as judged in reading. This is the figure in the `pct` column, and the one behind the count of 127.
-- *By word count:* `check.py` splits each transcription into words, applies the stated key to each, and counts a word as accounted for if the result, or the word as printed, appears in the reading. Plain words left out of a shortened reading count if they are ordinary French (a list from the same newspaper is supplied). The script reports 99 of the 127 at 90% or more, and lists the ones below 80%. Misprints and abbreviations are the usual reason a word fails.
+- *By sense:* the share of the notice's content recovered, as judged in reading. This is the figure in the `pct` column, and the one behind the count of 128.
+- *By word count:* `check.py` splits each transcription into words, applies the stated key to each, and counts a word as accounted for if the result, or the word as printed, appears in the reading. Plain words left out of a shortened reading count if they are ordinary French (a list from the same newspaper is supplied). The script reports 100 of the 128 at 90% or more, and lists the ones below 80%. Misprints and abbreviations are the usual reason a word fails.
 
 # 4. Counts
 
@@ -67,22 +67,22 @@ The writers were private people. No attempt was made to identify them.
 | Coded notices found in 1900 and read from the image | 196 |
 | Also in the Adams sweep, not counted | 6 |
 | **New coded notices** | **190** |
-| Read to 90% or more by sense | **127** |
-| … of which also 90% or more by word count | 99 |
-| Read in part (1–89%) | 52 |
+| Read to 90% or more by sense | **128** |
+| … of which also 90% or more by word count | 100 |
+| Read in part (1–89%) | 51 |
 | Not read | 11 |
 
-By month (new / read to 90%): January 9 / 9, February 11 / 6, March 17 / 13, April 12 / 8, May 22 / 16, June 20 / 15, July 14 / 8, August 21 / 12, September 24 / 12, October 11 / 8, November 12 / 8, December 17 / 12.
+By month (new / read to 90%): January 9 / 9, February 11 / 6, March 17 / 13, April 12 / 9, May 22 / 16, June 20 / 15, July 14 / 8, August 21 / 12, September 24 / 12, October 11 / 8, November 12 / 8, December 17 / 12.
 
 `check.py` recomputes every figure in this section from the table.
 
 # 5. The keys
 
-Keys of the 127 notices read to 90% or more:
+Keys of the 128 notices read to 90% or more:
 
 | Key | Notices |
 |---|---|
-| Shift back one letter (mostly in the alphabet without W), for the whole notice or some words | 45 |
+| Shift back one letter (mostly in the alphabet without W), for the whole notice or some words | 46 |
 | Whole notice written backwards ("16", "61", "P.") | 39 |
 | Each word written backwards ("Iris", "Néva", "E. A. L.", "LASS") | 17 |
 | Other fixed shifts: 2 back ("M. A. C."), 3 ("30 D." after May), 4 back without W (the "Ro / Li" writer), 6 and 7 forward without W, 1 forward | 11 |
@@ -109,10 +109,10 @@ Square brackets expand abbreviations.
 
 # 7. What is not read to 90%
 
-63 notices, most of them in a few series:
+62 notices, most of them in a few series:
 
 - **No key found:** "Triel" (CypherSolver also lists Triel notices without a reading), "Cym.", "A. 51", "J. Bleuet", "J. P. A. T.", "EDD", "21." and "22.", and the signature words of the "Gosse / Fugao" series (CypherSolver 9797, 10535).
-- **Mixed systems:** "A. B. R." on 5 September writes words in a shift of one and other words as pairs of numbers, probably from a book; "L 5" and its like mix letters and figures; "A. D. 25" is close to a shift but not a plain one.
+- **Mixed systems:** "A. B. R." on 5 September writes words in a shift of one and other words as pairs of numbers, probably from a book; "L 5" and its like mix letters and figures; "A. D. 25" is a shift of 6 forward in 26 letters with the writer's own slips, read to about 75%.
 - **Private abbreviations:** "Iris", "Don" and "Bel A." write abbreviated words backwards; the reversal is certain, many expansions are not.
 - **One or two words, or a line cut at the edge of the crop.**
 
