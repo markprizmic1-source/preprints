@@ -1,0 +1,17 @@
+COPIES
+groups with the indicator: full 114, short 77; the first 76 agree: True; group 14 = 55349, group 15 = 55349
+THE DOUBLED GROUP: with it and without it, every cut offset, order 5436729180 (frequency score; key A/B units)
+  as typed: offset 0: -199.6, 39/141; offset 1: 170.0, 93/141; offset 2: -310.6, 15/140; offset 3: -309.9, 22/140
+    code digits before / after the place, cut from the start: 8818 4344 3796 3259 5054 5131 0952 5433 9523 7730 8472 9177 7001 4331 8135 2267 0226 7084 0443 1316 3750 8616
+  group 15 left out: offset 0: 239.5, 103/140; offset 1: -306.2, 17/139; offset 2: -322.8, 18/139; offset 3: -255.4, 31/139
+    code digits before / after the place, cut from the start: 8818 4344 3796 3259 5054 5131 0952 5433 9523 7730 8472 9177 7001 4331 8135 2267 0840 4431 3163 7508 6162 1718
+FITS: search over all 10! digit orders, no plaintext; rule: margin >= 12 and >= 15 above the best of 10 shuffled texts; then 2000 random orders
+9328: units 140 (pencil count on the sheet 140), digits over 0, order 5436729180 = stated, margin 246.5, above null 422.9, key A/B 103, best random 35 (>= real 0/2000)
+9328s: units 93 (pencil count on the sheet 93), digits over 3, order 5436729180 = stated, margin 141.2, above null 254.5, key A/B 69, best random 27 (>= real 0/2000)
+short copy = units 1-93 of the full text: True
+COUNTS  P key A/B; X earlier work; N new, two or more telegrams; S new, one place, fixed by spelling; C conjecture; U open
+units read 135/140 (96.4%): key alone 103 (73.6%), with earlier work 126 (90.0%), new N 8 (5.7%), new S 1 (0.7%); {'P': 103, 'X': 23, 'N': 8, 'S': 1, 'C': 2, 'U': 3}
+words read 71/76 (93.4%); not read: [czas?] [zadan?]ie, [..]nych raport[..] [..]a
+short copy: words 49/52
+READING, unit by unit
+należy | b | . | pilną | uwagę | zwróc | ić | obecnie | na | sytuac | ę | wewnętrzn | ą | w | rosj | · | stosuj | jąc | wywiad | w | tym | kierunku | na | czas / okres? | najbliż | szy | jako | pierwsz | e | zadan?? | ie | , | nie | szcz | ę | dz | ąc | w | tym | kierunku | <9644> | ny | ch | s | um | . | niezb | ^5 | ę | d | n | jest | nad | sy | ła | nie | nie | rza | dzi | ej | jak | co | 2 | dni | wyciąg | ów | z | otrzym | any | ch | wiadomości | w | powyższ | ej | spraw | ie | . | w | raz | ie | potrzeb | y | odpowiedni | e | s | um | y | będą | asy.. (^3) | ^3 | g | now | ne | . | brak | wiadomości | i | raport | <7855> | z | prac | y | za | błot(o) | ^3 | ckie | go | . | niezb | ^5 | ę | d | ne | m | jest | otrzym | ywa | nie | conajmniej | 2 | raz | y | na | tydzień | wiadomości | z | Petersburg | a | , | kredyt | <5852> | a | b | . | w | . | bez | ogranicz | en | ia
