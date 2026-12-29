@@ -2,7 +2,7 @@
 # tier P = also makes sense in at least one independent telegram; S = known only from the telegrams read here, forced by the word; X = proposed earlier by agp1p7.
 # Plain four-figure numbers = CypherSolver kodst1920 / kodst1920b texts; ocr = OCR rows of research/audit_2026-12-13_kodst/fits.tsv (noisy); [..] = the unit; ^n = keep the first n letters of the entry before.
 unit	value	tier	used in	evidence
-0012	inicjatywy	P	9362	6660 z [..] Lloyd George'a prowadzą się rokowania
+0012	upoważnienia	P	9362	corrected in version 2 (was inicjatywy): 6428 Naczdow zezwala na wydanie [..] chorążemu; 6569 podpisu [..] dokładnie stwierdzać; 6660 z [..] Lloyd George'a prowadzą się rokowania; z [..] Anglji
 0090	nek	S	9373	werbu-[..]
 0122	yła	S	9375	która przekrocz-[..] Zbrucz
 0226	któr(y) (^4)	P	9375	6289 do [..]^4-ego; 6507 w [..]^4-ej
@@ -12,6 +12,7 @@ unit	value	tier	used in	evidence
 0896	żąda	P	9362	6421 [..]nie odrzucono; 6289 proszę [..]ć od Sowietów; 6291 [..]ć demobilizacji; 6837 za-[..]-ła wojsk; za-[..]-liśmy; replaces the key's grade C value oświadcz
 1006	rano	P	9362	6288 o godzinie 9 [..]; the printed radiogram of 22 July 1920 asks for a reply by the 25th, 3 a.m.
 1257	opuśc	S	9372	[..]iły Wilno
+1411	Krzemieniec	P	9375	new in version 2: 9376 bolszewicy zajęli [..]; 9379 w rejonie [..] rozbiliśmy brygadę = communiqué of 14 July 1920 (cavalry brigade south of Krzemieniec); 9359; doi:10.5281/zenodo.25731557 and the paper on 9358
 1469	tło	S	9375	Dzia-[..]-wicz; Dziatłowicze is in the printed July communiqué
 1574	Ogiń	S	9374	kanału [..]ski(ego)
 1599	ił	P	9372 9375	6727 nastąp-[..]-o; zgodz-[..]-a, zgodz-[..]-y
@@ -22,6 +23,7 @@ unit	value	tier	used in	evidence
 1940	Rozwa (^5)	P	9362	ocr9275 generała [..]^5-dow-ski; 6560
 1977	Dubn(o)	P	9373 9375	9250 (audit no.) rz. [..]a; 6793 Pod-[..]; Reuter, 18 July: Dubno retaken
 1999	trze (^4)	S	9362	25 lipca [..]-cia rano
+2049	bezpośrednio	P	9362	new in version 2: 7036, 7030 jadę [..] przez Berlin; 6584 telegram wysłany [..] do Gdańska; 9363 oficerami łącznikowymi [..] przy marszałku Fochu
 2090	yli (^3)	P	9372	6417 bolszewicy złoż-[..]^3 protest; wkrocz-[..]^3
 2435	os	S	9362	szef-[..]-two sztabu armji
 2453	odpar	P	9372 9373	zosta-ły/zosta-ną [..]te
@@ -30,12 +32,15 @@ unit	value	tier	used in	evidence
 2695	razem	S	9372	[..] z bolszewikami (or wraz)
 2978	ataki	P	9375	ocr9359 na Polesiu [..] bolszewików odparto; ocr9254
 3082	werb	P	9373	6259 wstrzym.. [..]-u-n-k do oddziałów; 6577 akcja [..]un..
+3184	iliśmy	P	9375	new in version 2: 44153 pod Lidą roz..[..] 3-go armję bolszewicką; odrzuc-[..]
 3216	kana	P	9374	6586 Uhrynowicz - [..]ł Dniepr-Bug
 3224	przeważając	P	9375	6294 [..]e siły armji bolszewickiej; ocr9359, 9401
 3308	dzia	P	9375	7162 [..]-ła; 6423 od nich: [..]ł 30 ..
 3490	interwen	P	9372	6410 o [..]c-ji przez sztab generała Nolleta; 6289; ocr9272 prosi o [..]c
 3929	ły	P	9372	6425 zaję-[..]; 6360 zosta-[..] wymienione; 6295
 4069	łu	P	9374	6402, 6404 materja-[..]; kana-[..]
+4162	naród	P	9374	new in version 2: 36956 [..] wierzy, że chwila ..; rząd i [..] w oczekiwaniu odpowiedzi. "naczdow" would fit here too, but not in 36956
+4213	moj(ej)	P	9362	new in version 2: 9268 bez [..] wiedzy; do [..] dyspozycji
 4227	cję, cje	P	9372	7164 3826+[..] (instrukcje?) będą wysłane; 6667
 4462	kiem	P	9362	6307 skut-[..] umowy; 6439 związ-[..]
 4655	Nowogródek	P	9374	6755 [..]^8-u; ocr9383 linja frontu od północy: [..]^8 (Nowogród on the Narew, 3 Aug)
@@ -45,6 +50,7 @@ unit	value	tier	used in	evidence
 5379	strat(a)	P	9375	same place in 6809; ocr9377
 5685	Stochód	P	9362	6586 wzdłuż Styru do .., [..]em do Uhrynicz; ocr9383
 5696	rozpocz	P	9375	6507 [..]ęte rokowania
+5716	ej	P	9373 9375	corrected in version 2 (key, grade B: e): r-[..]-onie; 6324 według zawart-[..] umowy; 6400 armji ukraiń-[..]
 5773	przepraw	S	9375	[..]ili się przez Niemen
 5906	napor	P	9375	ocr9359 pod [..]em przeważających sił
 5969	skuteczn	P	9374	6438 [..]a akcja zaczepna Krymu; 6805 protest będzie [..]y
@@ -53,12 +59,14 @@ unit	value	tier	used in	evidence
 6184	linja	X	9373	agp1p7, CypherSolver PR 3597
 6479	rzeki	P	9373	ocr9393 wzdłuż [..] Auty i Berezyny; ocr9394 linji [..]; 9385
 6591	miast(o)	P	9372	6256 w obronie ..go [..]a cofnęli się z Wilna; 6291 bez [..]a, Grodno; 6480 [..]a (Danzig); ocr9285 na terytorjum ..ego [..]a
+6638	Kuźnic(a)	P	9375	new in version 2: 9381 zajęli Sokółkę, [..], ..; communiqué of 25 July 1920: the enemy took Kuźnica; 9315 zajęliśmy [..]
 6952	fakt	P	9372	6420 tego [..]u że bolszewicy sami pierwsi; 6295 [..] że Rosja sowiecka powołała
 6976	stronnictw	S	9375	wszystkie [..]a .. z P.P.S. zgodziły się
 7147	Pomia (^5)	P	9362	6849, 6754, ocr9241 generał [..]^5-n-kow-ski
 7358	ski(emu)	P	9362	6308 Żeligow-[..]
 7438	utworz	P	9375	6293 żądamy [..]enia; [..]enie rządu koalicyjnego
 7495	odrzuc	P	9375	6414 Hempel [..].. propozycję; 6421 żądanie [..]ono; [..]joną za linję
+7543	wstrzymać	P	9362	new in version 2: 9419 poleca się niezwłocznie [..] wydawanie wiz; 36982 akcja nieprzyjaciela [..]^8-na (wstrzymana)
 7807	Anglj(i)	P	9362	ocr9278 z [..] do ..; 6502; z inicjatywy [..]
 7814	^9	P	9374	length sign, from an earlier paper (doi:10.5281/zenodo.25707728)
 7907	ili	P	9375	6800 generała Sch-[..]-n-g-a (Schilling)
@@ -68,6 +76,7 @@ unit	value	tier	used in	evidence
 8607	oczekiwa(nie) (^5 oczek, ^8)	P	9374	ocr9276 [..]^5-uje instrukcji; w [..]^8-niu odpowiedzi
 8628	ka	P	9372	from an earlier paper (doi:10.5281/zenodo.25708345)
 8746	piecz	P	9372	7164 nie-bez-[..]-en-st-w-(e)m; bez-[..]-en-stwo
+8770	ły	P	9373	corrected in version 2 (key, grade B: ną): 6324 zosta-[..] wymienione; 9241 pozosta-[..]-ch; 7162 posiada-[..] możność; 6307 stara-[..] się
 8831	25	P	9362	from an earlier paper (doi:10.5281/zenodo.25707728); replaces the key's grade C value czym; the reply was asked for by the 25th
 9036	krocz	X	9372	agp1p7, CypherSolver PR 3597
 9164	nieprzyjaciel	P	9375	6498 na północy [..] zajął; ocr9273 [..] zachowuje się; ocr9405

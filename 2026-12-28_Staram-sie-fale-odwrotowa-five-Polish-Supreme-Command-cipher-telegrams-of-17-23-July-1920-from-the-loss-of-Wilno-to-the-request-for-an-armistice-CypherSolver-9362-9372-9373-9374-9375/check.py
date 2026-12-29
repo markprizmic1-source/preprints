@@ -21,8 +21,8 @@ for k in TAU:
         if j: out.append('{'+p[0]+'}')
         for x in p[1:]:
             u=''.join(t[int(d)] for d in x); r=K.get(u,{}); val=r.get('value') or ''
-            if u in AB: c,w='ab',val
-            elif u in V: c,w=('s' if V[u]['tier']=='S' else 'p'),'{'+V[u]['value']+'}'
+            if u in V: c,w=('s' if V[u]['tier']=='S' else 'p'),'{'+V[u]['value']+'}'  # values.tsv first: two key values are corrected there
+            elif u in AB: c,w='ab',val
             elif val: c,w='c',val+'?'
             else: c,w='u','<'+u+'>'
             if w.strip('{')[0]=='^' and not prev: c='u'      # a length sign on an unread entry is not read
