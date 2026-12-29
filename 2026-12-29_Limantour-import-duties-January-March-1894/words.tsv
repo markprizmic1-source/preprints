@@ -1,0 +1,37 @@
+n	word	value	status	evidence
+1	carlins	droits	exact	listed
+2	coquillage	importation	exact	listed
+3	manille	mois de Janvier	exact	listed
+4	paralipse	1,000,000	exact	listed
+5	paque	about 305,000 (firm range 260,000-340,000)	bracketed	papyrace = 250,000 < paque < paquets = 350,000; January total 1,339,290 (El Economista Mexicano, 24 Feb 1894)
+6	palet	31,000-35,000	bracketed	palestine = 30,000 < palet < palinodie = 36,000 (the list line 'papetier palestine = 130,000' is 100,000 + 30,000)
+7	marbrure	mois de Février	bracketed	maraicher = 25 Février < marbrure < marcassite = 2 Mars; parallel to manille
+8	paralipse	1,000,000	exact	listed
+9	papillaire	more than 100,000, less than papillon	bracketed	papetier = 100,000 < papillaire < papillon < papyrace = 250,000
+10	marmiton	mois de Mars	bracketed	marius = 31 Mars < marmiton < marmottage = 3 Avril
+11	paralipse	1,000,000	exact	listed
+12	papillon	more than papillaire, less than 250,000	bracketed	papyrace = 250,000
+13	paleron	20,000-30,000 (probably 29,000)	bracketed	palan = 20,000 < paleron < palestine = 30,000
+14	donc	donc	clear	
+15	cadence	déficit	bracketed	cade = défavorable < cadence < cadette = définitivement
+16	paradoxe	525,000-975,000	bracketed	parade = 500,000 < paradoxe < paralipse = 1,000,000
+17	pantheon	about 88,000 (88,000-99,000)	bracketed	pantheisme = 87,000 < pantheon < papetier = 100,000
+18	auquel	auquel	clear	
+19	faut	faut	clear	
+20	alacher	ajouter	exact	listed (raw list 'almcher (alacher) = ajouter')
+21	caniche	diminution	exact	listed
+22	gemonies	[open; probably prononcée]	open	geline = promptement < gemonies < genal = proportion
+23	carlins	droits	exact	listed
+24	de	de	clear	
+25	port	port	clear	
+26	consumo	consumo	clear	
+27	consulaires	consulaires	clear	
+28	et	et	clear	
+29	pavane	2 % (between 2 % and 3 %)	bracketed	pavanade = 2 % < pavane < pavot = 3 %; stamp on import duties 2 % by the Ley del Timbre of 25 April 1893
+30	leviathan	timbre	exact	listed
+31	de	de	clear	
+32	coquillage	importation	exact	listed
+33	estime	estime	clear	
+34	leviathan	timbre	exact	listed
+35	Mars	Mars	clear	
+36	normal	normal	clear	

@@ -4,8 +4,8 @@
    *para* *encargarme*{engagarme} *del* *mando* *de* *fuerzas*{fgebas} *y* *organizar*{organisar} *encuentro*{encgentenrro} *el* *obstaculo*{obsracglo} *legal* *de* *que*{qte} *el* *estado* *se* *haya* *en* *pleno*{plero} *orden*{order} *constitucional*{contitucioral}
 
 == @P04 key=jalisco | C. Paz, Ocotlán 3 Dec 1876, sent on from Zapotlanejo on the 4th, to Gen. José Ceballos | exp. 10833 p. 51
-   words 32: exact from the key 17 (53%), with a slip mended 15, open 0; read 100%
-   Trascribo á V. el parte que me pone la autoridad politica de la Barca = "C. Coronel Paz = *ayer* *salio* *de* *zamora*{camora} *rumbo*{rumb} de *morelia*{mqrelia} *franco* *dicese*{chicese} *que* *va*{·a} *al* *encuentro*{efcueftr·} *de*{se} *escobedo*{rscobecho} *quien* *trae* *mil* *y* *tantos* *hombres*{hambres} G. Orozco" = *con* *hoy* *son*{s·n} *tres* *dias*{chias} *que* *la* *fuerza* *tiene*{tiefe} *socorros*{socorr·s} *espero*{esp·r·} *ordenes*{orchefes}
+   words 32: exact from the key 18 (56%), with a slip mended 14, open 0; read 100%
+   Trascribo á V. el parte que me pone la autoridad politica de la Barca = "C. Coronel Paz = *ayer* *salio* *de* *zamora*{camora} *rumbo*{rumb} de *morelia*{mqrelia} *franco* *dicese*{chicese} *que* *va*{·a} *al* *encuentro*{efcueftr·} *de*{se} *escobedo*{rscobecho} *quien* *trae* *mil* *y* *tantos* *hombres*{hambres} G. Orozco" = *con* *hoy* *son*{s·n} *tres* *dias*{chias} *que* *la* *fuerza* *tiene*{tiefe} *socorros* *espero*{esp·r·} *ordenes*{orchefes}
 
 == @J03 key=jalisco | Juan A. Carranza, Sayula, 3 Nov 1876, 11.05 am, to Gen. J. Ceballos | exp. 10833 p. 928
    words 12: exact from the key 11 (92%), with a slip mended 1, open 0; read 100%
@@ -18,4 +18,12 @@
 == @C16 key=ceballos | Cañedo, México, 16 June 1876, 5.25 pm, to Gen. J. Ceballos | exp. 10831 p. 1159
    words 16: exact from the key 15 (94%), with a slip mended 0, open 1; read 94%
    Llamadose Senadores aucentes para completar quorum lunes proximo. Todo *va* *bien* agradecerele no acceda á pretension *de* *casarse* *que* contra voluntad *de* *padres* tiene *en* <·?> *la* *hija* menor *de* *edad* *de* German *barba* *mi* amigo
-Counter({'ex': 71, 'sl': 28, 'op': 1}) 100
+
+== @L544 key=ceballos | Pres. S. Lerdo de Tejada, México, 8 Aug 1876, received Guadalajara 9 Aug, to Gen. J. Ceballos | exp. 11353 p. 544; office decipherment 10831 p. 1126
+   words 25: exact from the key 22 (88%), with a slip mended 3, open 0; read 100%
+   Devidamente considerado el asunto de su mensage, *sobre*{sobrer} *tepic* Pulsada dificultad *de* *eleccion* por faltar *ley* así como por prejuzgar *revolucion*{srevolucion} *del* *de* *tepic* previene conveniencia de *mover* *fuerza federal* en cuyo concepto pareció oportuno *nombrar* *jefe politico* *doctor* *n* *perez* y á la vez *alfaro* *contador* *aduana* Ya escribí *por correo* esperando *su* *opinion* *sobre*{onsobre} *mover* *fuerza federal*
+
+== @C545 key=ceballos | E. Cañedo, México, 9 July 1876, received Guadalajara 11 July, to Gen. J. Ceballos | exp. 11353 p. 545
+   words 15: exact from the key 10 (67%), with a slip mended 2, open 3; read 80%
+   *convendria*{nonvendria} *que* *en* <·?> <·?> *se* *hicieran* *manifestaciones*{manif·taciones} *populares* *en* *favor* *de* *decision* *de* <·?>
+Counter({'ex': 104, 'sl': 32, 'op': 4}) 140

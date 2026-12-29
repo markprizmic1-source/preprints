@@ -1,0 +1,4 @@
+36 words: {'exact': 12, 'bracketed': 11, 'clear': 12, 'open': 1}
+code words 24 ; read to a single value or a bounded figure: 35
+droits importation mois de Janvier 1,000,000 about 305,000 (firm range 260,000-340,000) 31,000-35,000 mois de Février 1,000,000 more than 100,000, less than papillon mois de Mars 1,000,000 more than papillaire, less than 250,000 20,000-30,000 (probably 29,000) donc déficit 525,000-975,000 about 88,000 (88,000-99,000) auquel faut ajouter diminution [open; probably prononcée] droits de port consumo consulaires et 2 % (between 2 % and 3 %) timbre de importation estime timbre Mars normal
+January fits: paque 305000 palet 34290

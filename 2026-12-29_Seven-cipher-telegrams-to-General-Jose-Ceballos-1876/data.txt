@@ -30,7 +30,7 @@ o ll t f | ayer
 h o z a b | salio
 s t | de
 j o w b f o | zamora | j for i
-f y w k | rumbo | b missing
+f y w k | rumbo | o missing (clear copy 10833 p. 732)
 > de
 w d f t z a o | morelia | d for b
 u f o v j b | franco
@@ -57,7 +57,7 @@ d y t | que
 z o | la
 u y t f i o | fuerza
 g a t u t | tiene | u for v; "no" must have stood before it, the form has only "="
-h b j b f f l h | socorros | l for b
+h b j b f f b h | socorros | the 7th sign was read l at 150 dpi; at 300 dpi it has the closed bowl of b
 t h ch l f l | espero | l for t, l for b
 b f x t u t h | ordenes | x for s, u for v
 @J03 key=jalisco | Juan A. Carranza, Sayula, 3 Nov 1876, 11.05 am, to Gen. J. Ceballos | exp. 10833 p. 928
@@ -119,3 +119,54 @@ u y t f i o | fuerza
 60 53 51 60 53 | barba
 67 65 | mi
 > amigo
+@L544 key=ceballos | Pres. S. Lerdo de Tejada, México, 8 Aug 1876, received Guadalajara 9 Aug, to Gen. J. Ceballos | exp. 11353 p. 544; office decipherment 10831 p. 1126
+> Devidamente considerado el asunto de su mensage,
+75 51 | sobre | 51 (r) is a stray group; the office decipherment leaves it as a bare letter
+109 | tepic | word code; office decipherment 10831 p. 1126
+> Pulsada dificultad
+102 | de
+13 | eleccion | word code; office decipherment
+> por faltar
+10 54 96 | ley
+> así como por prejuzgar
+4 46 | revolucion | 4 (s) is a stray group, left as a bare letter by the office; 46 = revolución also in the gloss of 11642 p. 179
+102 10 | del
+102 | de
+109 | tepic
+> previene conveniencia de
+67 50 93 54 51 | mover
+97 104 | fuerza federal | two groups; the office writes "fuerza federal" without figures over it, so the split 97 = fuerza, 104 = federal is inferred
+> en cuyo concepto pareció oportuno
+73 50 67 60 51 53 51 | nombrar
+86 | jefe politico | word code; office decipherment
+81 50 70 90 50 51 | doctor
+73 | n | initial (Nicolás)
+89 54 51 54 100 | perez
+> y á la vez
+53 10 64 53 51 50 | alfaro
+70 50 73 90 53 81 50 51 | contador
+53 81 38 53 73 53 | aduana
+> Ya escribí
+92 88 | por correo | two groups; the office writes "por correo" without figures over it, so the split is inferred
+> esperando
+4 38 | su
+50 89 65 73 65 50 73 | opinion
+50 73 75 | sobre | 50 73 (on) repeats the end of "opinión"; the office leaves it as letters
+67 50 93 54 51 | mover
+97 104 | fuerza federal
+@C545 key=ceballos | E. Cañedo, México, 9 July 1876, received Guadalajara 11 July, to Gen. J. Ceballos | exp. 11353 p. 545
+73 50 73 93 54 73 81 51 65 53 | convendria | 73 (n) written for 70 (c) in the first group
+23 | que
+22 | en
+76 | ? | word code; probably "ese"
+8 | ? | word code; probably "Estado"
+4 54 | se
+52 65 70 65 54 51 53 73 | hicieran
+67 53 73 65 64 524 90 53 70 65 50 73 54 4 | manifestaciones | the form has 524 with no dot for 54 4 (es)
+89 50 89 38 10 53 51 54 4 | populares
+22 | en
+66 53 93 50 51 | favor
+102 | de
+81 54 70 65 4 65 50 73 | decision
+102 | de
+29 | ? | word code; probably "Senado" (Senate decree on Jalisco, 7-8 July 1876)
