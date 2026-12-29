@@ -1,0 +1,29 @@
+no	date	signature	coded	read	%	exact from scan	words resting on a repair
+1	1901-07-04	61.	4	4	100	4	
+2	1901-07-06	H.	5	5	100	5	
+3	1901-07-09	Hugh. 20.	24	22	92	19	chose ma nai
+4	1901-07-26	O. O. O.	24	24	100	21	fete bienaimee baisers
+5	1901-07-28	Numide.	11	11	100	10	bouche
+6	1901-08-02	27. 28.	8	8	100	8	
+7	1901-08-04	H.	10	9	90	8	am
+8	1901-08-15	M. 27.	2	2	100	2	
+9	1901-08-24	A. C. X. Z.	8	8	100	8	
+10	1901-08-30	L. O. 64.	7	7	100	5	post restant
+11	1901-09-18	Jean.	9	9	100	7	rassurez attache
+12	1901-09-22	Z. V. 52.	22	21	95	14	irai serai ou gue tu ecrire bai
+13	1901-10-26	Rino.	96	95	99	75	souffre toi comme et toucher sur corps quitter embrasser une cache quon pleurais louise nous jamais tembrasse longuement comme pense
+14	1901-11-02	D. 11.	33	33	100	26	poulette aller serai j preciserai taime femme
+15	1901-11-02	A. L. (26 ?), signed B.	78	74	95	60	repond dim dern quoique est pr de troubler conjugal rappelle vs car ai vs
+16	1901-11-02	Rino.	57	56	98	45	vais fou viendras souvent cle serai partir viens mardi je pense
+17	1901-11-03	Rino.	9	9	100	7	rez chaussee
+18	1901-11-10	Nid.	9	9	100	8	triste
+19	1901-11-10	Nice.	3	3	100	3	
+20	1901-11-17	T. 4. L.	17	17	100	16	extension
+21	1901-11-29	T. 4. L.	15	15	100	10	pays des souvenirs envoie bais
+22	1901-12-14	A. R. L.	35	34	97	21	excusez je vous compagnie nos seances ne rien linstant epoque plaisir chanter compagnie
+23	1901-12-22	Nice.	5	5	100	4	envie
+24	1901-12-27	A. R. L.	64	62	97	52	ta bon violettes le pourrais me tu voulais nest pas
+25	1901-12-27	Nice.	6	6	100	4	pars fumer
+26	1901-12-30	(A.) R. L.	86	83	97	64	partirai av fois ton ma pas lan de bons baisers heureux si inst tenvoie baisers quoique un peu triste
+27	1901-12-31	(A. R.) L.	53	53	100	50	ten bras attendrai
+notices 27; at 90% or more 27; coded words 700; read 684 (97.7%); exact from the uncorrected scan text 556 (79.4% of all); resting on a repair 128
