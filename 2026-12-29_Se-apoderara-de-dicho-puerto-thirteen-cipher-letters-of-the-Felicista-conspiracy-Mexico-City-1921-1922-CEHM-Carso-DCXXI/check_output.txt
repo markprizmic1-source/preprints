@@ -1,0 +1,17 @@
+417 runs decoded; 417 agree with readings.tsv
+shelfmark	runs	read	emended	hole	share_read_or_emended
+DCXXI.3.263.1	25	24	1	0	1.000
+DCXXI.3.278.1	30	25	5	0	1.000
+DCXXI.3.298.1	7	7	0	0	1.000
+DCXXI.3.307.2	10	8	1	1	0.900
+DCXXI.1.117.2	31	29	2	0	1.000
+DCXXI.4.360.2	33	31	2	0	1.000
+DCXXI.4.376.2	41	39	2	0	1.000
+DCXXI.3.256.2	16	15	1	0	1.000
+DCXXI.4.420.2	18	16	2	0	1.000
+DCXXI.5.431.2	52	48	4	0	1.000
+DCXXI.5.439.2	20	18	2	0	1.000
+DCXXI.5.470.2	61	48	13	0	1.000
+DCXXI.5.481.1	73	65	8	0	1.000
+TOTAL	417	373	43	1	0.998  words in readings: 965
+Mina key on 376 runs: score -4.709; 1000 shuffled keys: best -7.087, mean -7.985; 0 reach it
