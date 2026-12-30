@@ -1,0 +1,73 @@
+no	date	signature	coded	read	%	exact	not exact
+1	1901-01-10	8. M. E.	4	4	100	4	
+2	1901-01-22	8. M. E.	1	1	100	0	ebjt > dais = bais
+3	1901-01-23	8. M. E.	1	1	100	1	
+4	1901-01-31	8. M. E.	2	2	100	2	
+5	1901-02-03	8. M. E.	1	1	100	1	
+6	1901-02-07	8. M. E.	4	4	100	4	
+7	1901-02-28	8. M. E.	4	4	100	4	
+8	1901-03-21	8. M. E.	1	1	100	1	
+9	1901-04-14	8. M. E.	1	1	100	1	
+10	1901-04-26	8 ME.	1	1	100	1	
+11	1901-04-29	8. M. E.	2	2	100	2	
+12	1901-05-09	8. M. E.	4	4	100	4	
+13	1901-05-18	8. M. E.	6	6	100	5	ukxth > fruis = fruit
+14	1901-05-21	8. M. E.	1	1	100	0	tbhf > sage = rage
+15	1901-06-04	Nice.	2	2	100	2	
+16	1901-07-06	Nice.	4	4	100	4	
+17	1901-07-18	Nice.	1	1	100	1	
+18	1901-07-24	Nice.	1	1	100	1	
+19	1901-08-10	Nice.	2	2	100	2	
+20	1901-08-12	Nice.	2	2	100	2	
+21	1901-08-13	Nice.	4	4	100	4	
+22	1901-09-22	Nice.	4	4	100	4	
+23	1901-09-24	Nice.	2	2	100	2	
+24	1901-09-29	Nice.	1	1	100	1	
+25	1901-10-07	Nice.	1	1	100	1	
+26	1901-11-07	Nice.	4	4	100	4	
+27	1901-11-21	Nice.	4	4	100	4	
+28	1901-11-29	Nice.	2	2	100	2	
+29	1901-12-01	Nice.	1	1	100	1	
+30	1901-12-14	Nice.	1	1	100	1	
+31	1901-12-24	Nice.	3	3	100	2	gkpkjvuetxgt > reurcsthinie = neurasthenie
+32	1901-12-25	Nice.	1	1	100	1	
+33	1901-12-26	Nice.	9	9	100	9	
+34	1901-12-26	Nice.	3	3	100	3	
+35	1901-12-28	Nice.	4	4	100	3	tx5 > ur = dur
+36	1901-12-31	Nice.	8	8	100	7	pqrn > lpon = lyon
+37	1902-01-03	Nice.	1	1	100	1	
+38	1902-01-07	Nice.	1	1	100	1	
+39	1902-02-01	Nice.	2	2	100	1	fnkqy > voild = voile
+40	1902-03-07	Nice.	5	5	100	5	
+41	1902-03-09	Nice.	2	2	100	2	
+42	1902-03-26	Nice.	6	6	100	5	Eekp > nicc = nice
+43	1902-03-28	B. R. G.	16	16	100	14	guukcndkch > faiblaisse = faiblesse; ypcvupk > instanv = instant
+44	1902-03-28	Nice.	1	1	100	1	
+45	1902-04-02	Nice.	1	1	100	1	
+46	1902-05-01	Nice.	2	2	100	2	
+47	1902-05-09	Nice.	3	3	100	3	
+48	1902-05-24	Nice.	4	4	100	4	
+49	1902-07-26	Nice.	6	6	100	6	
+50	1902-07-30	Nice.	1	1	100	1	
+51	1902-08-03	Nice.	2	2	100	1	eqbsu > dpart = depart
+52	1902-08-08	Nice.	3	3	100	2	Ftvpgt > rentrd = rentre
+53	1902-08-18	M. E.	2	2	100	2	
+54	1902-08-19	M. E.	1	1	100	1	
+55	1902-09-04	M. E.	2	2	100	2	
+56	1902-10-05	M. E.	3	3	100	2	sjfo > rien = bien
+57	1902-10-19	Nice.	2	2	100	1	h' > g = l
+58	1902-10-23	Nice.	2	2	100	2	
+59	1902-10-26	Nice.	1	1	100	1	
+60	1902-11-16	Nice.	1	1	100	1	
+61	1902-11-18	Nice.	1	1	100	1	
+62	1902-11-25	Nice.	1	1	100	1	
+63	1902-12-09	Nice.	2	2	100	1	zjfot > yiens = viens
+64	1901-09-29	Jean.	13	13	100	13	
+65	1901-10-13	Jean.	6	6	100	6	
+66	1901-10-22	Jean.	9	5	56	5	gretet not read; etid not read; goi not read; racte not read
+67	1901-10-27	Jean.	2	2	100	2	
+68	1901-11-03	Jean.	2	2	100	2	
+69	1901-11-26	Jean.	8	8	100	6	anrgahc > chagrna = chagrin; lenuón > nounel = nouvel
+70	1901-12-03	Jean.	8	8	100	8	
+70 notices, 219 coded words, 215 read (98.2%), 198 exact as printed (90.4%), 17 read as misprints, 4 not read; 69 notices at 90% or more
+words by key: {'A': 121, 'B': 31, 'C': 19, 'R': 48}
