@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 1"
+date: "1 January 2027 · working paper, version 2"
 ---
 
 # Summary
@@ -19,7 +19,11 @@ Five cipher telegrams sent by the Polish Supreme Command (Naczelne Dowództwo WP
 
 Of 320 code units, 226 (70.6%) have a value of grade A or B in the published key. With supported values added, 289 (90.3%) are read; eleven more are conjectures, marked as such and not counted; twenty are open. Two texts are read to 90% or more (9325: 91.4%, 9326: 95.7%); the other three stop at 88.2–89.9%.
 
-**Status.** These are not first decipherments of the code, and CypherSolver has carried rough machine look-ups of these pages, from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst`). As far as checked (CypherSolver files, issues and pull requests to commit 86d997c; Zenodo; the AI Decipherment Register; web searches; 28 December 2026), no full reading has been published. The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III (1964), and *Bitwa warszawska. Dokumenty operacyjne* (1995–96) have **not** been searched, nor have the communiqués of 14–19 August. A clear text of the circular 9325 in particular may exist there, so no priority is claimed for it.
+**Changes in version 2.** Code unit 0218 is a sign, "drop the last letter of the entry before it" (shown in 10.5281/zenodo.25752907): *przekracza* in 6414 and in 9332 is *przekraczan-* (2277) without its last letter, not two word parts. Text and counts do not change. The readings by George Lasry are credited.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9325: /m/1790; 9326: /m/1791; 9331: /m/1797; 9332: /m/1799; 9333: /m/1800. 
+
+**Status.** These are not first decipherments of the code, and CypherSolver has carried rough machine look-ups of these pages, from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst`). As far as checked (CypherSolver files, issues and pull requests to commit 86d997c; Zenodo; the AI Decipherment Register; web searches; 28 December 2026), no full reading was found. The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III (1964), and *Bitwa warszawska. Dokumenty operacyjne* (1995–96) have **not** been searched, nor have the communiqués of 14–19 August. A clear text of the circular 9325 in particular may exist there, so no priority is claimed for it.
 
 # The documents
 
@@ -60,7 +64,7 @@ All five pass, and all five orders are those of CypherSolver's audit of 13 Decem
 | 9333 | 89 | 63 | 9 | 1 | 6 | 0 | **79** | **88.8** | 4 | 6 | 93.3 |
 | All | 320 | 226 | 23 | 7 | 25 | 8 | **289** | **90.3** | 11 | 20 | 93.8 |
 
-**New values.** All are in `values.py` with their evidence. The main ones: 3339 *dotychczas* ("[3339] nie przyjechał", 6496; "[3339]owe stanowisko", 6357); 2209 *sierpnia* (always after a day number, and only in telegrams of August 1920); 0148 *rzeka* ("[0148] Berezyna", 6755); 9977 *powod-* ("z tego [9977]u", 6259); 8626 *wyjech-* ("czy [8626]a z Rygi do Moskwy", 6744); 6291 *rozbit-* ("[6291]ków bolszewickich", 6564); 5386 *artyler-*; 4965 *-owane*; 9501 *Niemc-*; 1008 *ruch* ("zdatnych do [1008]u", 6360); 7123 *sposób*; 3163 *wywiad* ("[3163] bolszewicki oraz stosunki litewsko-bolszewickie", 6682); and the pair 2277 0218 *przekracza*, from 6414, "jako [2277 0218]jącą kompetencję".
+**New values.** All are in `values.py` with their evidence. The main ones: 3339 *dotychczas* ("[3339] nie przyjechał", 6496; "[3339]owe stanowisko", 6357); 2209 *sierpnia* (always after a day number, and only in telegrams of August 1920); 0148 *rzeka* ("[0148] Berezyna", 6755); 9977 *powod-* ("z tego [9977]u", 6259); 8626 *wyjech-* ("czy [8626]a z Rygi do Moskwy", 6744); 6291 *rozbit-* ("[6291]ków bolszewickich", 6564); 5386 *artyler-*; 4965 *-owane*; 9501 *Niemc-*; 1008 *ruch* ("zdatnych do [1008]u", 6360); 7123 *sposób*; 3163 *wywiad* ("[3163] bolszewicki oraz stosunki litewsko-bolszewickie", 6682); and 2277 *przekraczan-* with the sign 0218, which drops its last letter: *przekracza*, from 6414, "jako [2277 0218]jącą kompetencję".
 
 **Two proposed corrections to the published key.** Unit 5716 is given as *e*; *ej* fits better ("r-[5716]-onie", 6308; "według zawart[5716] umowy", 6324; "w chwili obecn[5716]", 6405). Unit 9586 is given as *t*; *lot* gives "major pi[lot] Fauntleroy" (6395) and here "ruch [lot]niczy", but two other places, where *o* and *s* follow, are not explained by it. Both units are counted under *Key* above.
 

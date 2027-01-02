@@ -1,5 +1,7 @@
 # Data for: five Polish Supreme Command cipher telegrams of 17-23 July 1920 (Kod St I), CypherSolver audit nos. 9362, 9372, 9373, 9374, 9375
 
+Version 3, 1 January 2027: see "Change in version 3" in paper.md. The notes below are those of the version before.
+
 Mark Vladimir Prizmic, 29 December 2026 (working paper v2; v1: 28 December 2026). CC BY 4.0.
 
 | File | Content |

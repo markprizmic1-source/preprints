@@ -83,7 +83,7 @@ unit	value	tier	evidence
 4144	pobor	N	37524 "w wieku []-owym"; 6375 "[]-y"; 6389 "wstrzymanie wypłaty []-ów"; 9377 "[]-y lipcowe". Version 1 guessed kredyt
 3024	pociąg	C	add-on; 9385* "[] pancerny"
 6665	b	C	add-on; 6417 licz-[]-
-3115	Kamieniec (Podolski)	C	9359 with Podwołoczyska and Krzemieniec; communique 13 Jul names Kamieniec Podolski (and Satanów); 6736 visa for a Czecho-Slovak to []; 6294 Nov 1920 cavalry threatens []. But 0438 is already Kamieniec, so not counted
+3115	Kamieniec (Podolski)	C	9359 with Podwołoczyska and Krzemieniec; communique 13 Jul names Kamieniec Podolski (and Satanów); 6736 visa for a Czecho-Slovak to []; 6294 Nov 1920 cavalry threatens []. Not counted (version 2 objected that 0438 is already Kamieniec; 0438 is Mohylow)
 0267	ia	X	Prizmic 2026, doi:10.5281/zenodo.25708345 / 25707728 data
 2215	ch	X	Prizmic 2026, doi:10.5281/zenodo.25708345 / 25707728 data
 3122	·	X	Prizmic 2026, doi:10.5281/zenodo.25708345 / 25707728 data

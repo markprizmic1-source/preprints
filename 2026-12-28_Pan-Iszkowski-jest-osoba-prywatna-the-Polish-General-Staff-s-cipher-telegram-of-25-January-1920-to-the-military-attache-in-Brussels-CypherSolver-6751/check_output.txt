@@ -12,7 +12,7 @@ new 2129 = an adjective ending of the name | published: none - | context
 new 8819 = one digit, 9 or 8 | published: none C | conjecture
 new 3442 = świadcz- (seven letters used) | published: none - | conjecture
 new 6105 = panu | published: none C | conjecture
-new 7901 = 20 | published: none - | conjecture
+new 7901 = 19 | published: none - | conjecture
    7877 in 6400 : ch i <0897> <6716> <5592> [7877] ^4 ) <1317> <2867>
    7877 in 7009 : a s mi r now [7877] się rozkaz u ny
    9706 in 6397 : jak o <7865> ^4 a [9706] a a <9664> według

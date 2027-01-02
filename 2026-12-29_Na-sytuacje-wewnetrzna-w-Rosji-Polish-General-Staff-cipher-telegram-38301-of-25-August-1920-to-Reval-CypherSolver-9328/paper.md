@@ -1,7 +1,7 @@
 ---
 title: '"Na sytuację wewnętrzną w Rosji": the Polish General Staff orders its officer in Reval to watch the inside of Russia, cipher telegram 38301 of 25 August 1920 (Kod St I; CAW-WBH I.301.8.640, part 6)'
 author: 'Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029)'
-date: 'Working paper v1, 29 December 2026'
+date: "1 January 2027 · working paper, version 2"
 geometry: margin=2.3cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -21,7 +21,11 @@ Of 140 code units, **135 are read (96.4%)**: 73.6% from the published key's grad
 
 The telegram could not be read at its beginning before, because one group is typed twice. Another telegram of the same office says which one to leave out, and the clerk's pencilled count on both sheets confirms it.
 
-**Status.** This is not a first decipherment: the code was broken by others. As far as checked, no reading of this telegram has been published (CypherSolver at commit `7b7478d52`, its issues and pull requests; six contributors' repositories; Zenodo; the AI Decipherment Register; GitHub-wide code search for the opening groups; web searches; 29 December 2026). CypherSolver has its opening groups in lists of open sheets (number 9328 in an older list). This paper gives the first published text, as far as checked. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III; *Bitwa warszawska 1920. Dokumenty operacyjne*; the Piłsudski Institute's fonds 701; the papers of the Reval post in the Archiwum Akt Nowych.
+**Change in version 2.** The reading by George Lasry is credited. Texts, values and counts are unchanged.
+
+**A reading by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has a modern reading of this telegram, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. His lists do not date the reading, so **which came first is not known**: 9328: /m/1819, /m/1820. 
+
+**Status.** This is not a first decipherment: the code was broken by others. As far as checked, no reading of this telegram was found (CypherSolver at commit `7b7478d52`, its issues and pull requests; six contributors' repositories; Zenodo; the AI Decipherment Register; GitHub-wide code search for the opening groups; web searches; 29 December 2026). CypherSolver has its opening groups in lists of open sheets (number 9328 in an older list). This paper gives the text. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III; *Bitwa warszawska 1920. Dokumenty operacyjne*; the Piłsudski Institute's fonds 701; the papers of the Reval post in the Archiwum Akt Nowych.
 
 # The sheets
 

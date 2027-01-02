@@ -4,7 +4,7 @@
 # Key values of grade C that fit here are counted in a separate column by check.py. Values from the author's papers on 6743, 6751 and 6832-6839 are listed at the end (tier E).
 unit	value	tier	used in	evidence
 0116	uszyc	P	9276	Nowa Uszyca; 6294 Stara Uszyca; 6838 w rejonie nowej Uszycy
-0218	nia	conj	9278	after 6306; the value is tied to 6306 and not settled
+0218	(drop the last letter)	conj	9278	corrected 1 Jan 2027 (before: nia): "zapewnia-[] się"; see 10.5281/zenodo.25752907
 0375	konferencja	S	9276	three places, 6514 in Budapest
 0896	żąda	P	9279	key.tsv C "oświadcz" is wrong: nie-po-żąda-ne; 6289 żąda-ć od sowietów; 6837 za-żąda-ła wojsk; 6291 żąda-ć demobilizacji
 1194	noc	S	9278	o godzinie .. w noc-y

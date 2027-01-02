@@ -1,12 +1,16 @@
 ---
 title: "„Natychmiast … pod Równo”: a Polish Supreme Command cipher telegram to the Second Army, 4 July 1920, signed by Colonel Stachiewicz — partial reading (Kod St I, 7261/III; CAW-WBH I.301.8.640, part 4, p. 81; CypherSolver 7061)"
 author: "Mark Vladimir Prizmic (Independent Researcher, Anaheim, CA; ORCID 0009-0005-7729-3029)"
-date: "Working paper, version 1, 28 December 2026"
+date: "1 January 2027 · working paper, version 2"
 ---
 
 ## Abstract
 
-CypherSolver catalogue no. 7061 is a four-figure Hughes telegram of 4 July 1920, dispatch 7261/III (Cipher Bureau register 27775/II), to the command of the Polish Second Army at Równe (Równo). It is kept in the Central Military Archive, Warsaw (CAW-WBH), I.301.8.640, part 4, p. 81, during the battle of Równe against Budyonny's First Cavalry Army. It is in the staff code Kod St I. A search of all 3,628,800 digit orders against the published frame counts gives one order, 0632741859, with a margin of 16.2 over the next order and 22.9 over the best of ten shuffled controls; the order is not among the published sheets. With Craig Vander Galien's published key, 9 of 13 words are read (69.2%); with the signature completed from the name, 10 (76.9%); with two conjectured stems, 12 (92.3%). The text reads: *“Natychmiast ⟨…⟩ pod Równo, celem [przesła]nia jej [walcząc]ym oddziałom. Naczdow/3 Sta[chi]ewicz, pułkownik.”* — “Immediately ⟨…⟩ to Równe, in order to [send] it to its [fighting] units. Supreme Command, Department III, Colonel Stachiewicz.” The signatory is Col. Julian Stachiewicz, head of the Operations Department (Oddział III) of the Supreme Command. One word, the object or verb after *natychmiast*, is not read. As far as checked, no reading of this telegram has been published.
+CypherSolver catalogue no. 7061 is a four-figure Hughes telegram of 4 July 1920, dispatch 7261/III (Cipher Bureau register 27775/II), to the command of the Polish Second Army at Równe (Równo). It is kept in the Central Military Archive, Warsaw (CAW-WBH), I.301.8.640, part 4, p. 81, during the battle of Równe against Budyonny's First Cavalry Army. It is in the staff code Kod St I. A search of all 3,628,800 digit orders against the published frame counts gives one order, 0632741859, with a margin of 16.2 over the next order and 22.9 over the best of ten shuffled controls; the order is not among the published sheets. With Craig Vander Galien's published key, 9 of 13 words are read (69.2%); with the signature completed from the name, 10 (76.9%); with two conjectured stems, 12 (92.3%). The text reads: *“Natychmiast ⟨…⟩ pod Równo, celem [przesła]nia jej [walcząc]ym oddziałom. Naczdow/3 Sta[chi]ewicz, pułkownik.”* — “Immediately ⟨…⟩ to Równe, in order to [send] it to its [fighting] units. Supreme Command, Department III, Colonel Stachiewicz.” The signatory is Col. Julian Stachiewicz, head of the Operations Department (Oddział III) of the Supreme Command. One word, the object or verb after *natychmiast*, is not read. As far as checked, no reading of this telegram was found.
+
+**Change in version 2.** The reading by George Lasry is credited. Texts, values and counts are unchanged.
+
+**A reading by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has a modern reading of this telegram, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. His lists do not date the reading, so **which came first is not known**: 7061 (/m/1660 or /m/1662). 
 
 ## 1. The document
 

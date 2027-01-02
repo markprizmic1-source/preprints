@@ -1,5 +1,7 @@
 # Data for: CypherSolver 7061 (7261/III (register 27775/II), Supreme Command to the Second Army, Równe, 4 July 1920; CAW-WBH I.301.8.640, part 4, PDF p. 81)
 
+Version 2, 1 January 2027: see "Change in version 2" in paper.md. The notes below are those of the version before.
+
 Mark Vladimir Prizmic, working paper v1, 28 December 2026. CC BY 4.0. Partial reading.
 
 - `transcription_7061.txt`: indicator and groups as read from the scan.

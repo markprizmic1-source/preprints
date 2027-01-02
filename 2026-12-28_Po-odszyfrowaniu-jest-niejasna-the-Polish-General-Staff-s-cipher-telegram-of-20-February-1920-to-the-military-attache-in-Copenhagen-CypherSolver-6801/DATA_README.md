@@ -1,5 +1,7 @@
 # Data for: CypherSolver 6801 (Ew/6 Nr 7676/II, Warsaw to the military attaché in Copenhagen, 20 February 1920; CAW-WBH I.301.8.652, part 2, PDF p. 42)
 
+Version 2, 1 January 2027: see "Change in version 2" in paper.md. The notes below are those of the version before.
+
 Mark Vladimir Prizmic, working paper v1, 28 December 2026. CC BY 4.0. Partial reading.
 
 - `transcription_6801.txt`: indicator and groups as read from the scan.

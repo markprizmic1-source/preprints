@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 2 (29 December 2026)"
+date: "1 January 2027 · working paper, version 3"
 ---
 
 # Summary
@@ -21,7 +21,11 @@ Taking the fullest copy of each, 605 of 646 code units are read (93.7%); 438 (67
 
 **Version 2** (29 December 2026) corrects one conjecture. Unit 6200 is *należy*, not *ane*: 9263 has "długie depesze szyfrow(ać) należy", long telegrams should be enciphered. The sense is the same; the unit now counts as read. The evidence is in `values.tsv`.
 
-**Status.** These are not first decipherments. The key is the work of others, and CypherSolver has shown rough machine lookups of OCR groups from these pages since 13 December 2026 (`research/audit_2026-12-13_kodst`). As far as checked, this paper gives the first full published texts. The check covered CypherSolver (files, issues, pull requests), Zenodo, the AI Decipherment Register, several solvers' repositories and web searches. It did **not** cover the printed collection *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. II (1961), nor the war communiqués of 10–16 February 1920; either may contain related or identical text.
+**Change in version 3.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9263: /m/2197; 9265: /m/2206, /m/2207; 9267: /m/2210, /m/2211; 9268: /m/2215; 9269: /m/2216. 
+
+**Status.** These are not first decipherments. The key is the work of others, and CypherSolver has shown rough machine lookups of OCR groups from these pages since 13 December 2026 (`research/audit_2026-12-13_kodst`). This paper gives the full texts. The check covered CypherSolver (files, issues, pull requests), Zenodo, the AI Decipherment Register, several solvers' repositories and web searches. It did **not** cover the printed collection *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. II (1961), nor the war communiqués of 10–16 February 1920; either may contain related or identical text.
 
 # The sheets
 

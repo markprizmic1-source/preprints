@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 1"
+date: "1 January 2027 · working paper, version 2"
 ---
 
 # Summary
@@ -18,7 +18,11 @@ Eleven outgoing cipher telegrams of the Polish General Staff, sent between 25 Au
 
 Of 959 code units, 680 (70.9%) have a value of grade A or B in the published key. With values published earlier, 875 (91.2%) are read, and with the new values 887 (92.5%); six are conjectures and 66 are open. Every telegram is read to 90.9% or more of its units. By whole words, 436 of 505 (86.3%) are read; only 9317 and 9355 reach 90% by words (the others: 82.0-88.9%).
 
-**Status.** These are not first decipherments of the code. As far as checked, no reading of these telegrams has been published. The check covered CypherSolver's files, issues and pull requests to commit 3c84d992; a GitHub-wide code search for the opening groups; the clones of D. Oranchak, cipher-lab, KubaFracek, OrjanLax345 and y22t19053; Zenodo; the AI Decipherment Register; and web searches, on 28 December 2026. CypherSolver lists the sheets as held, with their groups but no reading (`research/hunt_2026-12-22/wbh_b/held.json`; `research/sweep_2026-12-12_stafflate` and `_warsawcopies`). The war reports cover the same events as the General Staff's daily press communiqués of those days, which were printed in the newspapers and in the 1920 collection of communiqués; the communiqués were not compared word by word. The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III (1964), and *Bitwa warszawska. Dokumenty operacyjne* (1995-96) have **not** been searched, so no priority is claimed.
+**Changes in version 2.** Code unit 0218 is a sign, "drop the last letter of the entry before it" (shown in 10.5281/zenodo.25752907), not *przekracza*. In 9322 it follows *wyszkolenie* and gives *wyszkoleni-a*. It is still not counted, so the counts do not change. The readings by George Lasry are credited.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9317: /m/1951; 9318: /m/1904; 9319: /m/1913; 9321: /m/1929; 9322: /m/1954; 9350: /m/1876; 9351: /m/1877; 9354: /m/1843; 9355: /m/1859; 9356: /m/1862; 9357: /m/1866. 
+
+**Status.** These are not first decipherments of the code. As far as checked, no reading of these telegrams was found. The check covered CypherSolver's files, issues and pull requests to commit 3c84d992; a GitHub-wide code search for the opening groups; the clones of D. Oranchak, cipher-lab, KubaFracek, OrjanLax345 and y22t19053; Zenodo; the AI Decipherment Register; and web searches, on 28 December 2026. CypherSolver lists the sheets as held, with their groups but no reading (`research/hunt_2026-12-22/wbh_b/held.json`; `research/sweep_2026-12-12_stafflate` and `_warsawcopies`). The war reports cover the same events as the General Staff's daily press communiqués of those days, which were printed in the newspapers and in the 1920 collection of communiqués; the communiqués were not compared word by word. The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III (1964), and *Bitwa warszawska. Dokumenty operacyjne* (1995-96) have **not** been searched, so no priority is claimed.
 
 # The documents
 
@@ -77,7 +81,7 @@ Some of these orders recur on other sheets of the code: 9317's order is that of 
 | 9357 | 72 | 51 | 15 | 1 | **67** | **93.1** | 0 | 5 | 29/34 | 85.3 |
 | All | 959 | 680 | 195 | 12 | **887** | **92.5** | 6 | 66 | 436/505 | 86.3 |
 
-**New values.** These are *ofensyw-* (4726), *-wiec* (1849, in Osowiec), *Zamośc-* (9049), *3000* (7190), *bataljon* (7575), *zgromadz-* (9777), *Rad-* (8771, in Radzanów) and *ś* (8851), and the key value *ły* (4468, grade C) is confirmed by further places. Their evidence is in `values.tsv`. Several place names here (Sejny 6879, Suwałki 6422, Augustów 9865, Hrubieszów 8721, Lwów 8191, Grodno 5317) were published the same day in the author's companion paper on fourteen telegrams of 7-25 September 1920 ("Litwini przekraczają ją zbrojnie"); they are counted here as published and named in `values.tsv`. That paper also corrects unit 6422 from *zupełn-* to *Suwałk-/suw-*; it gives "Suwalszczyźnie" in 9318 here, which agrees. One unit of 9322 (0218) has a published value that does not fit here and is not counted.
+**New values.** These are *ofensyw-* (4726), *-wiec* (1849, in Osowiec), *Zamośc-* (9049), *3000* (7190), *bataljon* (7575), *zgromadz-* (9777), *Rad-* (8771, in Radzanów) and *ś* (8851), and the key value *ły* (4468, grade C) is confirmed by further places. Their evidence is in `values.tsv`. Several place names here (Sejny 6879, Suwałki 6422, Augustów 9865, Hrubieszów 8721, Lwów 8191, Grodno 5317) were published the same day in the author's companion paper on fourteen telegrams of 7-25 September 1920 ("Litwini przekraczają ją zbrojnie"); they are counted here as published and named in `values.tsv`. That paper also corrects unit 6422 from *zupełn-* to *Suwałk-/suw-*; it gives "Suwalszczyźnie" in 9318 here, which agrees. One unit of 9322 (0218) is the sign that drops the last letter of the entry before it; it is not counted.
 
 # The texts
 

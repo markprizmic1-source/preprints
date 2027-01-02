@@ -1,9 +1,7 @@
 ---
 title: "\"Komendant Piłsudski będzie 26.I\": the Polish General Staff's cipher telegram of 22 January 1920 to Captain Myszkowski in Riga, calling the Latvian commander-in-chief to meet Piłsudski at Dźwińsk (Daugavpils), read with a known key (CAW-WBH I.301.8.652/1, pp. 85–86; CypherSolver catalogue 6743)"
 author: "Mark Vladimir Prizmic"
-date: |
-  ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v1, 28 December 2026
+date: "1 January 2027 · working paper, version 2"
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -31,13 +29,17 @@ It says that Commandant Piłsudski will be at Dźwińsk (Dyneburg, now Daugavpil
 
 **New for the code.** Unit 7814 is the sign "keep the first nine letters of the entry before it". The published key has such signs for three to eight letters and leaves 7814 without a value.
 
-**Priority.** I found no earlier reading, print or translation of the telegram (section 2). **The reading is a first reading as far as I could check. The code table is not mine.**
+**Priority.** I found no earlier reading, print or translation of the telegram before publishing (section 2; but see the note on George Lasry). **Whether this is the first reading is not known. The code table is not mine.**
 
 # 1. The two copies
 
 The office copy (p. 85) is typed, partly on pasted strips. It is addressed in French to the Supreme Command of the Latvian army "pour Capitaine Myszkowski de l'Armée Polonaise", Riga via Wilno, and marked *très urgent*. The clear heading reads "NaczDow. Ew/6 No. 1348/II z dnia 22 stycznia 1920". The indicator 3965 and 85 four-figure groups follow. The telegraph strip (p. 86) carries the same text, with the service heading "warszawa sztbgen 2903 22.-11.-30".
 
 The two copies agree in every group. A punch hole has taken the first figure of group 80 on the office copy; the strip gives 8328. No image is reproduced here.
+
+**Change in version 2.** The reading by George Lasry is credited. Texts, values and counts are unchanged.
+
+**A reading by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has a modern reading of this telegram, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. His lists do not date the reading, so **which came first is not known**: 6743: /m/2163. 
 
 # 2. Earlier work
 

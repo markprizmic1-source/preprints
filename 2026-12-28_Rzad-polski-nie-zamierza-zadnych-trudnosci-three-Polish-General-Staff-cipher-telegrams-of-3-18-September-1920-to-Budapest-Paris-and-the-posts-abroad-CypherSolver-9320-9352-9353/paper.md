@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "29 December 2026 · working paper, version 2"
+date: "1 January 2027 · working paper, version 3"
 ---
 
 # Summary
@@ -18,6 +18,10 @@ Three outgoing cipher telegrams of the Polish General Staff, of 3, 4 and 18 Sept
 Of 127 code units, 81 (63.8%) have a grade A or B value in the published key, with values published earlier 105 (82.7%), and with the new values 110 (86.6%) are read; one is a conjecture and 16 are open. By whole words, 57 of 74 (77.0%) are read. The open units are almost all place and personal names that occur only once in the code, so no second place supports them. The war report (9320) can be completed from the General Staff's press communiqué of 18-19 September 1920, which has not yet been compared.
 
 **Version 2** corrects the title and the text of 9353. Version 1 guessed unit 0839 as *zamierza* ("intends"). It is *robi*: the Polish government "is making no difficulties". Four more units are now read: 1293 *głęb-*, 0321 *-ają*, 1961 *-ś-* and 4697 *ekspozytur-*.
+
+**Change in version 3.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9320: /m/1919; 9352: /m/1878; 9353: /m/1880. 
 
 **Status.** These are not first decipherments of the code. The same prior-art check as for the companion paper applies (28 December 2026): CypherSolver to commit 3c84d992, GitHub code search for the opening groups, Zenodo, the AI Decipherment Register and web searches. No reading of these telegrams was found. CypherSolver was looked at again on 29 December (commit b493608da0): it has the groups of these sheets, but no reading. The printed collections and the communiqués have not been compared, and no priority is claimed.
 

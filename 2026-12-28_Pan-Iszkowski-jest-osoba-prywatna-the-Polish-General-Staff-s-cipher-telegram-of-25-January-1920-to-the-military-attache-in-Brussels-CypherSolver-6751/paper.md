@@ -1,9 +1,7 @@
 ---
 title: "\"Pan Iszkowski jest osobą prywatną\": the Polish General Staff's cipher telegram of 25 January 1920 to the military attaché in Brussels, a partial reading with a known key (CAW-WBH I.301.8.652/1, p. 115; CypherSolver catalogue 6751)"
 author: "Mark Vladimir Prizmic"
-date: |
-  ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v1, 28 December 2026
+date: "1 January 2027 · working paper, version 2"
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -29,13 +27,17 @@ Warsaw says that a Mr Iszkowski is a private person and has no connection with t
 | conjecture | 3 | 27 (96.4%) |
 | unread (the earlier file number) | 1 | |
 
-**Priority.** I found no earlier reading (section 2). **This is a first reading as far as I could check, and a partial one. The code table is not mine.** Who Iszkowski was is not settled (section 6).
+**Priority.** I found no earlier reading before publishing (section 2; but see the note on George Lasry). **This is a partial reading; whether it is the first is not known. The code table is not mine.** Who Iszkowski was is not settled (section 6).
 
 # 1. The copy
 
 The sheet is the office copy, typed, and headed in French "Bruxelles. Attaché militaire polonais". It bears the dispatch number 003337. The clear heading reads "NaczDow. Ew/1 No. 3173/II z dnia 25 stycznia 1920". The indicator 3195 and 59 four-figure groups follow. Below are the lines for the cipher clerk and for the head of the Cipher Bureau (Szef Biura Szyfrowego), both signed, and the order to send by Hughes telegraph.
 
 The telegraph strip is pasted across the foot of the same sheet. It carries the same dispatch number and date. It is blotted, and where its figures are clear they agree with the typed groups. The transcription follows the typed text. No image is reproduced here.
+
+**Changes in version 2.** A conjectured value is corrected: unit 7901 is 19, not 20. It does not change the text. The reading by George Lasry is credited.
+
+**A reading by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has a modern reading of this telegram, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. His lists do not date the reading, so **which came first is not known**: 6751: /m/2183. 
 
 # 2. Earlier work
 
@@ -92,7 +94,7 @@ Words are counted as in the table `reading_6751.tsv`: *Na tamt. nr* is one unit 
 
 # 6. Open points
 
-- **The earlier file number.** Between *Ew/1* and */II* stand the units 3567, 7901, 1482 and 3149. 3567 has the published value *-go*, which is out of place here. 7901 may be 20 and 3149 is 1. The certificate, or its register entry, would settle the number and the unit 3442.
+- **The earlier file number.** Between *Ew/1* and */II* stand the units 3567, 7901, 1482 and 3149. 3567 has the published value *-go*, which is out of place here. 7901 is probably 19 (version 1: 20) and 3149 is 1. The certificate, or its register entry, would settle the number and the unit 3442.
 - **Who is Iszkowski?** The telegram gives no first name and no rank. One man of that rare surname is well known in this setting: Gustaw Iszkowski (born 1878), an officer of the Austro-Hungarian General Staff. He had handled the contact between Austrian intelligence in Lwów and Piłsudski before the war, was attaché in The Hague in 1917–1918, stood on a War Ministry list of officers barred from the Polish army in 1919, and settled in the south of France in 1919 or 1920. A former attaché in the Low Countries might well need the remark that he is a private person. But I found no source that puts him in Brussels in January 1920, and he is offered only as a candidate.
 - **The message from Brussels,** no. [9], is not known. Neither is the name of the attaché.
 

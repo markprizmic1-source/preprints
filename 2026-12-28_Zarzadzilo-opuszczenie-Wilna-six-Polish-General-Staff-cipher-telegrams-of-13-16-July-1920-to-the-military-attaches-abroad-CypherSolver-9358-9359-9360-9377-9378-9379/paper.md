@@ -1,7 +1,7 @@
 ---
 title: '"Zarządziło opuszczenie Wilna": six Polish General Staff cipher telegrams of 13–16 July 1920 to the military attachés abroad (Kod St I; CypherSolver audit nos. 9358, 9359, 9360, 9377, 9378, 9379)'
 author: 'Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029)'
-date: 'Working paper v2, 29 December 2026'
+date: "1 January 2027 · working paper, version 3"
 geometry: margin=2.3cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -22,7 +22,11 @@ Of the 470 code units of the seven texts (9358 has two), **458 are read (97.4%)*
 
 **Version 2** corrects the note at the end of 9377 on p. 6. Unit 6471 is *lip-*, not *czerw-*, so the note is about July pay, not June credits; 4144 is *pobor-* and 8566 *podróż-*. In 9377 *wzmaga* is no longer a conjecture.
 
-**Status.** These are not first decipherments: the code was broken by others, and CypherSolver's audit of 13 December 2026 had already placed the sheets in the Kod St I series. As far as checked (CypherSolver catalogue, targets, issues and pull requests to commit `86d997c6049`; Zenodo; GitHub; web searches, 28 December 2026), no reading of any of these six telegrams has been published. This paper gives the first published texts. Not checked: the printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III, and *Bitwa warszawska 1920. Dokumenty operacyjne*.
+**Changes in version 3.** The objection to 3115 = *Kamieniec* (9359) is gone: unit 0438, which earlier papers read as *Kamieniec*, is *Mohylów*. The word stays in brackets and the counts do not change. The readings by George Lasry are credited.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9358: /m/1697, /m/1698; 9359: /m/1701; 9360: /m/1705; 9377: /m/1699, /m/1700; 9378: /m/1703; 9379: /m/1704. 
+
+**Status.** These are not first decipherments: the code was broken by others, and CypherSolver's audit of 13 December 2026 had already placed the sheets in the Kod St I series. As far as checked (CypherSolver catalogue, targets, issues and pull requests to commit `86d997c6049`; Zenodo; GitHub; web searches, 28 December 2026), no reading of any of these six telegrams was found. This paper gives the texts. Not checked: the printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III, and *Bitwa warszawska 1920. Dokumenty operacyjne*.
 
 # The documents
 
@@ -58,7 +62,7 @@ The Spa half of 9358 (16 units) fails the margin rule: its runner-up order swaps
 
 **Counting.** A unit counts as read if its key value is grade A or B; if its key value is grade C and fits here; if the value comes from other work (credited below); or if it is new here and supported either by another telegram or by an outside source (N, 61 units), or only by the sense of these telegrams (S, 10 units). Each new value is listed with its evidence in the data file `values.tsv`. A word counts as read only if all its units are. The main new values: 1411 *Krzemieniec* (9379 "near [] we broke a cavalry brigade, 7 guns taken" = the communiqué of 14 July: south of Krzemieniec an enemy cavalry brigade lost 7 guns with their teams; 9359 attacks on [] repulsed); 3852 *tysiąc* (9359 "machine guns and [] rifles" = the communiqué of 13 July: 3 machine guns and 1,000 rifles taken east of Podwołoczyska); 1977 *Dubno*; 5902 *Podwołoczyska*; 2309 *Grab-* (*pan Grabski*); 8720 *okop-* (the old German trench line); 3031 *układ*; 8955 *oznacz-*; 2531 *przesądz-*; 1487 *porozumieniu*, which corrects the key's grade B *związku* (four places: "po [] z", "po [] się z dowództwem", "w [] z posłem", "w najlep… [] z generałem Weygandem"). The outside checks are the General Staff communiqués of 11–17 July 1920 as printed in *Żołnierz Polski* nos. 134–136. That the Polish command decided on 13 July to hand Wilno to the Lithuanians is in the standard accounts of the Polish–Lithuanian war; 9379 gives the wording sent to the attachés.
 
-Open: 4434 (a number, "Na nr []" in 9358 Spa), 8398 (a place in the north, in 9359 and 9379), 1998 (a quantity of ammunition), 0159 (the lieutenant's surname, …iszyn). Conjectures: *południowe-m* Polesie, *osiągnęli*, *Święciany* (9377); 3115 *Kamieniec* (9359; but 0438 is already *Kamieniec*) and *nad* (9359); *gros* and *wycofan-o* (9379).
+Open: 4434 (a number, "Na nr []" in 9358 Spa), 8398 (a place in the north, in 9359 and 9379), 1998 (a quantity of ammunition), 0159 (the lieutenant's surname, …iszyn). Conjectures: *południowe-m* Polesie, *osiągnęli*, *Święciany* (9377); 3115 *Kamieniec* (9359; version 2 objected that 0438 is already *Kamieniec*, but 0438 is *Mohylów*) and *nad* (9359); *gros* and *wycofan-o* (9379).
 
 # Credits and data
 

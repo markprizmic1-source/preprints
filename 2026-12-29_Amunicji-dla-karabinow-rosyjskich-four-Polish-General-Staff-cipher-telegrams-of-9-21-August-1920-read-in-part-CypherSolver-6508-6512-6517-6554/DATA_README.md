@@ -1,5 +1,7 @@
 # Data for: four Polish General Staff cipher telegrams of 9 to 21 August 1920 to Budapest, Helsinki and Bucharest, read in part (Kod St I)
 
+Version 2, 1 January 2027: see "Change in version 2" in paper.md. The notes below are those of the version before.
+
 Mark Vladimir Prizmic, 29 December 2026 (working paper v1). CC BY 4.0.
 
 | File | Content |

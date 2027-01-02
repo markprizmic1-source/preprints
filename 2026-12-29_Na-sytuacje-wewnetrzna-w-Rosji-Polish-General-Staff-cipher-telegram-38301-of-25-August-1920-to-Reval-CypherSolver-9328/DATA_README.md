@@ -1,5 +1,7 @@
 # Data for: cipher telegram 38301 of 25 August 1920, Polish General Staff to Captain Boguslawski, Reval (Kod St I)
 
+Version 2, 1 January 2027: see "Change in version 2" in paper.md. The notes below are those of the version before.
+
 Mark Vladimir Prizmic, 29 December 2026 (working paper v1). CC BY 4.0.
 
 | File | Content |

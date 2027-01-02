@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "29 December 2026 · working paper, version 2"
+date: "1 January 2027 · working paper, version 3"
 ---
 
 # Summary
@@ -21,7 +21,11 @@ Of 382 code units, 274 (71.7%) have a value of grade A or B in the published key
 
 **Version 2** reads the name in 9434, *ab-ła-mo-wicz*: Captain Abłamowicz, that is Konstanty Abłamowicz, a cavalry captain of Section II and deputy military delegate at the Reval legation from 1920 (zolnierze-niepodleglosci.pl, no. 180905). In 9370 unit 0839, guessed as *zamierza* ("intends") in version 1, is *robi*: Captain Morstin is to find out what Jechalski is doing. In 9309 *koncesj-* is no longer a conjecture.
 
-**Status.** These are not first decipherments of the code, and CypherSolver has carried rough machine look-ups of these pages, from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst`). As far as checked (CypherSolver files, issues and pull requests to commit 86d997c; six other public cipher repositories; Zenodo; the AI Decipherment Register; web searches; 28 December 2026), no full reading has been published. The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II (1961) and III (1964), and *Bitwa warszawska. Dokumenty operacyjne* (1995–96) have **not** been searched. A clear text of 9370 in particular may stand there, so no priority is claimed.
+**Change in version 3.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`) the reading of the following appeared here some hours before his (28 December 2026, 14:03 UTC): 9434: /m/1601. For the following his lists do not date the reading, so **which came first is not known**: 9309: /m/1934; 9369: /m/1782; 9370: /m/1784; 9371: /m/1785, /m/1786. 
+
+**Status.** These are not first decipherments of the code, and CypherSolver has carried rough machine look-ups of these pages, from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst`). As far as checked (CypherSolver files, issues and pull requests to commit 86d997c; six other public cipher repositories; Zenodo; the AI Decipherment Register; web searches; 28 December 2026), no full reading was found. The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II (1961) and III (1964), and *Bitwa warszawska. Dokumenty operacyjne* (1995–96) have **not** been searched. A clear text of 9370 in particular may stand there, so no priority is claimed.
 
 # The documents
 

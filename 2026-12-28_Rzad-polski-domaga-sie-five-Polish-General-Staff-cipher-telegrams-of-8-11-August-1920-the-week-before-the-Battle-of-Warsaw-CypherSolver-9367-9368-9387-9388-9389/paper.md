@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 1"
+date: "1 January 2027 · working paper, version 2"
 ---
 
 # Summary
@@ -19,7 +19,11 @@ Five outgoing telegrams of the Polish Supreme Command (Naczelne Dowództwo WP, O
 
 Of 387 code units, 292 (75.5%) read with grade A or B values of the published key; 374 (96.6%) read when supported values are added. By words, four of the five telegrams read to 92.5–100%; 34456 reads to 75.0% (89.3% with conjectures).
 
-**Status.** These are not first decipherments: the key is Vander Galien's, and CypherSolver has shown rough machine lookups of these pages since 13 December 2026 (its audit of 13 December 2026, file `fits.tsv`), when the five were withdrawn from its catalogue (old nos. 9367, 9368, 9387, 9388, 9389). As far as checked (CypherSolver catalogue, targets, research files, issues and pull requests to commit 361f4c7; Zenodo; the AI Decipherment Register; repositories of other solvers; web searches; the Piłsudski Institute of America, fonds 701), no reading of any of the five has been published, so this paper gives the first published texts. **Not checked:** *Dokumenty i materiały do historii stosunków polsko-radzieckich* vol. III (1964) and *Bitwa warszawska 1920. Dokumenty operacyjne* (1995–96), which print staff telegrams of these days; 34271 and 34456 should be looked up there.
+**Change in version 2.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9367: /m/1767; 9368: /m/1778; 9387: /m/1769; 9388: /m/1770; 9389: /m/1775. 
+
+**Status.** These are not first decipherments: the key is Vander Galien's, and CypherSolver has shown rough machine lookups of these pages since 13 December 2026 (its audit of 13 December 2026, file `fits.tsv`), when the five were withdrawn from its catalogue (old nos. 9367, 9368, 9387, 9388, 9389). As far as checked (CypherSolver catalogue, targets, research files, issues and pull requests to commit 361f4c7; Zenodo; the AI Decipherment Register; repositories of other solvers; web searches; the Piłsudski Institute of America, fonds 701), no reading of any of the five was found. **Not checked:** *Dokumenty i materiały do historii stosunków polsko-radzieckich* vol. III (1964) and *Bitwa warszawska 1920. Dokumenty operacyjne* (1995–96), which print staff telegrams of these days; 34271 and 34456 should be looked up there.
 
 # The documents
 

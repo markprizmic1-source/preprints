@@ -1,5 +1,7 @@
 # Data for: CypherSolver 7056 (Ew/6 Nr 26497/II, Warsaw to Captain Kościałkowski, Seventh Army, Wilno, 27 June 1920; CAW-WBH I.301.8.640, part 4, PDF p. 54)
 
+Version 2, 1 January 2027: see "Change in version 2" in paper.md. The notes below are those of the version before.
+
 Mark Vladimir Prizmic, working paper v1, 28 December 2026. CC BY 4.0. Partial, provisional reading (the digit order misses the fixed pass rule; see the paper).
 
 - `transcription_7056.txt`: indicator and groups as read from the scan.

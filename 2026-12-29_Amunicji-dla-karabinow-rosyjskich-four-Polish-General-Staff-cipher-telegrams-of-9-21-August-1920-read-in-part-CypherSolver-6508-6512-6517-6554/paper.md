@@ -1,7 +1,7 @@
 ---
 title: '"Amunicji dla karabinów rosyjskich": four Polish General Staff cipher telegrams of 9 to 21 August 1920 to Budapest, Helsinki and Bucharest, read in part (Kod St I; CAW-WBH I.301.8.640)'
 author: 'Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029)'
-date: 'Working paper v1, 29 December 2026'
+date: "1 January 2027 · working paper, version 2"
 geometry: margin=2.3cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -18,7 +18,11 @@ Four short outgoing cipher telegrams of the Polish General Staff from the weeks 
 
 Of 87 code units, **78 are read (89.7%)**: 63.2% from the published key's grade A/B values alone, 81.6% with values from other contributors and from earlier papers, and the rest with new values that rest on two or more telegrams. By words: 40 of 49 (81.6%). **None of the four reaches 90% of its words.** The missing words are named below with what is known of each, so that one more telegram with the same code unit can settle them.
 
-**Status.** These are not first decipherments: the code was broken by others. As far as checked, no reading of these four telegrams has been published (CypherSolver at commit `b493608da0`, its issues and pull requests; six contributors' repositories; Zenodo; the AI Decipherment Register; GitHub-wide code search for the opening groups; web searches; 29 December 2026). CypherSolver lists them as open. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III; *Bitwa warszawska 1920. Dokumenty operacyjne*; the Piłsudski Institute's fonds 701.
+**Change in version 2.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 6508: /m/1768; 6512: /m/1774; 6517: /m/1783; 6554: /m/1809. 
+
+**Status.** These are not first decipherments: the code was broken by others. As far as checked, no reading of these four telegrams was found (CypherSolver at commit `b493608da0`, its issues and pull requests; six contributors' repositories; Zenodo; the AI Decipherment Register; GitHub-wide code search for the opening groups; web searches; 29 December 2026). CypherSolver lists them as open. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III; *Bitwa warszawska 1920. Dokumenty operacyjne*; the Piłsudski Institute's fonds 701.
 
 # The documents
 

@@ -4,7 +4,7 @@
 unit	value	tier	used in	source / evidence
 0082	wojn (^3 woj)	P	9351	published: 2026 12 28_Utworzyla sie Rada Obrony Panstwa five Polish Gen
 0106	wojskow	P	9354	published: 2026 12 28_Niech pozostanie na swoim stanowisku twelve Polis
-0218	przekracza	C	9322	one published value elsewhere ("acza"), does not fit here
+0218	(drop the last letter)	C	9322	corrected 1 Jan 2027 (before: przekracza): "wyszkolenie-[]-a"; see 10.5281/zenodo.25752907
 0223	zająć	P	9322	published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 
 0267	ia	P	9356	published: 2026 12 28_Fakt demobilizacji bolszewickiej bylby najlepszym
 0419	osiągnięt	P	9318,9322	published: 2026 12 28_Dla uregulowania stosunkow polsko gdanskich three

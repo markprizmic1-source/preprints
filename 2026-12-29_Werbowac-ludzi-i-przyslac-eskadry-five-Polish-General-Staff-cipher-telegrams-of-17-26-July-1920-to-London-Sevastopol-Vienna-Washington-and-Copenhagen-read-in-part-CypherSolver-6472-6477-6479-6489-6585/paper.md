@@ -1,7 +1,7 @@
 ---
 title: '"Werbować ludzi i przysłać eskadry": five Polish General Staff cipher telegrams of 17–26 July 1920 to London, Sevastopol, Vienna, Washington and Copenhagen, read in part (Kod St I; CAW-WBH I.301.8.640, part 5)'
 author: 'Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029)'
-date: 'Working paper v1, 29 December 2026'
+date: "1 January 2027 · working paper, version 2"
 geometry: margin=2.3cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -19,7 +19,11 @@ Five short outgoing cipher telegrams of the Polish General Staff, from file I.30
 
 Of 71 words **61 are read (85.9%)**; by telegram 90.0%, 86.7%, 88.9%, 85.7% and 76.9%. Of 120 code units, 110 are read (91.7%): 65.0% from the published key's grade A/B values alone, 84.2% with values from earlier work, 6.7% with new values supported by two or more places, 0.8% with one value fixed at one place. Square brackets mark holes; a word with a hole is not counted as read. No telegram is complete. In 6489 the missing words carry the sense, and its text should be used only with that in mind.
 
-**Status.** These are partial readings with a known key, not first decipherments: the code was broken by others. As far as checked (CypherSolver at commit `b493608da0`, its issues and pull requests; Zenodo; GitHub code search; nine repositories of other solvers; web searches; 29 December 2026), no reading of these telegrams has been published. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III; *Bitwa warszawska 1920. Dokumenty operacyjne*; the Piłsudski Institute's fonds 701, where clear copies may survive.
+**Change in version 2.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 6472: /m/1716; 6477: /m/1725; 6479: /m/1727; 6489: /m/1734; 6585: /m/1713. 
+
+**Status.** These are partial readings with a known key, not first decipherments: the code was broken by others. As far as checked (CypherSolver at commit `b493608da0`, its issues and pull requests; Zenodo; GitHub code search; nine repositories of other solvers; web searches; 29 December 2026), no reading of these telegrams was found. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III; *Bitwa warszawska 1920. Dokumenty operacyjne*; the Piłsudski Institute's fonds 701, where clear copies may survive.
 
 # The documents
 

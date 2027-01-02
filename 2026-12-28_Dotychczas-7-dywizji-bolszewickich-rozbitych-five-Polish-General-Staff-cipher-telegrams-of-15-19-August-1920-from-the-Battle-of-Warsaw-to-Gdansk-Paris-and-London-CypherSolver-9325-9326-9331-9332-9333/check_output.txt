@@ -13,7 +13,7 @@
 9332: indicator 4038, 34 units, order 9546713028 (= reading); margin 31.6, above best null 37.2 (pass)
   {'key': 21, 'KC': 2, 'W': 1, 'X': 0, 'P': 5, 'S': 1, 'J': 2, 'open': 2}  read 30 = 88.2%; key A/B 61.8%; with conjectures 32 = 94.1%; open: 4176 8180
   random orders: key A/B hits max 14, mean 4.7; at or above the real 21: 0/2000
-  armj je nasze [postęp(ują)?] ują pla ^3 nowo i {bardzo} szybko {dotychczas} 7 dywizj i bolszewick ich {rozbit} ych {separator} zdoby cz [wojenn?] a , sił jeńców {przekr(1)} {acza(2)} <4176> <8180> ty się {cy}
+  armj je nasze [postęp(ują)?] ują pla ^3 nowo i {bardzo} szybko {dotychczas} 7 dywizj i bolszewick ich {rozbit} ych {separator} zdoby cz [wojenn?] a , sił jeńców {przekraczan} {(drop the last letter)} <4176> <8180> ty się {cy}
 9333: indicator 4730, 89 units, order 5148209736 (= reading); margin 152.2, above best null 238.7 (pass)
   {'key': 63, 'KC': 9, 'W': 1, 'X': 0, 'P': 6, 'S': 0, 'J': 4, 'open': 6}  read 79 = 88.8%; key A/B 70.8%; with conjectures 83 = 93.3%; open: 7671 1604 8586 1276 3050 6876
   random orders: key A/B hits max 27, mean 12.2; at or above the real 63: 0/2000

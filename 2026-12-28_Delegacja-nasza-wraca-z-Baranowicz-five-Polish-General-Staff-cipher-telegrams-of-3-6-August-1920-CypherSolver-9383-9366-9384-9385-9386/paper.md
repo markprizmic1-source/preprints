@@ -1,9 +1,7 @@
 ---
 title: "\"Delegacja nasza wraca z Baranowicz\": five Polish General Staff cipher telegrams of 3–6 August 1920 to Gdańsk, Paris and the military attachés, on the front before the Battle of Warsaw and the failed armistice talks, read with a known key (CAW-WBH I.301.8.640/5, pp. 89–106; old CypherSolver catalogue 9383, 9366, 9384, 9385, 9386)"
 author: "Mark Vladimir Prizmic"
-date: |
-  ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v1, 28 December 2026
+date: "1 January 2027 · working paper, version 2"
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -24,7 +22,11 @@ Between 3 and 6 August 1920 the Polish Supreme Command (Naczelne Dowództwo WP, 
 
 Of 453 code units in the five office copies, 344 (75.9%) read with values of grade A or B in the published key. With values from the author's companion readings of the same code the total is 357 (78.8%); with the 39 new values set out here, 406 (89.6%); and with key entries of grade C that fit every use and three punch-hole groups, 434 (95.8%). By text, on firm values (key A/B, companion readings, new values): 9383 93.0%, 9384 90.4%, 9386 90.5%, 9385 86.4%, 9366 77.4%. With the last column every text is above 90% (92.4–97.1%). `check.py` recounts every figure.
 
-**Status.** These are not first decipherments. The key is not mine, and CypherSolver has shown rough machine look-ups of these pages, made from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`). The war news itself is in print: the daily press communiqués of the General Staff for 1–7 August 1920 report the same events in other words (Pomarański 1920, nos. 612–618). As far as checked, no full text of these cipher telegrams has been published. The claim is only that: **the first published texts of the five telegrams, read with a known key.**
+**Change in version 2.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9366: /m/1757; 9383: /m/1752; 9384: /m/1758; 9385: /m/1764; 9386: /m/1766. 
+
+**Status.** These are not first decipherments. The key is not mine, and CypherSolver has shown rough machine look-ups of these pages, made from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`). The war news itself is in print: the daily press communiqués of the General Staff for 1–7 August 1920 report the same events in other words (Pomarański 1920, nos. 612–618). As far as checked, no full text of these cipher telegrams was found. The claim is only that: **texts of the five telegrams, read with a known key.**
 
 # 1. The documents
 

@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "29 December 2026 · working paper, version 2 (version 1: 28 December 2026)"
+date: "1 January 2027 · working paper, version 3"
 ---
 
 # Summary
@@ -21,7 +21,11 @@ Of 619 code units, 467 (75.4%) read with values of grade A or B in the published
 
 **Changes in version 2.** One word of 9362 was wrong in version 1, and it changes the sense: unit 0012 is *upoważnienia* ("authority, authorisation"), not *inicjatywy* ("initiative"). Poland asked for the armistice "with England's authority", not "on England's initiative". The value is settled by two telegrams read since: the Supreme Command "allows the issue of [0012] to ensign …" for carrying money (6428), and "check the signature on the [0012]" (6569). Two values of the published key are also corrected, 8770 *-ły* (key: *-ną*) and 5716 *-ej* (key: *-e*); with the first, 9373 now has the expected *zostały odparte*, "were beaten off". Seven units that were open in version 1 are read from other telegrams: *wstrzymać*, *bezpośrednio* and *mojej* in 9362, *naród* in 9374, *-iliśmy*, *Kuźnica* and *Krzemieniec* in 9375. The unread units fall from 19 to 12.
 
-**Status.** These are not first decipherments: the key is not ours, and CypherSolver has shown rough machine look-ups of these pages, made from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`). As far as checked, no full text of any of the five has been published, but the main printed collection, *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III (1964), was not seen, and a print or a clear copy may exist. The numbers are those of the CypherSolver audit; the entries are no longer in its catalogue.
+**Change in version 3.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9362: /m/1723; 9372: /m/1711; 9373: /m/1714; 9374: /m/1718; 9375: /m/1721. 
+
+**Status.** These are not first decipherments: the key is not ours, and CypherSolver has shown rough machine look-ups of these pages, made from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`). As far as checked, no full text of any of the five was found, but the main printed collection, *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III (1964), was not seen, and a print or a clear copy may exist. The numbers are those of the CypherSolver audit; the entries are no longer in its catalogue.
 
 # The documents
 

@@ -1,5 +1,7 @@
 # Data for: five Polish General Staff cipher telegrams of 17-26 July 1920 to London, Sevastopol, Vienna, Washington and Copenhagen, read in part (Kod St I)
 
+Version 2, 1 January 2027: see "Change in version 2" in paper.md. The notes below are those of the version before.
+
 Mark Vladimir Prizmic, 29 December 2026 (working paper v1). CC BY 4.0.
 
 | File | Content |

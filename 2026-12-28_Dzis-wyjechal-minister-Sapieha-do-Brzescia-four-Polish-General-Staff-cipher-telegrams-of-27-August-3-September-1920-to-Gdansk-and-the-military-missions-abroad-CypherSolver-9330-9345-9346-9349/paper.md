@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 1"
+date: "1 January 2027 · working paper, version 2"
 ---
 
 # Summary
@@ -18,7 +18,11 @@ Four outgoing cipher telegrams of the Polish General Staff, sent between 27 Augu
 
 Of 205 code units, 145 (70.7%) have a value of grade A or B in the published key. With values published earlier 188 (91.7%) are read, and with the new values 191 (93.2%); five are conjectures and nine are open. Every telegram is read to 90% or more of its units (9349 just: 37 of 41). By whole words 94 of 107 (87.9%) are read; only 9345 reaches 90% by words.
 
-**Status.** These are not first decipherments of the code. The war news in 9330, 9346 and 9349 was public at the time: the same facts, in other words, are in the General Staff's daily press communiqués nos. 636–645 (24 August–3 September 1920), printed in Pomarański (1920). Not in those communiqués are Sapieha's journey in 9345 and the cipher instruction in 9346. As far as checked (CypherSolver files to commit 2dcc8105, its issues and pull requests; GitHub-wide code search for the opening groups and the office numbers; five other solvers' repositories; Zenodo; the AI Decipherment Register; the Piłsudski Institute of America's online fonds 701 by title for 20 August–5 September 1920; web searches; 28 December 2026, 21:26–23:00 UTC), no reading of these telegrams has been published. CypherSolver lists the sheets with their first and last groups (`research/sweep_2026-12-12_auguststaff`, `_minskparis`, `_septembermissions`; `research/hunt_2026-12-22/wbh_b/held.json`), as having no interlinear decipherment. The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III (1964), and *Bitwa warszawska. Dokumenty operacyjne* have **not** been searched, so no priority is claimed.
+**Change in version 2.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9330: /m/1825; 9345: /m/1846; 9346: /m/1851; 9349: /m/1875. 
+
+**Status.** These are not first decipherments of the code. The war news in 9330, 9346 and 9349 was public at the time: the same facts, in other words, are in the General Staff's daily press communiqués nos. 636–645 (24 August–3 September 1920), printed in Pomarański (1920). Not in those communiqués are Sapieha's journey in 9345 and the cipher instruction in 9346. As far as checked (CypherSolver files to commit 2dcc8105, its issues and pull requests; GitHub-wide code search for the opening groups and the office numbers; five other solvers' repositories; Zenodo; the AI Decipherment Register; the Piłsudski Institute of America's online fonds 701 by title for 20 August–5 September 1920; web searches; 28 December 2026, 21:26–23:00 UTC), no reading of these telegrams was found. CypherSolver lists the sheets with their first and last groups (`research/sweep_2026-12-12_auguststaff`, `_minskparis`, `_septembermissions`; `research/hunt_2026-12-22/wbh_b/held.json`), as having no interlinear decipherment. The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III (1964), and *Bitwa warszawska. Dokumenty operacyjne* have **not** been searched, so no priority is claimed.
 
 # The documents
 

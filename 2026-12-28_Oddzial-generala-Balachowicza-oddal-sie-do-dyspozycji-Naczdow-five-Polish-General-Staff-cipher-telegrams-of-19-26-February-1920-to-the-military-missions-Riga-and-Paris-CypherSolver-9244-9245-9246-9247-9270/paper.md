@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "29 December 2026 · working paper, version 2 (version 1: 28 December 2026)"
+date: "1 January 2027 · working paper, version 3"
 ---
 
 # Summary
@@ -21,7 +21,11 @@ Counted on the fullest copy of each text (586 code units), 430 (73.4%) read with
 
 **Changes in version 2.** Version 1 had one sentence of 9244 wrong. The Romanians do not forbid Denikin's men to cross "to *our*", that is Polish, territory; they forbid them to cross onto *their own*. Unit 5937 is *własne* ("own"), not *nasze* ("our"). This is settled by telegrams read since: *imiona własne osób, miejscowości* ("proper names of persons and places", 7032), *nie posiada jeszcze własnego portu wojennego* ("has as yet no war port of its own", 9464), and *własną depeszę* (8990), where the entry is cut to five letters, *własn-*, which *nasze* does not allow. The sense also fits the place: Tiraspol and Mayaki lie on the Dniester, then the Romanian border, and not near Polish territory. Two more words are corrected: *wyznaczyć* ("assign") rolling stock, unit 8131, for *udzielić* ("supply"), and *w porozumieniu z* ("in agreement with") Captain Myszkowski, unit 1487, for the key's *w związku z*. In the London text of 9244 *wykaz* ("a list") is newly read. The digit orders and transcriptions are unchanged.
 
-**Status.** These are not first decipherments: the key is not ours, and CypherSolver has shown rough machine look-ups of these pages, made from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv` and `holds.tsv`, where they are marked "inspect-fit"). As far as checked, no text of any of the five has been published. The war news of 9247 was public in other words: the General Staff communiqués of 20–21 February 1920 (nos. 448–449) give the same line. The sentence on the transit talks is not there. The telegram that 9245 answers, Myszkowski's no. 593 of 24 February 1920, is online in clear at the Piłsudski Institute of America (see below); no clear copy of the five telegrams themselves was found there.
+**Change in version 3.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9244: /m/2221, /m/2222; 9245: /m/2225, /m/2226; 9246: /m/2227; 9247: /m/2228, /m/2230; 9270: /m/2233. 
+
+**Status.** These are not first decipherments: the key is not ours, and CypherSolver has shown rough machine look-ups of these pages, made from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv` and `holds.tsv`, where they are marked "inspect-fit"). As far as checked, no text of any of the five was found. The war news of 9247 was public in other words: the General Staff communiqués of 20–21 February 1920 (nos. 448–449) give the same line. The sentence on the transit talks is not there. The telegram that 9245 answers, Myszkowski's no. 593 of 24 February 1920, is online in clear at the Piłsudski Institute of America (see below); no clear copy of the five telegrams themselves was found there.
 
 # The documents
 

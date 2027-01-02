@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 1"
+date: "1 January 2027 · working paper, version 2"
 ---
 
 # Summary
@@ -19,7 +19,11 @@ Five outgoing cipher telegrams of the Polish Supreme Command, dated 11 to 13 Jul
 
 Of 388 code units, 282 (72.7%) read with values of grade A or B in the published key, and 371 (95.6%) when fitting key values of grade C and values supported by parallels are added. Each telegram is read to at least 94.2%. Without the values that rest on one place only the total is 93.8%, and 9410, the shortest, is the weakest (90.9%).
 
-**Status.** These are not first decipherments. The key is not ours, CypherSolver has shown rough machine look-ups of these pages since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`), and the notes in its key quote phrases from pp. 111, 113 and 115, so its editors had read part of 9405. As far as checked, no full text of any of the five has been published. Much of the war news in 9405 and 9408 was public at the time in other words (see "Comparison").
+**Change in version 2.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9405: /m/1681, /m/1682; 9406: /m/1683; 9408: /m/1687, /m/1688; 9409: /m/1689; 9410: /m/1691. 
+
+**Status.** These are not first decipherments. The key is not ours, CypherSolver has shown rough machine look-ups of these pages since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`), and the notes in its key quote phrases from pp. 111, 113 and 115, so its editors had read part of 9405. As far as checked, no full text of any of the five was found. Much of the war news in 9405 and 9408 was public at the time in other words (see "Comparison").
 
 # The documents
 

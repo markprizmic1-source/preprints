@@ -1,5 +1,7 @@
 # Data for: five Polish General Staff cipher telegrams of June-September 1920 (Kod St I), old CypherSolver catalogue 9434, 9369, 9370, 9371, 9309
 
+Version 3, 1 January 2027: see "Change in version 3" in paper.md. The notes below are those of the version before.
+
 Mark Vladimir Prizmic, 29 December 2026 (working paper v2). CC BY 4.0.
 
 | File | Content |

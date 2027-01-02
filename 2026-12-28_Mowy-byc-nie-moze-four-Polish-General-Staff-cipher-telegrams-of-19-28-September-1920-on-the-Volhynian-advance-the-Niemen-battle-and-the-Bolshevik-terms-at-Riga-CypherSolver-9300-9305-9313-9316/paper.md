@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 1"
+date: "1 January 2027 · working paper, version 2"
 header-includes:
   - \usepackage{needspace}
   - \usepackage{xurl}
@@ -20,7 +20,11 @@ Four outgoing cipher telegrams of the Polish General Staff, sent between 19 and 
 
 Of 610 code units, 415 (68.0%) have a value of grade A or B in the published key. With values published earlier 518 (84.9%) are read, and with the 20 new values 540 (88.5%); 28 are conjectures and 42 are open. By telegram: 9300 85.0%, 9305 90.4%, 9313 88.9%, 9316 88.7% of units. By whole words 251 of 319 (78.7%) are read; no telegram reaches 90% by words.
 
-**Status.** These are not first decipherments of the code. As far as checked on 28 December 2026 (CypherSolver files, issues and pull requests to commit e4a8eb43; GitHub-wide code search for the opening groups; Zenodo; the AI Decipherment Register; web searches), no reading of these telegrams has been published. CypherSolver describes the sheets ("No interlinear decipherment or associated reading identified") in `research/sweep_2026-12-12_borowskisep`, `_borowskilater` and `_septembermissions`. The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III, and the documents of the Riga peace talks have **not** been searched; 9316 in particular may be printed there from a clear copy, so no priority is claimed for any text.
+**Change in version 2.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9300: /m/1922; 9305: /m/1935; 9313: /m/1940; 9316: /m/1949. 
+
+**Status.** These are not first decipherments of the code. As far as checked on 28 December 2026 (CypherSolver files, issues and pull requests to commit e4a8eb43; GitHub-wide code search for the opening groups; Zenodo; the AI Decipherment Register; web searches), no reading of these telegrams was found. CypherSolver describes the sheets ("No interlinear decipherment or associated reading identified") in `research/sweep_2026-12-12_borowskisep`, `_borowskilater` and `_septembermissions`. The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III, and the documents of the Riga peace talks have **not** been searched; 9316 in particular may be printed there from a clear copy, so no priority is claimed for any text.
 
 In this summary, as in the texts, words in [ ] rest on conjectural values.
 

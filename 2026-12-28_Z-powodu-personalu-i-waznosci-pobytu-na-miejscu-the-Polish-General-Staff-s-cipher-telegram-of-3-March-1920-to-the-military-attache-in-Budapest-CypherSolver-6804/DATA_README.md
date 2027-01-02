@@ -1,5 +1,7 @@
 # Data for: CypherSolver 6804 (Ew/4 Nr 8553/II, Warsaw to the military attaché in Budapest, 3 March 1920)
 
+Version 2, 1 January 2027: see "Change in version 2" in paper.md. The notes below are those of the version before.
+
 Mark Vladimir Prizmic, working paper v1, 28 December 2026. CC BY 4.0.
 
 - `transcription_6804.txt`: the 28 groups and indicator, from CAW-WBH I.301.8.652, part 2, PDF p. 61 (typed copy; the pasted Hughes tape agrees).
