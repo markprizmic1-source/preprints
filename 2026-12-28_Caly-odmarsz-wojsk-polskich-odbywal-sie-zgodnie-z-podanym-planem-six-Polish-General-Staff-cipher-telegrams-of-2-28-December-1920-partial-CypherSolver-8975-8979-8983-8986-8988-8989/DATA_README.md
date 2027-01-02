@@ -1,6 +1,8 @@
 # Data for: six Polish General Staff cipher telegrams of 2-28 December 1920 (Kod St I), old CypherSolver catalogue 8975, 8979, 8983, 8986, 8988, 8989; partial (90.0% of units)
 
-Mark Vladimir Prizmic, 29 December 2026 (working paper, version 2; version 1: 28 December 2026, https://doi.org/10.5281/zenodo.25732978). CC BY 4.0.
+Mark Vladimir Prizmic, 1 January 2027 (working paper, version 3; version 1: https://doi.org/10.5281/zenodo.25732978, version 2: https://doi.org/10.5281/zenodo.25756012). CC BY 4.0.
+
+Changes in version 3: values.tsv, unit 7379 is "wypowiedzeni" (before: "trwani"); reading of 8989. Counts, transcriptions and digit orders are unchanged.
 
 Changes in version 2: values.tsv (corrected and added values, see the evidence column), readings and counts: 8979 (Lwów, Śniatyn), 8983 (Polish intervention), 8986 (hardly possible; League of Nations; Łuniniec), 8988 (crossed the frontier; Kleck). Transcriptions and digit orders are unchanged.
 
@@ -9,7 +11,7 @@ Changes in version 2: values.tsv (corrected and added values, see the evidence c
 | telegrams.txt | Cipher groups from the official WBH scans of CAW-WBH I.301.8.640, part 2, with digit orders, word divisions and notes |
 | values.tsv | Values used beyond the grade A/B entries of the CypherSolver key, each with its tier and evidence or source |
 | check.py | Re-derives each digit order with the CypherSolver `fit.py`, decodes, prints the readings and the counts, and runs a 2000-random-order control |
-| check_output.txt | Output of check.py at CypherSolver commit b493608da0 |
+| check_output.txt | Output of check.py at CypherSolver commit f7b0f24e1 |
 | paper.md | Source of the paper |
 
 Run: `git clone https://github.com/dbourdeau/cyphersolver` then `KODST=cyphersolver/targets/kodst1920 python3 check.py` (Python 3, NumPy; a few minutes).

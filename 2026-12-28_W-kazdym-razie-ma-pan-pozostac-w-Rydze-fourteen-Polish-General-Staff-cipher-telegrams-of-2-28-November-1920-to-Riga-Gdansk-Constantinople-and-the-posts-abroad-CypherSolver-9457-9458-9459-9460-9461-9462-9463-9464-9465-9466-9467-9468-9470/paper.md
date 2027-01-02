@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "29 December 2026 · working paper, version 3 (versions 1 and 2: 28 and 29 December 2026)"
+date: "1 January 2027 · working paper, version 4 (versions 1–3: 28 and 29 December 2026)"
 ---
 
 # Summary
@@ -21,6 +21,8 @@ Of 5,707 code units, 4,038 (70.8%) have a value of grade A or B in the published
 
 **Version 2** (29 December 2026) corrected unit 8444 (*dłu-*, not *bli-*: 9461, "dłuższego czasu") and added *należy* (6200), *list* (3954), the abbreviation point 1433 and *przesłać* (6360).
 
+**Change in version 4.** The earlier readings by George Lasry are credited; the texts, values and counts are those of version 3.
+
 **Changes in version 3.** Values settled in telegrams read since fill 102 more open units and correct several readings and summaries:
 
 * 9458: Marshal Foch has been *entrusted* (*powierzono*) with a League of Nations decision on the occupation of the Wilno region, not "informed" of it; the "1st Soviet Polish army" is at Smolensk.
@@ -31,7 +33,9 @@ Of 5,707 code units, 4,038 (70.8%) have a value of grade A or B in the published
 
 The digit orders, transcriptions and word divisions are unchanged.
 
-**Status.** These are not first decipherments of the code. As far as checked (CypherSolver files, issues and pull requests to commit e4a8eb43; GitHub-wide code search for the opening groups and for the names; Zenodo; the AI Decipherment Register; web searches; the Piłsudski Institute's online inventory; 28 December 2026), no reading of these telegrams has been published. The CypherSolver (commit 7b7478d5), GitHub code, solver-repository, Register, Zenodo and web searches were repeated on 29 December 2026 for version 3, with the same result. CypherSolver lists the sheets as open, with "no interlinear decipherment or associated reading identified" (`research/sweep_2026-12-13_novembermissions/README.md`), and as withdrawn holds with their first and last groups (`research/hunt_2026-12-22/wbh_b/held.json`); its audit file `fits.tsv` has machine fits of 9457, 9458, 9460, 9463 and 9464 with margins of 0.4–5.0 and no readable text. The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III, *Dokumenty do historii stosunków polsko-sowieckich 1918–1945*, vol. I (2020), the published documents of the Riga peace talks and the Piłsudski Institute's fonds 701 (whose inventory lists Matuszewski's own telegrams from Riga in 701/2/29 and 701/2/31) have **not** been searched, so no priority is claimed. Three short sheets of the same pages (9456 to Budapest, 30 Nov; 9469 to Belgrade, 25 Nov; 9471 to Vienna, 9 Nov) are not read: no digit order fits them (see the end).
+**An earlier reading, found after version 3.** George Lasry has read at least thirteen of these fourteen telegrams in part on his site The WWI Cipher Repository (www.ww1ciphers.com; 53999: /m/1362; 54600: /m/1363; 54583: /m/1364; 54230: /m/1367; 53652: /m/1368; 53024: /m/1371; 52849: /m/1374; 51187: /m/1379; 53644: /m/1383; 53671: /m/1384; 53697: /m/1385; the two Gdańsk sheets: /m/1387 and /m/1388), with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`) his readings went online on 28 December 2026 at 14:03 UTC, before version 1 of this paper. **The first published readings of those telegrams are therefore his.** The checks for the earlier versions did not cover his site; the readings were found on 1 January 2027. No. 53966 was not found in his lists.
+
+**Status.** These are not first decipherments of the code. As far as checked (CypherSolver files, issues and pull requests to commit e4a8eb43; GitHub-wide code search for the opening groups and for the names; Zenodo; the AI Decipherment Register; web searches; the Piłsudski Institute's online inventory; 28 December 2026), no reading of these telegrams was found for the earlier versions (Lasry's site was not checked; see above). The CypherSolver (commit 7b7478d5), GitHub code, solver-repository, Register, Zenodo and web searches were repeated on 29 December 2026 for version 3, with the same result. CypherSolver lists the sheets as open, with "no interlinear decipherment or associated reading identified" (`research/sweep_2026-12-13_novembermissions/README.md`), and as withdrawn holds with their first and last groups (`research/hunt_2026-12-22/wbh_b/held.json`); its audit file `fits.tsv` has machine fits of 9457, 9458, 9460, 9463 and 9464 with margins of 0.4–5.0 and no readable text. The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III, *Dokumenty do historii stosunków polsko-sowieckich 1918–1945*, vol. I (2020), the published documents of the Riga peace talks and the Piłsudski Institute's fonds 701 (whose inventory lists Matuszewski's own telegrams from Riga in 701/2/29 and 701/2/31) have **not** been searched, so no priority is claimed. Three short sheets of the same pages (9456 to Budapest, 30 Nov; 9469 to Belgrade, 25 Nov; 9471 to Vienna, 9 Nov) are not read: no digit order fits them (see the end).
 
 # The documents
 
@@ -215,7 +219,7 @@ Three telegrams on the same pages give no fit: **9456** (dispatch 54396, registe
 * Central Military Archive, Warsaw (CAW-WBH), I.301.8.640, part 1: scans published by Wojskowe Biuro Historyczne (wbh.wp.mil.pl), consulted through web.archive.org. The archive's images are not reproduced here.
 * The *Kod St I* table, the digit-permutation model and `fit.py`: Craig Vander Galien and later contributors, CypherSolver, targets `kodst1920` and `kodst1920b` (github.com/dbourdeau/cyphersolver, PR #1926 and later). The sheet list, groups and catalogue numbers are CypherSolver's (`research/sweep_2026-12-13_novembermissions`, `research/hunt_2026-12-22/wbh_b/held.json`).
 * Values of the author's companion papers of 28 December 2026 on other telegrams of the code (github.com/markprizmic1-source/preprints, where each paper's title carries its CypherSolver numbers; Zenodo, including 10.5281/zenodo.25730215, 10.5281/zenodo.25731557 and 10.5281/zenodo.25731930), each named in `values.tsv`.
-* Versions 1 and 2 of this paper: doi:10.5281/zenodo.25733646 and doi:10.5281/zenodo.25754808.
+* Versions 1, 2 and 3 of this paper: doi:10.5281/zenodo.25733646, doi:10.5281/zenodo.25754808 and doi:10.5281/zenodo.25757481.
 * Background on Matuszewski in Riga: M. Gmurczyk-Wrońska, *Dzieje Najnowsze* 56 (2024), no. 3, doi:10.12775/DN.2024.3.05, which uses his reports from Riga printed in *Dokumenty do historii stosunków polsko-sowieckich 1918–1945*, vol. I, part 1 (Warsaw 2020); it does not print these telegrams.
 
 # Data
