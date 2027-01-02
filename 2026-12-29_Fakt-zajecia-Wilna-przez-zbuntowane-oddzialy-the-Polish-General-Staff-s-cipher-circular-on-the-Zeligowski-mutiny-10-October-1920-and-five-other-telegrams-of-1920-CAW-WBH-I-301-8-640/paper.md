@@ -1,7 +1,7 @@
 ---
 title: '"Fakt zajęcia Wilna przez zbuntowane oddziały": the Polish General Staff''s cipher circular on the Żeligowski mutiny, 10 October 1920, and five other telegrams of 1920 (Kod St I; CAW-WBH I.301.8.640)'
 author: 'Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029)'
-date: "1 January 2027 · working paper, version 4"
+date: "1 January 2027 · working paper, version 5"
 geometry: margin=2.3cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -24,9 +24,11 @@ Of 1,334 code units, **1,277 are read (95.7%)**: 68.5% from the published key's 
 
 **Version 3** corrects one more. Unit 8444 is *dłu-*, not *bli-*: in 47525 the armistice line runs "wzdłuż Rybczanki i Ilii", along the rivers Rybczanka and Ilia, not "near" them. The evidence is in `values.tsv`. Two words of the earlier text are now one, and it is read: the total falls from 702 words to 701.
 
+**Change in version 5.** The note on priority is corrected. Version 4 said that George Lasry's lists do not date some of his readings; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Change in version 4.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`), his readings of the following went online on 28 December 2026 at 14:03 UTC, before they appeared here; **the first published readings are therefore his**: 46780: /m/1543. For the following his lists do not date the reading, so **which came first is not known**: 38933: /m/1856; 40905: /m/1907, /m/1958; 44126: /m/1964; 78086: /m/1965; 47525 (perhaps /m/1541). The source of each value used here is named in the values file.
+**Priority.** Version 1 of this paper was published on Zenodo on 29 December 2026 at 10:04 UTC. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of these telegrams. By the dates in his lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`), his readings of the following were published earlier: 46780, 78086 (28 December, 14:03 UTC). The first published readings of these are therefore his. His lists date his reading of the following later than this paper: 40905 (29 December, 13:31 UTC, for one of his copies; the other is not dated). For 38933, 44126 they date the web page, 27 December, but not the reading. Which reading of 38933, 44126 came first is not known. 47525 may be his /m/1541, dated 28 December, 14:03 UTC; the match is not certain. The source of each value used here is named in the values file.
 
 **Status.** These are not first decipherments: the code was broken by others. As far as checked (CypherSolver at commit `b493608da0`, its issues and pull requests; Zenodo; the AI Decipherment Register; web searches; 29 December 2026), no reading of these telegrams was found. This paper gives full texts. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III; the document collections on the Żeligowski affair and on the Riga conference; the Piłsudski Institute's fonds 701, whose folder 2/30 has other telegrams on the taking of Wilno. The circular 46780 above all should be looked for there: a clear copy may exist.
 

@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "1 January 2027 · working paper, version 3"
+date: "1 January 2027 · working paper, version 4"
 header-includes:
   - \usepackage{needspace}
   - \usepackage{xurl}
@@ -22,9 +22,11 @@ Of 1532 code units, 1110 (72.5%) have a value of grade A or B in the published k
 
 **Changes in version 2.** The title phrase is corrected: unit 4873 is *przekroczyli* ("have crossed"), not *przekracza-(ją)* ("are crossing"). In 9296 the next unit, *ją* ("it"), is the object, the border: *Litwini przekroczyli ją zbrojnie*. The unit takes the ending *-śmy* in two telegrams (44131, 44132: "we crossed the line"), which a present tense cannot; *obsadzili* ("occupied") is not excluded. In 9315 the Soviet unit routed is a *division*, not a corps (5755 *dywizj-*, fixed by five other telegrams). Twenty conjectures of version 1 are confirmed by other telegrams and fifteen open units are read, among them *Kamieniec* Litewski (9293), *Brzostowice* (9314, 9315), the numbers 400, 3,000, 1,500, 28 and 35, "the 6th army" and *ściśle tajna*, "strictly secret" (9314). In 9298 the ten men are *niższych*, lower ranks (version 1: [*młodszych*]). The digit orders and transcriptions are unchanged.
 
+**Change in version 4.** The note on priority is corrected. Version 3 said that George Lasry's lists do not date some of his readings; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Change in version 3.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9293: /m/1885; 9294: /m/1886; 9295: /m/1887; 9296: /m/1888; 9297: /m/1893; 9298: /m/1896; 9299: /m/1898; 9301: /m/1924; 9302: /m/1925; 9303: /m/1927; 9314: /m/1941; 9315: /m/1942. No page was found there for 9304 and 9306. 
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 22:46 UTC. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of these telegrams. By the dates in his lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`), his readings of the following were published earlier: 9293, 9294, 9302, 9303 (28 December, 14:03 UTC). The first published readings of these are therefore his. For 9296, 9298, 9301, 9314, 9315 they date the web page, 27 December, but not the reading. They count the page date as the first publication for 9296, 9314. For 9295, 9297, 9299 they give no date. Which reading of 9295, 9296, 9297, 9298, 9299, 9301, 9314, 9315 came first is not known. No page was found there for 9304 and 9306.
 
 **Status.** These are not first decipherments of the code. As far as checked on 28 December 2026 (CypherSolver files, issues and pull requests to commit e4a8eb43; GitHub-wide code search for the opening groups; Zenodo; the AI Decipherment Register; the online fonds 701 of the Piłsudski Institute of America by name and subject for September 1920; web searches), no reading of these telegrams was found. The CypherSolver (commit 7b7478d5), GitHub code, solver-repository, Register, Zenodo and web searches were repeated on 29 December 2026 for version 2, with the same result. CypherSolver describes the sheets ("No interlinear decipherment or associated reading identified") in `research/sweep_2026-12-12_borowskisep`, `_borowskilater` and `_septembermissions`. The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III, the documents of the Riga peace talks and the published documents on Polish–Lithuanian relations of 1920 have **not** been searched; 9296 in particular may be printed there from a clear copy, so no priority is claimed for any text.
 

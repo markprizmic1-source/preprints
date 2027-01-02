@@ -1,7 +1,7 @@
 ---
 title: '"Akcja partyzantów w Witebszczyźnie i Smoleńszczyźnie": six Polish General Staff cipher telegrams of 4 to 28 August 1920 to Riga, Reval and Bucharest (Kod St I; CAW-WBH I.301.8.640)'
 author: 'Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029)'
-date: "1 January 2027 · working paper, version 2"
+date: "1 January 2027 · working paper, version 3"
 geometry: margin=2.3cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -19,9 +19,11 @@ Six outgoing cipher telegrams of the Polish General Staff from the weeks around 
 
 Of 201 code units, **196 are read (97.5%)**: 67.2% from the published key's grade A/B values alone, 90.0% with values from other contributors and from earlier papers, and the rest with new values (5.5% supported by two or more places or by outside proof, 2.0% fixed at one place by spelling). By words: 101 of 106 (95.3%).
 
+**Change in version 3.** The note on priority is corrected. Version 2 said that George Lasry's lists do not date some of his readings; the dates are now given. Texts, values and counts are unchanged.
+
 **Change in version 2.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 6503: /m/1755; 6509: /m/1771; 6515: /m/1780; 6558: /m/1822; 6568: /m/1849; 6549 (probably /m/1792). 
+**Priority.** Version 1 of this paper was published on Zenodo on 29 December 2026 at 11:53 UTC. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of these telegrams. By the dates in his lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`), his readings of the following were published earlier: 6503, 6509, 6515, 6558, 6568 (28 December, 14:03 UTC). The first published readings of these are therefore his. 6549 is probably his /m/1792, with the same date.
 
 **Status.** These are not first decipherments: the code was broken by others. As far as checked, no reading of these six telegrams was found (CypherSolver at commit `b493608da0`, its issues and pull requests; six contributors' repositories; Zenodo; the AI Decipherment Register; GitHub-wide code search for the opening groups; web searches; 29 December 2026). CypherSolver lists them as open. This paper gives the texts. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II-III; *Bitwa warszawska 1920. Dokumenty operacyjne*; the Piłsudski Institute's fonds 701.
 

@@ -1,7 +1,7 @@
 ---
 title: '"Jadę bezpośrednio przez Berlin do Spa": eight Polish General Staff cipher telegrams of 31 May – 4 July 1920 to Riga, Paris, Constantinople, Washington, Helsinki and Brussels (Kod St I; CAW-WBH I.301.8.640, parts 3 and 4; CypherSolver 6427, 6448, 7006, 7012, 7015, 7017, 7036, 7038)'
 author: 'Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029)'
-date: "1 January 2027 · working paper, version 3"
+date: "1 January 2027 · working paper, version 4"
 geometry: margin=2.3cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -24,9 +24,11 @@ Of 247 code units, **239 are read (96.8%)**: 68.4% from the published key's grad
 
 **Version 2** adds telegram 7017. The other seven texts are unchanged.
 
+**Change in version 4.** The note on priority is corrected. Version 3 said that George Lasry's lists do not date some of his readings; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Change in version 3.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`), his readings of the following went online on 28 December 2026 at 14:03 UTC, before they appeared here; **the first published readings are therefore his**: 6427: /m/1582; 6448: /m/1586. For the following his lists do not date the reading, so **which came first is not known**: 7006: /m/1613; 7012: /m/1622; 7015: /m/1625; 7017: /m/1628; 7036: /m/1658; 7038: /m/1661. The source of each value used here is named in the values file.
+**Priority.** Version 1 of this paper was published on Zenodo on 29 December 2026 at 11:49 UTC. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of these telegrams. By the dates in his lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`), his readings of the following were published earlier: 6427, 6448, 7012, 7015, 7036, 7038 (28 December, 14:03 UTC). The first published readings of these are therefore his. For 7017 they give the day but not the time: 29 December. For 7006 they give no date. Which reading of 7017, 7006 came first is not known. The source of each value used here is named in the values file.
 
 **Status.** These are not first decipherments: the code was broken by others. As far as checked (CypherSolver at commit `b493608da0`, its issues and pull requests; eight other public repositories of cipher solvers; Zenodo; the AI Decipherment Register; web searches; 29 December 2026), no reading of these telegrams was found. This paper gives full texts. The *substance* of two was known: that of 6427 from Jēkabsons (2021) and from a letter in the Piłsudski Institute, that of 7006 from another letter there. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III; printed papers of General Rozwadowski; GitHub-wide code search.
 

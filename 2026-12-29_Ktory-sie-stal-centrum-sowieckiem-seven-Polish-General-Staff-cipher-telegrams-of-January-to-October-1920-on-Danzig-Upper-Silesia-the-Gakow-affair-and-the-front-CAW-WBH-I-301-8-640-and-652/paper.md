@@ -1,7 +1,7 @@
 ---
 title: '"Który się stał centrum sowieckiem": seven Polish General Staff cipher telegrams of January to October 1920, on Danzig, Upper Silesia, the Gakow affair and the front (Kod St I; CAW-WBH I.301.8.640 and 652)'
 author: 'Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029)'
-date: "1 January 2027 · working paper, version 2"
+date: "1 January 2027 · working paper, version 3"
 geometry: margin=2.3cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -20,9 +20,11 @@ Seven outgoing cipher telegrams of the Polish General Staff, from files I.301.8.
 
 Of 929 code units, **886 are read (95.4%)**: 68.0% from the published key's grade A/B values alone, 86.2% with values from other contributors and from earlier papers, and the rest with new values (7.4% supported by two or more places or by print, 1.7% fixed at one place). By words: 439 of 486 (90.3%). Five telegrams stand at 91-93% of their words, 37798 at 82.6% and 36956 at 80.8%. (62 is counted twice, once for each of its two encipherments.) Square brackets mark holes and supplied parts; words marked (?) are conjectures. Neither is counted as read.
 
+**Change in version 3.** The note on priority is corrected. Version 2 said that George Lasry's lists do not date some of his readings; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Change in version 2.** The readings by George Lasry are credited. One data row is corrected: unit 0218 is the sign "drop the last letter of the entry before it" (10.5281/zenodo.25752907), not *n(i)*. Texts and counts are unchanged.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`), his readings of the following went online on 28 December 2026 at 14:03 UTC, before they appeared here; **the first published readings are therefore his**: 48408: /m/1540. For the following his lists do not date the reading, so **which came first is not known**: 35441: /m/1873; 36956: /m/1798; 37524: /m/1814; 37798: /m/1839; 44088: /m/1950; 62: /m/2123, /m/2124. The source of each value used here is named in the values file.
+**Priority.** Version 1 of this paper was published on Zenodo on 29 December 2026 at 10:27 UTC. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of these telegrams. By the dates in his lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`), his readings of the following were published earlier: 37524, 37798, 48408 (28 December, 14:03 UTC). The first published readings of these are therefore his. For 44088, 62 they date the web page, 27 December, but not the reading. They count the page date as the first publication. For 35441, 36956 they give no date. Which reading of 35441, 36956, 44088, 62 came first is not known. The source of each value used here is named in the values file.
 
 **Status.** These are not first decipherments: the code was broken by others. As far as checked (CypherSolver at commit `b493608da0`, its issues and pull requests; Zenodo; the AI Decipherment Register; web searches; 29 December 2026), no reading of these telegrams was found. This paper gives texts; 36956 and 37798 are partial. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III; *Bitwa warszawska 1920. Dokumenty operacyjne*; collections on Danzig and the Silesian risings; the Piłsudski Institute's fonds 701; the repositories of other contributors.
 

@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "1 January 2027 · working paper, version 3"
+date: "1 January 2027 · working paper, version 4"
 ---
 
 # Summary
@@ -19,9 +19,11 @@ Eleven outgoing cipher telegrams of the Polish General Staff, sent between 3 Jan
 
 Of 1,096 code units, 767 (70.0%) have a value of grade A or B in the published key. With values published earlier 937 (85.5%) are read, with the new values of two or more places 1,019 (93.0%), and with 19 values that rest on one place only 1,038 (94.7%); five are conjectures and 53 open. Every telegram is read to 90.0% or more of its units (9280 and 9283 fall below 90% without the one-place values). By whole words 497 of 553 (89.9%) are read; five telegrams stay below 90% by words (9283, 9280, 9432, 9364, 9422: 85.7–89.7%).
 
+**Change in version 4.** The note on priority is corrected. Version 3 said that George Lasry's lists do not date some of his readings; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Change in version 3.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`), his readings of the following went online on 28 December 2026 at 14:03 UTC, before they appeared here; **the first published readings are therefore his**: 9422: /m/1553; 9426: /m/1576; 9429: /m/1583; 9432: /m/1593; 9435: /m/1602. For the following his lists do not date the reading, so **which came first is not known**: 9266: /m/2209; 9280: /m/2243; 9283: /m/2148; 9284: /m/2151; 9376: /m/1724. No page was found there for 9364. The source of each value used here is named in the values file.
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 22:44 UTC. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of these telegrams. By the dates in his lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`), his readings of the following were published earlier: 9283 (28 December, 11:44 UTC); 9422, 9426, 9429, 9432, 9435 (28 December, 14:03 UTC). The first published readings of these are therefore his. For 9266, 9280, 9284 they date the web page, 27 December, but not the reading. They count the page date as the first publication for 9284. For 9376 they give no date. Which reading of 9266, 9280, 9284, 9376 came first is not known. No page was found there for 9364. The source of each value used here is named in the values file.
 
 **Status.** These are not first decipherments of the code. As far as checked (CypherSolver files, catalogue, texts, research folders and the 13 December audit table `research/audit_2026-12-13_kodst/fits.tsv` with its machine lookups, issues and pull requests, to commit 3c84d992; GitHub-wide code search for the opening groups and for words of the texts; Zenodo; the AI Decipherment Register; the Piłsudski Institute of America's online fonds by register number; repositories of other contributors; web searches; 28 December 2026), no reading of these eleven telegrams was found. CypherSolver describes the sheets ("No interlinear decipherment or associated reading identified") in its `research/sweep_2026-12-12_*` and `sweep_2026-12-13_*` files and in `research/hunt_2026-12-22/wbh_b/held.json`. Its audit table gives, for 9376 (pp. 46 and 48), the digit order used here, but its machine lookup there rests on garbled groups and matches no run of more than three units. Much of the war news of 9432, 9435 and 9376 was published in other words in the General Staff's own communiqués of the same days. The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II (1961) and III (1964), and other printed document series have **not** been searched, so no priority is claimed for the texts.
 

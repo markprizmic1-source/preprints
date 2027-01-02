@@ -1,7 +1,7 @@
 ---
 title: '"Cały prawy brzeg Wisły w naszym posiadaniu": nineteen Polish General Staff cipher telegrams of 16 July to 2 November 1920, from the Battle of Warsaw to the armistice (Kod St I; CAW-WBH I.301.8.640)'
 author: 'Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029)'
-date: "1 January 2027 · working paper, version 3"
+date: "1 January 2027 · working paper, version 4"
 geometry: margin=2.3cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -23,9 +23,11 @@ Of 2,405 code units, **2,326 are read (96.7%)**: 71.7% from the published key's 
 
 **Version 2** corrects one place. Unit 8444 is *dłu-*, not *bli-*, and 3954 is *list*: in 36140a the Polish envoy in Paris is to sign the undertaking "a następnie list dłużny", and afterwards a note of debt. Version 1 had a hole and "bliżny" there. The evidence is in `values.tsv`.
 
+**Change in version 4.** The note on priority is corrected. Version 3 said that George Lasry's lists do not date some of his readings; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Changes in version 3.** Code unit 0903 is *techniczn-* ("technical"), not *związan-*: 36140a has "trudności technicznych". Code unit 7901 is 19, not 20; no printed text uses it.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`), his readings of the following went online on 28 December 2026 at 14:03 UTC, before they appeared here; **the first published readings are therefore his**: 44153: /m/1548; 45998: /m/1544; 50285: /m/1410. For the following his lists do not date the reading, so **which came first is not known**: 36140: /m/1815; 36918: /m/1795, /m/1796; 36920: /m/1793; 36971: /m/1802; 36982: /m/1810; 37907: /m/1828; 38308: /m/1829; 40718: /m/1884; 43057: /m/1943; 44064: /m/1947, /m/1945; 44113: /m/1956, /m/1957; 44131: /m/1960; 44132: /m/1961; 44154: /m/1963; 7516: /m/1709; 45536 (probably /m/1547). The source of each value used here is named in the values file.
+**Priority.** Version 1 of this paper was published on Zenodo on 29 December 2026 at 10:04 UTC. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of these telegrams. By the dates in his lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`), his readings of the following were published earlier: 36140, 40718, 44064, 44153, 45998, 50285 (28 December, 14:03 UTC); 37907 (29 December, 02:04 UTC). The first published readings of these are therefore his. His lists date his reading of the following later than this paper: 36971 (29 December, 13:31 UTC). For 36920, 36982, 44113, 44131, 44132 they date the web page, 27 December, but not the reading. They count the page date as the first publication for 36920, 44113, 44132. For 36918, 38308, 43057, 44154, 7516 they give no date. Which reading of 36918, 36920, 36982, 38308, 43057, 44113, 44131, 44132, 44154, 7516 came first is not known. 45536 is probably his /m/1547, dated 28 December, 14:03 UTC. The source of each value used here is named in the values file.
 
 **Status.** These are not first decipherments: the code was broken by others. As far as checked (CypherSolver at commit `b493608da0`, its issues and pull requests; Zenodo; the AI Decipherment Register; web searches; 29 December 2026), no reading of these telegrams was found. This paper gives full texts. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III; *Bitwa warszawska 1920. Dokumenty operacyjne*; the papers of the Riga conference; the Piłsudski Institute's fonds 701. The war news is partly the same as in the daily communiqués printed by S. Pomarański, *Pierwsza wojna polska* (Warsaw 1920), and those served as a check.
 
