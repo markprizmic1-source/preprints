@@ -3,7 +3,7 @@ title: "“Ilz sont tous resoluz de l'apeller incontinent apres”: two cipher l
 author: 'Mark Vladimir Prizmic`\\`{=latex}`\small`{=latex} Independent Researcher, Anaheim, CA; ORCID 0009-0005-7729-3029'
 header-includes:
   - \usepackage{xurl}
-date: "Working paper, version 2, 29 December 2026 (version 1: 29 December 2026)"
+date: "Working paper, version 3, 1 January 2027 (versions 1 and 2: 29 December 2026)"
 geometry: margin=2.2cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -75,11 +75,13 @@ The transcription (`E.txt`, `F.txt`) has 5,039 letter signs and code words. `che
 - *Stafford.* In June 1603 a grant of land was prepared for Sir Edward Stafford "because the King cannot grant him the office of Chancellor of the Duchy of Lancaster, promised him by the late Queen" [4]. This agrees with letter 2, and Beaumont's words that the man's mother had been with the Queen for forty years fit Lady Dorothy Stafford.
 - *The answer from France.* On 4 April Henri IV wrote to du Tour, in another cipher, that Beaumont's letters of 19 to 24 March had told him of the Queen's illness. Joshua Farrow published that letter on 26 December 2026 [3].
 - *Beaumont's reports to France.* Kermaingant tells the same days from Beaumont's letters to Henri IV and Villeroy of 6 March to 5 April 1603 (BnF Français 15982) [5]. They have the same main facts: the grave illness, the vagrants pressed and shipped to Holland, and a Council ready to proclaim James as soon as the Queen was dead. The letters to du Tour therefore confirm a known story from a second channel. In his narrative of these weeks I did not find the throat swelling, the refused remedies, the arrest of Beinard, the troops for a great lord, or the matter of Stafford.
-- *Beinard.* The arrested gentleman of letter 1 is not identified. Beaumont's spelling would allow Baynham.
+- *Correction in version 3.* Most of those details were in print elsewhere. Raumer published extracts from Beaumont's reports in 1836, with the burst swelling and the refusal of medicine [6]. Teulet printed Beaumont's despatch of 28 March 1603, which has the same plan, the arrest of "Bernard" (our "Beinard"), and the name of the great lord, the earl of Northumberland [7]. I have not found in print the enema, or the letters themselves.
+- *The courier (version 3).* On 1 April Beaumont wrote that Cecil had "at last" promised him a passport for a man to Scotland [8]. On 10 April du Tour answered that "poor La Croix" had been unjustly kept from bringing the first news, and that he had recommended Stafford to James, who wished to see some proof of the late Queen's gift [9]. Cecil's own draft proclamation had meanwhile reached Edinburgh on 23 March by the English calendar, 2 April new style [10]. On 1 April by the English calendar James's secretary told Cecil that the French ambassador in Edinburgh understood that Cecil had "stayed any passage to these parts" [11]. So the warning in letter 1 probably came too late.
+- *Beinard.* The arrested gentleman of letter 1 is "Bernard" in Beaumont's despatch of 28 March, where he is said to have called James a schismatic [7]. He is not otherwise identified.
 
 ## Earlier work and limits
 
-The key is Tomokiyo's. Other letters of the same volume, in other ciphers, were read in December 2026 by Joshua Farrow and Brice Dudout [3]; they are not repeated here. On 29 December 2026 I found no reading or print of these letters in Zenodo, in GitHub (CypherSolver at commit b493608d with its issues and pull requests, and the repositories of several other solvers), in the AI Decipherment Register, or by web search. P. Laffleur de Kermaingant's *Mission de Christophe de Harlay, comte de Beaumont* (1895) was read by machine in Google Books. Volume I, searched whole in the scanned text, cites neither Français 20651 nor these two letters; volume II, the documents, was only searched for the shelfmark, which it does not give. **Not searched:** Beaumont's despatches to Henri IV themselves (BnF Français 15982 and neighbouring volumes, and the copies in the British Library, Kings MS 123), Teulet, Birch, Carte, and the *Calendar of State Papers, Scotland*, XIII. A historian may therefore have quoted these letters already, and I claim only that I found no earlier reading.
+The key is Tomokiyo's. Other letters of the same volume, in other ciphers, were read in December 2026 by Joshua Farrow and Brice Dudout [3]; they are not repeated here. On 29 December 2026 I found no reading or print of these letters in Zenodo, in GitHub (CypherSolver at commit b493608d with its issues and pull requests, and the repositories of several other solvers), in the AI Decipherment Register, or by web search. P. Laffleur de Kermaingant's *Mission de Christophe de Harlay, comte de Beaumont* (1895) was read by machine in Google Books. Volume I, searched whole in the scanned text, cites neither Français 20651 nor these two letters; volume II, the documents, was only searched for the shelfmark, which it does not give. For version 3 the scanned texts of Teulet IV, Raumer, Birch's *Memoirs*, Carte's *General History* III and volume V of the *Lettres missives* of Henri IV were searched as well, and the two letters were not found in them. **Still not searched:** the documents in Kermaingant's volume II, Beaumont's despatches themselves (BnF Français 15982 and neighbouring volumes; British Library, Kings MS 123), the Harlay copies now in the BnF, and the *Calendar of State Papers, Scotland*, XIII. I claim only that I found no earlier printing.
 
 ## Sources
 
@@ -88,3 +90,9 @@ The key is Tomokiyo's. Other letters of the same volume, in other ciphers, were 
 3. J. Farrow, letters of Henri IV and Villeroy to du Tour, 1602–1603, CypherSolver issues 3974 and 4131–4134, 25–26 December 2026; B. Dudout, report on James VI (f. 57r), pull request 4735, 28 December 2026: <https://github.com/dbourdeau/cyphersolver>.
 4. *Calendar of State Papers Domestic, James I, 1603–1610*, ed. M. A. E. Green (London, 1857), June 1603: <https://www.british-history.ac.uk/cal-state-papers/domestic/jas1/1603-10>.
 5. P. Laffleur de Kermaingant, *L'ambassade de France en Angleterre sous Henri IV: Mission de Christophe de Harlay, comte de Beaumont (1602–1605)*, 2 vols (Paris, 1895), vol. I, pp. 79–83.
+6. F. von Raumer, *Contributions to Modern History, from the British Museum and the State Paper Office: Queen Elizabeth and Mary Queen of Scots* (London, 1836), pp. 455–458.
+7. A. Teulet (ed.), *Relations politiques de la France et de l'Espagne avec l'Écosse au XVIe siècle*, IV (Paris, 1862), pp. 290–293.
+8. Teulet, IV, p. 295.
+9. Teulet, IV, pp. 373–374.
+10. J. Bruce (ed.), *Correspondence of King James VI. of Scotland with Sir Robert Cecil and Others in England* (Camden Society, 1861), pp. li–lii, 46–47.
+11. *Calendar of the Cecil Papers in Hatfield House*, XV, ed. M. S. Giuseppi (London, 1930), pp. 27–28: <https://www.british-history.ac.uk/node/95514>.

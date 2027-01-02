@@ -6,3 +6,4 @@
 - `paper.md`: source of the paper.
 Several signs share one letter value. Which of them stands in a given place was noted in one pass and not proof-read, so the choice among signs of equal value can be wrong here and there; it does not change the decoded text. The first transcription was not made blind.
 Transcription, scripts and draft were made with Claude (Anthropic) from the Gallica images. Mark Vladimir Prizmic is the author and is responsible for the text. The letter key is S. Tomokiyo's. No images are included. Licence of text and data: CC BY 4.0.
+Version 3: only `paper.md` is changed (earlier printed evidence added). Transcriptions, tables and results are those of version 2.
