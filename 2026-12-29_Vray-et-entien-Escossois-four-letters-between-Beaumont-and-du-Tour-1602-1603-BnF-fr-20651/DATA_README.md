@@ -6,3 +6,4 @@
 The text of version 1 was read once by applying the key to the enlarged images. For the same cipher with a transcription and a check script see the companion paper on the letters of March 1603.
 Reading, tables and draft were made with Claude (Anthropic) from the Gallica images. Mark Vladimir Prizmic is the author and is responsible for the text. The letter key is S. Tomokiyo's. No images are included. Licence: CC BY 4.0.
 Version 3: `paper.md` corrected (letter 1 is printed in Teulet, *Relations politiques* IV, 1862); four values in `codes.tsv` are taken from Teulet. The transcriptions and `decoded4.txt` are those of version 2, so the four codes are still unsolved there unless `decode4.py` is run again.
+Version 4: `paper.md` corrected and extended from Beaumont's office copies (BnF, Français 15979); codes 26 marked as probable nulls in `codes.tsv`. The sign transcriptions, readings and results files are those of version 2 and do not contain the corrections.
