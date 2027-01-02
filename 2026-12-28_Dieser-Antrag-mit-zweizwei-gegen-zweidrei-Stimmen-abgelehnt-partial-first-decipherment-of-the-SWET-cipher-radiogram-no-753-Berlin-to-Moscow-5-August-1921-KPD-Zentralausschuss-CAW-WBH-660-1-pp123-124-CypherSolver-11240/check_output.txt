@@ -2,7 +2,7 @@ transcribed groups incl. opener: 199  counters removed: 6
 raw payload digits: 970  after framing: 975  grid length: 972  fill: 3
 pairs: 486  unknown pairs: 34
 score (mean 4-gram log-prob): -2.0925 over 482 windows
-words literal: 61 of 95 (64.2%)
+words literal: 61 of 96 (63.5%)
 decryption:
 ansok?lski?omintern.ueentral?sschusszwe?tentag?tzungwir?erpff?tmiteinerre?olut?badiezurd?rchfuehnengderbeschl?ssede?kongressesun?zuunzugammenar?itallergenossenau?fordert.oppowe?iugibteineresstl?tionmitvbilleranerkennungderbeschluesse.einteilderoppositionziehtdievorherigenbedingungenzuruer.resolutionderzdetqulegegenvierstim?nangenommen.antraegemaslowsabgelehnt.frieslandgegenmasemw.frieslandbeantragtzetkininzentralezuwaehlenzentralefuerwahlfrieslandszetkinsmalzahn?inzentrale.dieserantragmitzweizweigegenzweidre?stimmenabgelehnt.?ppozti?srzich?taufdrei?fzeimpe?tralaussch?pes.fr?slandwen??sichscha?fewdnmas??demerverantwortung?losigpheitvorwir?t.prod.sled.
 control, 999 random orders at the same framing: best -3.5261  >= true: 0
