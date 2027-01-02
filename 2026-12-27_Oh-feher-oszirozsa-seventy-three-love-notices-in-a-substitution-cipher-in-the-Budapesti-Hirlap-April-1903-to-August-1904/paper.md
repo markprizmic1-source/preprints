@@ -4,9 +4,11 @@ Mark Vladimir Prizmic
 
 Independent Researcher, Anaheim, CA. ORCID 0009-0005-7729-3029
 
-Working paper, version 1, 27 December 2026. Licence CC BY 4.0.
+Working paper, version 2, 1 January 2027 (version 1: 27 December 2026). Licence CC BY 4.0.
 
 **Abstract.** From 30 April 1903 to 17 August 1904 the Budapest daily *Budapesti Hírlap* printed at least 73 small private notices from one man, Emil, to a married woman he calls Annuska or Nusi. Most stand under the heading “Őszirózsám” (“My aster”); the later ones stand under other headings, many of them in code themselves. All are written in Hungarian in a simple substitution cipher, with some words left in plain. Two keys were used: a self-inverse key of letter pairs until 7 June 1903, and a mixed alphabet from 16 June 1903 on. Both keys were recovered here, and every notice is given with its printed text, a reading and an English translation. The notices tell of a secret love, a forged break-up notice placed in the column by a third person who knew the key, her illness, and his appeals that she leave her husband. No earlier published reading was found.
+
+*Version 2 corrects one reading, in notice 52 (24 January 1904): “ne legyen bizonyíték ellened” (let there be no evidence against you), which version 1 gave as doubtful. Sections 4 and 5 are changed to match. Nothing else is altered.*
 
 ## 1. The notices
 
@@ -42,7 +44,7 @@ The numbers refer to the appendix.
 
 **Autumn 1903.** Grapes for his mother’s birthday, a vintage, a sister, picture postcards to be hidden (22, 29). He counts a month from their first kisses “in the dining room” (27). On 28 October he writes of “the man whose embrace you have to bear, since he has the right to it” (35): she is married. In November he hopes she will go away “for good” to her sister, as a first step, and says it may still be two or three years (38).
 
-**Winter 1903–1904.** He waits daily for her train (43, 44). From January the headings change. She is ill with pneumonia in February, and he begs her not to go to the ball (55, 56). On 26 February he notes that it is “seven months to the day” since the first kiss (57). In March he writes of a large money loss (62).
+**Winter 1903–1904.** He waits daily for her train (43, 44). From January the headings change. On 24 January he tells her not to write, so that there is no evidence against her (52). She is ill with pneumonia in February, and he begs her not to go to the ball (55, 56). On 26 February he notes that it is “seven months to the day” since the first kiss (57). In March he writes of a large money loss (62).
 
 **Spring and summer 1904.** She is seriously ill and must have an operation; he begs her “in tears” to come up to the doctor “if Béla won’t allow it” (63–65). On 28 May: “Béla has betrayed you, the whole world is talking about it … break with him … I have a post, a salary of [6]00 forints” (67). By July she no longer writes. On 26 July, St Anne’s day, he greets her name-day (70); on 10 August her birthday: “For 159 days you have not written, my dear, but let your will be done” (72). The last notice, of 17 August, says he will play in a concert at Baja (73).
 
@@ -50,7 +52,7 @@ He signs Emil, Emilke, Emike, Mor or Mored, Babus, “your gypsy” and once “
 
 ## 5. How far the text can be trusted
 
-The printed lines in the appendix were read from the page and checked on the page a second time. Deciphered with their keys, they agree with the readings in 13,821 of 15,201 letters (90.9%), leaving accents out and not counting supplied letters, decoded headings or passages marked [?]. The agreement is lower where the text is doubtful: 27 notices read through without any doubt; 46 contain at least one doubtful word or passage; in 14 of them (all from 1904, when the writer ran words together most) a larger part remains uncertain. The per-notice figures are in the data file.
+The printed lines in the appendix were read from the page and checked on the page a second time. Deciphered with their keys, they agree with the readings in 13,827 of 15,201 letters (91.0%), leaving accents out and not counting supplied letters, decoded headings or passages marked [?]. The agreement is lower where the text is doubtful: 27 notices read through without any doubt; 46 contain at least one doubtful word or passage; in 14 of them (all from 1904, when the writer ran words together most) a larger part remains uncertain. The per-notice figures are in the data file.
 
 In the readings, letters in square brackets are supplied, [?] marks a doubt, and words in the headings that begin the message are shown in brackets. The old spelling is kept, with modern accents and punctuation. The readings have not been checked by a native reader of Hungarian.
 
@@ -546,11 +548,11 @@ For each notice: number, date, notice number printed under it, page of the month
 
 **Printed:** Zutobréip nhutohuat áirncughuj ontyvág xbusujzim tncsnhigép puauábmo pugaegávij, aucusüará féaüáhovu cuaupufub opuglgév éhvyepty rnregépdi!
 
-**Reading:** Fehérvárra [?] a te héten hiába lestem [?] hű kis öregem; fáj hallgatásod, de ne írj, édes Nusikám, ne legyen bizonyítéka [?]; ezer édes csókot küld hű Babusod, pá!
+**Reading:** Fehérvárra [?] a te héten hiába lestem [?] hű kis öregem; fáj hallgatásod, de ne írj, édes Nusikám, ne legyen bizonyíték ellened; ezer édes csókot küld hű Babusod, pá!
 
-**English:** [?] this week I watched for you in vain [?], my faithful little old one; your silence hurts, but don't write, sweet Nusika, let there be no proof [?]; a thousand sweet kisses from your faithful Babus, bye!
+**English:** [?] this week I watched for you in vain [?], my faithful little old one; your silence hurts, but don't write, sweet Nusika, let there be no evidence against you; a thousand sweet kisses from your faithful Babus, bye!
 
-**Note:** 'My blade of grass'. Partly doubtful.
+**Note:** 'My blade of grass'. Partly doubtful. Version 1 had 'bizonyítéka [?]'. The printed groups 'aucusüará féaüáhovu cuaupufub' give 'nelegynbi zonyitéke lenedezer': ne legy(e)n bizonyíték el(l)ened; ezer. Two letters are missing in the print.
 
 ### 53. 30 January 1904, notice 23436, file 1904_01 p. 660, heading “I megfagy”, key 2
 

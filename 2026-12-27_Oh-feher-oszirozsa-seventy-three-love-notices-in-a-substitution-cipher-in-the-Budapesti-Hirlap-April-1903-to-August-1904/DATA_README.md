@@ -1,6 +1,6 @@
 # Data for "Óh, fehér őszirózsa!": seventy-three love notices in a substitution cipher in the Budapesti Hírlap, April 1903 to August 1904
 
-Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029), working paper v1, 27 December 2026. Licence CC BY 4.0.
+Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029), working paper v2, 1 January 2027. Licence CC BY 4.0.
 
 | File | What it is |
 |---|---|
