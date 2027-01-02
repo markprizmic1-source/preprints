@@ -1,0 +1,22 @@
+A 15 April 1911, Vega to the Minister of War (UCSD bb65630839, pp. 234-235)
+    filibusteros que ocupan á lamo según informes fidedignos concentran en dicho [punto?] sus elementos para atacar este puerto Tengo ciento treinta de [tropa?] estasponible y dos ametralladoras Con esto podre salir á batirlos fuera este puerto que no es defendible por ser sus casas de madera La presencia del [cañonero?] [General?] guerero aquí parece que los ha contenido
+
+B 16 April 1911, González Cosío to Vega (pp. 256-257; 132 is 32 on p. 256)
+    Sírvase usted decirme si cree necesaria la presencia del guerrero en ese puerto
+
+C 18 April 1911, Vega to the Minister of War (pp. 258-259)
+    Mientras no se aumente [fuerza?] de esta pequeña guarnición si creo necesaria presencia del guerrero en este puerto el cual no ha sido atacado por filibusteros por temor a dicho [cañonero?] Contesto respetuosamente telegrama de usted del dieciséis
+
+numbers 144 | different 65 | used once 27
+cipher words 47 | resting on a guessed whole-word code 6 ['[punto?]', '[tropa?]', '[cañonero?]', '[General?]', '[fuerza?]', '[cañonero?]']
+   b- ba=44 bu=48
+   c- ca=60 ce=61 ci=62
+   d- de=71 di=72 do=73
+   l- la=90 le=91 li=92 lo=93
+   m- ma=98 me=99 mo=101
+   n- ne=105 ni=106
+   p- po=117
+   r- ra=131 re=132 ri=133 ro=134
+   s- sa=143 se=144 si=145
+   t- ta=150 te=151 ti=152 to=153
+families 10 | syllables 29 | places fixed by the first of each family 19 | exceptions 0
