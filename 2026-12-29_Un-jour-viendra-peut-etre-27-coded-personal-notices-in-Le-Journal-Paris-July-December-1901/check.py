@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recompute the counts in the paper from readings_1901_jul_dec_v3.tsv.
+"""Recompute the counts in the paper from readings_1901_jul_dec_v4.tsv.
 coded_words_printed and coded_words_read are aligned word for word; "_" = not read.
 The key is applied to every coded word as printed. "exact" = it gives the reading letter for letter
 (accents, apostrophes and line-end hyphens dropped). Every other word is listed: printed > result = reading."""
@@ -17,7 +17,7 @@ def dec(k,t):
     return t[::-1]
 W=R=X=n9=0;w9=r9=x9=0
 print('no\tdate\tsignature\tcoded\tread\t%\texact\tnot exact')
-rows=list(csv.DictReader(open('readings_1901_jul_dec_v3.tsv',encoding='utf8'),delimiter='\t',quoting=csv.QUOTE_NONE))
+rows=list(csv.DictReader(open('readings_1901_jul_dec_v4.tsv',encoding='utf8'),delimiter='\t',quoting=csv.QUOTE_NONE))
 for r in rows:
     a=r['coded_words_printed'].split();b=r['coded_words_read'].split();assert len(a)==len(b)
     rd=sum(y!='_' for y in b);bad=[f'{x} not read' if y=='_' else f"{x} > {dec(r['key'],x)} = {y}" for x,y in zip(a,b) if y=='_' or dec(r['key'],x)!=y]

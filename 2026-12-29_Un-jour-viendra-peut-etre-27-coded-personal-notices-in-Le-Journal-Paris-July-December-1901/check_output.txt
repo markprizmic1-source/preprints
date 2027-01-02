@@ -34,5 +34,9 @@ no	date	signature	coded	read	%	exact	not exact
 33	1901-12-27	Nice.	6	6	100	6	
 34	1901-12-30	A. R. L.	89	89	100	83	qbsujsbi > partirah = partirai; Ti > sh = si; gbt > fas = pas; ifvsfvk > heureuj = heureux; rvpjrof > quoiqne = quoique; usjtuft > tristes = triste
 35	1901-12-31	A. R. L.	54	54	100	53	Bufoesbj > atendrai = attendrai
-all: 35 notices, 767 coded words, 751 read (97.9%), 706 exact as printed (92.0%), 45 read as misprints, 16 not read
-at 90% or more: 29 notices, 704 coded words, 699 read (99.3%), 655 exact as printed
+36	1901-11-09	A. R. L.	20	20	100	20	
+37	1901-12-05	A. R. L.	79	79	100	77	inpoht > hmongs = longs; jni > imh = il
+38	1901-12-14	A. A. L.	44	44	100	40	Iodnotpmbcmf > hncmnsolable = inconsolable; opo > non = bon; puvu > otut = tout; buutoebou > attsndant = attendant
+39	1901-12-18	A. R. L.	57	57	100	57	
+all: 39 notices, 967 coded words, 951 read (98.3%), 900 exact as printed (93.1%), 51 read as misprints, 16 not read
+at 90% or more: 33 notices, 904 coded words, 899 read (99.4%), 849 exact as printed

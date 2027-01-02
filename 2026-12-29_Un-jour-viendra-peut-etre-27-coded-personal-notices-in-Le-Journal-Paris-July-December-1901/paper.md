@@ -1,9 +1,9 @@
 ---
-title: "\"Un jour viendra peut-être\": 35 coded personal notices in *Le Journal* (Paris), July to December 1901, read from the page images"
+title: "\"Un jour viendra peut-être\": 39 coded personal notices in *Le Journal* (Paris), July to December 1901, read from the page images"
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v3, 29 December 2026
+  Working paper v4, 1 January 2027
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -17,24 +17,25 @@ header-includes: |
 
 # Abstract
 
-The Paris daily *Le Journal* printed private messages in its "Petite correspondance" column, many of them in simple ciphers. This paper gives readings of 35 coded notices from the second half of 1901 that I had not found in any earlier list. One of them has since been read independently by Bryce Adams as well (section 2). In 29 of them at least 90% of the coded words are read (699 of 704). Six are read in part, 71% to 89%. Over all 35, 751 of 767 coded words are read (97.9%).
+The Paris daily *Le Journal* printed private messages in its "Petite correspondance" column, many of them in simple ciphers. This paper gives readings of 39 coded notices from the second half of 1901 that I had not found in any earlier list. One of them has since been read independently by Bryce Adams as well (section 2). In 33 of them at least 90% of the coded words are read (899 of 904). Six are read in part, 71% to 89%. Over all 39, 951 of 967 coded words are read (98.3%).
 
-**This version rests on the page images.** Versions 1 and 2 gave 27 of these notices, all but one from the machine-scanned text alone. All 35 have now been transcribed from images of the newspaper pages. With no repair of any kind, the keys turn 706 of the 767 printed words into the reading letter for letter (92.0%). Another 45 are read as misprints by the newspaper; every one is listed. Sixteen are not read. Section 6 lists what changed.
+**What is new.** Version 4 adds four notices of the couple "A. R. L." (nos. 36 to 39) and corrects the writer of no. 30. Every notice is transcribed from images of the newspaper pages. With no repair of any kind, the keys turn 900 of the 967 printed words into the reading letter for letter (93.1%). Another 51 are read as misprints by the newspaper; every one is listed. Sixteen are not read. Section 6 lists what changed.
 
-The keys are simple: fixed shifts, a reversed alphabet, words or whole notices written backwards, a shift combined with reversed words, and one system in which only the vowels are exchanged. The best notices are three by "Rino", who tells his Louise that he hid in the carriage so that nobody would see him weeping, and a week later gives her the address of "our little nest".
+The keys are simple: fixed shifts, a reversed alphabet, words or whole notices written backwards, a shift combined with reversed words, and one system in which only the vowels are exchanged. The best notices are three by "Rino", who tells his Louise that he hid in the carriage so that nobody would see him weeping, and a week later gives her the address of "our little nest", and the exchange between "B." and "M." in December: on the 14th his eager notice and her cool refusal stand on the same page, and on the 18th he asks her, "yes or no", whether she means to break off.
 
 # 1. Source
 
-The notices were found in the text of the dataset PleIAs/French-PD-Newspapers (Hugging Face), revision b1ce8d9, the same set that CypherSolver used. It holds 359 issue texts of *Le Journal* for 1901, some of them duplicates. A program marked lines whose letters turn into French under a simple key and which are in no published list. The notices here come from that list, except no. 25, which was found while checking no. 23.
+The notices were found in the text of the dataset PleIAs/French-PD-Newspapers (Hugging Face), revision b1ce8d9, the same set that CypherSolver used. It holds 359 issue texts of *Le Journal* for 1901, some of them duplicates. A program marked lines whose letters turn into French under a simple key and which are in no published list. The notices here come from that list, except no. 25, which was found while checking no. 23, and nos. 36 to 39, found later by searching for the signature.
 
-Each notice was then read on the page image at Gallica, 29 December 2026. It is identified by the Gallica identifier of its issue (add it to https://gallica.bnf.fr/ark:/12148/ to open the issue). No newspaper images are reproduced.
+Each notice was then read on the page image at Gallica, 29 December 2026 (nos. 36 to 39: 1 January 2027). It is identified by the Gallica identifier of its issue (add it to https://gallica.bnf.fr/ark:/12148/ to open the issue). No newspaper images are reproduced.
 
 # 2. Earlier work
 
 - **CypherSolver** (D. Bourdeau and contributors), folder research/ audit_2026-12-13_french_shifts, 13 December 2026, checked at commit b493608. It lists 263 *Le Journal* notices of 1901 with machine-shifted text and publishes several harder keys. The position of each notice here was compared with every listed passage of the same issue, in all its tables: none falls inside one. No. 10248 there (A. L. 26, 27 October) is probably by the writer of no. 22 here.
-- **Bryce Adams** (with Gemini), CypherSolver issues #4886, #4918, #4932, #4971, #4972, #5003 and #5004, 29 December 2026, read many series from *Le Journal*. **One of the 35 notices is there too: no. 16 (Z. V. 52., 22 September), in #5004,** posted at 12:43 UTC that day, after version 1 of this paper (12:04 UTC) and made independently of it. His text, from the page image, was better than that of version 1 and is followed here. The other 34 are not in his lists. **He published first the keys of two writers met here:** A. C. X. Z. (a shift of 3, notice of 13 September 1901) and A. R. L. (a shift of 1, notice of 16 December 1901). They are credited to him. CypherSolver holds these papers for him in its catalogue until 12 January 2027.
+- **Bryce Adams** (with Gemini), CypherSolver issues #4886, #4918, #4932, #4971, #4972, #5003 and #5004, 29 December 2026, read many series from *Le Journal*. **One of the 39 notices is there too: no. 16 (Z. V. 52., 22 September), in #5004,** posted at 12:43 UTC that day, after version 1 of this paper (12:04 UTC) and made independently of it. His text, from the page image, was better than that of version 1 and is followed here. The others are not in his lists. **He published first the keys of two writers met here:** A. C. X. Z. (a shift of 3, notice of 13 September 1901) and A. R. L. (a shift of 1, notice of 16 December 1901). They are credited to him. CypherSolver holds these papers for him in its catalogue until 12 January 2027.
 - **Malcolm Werchota** published 60 "D. 11." notices of 1899–1902 on 22 December 2026 (github.com/werchota-ai/discoveries, commit 801eb0c). The D. 11. notice here (no. 21, 2 November 1901) is not among them; the series and its key are his before they are mine.
-- **Mark V. Prizmic**, the coded notices of 1900 (Zenodo 10.5281/zenodo.25751125), January to June 1901 (10.5281/zenodo.25754556), 1895–1899 and 1902 (10.5281/zenodo.25756382), and 1902 (10.5281/zenodo.25756024). None of the 35 is in them. Z. V. 52's reversed alphabet and the "Nice" key (a shift of 2 with reversed words) are used in those papers for the same signatures.
+- **Mark V. Prizmic**, the coded notices of 1900 (Zenodo 10.5281/zenodo.25751125), January to June 1901 (10.5281/zenodo.25754556), 1895–1899 and 1902 (10.5281/zenodo.25756382), 1902 (10.5281/zenodo.25756024) and 1901–1902 (10.5281/zenodo.25774622). None of the 39 is in them. Z. V. 52's reversed alphabet and the "Nice" key (a shift of 2 with reversed words) are used in those papers for the same signatures.
+- **Nos. 36 to 39** were checked on 2 January 2027, 01:31 to 02:36 UTC: CypherSolver (commit f7b0f24e1b; its audit tables; the text of the seven Adams issues above; the newer issues and pull requests on *Le Journal*, by title or text), Werchota's repository (commit 6557ce4), Zenodo, the AI Decipherment Register, GitHub code search and the web. Nothing was found on them. B. Adams read the notice that belongs between nos. 38 and 39, that of 16 December (#4886, #4932).
 - **Other searches**, 29 December 2026, 11:15 to 11:50 UTC and again 14:15 to 14:35 UTC: CypherSolver at commit 7b7478d and its issues to #5016, Zenodo (28 queries, by topic, signature and solver), the AI Decipherment Register (full file), seven solvers' repositories, and web searches. GitHub-wide code search was done for the issues of the eight new notices. Apart from no. 16, nothing was found on these notices. Zenodo 25693905 (L.-M. Lorin, transcriptions of small advertisements in the French press, 1878–1904) is under embargo until 14 February 2027 and could not be compared.
 
 # 3. Method and scoring
@@ -45,7 +46,7 @@ Each notice was then read on the page image at Gallica, 29 December 2026. It is 
 
 **Misprints.** The compositors set these notices letter by letter without understanding them, and made mistakes: u for n, o for v, two letters exchanged. `check.py` applies each key to the text *as printed* and lists every word that does not come out letter for letter. A word is read as a misprint only when one or two letters are wrong and the sense, or another notice by the same writer, fixes it. Otherwise it is left unread.
 
-**Second reading.** All 35 were transcribed from the images and read a second time, blind to the first reading. The keys agreed in every case. Where the two readings of a word differed and neither could be shown to be right, the word is counted as unread.
+**Second reading.** All 39 were transcribed from the images and read a second time, blind to the first reading. The keys agreed in every case. Where the two readings of a word differed and neither could be shown to be right, the word is counted as unread.
 
 **Square brackets** complete abbreviations. They are proposals, as are question marks inside them.
 
@@ -53,7 +54,7 @@ Each notice was then read on the page image at Gallica, 29 December 2026. It is 
 
 | Key | Notices |
 |---|---|
-| Shift of 1, alphabet without W | A. R. L. (30, 32, 34, 35), A. L. (22), D. 11. (21), Nid (3, 24, 26), 11516. (18) |
+| Shift of 1, alphabet without W | A. R. L. (30, 32, 34, 35, 36, 37, 39; printed "A. A. L.", 38), A. L. (22), D. 11. (21), Nid (3, 24, 26), 11516. (18) |
 | Shift of 1 and each word backwards | O. O. O. (7) |
 | Shift of 2, 26 letters | H. (2, 10) |
 | Shift of 2, alphabet without W, and each word backwards | Nice (27, 31, 33) |
@@ -66,7 +67,14 @@ Each notice was then read on the page image at Gallica, 29 December 2026. It is 
 
 **27. 28.** This writer changes only the vowels. Seven more of his notices, from 10 July to 30 August, open with the same key; that of 26 July reads "Pl[us] qu[e] jam[ais] j[e] pens[e] à t[oi], m[on] ch[er] am[our] … j[e] t'ad[ore]" (printed "Pl.qa.jum.j.pons.u.t.m.ch.um … j.tud").
 
-**The writer B.** Notices 30, 32, 34 and 35 are addressed to A. R. L. and close with a number and "B." The number is the day of writing: 13, 25, 28 and 30 December, each printed a day or two later.
+**B. and M.** The notices headed A. R. L. close with a number, which is the day of writing, and with "B." or "M." B. is the man. M. is the woman: in a notice of 2 January 1902 she calls herself "couchée" (1902 paper). Nos. 32, 34, 35, 36, 37, 38 and 39 are by B.; no. 30 is by M. In order:
+
+- 8 November (no. 36): he asks her to come on Sunday morning to "our little sacred temple".
+- 4 December (no. 37): he thanks her for the verses she wrote for his name-day.
+- 13 December: two notices, printed on the same page on the 14th. He counts on "the compensation promised for tomorrow" and will look for the curtain signal at four (no. 38). She writes: "Forgive me, or rather excuse me, if I desert you" (no. 30).
+- 15 December (read by B. Adams): he hopes that her note of the day before is a joke, and would like to know where he stands.
+- 17 December (no. 39): "Once more, yes or no: is the note … the real expression of a wish to break off?"
+- 25 December (no. 32): he has three violets from her and blames his own unkindness. On the 30th he has seen her again (no. 35).
 
 **Nid.** Several more notices to or from this signature in 1901 name "ma Lia", speak of a brochure he sends her, and shorten *je t'aime* to "Ku'bjn", as in no. 3.
 
@@ -74,7 +82,7 @@ Each notice was then read on the page image at Gallica, 29 December 2026. It is 
 
 # 5. The readings
 
-## 5.1 Read to 90% or more (29)
+## 5.1 Read to 90% or more (33)
 
 **1. 4 July, 61.** (bpt6k7624118p). Key: whole notice backwards. Coded words read: 4 of 4 (100%); exact as printed: 4.
 
@@ -216,9 +224,9 @@ From a country where I find very sweet memories again I send you tender caresses
 
 **30. 14 December, A. R. L.** (bpt6k7624281s). Key: shift 1, 25 letters. Coded words read: 35 of 35 (100%); exact as printed: 32.
 
-> Pardonnez-moi, ou plutôt excusez-moi, si je vous fausse compagnie. Nos séances musicales ne me disant rien pour l'instant, je renvoie à une époque indéterminée le plaisir de chanter un duo en votre compagnie. — 13.
+> Pardonnez-moi, ou plutôt excusez-moi, si je vous fausse compagnie. Nos séances musicales ne me disant rien pour l'instant, je renvoie à une époque indéterminée le plaisir de chanter un duo en votre compagnie. — 13 M.
 
-Forgive me, or rather excuse me, if I desert you. As our musical sessions do not tempt me at the moment, I put off to an unknown date the pleasure of singing a duet with you. *Note:* The writer B., who numbers his notices by the day of writing. B. Adams published his notice of 16 December and the key.
+Forgive me, or rather excuse me, if I desert you. As our musical sessions do not tempt me at the moment, I put off to an unknown date the pleasure of singing a duet with you. 13 M. *Note:* Written by M., the woman (see section 4): a polite refusal. No. 38, on the same page, is B.'s notice of the same day. Versions 1 to 3 wrongly gave B. as the writer. B. Adams published B.'s notice of 16 December and the key.
 
 **31. 22 December, Nice.** (bpt6k76242893). Key: shift 2, 25 letters, and each word backwards. Coded words read: 5 of 5 (100%); exact as printed: 4.
 
@@ -228,9 +236,9 @@ I hope you had a good journey. You must be glad. I am quite sad at your leaving.
 
 **32. 27 December, A. R. L.** (bpt6k7624294d). Key: shift 1, 25 letters. Coded words read: 64 of 64 (100%); exact as printed: 63.
 
-> Ma pensée t'a suivie pas à pas toute la nuit, même vers 3 heures. Ai le bon parfum d'amour de ces 3 violettes qui ne me quittent plus. Si tu pouv[ais] entend[re] tout ce q[ue] je leur dis ! Tu le pourrais si, me croyant assez puni de ma méchanceté, tu voulais bien aller lire ma lettre vendredi. Oui, n'est-ce pas, chère aimée ? 25.
+> Ma pensée t'a suivie pas à pas toute la nuit, même vers 3 heures. Ai le bon parfum d'amour de ces 3 violettes qui ne me quittent plus. Si tu pouv[ais] entend[re] tout ce q[ue] je leur dis ! Tu le pourrais si, me croyant assez puni de ma méchanceté, tu voulais bien aller lire ma lettre vendredi. Oui, n'est-ce pas, chère aimée ? — 25 B.
 
-My thoughts followed you step by step all night, even about 3 o'clock. I have the good scent of love of these 3 violets that never leave me. If you could hear all I say to them! You could, if, thinking me punished enough for my unkindness, you would go and read my letter on Friday. Yes, won't you, dear love? 25. *Note:* "amour" (printed bnpos for bnpvs) and "leur" are new against versions 1 and 2.
+My thoughts followed you step by step all night, even about 3 o'clock. I have the good scent of love of these 3 violets that never leave me. If you could hear all I say to them! You could, if, thinking me punished enough for my unkindness, you would go and read my letter on Friday. Yes, won't you, dear love? 25 B. *Note:* "amour" (printed bnpos for bnpvs) and "leur" are new against versions 1 and 2.
 
 **33. 27 December, Nice.** (bpt6k7624294d). Key: shift 2, 25 letters, and each word backwards. Coded words read: 6 of 6 (100%); exact as printed: 6.
 
@@ -240,15 +248,39 @@ I forgot to tell you that I am leaving with the hope of not smoking any more. I 
 
 **34. 30 December, A. R. L.** (bpt6k7624297n). Key: shift 1, 25 letters. Coded words read: 89 of 89 (100%); exact as printed: 83.
 
-> Rien enc[ore] auj[ourd'hui]. Je partirai dem[ain] sans av[oir] eu une seule fois de tes nouv[elles]. Ton sil[ence] m'a gâté la fin de mes vacances. Si au moins tu tenais ta prom[esse] en venant mardi de quatre à six ! Ne serais-tu pas contente de finir l'an avec un [de] ces bons baisers qui n[ou]s rendent si heureux ? — Lundi je te verrai à dix h[eures] et espère causer q[uel]ques min[utes] à cinq si tu peux sortir un inst[ant]. Je t'envoie t[ou]s mes baisers, quoique un peu triste auj[ourd'hui]. — 28.
+> Rien enc[ore] auj[ourd'hui]. Je partirai dem[ain] sans av[oir] eu une seule fois de tes nouv[elles]. Ton sil[ence] m'a gâté la fin de mes vacances. Si au moins tu tenais ta prom[esse] en venant mardi de quatre à six ! Ne serais-tu pas contente de finir l'an avec un [de] ces bons baisers qui n[ou]s rendent si heureux ? — Lundi je te verrai à dix h[eures] et espère causer q[uel]ques min[utes] à cinq si tu peux sortir un inst[ant]. Je t'envoie t[ou]s mes baisers, quoique un peu triste auj[ourd'hui]. — 28 B.
 
-Still nothing today. I leave tomorrow without having had news of you once. Your silence has spoiled the end of my holiday. If only you kept your promise and came on Tuesday from four to six! Would you not be glad to end the year with one of those good kisses that make us so happy? On Monday I shall see you at ten, and hope to talk a few minutes at five if you can get out for a moment. I send you all my kisses, though a little sad today. 28. *Note:* The same writer as A. R. L. "Lundi", "dix" and "nouv[elles]" are new against versions 1 and 2.
+Still nothing today. I leave tomorrow without having had news of you once. Your silence has spoiled the end of my holiday. If only you kept your promise and came on Tuesday from four to six! Would you not be glad to end the year with one of those good kisses that make us so happy? On Monday I shall see you at ten, and hope to talk a few minutes at five if you can get out for a moment. I send you all my kisses, though a little sad today. 28 B. *Note:* Written by B. "Lundi", "dix" and "nouv[elles]" are new against versions 1 and 2.
 
 **35. 31 December, A. R. L.** (bpt6k76242982). Key: shift 1, 25 letters. Coded words read: 54 of 54 (100%); exact as printed: 53.
 
-> Je ne pourr[ai] jam[ais] exprim[er] ce q[ue] j'ai ressenti ce mat[in] en te revoyant. Si tu ne sors p[as] ce soir, je t'en prie, viens demain, j'ai trop besoin de te voir, de te parler, de te serrer d[an]s mes bras. Attendrai chez n[ou]s à partir de trois h[eures] et demie. — 30.
+> Je ne pourr[ai] jam[ais] exprim[er] ce q[ue] j'ai ressenti ce mat[in] en te revoyant. Si tu ne sors p[as] ce soir, je t'en prie, viens demain, j'ai trop besoin de te voir, de te parler, de te serrer d[an]s mes bras. Attendrai chez n[ou]s à partir de trois h[eures] et demie. — 30 B.
 
-I shall never be able to say what I felt this morning on seeing you again. If you do not go out this evening, I beg you, come tomorrow; I need too much to see you, to talk to you, to hold you in my arms. I will wait at our place from half past three. 30. *Note:* The same writer as A. R. L.
+I shall never be able to say what I felt this morning on seeing you again. If you do not go out this evening, I beg you, come tomorrow; I need too much to see you, to talk to you, to hold you in my arms. I will wait at our place from half past three. 30 B. *Note:* Written by B.
+
+**36. 9 November, A. R. L.** (bpt6k7624246b). Key: shift 1, 25 letters. Coded words read: 20 of 20 (100%); exact as printed: 20.
+
+> Viendras-tu dim[anche] mat[in] à not[re] pet[it] temple sacré ? Le prêtre fidèle attendra sa déesse p[ou]r communier dans un long baiser. — 8 B.
+
+Will you come on Sunday morning to our little sacred temple? The faithful priest will wait for his goddess, to take communion in a long kiss. 8 B.
+
+**37. 5 December, A. R. L.** (bpt6k7624272t). Key: shift 1, 25 letters. Coded words read: 79 of 79 (100%); exact as printed: 77.
+
+> J'ai passé la nuit ent[ière] en extase sous l'impress[ion] des strophes adorables de ton délic[ieux] complim[ent] de fête d'hier. Aussi je bénis mes parents de m'avoir donné 5 prénoms, cela fera 5 complim[ents] au moins à savourer d[an]s le ravissement. Mais puisq[ue] mon bébé a si bien récité hier, je lui dois une récomp[ense] auj[ourd'hui] et lui envoie un de ces longs et prof[onds] baisers qu'il aime tant et où je fais passer mon âme toute entière. — 4 B.
+
+I spent the whole night in ecstasy under the spell of the adorable verses of your delicious name-day compliment of yesterday. So I bless my parents for having given me 5 first names: that will make at least 5 compliments to relish in rapture. But since my baby recited so well yesterday, I owe her a reward today and send her one of those long, deep kisses that she loves so much and into which I put my whole soul. 4 B. *Note:* The page prints "inpoht" for mpoht and "jni" for jm.
+
+**38. 14 December, A. A. L.** (bpt6k7624281s). Key: shift 1, 25 letters. Coded words read: 44 of 44 (100%); exact as printed: 40.
+
+> Inconsolable de mon bonh[eur] rentré de hier, je compte sur compensat[ion] prom[ise] demain. Viendrai constater signal rid[eau] à quatre h[eures] précises et irai aussitôt attend[re] ch[ez] n[ou]s où tu trouveras bon feu, bon gîte et le reste. Un tout pet[it] baiser seulem[ent] en attendant. — 13 B.
+
+Inconsolable at yesterday's thwarted (?) happiness, I count on the compensation promised for tomorrow. I will come to check the curtain signal at four o'clock sharp and go at once to wait at our place, where you will find a good fire, a good bed and the rest. Just one tiny kiss meanwhile. 13 B. *Note:* "A. A. L." is taken as a misprint for A. R. L.: same key, and B.'s way of signing. "Bon gîte et le reste" is from La Fontaine's Les deux pigeons. No. 30, on the same page and with the same date, is her refusal. The first letter of opo (bon) and the f of "attendant" are worn; they are counted as misprints.
+
+**39. 18 December, A. R. L.** (bpt6k7624285f). Key: shift 1, 25 letters. Coded words read: 57 of 57 (100%); exact as printed: 57.
+
+> Si je plaisante sur bien des choses, ce n'est jamais sur les sentim[ents] qui viennent du cœur ; je craindrais de provoq[uer] des blessures incurables. — Je comptais sur une rép[onse] pl[us] catégorique. Encore une fois, oui ou non, la note est-elle, sous cette forme ironique plutôt que badine, l'expression réelle d'un désir de rupture ? — 17. B.
+
+If I joke about many things, it is never about the feelings that come from the heart; I should be afraid of causing wounds that cannot be healed. — I was counting on a more definite answer. Once more, yes or no: is the note, in this form more ironic than playful, the real expression of a wish to break off? 17 B.
 
 ## 5.2 Read in part (6)
 
@@ -290,13 +322,20 @@ Are you …? I love you and am sad. Lia. *Note:* The page prints "bTE snf". Two 
 
 
 
-# 6. What changed from versions 1 and 2
+# 6. What changed
+
+**Version 4**
+
+- **Four notices are new:** nos. 36, 37, 38 and 39, all read in full. They are numbered after the others, so that the numbers of version 3 stand.
+- **Corrected:** no. 30 is signed "13 M." Versions 1 to 3 gave B. as its writer; M. wrote it. Its reading is unchanged. The signatures are now given in full in nos. 30, 32, 34 and 35.
+
+**Version 3, against versions 1 and 2**
 
 - **All readings now rest on the page images.** Nearly all the repairs made before are confirmed: the letters supposed there are the letters printed.
 - **Eight notices are new** (nos. 3, 5, 6, 14, 17, 18, 19, 24). Two of them reach 90%; six are given as partial readings.
 - **Corrected or completed:** no. 4 (*sujet*, *jugez*), no. 15 (*vous suis fidèlement attaché*), no. 23 (*sur la porte*), no. 27 (*cœur malade, tu verras comme je serai gentil*), no. 30 (*je renvoie*), no. 32 (*le bon parfum d'amour*; *tout ce que je leur dis*), no. 34 (*nouvelles*; *lundi*; *dix heures*).
 - **Notice numbers have changed**, because the new notices stand in their places by date.
-- **Versions.** v1: 10.5281/zenodo.25753131 (27 notices). v2: 10.5281/zenodo.25756015 (corrected Z. V. 52., here no. 16, and credited B. Adams).
+- **Versions.** v1: 10.5281/zenodo.25753131 (27 notices). v2: 10.5281/zenodo.25756015 (corrected Z. V. 52., here no. 16, and credited B. Adams). v3: 10.5281/zenodo.25758043 (35 notices, all from the page images).
 
 # 7. Limits
 
@@ -307,12 +346,12 @@ Are you …? I love you and am sad. Lia. *Note:* The page prints "bTE snf". Two 
 
 # Data
 
-`Prizmic_2026_Le_Journal_1901b_coded_notices_data_v3.zip`: `readings_1901_jul_dec_v3.tsv` (one row per notice: date, identifier, signature, key, printed text, coded words as printed, coded words read, French, English, note), `check.py` and `check_output.txt` (all counts, every misprint and every unread word), `DATA_README.md`.
+`Prizmic_2026_Le_Journal_1901b_coded_notices_data_v4.zip`: `readings_1901_jul_dec_v4.tsv` (one row per notice: date, identifier, signature, key, printed text, coded words as printed, coded words read, French, English, note), `check.py` and `check_output.txt` (all counts, every misprint and every unread word), `DATA_README.md`.
 
 # References
 
 - Adams, Bryce. CypherSolver issues #4886, #4918, #4932, #4971, #4972, #5003, #5004, December 2026. https://github.com/dbourdeau/cyphersolver/issues/4886
-- Bourdeau, D., and contributors. CypherSolver, folder research/ audit_2026-12-13_french_shifts, commit b493608. https://github.com/dbourdeau/cyphersolver
+- Bourdeau, D., and contributors. CypherSolver, folder research/ audit_2026-12-13_french_shifts, commits b493608 and f7b0f24e1b. https://github.com/dbourdeau/cyphersolver
 - *Le Journal* (Paris), 1901. Bibliothèque nationale de France, Gallica. https://gallica.bnf.fr
 - Lorin, Louis-Marie. Transcriptions d'annonces de presse, 1878-1904. Zenodo (files embargoed). https://doi.org/10.5281/zenodo.25693905
 - PleIAs. French-PD-Newspapers (dataset). Hugging Face.
@@ -320,4 +359,5 @@ Are you …? I love you and am sad. Lia. *Note:* The page prints "bTE snf". Two 
 - Prizmic, Mark Vladimir. 40 coded personal notices in *Le Journal* (Paris), January to June 1901. Zenodo, 2026. https://doi.org/10.5281/zenodo.25754556
 - Prizmic, Mark Vladimir. 42 coded personal notices in *Le Journal* (Paris), 1895–1899 and 1902. Zenodo, 2026. https://doi.org/10.5281/zenodo.25756382
 - Prizmic, Mark Vladimir. 131 coded personal notices in *Le Journal* (Paris), 1902. Zenodo, 2026. https://doi.org/10.5281/zenodo.25756024
-- Werchota, Malcolm. discoveries, `cipher-ads-paris-marseille-1893-1905`, December 2026. https://github.com/werchota-ai/discoveries
+- Prizmic, Mark Vladimir. 70 coded personal notices by two correspondences in *Le Journal* (Paris), 1901–1902. Zenodo, 2026. https://doi.org/10.5281/zenodo.25774622
+- Werchota, Malcolm. discoveries, `cipher-ads-paris-marseille-1893-1905`, commits 801eb0c and 6557ce4. https://github.com/werchota-ai/discoveries
