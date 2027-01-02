@@ -1,5 +1,7 @@
 # Data for: three Polish General Staff cipher telegrams of 13-22 December 1920 to Col. Matuszewski in Riga (Kod St I), old CypherSolver catalogue 9445, 9446
 
+Version 3, 1 January 2027: see "Changes in version 3" in paper.md. The notes below are those of the version before.
+
 Mark Vladimir Prizmic, 1 January 2027 (working paper, version 2, partial reading; version 1: 28 December 2026, https://doi.org/10.5281/zenodo.25733685). CC BY 4.0.
 
 Changes in version 2: values.tsv, unit 7379 added ("wypowiedzeni"); reading and counts of 9446b; title; new sections in the paper. Transcriptions and digit orders are unchanged.

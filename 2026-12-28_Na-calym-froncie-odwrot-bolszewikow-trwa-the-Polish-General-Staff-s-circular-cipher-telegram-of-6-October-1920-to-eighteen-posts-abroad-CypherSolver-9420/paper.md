@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 1"
+date: "1 January 2027 · working paper, version 2"
 ---
 
 # Summary
@@ -18,7 +18,11 @@ An outgoing cipher telegram of the Polish General Staff, dispatch 45983 (registe
 
 Of 125 code units, 90 (72.0%) have a value of grade A or B in the published key. With values published earlier, 106 (84.8%) are read; with the new values, 114 (91.2%). Eleven are open and none is counted as a conjecture. By whole words, 57 of 68 (83.8%) are read.
 
-**Status.** This is not a first decipherment of the code. As far as checked, no reading of this telegram has been published. The checks covered CypherSolver's files to commit e4a8eb43 (28 December 2026, 22:16 UTC), its issues and pull requests, a GitHub-wide code search for the opening groups and the register numbers, Zenodo and web searches. CypherSolver lists the sheet as a hold, "needs transcription" (`research/audit_2026-12-13_kodst/holds.tsv`). Its sweep of 13 December describes it by its opening groups with "no interlinear decipherment or associated reading identified" (`research/sweep_2026-12-13_octoberposts/README.md`). The printed collection *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III (1964), the published documents of the Riga peace talks and the Piłsudski Institute's fonds 701 have **not** been searched, so no priority is claimed.
+**Change in version 2.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`), his readings of the following went online on 28 December 2026 at 14:03 UTC, before they appeared here; **the first published readings are therefore his**: 9420: /m/1545. The source of each value used here is named in the values file.
+
+**Status.** This is not a first decipherment of the code. As far as checked, no reading of this telegram was found. The checks covered CypherSolver's files to commit e4a8eb43 (28 December 2026, 22:16 UTC), its issues and pull requests, a GitHub-wide code search for the opening groups and the register numbers, Zenodo and web searches. CypherSolver lists the sheet as a hold, "needs transcription" (`research/audit_2026-12-13_kodst/holds.tsv`). Its sweep of 13 December describes it by its opening groups with "no interlinear decipherment or associated reading identified" (`research/sweep_2026-12-13_octoberposts/README.md`). The printed collection *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III (1964), the published documents of the Riga peace talks and the Piłsudski Institute's fonds 701 have **not** been searched, so no priority is claimed.
 
 # The document
 

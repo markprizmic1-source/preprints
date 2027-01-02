@@ -1,5 +1,7 @@
 # Data for: three Polish General Staff cipher telegrams of 1-4 December 1920 to Riga (Kod St I), old CypherSolver catalogue 8984, 8985, 8990
 
+Version 3, 1 January 2027: see "Changes in version 3" in paper.md. The notes below are those of the version before.
+
 Mark Vladimir Prizmic, 1 January 2027 (working paper, version 2; version 1: 28 December 2026, https://doi.org/10.5281/zenodo.25732479). CC BY 4.0.
 
 Changes in version 2: values.tsv, unit 7379 is "wypowiedzeni" (before: "trwani"); reading of 8984; new sections in the paper. Counts, transcriptions and digit orders are unchanged.

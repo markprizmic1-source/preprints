@@ -33,7 +33,7 @@ unit	value	tier	evidence
 0875	sz	S	36920 "Wi-[]-nice" Wisznice (communiqué 629)
 0893	zacią	X	in earlier work: B12, p9405; P | 9405 | 7165 "[..]-g-n-ąć natychmiast"; 9405 "[..]-g do armji ochotniczej"
 0896	żąda (key C: oświadcz)	X	in earlier work: B14, p8984, p9275, p9362, p9363, p9383, p9445, p9457; O | companion readings (Batches 8, 14) | 6289 żąda-ć od sowietów; 6837 za-żąda-ła
-0903	związan	X	in earlier work: B2, p8984, p9238; P | working notes B2, companion paper 9238
+0903	techniczn	X	corrected 1 Jan 2027 (before: związan): wojsk kolejowych i []ych; środków []ych; wyposażenia []ego i materjalnego; trudności []e i polityczne
 0936	wojenn	X	in earlier work: p9293; U | open
 0978	się	X	in earlier work: p8975, p8984, p9293, p9317, p9320, p9445, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
 0988	zupełn	X	in earlier work: p9390, p9457; K | key.tsv grade C; every use here fits
@@ -322,7 +322,7 @@ unit	value	tier	evidence
 7827	ch	X	in earlier work: B12, p8974, p8975, p8984, p9248, p9263, p9266, p9293, p9300, p9317, p9363, p9390, p9405, p9416, p9420, p9445, p9457; C | key grade C; fits every use here and in the published texts (Batch 10 rule)
 7865	osob	X	in earlier work: B9, p9238, p9317, p9417, p9427; P | [A] batch 8 value; 9417b "osobistej ochrony"
 7890	wysokośc	N	36140 "w []i 600 franków"; a6491 "zaliczkę []i 250 tysięcy"; a6733
-7901	20	X	in earlier work: batch8, p9293, p9417, p9427; P | batch 8: 19[20]-go r.
+7901	19	X	corrected 1 Jan 2027 (before: 20): 7 Nov 1920 "[] 20"; G. Lasry reads the same
 7915	inwalid	S	36140 "zapomogi dla []ów"
 7931	odej(ść)	X	in earlier work: B19, p9325; [..]^4+ści+u; 6402, 6404 pociąg 14 nie [..]^4
 7949	już	X	in earlier work: p8975, p9293, p9317, p9369, p9457; P | 9321 | published: 2026 12 28_Litwini przekraczaja ja zbrojnie fourteen Polish 

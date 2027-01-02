@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 1"
+date: "1 January 2027 · working paper, version 2"
 ---
 
 # Summary
@@ -12,14 +12,18 @@ date: "28 December 2026 · working paper, version 1"
 Five cipher texts sent by the Polish Supreme Command (Naczelne Dowództwo WP, Oddział II) in March 1920 survive as typed office copies, three with the Hughes tape pasted on the sheet, in the Central Military Archive, Warsaw (CAW-WBH, I.301.8.652, part 2, PDF pp. 98–125). They are in the four-figure staff code *Kod St I*, whose table was rebuilt by Craig Vander Galien and later contributors to CypherSolver (target `kodst1920`). For each text the digit order of the sheet was re-derived from the code's vocabulary alone and checked against random orders. Read with the published table and with values fixed by parallels in other telegrams, the texts give:
 
 * **6832 A** (Ew/5 10166/II, 9 March, to the attaché in Bucharest): orders will be issued to the command of the Podolian Front, in reply to his telegram of 29 February.
-* **6832 B** (same register and day, to the Podolian Front at Ternopil): a Ukrainian insurgent group under Captain Jaraszczuk is operating against the Bolsheviks in the region of Kamieniec; contact should be made with it and it should be helped by sending ammunition.
+* **6832 B** (same register and day, to the Podolian Front at Ternopil): a Ukrainian insurgent group under Captain Jaraszczuk is operating against the Bolsheviks in the region of Mohylów; contact should be made with it and it should be helped by sending ammunition from Kamieniec.
 * **6833** (Ew/4 10168/II, 6 March, to Belgrade and Bucharest): PAT reports a political agreement between Czechoslovakia, Romania and Yugoslavia; verify and report.
 * **6834** (Ew/4 10289A/II, 21 March, to Belgrade): report where the skirmishes between the […] and the Serbs are, who organises them and with what forces.
 * **6839** (Ew/4 11245/II, 17 March, to Budapest): follow more closely the opinions of the Hungarian press on the coup in Germany (the Kapp Putsch).
 
-Of 217 code units, 155 (71.4%) read with values of grade A or B in the published key; 202 (93.1%) read when values supported by parallels or fixed by the sense of a single place are added (each listed with its evidence in the data file). Every text is read to at least 90.9%.
+Of 217 code units, 155 (71.4%) read with values of grade A or B in the published key; 204 (94.0%) read when values supported by parallels or fixed by the sense of a single place are added (each listed with its evidence in the data file). Every text is read to at least 90.9%.
 
-**Status.** These are not first decipherments of the code, and the editors of the key had at least the Bucharest sheet of 6832 in hand: the key's note to unit 8242 (*lutego*) cites "z 29 [8242] (652/2 pp. 98–99, 9 March)". As far as checked (CypherSolver catalogue, targets, issues and pull requests to commit e129e0b; Zenodo; the AI Decipherment Register; web searches), no reading of any of the four telegrams has been published. This paper gives the first published texts.
+**Changes in version 2.** Code unit 0438 is *Mohylów* (on the Dniester), not *Kamieniec*. 6832 B uses 0438 for the region and another unit, 3115, for the place the ammunition is to come from; 3115 is *Kamieniec* in other telegrams, so 0438 should be another place. With 2970 = *kur* (*pro-kur-ator* in 9417) the place in brackets reads *Kuryłówka*; it is probably one of the Kuryłowce villages of the Mohylów district, which was not checked on a map. The count rises from 202 to 204 of 217 units.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 6832: /m/2260, /m/2261; 6833: /m/2262; 6834: /m/2266; 6839: /m/2275. The source of each value used here is named in the values file.
+
+**Status.** These are not first decipherments of the code, and the editors of the key had at least the Bucharest sheet of 6832 in hand: the key's note to unit 8242 (*lutego*) cites "z 29 [8242] (652/2 pp. 98–99, 9 March)". As far as checked (CypherSolver catalogue, targets, issues and pull requests to commit e129e0b; Zenodo; the AI Decipherment Register; web searches), no reading of any of the four telegrams was found. This paper gives texts.
 
 # The documents
 
@@ -49,16 +53,16 @@ The catalogue counts 6832 once and calls p. 100 "a second version". It is a diff
 
 6839 (22 units) falls short of the acceptance rule on the frequency fit, but its order is far above every random order, and every swap of two digits loses four to six key values; when only units with grade A/B values are scored, the same order is found with margin 20.8 and 16.8 above the null.
 
-**Counting.** A unit is counted as read if its key value is grade A or B; or if it has a value supported by at least one independent use elsewhere that makes sense (P); or if its key value is grade C and every use, this one included, fits (C); or if it stands in one place only but the split is natural, the key's own definition of grade B (S); or if the reading is forced by the key (F). Units whose value cannot be identified stay unread. New values (data file `values.py`) include: 0438 *Kamieniec* ("na [0438] podolsk-i"; "wzdłuż Dniestru od [0438] do"); 6405 *wysłan-* (seven uses: "zostanie [6405]y", "dywizja [6405]e do Rosji", "będą [6405]e"); 1581 *nawiązać* ("[1581] łączność z Rygą"); 0897 *naboi* ("karabinów i miljon[ów] [0897]"); 8628 *ka* ("marszał[8628]", "wal[8628]ch"); 3829 *podolsk-* ("dow. frontu [3829]iego" also in 6851); 0910 *Czechosłowac-* ("rokowania między [0910] a Jugosławją"); 0942 *opinj-* and 5690 *przewrot-* ("stanowisko rządu wobec niemieckiego [5690]u", 652/2 p. 126); 1820, a separator (about twenty uses, all between clauses); 8066 *organizow-*; 6604 *ter-* and 9448 *um* (terytorjum). Unit 7814 = "keep the first nine letters" is from Prizmic (2026, catalogue 6743). The audit decodes of other 652 sheets (CypherSolver `research/audit_2026-12-13_kodst`) rest on OCR and are noisy; they were used only as parallels.
+**Counting.** A unit is counted as read if its key value is grade A or B; or if it has a value supported by at least one independent use elsewhere that makes sense (P); or if its key value is grade C and every use, this one included, fits (C); or if it stands in one place only but the split is natural, the key's own definition of grade B (S); or if the reading is forced by the key (F). Units whose value cannot be identified stay unread. New values (data file `values.py`) include: 0438 *Mohylów* (version 1: *Kamieniec*; "na [0438] podolsk-i"; "wzdłuż Dniestru od [0438] do"); 6405 *wysłan-* (seven uses: "zostanie [6405]y", "dywizja [6405]e do Rosji", "będą [6405]e"); 1581 *nawiązać* ("[1581] łączność z Rygą"); 0897 *naboi* ("karabinów i miljon[ów] [0897]"); 8628 *ka* ("marszał[8628]", "wal[8628]ch"); 3829 *podolsk-* ("dow. frontu [3829]iego" also in 6851); 0910 *Czechosłowac-* ("rokowania między [0910] a Jugosławją"); 0942 *opinj-* and 5690 *przewrot-* ("stanowisko rządu wobec niemieckiego [5690]u", 652/2 p. 126); 1820, a separator (about twenty uses, all between clauses); 8066 *organizow-*; 6604 *ter-* and 9448 *um* (terytorjum). Unit 7814 = "keep the first nine letters" is from Prizmic (2026, catalogue 6743). The audit decodes of other 652 sheets (CypherSolver `research/audit_2026-12-13_kodst`) rest on OCR and are noisy; they were used only as parallels.
 
 | Text | Units | Key A/B | + P | + C | + S/F | Read | % |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 6832 A | 23 | 16 | 2 | 3 | 0 | 21 | 91.3 |
-| 6832 B | 72 | 52 | 6 | 7 | 3 | 68 | 94.4 |
+| 6832 B | 72 | 52 | 8 | 7 | 3 | 70 | 97.2 |
 | 6833 | 51 | 38 | 5 | 5 | 0 | 48 | 94.1 |
 | 6834 | 49 | 34 | 8 | 1 | 2 | 45 | 91.8 |
 | 6839 | 22 | 15 | 4 | 1 | 0 | 20 | 90.9 |
-| All | 217 | 155 | 25 | 17 | 5 | 202 | 93.1 |
+| All | 217 | 155 | 27 | 17 | 5 | 204 | 94.0 |
 
 # Texts
 
@@ -67,8 +71,8 @@ Square brackets: unread unit(s); round brackets in the English: supplied words.
 **6832 A.** *Na tamt[ejszy] nr 9[…] z 29 lutego. Wydane zostaną […]e rozkazy dow[ództwu] frontu podolskiego.*
 "In reply to your no. 9… of 29 February: […] orders will be issued to the command of the Podolian Front."
 
-**6832 B.** *W rejonie Kamieńca ([…]yłówka[…]) operuje przeciw bolszewikom ukraińska grupa powstańcza kapitana Jaraszczuka, z którą należałoby nawiązać kontakt i pomóc jej drogą wysłania jednego do dwóch tysięcy rosyjskich i […]kich naboi z […].*
-"In the region of Kamieniec ([…]yłówka[…]) a Ukrainian insurgent group under Captain Jaraszczuk is operating against the Bolsheviks. Contact should be made with it, and it should be helped by sending one to two thousand Russian and […] rounds from […]." The code spells *rejonie* as r-e-o-nie; the syllable *ra* in the name rests on a grade C unit, so *Jaroszczuk* is possible; the captain is not identified.
+**6832 B.** *W rejonie Mohylowa (Kuryłówka […]) operuje przeciw bolszewikom ukraińska grupa powstańcza kapitana Jaraszczuka, z którą należałoby nawiązać kontakt i pomóc jej drogą wysłania jednego do dwóch tysięcy rosyjskich i […]kich naboi z Kamieńca.*
+"In the region of Mohylów (Kuryłówka […]) a Ukrainian insurgent group under Captain Jaraszczuk is operating against the Bolsheviks. Contact should be made with it, and it should be helped by sending one to two thousand Russian and […] rounds from […]." The code spells *rejonie* as r-e-o-nie; the syllable *ra* in the name rests on a grade C unit, so *Jaroszczuk* is possible; the captain is not identified.
 
 **6833.** *P.A.T. podaje depeszę z […] z 4 marca o zawarciu umowy politycznej w […]u […]u między Czechosłowacją, Rumunją i Jugosławją. Sprawdzić i donieść o wyniku telegraficznie.*
 "PAT reports a telegram from […] of 4 March on the conclusion of a political agreement in […] between Czechoslovakia, Romania and Yugoslavia. Verify and report the result by telegraph." The wording repeats the formula of 6435 ("Gazeta Warszawska podaje depeszę … sprawdzić i donieść o wyniku telegraficznie").

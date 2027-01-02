@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "29 December 2026 · working paper, version 2 (version 1: 28 December 2026)"
+date: "1 January 2027 · working paper, version 3"
 ---
 
 # Summary
@@ -21,7 +21,11 @@ Of 447 code units, 317 (70.9%) read with values of grade A or B in the published
 
 **Changes in version 2.** One word of 9240 is withdrawn. Version 1 read "thousand *tons* a day" of coal, with *ton* (unit 3885) forced by the sense. In three telegrams read since, the same unit is *możliw-*, "possible" (*zawarcie rozejmu możliwe*, 9381; *mało możliwe*, 8986; 7027). *Ton* is therefore only a conjecture here and is no longer counted; "if possible, daily" cannot be excluded. Ten units that were open are now read from other telegrams. They give the *endangered* movement of military transports, the *allocation* (*przydzielenie*) of four thousand coal wagons and a hundred *locomotives* (*parowozów*), and the *Supreme Council* (*Najwyższej Rady*) of the Allies in 9240; the commission for the *marking out* (*wyznaczenia*) of the border in 9238; the first word, *umowa* ("agreement"), of 9239; and parts of a telegram number in 9282. One key value is corrected: 5716 is *-ej* (key: *-e*). The digit orders and transcriptions are unchanged.
 
-**Status.** These are not first decipherments: the key is not ours, and CypherSolver has shown rough machine look-ups of these pages, made from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`). The editors of the key had 9239 in hand: their note to unit 8235 (*odpowiedni*) quotes a phrase from "652/1 p. 29". As far as checked, no full text of any of the five has been published. The numbers are those of the CypherSolver audit; the entries are no longer in its catalogue.
+**Changes in version 3.** Code unit 0903 is *techniczn-* ("technical"), not *związan-*: 9239 speaks of technical difficulties in obtaining the maps.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9238: /m/2129; 9239: /m/2130; 9240: /m/2132; 9251: /m/2131; 9282: /m/2143. The source of each value used here is named in the values file.
+
+**Status.** These are not first decipherments: the key is not ours, and CypherSolver has shown rough machine look-ups of these pages, made from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`). The editors of the key had 9239 in hand: their note to unit 8235 (*odpowiedni*) quotes a phrase from "652/1 p. 29". As far as checked, no full text of any of the five was found. The numbers are those of the CypherSolver audit; the entries are no longer in its catalogue.
 
 # The documents
 
@@ -85,9 +89,9 @@ After "p-a-r-i-s" come the cipher groups 9999 6095 and then text in a second dig
 
 *Wyznacz-* (8131) also stands in *został wyznaczony* (9468), *posłów wyznaczonych* (27375) and *wyznaczać odpowiedni tabor* (9245). The deputy's name ends in *-ewski*; the two units before it are unread and we do not identify him. For *mógł* the sheet and tape have 6976, which gives *kont(akt)*; 6975 would give *mógł*. We take this as a clerk's slip and count the unit as unread. *Paryż* (unit 2464) is inferred from this telegram and 9239.
 
-**9239.** *Umowa o […]j granicy polsko-niemieckiej przes(łano?) dnia 15-go stycznia. Wobec trudności związanych z otrzymaniem map z Berlina, […]aniem do oddziałów i wydaniem nowych, a odwołaniem […]ch rozkazów, Naczdow z[…]ało na razie […] obsadzić linję już wykreśloną, aby nie odwlekać z tego powodu okupacji. Po otrzymaniu map wojska nasze zajmą umow(io)ną w Paryżu linję. Pan generał zawiadomi o tem odpowiednie władze koalicyjne i niemieckie.*
+**9239.** *Umowa o […]j granicy polsko-niemieckiej przes(łano?) dnia 15-go stycznia. Wobec trudności technicznych z otrzymaniem map z Berlina, […]aniem do oddziałów i wydaniem nowych, a odwołaniem […]ch rozkazów, Naczdow z[…]ało na razie […] obsadzić linję już wykreśloną, aby nie odwlekać z tego powodu okupacji. Po otrzymaniu map wojska nasze zajmą umow(io)ną w Paryżu linję. Pan generał zawiadomi o tem odpowiednie władze koalicyjne i niemieckie.*
 
-"The agreement on the […] Polish-German border [was sent?] on 15 January. In view of the difficulties of obtaining maps from Berlin, […]ing them to the units, issuing new orders and recalling the […] ones, the Supreme Command has […] for the time being […] to occupy the line already drawn, so that the occupation is not delayed for this reason. When the maps arrive our troops will take the line agreed in Paris. You will inform the proper Allied and German authorities of this."
+"The agreement on the […] Polish-German border [was sent?] on 15 January. In view of the technical difficulties of obtaining maps from Berlin, […]ing them to the units, issuing new orders and recalling the […] ones, the Supreme Command has […] for the time being […] to occupy the line already drawn, so that the occupation is not delayed for this reason. When the maps arrive our troops will take the line agreed in Paris. You will inform the proper Allied and German authorities of this."
 
 The takeover of the lands given to Poland by the Treaty of Versailles had just begun: Leszno was entered on 17 January. B. Polak describes the *linia wytyczna*, a guide line on the maps of the operation, which the troops held where the treaty named only places, until a commission marked the border (Polak, "Wojskowe aspekty rewindykacji Leszna", pp. 119–120). The "line already drawn" may be this one; the telegram does not say so.
 
@@ -97,7 +101,7 @@ The takeover of the lands given to Poland by the Treaty of Versailles had just b
 
 # New values
 
-The data file `values.tsv` lists 67 entries with their evidence, one of them (*ton*) a conjecture that is not counted. Those most useful for other telegrams: *posiedzeni-* 7482, *komisj-* 7668, *proszę* 9132, *zastęp-* 7153, *uzna-* 0827, *by* 3301, *związan-* 0903, *otrzyman-* 2436, *obsadz-* 4711, *linję* 3726, *okupac-* 7887, *zajmow-* 8675, *mandat* 3151, *wstrzym-* 3097, *rzą* 5844, *wzmożon-* 3786, *dowoz* 3256, *gór-* 9455, *żo* 7063, *dzienn-* 3133, *interwenjować* 7477, *dzisiaj* 8276, *dziś* 6558, *koalicj-* 0498, *prośb-* 6517, *powołać* 7559, *iż* 9528, *otrzymują* 0211, *bez* 9215, *ża* 1938, *wyznacz-* 8131, *umowa* 1835, *przydzielenie* 4856, *najwyższ-* 9707, *zagroż-* 2952, *paro* 5736. Unit 5631 is a separator. Unit 8565, given in the key as *icze* (grade C), is *ce*: *wal-ce*, *opie-ce*, *Pols-ce*. The values *wziąć* 1475 and *ek* 2166 were proposed earlier by agp1p7 (CypherSolver PR 3597). Some parallels come from OCR rows of the CypherSolver audit, which are noisy; these are marked *ocr*.
+The data file `values.tsv` lists 67 entries with their evidence, one of them (*ton*) a conjecture that is not counted. Those most useful for other telegrams: *posiedzeni-* 7482, *komisj-* 7668, *proszę* 9132, *zastęp-* 7153, *uzna-* 0827, *by* 3301, *techniczn-* 0903 (versions 1 and 2: *związan-*), *otrzyman-* 2436, *obsadz-* 4711, *linję* 3726, *okupac-* 7887, *zajmow-* 8675, *mandat* 3151, *wstrzym-* 3097, *rzą* 5844, *wzmożon-* 3786, *dowoz* 3256, *gór-* 9455, *żo* 7063, *dzienn-* 3133, *interwenjować* 7477, *dzisiaj* 8276, *dziś* 6558, *koalicj-* 0498, *prośb-* 6517, *powołać* 7559, *iż* 9528, *otrzymują* 0211, *bez* 9215, *ża* 1938, *wyznacz-* 8131, *umowa* 1835, *przydzielenie* 4856, *najwyższ-* 9707, *zagroż-* 2952, *paro* 5736. Unit 5631 is a separator. Unit 8565, given in the key as *icze* (grade C), is *ce*: *wal-ce*, *opie-ce*, *Pols-ce*. The values *wziąć* 1475 and *ek* 2166 were proposed earlier by agp1p7 (CypherSolver PR 3597). Some parallels come from OCR rows of the CypherSolver audit, which are noisy; these are marked *ocr*.
 
 # Search for earlier work
 

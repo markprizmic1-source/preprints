@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "1 January 2027 · working paper, version 2 (partial reading; version 1: 28 December 2026)"
+date: "1 January 2027 · working paper, version 3"
 ---
 
 # Summary
@@ -28,6 +28,8 @@ Of 734 code units, 470 (64.0%) have a value of grade A or B in the published key
 * Unit 7379, open in version 1, is *wypowiedzeni-* ("notice"). 9446b therefore reads "przedłużenie terminu wypowiedzenia rozejmu do 6 tygodni": the *notice period* of the armistice, not the armistice, was to be lengthened to six weeks. The title, which had left out the unread word, is corrected. The reasons are given under "The notice period".
 * *Naczdow* is the High Command (Naczelne Dowództwo), not "the Commander-in-Chief".
 * One more unit and one more word are read. A section sets the telegram beside the memoir of the chief delegate, Jan Dąbski. The digit orders and transcriptions are unchanged.
+
+**Changes in version 3.** Code unit 0218 is a sign, "drop the last letter of the entry before it" (shown in 10.5281/zenodo.25752907), not *przekracza*. In the text this takes the false *przekracza* out of one word, the adjective in *-yjnym*, which is open again.
 
 **An earlier reading, found after version 1.** George Lasry has read these telegrams in part on his site The WWI Cipher Repository (www.ww1ciphers.com; 9445 (no. 58875): /m/1455; 9446a (no. 57593, 13 December): /m/1461; 9446b (no. 57593, 14 December): /m/1458), with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`) his readings went online on 28 December 2026 at 14:03 UTC, some hours before version 1 of this paper. **The first published readings are therefore his.** The checks for the earlier version did not cover his site; the readings were found on 1 January 2027. The source of each value used here is named in `values.tsv`. In his texts unit 7379 is open.
 
@@ -96,7 +98,7 @@ Zaznacza się, że tak ważne <..> nasze, jak przedłużenie terminu wypowiedzen
 *It is pointed out that concessions of ours as important as the lengthening of the notice period of the armistice to 6 weeks must be duly <..> by the Bolsheviks according to the 3 points set out in <report> no. 5 (<..> prisoners of war <..>) and in accordance with the High Command's <..> instruction. Transit and trade before the signing of the peace are not to be agreed to, in the interests of defence. <..> we have no <..> means <..> until the final conclusion of the peace. The experience so far with Soviet prisoners <..> is <..>. <..> the need to keep the army mobilised at present, when there is no <..> at home and they are not in a state of war abroad.*
 
 **9446b part 3.**
-Stale i <..> <..> – <..> i na wewnątrz – by naszą <..>ość nie podkopywano, co wobec e-tycz-nie tak <..> <..>cego partnera podkreślam. Co się <..> groźby pilnego organizowania <..> sowieckich sił obcych <..>, to żadnych zobowiązań brać na siebie nie możemy i prowadzenie tej sprawy należy (do) delegacji cywilnej. <..> – by jo· odpowiednio <..> zrozum<..> jego <..>ę i nie <..> <..>, jaką on <..>a, stawiając ciągle zarzuty. Tem samem [jesteśmy] zmuszeni wskazać w szczegółach na <..>ie bolszewików, którzy odejściem na północy od Nieświeża do granicy w dniu <..> października <..> 18 października pierwsi <..>yli przeciw wyraźnym <..> <..>m warunkom przekracza-yjny-m. Komunikuje się: <..> armja pozostawiła 2 <..> kolejowe w o-że-ni nie nad<..>·, celem zabezpieczenia mostu w myśl umowy <..>iej z dnia 25 bm.
+Stale i <..> <..> – <..> i na wewnątrz – by naszą <..>ość nie podkopywano, co wobec e-tycz-nie tak <..> <..>cego partnera podkreślam. Co się <..> groźby pilnego organizowania <..> sowieckich sił obcych <..>, to żadnych zobowiązań brać na siebie nie możemy i prowadzenie tej sprawy należy (do) delegacji cywilnej. <..> – by jo· odpowiednio <..> zrozum<..> jego <..>ę i nie <..> <..>, jaką on <..>a, stawiając ciągle zarzuty. Tem samem [jesteśmy] zmuszeni wskazać w szczegółach na <..>ie bolszewików, którzy odejściem na północy od Nieświeża do granicy w dniu <..> października <..> 18 października pierwsi <..>yli przeciw wyraźnym <..> <..>m warunkom <..>yjnym. Komunikuje się: <..> armja pozostawiła 2 <..> kolejowe w o-że-ni nie nad<..>·, celem zabezpieczenia mostu w myśl umowy <..>iej z dnia 25 bm.
 *Constantly and <..>, outside and at home, so that our <authority> is not undermined, which I stress in view of so <..> a partner. As for the threat(?) of urgent organising of foreign forces <against> the Soviets, we cannot take on any obligations, and the conduct of this matter belongs to the civil delegation. <..> so that he may duly <..> understand his <..> and not <..> which he <..>, constantly making accusations. For this reason [we are] obliged to point out in detail the <conduct> of the Bolsheviks, who, by withdrawing in the north from Nieśwież to the border on <..> October <instead of> 18 October, were the first to <break> the explicit terms <..>. It is reported: the <..> army left 2 railway <..> at <..> to secure the bridge under the <..> agreement of the 25th of this month.*
 
 **9445** (22 December).

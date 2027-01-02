@@ -1,5 +1,7 @@
 # Data for: two Polish General Staff cipher telegrams to Vienna (6 November 1920) and Bucharest (22 December 1920), read in part (Kod St I)
 
+Version 2, 1 January 2027: see "Changes in version 2" in paper.md. The notes below are those of the version before.
+
 Mark Vladimir Prizmic, 29 December 2026 (working paper v1). CC BY 4.0.
 
 | File | Content |

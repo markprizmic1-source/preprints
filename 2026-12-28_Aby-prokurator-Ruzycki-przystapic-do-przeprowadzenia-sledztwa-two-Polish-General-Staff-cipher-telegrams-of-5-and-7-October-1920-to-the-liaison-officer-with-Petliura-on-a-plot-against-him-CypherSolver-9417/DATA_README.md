@@ -1,5 +1,7 @@
 # Data for: two Polish General Staff cipher telegrams of 5 and 7 October 1920 to the liaison officer with Petliura (Kod St I), CypherSolver audit no. 9417 and telegram 45460/II
 
+Version 2, 1 January 2027: see "Changes in version 2" in paper.md. The notes below are those of the version before.
+
 Mark Vladimir Prizmic, 28 December 2026 (working paper v1). CC BY 4.0.
 
 | File | Content |

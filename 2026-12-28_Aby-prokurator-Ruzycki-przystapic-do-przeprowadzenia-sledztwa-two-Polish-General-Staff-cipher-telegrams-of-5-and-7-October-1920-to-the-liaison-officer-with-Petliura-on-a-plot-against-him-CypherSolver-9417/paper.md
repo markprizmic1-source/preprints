@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 1"
+date: "1 January 2027 · working paper, version 2"
 ---
 
 # Summary
@@ -16,7 +16,11 @@ Two outgoing cipher telegrams of the Polish Supreme Command (Naczelne Dowództwo
 
 Of 190 code units, 136 (71.6%) read with grade A or B values of the published key, and 179 (94.2%) with fitting grade-C key values and values supported by parallels or forced by the word. 9417 is read to 94.8% and 45460/II to 93.6%. Without the 11 units whose value rests on these two telegrams alone, the shares are 92.7% and 84.0%.
 
-**Status.** These are not first decipherments: the key is not ours, and CypherSolver has shown rough machine look-ups of p. 35 (OCR) since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`). Its sweep of 13 December lists 9417 as open, with no reading. 45460/II on p. 36 is not in the audit list. As far as checked, no text of either telegram has been published. The plot is not identified here with any event known from the literature; that has not been searched (see below).
+**Changes in version 2.** Two values in the data file are corrected: unit 7901 is 19, not 20, and unit 9938 is 27, not 30. No printed text changes.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`) the readings of the following appeared here some hours before his (28 December 2026, 14:03 UTC): 45460: /m/1535; 9417: /m/1534. The source of each value used here is named in the values file.
+
+**Status.** These are not first decipherments: the key is not ours, and CypherSolver has shown rough machine look-ups of p. 35 (OCR) since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`). Its sweep of 13 December lists 9417 as open, with no reading. 45460/II on p. 36 is not in the audit list. As far as checked, no text of either telegram was found. The plot is not identified here with any event known from the literature; that has not been searched (see below).
 
 # The documents
 

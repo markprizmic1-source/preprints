@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 2"
+date: "1 January 2027 · working paper, version 3"
 ---
 
 # Summary
@@ -15,11 +15,15 @@ Five outgoing cipher telegrams of the Polish Supreme Command, sent between 14 an
 * **9391** (24865, 17 June, circular, with addenda to Helsinki and Washington): Kiev evacuated in good order, the troops across the Teterev, a town briefly lost and retaken; Soviet attempts to cross the Berezina beaten off. The addenda are about the special cipher.
 * **9392** (25071, 17 June, to the military plenipotentiary in London): the Supreme Command agrees to a visit by Major Battine, war correspondent of the *Daily Telegraph*.
 * **9393** (26203, 20 June, circular, with an addendum to Stockholm): Budyonny's 4th Cavalry Division beaten near Radomyśl; the army falls back from Kiev to the line Korosten–Khabnoye–Martynovichi. Stockholm is to send news of a coming congress.
-* **9394** (26242, 24 June, circular, with an addendum to Riga): a line held in Podolia and Volhynia from Kamieniec to the Sluch; Budyonny's attempt to force the Zvyahel–Rivne line beaten off with heavy losses. Riga is to check reports that the Latvian–German peace treaty gives Germany free transit, a risk of arms reaching Russia.
+* **9394** (26242, 24 June, circular, with an addendum to Riga): a line held in Podolia and Volhynia from Mohylów to the Sluch; Budyonny's attempt to force the Zvyahel–Rivne line beaten off with heavy losses. Riga is to check reports that the Latvian–German peace treaty gives Germany free transit, a risk of arms reaching Russia.
 
 Of 680 code units in the message texts, 492 (72.4%) read with values of grade A or B in the published key, and 657 (96.6%) when values supported by parallels or by the printed communiqués, key values of grade C that fit, and new values are added. Every telegram is read to at least 94.4%. Without the new values that rest on one place only (grade B below), the total is 91.2%, and 9393 (88.2%) and 9394 (90.3%) are the weakest.
 
-**Status.** These are not first decipherments: the key is not ours, and CypherSolver has shown rough machine look-ups of these pages, made from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`). The editors of the key cite one page (640/4 p. 35, for unit 0996). As far as checked, no full text of any of the five has been published. The numbers are those of the CypherSolver audit; the entries are no longer in its catalogue. **The war news itself was public.** The four circular reports paraphrase, and in places repeat almost word for word, the General Staff's daily press communiqués of 10–23 June 1920, printed by Pomarański in December 1920 (see "The printed communiqués" below). What is new here is the text of the telegrams as sent, the order in which the news was passed to the missions, and the parts that are not in print: 9392 and the addenda to Helsinki, Washington, Stockholm and Riga.
+**Changes in version 3.** Code unit 0438 is *Mohylów*, not *Kamieniec*: in 9394 the Podolian end of the line is Mohylów on the Dniester.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9390: /m/1611; 9391: /m/1621; 9393: /m/1632; 9394: /m/1637. No page was found there for 9392. The source of each value used here is named in the values file.
+
+**Status.** These are not first decipherments: the key is not ours, and CypherSolver has shown rough machine look-ups of these pages, made from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`). The editors of the key cite one page (640/4 p. 35, for unit 0996). As far as checked, no full text of any of the five was found. The numbers are those of the CypherSolver audit; the entries are no longer in its catalogue. **The war news itself was public.** The four circular reports paraphrase, and in places repeat almost word for word, the General Staff's daily press communiqués of 10–23 June 1920, printed by Pomarański in December 1920 (see "The printed communiqués" below). What is new here is the text of the telegrams as sent, the order in which the news was passed to the missions, and the parts that are not in print: 9392 and the addenda to Helsinki, Washington, Stockholm and Riga.
 
 **Version 2** adds the comparison with the communiqués, which version 1 had not made, and four readings that the print confirms (Koziatyn, Radomyśl, 800, 600).
 
@@ -99,10 +103,10 @@ Stockholm: *Należy zebrać i nadsyłać wiadomości o mającym się odbyć zje�
 
 *Martynowicze* is built as *mar-ty-[1393]-[4066]*; the values *now* and *icze* are forced by the name, and Martynovichi lies on the Korosten–Ovruch side of the Kiev evacuation route, which fits but was not checked on a 1920 map.
 
-**9394.** *Na Podolu i Wołyniu oddziały nasze obsadziły linję: Kamieniec – Nowo[konstantynów] – linja rzeki Słuczy, Uborci i Sławecznej. [Zacięte] walki na linji rzeki Sławecznej [mają] dla nas pomyślny charakter. Armja konna Budiennego, która [usiłowała] sforsować linję Zwiahel–Równo, została [pobita], poniósłszy ciężkie straty. Wzdłuż Berezyny naogół bez zmian. Na północnym odcinku naszego frontu wszystkie ataki bolszewików odparte. Koncentracja sił nieprzyjacielskich trwa w dalszym ciągu.*
+**9394.** *Na Podolu i Wołyniu oddziały nasze obsadziły linję: Mohylów – Nowo[konstantynów] – linja rzeki Słuczy, Uborci i Sławecznej. [Zacięte] walki na linji rzeki Sławecznej [mają] dla nas pomyślny charakter. Armja konna Budiennego, która [usiłowała] sforsować linję Zwiahel–Równo, została [pobita], poniósłszy ciężkie straty. Wzdłuż Berezyny naogół bez zmian. Na północnym odcinku naszego frontu wszystkie ataki bolszewików odparte. Koncentracja sił nieprzyjacielskich trwa w dalszym ciągu.*
 Riga: *Na mocy traktatu pokojowego (?) Łotwy z Niemcami mają jakoby Niemcy prawo wolnego tranzytu przez Łotwę; [stwarza] to niebezpieczeństwo przewozu broni i amunicji z Niemiec do Rosji. W razie stwierdzenia powyższego natychmiast zawiadomić Naczdow.*
 
-"In Podolia and Volhynia our units have occupied the line Kamieniec – Nowo[konstantynów] – the Sluch, Ubort and Slovechna rivers. [Hard] fighting on the Slovechna [is] going our way. Budyonny's Cavalry Army, which [tried] to force the line Zvyahel–Rivne, has been [beaten], with heavy losses. Along the Berezina generally no change. On the northern sector all Bolshevik attacks beaten off. The enemy continues to concentrate forces." Riga: "Under the peace treaty between Latvia and Germany the Germans are said to have the right of free transit through Latvia; this creates the danger that arms and ammunition will be carried from Germany to Russia. If this is confirmed, inform the Supreme Command at once."
+"In Podolia and Volhynia our units have occupied the line Mohylów – Nowo[konstantynów] – the Sluch, Ubort and Slovechna rivers. [Hard] fighting on the Slovechna [is] going our way. Budyonny's Cavalry Army, which [tried] to force the line Zvyahel–Rivne, has been [beaten], with heavy losses. Along the Berezina generally no change. On the northern sector all Bolshevik attacks beaten off. The enemy continues to concentrate forces." Riga: "Under the peace treaty between Latvia and Germany the Germans are said to have the right of free transit through Latvia; this creates the danger that arms and ammunition will be carried from Germany to Russia. If this is confirmed, inform the Supreme Command at once."
 
 In the Riga addendum the key value *sam* stands where *-go* is expected after *pokojowe-*; the sense is not affected. Before the key change the addendum has the units *[2079]-pe*, which we take as the key word; 2079 is also *-hel* in *Zwiahel*, so its full entry is open.
 
@@ -117,7 +121,7 @@ S. Pomarański, *Pierwsza wojna polska (1918–1920)*, Warsaw 1920, prints the G
 | 9393 (20 Jun) | nos. 565, 567 (15, 17 Jun) | the 53rd Soviet cavalry regiment came over to the Polish side; *rozbiły w rejonie Radomyśla jedną z dywizyj konnych Budiennego. Zdobycz nasza wynosi: 800 jeńców, 2 armaty, 600 wozów taborowych* |
 | 9394 (24 Jun) | nos. 572–573 (22–23 Jun) | Budyonny's attack on Zvyahel given up after heavy losses; attacks on the Polish positions near Nowy Konstantynów |
 
-The telegrams are not copies of the communiqués: each combines several days, puts the news in its own words, and adds details not in print (the list of Soviet divisions in 9390, the line Korosten–Khabnoye–Martynovichi in 9393, the line Kamieniec – Sluch – Ubort – Slovechna in 9394). The match was found after the readings were made, so the print is an independent check of them; it confirms the sense throughout and fixes four units that were unread in version 1.
+The telegrams are not copies of the communiqués: each combines several days, puts the news in its own words, and adds details not in print (the list of Soviet divisions in 9390, the line Korosten–Khabnoye–Martynovichi in 9393, the line Mohylów – Sluch – Ubort – Slovechna in 9394). The match was found after the readings were made, so the print is an independent check of them; it confirms the sense throughout and fixes four units that were unread in version 1.
 
 # New values
 

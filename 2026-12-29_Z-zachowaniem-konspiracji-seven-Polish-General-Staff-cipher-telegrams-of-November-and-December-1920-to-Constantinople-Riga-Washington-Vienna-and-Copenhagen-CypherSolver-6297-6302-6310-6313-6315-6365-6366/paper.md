@@ -1,7 +1,7 @@
 ---
 title: '"Z zachowaniem konspiracji": nine Polish General Staff cipher telegrams of November and December 1920 to Reval, Constantinople, Riga, Washington, Vienna and Copenhagen (Kod St I; CAW-WBH I.301.8.640)'
 author: 'Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029)'
-date: 'Working paper v2, 29 December 2026'
+date: "1 January 2027 · working paper, version 3"
 geometry: margin=2.3cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -25,7 +25,11 @@ Of 281 code units, **276 are read (98.2%)**: 68.0% from the published key's grad
 
 Version 2 adds 6268 and 6372. The seven texts of version 1 are unchanged.
 
-**Status.** These are not first decipherments: the code was broken by others. As far as checked on 29 December 2026 (CypherSolver at commit `b493608da0` and its issues and pull requests; GitHub code search for the opening groups; five other solvers' repositories; Zenodo; the AI Decipherment Register; web searches), no reading of these telegrams has been published. This paper gives the first published texts, as far as checked. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III; the Piłsudski Institute's fonds 701 for these nine telegrams.
+**Change in version 3.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`), his readings of the following went online on 28 December 2026 at 14:03 UTC, before they appeared here; **the first published readings are therefore his**: 6268: /m/1357; 6297: /m/1378; 6302: /m/1389; 6310: /m/1399; 6313: /m/1402; 6315: /m/1404; 6365: /m/1436; 6366: /m/1437; 6372: /m/1478. The source of each value used here is named in the values file.
+
+**Status.** These are not first decipherments: the code was broken by others. As far as checked on 29 December 2026 (CypherSolver at commit `b493608da0` and its issues and pull requests; GitHub code search for the opening groups; five other solvers' repositories; Zenodo; the AI Decipherment Register; web searches), no reading of these telegrams was found. This paper gives texts. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III; the Piłsudski Institute's fonds 701 for these nine telegrams.
 
 # The documents
 

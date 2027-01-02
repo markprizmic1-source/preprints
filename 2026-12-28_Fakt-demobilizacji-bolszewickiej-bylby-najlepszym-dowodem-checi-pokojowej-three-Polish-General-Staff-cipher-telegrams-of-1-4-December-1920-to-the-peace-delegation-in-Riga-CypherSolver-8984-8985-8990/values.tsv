@@ -5,7 +5,7 @@ unit	value	tier	source / evidence
 0066	miaro	C	conjecture (key grade C or one place)
 0188		U	open
 0209	ości	P	paper 10.5281/zenodo.25731807
-0218	przekracza	P	working notes B19
+0218	(drop the last letter)	P	corrected 1 Jan 2027 (before: przekracza): wyposażenie-[]-a; 6315 przekraczan-[]-jącej; zapewnia-[] się; nieporozumieni-[]; established in 10.5281/zenodo.25752907
 0224	przybyc	P	working notes B3, companion paper 9241, companion paper 9390
 0229	ony	P	working notes B17, working notes B2, companion paper 9238, companion paper 9367
 0240	jako	N	key C raised: C1 8985.0 "[] kontrofensywę", 8985.1 "uważane [] dowód", 8985.2 "[] termin"; M9437 "[] też"
@@ -34,7 +34,7 @@ unit	value	tier	source / evidence
 0887		U	open
 0896	żąda	P	working notes B14, companion paper 9275, companion paper 9362, companion paper 9363, companion paper 9383
 0902	kie	P	paper 10.5281/zenodo.25731807
-0903	związan	P	working notes B2, companion paper 9238
+0903	techniczn	P	corrected 1 Jan 2027 (before: związan): wojsk kolejowych i []ych; środków []ych; wyposażenia []ego i materjalnego; trudności []e i polityczne
 0915	ak	P	paper 10.5281/zenodo.25731807
 0933	eksploa	N	C1 8985.1 "dla []^6-a-ta-c-ji terenów" (eksploatacji); a6289 "na 30 lat do []^6-a-ta-c"
 0936		U	open

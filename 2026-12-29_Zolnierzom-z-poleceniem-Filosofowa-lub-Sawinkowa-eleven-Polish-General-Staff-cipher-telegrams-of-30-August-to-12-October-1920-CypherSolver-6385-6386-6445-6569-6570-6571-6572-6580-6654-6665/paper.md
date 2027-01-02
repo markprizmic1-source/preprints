@@ -1,7 +1,7 @@
 ---
 title: '"Żołnierzom z poleceniem Filosofowa lub Sawinkowa": eleven Polish General Staff cipher telegrams of 30 August – 12 October 1920 to Belgrade, Bucharest, Reval, Budapest, Washington, Paris and Brussels (Kod St I; CAW-WBH I.301.8.640)'
 author: 'Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029)'
-date: 'Working paper v1, 29 December 2026'
+date: "1 January 2027 · working paper, version 2"
 geometry: margin=2.3cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -23,7 +23,11 @@ Eleven outgoing cipher telegrams of the Polish General Staff, sent to military a
 
 Of 477 code units, **454 are read (95.2%)**: 65.6% from the published key's grade A/B values alone, 87.0% with values from other contributors and from earlier papers, and the rest with new values (7.8% supported by two or more places or by an outside text, 0.4% fixed at one place). By words: **244 of 264 (92.4%)**. Two telegrams are read in full and seven others to 90–97% of their words. **6654 (88.2%) and 6580 (86.1%) are partial readings.** Square brackets mark holes and guesses; words with either are not counted as read.
 
-**Status.** These are not first decipherments: the code was broken by others. As far as checked on 29 December 2026 (CypherSolver at commit `b493608da0` and its issues and pull requests; GitHub code search for the opening groups; eight other solvers' repositories; Zenodo; the AI Decipherment Register; the Piłsudski Institute's fonds 701 by dispatch number; web searches), no reading of these telegrams has been published. This paper gives the first full published texts, as far as checked. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III, and other printed collections.
+**Change in version 2.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`), his readings of the following went online on 28 December 2026 at 14:03 UTC, before they appeared here; **the first published readings are therefore his**: 6385: /m/1519; 6386: /m/1520, /m/1572; 6445: /m/1571. For the following his lists do not date the reading, so **which came first is not known**: 6569: /m/1852; 6570: /m/1853; 6571: /m/1854; 6572: /m/1855; 6580: /m/1874; 6654: /m/1902; 6665: /m/1916. The source of each value used here is named in the values file.
+
+**Status.** These are not first decipherments: the code was broken by others. As far as checked on 29 December 2026 (CypherSolver at commit `b493608da0` and its issues and pull requests; GitHub code search for the opening groups; eight other solvers' repositories; Zenodo; the AI Decipherment Register; the Piłsudski Institute's fonds 701 by dispatch number; web searches), no reading of these telegrams was found. This paper gives full texts. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III, and other printed collections.
 
 # The documents
 

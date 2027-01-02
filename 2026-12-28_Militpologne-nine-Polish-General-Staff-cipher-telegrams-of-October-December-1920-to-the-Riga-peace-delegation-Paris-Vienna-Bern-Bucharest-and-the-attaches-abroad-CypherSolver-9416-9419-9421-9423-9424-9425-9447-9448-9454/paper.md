@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 1"
+date: "1 January 2027 · working paper, version 2"
 ---
 
 # Summary
@@ -17,7 +17,11 @@ Nine outgoing cipher telegrams of the Polish General Staff, sent between 1 Octob
 
 Of 484 code units, 336 (69.4%) have a value of grade A or B in the published key. With values published earlier 420 (86.8%) are read, and with the new values 443 (91.5%); seven are conjectures and 34 are open. Every telegram is read to 90.0% or more of its units. By whole words 241 of 280 (86.1%) are read; only 9424 (90.9%) and 9425 (93.1%) reach 90% by words.
 
-**Status.** These are not first decipherments of the code. As far as checked (CypherSolver files, issues and pull requests to commit f507c0c2; GitHub-wide code search for the opening groups; Zenodo; the AI Decipherment Register; web searches; 28 December 2026), no full reading of these telegrams has been published. One exception must be stated: **9421 is the same text as CypherSolver `kodst1920` no. 6447** (dispatch 38570, part 3, PDF 85), read there in part (33.3% of units, "… will be from 20 [October] … …t Pol…n"); the copy on PDF 52 is read here in full. A tenth telegram of the same pages, 45945 (45460/II) of 5 October to Petliura's liaison officer on a plot against the Chief Ataman (old no. 9418, PDF 38–39), is left out: the author's companion paper on CypherSolver 9417 already gives its text from the copy on PDF 36. CypherSolver lists the other sheets, with their first and last groups, as withdrawn holds (`research/hunt_2026-12-22/wbh_b/held.json`, "partly readable with the project codebook"). The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II (1961) and III (1964), the published documents of the Riga peace talks and the Piłsudski Institute's fonds 701 have **not** been searched, so no priority is claimed.
+**Change in version 2.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`), his readings of the following went online on 28 December 2026 at 14:03 UTC, before they appeared here; **the first published readings are therefore his**: 9416: /m/1536; 9419: /m/1542; 9421: /m/1546; 9423: /m/1554; 9424: /m/1560; 9425: /m/1519; 9447: /m/1476; 9448: /m/1499; 9454: /m/1506. The source of each value used here is named in the values file.
+
+**Status.** These are not first decipherments of the code. As far as checked (CypherSolver files, issues and pull requests to commit f507c0c2; GitHub-wide code search for the opening groups; Zenodo; the AI Decipherment Register; web searches; 28 December 2026), no full reading of these telegrams was found. One exception must be stated: **9421 is the same text as CypherSolver `kodst1920` no. 6447** (dispatch 38570, part 3, PDF 85), read there in part (33.3% of units, "… will be from 20 [October] … …t Pol…n"); the copy on PDF 52 is read here in full. A tenth telegram of the same pages, 45945 (45460/II) of 5 October to Petliura's liaison officer on a plot against the Chief Ataman (old no. 9418, PDF 38–39), is left out: the author's companion paper on CypherSolver 9417 already gives its text from the copy on PDF 36. CypherSolver lists the other sheets, with their first and last groups, as withdrawn holds (`research/hunt_2026-12-22/wbh_b/held.json`, "partly readable with the project codebook"). The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II (1961) and III (1964), the published documents of the Riga peace talks and the Piłsudski Institute's fonds 701 have **not** been searched, so no priority is claimed.
 
 # The documents
 

@@ -1,5 +1,7 @@
 # Data for: fourteen Polish General Staff cipher telegrams of 2-28 November 1920 (Kod St I), old CypherSolver catalogue 9457-9468 and 9470
 
+Version 5, 1 January 2027: see "Changes in version 5" in paper.md. The notes below are those of the version before.
+
 Mark Vladimir Prizmic, 1 January 2027 (working paper, version 4; version 1: https://doi.org/10.5281/zenodo.25733646, version 2: https://doi.org/10.5281/zenodo.25754808, version 3: https://doi.org/10.5281/zenodo.25757481). CC BY 4.0.
 
 Change in version 4: George Lasry's earlier readings (www.ww1ciphers.com) credited in the paper; data unchanged.

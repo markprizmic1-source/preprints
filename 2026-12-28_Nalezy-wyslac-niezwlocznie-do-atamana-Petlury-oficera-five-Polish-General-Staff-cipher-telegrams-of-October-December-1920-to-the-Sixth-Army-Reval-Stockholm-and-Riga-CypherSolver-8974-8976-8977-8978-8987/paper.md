@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "29 December 2026 · working paper, version 3"
+date: "1 January 2027 · working paper, version 4"
 ---
 
 # Summary
@@ -20,7 +20,11 @@ Of 377 code units, 287 (76.1%) have a value of grade A or B in the published key
 
 **Version 2** corrected unit 8444 to *dłu-*, not *bli-*: "na czas dłuższy", a longer ceasefire, not one "for the near term", would give no chance to organise an army (8974). **Version 3** reads the name that signs the quoted message in 8978: *ab-łam-owi-cz*, Abłamowicz. He is Konstanty Abłamowicz, deputy military delegate at the Reval legation from 1920 (zolnierze-niepodleglosci.pl, no. 180905). It also reads *Berdyczów* and *przedstawił* in 8974 and *polityczny* in 8978.
 
-**Status.** These are not first decipherments of the code. As far as checked (CypherSolver files, issues and pull requests to commit f507c0c2; GitHub-wide code search for the opening groups; Zenodo; the AI Decipherment Register; the Piłsudski Institute of America's online fonds 701 by name and subject, including the 63 scans of file 701/3/2, telegrams from Riga of October–December 1920; 28 December 2026), no reading of these telegrams has been published. CypherSolver lists the sheets with their first groups (`research/hunt_2026-12-22/wbh_b/held.json`; `research/sweep_2026-12-12_warsawoct`). The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II (1961) and III (1964), and the published documents of the Riga peace talks have **not** been searched, so no priority is claimed.
+**Change in version 4.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`), his readings of the following went online on 28 December 2026 at 14:03 UTC, before they appeared here; **the first published readings are therefore his**: 8974: /m/1494; 8976: /m/1482; 8977: /m/1489; 8978: /m/1495; 8987: /m/1471. The source of each value used here is named in the values file.
+
+**Status.** These are not first decipherments of the code. As far as checked (CypherSolver files, issues and pull requests to commit f507c0c2; GitHub-wide code search for the opening groups; Zenodo; the AI Decipherment Register; the Piłsudski Institute of America's online fonds 701 by name and subject, including the 63 scans of file 701/3/2, telegrams from Riga of October–December 1920; 28 December 2026), no reading of these telegrams was found. CypherSolver lists the sheets with their first groups (`research/hunt_2026-12-22/wbh_b/held.json`; `research/sweep_2026-12-12_warsawoct`). The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II (1961) and III (1964), and the published documents of the Riga peace talks have **not** been searched, so no priority is claimed.
 
 # The documents
 

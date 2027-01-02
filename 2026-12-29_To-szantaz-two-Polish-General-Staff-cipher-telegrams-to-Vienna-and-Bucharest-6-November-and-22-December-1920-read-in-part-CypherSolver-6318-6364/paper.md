@@ -1,7 +1,7 @@
 ---
 title: '"To szantaż": two Polish General Staff cipher telegrams to Vienna and Bucharest, 6 November and 22 December 1920, read in part (Kod St I; CAW-WBH I.301.8.640; CypherSolver 6318, 6364)'
 author: 'Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029)'
-date: 'Working paper v1, 29 December 2026'
+date: "1 January 2027 · working paper, version 2"
 geometry: margin=2.3cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -16,7 +16,11 @@ Two short outgoing cipher telegrams of the Polish General Staff are read here in
 
 Of 56 code units, **50 are read (89.3%)**: 71.4% from the published key's grade A/B values alone, 85.7% with values from other contributors and from earlier papers, and two more with new values. By words: 24 of 30 (80.0%); 6364 stands at 13 of 15 (86.7%), 6318 at 11 of 15 (73.3%). Square brackets mark the holes. A word with a hole is not counted as read.
 
-**Status.** This is a partial reading, and not a first decipherment: the code was broken by others. As far as checked on 29 December 2026 (CypherSolver at commit `b493608da0`, its issues and pull requests; GitHub code search for the opening groups; five other solvers' repositories; Zenodo; the AI Decipherment Register; web searches), no reading of these two telegrams has been published. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III; the Piłsudski Institute's fonds 701 for these two telegrams, and the files of the Vienna and Bucharest posts, where the messages they answer may be.
+**Change in version 2.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`), his readings of the following went online on 28 December 2026 at 14:03 UTC, before they appeared here; **the first published readings are therefore his**: 6318: /m/1408; 6364: /m/1428. The source of each value used here is named in the values file.
+
+**Status.** This is a partial reading, and not a first decipherment: the code was broken by others. As far as checked on 29 December 2026 (CypherSolver at commit `b493608da0`, its issues and pull requests; GitHub code search for the opening groups; five other solvers' repositories; Zenodo; the AI Decipherment Register; web searches), no reading of these two telegrams was found. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III; the Piłsudski Institute's fonds 701 for these two telegrams, and the files of the Vienna and Bucharest posts, where the messages they answer may be.
 
 # The documents
 

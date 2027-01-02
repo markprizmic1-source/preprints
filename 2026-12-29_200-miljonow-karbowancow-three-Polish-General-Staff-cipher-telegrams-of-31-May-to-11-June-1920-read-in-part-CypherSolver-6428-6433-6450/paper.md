@@ -1,7 +1,7 @@
 ---
 title: '"200 miljonów karbowańców": three Polish General Staff cipher telegrams of 31 May – 11 June 1920 to Bucharest, Constantinople and Paris, read in part (Kod St I; CAW-WBH I.301.8.640, part 3; CypherSolver 6428, 6433, 6450)'
 author: 'Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029)'
-date: 'Working paper v1, 29 December 2026'
+date: "1 January 2027 · working paper, version 2"
 geometry: margin=2.3cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -17,7 +17,11 @@ Three short outgoing cipher telegrams of the Polish General Staff, from the week
 
 Of 107 code units, **95 are read (88.8%)**: 53.3% from the published key's grade A/B values alone, 83.2% with values from the author's earlier papers, and the rest with six new values (3.7% supported by two or more telegrams or by an outside source, 1.9% fixed at one place). By words: 56 of 66 (84.8%). **None of the three reaches 90% of its words.** The open units are listed below with what is known of each, so that one more telegram can settle them.
 
-**Status.** These are not first decipherments: the code was broken by others. As far as checked, no reading of these three telegrams has been published (CypherSolver at commit `7b7478d52`, with every row of its audit table of this code, and its issues; five other public repositories of cipher solvers; Zenodo; the AI Decipherment Register; GitHub-wide code search for the opening groups and register numbers; web searches; 29 December 2026). CypherSolver lists them as open. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III.
+**Change in version 2.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`), his readings of the following went online on 28 December 2026 at 14:03 UTC, before they appeared here; **the first published readings are therefore his**: 6428: /m/1585; 6433: /m/1594; 6450: /m/1605. The source of each value used here is named in the values file.
+
+**Status.** These are not first decipherments: the code was broken by others. As far as checked, no reading of these three telegrams was found (CypherSolver at commit `7b7478d52`, with every row of its audit table of this code, and its issues; five other public repositories of cipher solvers; Zenodo; the AI Decipherment Register; GitHub-wide code search for the opening groups and register numbers; web searches; 29 December 2026). CypherSolver lists them as open. **Not searched:** *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III.
 
 # The documents
 

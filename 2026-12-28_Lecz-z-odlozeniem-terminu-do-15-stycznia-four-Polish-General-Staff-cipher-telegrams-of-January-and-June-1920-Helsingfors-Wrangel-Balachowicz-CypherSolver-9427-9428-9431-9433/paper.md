@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · working paper, version 1"
+date: "1 January 2027 · working paper, version 2"
 ---
 
 # Summary
@@ -12,13 +12,17 @@ date: "28 December 2026 · working paper, version 1"
 Four outgoing cipher telegrams of the Polish Supreme Command survive, in eleven sheets and tapes, in the Central Military Archive, Warsaw (CAW-WBH, I.301.8.640, part 3, PDF pp. 87–109). They are in the four-figure staff code *Kod St I*, whose table was rebuilt by Craig Vander Galien and later contributors to CypherSolver (target `kodst1920`). Read with that table and with values fixed by parallels in other telegrams, they say:
 
 * **9428** (Ew/6 21797/II, 6 January 1920, to General Rozwadowski in Paris, Captain Myszkowski in Riga and the attaché in Helsinki): the Finnish government has proposed that Poland take part in a conference at Helsingfors on 4 January, said to be on aid to Latvia and a military convention; the Supreme Command agrees to take part, but with the date put off to 15 January, and the Finnish government has been told. The Helsinki copy adds that the Ministry of Foreign Affairs is to support the request and all news of the conference is to be reported at once; the Riga copy, that the Estonian and Latvian governments are to be informed. The conference met at Helsingfors from 15 to 22 January 1920.
-* **9427** (Ew/2 21777a/II, 2 and 5 January 1920, to the military attaché in Brussels): his telegram no. 3 of 30 December could not be understood and is to be repeated; he is to report exactly which Bolshevik–German agreement is rumoured, with proof, the names of the officers concerned and why they are travelling, and the text of the press item.
+* **9427** (Ew/2 21777a/II, 2 and 5 January 1920, to the military attaché in Brussels): his telegram no. 3 of 27 December could not be understood and is to be repeated; he is to report exactly which Bolshevik–German agreement is rumoured, with proof, the names of the officers concerned and why they are travelling, and the text of the press item.
 * **9431** (Sz. 22675/II, 5 June 1920): to Bucharest, the Romanian attaché has reported to his government, falsely, that the Bolsheviks have reached Minsk and Mołodeczno; this is to be countered from the Polish cipher communiqués. To Lieutenant Michalski at Sevastopol, a different text: the standing order not to commit himself on joint action, while not putting off General Wrangel, remains in force; visas for Ukrainians are to be refused where there are well-founded concerns.
 * **9433** (Sz. 22697/II, 7 June 1920, to the Polish military mission at Reval): in reply to no. 1936, report the composition and strength of Bałachowicz's detachment and the sum of money asked for by Smirnov.
 
 Of 579 code units, 470 (81.2%) read with grade A or B values of the published key, and 564 (97.4%) with fitting grade-C key values and values supported by parallels or forced by the word. Every sheet is read to at least 95.5%; without the 9 units whose value rests on these telegrams alone, to at least 93.3% (95.9% in all).
 
-**Status.** These are not first decipherments: the key is not ours, and CypherSolver has shown rough machine look-ups of these pages (OCR) since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`). The editors of the key had two of the telegrams in hand: their notes quote "depesz nie … a, należy ją powtórzyć" from "640/3 pp. 88-89" (9427) and phrases of "640/3 p. 103" and "p. 104" (9431). As far as checked, no full text of any of the four has been published.
+**Changes in version 2.** Two numbers are corrected. Unit 9938 is 27, not 30, and unit 7901 is 19, not 20: the telegram that 9427 answers is of 27 December 1919. 9938 is fixed by no. 27861/II of 9 July 1920, cited as "27-86-1/II" in a telegram of 13 July.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. By the dates he gave to CypherSolver (`research/ww1ciphers_lasry_2026-12-30/requests.md`) the readings of the following appeared here some hours before his (28 December 2026, 14:03 UTC): 9427: /m/1578, /m/1577; 9428: /m/1579, /m/1580; 9431: /m/1591, /m/1592; 9433: /m/1595. The source of each value used here is named in the values file.
+
+**Status.** These are not first decipherments: the key is not ours, and CypherSolver has shown rough machine look-ups of these pages (OCR) since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`). The editors of the key had two of the telegrams in hand: their notes quote "depesz nie … a, należy ją powtórzyć" from "640/3 pp. 88-89" (9427) and phrases of "640/3 p. 103" and "p. 104" (9431). As far as checked, no full text of any of the four was found.
 
 # The documents
 
@@ -70,9 +74,9 @@ Square brackets mark unread units; a question mark, a conjecture not counted as 
 
 "The Finnish government has proposed to Poland that it take part in a conference to be held at Helsingfors on 4 January, supposedly to agree measures of help for Latvia and a military convention. The Supreme Command agrees to take part in the conference, but with the date put off to 15 January. The Finnish government has been told so" — Helsinki: "and through our Ministry of Foreign Affairs [support] the above request of the Polish government; [report] all news of the conference to the Supreme Command at once." — Riga: "… inform the Estonian and Latvian governments of the above."
 
-**9427.** *Na tamt. nr 3 z 30/12 b.r. Depesza niezrozumiała, należy ją powtórzyć i dokładnie donieść, o jakim układzie bolszewicko-niemieckim rozchodzi się [wieść?] i potwierdzić dowodami. Podać dokładnie nazwiska oficerów […]ych, o ile [są?] wiadome, i w jakim celu wyjeżdżają. Treść [artykuł?]u z prasy podać.* The 2 January version has the same words in another digit order and writes the year *1920-go r.*
+**9427.** *Na tamt. nr 3 z 27/12 b.r. Depesza niezrozumiała, należy ją powtórzyć i dokładnie donieść, o jakim układzie bolszewicko-niemieckim rozchodzi się [wieść?] i potwierdzić dowodami. Podać dokładnie nazwiska oficerów […]ych, o ile [są?] wiadome, i w jakim celu wyjeżdżają. Treść [artykuł?]u z prasy podać.* The 2 January version has the same words in another digit order and writes the year *1919-go r.*
 
-"To your no. 3 of 30/12. The telegram is unintelligible; it must be repeated, with an exact report of which Bolshevik–German agreement is rumoured, confirmed by proof. Give exactly the names of the […] officers, as far as they are known, and the purpose of their journey. Give the text of the press [article]."
+"To your no. 3 of 27/12. The telegram is unintelligible; it must be repeated, with an exact report of which Bolshevik–German agreement is rumoured, confirmed by proof. Give exactly the names of the […] officers, as far as they are known, and the purpose of their journey. Give the text of the press [article]."
 
 **9431, Bucharest.** *Rumuński attaché raportem swoim nr […]8 z dnia 3 b.m. donosi do Bukaresztu, że bolszewicy [doszli?] i do Mińska i Mołodeczna; wiadomość ta, niezgodna z prawdą, wskazuje na tendencję przedstawienia naszej sytuacji w gorszym świetle. Proszę odpowiednio przeciwdziałać, opierając się na naszych komunikatach szyfrowych.*
 
@@ -88,7 +92,7 @@ Square brackets mark unread units; a question mark, a conjecture not counted as 
 
 # New values and corrections
 
-`values.tsv` lists every value used beyond the key's grade A/B entries with its evidence. Found here and supported elsewhere: *proponowa-* 1704, *Helsingfors* 3533 (6361 "z Helsingforsu meldowano", 6265), *jakoby* 1037, *lecz* 8975, *prawd-* 9587, *donosić* 5771 (^6), *ża* 1938, *com* 1841, *opiera-* 1054, *chodz-* 0797 (6323 "nie chodzi tu o"), *obaw-* 7206 (6307 "obawiają się"), *szczegól-* 4231, *uzasadni-* 8402, *ogól-* 1865, *swoi-* 5518, *30* 9938, *zrozumiał-* 9786, *moc* 9121, *świe-* 4747 and *t* 2658 (6800 *wy-świe-t-li-ć*), *wypad-* 6614. **Corrections to the key:** unit 9474 is the digit 1, not 10 ("19 [1] 1" = 19.11 in 6290 and 6272; here 30/12). An earlier draft of this work read 9431's "wspólnej akcji" as "Wschodniej Galicji" from an OCR row; the sheet has *wspólne-j akcj-i*.
+`values.tsv` lists every value used beyond the key's grade A/B entries with its evidence. Found here and supported elsewhere: *proponowa-* 1704, *Helsingfors* 3533 (6361 "z Helsingforsu meldowano", 6265), *jakoby* 1037, *lecz* 8975, *prawd-* 9587, *donosić* 5771 (^6), *ża* 1938, *com* 1841, *opiera-* 1054, *chodz-* 0797 (6323 "nie chodzi tu o"), *obaw-* 7206 (6307 "obawiają się"), *szczegól-* 4231, *uzasadni-* 8402, *ogól-* 1865, *swoi-* 5518, *30* 9938, *zrozumiał-* 9786, *moc* 9121, *świe-* 4747 and *t* 2658 (6800 *wy-świe-t-li-ć*), *wypad-* 6614. **Corrections to the key:** unit 9474 is the digit 1, not 10 ("19 [1] 1" = 19.11 in 6290 and 6272; here 27/12). An earlier draft of this work read 9431's "wspólnej akcji" as "Wschodniej Galicji" from an OCR row; the sheet has *wspólne-j akcj-i*.
 
 # Search for earlier work
 

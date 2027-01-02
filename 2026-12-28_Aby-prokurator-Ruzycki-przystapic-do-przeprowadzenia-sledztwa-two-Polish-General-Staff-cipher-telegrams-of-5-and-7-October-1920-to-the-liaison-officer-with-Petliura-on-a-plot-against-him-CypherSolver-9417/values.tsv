@@ -82,7 +82,7 @@ unit	value	tier	evidence
 7827	ch	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
 7865	osob	P	[A] batch 8 value; 9417b "osobistej ochrony"
 7865	osob	P	batch 8, grade A
-7901	20	P	batch 8: 19[20]-go r.
+7901	19	P	corrected 1 Jan 2027 (before: 20): 7 Nov 1920 "[] 20"; G. Lasry reads the same
 7910	enie	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
 7979	ko	S	45460 "Docen-ko"
 8101	·	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
@@ -110,5 +110,5 @@ unit	value	tier	evidence
 9732	telegraficznie	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
 9786	zrozumiał	P	[B] 9427 x3 "depesza niezrozumiała, należy ją powtórzyć"; 7168 "treść nie[..]a. powtórzyć"
 9906	prze	C	key grade C; fits every use here and in the published texts (Batch 10 rule)
-9938	30	P	[B] 6272 "z dnia 30 listopada", 6401 "wyjeżdża 30 października", 6690 "30 września", 9427 "z 30/12"
+9938	27	P	corrected 1 Jan 2027 (before: 30): no. 27861/II of 9 July 1920 cited as []-86-1/II
 6716	3	P	batch 8 (NEW_KODST_VALUES.md), grade A: 6400 "3 (trzy)"

@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA"
   - "ORCID 0009-0005-7729-3029 · markvprizmic@alumni.ucla.edu"
-date: "28 December 2026 · Working paper, version 2 (29 December 2026)"
+date: "1 January 2027 · working paper, version 3"
 lang: en
 mainfont: DejaVu Serif
 fontsize: 10pt
@@ -13,7 +13,11 @@ geometry: margin=2.2cm
 
 ## Abstract
 
-Five cipher telegrams that the Polish General Staff sent between 26 June and 3 July 1920 are read here with the published key to the four-digit code *Kod St I*. The key is Craig Vander Galien's (CypherSolver, `targets/kodst1920/key.tsv`). The originals are in the Central Military Archive, Warsaw (CAW-WBH I.301.8.640/4, pp. 47–76), and are numbered 9395–9399 in the CypherSolver catalogue. Four are situation reports to Polish missions abroad (Sevastopol, Gdańsk and seventeen other posts): the Bolshevik attacks at Zwiahel and Mozyr, Budyonny's cavalry behind the Słucz line, the loss of Mozyr and Kalenkovichi, and a demand to deny Soviet claims about damage done in Kiev. One, to the military attaché in Bucharest, lists the arms and ammunition of General Bredow's troops for their transit through Romania. The last (3 July) reports the forming of the Council of State Defence (*Rada Obrony Państwa*) and its make-up. The digit order of every part was found by the frame fit of the CypherSolver code and passes its rule. Of 578 code units, 434 (75.1 %) are read with key values of grades A and B alone, 503 (87.0 %) with values of other workers, and 541 (93.6 %) with the values argued here. Each of the five telegrams is read to 88 % or more. This is **not a first decipherment**: the key is published, and the second half of 9396 is already published as CypherSolver 6476. As far as checked, this is the first published full text of these telegrams as sent. The news in them was in part public at the time.
+**Changes in version 3.** Code unit 0438 is *Mohylów*, not *Kamieniec*: in 9396 the front ends at Mohylów on the Dniester.
+
+**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9395: /m/1641; 9396: /m/1647; 9397: /m/1650; 9398: /m/1651; 9399: /m/1657. The source of each value used here is named in the values file.
+
+Five cipher telegrams that the Polish General Staff sent between 26 June and 3 July 1920 are read here with the published key to the four-digit code *Kod St I*. The key is Craig Vander Galien's (CypherSolver, `targets/kodst1920/key.tsv`). The originals are in the Central Military Archive, Warsaw (CAW-WBH I.301.8.640/4, pp. 47–76), and are numbered 9395–9399 in the CypherSolver catalogue. Four are situation reports to Polish missions abroad (Sevastopol, Gdańsk and seventeen other posts): the Bolshevik attacks at Zwiahel and Mozyr, Budyonny's cavalry behind the Słucz line, the loss of Mozyr and Kalenkovichi, and a demand to deny Soviet claims about damage done in Kiev. One, to the military attaché in Bucharest, lists the arms and ammunition of General Bredow's troops for their transit through Romania. The last (3 July) reports the forming of the Council of State Defence (*Rada Obrony Państwa*) and its make-up. The digit order of every part was found by the frame fit of the CypherSolver code and passes its rule. Of 578 code units, 434 (75.1 %) are read with key values of grades A and B alone, 503 (87.0 %) with values of other workers, and 541 (93.6 %) with the values argued here. Each of the five telegrams is read to 88 % or more. This is **not a first decipherment**: the key is published, and the second half of 9396 is already published as CypherSolver 6476. This paper gives the full text of these telegrams as sent. The news in them was in part public at the time.
 
 **Version 2** (29 December 2026) corrects one value. Unit 8444 is *dłu-*, not *bli-*: 9398 has "przy dłuższym", and speaks of a longer, not a nearer, passage. The counts of units read are unchanged. The evidence is in `values.tsv`.
 
@@ -68,9 +72,9 @@ Lokalne ataki bolszewików na Podolu odparto. Nieprzyjaciel [uporczywie] atakuje
 
 **9396** (30 June; key word before the change: *carmen*).
 
-Pod naporem bolszewików wojska nasze, które [uporczywie] broni[ły] linji rzeki Słuczy, zostały atakowane przez konną armję Budiennego, która w [tyłu?] frontu naszego w rejonie Zwiahla dąży do opanowania Równego. ‖ Nadto ataki nieprzyjaciela na Polesiu zmuszają nas do opuszczenia Mozyrza i Kalenkowicz. Na północy bolszewicy podciągają nowe siły i [..]ują się do decydującego uderzenia na Mołodeczno i Mińsk. Zacięte walki na linji od Berezyny przez Mozyrz – Uborć – Równo – Szepietówka, Ostropol, Latyczów – Kamieniec trwają.
+Pod naporem bolszewików wojska nasze, które [uporczywie] broni[ły] linji rzeki Słuczy, zostały atakowane przez konną armję Budiennego, która w [tyłu?] frontu naszego w rejonie Zwiahla dąży do opanowania Równego. ‖ Nadto ataki nieprzyjaciela na Polesiu zmuszają nas do opuszczenia Mozyrza i Kalenkowicz. Na północy bolszewicy podciągają nowe siły i [..]ują się do decydującego uderzenia na Mołodeczno i Mińsk. Zacięte walki na linji od Berezyny przez Mozyrz – Uborć – Równo – Szepietówka, Ostropol, Latyczów – Mohylów trwają.
 
-*Under Bolshevik pressure our troops [stubbornly] holding the line of the Słucz were attacked by Budyonny's cavalry army, which, [behind?] our front near Zwiahel, is making for Równe. ‖ Moreover enemy attacks in Polesie force us to give up Mozyr and Kalenkovichi. In the north the Bolsheviks bring up fresh forces and [prepare] for a decisive blow at Mołodeczno and Minsk. Fierce fighting goes on along the line from the Berezina by Mozyr – Uborć – Równe – Szepetówka, Ostropol, Latyczów – Kamieniec.*
+*Under Bolshevik pressure our troops [stubbornly] holding the line of the Słucz were attacked by Budyonny's cavalry army, which, [behind?] our front near Zwiahel, is making for Równe. ‖ Moreover enemy attacks in Polesie force us to give up Mozyr and Kalenkovichi. In the north the Bolsheviks bring up fresh forces and [prepare] for a decisive blow at Mołodeczno and Minsk. Fierce fighting goes on along the line from the Berezina by Mozyr – Uborć – Równe – Szepetówka, Ostropol, Latyczów – Mohylów.*
 
 **9397** (1 July).
 
@@ -99,7 +103,7 @@ The make-up in 9399 is that of the law of 1 July 1920 on the Council of State De
 - **CypherSolver** (github.com/dbourdeau/cyphersolver, commit 2e0870d, 28 Dec 2026): the second half of 9396 is the same text as catalogue 6476 (dispatch 31164, 23 July 1920: "Powtarza się depeszę nr 27326 od zmiennika"), published there with holes. The values here fill those holes (*nadto, zmuszają, decydującego uderzenia, Szepietówka, Ostropol, Latyczów*). The first half of 9396 and the other four telegrams are not in the repository as texts. Closed pull request #3300 reads fourteen other telegrams of the same volume (catalogue 7007–7167); none of them is one of these five.
 - **Zenodo**, the **AI Decipherment Register** (ai.hcportal.eu) and the Piłsudski Institute catalogue: nothing on these telegrams (28 Dec 2026).
 - **Print.** M. Pomarański, *Pierwsza wojna polska* (Warsaw, 1920) prints the daily communiqués. The copy used (Jagiellonian Digital Library 367791) lacks 24–30 June, so 9395 and 9396 could not be compared. 9397 and 9399 do not repeat the communiqués of 1–3 July, though 9399 shares the regrouping phrase of 2 July. *Dokumenty i materiały do historii stosunków polsko-radzieckich* II–III and *Bitwa warszawska … Dokumenty operacyjne* were **not** searched.
-- **Claim.** The key and method are Craig Vander Galien's; this paper adds transcriptions, the digit orders, 37 counted values and the texts. As far as checked, it gives the first full published text of these five telegrams as sent. It claims no first decipherment and no priority for the news, much of which was public.
+- **Claim.** The key and method are Craig Vander Galien's; this paper adds transcriptions, the digit orders, 37 counted values and the texts. It gives the full text of these five telegrams as sent. It claims no first decipherment and no priority for the news, much of which was public.
 
 ## Data
 

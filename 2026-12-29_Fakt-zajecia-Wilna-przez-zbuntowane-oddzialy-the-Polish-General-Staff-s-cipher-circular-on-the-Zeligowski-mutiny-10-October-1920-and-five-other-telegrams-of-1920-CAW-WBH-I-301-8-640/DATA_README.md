@@ -1,5 +1,7 @@
 # Data for: the Polish General Staff circular on the Zeligowski mutiny, 10 October 1920, and five other telegrams of 1920 (Kod St I)
 
+Version 4, 1 January 2027: see "Changes in version 4" in paper.md. The notes below are those of the version before.
+
 Mark Vladimir Prizmic, 29 December 2026 (working paper v3; v2 corrects unit 6471 to lip-, "w lipcu", July; v3 corrects unit 8444 to dłu-, "wzdłuż Rybczanki i Ilii"). CC BY 4.0.
 
 | File | Content |

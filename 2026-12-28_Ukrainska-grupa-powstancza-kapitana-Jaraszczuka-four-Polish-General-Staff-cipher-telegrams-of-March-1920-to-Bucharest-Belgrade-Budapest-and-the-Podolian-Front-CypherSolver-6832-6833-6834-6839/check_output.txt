@@ -3,9 +3,9 @@
   random orders: key A/B hits max 9, mean 3.2; at or above the real 16: 0/2000
   na {tam} t . nr {9} [8325] z {29} lutego {·} wydan ^5 e zosta ną [1653] e rozkaz y dow. frontu {podolsk} iego
 6832 B (Ternopil): indicator 1345, 72 units; tau 9603718524 (= reading); margin 130.6, above best null 185.4 (pass)
-  key A/B 52  +P 6  +C 7  +S 3  +F 0  = read 68/72 (94.4%); key A/B only 72.2%; unread 2970 4670 9963 3115
+  key A/B 52  +P 8  +C 7  +S 3  +F 0  = read 70/72 (97.2%); key A/B only 72.2%; unread 4670 9963
   random orders: key A/B hits max 20, mean 9.5; at or above the real 52: 0/2000
-  w r e o nie {kamieni(e)c} {·} ( [2970] y ło w ka [4670] a ) operac ^4 uje przeciw bolszewik om ukraiń {ka} grupa powstań cz a kapitan a ja {ra} szcz u {ka} , z który ^4 ą {należ(y)} ^5 ał {oby} {nawiązać} kont i po {móc} je {j} drogą {wysłan} ia jedn {ego} do {dwó(ch)} ^3 {ch} ty się cy rosyjsk ich i [9963] kich {naboi} z [3115] {·}
+  w r e o nie {mohylów} {·} ( {kur} y ło w ka [4670] a ) operac ^4 uje przeciw bolszewik om ukraiń {ka} grupa powstań cz a kapitan a ja {ra} szcz u {ka} , z który ^4 ą {należ(y)} ^5 ał {oby} {nawiązać} kont i po {móc} je {j} drogą {wysłan} ia jedn {ego} do {dwó(ch)} ^3 {ch} ty się cy rosyjsk ich i [9963] kich {naboi} z {kamieni(e)c} {·}
 6833: indicator 1147, 51 units; tau 3641807259 (= reading); margin 101.4, above best null 130.8 (pass)
   key A/B 38  +P 5  +C 5  +S 0  +F 0  = read 48/51 (94.1%); key A/B only 74.5%; unread 3223 2603 3658
   random orders: key A/B hits max 17, mean 7.1; at or above the real 38: 0/2000
@@ -19,4 +19,4 @@
   key A/B 15  +P 4  +C 1  +S 0  +F 0  = read 20/22 (90.9%); key A/B only 68.2%; unread 2947 2177
   random orders: key A/B hits max 9, mean 3.0; at or above the real 15: 0/2000
   proszę ba cz nie śledz ić {opinj} {je} pras y węgier {(s)kie} j [2947] {przewrot} ^6 [2177] ie w niemcz {ec} h
-ALL: read 202/217 (93.1%); key A/B only 155/217 (71.4%)
+ALL: read 204/217 (94.0%); key A/B only 155/217 (71.4%)

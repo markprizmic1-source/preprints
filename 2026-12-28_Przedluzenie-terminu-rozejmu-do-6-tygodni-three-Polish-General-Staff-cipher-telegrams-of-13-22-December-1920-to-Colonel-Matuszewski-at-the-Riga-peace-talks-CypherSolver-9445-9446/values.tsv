@@ -3,7 +3,7 @@
 # C = conjecture: not counted as read. A row here overrides the key. [] in the evidence is the unit. a/b = CypherSolver kodst1920/kodst1920b texts; f = CypherSolver audit fits.tsv rows; "here" = these telegrams; "sheet" = the author's unpublished readings of other sheets of I.301.8.640.
 unit	value	tier	source / evidence
 0195	pras	P	paper "Litwini przekraczaja ja zbrojnie", 10.5281/zenodo.25732163
-0218	przekracza	P	companion paper, Kod St I batch 19
+0218	(drop the last letter)	P	corrected 1 Jan 2027 (before: przekracza): wyposażenie-[]-a; 6315 przekraczan-[]-jącej; zapewnia-[] się; nieporozumieni-[]; established in 10.5281/zenodo.25752907
 0267	ia	P	companion paper 9248; companion paper 9358; companion paper 9383
 0336	kurjer	P	paper "Przynagla sie nadsylanie wiadomosci", 10.5281/zenodo.25730215
 0555	m	P	companion paper 9241; companion paper 9248; companion paper 9263; companion paper 9285; companion paper 9390; companion paper 9405; companion paper 9417; companion paper 9427; companion paper, Kod St I batch 12

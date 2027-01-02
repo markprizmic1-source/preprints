@@ -1,5 +1,7 @@
 # Data for: six Polish General Staff cipher telegrams of 2-28 December 1920 (Kod St I), old CypherSolver catalogue 8975, 8979, 8983, 8986, 8988, 8989; partial (90.0% of units)
 
+Version 4, 1 January 2027: see "Changes in version 4" in paper.md. The notes below are those of the version before.
+
 Mark Vladimir Prizmic, 1 January 2027 (working paper, version 3; version 1: https://doi.org/10.5281/zenodo.25732978, version 2: https://doi.org/10.5281/zenodo.25756012). CC BY 4.0.
 
 Changes in version 3: values.tsv, unit 7379 is "wypowiedzeni" (before: "trwani"); reading of 8989. Counts, transcriptions and digit orders are unchanged.
