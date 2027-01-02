@@ -1,8 +1,8 @@
-# Data for "Hidden ink under a cipher" (R2236, working paper v3, 25 December 2026)
+# Data for "Hidden ink under a cipher" (R2236, working paper v4, 1 January 2027)
 
-The paper is `paper.md` (PDF: `Prizmic_2026_R2236_hidden_ink_working_note_v3.pdf`). Version 2 replaced the readings of version 1. Version 3 changes one transcription, `transcriptions/C3_scan085.txt` (weak words checked against the print), and adds `code/pale.py`. Texts A and B are as in version 2.
+The paper is `paper.md` (PDF: `Prizmic_2026_R2236_hidden_ink_working_note_v4.pdf`). Version 2 replaced the readings of version 1. Version 3 changes one transcription, `transcriptions/C3_scan085.txt` (weak words checked against the print), and adds `code/pale.py`. Texts A and B are as in version 2. Version 4 changes the paper only: it credits K. de Leeuw (1995) for the decoy numbers and ink, and corrects the note on Naber's volume III. No data file is changed.
 
-Zenodo: [10.5281/zenodo.25639136](https://doi.org/10.5281/zenodo.25639136) (version 3), [10.5281/zenodo.25638622](https://doi.org/10.5281/zenodo.25638622) (version 2), [10.5281/zenodo.25616403](https://doi.org/10.5281/zenodo.25616403) (version 1). The folders `version1/` and `version2/` keep what the later versions replaced.
+Zenodo: [10.5281/zenodo.25890547](https://doi.org/10.5281/zenodo.25890547) (version 4), [10.5281/zenodo.25639136](https://doi.org/10.5281/zenodo.25639136) (version 3), [10.5281/zenodo.25638622](https://doi.org/10.5281/zenodo.25638622) (version 2), [10.5281/zenodo.25616403](https://doi.org/10.5281/zenodo.25616403) (version 1). The folders `version1/`, `version2/` and `version3/` in the GitHub copy keep what the later versions replaced.
 
 ## Files
 

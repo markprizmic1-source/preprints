@@ -3,7 +3,7 @@ title: "Hidden ink under a cipher: the sympathetic-ink texts on the Hereditary P
 author: "Mark Vladimir Prizmic"
 date: |
   ORCID 0009-0005-7729-3029 · Independent Researcher, Anaheim, CA\
-  Working paper v3, 25 December 2026 (v1: 24 December 2026; v2: 25 December 2026)
+  Working paper v4, 1 January 2027 (v1: 24 December 2026; v2 and v3: 25 December 2026)
 lang: en
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
@@ -18,7 +18,7 @@ header-includes:
 
 # Summary
 
-DECODE record R2236 and file A32-630 of the Koninklijk Huisarchief (The Hague) hold copies of secret letters of early 1797. They went from the Hereditary Prince Willem Frederik in Berlin, later King Willem I, to his parents in exile in England. Around the rows of cipher numbers the leaves carry French writing in sympathetic ink, now pale brown. Version 1 of this note recovered scattered words from it. Version 2 gave running texts. Version 3 keeps those texts, adds a check of the last treaty page against print, and reports why the faintest lines cannot be read from these scans.
+DECODE record R2236 and file A32-630 of the Koninklijk Huisarchief (The Hague) hold copies of secret letters of early 1797. They went from the Hereditary Prince Willem Frederik in Berlin, later King Willem I, to his parents in exile in England. Around the rows of cipher numbers the leaves carry French writing in sympathetic ink, now pale brown. Version 1 of this note recovered scattered words from it. Version 2 gave running texts. Version 3 keeps those texts, adds a check of the last treaty page against print, and reports why the faintest lines cannot be read from these scans. Version 4 changes no reading. It credits Karl de Leeuw, who described the family's decoy numbers and hidden ink in 1995, and corrects what was said about Naber's edition.
 
 Eleven pages hold three texts, about 3,350 words. Of these, 2,674 (79.7%) are read with confidence, 293 (8.7%) are doubtful and 386 (11.5%) are unread. For the two unprinted texts, A and B, the figure is 1,681 of 2,252 (75%).
 
@@ -28,7 +28,7 @@ Eleven pages hold three texts, about 3,350 words. Of these, 2,674 (79.7%) are re
 
 The ink was read from the archive's public scans, cleaned with a small neural network trained on legible pages in the same hand. In a blind test on a page as faint as these, all 252 words marked as certain stood, in the same order, in the clear copy made by the Prince's mother.
 
-The rows of numbers are still unread. No claim to be the first reading is made: three printed works that may bear on these leaves have not been seen (section 9).
+The rows of numbers are still unread. No claim to be the first reading is made: two printed works that may bear on these leaves have not been seen (section 9).
 
 # 1. Corrections to version 1
 
@@ -36,6 +36,12 @@ The rows of numbers are still unread. No claim to be the first reading is made: 
 2. **The backs carry writing too.** Version 1 said the pale writing was on the fronts, and put the whole at about 1,300 words, 7% of them read. Four backs (scans 90, 265, 271, 273) and a stray leaf (scan 85) are also written on. The whole is about 3,350 words.
 3. **Elgin was not impressed.** Version 1 quoted the letter of 28 March as saying that the *Mémoire* "a fait fortune chez Elgin". The copy says "n'a **pas** fait fortune".
 4. **Some "confirmed" words were wrong.** Of the 47 words of four letters or more that version 1 gave in full, 35 recur at about the same place in the new reading, and 12 do not. (A search on a wrong page finds 11 by chance.) *Senat* is *Status* (ante bellum), *l'origine* is *l'orage*, and *promesse* is *promettoit*. The words of version 1 should no longer be used.
+
+# New in version 4
+
+1. **De Leeuw's article of 1995 has now been read.** Versions 1 to 3 listed it as not seen. It describes both halves of the method (p. 116): in February 1799 the Hereditary Prince had one sheet filled with numbers that could pass for code groups, so that other sheets could carry the real message, and he sometimes wrote in ink between the lines of a finished letter. The credit for describing the decoy numbers and the ink between the lines is therefore his. He reports them for 1799, as two devices; the leaves here show them joined on one sheet in 1797.
+2. **Naber's volume III is online.** Versions 1 to 3 said that it was not. It is on Delpher. Its pages for March to mid-May 1797 (pp. 165-176) print no letter of the Hereditary Prince from Berlin, and neither text A nor text B. Its title is also corrected in section 9.
+3. **No transcription, translation or figure is changed.**
 
 # New in version 3
 
@@ -64,7 +70,7 @@ About 80% is the limit of these scans. More needs ultraviolet photographs or a s
 
 The order of the pages follows from the text. Page 2 of A ends with the catchword "qu'on", and page 3 begins with it. Page 2 of C breaks off at "la Secu-", and scan 85 goes on with "larisation des Etats". The leaves of C lie among letters of March 1796, a year too early.
 
-That R2236 shows leaves of A32-630, and that the pale 1797 writing in this file is sympathetic ink, was established by the CypherSolver project. That project also showed that the numbers in the French letters from January 1797 onwards are a cover for the ink text.
+That R2236 shows leaves of A32-630, and that the pale 1797 writing in this file is sympathetic ink, was established by the CypherSolver project. That project also showed that the numbers in the French letters from January 1797 onwards are a cover for the ink text. De Leeuw had already described a sheet of decoy numbers, and ink between the lines, in the Prince's letters of February 1799 (*De Achttiende Eeuw* 27, 1995, p. 116).
 
 # 3. How the ink was read
 
@@ -381,26 +387,26 @@ The Countess of Lichtenau was the King's favourite. Wilhelmina took her name out
 
 # 9. Earlier work, and what has not been checked
 
-**Known before.** The family's use of lemon ink is well known. The Royal Collections describe it for Willem I's private archive and note that such letters are becoming harder to read. K. de Leeuw treats the family's secret writing in his article of 1995. The CypherSolver project identified the leaves, showed that the pale writing is ink, indexed the file, and transcribed the numbers of *Copie No. 1*.
+**Known before.** The family's use of lemon ink is well known. The Royal Collections describe it for Willem I's private archive and note that such letters are becoming harder to read. K. de Leeuw describes the family's secret writing in detail in his article of 1995: the small code that the Prince and his mother used from September 1795, her work on it at Hampton Court, and, for February 1799, the sheet of decoy numbers and the ink between the lines (pp. 111-116). The CypherSolver project identified the leaves, showed that the pale writing is ink, indexed the file, and transcribed the numbers of *Copie No. 1*.
 
-**Searched, 25 December 2026.** No printed copy or earlier reading of A or B was found in:
+**Searched, 25 December 2026, and Naber on 1 January 2027.** No printed copy or earlier reading of A or B was found in:
 
 - Colenbrander, *Gedenkstukken* II (full text); Bailleu, *Preussen und Frankreich*, I; the Dropmore papers, III.
+- J. W. A. Naber (ed.), *Correspondentie van de stadhouderlijke familie 1795-1820*, III: 1795-1799 (The Hague 1933), on Delpher. Pages 165-176, for March to mid-May 1797, were read, and the digital text was searched by key words. They print letters of the parents, of Frederik and of Louise, but none from the Hereditary Prince in Berlin. In no. 107 (p. 170), of 28 March 1797, Willem V tells Frederik that he has not seen the treaty and knew nothing of it until three or four weeks before.
 - CypherSolver at commit cada13bb5 (16:03 UTC), with its issues for R2236 and the contents of its 250 latest pull requests, and again at 88df5c025 (19:15 UTC). It lists both records as open.
 - The public repositories KubaFracek/historical-cipher-decipherment-lab (e73ef63) and cipher-lab (0af298e9b), which have no work on these leaves.
 - Zenodo (18:16 UTC, 18 queries; 19:14 UTC, 10 queries): only earlier versions of this note.
-- The web, for the titles and opening words of A and B: nothing. Naber's volume III is not online.
+- The web, for the titles and opening words of A and B: nothing.
 
 **Not seen.** These should be checked before anyone calls the reading new:
 
-- J. W. A. Naber (ed.), *Correspondentie van de stadhouderlijke familie 1777-1820*, III: 1795-1799 (The Hague 1933), which covers these months.
-- K. de Leeuw, "Een lexicaal geheimschrift van Wilhelmina van Pruisen op Hampton Court", *De Achttiende Eeuw* 27 (1995), 97-126.
+- J. Koch, *Koning Willem I, 1772-1843* (Amsterdam 2013).
 - L. A. Struik, *Oranje in ballingschap 1795-1813* (Amsterdam 2006).
 
 # 10. What would complete the reading
 
 1. **Ultraviolet or multispectral photographs** of the eleven pages. Of the 365 unread words of A and B, 158 are in the first lines of scans 264, 265 and 271, where the ink is at the limit of the present scans. Retraining the network lowered its error on test pages by only 1 to 2%. Separating the two sides of the leaves did not help there either.
-2. **A second copy of A or B.** With one, every doubtful and unread word could be checked, as was done for the treaty. Places to look: Naber's volume III, and the despatches of Lord Elgin from Berlin in March 1797 (The National Archives, Kew, FO 64), since Elgin saw the *Mémoire*.
+2. **A second copy of A or B.** With one, every doubtful and unread word could be checked, as was done for the treaty. The place to look is the despatches of Lord Elgin from Berlin in March 1797 (The National Archives, Kew, FO 64), since Elgin saw the *Mémoire*.
 3. **A second reader** for texts A and B.
 4. **The key in KHA A35-199** for the numbers of *Copie No. 1*, a Dutch letter in another code. None of its 317 numbers is read. The archive's catalogue describes this item as the Prince's drafts for encipherment, with a cipher key on the cover. It has not been scanned.
 
@@ -413,3 +419,5 @@ The Countess of Lichtenau was the King's favourite. Wilhelmina took her name out
 - P. Bailleu (ed.), *Preussen und Frankreich von 1795 bis 1807*, I (Leipzig 1881).
 - H. T. Colenbrander (ed.), *Gedenkstukken der algemeene geschiedenis van Nederland van 1795 tot 1840*, II (The Hague 1906).
 - Historical Manuscripts Commission, *Report on the Manuscripts of J. B. Fortescue, Esq., preserved at Dropmore*, III (London 1899).
+- K. de Leeuw, "Een lexicaal geheimschrift van Wilhelmina van Pruisen op Hampton Court", *De Achttiende Eeuw* 27 (1995), 97-126.
+- J. W. A. Naber (ed.), *Correspondentie van de stadhouderlijke familie 1795-1820*, III: 1795-1799 (The Hague 1933).
