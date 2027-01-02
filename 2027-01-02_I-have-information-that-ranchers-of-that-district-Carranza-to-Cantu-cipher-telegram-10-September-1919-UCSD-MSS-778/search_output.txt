@@ -1,0 +1,8 @@
+ZWUC -1627.7
+ZWUW -1635.7
+ZWUL -1636.4
+ZWUO -1638.9
+ZWUP -1639.7
+ZWUP -1639.7
+best with another first, second or third row: ZWYC -1696.0
+200 shuffled copies: best -1937.6, mean -2043.0, sd 35.8

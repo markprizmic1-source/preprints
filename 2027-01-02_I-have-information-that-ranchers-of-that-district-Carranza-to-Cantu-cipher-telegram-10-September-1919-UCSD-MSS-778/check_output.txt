@@ -1,0 +1,41 @@
+rancheros     rancheros     19 31 15 04 09 06 19 45 20
+de            de            05 06
+ese-          esec          35 20 63 33   slip: 33=c for -
+distrito      distrito      34 10 20 21 48 39 78 45
+estan         estan         63 20 21 02 15
+esperando     espeiando     63 49 17 94 10 31 15 05 45   slip: 10=i for r
+movimiento    movimiento    14 16 23 10 14 39 35 15 21 16
+en            en            94 15
+contra        contra        04 16 44 21 19 31
+de            de            34 35
+ese           eze           63 30 06   slip: 30=z for s
+gobierno      gqbierno      08 18 03 10 06 19 15 45   slip: 18=q for o
+organizados   organicados   73 19 08 02 15 10 04 31 34 45 20   slip: 04=c for z
+por           por           17 45 48
+un            sn            20 15   slip: 20=s for u
+individuo     inoividuo     39 44 73 39 23 67 34 51 73   slip: 73=o for d
+de            db            62 91   slip: 91=b for e
+nombre        nombre        72 73 71 03 19 35
+rafael        rafael        19 31 07 31 06 13
+silver        silver        20 10 13 23 35 19
+y             y             26
+suponiendose  suponiendosd  20 22 17 16 15 10 06 15 34 45 20 62   slip: 62=d for e
+que           que           18 22 94
+esten         esten         06 49 50 35 15
+complicados   complicados   04 16 14 17 13 10 04 31 34 45 20
+algunos       algunos       31 13 08 22 44 45 20
+oficiales     oaicialei     16 02 10 04 39 02 13 35 10   slip: 02=a for f, 10=i for s
+de            de            34 35
+las           las           42 31 20
+fuerzas       fuerzas       07 51 35 19 01 02 20
+que           quo           18 22 16   slip: 16=o for e
+esten         esten         63 49 50 63 44
+que           que           18 51 63
+usted         ested         35 49 50 35 05   slip: 35=e for u
+tiene         tiene         78 10 06 15 35
+bajo          bajo          03 02 11 45
+sus           sus           49 53 20
+ordenes       ordenes       16 19 05 35 44 63 49
+numbers 208, different 46; as sent 195 (93.8%), slips 13
+words 38; exact as sent 26 (68.4%)
+numbers in each row: {1: 118, 27: 66, 53: 20, 79: 4}
