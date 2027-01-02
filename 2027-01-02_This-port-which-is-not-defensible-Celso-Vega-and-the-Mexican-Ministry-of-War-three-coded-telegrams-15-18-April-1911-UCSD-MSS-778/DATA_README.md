@@ -8,3 +8,5 @@
 No images are included; the scans are linked in the paper.
 Transcription, decipherment and drafting were done with Claude (Anthropic) under the author's direction. There is no independent second transcription.
 Licence CC BY 4.0.
+
+Zenodo: https://doi.org/10.5281/zenodo.25897142
