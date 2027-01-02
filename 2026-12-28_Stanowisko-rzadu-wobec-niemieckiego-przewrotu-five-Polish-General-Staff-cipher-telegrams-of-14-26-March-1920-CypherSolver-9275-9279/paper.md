@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "1 January 2027 · working paper, version 2"
+date: "1 January 2027 · working paper, version 3"
 header-includes:
   - \usepackage{xurl}
 ---
@@ -21,9 +21,11 @@ Five telegrams of the Polish Supreme Command (Naczelne Dowództwo WP, Oddział I
 
 Of 625 code units (9276 counted once), 442 (70.7%) read with grade A or B values of the published key and 600 (96.0%) read when grade C values and values supported by other telegrams or by the word are added. Each telegram is read to at least 91.5%.
 
+**Change in version 3.** The note on priority is corrected. Version 2 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Changes in version 2.** Code unit 0218 is a sign, "drop the last letter of the entry before it" (shown in 10.5281/zenodo.25752907), not *nia*: in 9278 the word before *się* is *zapewni-*. One row of the data file changes; the counts do not. The readings by George Lasry are credited.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9275: /m/2276; 9276: /m/2277, /m/2278; 9277: /m/2279; 9278: /m/2287; 9279: /m/2294. 
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 10:38 UTC. No earlier dated reading of these telegrams is known. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of them. His lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) date his readings of the following later: 9275 (28 December, 11:44 UTC); 9276 (28 December, 11:44 UTC, for one of his copies; the other copies are not dated). For 9277, 9278, 9279 they date the web page, 27 December, but not the reading; where they date both for a telegram in the author's papers, the reading is later than the page. They count the page date as the first publication for 9277.
 
 **Status.** These are not first decipherments. The code was solved by others, and the editors of the key had 9275 in hand: the key's note to unit 1534 cites pages 126–127 for "pobyt … generała". This paper gives the full text of the five telegrams, read with a known key. Checked on 28 December 2026: CypherSolver to commit 86d997c604 with its issues and pull requests, Zenodo, the AI Decipherment Register, public repositories of contributors, and web searches. **Not checked:** the printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich* II–III (1961, 1964) and *Bitwa warszawska. Dokumenty operacyjne* (1995–96), where a plain-text copy could be printed.
 

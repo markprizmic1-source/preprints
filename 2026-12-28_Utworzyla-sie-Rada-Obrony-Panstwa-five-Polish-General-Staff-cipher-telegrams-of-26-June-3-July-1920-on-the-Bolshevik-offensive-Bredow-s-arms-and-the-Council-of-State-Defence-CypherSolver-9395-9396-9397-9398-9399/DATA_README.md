@@ -1,5 +1,7 @@
 # Data for "Utworzyła się Rada Obrony Państwa" (CypherSolver 9395-9399), v2, 29 Dec 2026 (v2 corrects unit 8444 to dłu-: "przy dłuższym" in 9398)
 
+Version 4, 1 January 2027: only the note on priority in paper.md is changed.
+
 Version 3, 1 January 2027: see "Changes in version 3" in paper.md. The notes below are those of the version before.
 
 - transcriptions.txt: every group of the five telegrams as on the sheets of CAW-WBH I.301.8.640/4, pp. 47-76 ("@" lines head each part; "sw" marks a key-change group; the first group of each "a" part is the indicator).

@@ -1,16 +1,18 @@
 ---
 title: "„Traktując je jak własne”: Department II's cipher telegram of 27 June 1920 to Captain Kościałkowski at the Seventh Army — partial, provisional reading (Kod St I, Ew/6 Nr 26497/II; CAW-WBH I.301.8.640, part 4, p. 54; CypherSolver 7056)"
 author: "Mark Vladimir Prizmic (Independent Researcher, Anaheim, CA; ORCID 0009-0005-7729-3029)"
-date: "1 January 2027 · working paper, version 2"
+date: "1 January 2027 · working paper, version 3"
 ---
 
 ## Abstract
 
 CypherSolver catalogue no. 7056 is a four-figure Hughes telegram of the Polish Supreme Command, Ew/6 Nr 26497/II (Cipher Bureau register 26344/II), sent from Warsaw on 27 June 1920 to Captain (Marian Zyndram-)Kościałkowski at the command of the Seventh Army in Wilno. It is kept in the Central Military Archive, Warsaw (CAW-WBH), I.301.8.640, part 4, p. 54. The best of all 3,628,800 digit orders against the published Kod St I frame counts is 3298716540, but its margin (11.0) and its lead over the best of ten shuffled controls (6.7) miss the fixed pass rule used for this code; on the other hand, none of 100 texts with the digits shuffled inside each group reaches its score even with its own best order (maximum 12.8 against 19.9). Under that order the text reads as connected Polish: *“Na depeszę z ⟨…⟩ [czerwca] nr ⟨…⟩ należy ⟨…⟩e transporty nadal [kierować] do [Brześcia], traktując je jak własne.”* — “In reply to the telegram of ⟨day⟩ [June] no. ⟨…⟩: the ⟨…⟩ transports are to continue to be [sent] to [Brest], treating them as [your] own.” Of 16 words, 6 are read with Craig Vander Galien's published key (37.5%), 11 with five values supported by their other places (68.8%), 13 with two conjectures (81.2%); 3 are unread. Because the order misses the pass rule, the reading is offered as provisional. As far as checked, no reading of this telegram was found.
 
+**Change in version 3.** The note on priority is corrected. Version 2 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given. Texts, values and counts are unchanged.
+
 **Change in version 2.** The reading by George Lasry is credited. Texts, values and counts are unchanged.
 
-**A reading by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has a modern reading of this telegram, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. His lists do not date the reading, so **which came first is not known**: 7056: /m/1644. 
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 09:02 UTC. By the known dates it is the first published reading of this telegram. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has a reading of it. His lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) date his reading later: 28 December, 14:03 UTC.
 
 ## 1. The document
 

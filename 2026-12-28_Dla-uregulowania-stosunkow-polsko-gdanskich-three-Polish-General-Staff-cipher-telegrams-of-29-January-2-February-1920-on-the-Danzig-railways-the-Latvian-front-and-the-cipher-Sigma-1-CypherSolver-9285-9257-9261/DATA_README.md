@@ -1,5 +1,7 @@
 # Data for: „Dla uregulowania stosunków polsko-gdańskich”: three Polish General Staff cipher telegrams of 29 January – 2 February 1920 (CypherSolver audit nos. 9285, 9257, 9261)
 
+Version 3, 1 January 2027: only the note on priority in paper.md is changed.
+
 Version 2, 1 January 2027: see "Change in version 2" in paper.md. The notes below are those of the version before.
 
 Mark Vladimir Prizmic, working paper v1, 28 December 2026. CC BY 4.0.

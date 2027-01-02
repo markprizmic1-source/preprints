@@ -1,5 +1,7 @@
 # Data: Ew/1 no. 3173/II to the Polish military attaché, Brussels, 25 January 1920 (CypherSolver 6751)
 
+Version 3, 1 January 2027: only the note on priority in paper.md is changed.
+
 Version 2, 1 January 2027: see "Change in version 2" in paper.md. The notes below are those of the version before.
 
 - `transcription_6751.txt` — indicator and 59 four-figure groups (CAW-WBH I.301.8.652, part 1, PDF p. 115).

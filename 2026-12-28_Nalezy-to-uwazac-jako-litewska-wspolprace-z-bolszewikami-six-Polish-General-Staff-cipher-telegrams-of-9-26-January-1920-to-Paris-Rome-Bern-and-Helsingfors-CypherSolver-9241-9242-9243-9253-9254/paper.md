@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "1 January 2027 · working paper, version 3"
+date: "1 January 2027 · working paper, version 4"
 ---
 
 # Summary
@@ -21,9 +21,11 @@ Of 830 code units, 575 (69.3%) read with values of grade A or B in the published
 
 **Version 2** changes only 9254 and the counts. Unit 6471 is *lip-*, not *czerw-* (June); version 1 had it in the value table only. Eight more values are read there, among them *poprzednia* linja demarkacyjna, *ponieważ*, *100 ludzi* and *mieszkańców*.
 
+**Change in version 4.** The note on priority is corrected. Version 3 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Change in version 3.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9241: /m/2155; 9242: /m/2157; 9243: /m/2166; 9253: /m/2159, /m/2160; 9254: /m/2165. 
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 10:23 UTC. No earlier dated reading of these telegrams is known. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of them. His lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) give the day but not the time for 9241: 28 December. For 9253, 9254 they date the web page, 27 December, but not the reading; where they date both for a telegram in the author's papers, the reading is later than the page. They count the page date as the first publication for 9253. For 9242, 9243 they give no date.
 
 **Status.** These are not first decipherments: the key is not ours, and since 13 December 2026 CypherSolver has shown rough machine look-ups of these pages, made from OCR (`research/audit_2026-12-13_kodst/fits.tsv`). As far as checked, no full text of any of them was found. The numbers are those of the CypherSolver audit; the entries are no longer in its catalogue. The printed document collections listed under "Search for earlier work" have not been checked.
 

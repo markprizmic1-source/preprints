@@ -1,7 +1,7 @@
 ---
 title: '"Zarządziło opuszczenie Wilna": six Polish General Staff cipher telegrams of 13–16 July 1920 to the military attachés abroad (Kod St I; CypherSolver audit nos. 9358, 9359, 9360, 9377, 9378, 9379)'
 author: 'Mark Vladimir Prizmic (ORCID 0009-0005-7729-3029)'
-date: "1 January 2027 · working paper, version 3"
+date: "1 January 2027 · working paper, version 4"
 geometry: margin=2.3cm
 fontsize: 11pt
 mainfont: DejaVu Serif
@@ -22,9 +22,11 @@ Of the 470 code units of the seven texts (9358 has two), **458 are read (97.4%)*
 
 **Version 2** corrects the note at the end of 9377 on p. 6. Unit 6471 is *lip-*, not *czerw-*, so the note is about July pay, not June credits; 4144 is *pobor-* and 8566 *podróż-*. In 9377 *wzmaga* is no longer a conjecture.
 
+**Change in version 4.** The note on priority is corrected. Version 3 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Changes in version 3.** The objection to 3115 = *Kamieniec* (9359) is gone: unit 0438, which earlier papers read as *Kamieniec*, is *Mohylów*. The word stays in brackets and the counts do not change. The readings by George Lasry are credited.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9358: /m/1697, /m/1698; 9359: /m/1701; 9360: /m/1705; 9377: /m/1699, /m/1700; 9378: /m/1703; 9379: /m/1704. 
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 09:58 UTC. No earlier dated reading of these telegrams is known. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of them. His lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) date his readings of the following later: 9377 (29 December, 02:04 UTC, for one of his copies; the other copies are not dated). For 9358, 9359, 9360, 9379 they date the web page, 27 December, but not the reading; where they date both for a telegram in the author's papers, the reading is later than the page. They count the page date as the first publication for 9358. For 9378 they give no date.
 
 **Status.** These are not first decipherments: the code was broken by others, and CypherSolver's audit of 13 December 2026 had already placed the sheets in the Kod St I series. As far as checked (CypherSolver catalogue, targets, issues and pull requests to commit `86d997c6049`; Zenodo; GitHub; web searches, 28 December 2026), no reading of any of these six telegrams was found. This paper gives the texts. Not checked: the printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vols. II–III, and *Bitwa warszawska 1920. Dokumenty operacyjne*.
 

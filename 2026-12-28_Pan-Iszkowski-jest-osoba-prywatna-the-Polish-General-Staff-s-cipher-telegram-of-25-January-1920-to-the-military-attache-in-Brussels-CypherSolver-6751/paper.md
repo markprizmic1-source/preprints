@@ -1,7 +1,7 @@
 ---
 title: "\"Pan Iszkowski jest osobą prywatną\": the Polish General Staff's cipher telegram of 25 January 1920 to the military attaché in Brussels, a partial reading with a known key (CAW-WBH I.301.8.652/1, p. 115; CypherSolver catalogue 6751)"
 author: "Mark Vladimir Prizmic"
-date: "1 January 2027 · working paper, version 2"
+date: "1 January 2027 · working paper, version 3"
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -27,7 +27,7 @@ Warsaw says that a Mr Iszkowski is a private person and has no connection with t
 | conjecture | 3 | 27 (96.4%) |
 | unread (the earlier file number) | 1 | |
 
-**Priority.** I found no earlier reading before publishing (section 2; but see the note on George Lasry). **This is a partial reading; whether it is the first is not known. The code table is not mine.** Who Iszkowski was is not settled (section 6).
+**Priority.** I found no earlier reading before publishing (section 2; but see the note on priority). **This is a partial reading, and by the known dates the first published one. The code table is not mine.** Who Iszkowski was is not settled (section 6).
 
 # 1. The copy
 
@@ -35,9 +35,11 @@ The sheet is the office copy, typed, and headed in French "Bruxelles. Attaché m
 
 The telegraph strip is pasted across the foot of the same sheet. It carries the same dispatch number and date. It is blotted, and where its figures are clear they agree with the typed groups. The transcription follows the typed text. No image is reproduced here.
 
+**Change in version 3.** The note on priority is corrected. Version 2 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given. Texts, values and counts are unchanged.
+
 **Changes in version 2.** A conjectured value is corrected: unit 7901 is 19, not 20. It does not change the text. The reading by George Lasry is credited.
 
-**A reading by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has a modern reading of this telegram, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. His lists do not date the reading, so **which came first is not known**: 6751: /m/2183. 
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 06:55 UTC. By the known dates it is the first published reading of this telegram. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has a reading of it. His lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) date his reading later: 28 December, 14:03 UTC.
 
 # 2. Earlier work
 

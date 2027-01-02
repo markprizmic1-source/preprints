@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA"
   - "ORCID 0009-0005-7729-3029 · markvprizmic@alumni.ucla.edu"
-date: "1 January 2027 · working paper, version 3"
+date: "1 January 2027 · working paper, version 4"
 lang: en
 mainfont: DejaVu Serif
 fontsize: 10pt
@@ -13,9 +13,11 @@ geometry: margin=2.2cm
 
 ## Abstract
 
+**Change in version 4.** The note on priority is corrected. Version 3 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Changes in version 3.** Code unit 0438 is *Mohylów*, not *Kamieniec*: in 9396 the front ends at Mohylów on the Dniester.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9395: /m/1641; 9396: /m/1647; 9397: /m/1650; 9398: /m/1651; 9399: /m/1657. The source of each value used here is named in the values file.
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 10:41 UTC. No earlier dated reading of these telegrams is known. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of them. His lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) date his readings of the following later: 9396 (28 December, 14:03 UTC). For 9395, 9397, 9398, 9399 they date the web page, 27 December, but not the reading; where they date both for a telegram in the author's papers, the reading is later than the page. They count the page date as the first publication for 9397, 9398, 9399. The source of each value used here is named in the values file.
 
 Five cipher telegrams that the Polish General Staff sent between 26 June and 3 July 1920 are read here with the published key to the four-digit code *Kod St I*. The key is Craig Vander Galien's (CypherSolver, `targets/kodst1920/key.tsv`). The originals are in the Central Military Archive, Warsaw (CAW-WBH I.301.8.640/4, pp. 47–76), and are numbered 9395–9399 in the CypherSolver catalogue. Four are situation reports to Polish missions abroad (Sevastopol, Gdańsk and seventeen other posts): the Bolshevik attacks at Zwiahel and Mozyr, Budyonny's cavalry behind the Słucz line, the loss of Mozyr and Kalenkovichi, and a demand to deny Soviet claims about damage done in Kiev. One, to the military attaché in Bucharest, lists the arms and ammunition of General Bredow's troops for their transit through Romania. The last (3 July) reports the forming of the Council of State Defence (*Rada Obrony Państwa*) and its make-up. The digit order of every part was found by the frame fit of the CypherSolver code and passes its rule. Of 578 code units, 434 (75.1 %) are read with key values of grades A and B alone, 503 (87.0 %) with values of other workers, and 541 (93.6 %) with the values argued here. Each of the five telegrams is read to 88 % or more. This is **not a first decipherment**: the key is published, and the second half of 9396 is already published as CypherSolver 6476. This paper gives the full text of these telegrams as sent. The news in them was in part public at the time.
 

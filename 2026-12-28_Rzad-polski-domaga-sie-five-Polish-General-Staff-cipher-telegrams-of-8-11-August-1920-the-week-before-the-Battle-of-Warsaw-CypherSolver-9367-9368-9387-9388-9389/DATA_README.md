@@ -1,5 +1,7 @@
 # Data for: five Polish General Staff cipher telegrams of 8-11 August 1920 (Kod St I), registers 34271, 34290, 34456, 35160, 34298 (withdrawn CypherSolver nos. 9387, 9388, 9367, 9389, 9368)
 
+Version 3, 1 January 2027: only the note on priority in paper.md is changed.
+
 Version 2, 1 January 2027: see "Change in version 2" in paper.md. The notes below are those of the version before.
 
 Mark Vladimir Prizmic, 28 December 2026 (working paper v1). CC BY 4.0.

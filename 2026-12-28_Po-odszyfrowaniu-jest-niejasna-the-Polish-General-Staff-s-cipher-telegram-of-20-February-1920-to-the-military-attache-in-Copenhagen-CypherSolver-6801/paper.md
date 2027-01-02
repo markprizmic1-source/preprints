@@ -1,16 +1,18 @@
 ---
 title: "„Po odszyfrowaniu jest nie[jasn]ą”: the Polish General Staff's cipher telegram of 20 February 1920 to the military attaché in Copenhagen about an unreadable telegram — partial reading (Kod St I, Ew/6 Nr 7676/II; CAW-WBH I.301.8.652, part 2, p. 42; CypherSolver 6801)"
 author: "Mark Vladimir Prizmic (Independent Researcher, Anaheim, CA; ORCID 0009-0005-7729-3029)"
-date: "1 January 2027 · working paper, version 2"
+date: "1 January 2027 · working paper, version 3"
 ---
 
 ## Abstract
 
 CypherSolver catalogue no. 6801 is a four-figure Hughes telegram from Department II of the Polish Supreme Command (register Ew/6 Nr 7676/II) to the Polish military attaché in Copenhagen, dated 20 February 1920. It is kept in the Central Military Archive, Warsaw (CAW-WBH), I.301.8.652, part 2, p. 42. It is in the staff code Kod St I. A search of all 3,628,800 digit orders against the published frame counts gives one order, 5237486910, with a margin of 35.2 over the next order and 41.6 over the best of ten shuffled controls; the order is not among the published sheets. With Craig Vander Galien's published key, 11 of 15 words are read (73.3%); with three conjectured values, 14 (93.3%). The telegram tells the attaché that his telegram of 16 February could not be read after decipherment: *“Depesza tamtejsza nr [50] z dnia 16-go lutego po odszyfrowaniu jest nie[jasn]ą. Prze[sł]ać i ve⟨…⟩ie.”* — “Your telegram no. [50] of 16 February is, after decipherment, un[clear]. [Re-send] and …”. The last word is not read. As far as checked, no reading of this telegram was found.
 
+**Change in version 3.** The note on priority is corrected. Version 2 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Change in version 2.** The reading by George Lasry is credited. Texts, values and counts are unchanged.
 
-**A reading by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has a modern reading of this telegram, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. His lists do not date the reading, so **which came first is not known**: 6801: /m/2220. 
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 08:18 UTC. No earlier dated reading of this telegram is known. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has a reading of it. For this telegram his lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) date the web page, 27 December, but not the reading; where they date both for a telegram in the author's papers, the reading is later than the page.
 
 ## 1. The document
 

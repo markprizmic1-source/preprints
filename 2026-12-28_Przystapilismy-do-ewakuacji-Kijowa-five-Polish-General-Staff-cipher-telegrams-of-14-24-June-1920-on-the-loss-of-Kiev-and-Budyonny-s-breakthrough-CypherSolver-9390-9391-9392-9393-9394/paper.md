@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "1 January 2027 · working paper, version 3"
+date: "1 January 2027 · working paper, version 4"
 ---
 
 # Summary
@@ -19,9 +19,11 @@ Five outgoing cipher telegrams of the Polish Supreme Command, sent between 14 an
 
 Of 680 code units in the message texts, 492 (72.4%) read with values of grade A or B in the published key, and 657 (96.6%) when values supported by parallels or by the printed communiqués, key values of grade C that fit, and new values are added. Every telegram is read to at least 94.4%. Without the new values that rest on one place only (grade B below), the total is 91.2%, and 9393 (88.2%) and 9394 (90.3%) are the weakest.
 
+**Change in version 4.** The note on priority is corrected. Version 3 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Changes in version 3.** Code unit 0438 is *Mohylów*, not *Kamieniec*: in 9394 the Podolian end of the line is Mohylów on the Dniester.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9390: /m/1611; 9391: /m/1621; 9393: /m/1632; 9394: /m/1637. No page was found there for 9392. The source of each value used here is named in the values file.
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 10:02 UTC. No earlier dated reading of these telegrams is known. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of them. For 9390, 9391, 9394 his lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) date the web page, 27 December, but not the reading; where they date both for a telegram in the author's papers, the reading is later than the page. They count the page date as the first publication for 9390, 9394. For 9393 they give no date. No page was found there for 9392. The source of each value used here is named in the values file.
 
 **Status.** These are not first decipherments: the key is not ours, and CypherSolver has shown rough machine look-ups of these pages, made from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`). The editors of the key cite one page (640/4 p. 35, for unit 0996). As far as checked, no full text of any of the five was found. The numbers are those of the CypherSolver audit; the entries are no longer in its catalogue. **The war news itself was public.** The four circular reports paraphrase, and in places repeat almost word for word, the General Staff's daily press communiqués of 10–23 June 1920, printed by Pomarański in December 1920 (see "The printed communiqués" below). What is new here is the text of the telegrams as sent, the order in which the news was passed to the missions, and the parts that are not in print: 9392 and the addenda to Helsinki, Washington, Stockholm and Riga.
 

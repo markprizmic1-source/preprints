@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "1 January 2027 · working paper, version 3"
+date: "1 January 2027 · working paper, version 4"
 ---
 
 # Summary
@@ -21,9 +21,11 @@ Of 385 code units, 271 (70.4%) read with values of grade A or B in the published
 
 **Changes in version 2.** The sense of 9235 was wrong in version 1. The Supreme Command did not *demand* changes "that the Polish troops be taken over by the French government"; it *proposed* changes in the agreement *concerning* the Polish troops in Siberia, and asks whether the French government *has accepted* the changes. Four values make the difference, each settled by other telegrams: 1704 *proponowa-* (not *żąda-*), 9473 *dotycząc-* (key: *następując*), 5716 *-ej* (key: *-e*) and 8770 *-ły* (key: *-ną*). In 9234 the second rank is *podporucznik* (second lieutenant), not *rotmistrz*. In 9250 the Lithuanian line is now read: *od Merecza … wzdłuż Niemna, na wschód od Sejn i na północ od Suwałk*. Unit 4065 is *łączność*. Unit 5772 is 17, so the 5th Division was taken "in 17 [echelons]". Open units fall from 34 to 16. The digit orders and transcriptions are unchanged.
 
+**Change in version 4.** The note on priority is corrected. Version 3 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Change in version 3.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9234: /m/2118; 9235: /m/2119; 9236: /m/2121; 9237: /m/2126; 9250: /m/2117. 
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 09:54 UTC. No earlier dated reading of these telegrams is known. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of them. For 9234, 9235, 9237 his lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) date the web page, 27 December, but not the reading; where they date both for a telegram in the author's papers, the reading is later than the page. They count the page date as the first publication for 9234. For 9236, 9250 they give no date.
 
 **Status.** These are not first decipherments: the key is not ours, and CypherSolver has shown rough machine look-ups of these pages, made from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`). The editors of the key had 9250 in hand: their note to unit 9347 (*sza*) quotes *Ło-ty-sza-mi* from "652/1 p. 8". As far as checked, no full text of any of the five was found. The numbers are those of the CypherSolver audit; the entries are no longer in its catalogue.
 

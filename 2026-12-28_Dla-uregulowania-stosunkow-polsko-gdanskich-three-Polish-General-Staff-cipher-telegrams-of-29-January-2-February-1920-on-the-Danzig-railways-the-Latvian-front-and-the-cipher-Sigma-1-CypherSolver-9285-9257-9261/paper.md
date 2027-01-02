@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "1 January 2027 · working paper, version 2"
+date: "1 January 2027 · working paper, version 3"
 ---
 
 # Summary
@@ -17,9 +17,11 @@ Three outgoing cipher telegrams of the Polish Supreme Command, sent between 29 J
 
 Of 567 code units, 392 (69.1%) read with values of grade A or B in the published key; 87.5% when values from parallel work and this paper are added; and 93.1% when 32 grade-C values of the key, each checked against every use here, are also counted (9285 93.5%, 9257 93.6%, 9261 90.8%). Twenty-two of those 32 were also checked and accepted in the author's other work on this code; counting only them, the three texts stand at 91.8%, 91.5% and 90.8%.
 
+**Change in version 3.** The note on priority is corrected. Version 2 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Change in version 2.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9257: /m/2179, /m/2180, /m/2177, /m/2178; 9261: /m/2189; 9285: /m/2174. 
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 11:02 UTC. No earlier dated reading of these telegrams is known. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of them. His lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) give the day but not the time for 9257: 28 December. For 9261, 9285 they date the web page, 27 December, but not the reading; where they date both for a telegram in the author's papers, the reading is later than the page. They count the page date as the first publication for 9285.
 
 **Status.** These are not first decipherments: the key is not ours, and since 13 December 2026 CypherSolver has shown rough machine look-ups of these pages, made from OCR (`research/audit_2026-12-13_kodst/fits.tsv`); its audit notes say that pp. 103–104 give "matching partial readings". As far as checked, no full text of any of them was found. The numbers are those of the CypherSolver audit; the entries are no longer in its catalogue. See "Search for earlier work" for what was and was not checked.
 

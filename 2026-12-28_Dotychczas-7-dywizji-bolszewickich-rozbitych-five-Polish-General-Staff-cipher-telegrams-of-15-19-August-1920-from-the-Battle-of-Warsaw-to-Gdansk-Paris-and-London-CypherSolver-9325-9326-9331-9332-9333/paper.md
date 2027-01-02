@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "1 January 2027 · working paper, version 2"
+date: "1 January 2027 · working paper, version 3"
 ---
 
 # Summary
@@ -19,9 +19,11 @@ Five cipher telegrams sent by the Polish Supreme Command (Naczelne Dowództwo WP
 
 Of 320 code units, 226 (70.6%) have a value of grade A or B in the published key. With supported values added, 289 (90.3%) are read; eleven more are conjectures, marked as such and not counted; twenty are open. Two texts are read to 90% or more (9325: 91.4%, 9326: 95.7%); the other three stop at 88.2–89.9%.
 
+**Change in version 3.** The note on priority is corrected. Version 2 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Changes in version 2.** Code unit 0218 is a sign, "drop the last letter of the entry before it" (shown in 10.5281/zenodo.25752907): *przekracza* in 6414 and in 9332 is *przekraczan-* (2277) without its last letter, not two word parts. Text and counts do not change. The readings by George Lasry are credited.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9325: /m/1790; 9326: /m/1791; 9331: /m/1797; 9332: /m/1799; 9333: /m/1800. 
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 09:40 UTC. No earlier dated reading of these telegrams is known. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of them. His lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) date his readings of the following later: 9325 (28 December, 14:03 UTC). They give the day but not the time for 9331: 28 December. For 9333 they date the web page, 27 December, but not the reading; where they date both for a telegram in the author's papers, the reading is later than the page. They count the page date as the first publication. For 9326, 9332 they give no date.
 
 **Status.** These are not first decipherments of the code, and CypherSolver has carried rough machine look-ups of these pages, from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst`). As far as checked (CypherSolver files, issues and pull requests to commit 86d997c; Zenodo; the AI Decipherment Register; web searches; 28 December 2026), no full reading was found. The printed collections *Dokumenty i materiały do historii stosunków polsko-radzieckich*, vol. III (1964), and *Bitwa warszawska. Dokumenty operacyjne* (1995–96) have **not** been searched, nor have the communiqués of 14–19 August. A clear text of the circular 9325 in particular may exist there, so no priority is claimed for it.
 

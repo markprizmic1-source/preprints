@@ -1,7 +1,7 @@
 ---
 title: "\"Rząd koalicyjny dziś utworzony\": five Polish General Staff cipher telegrams of June–August 1920 to Paris, Bucharest and the military attachés (the end of Rozwadowski's Paris mission, the Bredov transit through Romania, the Witos cabinet and the front), read with a known key (CAW-WBH I.301.8.640/5, pp. 53–88; old CypherSolver catalogue 9363, 9380, 9382, 9381, 9365)"
 author: "Mark Vladimir Prizmic"
-date: "1 January 2027 · working paper, version 3"
+date: "1 January 2027 · working paper, version 4"
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -24,9 +24,11 @@ Of 577 code units in the five texts, 409 (70.9%) read with values of grade A or 
 
 **Changes in version 2.** Values settled in telegrams read since version 1 correct five words and fill sixteen open places. In 9381 the armistice is *proponowane przez czerwonych* ("proposed by the Reds"), not *żądane* ("asked for"): unit 1704 is *proponowa-*, as *za-proponowa-li* in 9463 and *za-proponowa-n* in 9235 show. In 9380 the Soviet unit west of Dubno is a division (*dywizji*, 5755), not a corps. In 9382 the 4 locomotives are to be obtained (*uzyskanie*, 0583; version 1: *wydostanie*), the opening words are *w porozumieniu z* ("in agreement with", 1487; key: *związku*), Bredov's men are carried by our *own* means (*własnemi*, 5937; version 1: *naszemi*), and the first train is dated: 5 July (2308). Newly read are *bezpośrednio* and the end of *Rozwadowskiego* in 9363, *ofiarowania*, *następnie*, *-dniowych* in 9382, *Sokółkę*, *Pińsk*, *zajmując* in 9381, *delegac-* in 9365. The word *spraw*, which version 1 said was missing before *zagranicznych*, is there: unit 1562 is the whole phrase *spraw zagranicznych*. In 9381 the verb before "the Clemenceau line" is now read *przekroczyli* ("crossed"); version 1 had [*osiągnęli?*]. The digit orders and transcriptions are unchanged.
 
+**Change in version 4.** The note on priority is corrected. Version 3 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Change in version 3.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9363: /m/1728; 9365: /m/1751; 9380: /m/1731; 9381: /m/1736; 9382: /m/1733. 
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 10:50 UTC. No earlier dated reading of these telegrams is known. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of them. His lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) date his readings of the following later: 9363 (28 December, 14:03 UTC). For 9365, 9380 they date the web page, 27 December, but not the reading; where they date both for a telegram in the author's papers, the reading is later than the page. They count the page date as the first publication. For 9381, 9382 they give no date.
 
 **Status.** These are not first decipherments. The key is not mine, and CypherSolver has shown rough machine look-ups of these pages, made from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`). Those look-ups fit one digit order to each page; three of the five telegrams change order part-way, so they read only the first stretch. The war news in 9380 and 9381 is in print: the daily press communiqués of 24–28 July 1920 report the same events, partly in the same words (Pomarański 1920, nos. 605–609). As far as checked, no full text of these cipher telegrams was found. The claim is only that: **full texts of the five telegrams, read with a known key.**
 

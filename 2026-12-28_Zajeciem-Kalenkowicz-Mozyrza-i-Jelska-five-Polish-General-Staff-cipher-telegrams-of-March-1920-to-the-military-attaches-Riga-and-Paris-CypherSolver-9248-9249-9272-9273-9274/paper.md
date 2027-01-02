@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "1 January 2027 · working paper, version 3"
+date: "1 January 2027 · working paper, version 4"
 ---
 
 # Summary
@@ -21,9 +21,11 @@ Of 978 code units, 732 (74.8%) read with values of grade A or B in the published
 
 **Changes in version 2.** One statement of version 1 was wrong. Colonel Rumsza's unit is not "being evacuated to […]"; it "is heading for Cha[rbin]" (*kieruje się na Cha·*): unit 1575 is *kierunek*, cut to *kieru-*, as in 9382 (*kierując się do granicy*), and unit 8921 is *cha*, as in *Fo-cha*. The Finnish delegation is *fińska* (*fi-n-ską*); unit 9279 is *-ską*, as in *ukraiń-ską* and *pol-ską*, and not *-landzk-*. In 9272 the Allied units are to *guard* the bridges with the verb now regular (*strzegły*, 8770 *-ły*; key: *-ną*). Values settled in telegrams read since version 1 fill open places: the Latvian delegation arrived on 6 March; the talks with the Germans and Danzig were to open on 23 February; the railway is Płoskirów – Starokonstantynów; and *oddziały* (bands), *wypowiedział wojnę* (declared war), *wykaz* (a list), *własna* (our own) and *Latyczów* are no longer conjectures. Open units fall from 53 to 22. The digit orders and transcriptions are unchanged.
 
+**Change in version 4.** The note on priority is corrected. Version 3 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Change in version 3.** The readings by George Lasry are credited. Texts, values and counts are unchanged.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9248: /m/2250, /m/2251, /m/2252, /m/2253; 9249: /m/2255, /m/2256; 9272: /m/2259; 9273: /m/2263; 9274: /m/2267, /m/2268. 
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 11:35 UTC. No earlier dated reading of these telegrams is known. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of them. His lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) date his readings of the following later: 9248 (28 December, 14:03 UTC, for one of his copies; the other copies are not dated); 9274 (29 December, 02:04 UTC, for one of his copies; the other copies are not dated). For 9249 they date the web page, 27 December, but not the reading; where they date both for a telegram in the author's papers, the reading is later than the page. They count the page date as the first publication. For 9272, 9273 they give no date.
 
 **Status.** These are not first decipherments: the key is not ours. CypherSolver has shown rough machine look-ups of these pages, made from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`), and that audit already had the digit order of the first block of most copies. The key's note to unit 8039 cites p. 96. As far as checked, no full text of any of the five was found; two printed collections in which one might stand have not been seen (see "Search for earlier work"). The numbers are those of the CypherSolver audit.
 

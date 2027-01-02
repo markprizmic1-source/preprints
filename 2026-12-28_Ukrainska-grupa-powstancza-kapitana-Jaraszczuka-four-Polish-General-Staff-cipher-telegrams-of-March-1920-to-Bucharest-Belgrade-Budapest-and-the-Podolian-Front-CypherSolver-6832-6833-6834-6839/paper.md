@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "1 January 2027 · working paper, version 2"
+date: "1 January 2027 · working paper, version 3"
 ---
 
 # Summary
@@ -19,9 +19,11 @@ Five cipher texts sent by the Polish Supreme Command (Naczelne Dowództwo WP, Od
 
 Of 217 code units, 155 (71.4%) read with values of grade A or B in the published key; 204 (94.0%) read when values supported by parallels or fixed by the sense of a single place are added (each listed with its evidence in the data file). Every text is read to at least 90.9%.
 
+**Change in version 3.** The note on priority is corrected. Version 2 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Changes in version 2.** Code unit 0438 is *Mohylów* (on the Dniester), not *Kamieniec*. 6832 B uses 0438 for the region and another unit, 3115, for the place the ammunition is to come from; 3115 is *Kamieniec* in other telegrams, so 0438 should be another place. With 2970 = *kur* (*pro-kur-ator* in 9417) the place in brackets reads *Kuryłówka*; it is probably one of the Kuryłowce villages of the Mohylów district, which was not checked on a map. The count rises from 202 to 204 of 217 units.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 6832: /m/2260, /m/2261; 6833: /m/2262; 6834: /m/2266; 6839: /m/2275. The source of each value used here is named in the values file.
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 06:56 UTC. No earlier dated reading of these telegrams is known. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of them. His lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) date his readings of the following later: 6839 (28 December, 11:44 UTC); 6832 (28 December, 14:03 UTC, for one of his copies; the other copies are not dated). For 6833, 6834 they date the web page, 27 December, but not the reading; where they date both for a telegram in the author's papers, the reading is later than the page. The source of each value used here is named in the values file.
 
 **Status.** These are not first decipherments of the code, and the editors of the key had at least the Bucharest sheet of 6832 in hand: the key's note to unit 8242 (*lutego*) cites "z 29 [8242] (652/2 pp. 98–99, 9 March)". As far as checked (CypherSolver catalogue, targets, issues and pull requests to commit e129e0b; Zenodo; the AI Decipherment Register; web searches), no reading of any of the four telegrams was found. This paper gives texts.
 

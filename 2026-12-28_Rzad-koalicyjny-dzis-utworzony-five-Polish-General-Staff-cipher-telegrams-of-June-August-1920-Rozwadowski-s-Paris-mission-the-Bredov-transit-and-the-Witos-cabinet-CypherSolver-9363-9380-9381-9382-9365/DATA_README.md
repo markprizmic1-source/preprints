@@ -1,5 +1,7 @@
 # Data for: "Rząd koalicyjny dziś utworzony": five Polish General Staff cipher telegrams of June–August 1920 (Kod St I), old CypherSolver catalogue 9363, 9380, 9382, 9381, 9365
 
+Version 4, 1 January 2027: only the note on priority in paper.md is changed.
+
 Version 3, 1 January 2027: see "Change in version 3" in paper.md. The notes below are those of the version before.
 
 Mark Vladimir Prizmic, 29 December 2026 (working paper, version 2; version 1: 28 December 2026, https://doi.org/10.5281/zenodo.25714172). CC BY 4.0.

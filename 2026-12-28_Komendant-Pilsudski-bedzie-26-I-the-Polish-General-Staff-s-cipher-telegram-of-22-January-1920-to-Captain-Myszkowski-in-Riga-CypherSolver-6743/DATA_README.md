@@ -1,5 +1,7 @@
 # Data: Ew/6 no. 1348/II to Captain Myszkowski, Riga, 22 January 1920 (CypherSolver 6743)
 
+Version 3, 1 January 2027: only the note on priority in paper.md is changed.
+
 Version 2, 1 January 2027: see "Change in version 2" in paper.md. The notes below are those of the version before.
 
 - `transcription_6743.txt` — indicator and 85 four-figure groups; notes on the two copies (CAW-WBH I.301.8.652, part 1, PDF pp. 85–86).

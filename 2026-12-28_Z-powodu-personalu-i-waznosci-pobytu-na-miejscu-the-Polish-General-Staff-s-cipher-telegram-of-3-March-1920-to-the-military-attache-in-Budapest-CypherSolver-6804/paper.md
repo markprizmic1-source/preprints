@@ -1,16 +1,18 @@
 ---
 title: "„Z powodu … personalu i ważności pobytu na miejscu”: a Polish General Staff cipher telegram to the military attaché in Budapest, 3 March 1920 (Kod St I, Ew/4 Nr 8553/II; CAW-WBH I.301.8.652, part 2, p. 61; CypherSolver 6804)"
 author: "Mark Vladimir Prizmic (Independent Researcher, Anaheim, CA; ORCID 0009-0005-7729-3029)"
-date: "1 January 2027 · working paper, version 2"
+date: "1 January 2027 · working paper, version 3"
 ---
 
 ## Abstract
 
 CypherSolver catalogue no. 6804 is a four-figure Hughes telegram from Department II of the Polish Supreme Command (register Ew/4 Nr 8553/II) to the Polish military attaché in Budapest, dated 3 March 1920. It is kept in the Central Military Archive, Warsaw (CAW-WBH), I.301.8.652, part 2, p. 61, as a typed copy with the Hughes tape pasted on the same sheet; the two give the same 28 groups. The telegram is in the staff code Kod St I. A search of all 3,628,800 digit orders against the published frame counts gives one order, 2970841536, with a margin of 21.3 over the next order and 30.2 over the best of ten shuffled controls. It is the published order of cat. 6797, part 2, another telegram of the same office to the same attaché (15 February 1920). With Craig Vander Galien's published key, 16 of the 21 words are read; with two values proposed here from their other places, 18 (85.7%). The telegram answers the attaché's telegram of 25 February and reads, with two words conjectured: *“On your no. … of 25 February it is communicated that, owing to [lack of] staff and the importance of [your] presence on the spot, [you] are to [remain].”* Together with cat. 6805 (8562/II, 27 February 1920), which deals with the attaché's intended recall, it appears to stop that recall. This is not a first decipherment: notes in the published key quote two phrases of this telegram. As far as checked, no text or translation of it was found.
 
+**Change in version 3.** The note on priority is corrected. Version 2 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Change in version 2.** The reading by George Lasry is credited. Texts, values and counts are unchanged.
 
-**A reading by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has a modern reading of this telegram, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. His lists do not date the reading, so **which came first is not known**: 6804: /m/2236. 
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 07:52 UTC. No earlier dated reading of this telegram is known. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has a reading of it. For this telegram his lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) date the web page, 27 December, but not the reading; where they date both for a telegram in the author's papers, the reading is later than the page. They count the page date as the first publication.
 
 ## 1. The document
 

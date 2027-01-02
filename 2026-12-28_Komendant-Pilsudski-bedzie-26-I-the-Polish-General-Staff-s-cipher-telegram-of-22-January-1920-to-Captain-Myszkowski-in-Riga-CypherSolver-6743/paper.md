@@ -1,7 +1,7 @@
 ---
 title: "\"Komendant Piłsudski będzie 26.I\": the Polish General Staff's cipher telegram of 22 January 1920 to Captain Myszkowski in Riga, calling the Latvian commander-in-chief to meet Piłsudski at Dźwińsk (Daugavpils), read with a known key (CAW-WBH I.301.8.652/1, pp. 85–86; CypherSolver catalogue 6743)"
 author: "Mark Vladimir Prizmic"
-date: "1 January 2027 · working paper, version 2"
+date: "1 January 2027 · working paper, version 3"
 mainfont: DejaVu Serif
 monofont: DejaVu Sans Mono
 fontsize: 10pt
@@ -29,7 +29,7 @@ It says that Commandant Piłsudski will be at Dźwińsk (Dyneburg, now Daugavpil
 
 **New for the code.** Unit 7814 is the sign "keep the first nine letters of the entry before it". The published key has such signs for three to eight letters and leaves 7814 without a value.
 
-**Priority.** I found no earlier reading, print or translation of the telegram before publishing (section 2; but see the note on George Lasry). **Whether this is the first reading is not known. The code table is not mine.**
+**Priority.** I found no earlier reading, print or translation of the telegram before publishing (section 2; but see the note on priority). **By the known dates this is the first published reading. The code table is not mine.**
 
 # 1. The two copies
 
@@ -37,9 +37,11 @@ The office copy (p. 85) is typed, partly on pasted strips. It is addressed in Fr
 
 The two copies agree in every group. A punch hole has taken the first figure of group 80 on the office copy; the strip gives 8328. No image is reproduced here.
 
+**Change in version 3.** The note on priority is corrected. Version 2 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given. Texts, values and counts are unchanged.
+
 **Change in version 2.** The reading by George Lasry is credited. Texts, values and counts are unchanged.
 
-**A reading by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has a modern reading of this telegram, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks for the earlier version did not cover that site. His lists do not date the reading, so **which came first is not known**: 6743: /m/2163. 
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 06:31 UTC. By the known dates it is the first published reading of this telegram. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has a reading of it. His lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) date his reading later: 28 December, 11:44 UTC.
 
 # 2. Earlier work
 

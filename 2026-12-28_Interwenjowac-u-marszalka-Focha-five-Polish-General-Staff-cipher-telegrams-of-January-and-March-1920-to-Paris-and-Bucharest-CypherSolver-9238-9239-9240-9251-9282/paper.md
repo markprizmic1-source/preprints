@@ -4,7 +4,7 @@ author:
   - "Mark Vladimir Prizmic"
   - "Independent Researcher, Anaheim, CA · ORCID 0009-0005-7729-3029"
   - "markvprizmic@alumni.ucla.edu"
-date: "1 January 2027 · working paper, version 3"
+date: "1 January 2027 · working paper, version 4"
 ---
 
 # Summary
@@ -21,9 +21,11 @@ Of 447 code units, 317 (70.9%) read with values of grade A or B in the published
 
 **Changes in version 2.** One word of 9240 is withdrawn. Version 1 read "thousand *tons* a day" of coal, with *ton* (unit 3885) forced by the sense. In three telegrams read since, the same unit is *możliw-*, "possible" (*zawarcie rozejmu możliwe*, 9381; *mało możliwe*, 8986; 7027). *Ton* is therefore only a conjecture here and is no longer counted; "if possible, daily" cannot be excluded. Ten units that were open are now read from other telegrams. They give the *endangered* movement of military transports, the *allocation* (*przydzielenie*) of four thousand coal wagons and a hundred *locomotives* (*parowozów*), and the *Supreme Council* (*Najwyższej Rady*) of the Allies in 9240; the commission for the *marking out* (*wyznaczenia*) of the border in 9238; the first word, *umowa* ("agreement"), of 9239; and parts of a telegram number in 9282. One key value is corrected: 5716 is *-ej* (key: *-e*). The digit orders and transcriptions are unchanged.
 
+**Change in version 4.** The note on priority is corrected. Version 3 said that it was not known which reading came first and that George Lasry's lists do not date his; the dates are now given as far as they exist. Texts, values and counts are unchanged.
+
 **Changes in version 3.** Code unit 0903 is *techniczn-* ("technical"), not *związan-*: 9239 speaks of technical difficulties in obtaining the maps.
 
-**Readings by George Lasry.** After the last version was published it was found that George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has modern readings of these telegrams, made with the code table of Craig Vander Galien, in part the additions of Feng-Yi Wang, and values of his own. The checks listed below did not cover that site. For the following his lists do not date the reading, so **which came first is not known**: 9238: /m/2129; 9239: /m/2130; 9240: /m/2132; 9251: /m/2131; 9282: /m/2143. The source of each value used here is named in the values file.
+**Priority.** Version 1 of this paper was published on Zenodo on 28 December 2026 at 09:57 UTC. No earlier dated reading of these telegrams is known. George Lasry's site The WWI Cipher Repository (www.ww1ciphers.com) also has readings of them. His lists (CypherSolver, `research/ww1ciphers_lasry_2026-12-30` and `_2026-12-31`) date his readings of the following later: 9238 (28 December, 11:44 UTC). For 9240, 9251, 9282 they date the web page, 27 December, but not the reading; where they date both for a telegram in the author's papers, the reading is later than the page. They count the page date as the first publication. For 9239 they give no date. The source of each value used here is named in the values file.
 
 **Status.** These are not first decipherments: the key is not ours, and CypherSolver has shown rough machine look-ups of these pages, made from OCR, since 13 December 2026 (`research/audit_2026-12-13_kodst/fits.tsv`). The editors of the key had 9239 in hand: their note to unit 8235 (*odpowiedni*) quotes a phrase from "652/1 p. 29". As far as checked, no full text of any of the five was found. The numbers are those of the CypherSolver audit; the entries are no longer in its catalogue.
 
